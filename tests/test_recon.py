@@ -1,5 +1,4 @@
 """Phase-1 claims of docs/re/, proven on the dump: PACK unpacks, and script string operands resolve."""
-import os
 import struct
 import sys
 from pathlib import Path
@@ -7,9 +6,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 import pack  # noqa: E402
-from skill import SKILL  # noqa: E402
-
-sys.path.append(os.path.join(SKILL, 'scripts'))
 import iso9660  # noqa: E402
 
 ISO = ROOT / 'rom' / 'Kyoukai Senjou no Horizon Portable.iso'

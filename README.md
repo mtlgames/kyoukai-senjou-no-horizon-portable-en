@@ -27,24 +27,27 @@ Known issues: see [Issues](../../issues).
 | `script/` | Every text block: original Japanese and English. Translation fixes go here. |
 | `glossary.md` | Binding names, terms and style rules. |
 | `tools/` | Python build chain: extract, insert, lint, release. |
-| `tests/` | pytest suite (ROM-dependent tests skip when the ROM is absent). |
+| `tests/` | pytest suite, including tests that read your local dump. |
 | `docs/re/` | Reverse-engineering notes. |
 | `docs/decisions.md`, `docs/status.md`, `docs/status.json` | Rulings with their reasons; current progress and open bugs; each phase's check and whether it passed. |
 | `docs/fonts.md` | Fonts used and their licences. |
 | `AGENTS.md` | Instructions for coding agents (`CLAUDE.md` points to it). |
 | `.codex/agents/`, `.opencode/agents/` | Subagent types (translator, reviewer, visual QA, playtester, graphics) for Codex and opencode; Claude Code gets them from the plugin. |
 
-## Build your own patched ISO
+## Verify the disc rebuild
 
-Needs Python 3.12+ and your own dump of the Japanese game (ULJS-00543, version 1.02).
+The current build reconstructs the original Japanese game. It compares the entire output with your dump
+before saving it as `build/horizon-portable_en.iso`. English text will come in a later phase.
+
+You need Python 3.12+ and your own dump of the Japanese game (ULJS-00543, version 1.02). The quick tests use pytest.
 
 ```sh
 git clone https://github.com/mtlgames/kyoukai-senjou-no-horizon-portable-en
 cd kyoukai-senjou-no-horizon-portable-en
 # copy your dump to: rom/Kyoukai Senjou no Horizon Portable.iso
 #   (963,444,736 bytes, SHA-1 8fd1531be117b55d1873127eaa96dd9019fff2e0; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py                          # -> build/horizon-portable_en.iso
-python -X utf8 tools/check.py                          # tests + text lint
+python -X utf8 tools/build.py --identity
+python -X utf8 tools/check.py
 ```
 
 ## Support

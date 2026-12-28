@@ -108,6 +108,57 @@ def extract(blob, entry):
     return data
 
 
+def rebuild(blob, edit=None, path=()):
+    """Reconstruct a PACK from its members, including all nested PACKs.
+
+    edit(path_tuple, decoded_leaf) returns the desired bytes. With no editor,
+    verify identity at every level, before reusing any compressed parent.
+    """
+    key, fields, entries = parse(blob)
+    flags = fields[6]
+    align = struct.unpack_from('<I', blob, 44 + len(key))[0]
+    table_off = 48 + len(key)
+    name_off = table_off + 20 * len(entries)
+    table, names = bytearray(), bytearray()
+    for name, *_ in entries:
+        names.extend(name.encode('cp932') + b'\0')
+        names.extend(bytes(-len(names) % 4))
+    base = name_off + len(names)
+    base += -base % align
+    out = bytearray(base)
+    name_pos = 0
+    for entry in entries:
+        name, off, size, _, mode = entry
+        member = path + (name,)
+        original = extract(blob, entry)
+        if original.startswith(b'PACK'):
+            data = rebuild(original, edit, member)
+        else:
+            data = original if edit is None else edit(member, original)
+
+        # Preserve the exact compression stream for unchanged members.
+        if mode & 15 and data == original:
+            payload = memoryview(blob)[off:off + size]
+        else:
+            payload = data
+            mode &= ~15
+        table.extend(struct.pack('<5I', name_pos, len(out) - base, len(payload), len(data), mode))
+        name_pos = (names.index(0, name_pos) + 4) & ~3
+        out.extend(payload)
+        out.extend(bytes(-len(out) % align))
+
+    struct.pack_into('<4sI', out, 0, b'PACK', len(key))
+    out[8:8 + len(key)] = key
+    struct.pack_into('<10I', out, 8 + len(key), table_off, len(table), name_off, len(names),
+                     base, len(out) - base, flags, len(entries), 20, align)
+    out[table_off:name_off] = xor(table, key) if flags & 1 else table
+    out[name_off:name_off + len(names)] = xor(names, key) if flags & 1 else names
+    if edit is None and out != blob:
+        at = next((i for i, (a, b) in enumerate(zip(out, blob)) if a != b), min(len(out), len(blob)))
+        raise ValueError(f"{'/'.join(path)}: PACK mismatch at {at:#x}, {len(out)} vs {len(blob)} bytes")
+    return out
+
+
 def unpack(blob, outdir):
     """Write every entry, recursing into nested packs as <name>.d/."""
     os.makedirs(outdir, exist_ok=True)
