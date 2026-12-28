@@ -35,4 +35,27 @@
 | DATA03 `battle1.gim` | 攻, 防 | battle HUD |
 | DATA01 `external.pak` `gin.gim` | 間 (single glyph) | unknown |
 
+## Pictures with text (DATA05 CGs and backgrounds; D10)
+
+Found by OCR plus a contact-sheet sweep of 976 textures; readings are rough, zoom before redrawing. Costume variants
+(`a`-`j`) of a listed CG carry the same text. Titles and messages are redrawn; scenery lettering stays.
+
+| Texture | Text | Kind |
+|---|---|---|
+| `ev13_121`, `ev13_142-03` | 第3セイフティ解除 "魂の起動" | sign-frame message: redraw |
+| `ev14_311` | 浅間神社 ... 情報 | sign-frame: redraw |
+| `ev16_203_02` | 稲荷SANCT chat log | sign-frame: redraw if legible |
+| `ev16_322` | ○○承認 | approval cards: redraw |
+| `ev19_185` | 治療中 | status frame: redraw |
+| `ev23_216_01` | warning labels | sign-frame: redraw if legible |
+| `ev08_084` | 通神中 | status: redraw |
+| `GGU_064_a`, `GGU_099_a`, `GGU_104_a`, `GGU_200_a` | 承認, voice-change panel, オススメ!!, 中継 | sign-frames: redraw |
+| `GGU_999_a` (DATA04 thumbnail) | 回想画像 EVENT CG | placeholder card: redraw |
+| `BG03_221` | memorial-stone inscription | readable plot caption: redraw |
+| `GGU_053_a`, `ev25_130_02`, `BG09_108`, `ev10_356`, `GGU_185_a` | spell rings, partial glyphs | check when zoomed, keep if decorative |
+| `ev08_093`, `BG22_098` | handwriting, map notes | keep (illegible) |
+| `BG19_154_BG1`, `GGU_154_a`, `GGU_176_a`, `ev12_166`, street signs | 浅間神社, 多摩, shop signs | keep (scenery) |
+| `GGU_208_a`, `GGU_210_a` | title logo | keep (D9) |
+| `ev18_116_02` | 英国 on a seal | keep |
+
 Already English: `side_bn.psb` (place and time banners), `mission_eff_*` (COMPLETE/FAILED/RESULT), `damage.gim`.

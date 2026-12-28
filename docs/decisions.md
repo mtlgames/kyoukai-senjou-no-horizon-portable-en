@@ -17,3 +17,4 @@ D1-D8 are the owner's standing answers from the harness prompt (one-shot run, 20
 | D7 | 2026-12-28 | Existing saves or savestates | - | None provided; build the debug tool. |
 | D8 | 2026-12-28 | Review agent (no subagents) | claude, codex, opencode, antigravity | codex, through the skill's `scripts/review_agent.py`. |
 | D9 | 2026-12-28 | English title (agent default, not asked) | "in the Middle of Nowhere" (anime release), "on the Middle of Nowhere" (the game's own logo) | "Horizon in the Middle of Nowhere", following D2. The logo art, which already carries the "on" subtitle, stays as it is unless the owner says otherwise. |
+| D10 | 2026-12-28 | Lettering inside CGs and backgrounds (agent default, not asked) | redraw all, redraw messages only, keep all | Redraw legible messages (sign-frames, captions, cards); keep scenery lettering (shop signs, banners, seals) as part of the art. D5 names titles, menus, banners and cards, which are UI. |
