@@ -1,0 +1,188 @@
+# scene	route	proof (see warp.py)
+title	w1	MENU>logo5.gim
+newgame_prompt	circle w90	MENU>logo5.gim
+hub	HUB	SCRIPT>SPT_G
+outside	HUB circle w200 t w60	SCRIPT>EV_T000_00
+party	HUB circle w200 t w60 circle w200 t w60	SCRIPT>EV_T000_00
+mission_select	HUB circle w200 t w60 down circle w200 t w60	SCRIPT>EV_T000_00
+items	HUB down circle w200 t w60	SCRIPT>EV_T000_01
+items_entry	HUB down circle w200 t w60 circle w90	SCRIPT>EV_T000_01
+shop	HUB down down circle w200 t w60	SCRIPT>EV_T000_06
+shop_entry	HUB down down circle w200 t w60 circle w200	SCRIPT>EV_T000_06
+alchemy	HUB down down down circle w200 t w60	SCRIPT>EV_T000_04
+cafeteria	HUB right circle w200 t w60	SCRIPT>EV_T000_02
+cafeteria_entry	HUB right circle w200 t w60 circle w200	SCRIPT>EV_T000_02
+council	HUB right down circle w200 t w60	SCRIPT>EV_T000_05
+council_entry	HUB right down circle w200 t w60 circle w200	SCRIPT>EV_T000_05
+classroom	HUB right down down circle w200 t w60	SCRIPT>EV_T000_03
+system	HUB square w90	SCRIPT>SPT_G
+chara_info	HUB square w90 circle w90	SCRIPT>SPT_G
+option	HUB square w90 down circle w90	SCRIPT>SPT_G
+save	HUB square w90 right circle w200	SCRIPT>SPT_G
+load_menu	HUB square w90 right down circle w200	SCRIPT>SPT_G
+tutorial_intro	circle w90 circle w90 circle w90 circle w90 circle w90	MENU>logo5.gim
+battle	circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 circle w90 w300	BATTLE>SD012_00A.PAK
+# --- scripts (generated: warp.py list-scripts) ---
+EV_A000_00_0_00	script:EV_A000_00_0_00 e	script
+EV_A001_00_0_00	script:EV_A001_00_0_00 e	script
+EV_A002_00_0_00	script:EV_A002_00_0_00 e	script
+EV_A003_00_0_00	script:EV_A003_00_0_00 e	script
+EV_A004_00_0_00	script:EV_A004_00_0_00 e	script
+EV_A005_00_0_00	script:EV_A005_00_0_00 e	script
+EV_A006_00_0_00	script:EV_A006_00_0_00 e	script
+EV_A007_00_0_00	script:EV_A007_00_0_00 e	script
+EV_A008_00_0_00	script:EV_A008_00_0_00 e	script
+EV_A009_00_0_00	script:EV_A009_00_0_00 e	script
+EV_A010_00_0_00	script:EV_A010_00_0_00 e	script
+EV_A011_00_0_00	script:EV_A011_00_0_00 e	script
+EV_A012_00_0_00	script:EV_A012_00_0_00 e	script
+EV_A013_00_0_00	script:EV_A013_00_0_00 e	script
+EV_A014_00_0_00	script:EV_A014_00_0_00 e	script
+EV_A025_00_0_00	script:EV_A025_00_0_00 e	script
+EV_A026_00_0_00	script:EV_A026_00_0_00 e	script
+EV_A027_00_0_00	script:EV_A027_00_0_00 e	script
+EV_A028_00_0_00	script:EV_A028_00_0_00 e	script
+EV_A029_00_0_00	script:EV_A029_00_0_00 e	script
+EV_A030_00_0_00	script:EV_A030_00_0_00 e	script
+EV_A031_00_0_00	script:EV_A031_00_0_00 e	script
+EV_A032_00_0_00	script:EV_A032_00_0_00 e	script
+EV_A033_00_0_00	script:EV_A033_00_0_00 e	script
+EV_A034_00_0_00	script:EV_A034_00_0_00 e	script
+EV_A035_00_0_00	script:EV_A035_00_0_00 e	script
+EV_A036_00_0_00	script:EV_A036_00_0_00 e	script
+EV_A037_00_0_00	script:EV_A037_00_0_00 e	script
+EV_A038_00_0_00	script:EV_A038_00_0_00 e	script
+EV_A039_00_0_00	script:EV_A039_00_0_00 e	script
+EV_A040_00_0_00	script:EV_A040_00_0_00 e	script
+EV_A041_00_0_00	script:EV_A041_00_0_00 e	script
+EV_A042_00_0_00	script:EV_A042_00_0_00 e	script
+EV_A043_00_0_00	script:EV_A043_00_0_00 e	script
+EV_A044_00_0_00	script:EV_A044_00_0_00 e	script
+EV_A045_00_0_00	script:EV_A045_00_0_00 e	script
+EV_A046_00_0_00	script:EV_A046_00_0_00 e	script
+EV_A047_00_0_00	script:EV_A047_00_0_00 e	script
+EV_A048_00_0_00	script:EV_A048_00_0_00 e	script
+EV_A049_00_0_00	script:EV_A049_00_0_00 e	script
+EV_A050_00_0_00	script:EV_A050_00_0_00 e	script
+EV_A051_00_0_00	script:EV_A051_00_0_00 e	script
+EV_A099_00_0_00	script:EV_A099_00_0_00 e	script
+EV_A100_00_0_00	script:EV_A100_00_0_00 e	script
+EV_A102_00_1_00	script:EV_A102_00_1_00 e	script
+EV_A103_00_5_00	script:EV_A103_00_5_00 e	script
+EV_A104_00_5_00	script:EV_A104_00_5_00 e	script
+EV_A105_00_0_00	script:EV_A105_00_0_00 e	script
+EV_A106_00_1_00	script:EV_A106_00_1_00 e	script
+EV_A108_00_4_00	script:EV_A108_00_4_00 e	script
+EV_A109_00_1_00	script:EV_A109_00_1_00 e	script
+EV_A110_00_4_00	script:EV_A110_00_4_00 e	script
+EV_C001_01	script:EV_C001_01 e	script
+EV_C002_01	script:EV_C002_01 e	script
+EV_C003_01	script:EV_C003_01 e	script
+EV_C004_01	script:EV_C004_01 e	script
+EV_C005_01	script:EV_C005_01 e	script
+EV_C006_01	script:EV_C006_01 e	script
+EV_C007_01	script:EV_C007_01 e	script
+EV_C008_01	script:EV_C008_01 e	script
+EV_C009_01	script:EV_C009_01 e	script
+EV_C010_01	script:EV_C010_01 e	script
+EV_C011_01	script:EV_C011_01 e	script
+EV_C012_01	script:EV_C012_01 e	script
+EV_C013_01	script:EV_C013_01 e	script
+EV_C014_01	script:EV_C014_01 e	script
+EV_C015_01	script:EV_C015_01 e	script
+EV_C016_01	script:EV_C016_01 e	script
+EV_C017_01	script:EV_C017_01 e	script
+EV_C018_01	script:EV_C018_01 e	script
+EV_C019_01	script:EV_C019_01 e	script
+EV_C020_01	script:EV_C020_01 e	script
+EV_G001_00	greet:EV_G001_00 circle w90 up w30 circle w300 e	script
+EV_G002_00	greet:EV_G002_00 circle w90 up w30 circle w300 e	script
+EV_G003_00	greet:EV_G003_00 circle w90 up w30 circle w300 e	script
+EV_G004_00	greet:EV_G004_00 circle w90 up w30 circle w300 e	script
+EV_G005_00	greet:EV_G005_00 circle w90 up w30 circle w300 e	script
+EV_G006_00	greet:EV_G006_00 circle w90 up w30 circle w300 e	script
+EV_G007_00	greet:EV_G007_00 circle w90 up w30 circle w300 e	script
+EV_G008_00	greet:EV_G008_00 circle w90 up w30 circle w300 e	script
+EV_G009_00	greet:EV_G009_00 circle w90 up w30 circle w300 e	script
+EV_G010_00	greet:EV_G010_00 circle w90 up w30 circle w300 e	script
+EV_G011_00	greet:EV_G011_00 circle w90 up w30 circle w300 e	script
+EV_G012_00	greet:EV_G012_00 circle w90 up w30 circle w300 e	script
+EV_G013_00	greet:EV_G013_00 circle w90 up w30 circle w300 e	script
+EV_G014_00	greet:EV_G014_00 circle w90 up w30 circle w300 e	script
+EV_G015_00	greet:EV_G015_00 circle w90 up w30 circle w300 e	script
+EV_G016_00	greet:EV_G016_00 circle w90 up w30 circle w300 e	script
+EV_G017_00	greet:EV_G017_00 circle w90 up w30 circle w300 e	script
+EV_G018_00	greet:EV_G018_00 circle w90 up w30 circle w300 e	script
+EV_G019_00	greet:EV_G019_00 circle w90 up w30 circle w300 e	script
+EV_G020_00	greet:EV_G020_00 circle w90 up w30 circle w300 e	script
+EV_P000_000_00	script:EV_P000_000_00 e	script
+EV_P001_000_00	script:EV_P001_000_00 e	script
+EV_P002_000_00	script:EV_P002_000_00 e	script
+EV_P003_000_00	script:EV_P003_000_00 e	script
+EV_P004_000_00	script:EV_P004_000_00 e	script
+EV_P005_000_00	script:EV_P005_000_00 e	script
+EV_P006_000_00	script:EV_P006_000_00 e	script
+EV_P007_000_00	script:EV_P007_000_00 e	script
+EV_P008_001_00	script:EV_P008_001_00 e	script
+EV_P009_000_00	script:EV_P009_000_00 e	script
+EV_P010_000_00	script:EV_P010_000_00 e	script
+EV_P011_001_00	script:EV_P011_001_00 e	script
+EV_P012_000_00	script:EV_P012_000_00 e	script
+EV_P013_000_00	script:EV_P013_000_00 e	script
+EV_P014_000_00	script:EV_P014_000_00 e	script
+EV_P015_000_00	script:EV_P015_000_00 e	script
+EV_P016_000_00	script:EV_P016_000_00 e	script
+EV_P017_000_00	script:EV_P017_000_00 e	script
+EV_P018_000_00	script:EV_P018_000_00 e	script
+EV_P019_000_00	script:EV_P019_000_00 e	script
+EV_P020_000_00	script:EV_P020_000_00 e	script
+EV_P021_000_00	script:EV_P021_000_00 e	script
+EV_P022_000_00	script:EV_P022_000_00 e	script
+EV_P023_000_00	script:EV_P023_000_00 e	script
+EV_P024_000_00	script:EV_P024_000_00 e	script
+EV_P025_000_00	script:EV_P025_000_00 e	script
+EV_P026_000_00	script:EV_P026_000_00 e	script
+EV_P027_000_00	script:EV_P027_000_00 e	script
+EV_P028_010_00	script:EV_P028_010_00 e	script
+EV_P029_000_00	script:EV_P029_000_00 e	script
+EV_P030_000_00	script:EV_P030_000_00 e	script
+EV_P031_000_00	script:EV_P031_000_00 e	script
+EV_P032_010_00	script:EV_P032_010_00 e	script
+EV_P033_000_00	script:EV_P033_000_00 e	script
+EV_P034_000_00	script:EV_P034_000_00 e	script
+EV_P035_000_00	script:EV_P035_000_00 e	script
+EV_P036_010_00	script:EV_P036_010_00 e	script
+EV_P037_000_00	script:EV_P037_000_00 e	script
+EV_P038_000_00	script:EV_P038_000_00 e	script
+EV_P039_000_00	script:EV_P039_000_00 e	script
+EV_P040_010_00	script:EV_P040_010_00 e	script
+EV_P041_000_00	script:EV_P041_000_00 e	script
+EV_P042_000_00	script:EV_P042_000_00 e	script
+EV_P043_000_00	script:EV_P043_000_00 e	script
+EV_P044_010_00	script:EV_P044_010_00 e	script
+EV_P045_000_00	script:EV_P045_000_00 e	script
+EV_P046_000_00	script:EV_P046_000_00 e	script
+EV_P047_000_00	script:EV_P047_000_00 e	script
+EV_P048_010_00	script:EV_P048_010_00 e	script
+EV_P049_000_00	script:EV_P049_000_00 e	script
+EV_P050_000_00	script:EV_P050_000_00 e	script
+EV_P051_000_00	script:EV_P051_000_00 e	script
+EV_P052_010_00	script:EV_P052_010_00 e	script
+EV_P053_000_00	script:EV_P053_000_00 e	script
+EV_P054_000_00	script:EV_P054_000_00 e	script
+EV_P055_000_00	script:EV_P055_000_00 e	script
+EV_P056_010_00	script:EV_P056_010_00 e	script
+EV_P057_000_00	script:EV_P057_000_00 e	script
+EV_R000_00	script:EV_R000_00 e	script
+EV_R008_00	script:EV_R008_00 e	script
+EV_R009_00	script:EV_R009_00 e	script
+EV_R010_00	script:EV_R010_00 e	script
+EV_R011_00	script:EV_R011_00 e	script
+EV_R012_00	script:EV_R012_00 e	script
+EV_R013_00	script:EV_R013_00 e	script
+EV_R014_00	script:EV_R014_00 e	script
+EV_R015_00	script:EV_R015_00 e	script
+EV_R016_00	script:EV_R016_00 e	script
+EV_R017_00	script:EV_R017_00 e	script
+EV_R018_00	script:EV_R018_00 e	script
+EV_T000_00	greet:EV_T000_00 circle w90 up w30 circle w300 e	script

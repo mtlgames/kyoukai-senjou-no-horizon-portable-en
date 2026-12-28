@@ -10,6 +10,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user; written in phase 9)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
+- Debug: `python -X utf8 tools/debug/warp.py one <scene|EV_name>` / `regen` / `view FILE:OFF..` (notes: `docs/re/debug.md`)
+
 ## Paths
 - Original: `rom/Kyoukai Senjou no Horizon Portable.iso` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`).
 - Emulator: headless PPSSPP QA fork `qa-4`, one install per machine in `%LOCALAPPDATA%/translate-retro-game/ppsspp-headless/` (`fetch_emu.py ppsspp-headless`); windowed PPSSPP v2.0.2 in `tools/ppsspp/` (URL in its `SOURCE.txt`). `tools/xdelta3/` v3.1.0. No Lua on PSP: debug tools are Python over `psp.py`'s WebSocket.

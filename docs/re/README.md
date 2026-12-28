@@ -12,4 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| pack.md | PACK archives, EBOOT, disc layout | verified (rebuild unproven in-game) |
+| text.md | encoding, script format, text containers | scripts verified; other containers guessed |
+| debug.md | script loading, save format, screens, debug tool | verified |
+| graphics.md | graphics-text survey | draft |
