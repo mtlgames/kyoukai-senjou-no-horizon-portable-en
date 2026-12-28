@@ -108,7 +108,7 @@ def extract(blob, entry):
     return data
 
 
-def rebuild(blob, edit=None, path=()):
+def rebuild(blob, edit=None, path=(), *, select=None):
     """Reconstruct a PACK from its members, including all nested PACKs.
 
     edit(path_tuple, decoded_leaf) returns the desired bytes. With no editor,
@@ -128,21 +128,19 @@ def rebuild(blob, edit=None, path=()):
     out = bytearray(base)
     name_pos = 0
     for entry in entries:
-        name, off, size, _, mode = entry
+        name, off, size, usize, mode = entry
         member = path + (name,)
-        original = extract(blob, entry)
-        if original.startswith(b'PACK'):
-            data = rebuild(original, edit, member)
-        else:
-            data = original if edit is None else edit(member, original)
-
-        # Preserve the exact compression stream for unchanged members.
-        if mode & 15 and data == original:
-            payload = memoryview(blob)[off:off + size]
-        else:
-            payload = data
-            mode &= ~15
-        table.extend(struct.pack('<5I', name_pos, len(out) - base, len(payload), len(data), mode))
+        payload = memoryview(blob)[off:off + size]
+        if edit is None or select is None or select(member):
+            original = extract(blob, entry)
+            if original.startswith(b'PACK'):
+                data = rebuild(original, edit, member, select=select)
+            else:
+                data = original if edit is None else edit(member, original)
+            if data != original:
+                payload, usize = data, len(data)
+                mode &= ~15
+        table.extend(struct.pack('<5I', name_pos, len(out) - base, len(payload), usize, mode))
         name_pos = (names.index(0, name_pos) + 4) & ~3
         out.extend(payload)
         out.extend(bytes(-len(out) % align))

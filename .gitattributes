@@ -23,3 +23,5 @@
 *.ttf binary
 *.otf binary
 *.zip binary
+# The first glyph is a literal space followed by the TSV delimiter.
+docs/widths.tsv whitespace=-space-before-tab

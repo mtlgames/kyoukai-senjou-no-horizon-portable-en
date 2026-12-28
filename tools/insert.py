@@ -1,0 +1,118 @@
+"""Insert selected strings by original file offset. No changes to opaque records."""
+import struct
+import hashlib
+from pathlib import Path
+
+import iso9660
+import pack
+from build import ISO, ROOT
+from elftext import ELF_SHA256
+from textformats import fields, require, u32
+
+
+def put(out, pos, value):
+    struct.pack_into('<I', out, pos, value)
+
+
+def replace_fields(name, b, edits):
+    """Rebuild a text member, including all aliases, lengths and suffix offsets."""
+    items = list(fields(name, b))
+    require(edits.keys() <= {i.start for i in items}, f'{name}: unknown field')
+    if not edits:
+        return b
+    out = bytearray()
+    cursor = 0
+    table = b.startswith(b'STRTBL10')
+    for item in items:
+        out.extend(b[cursor:item.start])
+        raw = edits.get(item.start, b[item.start:item.end])
+        require(b'\0' not in raw, 'embedded NUL')
+        if item.capacity is not None:
+            require(len(raw) <= item.capacity, f'{name}: fixed field too long')
+            if name == 'PARAM.SFO':
+                put(out, item.ptr[0] - 8, len(raw) + 1)
+            out.extend(raw.ljust(item.capacity + 1, b'\0'))
+            cursor = item.start + item.capacity + 1
+        elif name == 'systext.csv':
+            require(not any(c in raw for c in b'"\r\n'), 'bad CSV payload')
+            out.extend(raw)
+            cursor = item.end
+        else:
+            for ptr in item.ptr:
+                require(u32(out, ptr) == item.start, f'{name}: wrong pointer')
+                put(out, ptr, len(out))
+                if table:
+                    put(out, ptr - 4, len(raw) + 1)
+            out.extend(raw + b'\0')
+            cursor = item.end + 1
+            if not table:
+                out.extend(bytes(-len(out) % 4))
+                cursor += -cursor % 4
+    delta = len(out) - cursor
+    out.extend(b[cursor:])
+    if table:
+        put(out, 8, len(out))
+    elif b.startswith(b'SCPT') and u32(b, 20):
+        put(out, 20, u32(b, 20) + delta)
+    elif b.startswith(b'WEPN'):
+        for pos in range(16, 16 + u32(b, 8) * 112, 112):
+            for p in (pos + 32, pos + 36):
+                if u32(b, p):
+                    require(u32(b, p) >= cursor, 'weapon binary pointer before suffix')
+                    put(out, p, u32(b, p) + delta)
+    # Independently walk the result. This also proves every adjusted reference
+    # still hits a field boundary after alignment, including the last field.
+    out = bytes(out)
+    for old, new in zip(items, fields(name, out), strict=True):
+        require(old.ptr == new.ptr and out[new.start:new.end] == edits.get(old.start, b[old.start:old.end]),
+                f'{name}: lost field at {old.start:#x}')
+    return bytes(out)
+
+
+def signed(edits, directory):
+    import pyeboot
+    b = (ROOT / 'work/EBOOT.ELF').read_bytes()
+    require(hashlib.sha256(b).hexdigest() == ELF_SHA256, 'wrong plain EBOOT')
+    out = bytearray(b)
+    for off, raw in edits.items():
+        end = b.index(0, off)
+        stop = off + 120 if off >= 0x35ff30 else (end + 4) & ~3
+        require(len(raw) < stop - off and not any(b[end:stop]), f'bad EBOOT slot {off:#x}')
+        out[off:stop] = raw.ljust(stop - off, b'\0')
+    elf, eboot, check = [Path(directory) / f for f in ('plain.elf', 'EBOOT.BIN', 'check.elf')]
+    elf.write_bytes(out)
+    pyeboot.sign(str(elf), str(eboot), '1')
+    pyeboot.decrypt(str(eboot), str(check))
+    require(check.read_bytes() == out, 'signed EBOOT differs')
+    return eboot.read_bytes()
+
+
+def image(edits, target):
+    """Build just the touched archive trees, preserving other compressed members."""
+    changes = {}
+    seen = set()
+    paths = {tuple(k.split('/')) for k in edits}
+    branches = {p[:i] for p in paths for i in range(1, len(p) + 1)}
+
+    def edit(path, data):
+        key = '/'.join(path)
+        seen.add(key)
+        return replace_fields(path[-1], data, edits[key])
+
+    with ISO.open('rb') as f:
+        for path, lba, size, _ in iso9660.listing(f):
+            name = path.split('/')[-1]
+            if (name,) not in branches or path not in ('/PSP_GAME/PARAM.SFO', '/PSP_GAME/USRDIR/' + name):
+                continue
+            f.seek(lba * 2048)
+            b = f.read(size)
+            if name == 'PARAM.SFO':
+                changes[path] = edit((name,), b)
+            else:
+                changes[path] = pack.rebuild(b, edit, (name,), select=branches.__contains__)
+            print(name, size, '->', len(changes[path]), flush=True)
+    if 'EBOOT.ELF' in edits:
+        changes['PSP_GAME/SYSDIR/EBOOT.BIN'] = signed(edits['EBOOT.ELF'], target.parent)
+        seen.add('EBOOT.ELF')
+    require(seen == edits.keys(), f'unused: {sorted(edits.keys() - seen)[:3]}')
+    iso9660.patch(ISO, target, changes)

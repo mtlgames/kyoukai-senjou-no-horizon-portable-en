@@ -1,2 +1,6 @@
 - `references/pipeline.md` §Extract — PSP CP932 duplicate codes can change on Python re-encode. Prefer the dump's FB A7 (誾) and FA 52 (Ⅸ) in the table before testing roundtrips.
 - `references/platform-psp.md` — Loose files can differ from same-named nested PACK members. Compare the bytes before sharing a translation ID.
+- `references/pipeline.md` §Marker — Literal [ID] can disappear into the script interpreter. Use bare three-character IDs and check the torture line in-game.
+- `references/platform-psp.md` — Check the full ISO path. An updater can have its own PARAM.SFO with a different TITLE offset.
+- `references/pipeline.md` §Width gate — A proportional renderer can center a menu by full character count, pushing the first Latin letters off the left edge before the ink fills the button.
+- `references/graphics.md` §Survey — A solid white GIM can hold masks for hundreds of Japanese labels in the low bits of its indices. Inspect nonuniform index buffers with a grayscale ramp before excluding the texture.

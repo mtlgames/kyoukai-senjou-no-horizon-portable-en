@@ -42,7 +42,8 @@ in a temporary image. The build compares every byte of that image to the dump be
 For edits, pass `rebuild_disc` a callback taking a tuple of names and the decoded leaf bytes. Return the original
 bytes to leave the file alone. A changed member and its changed parents are stored raw (compression nibble 0).
 `tests/test_identity.py` grows `DATA01.DAT/external.pak/gin.gim` and checks the result and following members
-through the unpacker. Loading a resized archive in-game still needs a marker test in phase 5.
+through the unpacker. The phase 5 marker build loaded relocated DATA02, DATA03 and DATA07 in PPSSPP.
+See [markers.md](markers.md). The selective rebuild copies non-selected entries as stored.
 
 ## Disc layout
 

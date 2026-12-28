@@ -1,0 +1,51 @@
+#group	wrap	line_max	shot	note	lines	center_cells
+dialogue	px	356	work/qa/marker/story/story.png	2PS x57 to arrow x418. Stored LF at y223/237/251. 34 digits hit x424, 33 hit x413.	3	0
+speaker	px	164	work/qa/marker/story/story.png	2PR starts x57, ends before right corner at x224. No line break.	1	0
+hub	px	82	work/qa/marker/info/hub.png	Q0G center x310 on x265..354. Seven ASCII cells move the first glyph left of the edge.	1	6
+system	px	82	work/qa/marker/info/system.png	REF x123..213. Text centered at 14 px per character before actual proportional rendering.	1	6
+prompt	px	170	work/qa/marker/shop/buy.png	QSQ x5 to x182. The 27-character stress string crosses into the art. Compare Q0U in info/hub.	1	0
+command	px	112	work/qa/marker/shop/buy.png	QS2 x30 within x22..149, allow same inset at right. Also use this for the other shop-size lists.	1	0
+footer	px	450	work/qa/marker/info/hub.png	Q0Q x12 to x470, lines at y240 and y254. Stored breaks.	2	0
+option	px	72	work/qa/marker/info/options.png	QQY box x104..185, six cells start at left border.	1	5
+personal	px	112	work/qa/marker/info/profile.png	Q3L x29 to fixed separator at x148. Title uses same budget.	1	0
+separator	px	12	work/qa/marker/info/profile.png	Q3Q begins at x148. One colon before value, reserve rest of column for digits.	1	1
+style	px	50	work/qa/marker/info/profile.png	Q4C starts at x308 in x301..362. Q4O same in adjacent field.	1	0
+name	px	104	work/qa/marker/shop/weapons.png	QX8 crew tab x48 to x151, narrower than name plate x308..453 in info/profile.	1	0
+inventory	px	134	work/qa/marker/shop/weapons.png	J6K x84 to price header x225. Also used in inventory (J7J x46..222).	1	0
+card	px	80	work/qa/marker/info/profile3.png	E64 x46 to turn column x134. Do not use full skill name width here.	1	0
+skill	px	216	work/qa/marker/info/profile3.png	E63 detail strip x40 to icons x270.	1	0
+slot	px	118	work/qa/marker/save/slots.png	QRT x23..155, centered cell placement. Eleven characters cross the left edge.	1	9
+save-slot	px	150	work/qa/marker/save/after.png	RDT under save thumbnail x9..170, rendered by firmware.	1	0
+notice	px	430	work/qa/marker/tutorial/skip.png	PZV centered at x240, y153..180 below buttons, keep 25 px each side.	2	0
+narration	px	356	work/qa/marker/fight/intro.png	004 no speaker. Same origin and wait triangle as dialogue.	3	0
+weapon-type	px	40	work/qa/marker/items/itemdetail.png	PWN and PX2 right aligned in x144..183 beside type and range icons.	1	0
+rank	px	58	work/qa/marker/items/itemdetail.png	PX6 x362..419 shares the right of the title with the equipment name.	1	0
+equipment-heading	px	228	work/qa/marker/items/itemdetail.png	PYJ starts x190, end x419. Includes both item and rank with punctuation.	1	0
+description	px	420	work/qa/marker/items/itemdetail.png	J7K text starts x28 in white panel to x462. Two lines above y262.	2	0
+label	px	118	work/qa/marker/shop/purchase.png	QSC and QSD x300, reserve rightmost 56 pixels for numbers.	1	0
+material	px	130	work/qa/marker/shop/purchase.png	B70 and B72 after QSE at x339 to x475.	1	0
+quantity	px	170	work/qa/marker/shop/purchase.png	QSF counter row x300..475 including both expanded counts. Long format clips last digit.	1	0
+item-action	px	80	work/qa/marker/items/equip.png	Q58 starts x244 in x240..331 popup. Q5A at 11 characters crosses right edge.	1	0
+outside	px	112	work/qa/marker/route2/party.png	R3U x24..150. Center based on cell count. Eleven cells cross left edge.	1	8
+party	px	150	work/qa/marker/route2/select.png	R23 x63 to first party position x220.	1	0
+position	px	28	work/qa/marker/route2/select.png	R3O joins party line at x179 before name at x211.	1	0
+party-line	px	220	work/qa/marker/route2/select.png	R3S member summary x12..469. Reserve half a line per member. Keep trailing newline.	1	0
+skill-use	px	96	work/qa/marker/detail/skilldetail.png	PV7, PVG, PW0 center in 108 px left column x120..227.	1	7
+skill-value	px	58	work/qa/marker/detail/skilldetail.png	PVO, PWB x276..343 and PVC, PVU, PWI x392..459, right aligned.	1	0
+mission	px	202	work/qa/marker/route2/missions.png	OB3 x77 to room count x295 in list, repeated x104..319 in title bar.	1	0
+mission-prompt	px	138	work/qa/marker/route2/missions.png	RDY x334 to screen edge. Narrower than normal prompt.	1	0
+mission-status	px	132	work/qa/marker/route2/missions.png	RE2 x328 in right plate to x469.	1	0
+mission-summary	px	390	work/qa/marker/fields/mission.png	RE6 at x73 through x467. First line client and reward, second condition, last two briefing.	4	0
+mission-label	px	40	work/qa/marker/fields/mission.png	RE0 x16, colon x58. Keep two LF in both label and punctuation columns.	3	0
+client	px	116	work/qa/marker/fields/mission.png	O26 begins x73 before RE6 at x195. Client and reward share row.	1	0
+reward	px	222	work/qa/marker/fields/mission.png	O24 x233 to right x467. Include reward prefix in combined width check.	1	0
+condition	px	390	work/qa/marker/fields/mission.png	O2B on its own row x73 to x467.	1	0
+briefing	px	390	work/qa/marker/fields/mission.png	OB4 x73 y241, bottom inner edge y268. Keep two stored lines.	2	0
+map-intro	px	418	work/qa/marker/mission/client.png	P9Y in separate full-screen centered display before mission. Preserve literal backslash-n.	5	0
+battle	px	408	work/qa/marker/tables/entry.png	MIX x44 to continue symbol x460. Two 14px lines in bottom box y225..271. See also RF1 in fight/b1.	2	0
+frame	px	140	work/qa/marker/council/council.png	QEX x314 to x455 in frame plate.	1	0
+ship-type	px	144	work/qa/marker/council/council.png	R29 x304..454 in type field.	1	0
+save	px	276	work/qa/marker/reload/load.png	RDS and assembled status lines RD4..RDR x175..460. Firmware uses its own typeface.	4	0
+save-place	px	64	work/qa/marker/reload/load.png	RD7 between mooring and date fields on save line 2. Limit the word within the line.	1	0
+location	px	108	work/qa/marker/port/port.png	QG8 x339 in destination selector x330..456. The map tags themselves are graphics.	1	0
+detail	px	408	work/qa/marker/detail/skilldetail.png	E65 panel x25..455. Two-line information panel, use stored breaks.	2	0

@@ -33,7 +33,10 @@
 | DATA04 `fieldtag.gim` | 27 place tags (会議場, 平原, 森林, ...) | battle/mission |
 | DATA04 `room_01.gim` | 戦 交 採 泉 扉 罠 宝 空 | dungeon map |
 | DATA03 `battle1.gim` | 攻, 防 | battle HUD |
+| DATA03 `ssn_01.gim`, `spn_01.gim` | vertical names including 振る, 反論, 突く, 熱意 | battle skill cards, 512×320 each. Run `python -X utf8 tools/plate_scan.py`. The embedded palette renders solid white. Text is in the low nibble of each index. Preserve the high nibble. |
 | DATA01 `external.pak` `gin.gim` | 間 (single glyph) | unknown |
+| Locate in UI assets or drawing code | 是 and 非 | tutorial confirmation, still present in marker/tutorial/skip.png |
+| Locate in UI assets or drawing code | 男 and 女 | profile badge, inspect marker/info/profile.png and distinguish from CSVB gender keys |
 
 ## Pictures with text (DATA05 CGs and backgrounds; D10)
 

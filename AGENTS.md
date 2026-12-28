@@ -5,6 +5,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 ## Commands (run from repo root)
 - Clone setup: `git config core.hooksPath tools/hooks`
 - Build:    `python -X utf8 tools/build.py`  -> `build/horizon-portable_en.iso` (checks `rom.sha1` first). Use `--identity` for a full unedited rebuild and byte comparison.
+- Markers: `python -X utf8 tools/marker.py build` / `check` (phase 5 measurements and tours in `docs/re/markers.md`).
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/horizon-portable_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke --timeout 3600`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user; written in phase 9)

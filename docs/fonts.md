@@ -1,9 +1,14 @@
 # Fonts
 
-Every font or glyph sheet the build reads ends up inside the released patch, so its licence must allow that. One row
-per file; a font with no known licence doesn't go into a release.
+Record the licence of every font or glyph sheet before including it in a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| jpn0.pgf | Emulator flash0, PPSSPP headless qa-4 | System resource | Excluded | Measure the game's existing proportional renderer | None |
+
+The marker build needs no inserted font. `tools/widths.py` reads character advances from the installed
+emulator. `docs/widths.tsv` holds conservative whole-pixel estimates at the dialogue size. The in-game
+digit ruler measures 108 pixels per ten digits and the narrow-letter test about 158 pixels for 44 i's.
+The rendering test is in `work/qa/marker/story/glyphs.png`. The ASCII range draws, but the event parser
+swallows square brackets and their contents as commands. Keep brackets for tags only. Check the real
+hardware font before assuming exact agreement with the emulator.
