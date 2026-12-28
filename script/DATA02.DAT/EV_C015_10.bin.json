@@ -1,0 +1,284 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C015_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:000488",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:00048C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:000498",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:0004A4",
+   "ptr": [
+    303,
+    393,
+    428,
+    533,
+    568,
+    603,
+    693,
+    748,
+    803
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:0004AC",
+   "ptr": [
+    318
+   ],
+   "jp": "「──宗茂殿、先日、\n　三河での貴殿との戦闘ミッションを記録確認として\n　クリアしたので御座るが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:000510",
+   "ptr": [
+    338,
+    463,
+    498,
+    638,
+    948,
+    1003
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:000518",
+   "ptr": [
+    353
+   ],
+   "jp": "「成程、当時の私は、自惚れた未熟者だったでしょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:00054C",
+   "ptr": [
+    408
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:00055C",
+   "ptr": [
+    443
+   ],
+   "jp": "「……今は違うと、\n　やはりそう言われるので御座るな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:000598",
+   "ptr": [
+    478
+   ],
+   "jp": "「Jud.、──ただ訂正するならば、\n　今は、ではありません。“いずれは”です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:0005E8",
+   "ptr": [
+    513
+   ],
+   "jp": "「いずれ復帰するときには、当時よりも、\n　今よりも、上を見せましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:000630",
+   "ptr": [
+    548
+   ],
+   "jp": "「これは頼もしく、また、脅威に御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:00065C",
+   "ptr": [
+    583
+   ],
+   "jp": "「自分も、蜻蛉切を預かる者として、\n　いずれは今よりも、と、そうありたいもので御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:0006B4",
+   "ptr": [
+    618
+   ],
+   "jp": "「──と、そんな感じで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:0006D0",
+   "ptr": [
+    653
+   ],
+   "jp": "「これから訓練で？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:0006E8",
+   "ptr": [
+    708
+   ],
+   "jp": "「Jud.！　ただその前に、\n　正純と村山のアイス屋台に行って来るで御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:000734",
+   "ptr": [
+    763
+   ],
+   "jp": "「そこで季節モノを頂いてから訓練に御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:000764",
+   "ptr": [
+    818
+   ],
+   "jp": "「──では、失敬！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:00077C",
+   "ptr": [
+    963
+   ],
+   "jp": "「……全く、勢いのある人です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:00079C",
+   "ptr": [
+    1018
+   ],
+   "jp": "「……誾さん、オチをつけなくて良かったんですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:0007D0",
+   "ptr": [
+    1098
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_10.bin:0007D4",
+   "ptr": [
+    1113
+   ],
+   "jp": "「ち、違います！　どうして宗茂様までそんな振りを！\n　全く……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

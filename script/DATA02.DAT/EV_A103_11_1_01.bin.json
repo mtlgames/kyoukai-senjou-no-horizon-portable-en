@@ -1,0 +1,79 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_11_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_11_1_01.bin:00012C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_1_01.bin:000130",
+   "ptr": [
+    73
+   ],
+   "jp": "BG99_108_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_1_01.bin:00013C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_1_01.bin:000148",
+   "ptr": [
+    193
+   ],
+   "jp": "Tf096_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_1_01.bin:000154",
+   "ptr": [
+    238
+   ],
+   "jp": "ゴブリン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_1_01.bin:000160",
+   "ptr": [
+    253
+   ],
+   "jp": "「く、くそ！　地上げか！　地上げだなお前ら！\n　もう二度と来るなでリ──ン！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

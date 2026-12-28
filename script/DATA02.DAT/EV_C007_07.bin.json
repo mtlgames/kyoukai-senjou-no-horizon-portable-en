@@ -1,0 +1,267 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C007_07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:000428",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:00042C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:000438",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:000444",
+   "ptr": [
+    243,
+    373,
+    408,
+    443,
+    573,
+    608,
+    1003
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:000450",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、工士として一週間ほど生活してみたが……。\n　これがまた、意外に性に合っていて困りものでなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:0004B8",
+   "ptr": [
+    338
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:0004C0",
+   "ptr": [
+    353
+   ],
+   "jp": "「何よ？　やっぱ力仕事はいいなあ、とか、\n　そういう爽やか系にシフトしたのかよウッキー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:00051C",
+   "ptr": [
+    388
+   ],
+   "jp": "「言っておくが、拙僧は元から爽やか系だぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:000548",
+   "ptr": [
+    423
+   ],
+   "jp": "「あと、力があると余計に重い物を持たされていかん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:00057C",
+   "ptr": [
+    458
+   ],
+   "jp": "「だから非力な振りをして\n　人並の物を運んでいると楽だが、\n　それもまた神の教えではなかろう。たまにするが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:0005E8",
+   "ptr": [
+    538
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:0005F0",
+   "ptr": [
+    553
+   ],
+   "jp": "「一体何が言いたいのか\n　よく解らなくなったで御座るが、\n　結局いつも工士として何をしているので？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:000654",
+   "ptr": [
+    588
+   ],
+   "jp": "「Jud.、やはり多忙な労働現場だろう。\n　旧派の聖術のように瞬間的に使える術があると、\n　神道とは別で有用なときもあってな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:0006D0",
+   "ptr": [
+    623
+   ],
+   "jp": "「そういう現場にいると、\n　自分の有用性を知るようで面白い」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:000710",
+   "ptr": [
+    723,
+    758,
+    908
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:000718",
+   "ptr": [
+    738
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:000728",
+   "ptr": [
+    773
+   ],
+   "jp": "「……ええと、今の話、オチは何処だ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:000750",
+   "ptr": [
+    853
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:00075C",
+   "ptr": [
+    868
+   ],
+   "jp": "「ああ、今のは話の始めにオチがあるパターンだよ。\n　だから最初に笑えなかったらもう駄目だ。\n　そして駄目だったね。憶えておくといい、本多君」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:0007E8",
+   "ptr": [
+    923
+   ],
+   "jp": "「成程、そういうのもあるのか……。勉強になったな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_07.bin:00081C",
+   "ptr": [
+    1018
+   ],
+   "jp": "「貴様ら……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

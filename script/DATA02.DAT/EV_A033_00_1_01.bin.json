@@ -1,0 +1,261 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A033_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:000490",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:000494",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_132",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:0004A0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:0004AC",
+   "ptr": [
+    298
+   ],
+   "jp": "VC076_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:0004BC",
+   "ptr": [
+    318,
+    388
+   ],
+   "jp": "ホーキンス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:0004C8",
+   "ptr": [
+    333
+   ],
+   "jp": "「狙いは･･･そっちですか･･･！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:0004E8",
+   "ptr": [
+    368
+   ],
+   "jp": "VC076_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:0004F8",
+   "ptr": [
+    403
+   ],
+   "jp": "「この勝負の充実、まさにスポーツです！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:000524",
+   "ptr": [
+    478
+   ],
+   "jp": "SE067",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:00052C",
+   "ptr": [
+    583
+   ],
+   "jp": "BG18_315",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:000538",
+   "ptr": [
+    738
+   ],
+   "jp": "VC014_000950",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:000548",
+   "ptr": [
+    758,
+    918
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:000550",
+   "ptr": [
+    773
+   ],
+   "jp": "「ナイト！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:000560",
+   "ptr": [
+    848
+   ],
+   "jp": "VC017_000510",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:000570",
+   "ptr": [
+    868
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:000578",
+   "ptr": [
+    883
+   ],
+   "jp": "「自力脱出とは優秀じゃない？\n　良かったわね浅間、術式節約できて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:0005BC",
+   "ptr": [
+    898
+   ],
+   "jp": "VC014_000960",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:0005CC",
+   "ptr": [
+    933
+   ],
+   "jp": "「さりげにヒドイこと言わないでください！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:0005F8",
+   "ptr": [
+    1088
+   ],
+   "jp": "VC008_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:000608",
+   "ptr": [
+    1108
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_1_01.bin:000610",
+   "ptr": [
+    1123
+   ],
+   "jp": "「ハァ･･･ハァ･･･、ガっちゃん･･･！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

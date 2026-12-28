@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0055A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0055A.map:000020",
+   "ptr": [],
+   "jp": "房栄対直政",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0055A.map:000060",
+   "ptr": [],
+   "jp": "「隆包が間に合わず、しかし武蔵上の戦士団を\\n　引きつける一方で、多摩の艦橋破壊を狙う者が\\n　いた。道征き白虎を使う房栄だ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

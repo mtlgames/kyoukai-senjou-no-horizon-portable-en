@@ -1,0 +1,451 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A013_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:00071C",
+   "ptr": [
+    53,
+    1208
+   ],
+   "jp": "SE253",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:000724",
+   "ptr": [
+    103,
+    1373
+   ],
+   "jp": "BG13_110r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:000730",
+   "ptr": [
+    138,
+    1283
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:00073C",
+   "ptr": [
+    228
+   ],
+   "jp": "ev13_123",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:000748",
+   "ptr": [
+    383,
+    468
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:000750",
+   "ptr": [
+    418
+   ],
+   "jp": "VC014_000790",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:000760",
+   "ptr": [
+    438
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:000768",
+   "ptr": [
+    453
+   ],
+   "jp": "『トーリ君！　『悲嘆の怠惰』が押されています！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:00079C",
+   "ptr": [
+    548
+   ],
+   "jp": "ev13_121",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:0007A8",
+   "ptr": [
+    588
+   ],
+   "jp": "VC002_000680",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:0007B8",
+   "ptr": [
+    608,
+    788,
+    1058,
+    1128,
+    1468,
+    1588,
+    1758
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:0007C4",
+   "ptr": [
+    623
+   ],
+   "jp": "「魂？　自動人形であるホライゾンの魂の起動方法など\n　聞いたことがありませんが？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:000818",
+   "ptr": [
+    638
+   ],
+   "jp": "VC001_002030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:000828",
+   "ptr": [
+    658,
+    1178,
+    1538
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:000830",
+   "ptr": [
+    673
+   ],
+   "jp": "「だったら俺たちの負けってことだ、ホライゾン」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:000860",
+   "ptr": [
+    768
+   ],
+   "jp": "VC002_000690",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:000870",
+   "ptr": [
+    803
+   ],
+   "jp": "「負け…敗北…消える…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:00088C",
+   "ptr": [
+    838
+   ],
+   "jp": "M09L",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:000894",
+   "ptr": [
+    893
+   ],
+   "jp": "null",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:00089C",
+   "ptr": [
+    983
+   ],
+   "jp": "BG99_900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:0008A8",
+   "ptr": [
+    1038
+   ],
+   "jp": "VC002_000700",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:0008B8",
+   "ptr": [
+    1073
+   ],
+   "jp": "「…消滅…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:0008C8",
+   "ptr": [
+    1108
+   ],
+   "jp": "VC002_000710",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:0008D8",
+   "ptr": [
+    1143
+   ],
+   "jp": "（全てが…消える…）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:0008F0",
+   "ptr": [
+    1158
+   ],
+   "jp": "VC001_002040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:000900",
+   "ptr": [
+    1193
+   ],
+   "jp": "「ホライゾン！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:000914",
+   "ptr": [
+    1448
+   ],
+   "jp": "VC002_000720",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:000924",
+   "ptr": [
+    1483
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:00092C",
+   "ptr": [
+    1518
+   ],
+   "jp": "VC001_002050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:00093C",
+   "ptr": [
+    1553
+   ],
+   "jp": "「安心しろ。俺、葵・トーリがここにいるぜ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:00096C",
+   "ptr": [
+    1568
+   ],
+   "jp": "VC002_000730",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:00097C",
+   "ptr": [
+    1603
+   ],
+   "jp": "「――っ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:00098C",
+   "ptr": [
+    1618
+   ],
+   "jp": "SE250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:000994",
+   "ptr": [
+    1683
+   ],
+   "jp": "ev13_142-03",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:0009A0",
+   "ptr": [
+    1738
+   ],
+   "jp": "VC002_000740",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_00.bin:0009B0",
+   "ptr": [
+    1773
+   ],
+   "jp": "「あああ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

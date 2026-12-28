@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0034A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0034A.map:000020",
+   "ptr": [],
+   "jp": "暴れ馬をなんとかしてくれ",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0034A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで暴れ馬を\\n　なんとかすることになりました。\\n　一発二発の蹴りは覚悟で頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

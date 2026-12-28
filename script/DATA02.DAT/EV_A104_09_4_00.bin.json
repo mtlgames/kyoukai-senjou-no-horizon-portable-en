@@ -1,0 +1,130 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_09_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_00.bin:000224",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_00.bin:000228",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_00.bin:000234",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_00.bin:000240",
+   "ptr": [
+    243,
+    278,
+    428,
+    463
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_00.bin:000248",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、じゃあ二人とも、お手数ですけど、\n　劇場艦の準備の方、御願いしますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_00.bin:000298",
+   "ptr": [
+    293
+   ],
+   "jp": "「──私は艦の流体経路と武蔵との連動調整から\n　入ります。ミトは余計な資材を片付けて下さい、\n　喜美は変なことしないで下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_00.bin:000318",
+   "ptr": [
+    373
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_00.bin:000320",
+   "ptr": [
+    388
+   ],
+   "jp": "「あら！？　なによその変なことって？\n　何か期待してるの！？　そうなのね！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_00.bin:000370",
+   "ptr": [
+    443
+   ],
+   "jp": "「床板めくっても何も出ませんから。\n　──まあ、\n　私達も今回は他の皆との合同作業ですからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_00.bin:0003D0",
+   "ptr": [
+    478
+   ],
+   "jp": "「あまり騒ぎを起こさないようにして下さい。\n　いいですね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

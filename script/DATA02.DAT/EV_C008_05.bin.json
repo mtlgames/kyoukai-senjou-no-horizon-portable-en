@@ -1,0 +1,309 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C008_05.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:000634",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:000638",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:000644",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:000650",
+   "ptr": [
+    303,
+    373,
+    673,
+    878,
+    1208,
+    1298
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:000658",
+   "ptr": [
+    318
+   ],
+   "jp": "「あー、マルゴット、\n　記録確認とは言え面倒なミッションやってきたわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:0006A0",
+   "ptr": [
+    338,
+    823,
+    973,
+    1043,
+    1113,
+    1243,
+    1353
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:0006A8",
+   "ptr": [
+    353
+   ],
+   "jp": "「あれはアサマチに撃たれたりゴロゴロ転がったりで\n　凄かったねえ。何か食べ行く？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:0006FC",
+   "ptr": [
+    388
+   ],
+   "jp": "「んー……。村山のアイスショップがいいかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:00072C",
+   "ptr": [
+    508
+   ],
+   "jp": "BG03_179_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:000738",
+   "ptr": [
+    688
+   ],
+   "jp": "「んで、何で気分の取り直しに来たらアンタがいるの？\n　嫌味か！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:00077C",
+   "ptr": [
+    728,
+    1008,
+    1078,
+    1528
+   ],
+   "jp": "御広敷",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:000784",
+   "ptr": [
+    743
+   ],
+   "jp": "「──な、何ですかナルゼ君、君はいきなりに！　小生、\n　昨今はバイトが勝手にやめていったりで必死に店を\n　回しながら幼女にアイスを手渡ししてるんですよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:000820",
+   "ptr": [
+    838
+   ],
+   "jp": "「番屋呼ぼうか──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:000838",
+   "ptr": [
+    893
+   ],
+   "jp": "「んー、でもクラスメイトを差し出すのも何よね。\n　密告くらいで済ませておきたいところだわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:000894",
+   "ptr": [
+    988
+   ],
+   "jp": "「というわけでピロシキ、何かオススメある？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:0008C4",
+   "ptr": [
+    1023
+   ],
+   "jp": "「そうですね、幼女は昨今、\n　練乳ストロベリーを好みますが、十歳以上については\n　完全に小生も作業なので知りません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:000938",
+   "ptr": [
+    1058
+   ],
+   "jp": "「よくそれで店が回るなあ……。\n　ああ、それじゃこっちのラズベリーと、\n　アップルミント」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:000994",
+   "ptr": [
+    1093
+   ],
+   "jp": "「Jud.、では二つ、御代は──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:0009B4",
+   "ptr": [
+    1128
+   ],
+   "jp": "「あ、うん、ナイちゃん払っておくから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:0009DC",
+   "ptr": [
+    1223
+   ],
+   "jp": "「え！？　いや、私も払うわよ！？　うん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:000A08",
+   "ptr": [
+    1258
+   ],
+   "jp": "「──余裕、ちょっと出た？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:000A28",
+   "ptr": [
+    1313
+   ],
+   "jp": "「ええ、そうね。\n　──御広敷を通報してたら、ストレス抜けてきたわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:000A70",
+   "ptr": [
+    1368
+   ],
+   "jp": "「うんうん、だったら良かった祝いで\n　ここは二人の財布からね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_05.bin:000AB0",
+   "ptr": [
+    1543
+   ],
+   "jp": "「待った──！\n　何か今、看過出来ない発言がありましたよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

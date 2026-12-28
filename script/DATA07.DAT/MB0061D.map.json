@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0061D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0061D.map:000020",
+   "ptr": [],
+   "jp": "IZUMO究極ボス\"元気なムネオ\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0061D.map:000060",
+   "ptr": [],
+   "jp": "「IZUMOの戦闘シミュレータに三河時の宗茂が\\n　エントリーされた。\\n　大罪武装の再現もあるとのことなので\\n　チェックをされたし」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

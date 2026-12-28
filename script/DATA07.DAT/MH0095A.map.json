@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0095A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0095A.map:000020",
+   "ptr": [],
+   "jp": "ガリレオの授業",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0095A.map:000060",
+   "ptr": [],
+   "jp": "「ガリレオが特別授業を安芸で行うらしい。\\n　質疑応答が多くなるが、身になることも\\n　多いだろう」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

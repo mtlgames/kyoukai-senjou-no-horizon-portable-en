@@ -1,0 +1,182 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_01_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_01_3_01.bin:0003C0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_3_01.bin:0003C4",
+   "ptr": [
+    73,
+    793
+   ],
+   "jp": "BG13_231",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_3_01.bin:0003D0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_3_01.bin:0003DC",
+   "ptr": [
+    243,
+    518,
+    553,
+    588,
+    898
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_3_01.bin:0003E4",
+   "ptr": [
+    258
+   ],
+   "jp": "「そんなわけで皆、お疲れ様でした……、と。\n　喜美、そっちは？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_3_01.bin:000428",
+   "ptr": [
+    378
+   ],
+   "jp": "BG05_325",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_3_01.bin:000434",
+   "ptr": [
+    483,
+    623,
+    658
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_3_01.bin:00043C",
+   "ptr": [
+    498
+   ],
+   "jp": "「こっちはこっちでテキトーよ。\n　そっちこそどうなの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_3_01.bin:000478",
+   "ptr": [
+    533
+   ],
+   "jp": "『夜リハになりましたけど、\n　歌や舞の場では地脈が活性化したり、\n　歪んだりもしますから、私が整調役です』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_3_01.bin:0004E4",
+   "ptr": [
+    568
+   ],
+   "jp": "『まあ、正式舞台と違って、コンテナ上ですから、\n　あまり気を遣わなくていいんですけどね』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_3_01.bin:000540",
+   "ptr": [
+    603
+   ],
+   "jp": "『喜美も後でこっち来ます？　番屋の門限は、\n　私のアシストと言う事で通しておきますから。\n　ミトも呼ぼうと思いますし』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_3_01.bin:0005B8",
+   "ptr": [
+    638
+   ],
+   "jp": "「巫女が不良育成してどうする気？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_3_01.bin:0005DC",
+   "ptr": [
+    673
+   ],
+   "jp": "「こっちはこっちで、母さんのトコで夕食だし、\n　その後は家に戻るわ。どこに行ってるのか解らない\n　愚弟も帰ってると思うし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_3_01.bin:000658",
+   "ptr": [
+    913
+   ],
+   "jp": "「成程、と……。慌ただしかったですけど、と、\n　……あれ？\n　向こうから来るのは生徒会長達のような……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

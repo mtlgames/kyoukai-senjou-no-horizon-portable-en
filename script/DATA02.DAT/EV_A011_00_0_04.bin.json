@@ -1,0 +1,324 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A011_00_0_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:000414",
+   "ptr": [
+    43
+   ],
+   "jp": "M34",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:000418",
+   "ptr": [
+    73
+   ],
+   "jp": "BG12_168",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:000424",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:000430",
+   "ptr": [
+    298
+   ],
+   "jp": "VC001_001690",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:000440",
+   "ptr": [
+    318,
+    368,
+    518,
+    568
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:000448",
+   "ptr": [
+    333
+   ],
+   "jp": "「……俺の応答を聞きたくないってか。\n　だけどよ、それも結局、俺とオマエの平行線だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:0004A0",
+   "ptr": [
+    348
+   ],
+   "jp": "VC001_001700",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:0004B0",
+   "ptr": [
+    383
+   ],
+   "jp": "「だから俺も言う。\n　平行線の立場から、…俺はオマエの応答を聞きたい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:0004F8",
+   "ptr": [
+    398
+   ],
+   "jp": "VC002_000400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:000508",
+   "ptr": [
+    418,
+    468,
+    618
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:000514",
+   "ptr": [
+    433
+   ],
+   "jp": "「……Jud.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:000524",
+   "ptr": [
+    448
+   ],
+   "jp": "VC002_000410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:000534",
+   "ptr": [
+    483
+   ],
+   "jp": "「どうぞ。平行線である以上、今まで告げた分、\n　ホライゾンには応じる義務があります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:00058C",
+   "ptr": [
+    498
+   ],
+   "jp": "VC001_001710",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:00059C",
+   "ptr": [
+    533
+   ],
+   "jp": "「そうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:0005A8",
+   "ptr": [
+    548
+   ],
+   "jp": "VC001_001720",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:0005B8",
+   "ptr": [
+    583
+   ],
+   "jp": "「全ては平行線だ。だから俺は言う。\n　……オマエの判断は完璧なんだろうな、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:000608",
+   "ptr": [
+    598
+   ],
+   "jp": "VC002_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:000618",
+   "ptr": [
+    633
+   ],
+   "jp": "「平行線ですね。だから、ホライゾンは言います。\n　……ホライゾンはきっと…間違っている、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:000678",
+   "ptr": [
+    753
+   ],
+   "jp": "BG12_142",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:000684",
+   "ptr": [
+    853
+   ],
+   "jp": "VC014_000780",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:000694",
+   "ptr": [
+    873
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:00069C",
+   "ptr": [
+    888
+   ],
+   "jp": "「どうして、最善の判断を下す自動人形が、\n　自分の間違いを……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:0006E0",
+   "ptr": [
+    963
+   ],
+   "jp": "VC004_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:0006F0",
+   "ptr": [
+    983
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_04.bin:0006FC",
+   "ptr": [
+    998
+   ],
+   "jp": "「最善の判断が、本来望んだ判断と等しいとは\n　限らないからだよ。……彼女は待っていたのかも\n　知れない、自分を諦めさせてくれる人を」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

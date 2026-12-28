@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0027C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0027C.map:000020",
+   "ptr": [],
+   "jp": "点蔵墓場整理",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0027C.map:000060",
+   "ptr": [],
+   "jp": "「\"傷有り\"と再会した点蔵は、トーリの指示で\\n　彼女の行く墓所の移送を手伝うことになった」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

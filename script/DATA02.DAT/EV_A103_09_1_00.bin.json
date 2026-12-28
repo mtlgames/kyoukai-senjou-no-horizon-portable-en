@@ -1,0 +1,91 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_09_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_09_1_00.bin:000190",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_1_00.bin:000194",
+   "ptr": [
+    73
+   ],
+   "jp": "BG99_121_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_1_00.bin:0001A0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_1_00.bin:0001AC",
+   "ptr": [
+    243
+   ],
+   "jp": "山賊",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_1_00.bin:0001B4",
+   "ptr": [
+    258
+   ],
+   "jp": "「ヒャッハー！\n　俺達は堺近くに住む賊学生だああああ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_1_00.bin:0001F0",
+   "ptr": [
+    338
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_1_00.bin:0001FC",
+   "ptr": [
+    353
+   ],
+   "jp": "「じゃ、鎮圧しますか。\n　ダンジョン入り口はこちらですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

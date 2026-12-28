@@ -1,0 +1,441 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C018_09.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:0008A4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:0008A8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:0008B4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:0008C0",
+   "ptr": [
+    243,
+    853
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:0008D0",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、久しぶりに三河の記録を見直してみた訳だけど、\n　当時の自分達を見て、何か足りないもの感じたり、\n　した？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000944",
+   "ptr": [
+    338
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000950",
+   "ptr": [
+    353
+   ],
+   "jp": "「はい！　自分、あの頃から変わってますよね！\n　ね！？　胸とか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000994",
+   "ptr": [
+    433
+   ],
+   "jp": "イトケン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:0009A0",
+   "ptr": [
+    448
+   ],
+   "jp": "「アデーレ君……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:0009B4",
+   "ptr": [
+    528,
+    678
+   ],
+   "jp": "東",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:0009B8",
+   "ptr": [
+    543
+   ],
+   "jp": "「余は結構生活が変わったかなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:0009E0",
+   "ptr": [
+    623,
+    2023
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:0009E8",
+   "ptr": [
+    638
+   ],
+   "jp": "「東は言った。\n　“夜は結構生活が変わったかなあ”……、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000A28",
+   "ptr": [
+    693
+   ],
+   "jp": "「何か変な方に話進んでるよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000A4C",
+   "ptr": [
+    868
+   ],
+   "jp": "「はいはい、共食いはいいから。\n　──メアリは、昔の記録見て、どう思う？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000A98",
+   "ptr": [
+    948,
+    1253,
+    1328,
+    1363,
+    1718,
+    1788
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000AA0",
+   "ptr": [
+    963
+   ],
+   "jp": "「Jud.、私がいなかった頃がどうであったか、\n　そして、私を救うのは何故なのか、が解って、\n　勉強になります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000B0C",
+   "ptr": [
+    1103,
+    2058
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000B14",
+   "ptr": [
+    1118
+   ],
+   "jp": "「テンゾー、ぶっちゃけほとんど出番無いけど、\n　そこらどー思う？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000B58",
+   "ptr": [
+    1158,
+    1418,
+    1623,
+    1753,
+    2153
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000B60",
+   "ptr": [
+    1173
+   ],
+   "jp": "「ま、またそういうクリティカルな発言を\n　ナイト殿は！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000B9C",
+   "ptr": [
+    1268
+   ],
+   "jp": "「ふふ、でも、点蔵様は忍者ですから、\n　あまり表に出ないものですよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000BE8",
+   "ptr": [
+    1343
+   ],
+   "jp": "「私も戦場の動きや扱いなどについては学んでいます。\n　が、主力とは別に、\n　それを支える戦力あってこその主力です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000C5C",
+   "ptr": [
+    1378
+   ],
+   "jp": "「三河では、主力の方々のフォローや道をつけるもの\n　として、点蔵様が頑張られた訳ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000CB8",
+   "ptr": [
+    1433
+   ],
+   "jp": "「メアリ殿……。自分、今、生まれて初めて\n　正当な評価を受けた気がするで御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000D0C",
+   "ptr": [
+    1533,
+    1568
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000D18",
+   "ptr": [
+    1548
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000D28",
+   "ptr": [
+    1583
+   ],
+   "jp": "「……今までのも充分に正当だった気がするが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000D58",
+   "ptr": [
+    1638
+   ],
+   "jp": "「ま、まあそれはそれとして、──メアリ殿」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000D84",
+   "ptr": [
+    1733
+   ],
+   "jp": "「Jud.、──何でしょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000DA0",
+   "ptr": [
+    1768
+   ],
+   "jp": "「ええと、……英国についての記録確認。\n　期待して頂ければ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000DE0",
+   "ptr": [
+    1803
+   ],
+   "jp": "「Jud.、──期待してます。\n　点蔵様の頑張りが見られますものね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000E24",
+   "ptr": [
+    2038
+   ],
+   "jp": "「よく考えると、\n　英国でもビンタくらったり異物挿入されたり\n　逃げ回ってるだけの気がするわね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000E88",
+   "ptr": [
+    2073
+   ],
+   "jp": "「いやあ、そういうの、見えなくなるって。\n　LOVEしちゃってると」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_09.bin:000ECC",
+   "ptr": [
+    2168
+   ],
+   "jp": "「そこ！　そこ！\n　いい話に水差すのやめるで御座るよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

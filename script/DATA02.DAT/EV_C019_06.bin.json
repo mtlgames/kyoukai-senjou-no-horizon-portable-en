@@ -1,0 +1,295 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C019_06.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:00057C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:000580",
+   "ptr": [
+    73,
+    968
+   ],
+   "jp": "BG16_068_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:00058C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:000598",
+   "ptr": [
+    243,
+    393,
+    428,
+    498,
+    1133,
+    1203,
+    1273
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:00059C",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、下関でこうも仕事を\n　連続することになるとは……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:0005D8",
+   "ptr": [
+    338,
+    463,
+    1168,
+    1238,
+    1308,
+    1343
+   ],
+   "jp": "房栄",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:0005E0",
+   "ptr": [
+    353
+   ],
+   "jp": "「──あら、誾ちゃん、お買い物？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:000604",
+   "ptr": [
+    408
+   ],
+   "jp": "「────」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:000614",
+   "ptr": [
+    443
+   ],
+   "jp": "「……お久しぶりです。江良部長」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:000638",
+   "ptr": [
+    478
+   ],
+   "jp": "「あらあら、身構えなくてもいいわよ、と。\n　でもそう言っても、誾ちゃんちょっと無理よね。\n　──宗茂君は？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:0006A4",
+   "ptr": [
+    513
+   ],
+   "jp": "「宗茂様は、今頃、配給の卵を貰いに行っているかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:0006D8",
+   "ptr": [
+    633
+   ],
+   "jp": "BG14_077",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:0006E4",
+   "ptr": [
+    798
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:0006EC",
+   "ptr": [
+    813
+   ],
+   "jp": "「何と！　今日は一気に三つ！\n　いいんですか御広敷さん！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:000728",
+   "ptr": [
+    833
+   ],
+   "jp": "御広敷",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:000730",
+   "ptr": [
+    848
+   ],
+   "jp": "「大丈夫ですとも！　何しろ今日は店番をしていたら\n　幼女にお釣りを渡すときに手を握られましてね！\n　大サービスですよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:0007A8",
+   "ptr": [
+    1148
+   ],
+   "jp": "「──ともあれ、元気に武蔵でやっております。\n　そちらは？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:0007E8",
+   "ptr": [
+    1183
+   ],
+   "jp": "「うちは相変わらず。ロレンソ無くなったから\n　幅跳び本格的にやれる場所が無くなったけど、\n　タカさんが自分の艦を改造してくれるって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:00086C",
+   "ptr": [
+    1218
+   ],
+   "jp": "「……変わっていくんですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:00088C",
+   "ptr": [
+    1253
+   ],
+   "jp": "「出て行った人がそれ言ったら駄目よ？　と。\n　でもでも、私の“タカさん”変わらないよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:0008E8",
+   "ptr": [
+    1288
+   ],
+   "jp": "「ええ、いつもの、です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:000904",
+   "ptr": [
+    1323
+   ],
+   "jp": "「私も久しぶりに“宗茂様”聞いたかな、と。\n　──だったら大丈夫そうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_06.bin:000950",
+   "ptr": [
+    1358
+   ],
+   "jp": "「じゃ、私は備品の仕入れがあるから。誾ちゃんも、\n　今日はトルティーヤでしょ？\n　早めに帰ってあげなさいな、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

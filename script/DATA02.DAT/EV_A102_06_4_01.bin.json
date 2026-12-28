@@ -1,0 +1,154 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_06_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_01.bin:000294",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_01.bin:000298",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_01.bin:0002A4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_01.bin:0002B0",
+   "ptr": [
+    303,
+    468,
+    503
+   ],
+   "jp": "提督",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_01.bin:0002B8",
+   "ptr": [
+    318
+   ],
+   "jp": "「あー……、これで負けてたら言い訳出来ねえなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_01.bin:0002EC",
+   "ptr": [
+    338,
+    598
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_01.bin:0002F4",
+   "ptr": [
+    353
+   ],
+   "jp": "「いいじゃない、\n　序列一位に負けてるんだから文句ないでしょ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_01.bin:000338",
+   "ptr": [
+    433
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_01.bin:000340",
+   "ptr": [
+    448
+   ],
+   "jp": "「それに提督のシュミレータだから。\n　うん。シミュレータじゃないから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_01.bin:000388",
+   "ptr": [
+    483
+   ],
+   "jp": "「そうか、シュミレータだったんだな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_01.bin:0003B4",
+   "ptr": [
+    518
+   ],
+   "jp": "「俺、いいこと言うなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_01.bin:0003D4",
+   "ptr": [
+    613
+   ],
+   "jp": "「駄目だわ、この大人……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

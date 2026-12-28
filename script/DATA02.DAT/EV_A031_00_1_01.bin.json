@@ -1,0 +1,202 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A031_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_01.bin:00028C",
+   "ptr": [
+    43
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_01.bin:000290",
+   "ptr": [
+    73
+   ],
+   "jp": "BG17_146",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_01.bin:00029C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_01.bin:0002A8",
+   "ptr": [
+    253
+   ],
+   "jp": "Tn018_20a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_01.bin:0002B4",
+   "ptr": [
+    293
+   ],
+   "jp": "VC006_000390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_01.bin:0002C4",
+   "ptr": [
+    313,
+    453,
+    593
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_01.bin:0002CC",
+   "ptr": [
+    328
+   ],
+   "jp": "「後は、湯を流し込むだけに御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_01.bin:0002F4",
+   "ptr": [
+    363
+   ],
+   "jp": "VC018_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_01.bin:000304",
+   "ptr": [
+    383,
+    523
+   ],
+   "jp": "傷有り",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_01.bin:00030C",
+   "ptr": [
+    398
+   ],
+   "jp": "「はい、あとあと、楽しみですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_01.bin:000330",
+   "ptr": [
+    433
+   ],
+   "jp": "VC006_000400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_01.bin:000340",
+   "ptr": [
+    468
+   ],
+   "jp": "「楽しみ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_01.bin:000350",
+   "ptr": [
+    503
+   ],
+   "jp": "VC018_000310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_01.bin:000360",
+   "ptr": [
+    538
+   ],
+   "jp": "「え？　何か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_01.bin:000374",
+   "ptr": [
+    573
+   ],
+   "jp": "VC006_000410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_01.bin:000384",
+   "ptr": [
+    608
+   ],
+   "jp": "「あ、いや、何でもない！　ないで御座るよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

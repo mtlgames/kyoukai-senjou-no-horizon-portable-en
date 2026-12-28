@@ -1,0 +1,167 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_12_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_12_4_01.bin:000304",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_4_01.bin:000308",
+   "ptr": [
+    73
+   ],
+   "jp": "BG99_121_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_4_01.bin:000314",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_4_01.bin:000320",
+   "ptr": [
+    303,
+    413,
+    713
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_4_01.bin:000330",
+   "ptr": [
+    318
+   ],
+   "jp": "「ふう、暑いのが難ですわねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_4_01.bin:000354",
+   "ptr": [
+    358,
+    468,
+    618
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_4_01.bin:00035C",
+   "ptr": [
+    373
+   ],
+   "jp": "「はい、お疲れ様でした。\n　冷たい梅水用意してありますから、どうぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_4_01.bin:0003A4",
+   "ptr": [
+    428
+   ],
+   "jp": "「ふふ、どうも有り難う。\n　──でも、このところでこういう妖物、\n　多くなりましたわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_4_01.bin:0003FC",
+   "ptr": [
+    483
+   ],
+   "jp": "「末世の時代、ということでしょうね。\n　三河が遠因かと思ったら、出現率は右肩上がりで\n　ありつつも、大きな変動ありませんし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_4_01.bin:000478",
+   "ptr": [
+    563
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_4_01.bin:000484",
+   "ptr": [
+    578
+   ],
+   "jp": "「でも勿体ないですよねアレ。\n　あれだけ毛皮あったらどんだけモフれるかと\n　思うんですがー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_4_01.bin:0004E0",
+   "ptr": [
+    633
+   ],
+   "jp": "「妖物の場合、分解されて消えちゃいますからね……。\n　土地神様なら、\n　何か残してくれたりすると思うんですが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_4_01.bin:000550",
+   "ptr": [
+    728
+   ],
+   "jp": "「ままなりませんわねえ……。\n　あ、もう一杯頂きますわ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

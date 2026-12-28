@@ -1,0 +1,431 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C014_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:0006D0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:0006D4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:0006E0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:0006EC",
+   "ptr": [
+    303,
+    393,
+    483,
+    648,
+    758,
+    813,
+    868,
+    958,
+    1068,
+    1123,
+    1178,
+    1268,
+    1378,
+    1483,
+    1573
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:0006F4",
+   "ptr": [
+    318
+   ],
+   "jp": "「おーい浅間。何か俺とオメエで、\n　最上位ミッション結構クリアしてね？\n　ちょっとどんな感じか解る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:00075C",
+   "ptr": [
+    338,
+    448,
+    538,
+    593,
+    703,
+    923,
+    1013,
+    1233,
+    1323,
+    1413,
+    1448,
+    1538,
+    1628,
+    1683
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000764",
+   "ptr": [
+    353
+   ],
+   "jp": "「ええ、今回で五十、というところですね。\n　──武蔵の総長兼生徒会長として立派。\n　そう言っていいんじゃないでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:0007DC",
+   "ptr": [
+    408
+   ],
+   "jp": "「いやいや、そこらへんはオメエのフォローが\n　あってこそだろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:00081C",
+   "ptr": [
+    463
+   ],
+   "jp": "「──え？　いや、フォローだなんて、\n　そんなことは無いですよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000860",
+   "ptr": [
+    498
+   ],
+   "jp": "「いや、オメエの攻撃とか、射撃とか、狙撃とか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000890",
+   "ptr": [
+    553
+   ],
+   "jp": "「……それはフォローじゃなくて\n　単に私の行動ですって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:0008CC",
+   "ptr": [
+    608
+   ],
+   "jp": "「でも、トーリ君も何もしてない訳じゃないですから、\n　頑張ってますよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000918",
+   "ptr": [
+    663
+   ],
+   "jp": "「んー。じゃあ頑張り褒美で、\n　ちょっと買い物でも行くか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000954",
+   "ptr": [
+    718
+   ],
+   "jp": "「え！？　ト、トーリ君、お金持ってるんですか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000988",
+   "ptr": [
+    773
+   ],
+   "jp": "「……待った」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000998",
+   "ptr": [
+    828,
+    1083
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:0009A8",
+   "ptr": [
+    883
+   ],
+   "jp": "「ねえわ──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:0009B8",
+   "ptr": [
+    938
+   ],
+   "jp": "「……私も小銭は持たない生活ですけど、\n　買い物とかは困らないので、今回は私が払いますよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000A14",
+   "ptr": [
+    973
+   ],
+   "jp": "「いやいや、それ俺が全開でヒモ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000A38",
+   "ptr": [
+    1028
+   ],
+   "jp": "「いえ、次はトーリ君が払ってくれればいいんですよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000A6C",
+   "ptr": [
+    1138
+   ],
+   "jp": "「あ、その手があったか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000A88",
+   "ptr": [
+    1193
+   ],
+   "jp": "「だったら気兼ねなくそうするか。\n　──じゃあ、今回は俺がヒモで、次回はオメエが\n　俺に食わせて貰う、ってことで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000AFC",
+   "ptr": [
+    1248
+   ],
+   "jp": "「食わせ……、い、いや、そこまで構えなくても」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000B2C",
+   "ptr": [
+    1283
+   ],
+   "jp": "「いいじゃん。──じゃあどうする？\n　金盤でも買いに行く？　それとも食事？　御風呂？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000B84",
+   "ptr": [
+    1338
+   ],
+   "jp": "「飯・風呂・寝る、じゃないんですから……。\n　あとそれやったら、\n　いつもの浅間神社一泊コースだと思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000BF0",
+   "ptr": [
+    1393
+   ],
+   "jp": "「え？　いつもって、……そんなことしてたっけ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000C24",
+   "ptr": [
+    1428
+   ],
+   "jp": "「番屋から逃げてきて“匿ってくれ！”\n　となった場合は、ええ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000C64",
+   "ptr": [
+    1463
+   ],
+   "jp": "「あと、喜美を迎えに来て、\n　そのままずるずる天辺越えたときとか、他、ええ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000CB4",
+   "ptr": [
+    1498
+   ],
+   "jp": "「んー……、じゃあお返しに、うち泊まるか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000CE4",
+   "ptr": [
+    1553
+   ],
+   "jp": "「い、言ってる意味が解らないですよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000D0C",
+   "ptr": [
+    1588
+   ],
+   "jp": "「つーかアレだ。近しいもんだから、\n　こうなると勝手がつかめねえな。\n　──流れで行くか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000D68",
+   "ptr": [
+    1643
+   ],
+   "jp": "「流れ……、って、まあ、\n　それがいつもっぽくていいかもしれませんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_02.bin:000DB0",
+   "ptr": [
+    1698
+   ],
+   "jp": "「じゃあ、何処行きます？　商店街でテキトーに、\n　というのもありだと思いますけど……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

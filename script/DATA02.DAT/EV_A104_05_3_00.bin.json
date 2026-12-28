@@ -1,0 +1,67 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_05_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_05_3_00.bin:000130",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_3_00.bin:000134",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_3_00.bin:000140",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_3_00.bin:00014C",
+   "ptr": [
+    243
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_3_00.bin:00015C",
+   "ptr": [
+    258
+   ],
+   "jp": "「はい、そういうわけで廃村の訓練場。\n　鬼型長寿族が作ったテーマパーク状態だけど、\n　使えそうな気配があるから頑張ってね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

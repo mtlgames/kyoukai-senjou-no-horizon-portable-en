@@ -1,0 +1,152 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A000_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A000_00_1_00.bin:000214",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_1_00.bin:000218",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_113",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_1_00.bin:000224",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_1_00.bin:000230",
+   "ptr": [
+    298
+   ],
+   "jp": "VC022_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_1_00.bin:000240",
+   "ptr": [
+    318
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_1_00.bin:000250",
+   "ptr": [
+    333
+   ],
+   "jp": "「あら、アデーレ。あなたが一番？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_1_00.bin:000274",
+   "ptr": [
+    348
+   ],
+   "jp": "VC012_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_1_00.bin:000284",
+   "ptr": [
+    368,
+    473
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_1_00.bin:000290",
+   "ptr": [
+    383
+   ],
+   "jp": "「自分、脚力自慢の従士ですんで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_1_00.bin:0002B4",
+   "ptr": [
+    398
+   ],
+   "jp": "SE224",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_1_00.bin:0002BC",
+   "ptr": [
+    453
+   ],
+   "jp": "VC012_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_1_00.bin:0002CC",
+   "ptr": [
+    488
+   ],
+   "jp": "「従士アデーレ・バルフェット！　一番槍行きます！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

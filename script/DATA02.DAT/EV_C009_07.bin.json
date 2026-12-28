@@ -1,0 +1,338 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C009_07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:00058C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:000590",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:00059C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:0005A8",
+   "ptr": [
+    303,
+    373,
+    523,
+    673,
+    823,
+    973
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:0005B0",
+   "ptr": [
+    318
+   ],
+   "jp": "「よし、これで次のイベントで勝負出来るわ！\n　早く梅組ライブラリを揃えないとね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:000604",
+   "ptr": [
+    338,
+    618
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:00060C",
+   "ptr": [
+    353
+   ],
+   "jp": "「おおう、ガっちゃん、\n　今回もまたスミケシ入れ忘れちゃ駄目だよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:000654",
+   "ptr": [
+    388
+   ],
+   "jp": "「大丈夫よマルゴット、前回のは寝不足のまま\n　入稿したからミトツダイラが凄いことになったけど、\n　今回はちゃんと起きてるもの！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:0006D4",
+   "ptr": [
+    468
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:0006E4",
+   "ptr": [
+    483
+   ],
+   "jp": "「な、何か今、変なこと言われましたわよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:000714",
+   "ptr": [
+    538
+   ],
+   "jp": "「大丈夫よ、事故だったと思いなさい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:00073C",
+   "ptr": [
+    633
+   ],
+   "jp": "「わあおガっちゃん、\n　事故った側から言うのはいい感じだね。\n　テンション高い？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:000790",
+   "ptr": [
+    688
+   ],
+   "jp": "「当たり前よ！　今、通神帯の通販サイトを見たら、\n　間違いなく自分御褒美でとんでもないものを買って\n　しまうわ。そのくらい、テンション上がってる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:000824",
+   "ptr": [
+    768
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:000830",
+   "ptr": [
+    783
+   ],
+   "jp": "「今からだと“宇宙奉行・舎利番”のボックスかなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:000864",
+   "ptr": [
+    838
+   ],
+   "jp": "「あ、流石にそっち系はフォローしてないわ。\n　どっちかっていうとアフリカ開拓団の騒動を描いた\n　“バッナーナ！　1635”とか欲しいわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:0008EC",
+   "ptr": [
+    918,
+    1048
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:0008F4",
+   "ptr": [
+    933
+   ],
+   "jp": "「──で、ナルゼ？　今回は何を描いたんですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:000928",
+   "ptr": [
+    988
+   ],
+   "jp": "「ああ、浅間、大丈夫よ？　スミは入れたから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:000958",
+   "ptr": [
+    1063
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:000968",
+   "ptr": [
+    1078
+   ],
+   "jp": "SE290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:000970",
+   "ptr": [
+    1153
+   ],
+   "jp": "BG99_900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:00097C",
+   "ptr": [
+    1188
+   ],
+   "jp": "null",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:000984",
+   "ptr": [
+    1323
+   ],
+   "jp": "ナルゼの声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:000990",
+   "ptr": [
+    1338
+   ],
+   "jp": "「あ！　こういうオチで来たわね！？\n　そうなると思ったらホントに来た！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:0009DC",
+   "ptr": [
+    1358
+   ],
+   "jp": "ナイトの声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_07.bin:0009E8",
+   "ptr": [
+    1373
+   ],
+   "jp": "「ガっちゃん、少しはガード固めてから攻め込もうよ、\n　うん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

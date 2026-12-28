@@ -1,0 +1,274 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A028_00_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:0003E0",
+   "ptr": [
+    43
+   ],
+   "jp": "M24",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:0003E4",
+   "ptr": [
+    93
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:0003F0",
+   "ptr": [
+    148
+   ],
+   "jp": "ev15_085",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:0003FC",
+   "ptr": [
+    183
+   ],
+   "jp": "VC004_000440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:00040C",
+   "ptr": [
+    203,
+    253,
+    303,
+    713
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:000418",
+   "ptr": [
+    218
+   ],
+   "jp": "「このままだとマクベスと完全に同化してしまう…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:00044C",
+   "ptr": [
+    233
+   ],
+   "jp": "VC004_000450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:00045C",
+   "ptr": [
+    268
+   ],
+   "jp": "「ならば、今しかない！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:000478",
+   "ptr": [
+    283
+   ],
+   "jp": "VC004_000460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:000488",
+   "ptr": [
+    318
+   ],
+   "jp": "「《彼は己に衝撃を放った》」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:0004A8",
+   "ptr": [
+    343
+   ],
+   "jp": "SE172",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:0004B0",
+   "ptr": [
+    498
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:0004BC",
+   "ptr": [
+    693
+   ],
+   "jp": "VC004_000470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:0004CC",
+   "ptr": [
+    728
+   ],
+   "jp": "「“品川”！　やってくれ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:0004EC",
+   "ptr": [
+    743
+   ],
+   "jp": "VC026_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:0004FC",
+   "ptr": [
+    763
+   ],
+   "jp": "“品川”の声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:00050C",
+   "ptr": [
+    778
+   ],
+   "jp": "『Jud.、武蔵、英国の周回軌道に入ります』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:000538",
+   "ptr": [
+    803
+   ],
+   "jp": "SE265",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:000540",
+   "ptr": [
+    858
+   ],
+   "jp": "ev15_096",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:00054C",
+   "ptr": [
+    913
+   ],
+   "jp": "VC081_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:00055C",
+   "ptr": [
+    933
+   ],
+   "jp": "ジョンソン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_01.bin:000568",
+   "ptr": [
+    948
+   ],
+   "jp": "「時間切れか…。Mates！　撤退だ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

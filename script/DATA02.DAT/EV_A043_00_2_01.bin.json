@@ -1,0 +1,239 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A043_00_2_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:0005B8",
+   "ptr": [
+    68
+   ],
+   "jp": "BG23_261",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:0005C4",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:0005D0",
+   "ptr": [
+    313
+   ],
+   "jp": "VC010_000750",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:0005E0",
+   "ptr": [
+    333,
+    923,
+    1108,
+    1333,
+    1403
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:0005F0",
+   "ptr": [
+    348
+   ],
+   "jp": "「これですわね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:000604",
+   "ptr": [
+    453
+   ],
+   "jp": "SE266",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:00060C",
+   "ptr": [
+    688
+   ],
+   "jp": "SE167",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:000614",
+   "ptr": [
+    903
+   ],
+   "jp": "VC010_000760",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:000624",
+   "ptr": [
+    938
+   ],
+   "jp": "「…マウス？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:000634",
+   "ptr": [
+    998
+   ],
+   "jp": "ev23_264",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:000640",
+   "ptr": [
+    1038
+   ],
+   "jp": "VC072_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:000650",
+   "ptr": [
+    1058
+   ],
+   "jp": "ウオルシンガム",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:000660",
+   "ptr": [
+    1073
+   ],
+   "jp": "「[q:1]HELP ME～～～[q:0]」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:000680",
+   "ptr": [
+    1088
+   ],
+   "jp": "VC010_000770",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:000690",
+   "ptr": [
+    1123
+   ],
+   "jp": "「貴女が…あの自動人形のOSなのですね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:0006BC",
+   "ptr": [
+    1313
+   ],
+   "jp": "VC010_000780",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:0006CC",
+   "ptr": [
+    1348
+   ],
+   "jp": "「我が王に報告しないと…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:0006E8",
+   "ptr": [
+    1383
+   ],
+   "jp": "VC010_000790",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_01.bin:0006F8",
+   "ptr": [
+    1418
+   ],
+   "jp": "「お陰で勝てましたのよ、って･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

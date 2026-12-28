@@ -1,0 +1,177 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A033_00_5_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A033_00_5_01.bin:0002B4",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_5_01.bin:0002B8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_068",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_5_01.bin:0002C4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_5_01.bin:0002D0",
+   "ptr": [
+    298
+   ],
+   "jp": "VC015_000670",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_5_01.bin:0002E0",
+   "ptr": [
+    318,
+    478,
+    633
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_5_01.bin:0002E8",
+   "ptr": [
+    333
+   ],
+   "jp": "「と！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_5_01.bin:0002F4",
+   "ptr": [
+    368
+   ],
+   "jp": "VC071_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_5_01.bin:000304",
+   "ptr": [
+    388
+   ],
+   "jp": "ウオルター",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_5_01.bin:000310",
+   "ptr": [
+    403
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_5_01.bin:000320",
+   "ptr": [
+    458
+   ],
+   "jp": "VC015_000680",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_5_01.bin:000330",
+   "ptr": [
+    493
+   ],
+   "jp": "「…は？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_5_01.bin:00033C",
+   "ptr": [
+    508
+   ],
+   "jp": "SE151",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_5_01.bin:000344",
+   "ptr": [
+    613
+   ],
+   "jp": "VC015_000690",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_5_01.bin:000354",
+   "ptr": [
+    648
+   ],
+   "jp": "「…気配が…消えた？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

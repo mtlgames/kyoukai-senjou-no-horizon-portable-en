@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_07_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_07_3_01.bin:0001B0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_07_3_01.bin:0001B4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_054r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_07_3_01.bin:0001C0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_07_3_01.bin:0001CC",
+   "ptr": [
+    243,
+    373
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_07_3_01.bin:0001D4",
+   "ptr": [
+    258
+   ],
+   "jp": "「つーか、\n　ちょっとエキセントリックな出し物多くないさね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_07_3_01.bin:000214",
+   "ptr": [
+    338
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_07_3_01.bin:000220",
+   "ptr": [
+    353
+   ],
+   "jp": "「下関だと勝手に“地摺朱雀と戦うコーナー”が\n　出来てたりしてねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_07_3_01.bin:000268",
+   "ptr": [
+    388
+   ],
+   "jp": "「ありそうで面倒すぎる……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

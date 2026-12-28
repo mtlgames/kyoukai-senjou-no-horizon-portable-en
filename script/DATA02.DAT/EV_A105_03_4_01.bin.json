@@ -1,0 +1,117 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_03_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_03_4_01.bin:0001D4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_4_01.bin:0001D8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG08_064",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_4_01.bin:0001E4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_4_01.bin:0001F0",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_4_01.bin:0001F8",
+   "ptr": [
+    258
+   ],
+   "jp": "「フフ、まあ、途中経過だけど、ナイトもナルゼも\n　いろいろ考えて動き出しているみたいね。\n　──私もうかうかしてられないわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_4_01.bin:000274",
+   "ptr": [
+    293
+   ],
+   "jp": "「ほら、浅間、デートの続きよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_4_01.bin:000294",
+   "ptr": [
+    373,
+    408
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_4_01.bin:00029C",
+   "ptr": [
+    388
+   ],
+   "jp": "「ええ、大丈夫です。\n　──青梅から、村山行きですね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_4_01.bin:0002D8",
+   "ptr": [
+    423
+   ],
+   "jp": "「絶対、成功させますからね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

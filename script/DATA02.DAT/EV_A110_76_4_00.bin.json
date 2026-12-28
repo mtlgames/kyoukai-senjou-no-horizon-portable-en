@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_76_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_00.bin:0001C4",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_00.bin:0001C8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_00.bin:0001D4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_00.bin:0001E0",
+   "ptr": [
+    303,
+    393
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_00.bin:0001EC",
+   "ptr": [
+    318
+   ],
+   "jp": "「IZUMOでホライゾンとトーリ様の偽物が\n　シミュレータにエントリーされたそうですね。\n　じゃあぶちのめしに行きましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_00.bin:000264",
+   "ptr": [
+    358
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_00.bin:00026C",
+   "ptr": [
+    373
+   ],
+   "jp": "「あのう……、何かいろいろ省いてね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_00.bin:000294",
+   "ptr": [
+    408
+   ],
+   "jp": "「構いません。さあ行きましょう皆様。宴の時間です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

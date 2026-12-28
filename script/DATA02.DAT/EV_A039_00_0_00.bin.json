@@ -1,0 +1,916 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A039_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000A70",
+   "ptr": [
+    43
+   ],
+   "jp": "M06",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000A74",
+   "ptr": [
+    73
+   ],
+   "jp": "BG20_255_258_287",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000A88",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000A94",
+   "ptr": [
+    318
+   ],
+   "jp": "VC003_002120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000AA4",
+   "ptr": [
+    338,
+    558,
+    1388,
+    2018
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000AAC",
+   "ptr": [
+    353,
+    2428
+   ],
+   "jp": "「……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000AB8",
+   "ptr": [
+    368
+   ],
+   "jp": "VC069_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000AC8",
+   "ptr": [
+    388,
+    438,
+    488
+   ],
+   "jp": "ベラスケス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000AD4",
+   "ptr": [
+    403
+   ],
+   "jp": "「トレス・エスパニアはそんな同盟に賛成しねえ。\n　――お前達さ、どうして英国と戦争しねえんだよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000B38",
+   "ptr": [
+    418
+   ],
+   "jp": "VC069_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000B48",
+   "ptr": [
+    453
+   ],
+   "jp": "「お前らは、姫ホライゾンの殺害は歴史再現の悪用だと\n　言って、俺たちと戦争をした」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000B9C",
+   "ptr": [
+    468
+   ],
+   "jp": "VC069_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000BAC",
+   "ptr": [
+    503
+   ],
+   "jp": "「ならば、アルマダ戦を始めるために\n　“血塗れメアリ”を処刑しようとしている英国は\n　どうなんだ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000C10",
+   "ptr": [
+    538
+   ],
+   "jp": "VC003_002130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000C20",
+   "ptr": [
+    573
+   ],
+   "jp": "「……っ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000C2C",
+   "ptr": [
+    588
+   ],
+   "jp": "VC249_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000C3C",
+   "ptr": [
+    608,
+    798,
+    848,
+    913,
+    963,
+    1013,
+    1123,
+    1173,
+    1278,
+    1438
+   ],
+   "jp": "利家",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000C44",
+   "ptr": [
+    623
+   ],
+   "jp": "「何やら面白い話をしているようだね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000C6C",
+   "ptr": [
+    778
+   ],
+   "jp": "VC249_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000C7C",
+   "ptr": [
+    813
+   ],
+   "jp": "「失礼する。\n　P.A.ODA内P.A.O.M.所属、\n　生徒会会計…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000CB8",
+   "ptr": [
+    828
+   ],
+   "jp": "VC249_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000CC8",
+   "ptr": [
+    863
+   ],
+   "jp": "「そして五大頂の四番。\n　――傭兵王ヴァレンシュタインの二重襲名を頂く\n　前田・利家だよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000D24",
+   "ptr": [
+    878
+   ],
+   "jp": "M15",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000D28",
+   "ptr": [
+    893
+   ],
+   "jp": "VC249_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000D38",
+   "ptr": [
+    928
+   ],
+   "jp": "「――あのさ、\n　この同盟には無理があるの解ってる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000D70",
+   "ptr": [
+    943
+   ],
+   "jp": "VC249_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000D80",
+   "ptr": [
+    978
+   ],
+   "jp": "「英国と武蔵が貿易同盟を結んだりしたら、\n　僕たちはムキになって潰しに掛かると思うんだよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000DDC",
+   "ptr": [
+    993
+   ],
+   "jp": "VC249_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000DEC",
+   "ptr": [
+    1028
+   ],
+   "jp": "「そうなりゃ欧州航路は地獄だよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000E10",
+   "ptr": [
+    1103
+   ],
+   "jp": "VC249_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000E20",
+   "ptr": [
+    1138
+   ],
+   "jp": "「それじゃあ英国も困るよね。\n　だから僕はこう思うんだ。\n　英国には、出来ることなら――」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000E7C",
+   "ptr": [
+    1153
+   ],
+   "jp": "VC249_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000E8C",
+   "ptr": [
+    1188
+   ],
+   "jp": "「ここで武蔵を潰して欲しい。どうだろう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000EB8",
+   "ptr": [
+    1218
+   ],
+   "jp": "BG21_088",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000EC4",
+   "ptr": [
+    1258
+   ],
+   "jp": "VC249_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000ED4",
+   "ptr": [
+    1293
+   ],
+   "jp": "「妖精女王、僕に命令してくれる？　武蔵を潰せって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000F08",
+   "ptr": [
+    1368
+   ],
+   "jp": "VC003_002140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000F18",
+   "ptr": [
+    1403
+   ],
+   "jp": "「P.A.ODAは、……武蔵と敵対するのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000F44",
+   "ptr": [
+    1418
+   ],
+   "jp": "VC249_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000F54",
+   "ptr": [
+    1453
+   ],
+   "jp": "「馬鹿だなあ。\n　――いずれ関ヶ原決戦するんだし、\n　言うまでもなく敵じゃないか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000FA8",
+   "ptr": [
+    1468
+   ],
+   "jp": "SE276",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000FB0",
+   "ptr": [
+    1673
+   ],
+   "jp": "VC014_001110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000FC0",
+   "ptr": [
+    1693,
+    1888,
+    2108,
+    2243,
+    2343,
+    2463,
+    2613
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000FC8",
+   "ptr": [
+    1708
+   ],
+   "jp": "「……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000FD4",
+   "ptr": [
+    1783
+   ],
+   "jp": "VC002_001030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000FE4",
+   "ptr": [
+    1803
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:000FF0",
+   "ptr": [
+    1818
+   ],
+   "jp": "「おや、床に悲嘆の怠惰が」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:00100C",
+   "ptr": [
+    1833
+   ],
+   "jp": "M14",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:001010",
+   "ptr": [
+    1868
+   ],
+   "jp": "VC014_001120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:001020",
+   "ptr": [
+    1903
+   ],
+   "jp": "「っ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:00102C",
+   "ptr": [
+    1998
+   ],
+   "jp": "VC003_002150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:00103C",
+   "ptr": [
+    2033
+   ],
+   "jp": "（浅間！　何とかしろ！）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:001058",
+   "ptr": [
+    2088
+   ],
+   "jp": "VC014_001130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:001068",
+   "ptr": [
+    2123
+   ],
+   "jp": "（そんなムチャな…！）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:001080",
+   "ptr": [
+    2183
+   ],
+   "jp": "ev21_092",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:00108C",
+   "ptr": [
+    2223
+   ],
+   "jp": "VC014_001140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:00109C",
+   "ptr": [
+    2258
+   ],
+   "jp": "「え、ええと……、\n　これはですね、大罪武装に見えますけど、\n　そうじゃないんです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:0010F0",
+   "ptr": [
+    2273
+   ],
+   "jp": "VC070_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:001100",
+   "ptr": [
+    2293
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:00110C",
+   "ptr": [
+    2308
+   ],
+   "jp": "「ほほう、それは新説だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:001128",
+   "ptr": [
+    2323
+   ],
+   "jp": "VC014_001150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:001138",
+   "ptr": [
+    2358
+   ],
+   "jp": "「これは……、抱き枕。そう、抱き枕なんです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:001168",
+   "ptr": [
+    2373
+   ],
+   "jp": "SE261",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:001170",
+   "ptr": [
+    2413
+   ],
+   "jp": "一同",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:001178",
+   "ptr": [
+    2443
+   ],
+   "jp": "VC014_001160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:001188",
+   "ptr": [
+    2478
+   ],
+   "jp": "（痛あ――！　沈黙マジ痛あ――！！）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:0011B0",
+   "ptr": [
+    2493
+   ],
+   "jp": "VC010_000630",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:0011C0",
+   "ptr": [
+    2513
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:0011D0",
+   "ptr": [
+    2528
+   ],
+   "jp": "「可哀相に……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:0011E4",
+   "ptr": [
+    2543
+   ],
+   "jp": "VC008_000310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:0011F4",
+   "ptr": [
+    2563
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:0011FC",
+   "ptr": [
+    2578
+   ],
+   "jp": "「全国放送でこれはマジ可哀相」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:00121C",
+   "ptr": [
+    2593
+   ],
+   "jp": "VC014_001170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_0_00.bin:00122C",
+   "ptr": [
+    2628
+   ],
+   "jp": "「だったらフォローくらいしましょうよ！　ね！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

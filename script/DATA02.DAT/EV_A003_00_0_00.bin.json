@@ -1,0 +1,457 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A003_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0006A4",
+   "ptr": [
+    43
+   ],
+   "jp": "M23",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0006A8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG05_152",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0006B4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0006C0",
+   "ptr": [
+    298
+   ],
+   "jp": "VC002_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0006D0",
+   "ptr": [
+    318,
+    418,
+    538,
+    1448
+   ],
+   "jp": "P-01s",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0006D8",
+   "ptr": [
+    333
+   ],
+   "jp": "「寒くはありませんか？　正純様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0006FC",
+   "ptr": [
+    348
+   ],
+   "jp": "VC003_000390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:00070C",
+   "ptr": [
+    368,
+    488,
+    628,
+    763
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:000714",
+   "ptr": [
+    383
+   ],
+   "jp": "「いいから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:000724",
+   "ptr": [
+    398
+   ],
+   "jp": "VC002_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:000734",
+   "ptr": [
+    433
+   ],
+   "jp": "「正純様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:000740",
+   "ptr": [
+    468
+   ],
+   "jp": "VC003_000400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:000750",
+   "ptr": [
+    503
+   ],
+   "jp": "「え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:00075C",
+   "ptr": [
+    518
+   ],
+   "jp": "VC002_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:00076C",
+   "ptr": [
+    553
+   ],
+   "jp": "「P-01sは、P-01sではないのですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:000790",
+   "ptr": [
+    608
+   ],
+   "jp": "VC003_000410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0007A0",
+   "ptr": [
+    643
+   ],
+   "jp": "「……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0007AC",
+   "ptr": [
+    703
+   ],
+   "jp": "ev05_316",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0007B8",
+   "ptr": [
+    743
+   ],
+   "jp": "VC003_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0007C8",
+   "ptr": [
+    778
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0007D0",
+   "ptr": [
+    838
+   ],
+   "jp": "ev05_320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0007DC",
+   "ptr": [
+    878
+   ],
+   "jp": "VC592_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0007EC",
+   "ptr": [
+    898
+   ],
+   "jp": "艦長",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0007F4",
+   "ptr": [
+    913
+   ],
+   "jp": "「流体振動パターンの一致を確認。\n　……間違いありません、大罪武装です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:000840",
+   "ptr": [
+    928
+   ],
+   "jp": "VC015_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:000850",
+   "ptr": [
+    948
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:000858",
+   "ptr": [
+    963
+   ],
+   "jp": "「……確保せよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:00086C",
+   "ptr": [
+    993
+   ],
+   "jp": "BG05_309",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:000878",
+   "ptr": [
+    1203
+   ],
+   "jp": "SE194",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:000880",
+   "ptr": [
+    1298
+   ],
+   "jp": "VC001_000360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:000890",
+   "ptr": [
+    1318
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:000898",
+   "ptr": [
+    1333
+   ],
+   "jp": "「はあ、はあ……ホライゾン！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0008B8",
+   "ptr": [
+    1428
+   ],
+   "jp": "VC002_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0008C8",
+   "ptr": [
+    1463
+   ],
+   "jp": "「……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0008D4",
+   "ptr": [
+    1618
+   ],
+   "jp": "VC063_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0008E4",
+   "ptr": [
+    1638
+   ],
+   "jp": "イタリア隊長",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A003_00_0_00.bin:0008F4",
+   "ptr": [
+    1653
+   ],
+   "jp": "「そこまでだ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

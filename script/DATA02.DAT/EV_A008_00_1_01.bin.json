@@ -1,0 +1,152 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A008_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_01.bin:0001D8",
+   "ptr": [
+    43
+   ],
+   "jp": "M28",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_01.bin:0001DC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG10_103",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_01.bin:0001E8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_01.bin:0001F4",
+   "ptr": [
+    193
+   ],
+   "jp": "Tn012_19a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_01.bin:000200",
+   "ptr": [
+    293
+   ],
+   "jp": "VC012_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_01.bin:000210",
+   "ptr": [
+    313,
+    413
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_01.bin:00021C",
+   "ptr": [
+    328
+   ],
+   "jp": "「最悪！　最悪ですよ！　人を盾扱いとか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_01.bin:000248",
+   "ptr": [
+    343
+   ],
+   "jp": "VC001_001120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_01.bin:000258",
+   "ptr": [
+    363
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_01.bin:000260",
+   "ptr": [
+    378
+   ],
+   "jp": "「落ち着けよアデーレ！　信頼してるぜ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_01.bin:00028C",
+   "ptr": [
+    393
+   ],
+   "jp": "VC012_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_01.bin:00029C",
+   "ptr": [
+    428
+   ],
+   "jp": "「あ、またそういう事を！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

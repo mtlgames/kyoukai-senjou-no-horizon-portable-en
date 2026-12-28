@@ -1,0 +1,120 @@
+{
+ "sources": [
+  "DATA02.DAT/sample_taimen05.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample_taimen05.bin:0005C8",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen05.bin:0005D0",
+   "ptr": [
+    108
+   ],
+   "jp": "Tn010_00a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen05.bin:0005DC",
+   "ptr": [
+    153,
+    293,
+    428,
+    903,
+    1393,
+    1428
+   ],
+   "jp": "ミト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen05.bin:0005E4",
+   "ptr": [
+    168
+   ],
+   "jp": "今から左に移動しますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen05.bin:0005FC",
+   "ptr": [
+    308
+   ],
+   "jp": "次に下に沈みながら右に移動しますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen05.bin:000620",
+   "ptr": [
+    443
+   ],
+   "jp": "さらに上下に移動しながら左に移動しますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen05.bin:00064C",
+   "ptr": [
+    918
+   ],
+   "jp": "最後に曲線移動をしてみますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen05.bin:00066C",
+   "ptr": [
+    1408
+   ],
+   "jp": "対面の底辺が飛び出ないように\n注意が必要ですわね\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen05.bin:0006A0",
+   "ptr": [
+    1443
+   ],
+   "jp": "それではごきげんよう\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

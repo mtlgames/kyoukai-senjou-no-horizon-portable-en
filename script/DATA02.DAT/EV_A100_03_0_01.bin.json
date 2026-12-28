@@ -1,0 +1,141 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A100_03_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A100_03_0_01.bin:000248",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_03_0_01.bin:00024C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_03_0_01.bin:000258",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_03_0_01.bin:000264",
+   "ptr": [
+    243,
+    278,
+    428
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_03_0_01.bin:00026C",
+   "ptr": [
+    258
+   ],
+   "jp": "「はい、終了です！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_03_0_01.bin:000284",
+   "ptr": [
+    293
+   ],
+   "jp": "「立ってる人、新年からいいことありましたね！\n　──生き残ってますよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_03_0_01.bin:0002D0",
+   "ptr": [
+    373
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_03_0_01.bin:0002D8",
+   "ptr": [
+    388
+   ],
+   "jp": "「それ、いいことって言わない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_03_0_01.bin:0002F8",
+   "ptr": [
+    443
+   ],
+   "jp": "「しょ、しょうがないですよ！\n　昔からのルールですから！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_03_0_01.bin:000334",
+   "ptr": [
+    523
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_03_0_01.bin:00033C",
+   "ptr": [
+    538
+   ],
+   "jp": "「というか毎年、何故にこれに出ているので\n　御座ろうかなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

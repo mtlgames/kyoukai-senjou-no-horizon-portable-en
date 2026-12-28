@@ -1,0 +1,213 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_75_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_75_4_00.bin:0003F4",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_75_4_00.bin:0003F8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG26_349_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_75_4_00.bin:000404",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_75_4_00.bin:000410",
+   "ptr": [
+    243,
+    953
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_75_4_00.bin:000420",
+   "ptr": [
+    258
+   ],
+   "jp": "「──で？　喜美とミトツダイラ、浅間の三人、\n　“きみとあさまで”を仮想模造として敵扱いにした\n　シミュレータってのが、こっちにあるわけね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_75_4_00.bin:0004AC",
+   "ptr": [
+    338,
+    858
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_75_4_00.bin:0004B4",
+   "ptr": [
+    353
+   ],
+   "jp": "「IZUMOも変な訓練システムを作りますよねー……。\n　私達、ミトは別として、\n　役職持ちでもない一般人なのに」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_75_4_00.bin:000520",
+   "ptr": [
+    453
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_75_4_00.bin:000530",
+   "ptr": [
+    468
+   ],
+   "jp": "「ミトは別として、って、\n　……こっちから見ると確かに喜美も智も\n　別扱い上等ですのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_75_4_00.bin:00058C",
+   "ptr": [
+    548
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_75_4_00.bin:000594",
+   "ptr": [
+    563
+   ],
+   "jp": "「フフ、でもこれ、どんな戦闘になるのかしら？\n　半端じゃ許さないわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_75_4_00.bin:0005E0",
+   "ptr": [
+    668
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_75_4_00.bin:0005E8",
+   "ptr": [
+    683
+   ],
+   "jp": "「巫女の姉ちゃん達三人相手に交渉、\n　本来のスタイル相手に戦闘、巫女のスタイル相手に\n　戦闘……、の三連戦だとさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_75_4_00.bin:00065C",
+   "ptr": [
+    763
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_75_4_00.bin:000668",
+   "ptr": [
+    778
+   ],
+   "jp": "「……刃向かう側が勝てると思って組んでない\n　シミュレータですねコレ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_75_4_00.bin:0006B0",
+   "ptr": [
+    873
+   ],
+   "jp": "「い、いや、勝てますって！　普通ですって私達！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_75_4_00.bin:0006E4",
+   "ptr": [
+    968
+   ],
+   "jp": "「まあそれはそれとして、ネタにもなるし、\n　行く人は行ってきなさーい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

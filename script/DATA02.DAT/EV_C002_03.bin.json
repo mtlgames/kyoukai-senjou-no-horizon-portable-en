@@ -1,0 +1,304 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C002_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:000534",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:000538",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:000544",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:000550",
+   "ptr": [
+    303,
+    393,
+    483,
+    518,
+    588,
+    1273
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:00055C",
+   "ptr": [
+    318
+   ],
+   "jp": "「トーリ様、どうやらトーリ様と一緒にミッション出て\n　百倍数を超えたっぽいです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:0005B0",
+   "ptr": [
+    358,
+    448,
+    553,
+    623,
+    1178
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:0005B8",
+   "ptr": [
+    373
+   ],
+   "jp": "「マジで！？　随分とデートを重ねたな俺達！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:0005E8",
+   "ptr": [
+    408
+   ],
+   "jp": "「ええ、しつこいですねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:000604",
+   "ptr": [
+    463
+   ],
+   "jp": "「おいおい、実は嬉しかったりしねえ？\n　そこんとこどうよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:000640",
+   "ptr": [
+    498
+   ],
+   "jp": "「嬉しいという感情は無いので解りませんねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:000670",
+   "ptr": [
+    533
+   ],
+   "jp": "「そんなホライゾンといつも一緒というのは、\n　何かおかしいのでなければ、よくやるものだと、\n　そう判断出来ます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:0006E0",
+   "ptr": [
+    568
+   ],
+   "jp": "「そう？　俺、よくやってる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:000700",
+   "ptr": [
+    603
+   ],
+   "jp": "「こちらについてくる、という意味では。\n　ホライゾンは、──解りやすいキャラなので、\n　よく飽きないものです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:000770",
+   "ptr": [
+    638
+   ],
+   "jp": "「……オメエ、自己分析が凄すぎるぞ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:00079C",
+   "ptr": [
+    858
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:0007A4",
+   "ptr": [
+    873
+   ],
+   "jp": "「しかし、よく考えると、トーリ殿の方が\n　相当なキャラなので、ついていくのも連れて行くのも\n　苦労で御座るぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:000814",
+   "ptr": [
+    893
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:000820",
+   "ptr": [
+    908
+   ],
+   "jp": "「ホライゾンは基本静かだが、\n　トーリは騒ぐし叫ぶし跳ねるからなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:00086C",
+   "ptr": [
+    988
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:000874",
+   "ptr": [
+    1003
+   ],
+   "jp": "「そうですね。\n　ホライゾンが基本厳しいのは\n　トーリ君にだけですし……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:0008C0",
+   "ptr": [
+    1083
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:0008D0",
+   "ptr": [
+    1098
+   ],
+   "jp": "「つまり、問題あるのは我が王だけですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:0008FC",
+   "ptr": [
+    1193
+   ],
+   "jp": "「待てえ──！\n　これはホライゾンと俺の百回記念だぞ──！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_03.bin:00093C",
+   "ptr": [
+    1288
+   ],
+   "jp": "「まあ、\n　そういうよくある話ということでしょうねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

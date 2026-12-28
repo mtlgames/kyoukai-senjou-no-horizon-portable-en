@@ -1,0 +1,536 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A047_00_6_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000AE8",
+   "ptr": [
+    68
+   ],
+   "jp": "BG25_232",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000AF4",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000B00",
+   "ptr": [
+    173
+   ],
+   "jp": "SE232",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000B08",
+   "ptr": [
+    193
+   ],
+   "jp": "SE025",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000B10",
+   "ptr": [
+    333
+   ],
+   "jp": "VC015_000710",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000B20",
+   "ptr": [
+    353,
+    618,
+    1078,
+    1218,
+    2523,
+    2613,
+    2683,
+    2733
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000B28",
+   "ptr": [
+    368
+   ],
+   "jp": "「……一つ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000B38",
+   "ptr": [
+    548
+   ],
+   "jp": "VC019_000310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000B48",
+   "ptr": [
+    568,
+    903,
+    1128,
+    1643,
+    1693,
+    1828,
+    2453
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000B4C",
+   "ptr": [
+    583
+   ],
+   "jp": "「く…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000B58",
+   "ptr": [
+    598
+   ],
+   "jp": "VC015_000720",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000B68",
+   "ptr": [
+    633
+   ],
+   "jp": "「二つ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000B78",
+   "ptr": [
+    883
+   ],
+   "jp": "VC019_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000B88",
+   "ptr": [
+    918
+   ],
+   "jp": "「あ…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000B94",
+   "ptr": [
+    933
+   ],
+   "jp": "SE050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000B9C",
+   "ptr": [
+    1058
+   ],
+   "jp": "VC015_000730",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000BAC",
+   "ptr": [
+    1093
+   ],
+   "jp": "「……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000BB8",
+   "ptr": [
+    1108
+   ],
+   "jp": "VC019_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000BC8",
+   "ptr": [
+    1143
+   ],
+   "jp": "「全く――」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000BD8",
+   "ptr": [
+    1198
+   ],
+   "jp": "VC015_000740",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000BE8",
+   "ptr": [
+    1233
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000BF0",
+   "ptr": [
+    1408
+   ],
+   "jp": "ev25_241_01_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000C00",
+   "ptr": [
+    1443
+   ],
+   "jp": "ev25_241_01_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000C10",
+   "ptr": [
+    1623
+   ],
+   "jp": "VC019_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000C20",
+   "ptr": [
+    1658
+   ],
+   "jp": "「慣れないことをすると、これです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000C44",
+   "ptr": [
+    1673
+   ],
+   "jp": "VC019_000350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000C54",
+   "ptr": [
+    1708
+   ],
+   "jp": "「宗茂様に敗れた時と、\n　同等の装備を出すことになるとは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000C90",
+   "ptr": [
+    1768
+   ],
+   "jp": "ev25_243_03",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000C9C",
+   "ptr": [
+    1808
+   ],
+   "jp": "VC019_000360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000CAC",
+   "ptr": [
+    1843
+   ],
+   "jp": "「穿て、――“クアトロクルス”」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000CD0",
+   "ptr": [
+    1858
+   ],
+   "jp": "SE033",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000CD8",
+   "ptr": [
+    2243
+   ],
+   "jp": "BG25_420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000CE4",
+   "ptr": [
+    2263
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000CE8",
+   "ptr": [
+    2433
+   ],
+   "jp": "VC019_000370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000CF8",
+   "ptr": [
+    2468
+   ],
+   "jp": "「……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000D04",
+   "ptr": [
+    2503
+   ],
+   "jp": "VC015_000750",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000D14",
+   "ptr": [
+    2538
+   ],
+   "jp": "（ああ、成程…。二人の共通項は剣！）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000D3C",
+   "ptr": [
+    2593
+   ],
+   "jp": "VC015_000760",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000D4C",
+   "ptr": [
+    2628
+   ],
+   "jp": "（ならば、宗茂殿は剣にて誾殿を倒し、\n　だからこそ誾殿は剣にこだわる）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000D94",
+   "ptr": [
+    2663
+   ],
+   "jp": "VC015_000770",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000DA4",
+   "ptr": [
+    2698
+   ],
+   "jp": "（ならば――）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000DB4",
+   "ptr": [
+    2713
+   ],
+   "jp": "VC015_000780",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_01.bin:000DC4",
+   "ptr": [
+    2748
+   ],
+   "jp": "「これは見事な夫婦愛！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

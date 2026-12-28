@@ -1,0 +1,302 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_R013_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:0005F4",
+   "ptr": [
+    43
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:0005F8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:000604",
+   "ptr": [
+    108,
+    1138
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:000610",
+   "ptr": [
+    243
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:00061C",
+   "ptr": [
+    258
+   ],
+   "jp": "「皆様、聖連から、武蔵の国際評価成果を上げている\n　皆様に対し、評価の通神が来ています。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:000680",
+   "ptr": [
+    363
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:000688",
+   "ptr": [
+    398,
+    1103
+   ],
+   "jp": "BG99_005",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:000694",
+   "ptr": [
+    518,
+    668,
+    1368
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:0006A0",
+   "ptr": [
+    533
+   ],
+   "jp": "「武蔵の諸君、問題あるダンジョンの制圧数が\n　目標に達したな。手伝ってやるまでもなかった、\n　というと、褒めすぎか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:000718",
+   "ptr": [
+    613,
+    723,
+    998
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:000720",
+   "ptr": [
+    628
+   ],
+   "jp": "「Jud.！　褒めすぎに御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:000740",
+   "ptr": [
+    683,
+    738
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:000750",
+   "ptr": [
+    853
+   ],
+   "jp": "BG99_900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:00075C",
+   "ptr": [
+    888
+   ],
+   "jp": "null",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:000764",
+   "ptr": [
+    963
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:00076C",
+   "ptr": [
+    978
+   ],
+   "jp": "「二代！　二代！　話を停めてどうするんですか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:0007A0",
+   "ptr": [
+    1013
+   ],
+   "jp": "「おや？　何かしくじったで御座ろうか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:0007CC",
+   "ptr": [
+    1033
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:0007D4",
+   "ptr": [
+    1048
+   ],
+   "jp": "「熊の人形置くのがセオリーだけど、\n　代わりで暇なのいるかしら？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:000818",
+   "ptr": [
+    1333
+   ],
+   "jp": "イトケン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:000824",
+   "ptr": [
+    1348
+   ],
+   "jp": "「──そんな訳で、ハバナイスデイ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:00084C",
+   "ptr": [
+    1383
+   ],
+   "jp": "「ああ、ハバ……、って、馬鹿者──！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:000874",
+   "ptr": [
+    1463
+   ],
+   "jp": "ハットン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R013_00.bin:000880",
+   "ptr": [
+    1478
+   ],
+   "jp": "「ハバナイスデース」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

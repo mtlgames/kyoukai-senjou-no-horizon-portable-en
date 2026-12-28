@@ -1,0 +1,43 @@
+{
+ "sources": [
+  "DATA02.DAT/sample_bg01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample_bg01.bin:000094",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_bg01.bin:00009C",
+   "ptr": [
+    98
+   ],
+   "jp": "ミト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_bg01.bin:0000A4",
+   "ptr": [
+    113
+   ],
+   "jp": "背景を開きましたわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

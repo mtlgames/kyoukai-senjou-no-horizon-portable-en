@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0171D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0171D.map:000020",
+   "ptr": [],
+   "jp": "トーリの母方実家",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0171D.map:000060",
+   "ptr": [],
+   "jp": "「IZUMOには葵家の母方となる実家がある。\\n　届け物を預かったので、向かって欲しい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

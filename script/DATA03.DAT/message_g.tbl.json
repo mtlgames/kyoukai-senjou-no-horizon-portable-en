@@ -1,0 +1,284 @@
+{
+ "sources": [
+  "DATA03.DAT/message_g.tbl",
+  "DATA03.DAT/table.pak/message_g.tbl"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/message_g.tbl:00023A",
+   "ptr": [
+    212
+   ],
+   "jp": "%d回攻撃、%dHit、%dのダメージ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:00025C",
+   "ptr": [
+    228
+   ],
+   "jp": "攻撃は、当たらなかった",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:000275",
+   "ptr": [
+    244
+   ],
+   "jp": "攻撃を反射！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:000284",
+   "ptr": [
+    260
+   ],
+   "jp": "何も起きなかった",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:000297",
+   "ptr": [
+    276
+   ],
+   "jp": "離脱に成功した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:0002AA",
+   "ptr": [
+    292
+   ],
+   "jp": "離脱に失敗した…",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:0002BD",
+   "ptr": [
+    308
+   ],
+   "jp": "隊列が変更された",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:0002D0",
+   "ptr": [
+    324
+   ],
+   "jp": "パーティーリーダーが変更された",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:0002F1",
+   "ptr": [
+    340
+   ],
+   "jp": "正常状態に回復した",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:000306",
+   "ptr": [
+    356
+   ],
+   "jp": "回復しなかった",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:000318",
+   "ptr": [
+    372
+   ],
+   "jp": "毒状態になった",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:00032A",
+   "ptr": [
+    388
+   ],
+   "jp": "恐怖状態になった",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:00033E",
+   "ptr": [
+    404
+   ],
+   "jp": "マヒ状態になった",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:000352",
+   "ptr": [
+    420
+   ],
+   "jp": "戦闘不能状態になった",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:00036A",
+   "ptr": [
+    436
+   ],
+   "jp": "石化状態になった",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:00037E",
+   "ptr": [
+    452
+   ],
+   "jp": "姿勢制御・攻撃状態になった",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:00039C",
+   "ptr": [
+    468
+   ],
+   "jp": "姿勢制御・防御状態になった",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:0003BA",
+   "ptr": [
+    484
+   ],
+   "jp": "混乱状態になった",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:0003CE",
+   "ptr": [
+    500
+   ],
+   "jp": "睡魔状態になった",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:0003E2",
+   "ptr": [
+    516
+   ],
+   "jp": "威圧状態になった",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:0003F6",
+   "ptr": [
+    532
+   ],
+   "jp": "脱力状態になった",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:00040A",
+   "ptr": [
+    548
+   ],
+   "jp": "挑発状態になった",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_g.tbl:00041E",
+   "ptr": [
+    564
+   ],
+   "jp": "隊列が元に戻った",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

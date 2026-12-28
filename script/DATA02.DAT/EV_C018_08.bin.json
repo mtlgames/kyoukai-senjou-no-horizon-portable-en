@@ -1,0 +1,504 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C018_08.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000A58",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000A5C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000A68",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000A74",
+   "ptr": [
+    303,
+    428,
+    578,
+    728,
+    818,
+    968,
+    1023,
+    1423
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000A7C",
+   "ptr": [
+    318
+   ],
+   "jp": "「メアリ、このところでこっちの内勤を頼んだが、\n　調子はどうだ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000AC0",
+   "ptr": [
+    338,
+    393,
+    913,
+    1328,
+    1478,
+    2148,
+    2298
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000AC8",
+   "ptr": [
+    353
+   ],
+   "jp": "「Jud.、諸処の勉強をさせて頂いてまして、\n　有り難いですね。教導院のある艦なので、\n　皆様のフォローも頂きやすいですし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000B40",
+   "ptr": [
+    408
+   ],
+   "jp": "「私の方は、御茶など淹れて、\n　皆様や点蔵様の帰りを待つしか出来ず、すみません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000B94",
+   "ptr": [
+    443
+   ],
+   "jp": "「最近、うちの連中が早く戻ってくるように\n　なったのはそのせいか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000BDC",
+   "ptr": [
+    523
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000BE8",
+   "ptr": [
+    538
+   ],
+   "jp": "「御仕事終了です！\n　メアリさん、今日の御菓子は何ですか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000C28",
+   "ptr": [
+    593
+   ],
+   "jp": "「アデーレ……、お前なあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000C44",
+   "ptr": [
+    673,
+    763
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000C50",
+   "ptr": [
+    688
+   ],
+   "jp": "「ハイ！　今日のブリティッシュティータイニュ……、\n　噛んだよ！　というか今日の名物は何！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000CB0",
+   "ptr": [
+    743,
+    1343
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000CC0",
+   "ptr": [
+    778
+   ],
+   "jp": "「あ！　メアリが正純になった！\n　点蔵泣くね！　絶対泣くね！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000D04",
+   "ptr": [
+    833
+   ],
+   "jp": "「どーいう意味だ一体」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000D1C",
+   "ptr": [
+    928
+   ],
+   "jp": "「まあまあ正純様、御茶の用意は出来てますから、\n　中で一息していきませんか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000D6C",
+   "ptr": [
+    983
+   ],
+   "jp": "「あー……、うん。\n　確かに仕事の後の一息は入れたいな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000DA8",
+   "ptr": [
+    1038
+   ],
+   "jp": "「しかし、クロスユナイトは何やってるんだ？\n　すぐ来ればいいものを」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000DF0",
+   "ptr": [
+    1118
+   ],
+   "jp": "イトケン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000DFC",
+   "ptr": [
+    1133
+   ],
+   "jp": "「点蔵君なら、いつも一番最後に来るよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000E28",
+   "ptr": [
+    1213
+   ],
+   "jp": "ネンジ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000E30",
+   "ptr": [
+    1228
+   ],
+   "jp": "「点蔵が来たら、メアリの帰る時間と、\n　そんな流れもあるからな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000E74",
+   "ptr": [
+    1438
+   ],
+   "jp": "「Jud.、──クロスユナイトも、\n　変なところで気を回すなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000EB4",
+   "ptr": [
+    1493
+   ],
+   "jp": "「点蔵様らしいと思いますけど、\n　最近はすぐ帰らないで、\n　一緒に皆さんといるんですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000F10",
+   "ptr": [
+    1613
+   ],
+   "jp": "BG13_319",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000F1C",
+   "ptr": [
+    1778,
+    2533
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000F24",
+   "ptr": [
+    1793
+   ],
+   "jp": "「そりゃすぐ帰ったら通神帯にソッコで\n　いろいろ流されるもんねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000F68",
+   "ptr": [
+    1813,
+    2588
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000F70",
+   "ptr": [
+    1828
+   ],
+   "jp": "「テンゾー、気づくのちょっと遅かったよねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000FA4",
+   "ptr": [
+    1948
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000FB0",
+   "ptr": [
+    2113
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:000FB8",
+   "ptr": [
+    2128
+   ],
+   "jp": "「じゃ、メアリ、私の方でお湯の用意出来ましたので、\n　そっちはお任せします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:001008",
+   "ptr": [
+    2163
+   ],
+   "jp": "「Jud.、では皆様。──お疲れ様でした。\n　また明日も宜しくお願いいたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:001058",
+   "ptr": [
+    2243
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:001060",
+   "ptr": [
+    2258
+   ],
+   "jp": "「──こういう挨拶を、\n　点蔵だけ抜きってのがミソねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:00109C",
+   "ptr": [
+    2313
+   ],
+   "jp": "「──点蔵様には、寝る前に言いますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:0010C8",
+   "ptr": [
+    2548
+   ],
+   "jp": "「……あの馬鹿、早く来た方がいいんじゃない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_08.bin:0010F8",
+   "ptr": [
+    2603
+   ],
+   "jp": "「あはは、結局、皆一緒になるね、その調子だと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_08_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_08_4_01.bin:000234",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_08_4_01.bin:000238",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_129",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_08_4_01.bin:000244",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_08_4_01.bin:000250",
+   "ptr": [
+    243,
+    373,
+    503
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_08_4_01.bin:000258",
+   "ptr": [
+    258
+   ],
+   "jp": "「よーし、そんなところで。いい出来さ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_08_4_01.bin:000280",
+   "ptr": [
+    338
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_08_4_01.bin:000290",
+   "ptr": [
+    353
+   ],
+   "jp": "「でもホントに、大丈夫ですの？\n　武神、壊れてますわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_08_4_01.bin:0002CC",
+   "ptr": [
+    388
+   ],
+   "jp": "「ああ、それも訓練なのさ。始めに皆で修理して、\n　それで戦闘して、次は担当者が一人で修理する。\n　そういう一環でね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_08_4_01.bin:000340",
+   "ptr": [
+    468
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_08_4_01.bin:000344",
+   "ptr": [
+    483
+   ],
+   "jp": "「そうなん、だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_08_4_01.bin:000358",
+   "ptr": [
+    518
+   ],
+   "jp": "「そういうことさ。\n　──手伝うとか、そういうのいいからな？\n　甘やかしちゃいけない時期だしさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

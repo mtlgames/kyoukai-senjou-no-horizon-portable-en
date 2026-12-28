@@ -1,0 +1,202 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A034_00_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_00.bin:000278",
+   "ptr": [
+    43
+   ],
+   "jp": "M30",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_00.bin:00027C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG19_281",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_00.bin:000288",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_00.bin:000294",
+   "ptr": [
+    298
+   ],
+   "jp": "VC016_000460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_00.bin:0002A4",
+   "ptr": [
+    318,
+    523
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_00.bin:0002A8",
+   "ptr": [
+    333
+   ],
+   "jp": "「びっくり…、中、ひろい…ね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_00.bin:0002CC",
+   "ptr": [
+    348
+   ],
+   "jp": "VC012_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_00.bin:0002DC",
+   "ptr": [
+    368,
+    453,
+    573
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_00.bin:0002E8",
+   "ptr": [
+    383
+   ],
+   "jp": "「生存閉鎖用ですからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_00.bin:000304",
+   "ptr": [
+    398
+   ],
+   "jp": "SE275",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_00.bin:00030C",
+   "ptr": [
+    433
+   ],
+   "jp": "VC012_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_00.bin:00031C",
+   "ptr": [
+    468
+   ],
+   "jp": "「とりあえず救援が来るまで待ちましょう。\n　あ、お菓子や飲み物、音楽や音ゲーもありますよ･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_00.bin:00037C",
+   "ptr": [
+    503
+   ],
+   "jp": "VC016_000470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_00.bin:00038C",
+   "ptr": [
+    538
+   ],
+   "jp": "「あ、でも。ふたよ…さん、大丈夫？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_00.bin:0003B4",
+   "ptr": [
+    553
+   ],
+   "jp": "VC012_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_00.bin:0003C4",
+   "ptr": [
+    588
+   ],
+   "jp": "「まああの人は…いろんな意味で\n　マジデンジャーなんで…じゃ、\n　防御系、固めますね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

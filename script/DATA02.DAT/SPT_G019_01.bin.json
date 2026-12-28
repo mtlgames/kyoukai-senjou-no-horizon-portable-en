@@ -1,0 +1,431 @@
+{
+ "sources": [
+  "DATA02.DAT/SPT_G019_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:000D38",
+   "ptr": [
+    1823
+   ],
+   "jp": "VC019_001140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:000D48",
+   "ptr": [
+    1838
+   ],
+   "jp": "「宗茂様。\n　一緒に帰りましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:000D6C",
+   "ptr": [
+    1883,
+    1943,
+    2003,
+    2063,
+    2123,
+    2183,
+    2243,
+    2278
+   ],
+   "jp": "VC019_001150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:000D7C",
+   "ptr": [
+    1898
+   ],
+   "jp": "「宗茂様。\n　予定変更で、訓練と参りましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:000DAC",
+   "ptr": [
+    1958
+   ],
+   "jp": "「宗茂様。\n　今日は訓練用に御弁当を\n　持参しました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:000DE4",
+   "ptr": [
+    2018
+   ],
+   "jp": "「宗茂様。\n　これからどうされます？\n　私に聞くのは無しで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:000E20",
+   "ptr": [
+    2078
+   ],
+   "jp": "「宗茂様。\n　予定を変えて外食は出来ますか？\n　仕込みが明日まで必要なのです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:000E70",
+   "ptr": [
+    2138
+   ],
+   "jp": "「宗茂様。\n　帰ったら仕込みの方を\n　手伝って頂けますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:000EAC",
+   "ptr": [
+    2198
+   ],
+   "jp": "「宗茂様。\n　帰ったら私の方の訓練に\n　付き合って頂けますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:000EEC",
+   "ptr": [
+    2258
+   ],
+   "jp": "「宗茂様。\n　帰り途中に浅間神社で術式の符を\n　買って行きましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:000F30",
+   "ptr": [
+    2293
+   ],
+   "jp": "「宗茂様。\n　帰り途中に青雷亭で\n　パンを買って行きましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:000F70",
+   "ptr": [
+    2463
+   ],
+   "jp": "VC019_001170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:000F80",
+   "ptr": [
+    2478
+   ],
+   "jp": "「宗茂様？\n　……今日は自分の方から\n　腕を外していいですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:000FC0",
+   "ptr": [
+    2523
+   ],
+   "jp": "VC019_001180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:000FD0",
+   "ptr": [
+    2538
+   ],
+   "jp": "「宗茂様。\n　いつも思うのですが、宗茂様はちょっと\n　こっちを気遣いすぎです……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:001024",
+   "ptr": [
+    2583
+   ],
+   "jp": "VC019_001190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:001034",
+   "ptr": [
+    2598
+   ],
+   "jp": "「宗茂様。\n　夕食を急ぎたいからと言って、\n　抱き上げて移動は……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:00107C",
+   "ptr": [
+    2643
+   ],
+   "jp": "VC019_001200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:00108C",
+   "ptr": [
+    2658
+   ],
+   "jp": "「宗茂様。\n　夕食の後、一緒に神啓を聞きましょう。\n　なかなか興味深い番組があるのです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:0010E4",
+   "ptr": [
+    2678
+   ],
+   "jp": "VC019_001210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:0010F4",
+   "ptr": [
+    2693
+   ],
+   "jp": "「宗茂様。\n　夕食の後、明日の仕込みがあるので、\n　先に寝ていて下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:00113C",
+   "ptr": [
+    2708
+   ],
+   "jp": "VC019_001220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:00114C",
+   "ptr": [
+    2723
+   ],
+   "jp": "「……まあ、そう言っても、いつの間にか\n　手伝われたりするのですけどね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:001198",
+   "ptr": [
+    2818,
+    2878,
+    2938,
+    2998,
+    3058,
+    3118,
+    3178,
+    3238,
+    3298,
+    3333
+   ],
+   "jp": "VC019_001130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:0011A8",
+   "ptr": [
+    2833
+   ],
+   "jp": "「もうこんな時間ですか。\n　帰り一択ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:0011D8",
+   "ptr": [
+    2893
+   ],
+   "jp": "「もうこんな時間ですか。\n　早めに帰りましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:00120C",
+   "ptr": [
+    2953
+   ],
+   "jp": "「もうこんな時間ですか。\n　夕の訓練といきたいところですが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:001250",
+   "ptr": [
+    3013
+   ],
+   "jp": "「もうこんな時間ですか。\n　随分と風の強い夜ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:001288",
+   "ptr": [
+    3073
+   ],
+   "jp": "「もうこんな時間ですか。\n　よく晴れた夜ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:0012BC",
+   "ptr": [
+    3133
+   ],
+   "jp": "「もうこんな時間ですか。\n　月の綺麗な夜ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:0012F0",
+   "ptr": [
+    3193
+   ],
+   "jp": "「もうこんな時間ですか。\n　今日は武蔵が随分と上にありますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:001330",
+   "ptr": [
+    3253
+   ],
+   "jp": "「もうこんな時間ですか。\n　……武蔵が方向を変更しつつありますね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:001378",
+   "ptr": [
+    3313
+   ],
+   "jp": "「もうこんな時間ですか。\n　夕食の用意をせねば」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G019_01.bin:0013AC",
+   "ptr": [
+    3348
+   ],
+   "jp": "「もうこんな時間ですか。\n　帰宅して整備ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

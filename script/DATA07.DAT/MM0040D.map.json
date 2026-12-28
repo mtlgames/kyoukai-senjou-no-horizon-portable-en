@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0040D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0040D.map:000020",
+   "ptr": [],
+   "jp": "出陣",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0040D.map:000060",
+   "ptr": [],
+   "jp": "「そして武蔵勢は、一部が倫敦にメアリを\\n　救出に向かい、残りはアルマダ海戦へと\\n　向かうこととなった。\\n　だが、三征西班牙側では、アルマダとして、\\n　ある策が進行していたのであった」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

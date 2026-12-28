@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0084A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0084A.map:000020",
+   "ptr": [],
+   "jp": "きみとあさまで4\"風呂場でｶﾗｵｹ!\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0084A.map:000060",
+   "ptr": [],
+   "jp": "「きみとあさまで４\\n　デートの終盤、浅間達は鈴の家が経営する\\n　湯屋の一つで息をつく。\\n　そこで始まるカラオケ合戦だが、浅間は\\n　そもそも一般向けの歌を唄えるのだろうか」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

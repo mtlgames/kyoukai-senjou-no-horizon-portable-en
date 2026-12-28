@@ -1,0 +1,489 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A004_00_2_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:0005D4",
+   "ptr": [
+    68
+   ],
+   "jp": "BG06_229_239",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:0005E4",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:0005F0",
+   "ptr": [
+    253
+   ],
+   "jp": "VC014_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000600",
+   "ptr": [
+    273,
+    453,
+    573,
+    673,
+    1193,
+    1433
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000608",
+   "ptr": [
+    288
+   ],
+   "jp": "（え、えーと、私のして欲しい事って、\n　つい、トランス状態でエロ小説みたいなものを\n　書いてしまったんですが……）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:00067C",
+   "ptr": [
+    363
+   ],
+   "jp": "VC022_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:00068C",
+   "ptr": [
+    383,
+    503,
+    623,
+    723,
+    883,
+    983,
+    1083
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:00069C",
+   "ptr": [
+    398
+   ],
+   "jp": "「浅間？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:0006A8",
+   "ptr": [
+    433
+   ],
+   "jp": "VC014_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:0006B8",
+   "ptr": [
+    468
+   ],
+   "jp": "「せ、先生、何か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:0006D0",
+   "ptr": [
+    483
+   ],
+   "jp": "VC022_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:0006E0",
+   "ptr": [
+    518
+   ],
+   "jp": "「読んでくれる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:0006F4",
+   "ptr": [
+    553
+   ],
+   "jp": "VC014_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000704",
+   "ptr": [
+    588
+   ],
+   "jp": "「だ、駄目です！\n　これは……、これ作文じゃないんです！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000740",
+   "ptr": [
+    603
+   ],
+   "jp": "VC022_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000750",
+   "ptr": [
+    638
+   ],
+   "jp": "「ほう。じゃあ、なんなの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000770",
+   "ptr": [
+    653
+   ],
+   "jp": "VC014_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000780",
+   "ptr": [
+    688
+   ],
+   "jp": "「じゃ、邪念を捉えたので、\n　それを文字にして原稿用紙に封じまして！\n　焼却炉！　焼却炉行っていいですか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:0007F0",
+   "ptr": [
+    703
+   ],
+   "jp": "VC022_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000800",
+   "ptr": [
+    738
+   ],
+   "jp": "「授業が終わったらね。……じゃ、鈴」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000828",
+   "ptr": [
+    813
+   ],
+   "jp": "VC016_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000838",
+   "ptr": [
+    833,
+    933,
+    1033,
+    1243
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:00083C",
+   "ptr": [
+    848
+   ],
+   "jp": "「あ、……はい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000850",
+   "ptr": [
+    863
+   ],
+   "jp": "VC022_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000860",
+   "ptr": [
+    898
+   ],
+   "jp": "「貴女の、読んでも大丈夫？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000880",
+   "ptr": [
+    913
+   ],
+   "jp": "VC016_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000890",
+   "ptr": [
+    948
+   ],
+   "jp": "「……だ、大丈夫です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:0008A8",
+   "ptr": [
+    963
+   ],
+   "jp": "VC022_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:0008B8",
+   "ptr": [
+    998
+   ],
+   "jp": "「自分で読める？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:0008CC",
+   "ptr": [
+    1013
+   ],
+   "jp": "VC016_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:0008DC",
+   "ptr": [
+    1048
+   ],
+   "jp": "「いえ、私、目が……\n　あの、誰か、お願い、します……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000918",
+   "ptr": [
+    1063
+   ],
+   "jp": "VC022_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000928",
+   "ptr": [
+    1098
+   ],
+   "jp": "「浅間、代わりに読んであげて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000948",
+   "ptr": [
+    1173
+   ],
+   "jp": "VC014_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000958",
+   "ptr": [
+    1208
+   ],
+   "jp": "「……いいの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:00096C",
+   "ptr": [
+    1223
+   ],
+   "jp": "VC016_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:00097C",
+   "ptr": [
+    1258
+   ],
+   "jp": "「Jud.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000988",
+   "ptr": [
+    1413
+   ],
+   "jp": "VC014_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_00.bin:000998",
+   "ptr": [
+    1448
+   ],
+   "jp": "「……代理に奏上いたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_P011_017_00.bin",
+  "DATA02.DAT/EV_P.pak/EV_P011_017_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_P011_017_00.bin:000174",
+   "ptr": [
+    58
+   ],
+   "jp": "BG00_000_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P011_017_00.bin:000180",
+   "ptr": [
+    93
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P011_017_00.bin:00018C",
+   "ptr": [
+    163
+   ],
+   "jp": "ME014",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P011_017_00.bin:000194",
+   "ptr": [
+    323
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P011_017_00.bin:0001A0",
+   "ptr": [
+    338
+   ],
+   "jp": "「喜美様の\n　友好の記録が確認出来るようになりました。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

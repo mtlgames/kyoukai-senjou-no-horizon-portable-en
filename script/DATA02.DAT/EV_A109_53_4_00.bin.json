@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_53_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_53_4_00.bin:000154",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_53_4_00.bin:000158",
+   "ptr": [
+    73
+   ],
+   "jp": "BG20_161",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_53_4_00.bin:000164",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_53_4_00.bin:000170",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "シェイクスピア",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_53_4_00.bin:000180",
+   "ptr": [
+    258
+   ],
+   "jp": "「──良く来たね。\n　ちょっと面倒かも知れないけど、\n　配役が足りないんだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_53_4_00.bin:0001CC",
+   "ptr": [
+    293
+   ],
+   "jp": "「勝つ側か負ける側か、\n　どっちか解らないだろうけど、\n　それを決めたいから、──頼むよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

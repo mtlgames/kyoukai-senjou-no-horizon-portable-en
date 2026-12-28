@@ -1,0 +1,422 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C008_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:0006D4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:0006D8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG07_106_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:0006E4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:0006F0",
+   "ptr": [
+    243,
+    598
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:0006F8",
+   "ptr": [
+    258
+   ],
+   "jp": "「あ、ナイト、何処行くんですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:00071C",
+   "ptr": [
+    338,
+    468,
+    503,
+    633,
+    943,
+    1073,
+    1143,
+    1233,
+    1323,
+    1433,
+    1598,
+    1633,
+    1688
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000724",
+   "ptr": [
+    353
+   ],
+   "jp": "「ん？　ちょっと荷物を運びに箒で役所まで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000750",
+   "ptr": [
+    433
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000758",
+   "ptr": [
+    448
+   ],
+   "jp": "「それだったら、委員会の者にやらせるが……、\n　いいのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000798",
+   "ptr": [
+    483
+   ],
+   "jp": "「Jud.、ほら、奥多摩配置になってから、\n　出場してないわけじゃん？　ビミョーに勘も\n　鈍るかもしれないからね。飛んでおこう、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000818",
+   "ptr": [
+    518
+   ],
+   "jp": "「──で、ちょっと荷物配達役をやっておこうかなあ、\n　と思ったら、いろいろ荷物あるもんだねー……。\n　月の規定飛行時間、余裕で越えるよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:0008A0",
+   "ptr": [
+    613
+   ],
+   "jp": "「お疲れ様です。でも、そういうナイトの態度、\n　トーリ君達は好ましいと思ってますよ、きっと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000900",
+   "ptr": [
+    648
+   ],
+   "jp": "「いやいや、性分だし、有り難いけど。\n　──じゃ、ちょっと行ってくるね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:00094C",
+   "ptr": [
+    663
+   ],
+   "jp": "SE225a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000954",
+   "ptr": [
+    788
+   ],
+   "jp": "SE196",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:00095C",
+   "ptr": [
+    823
+   ],
+   "jp": "BG14_027",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000968",
+   "ptr": [
+    958
+   ],
+   "jp": "「さーて、次の荷物は……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000984",
+   "ptr": [
+    1038,
+    1108,
+    1178,
+    1268,
+    1378,
+    1488,
+    1523
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:00098C",
+   "ptr": [
+    1053
+   ],
+   "jp": "「マルゴット！　荷物配達？　まだ続きそう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:0009BC",
+   "ptr": [
+    1088
+   ],
+   "jp": "「あ、ガっちゃん、聞いて聞いて、\n　──武蔵野の暫定庁舎にエロゲが定期的に\n　送られてんだけど、コレ、何だと思う？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000A30",
+   "ptr": [
+    1123
+   ],
+   "jp": "「ろくなことじゃないのは確かね。\n　あ、でも、手伝わないわよ？　だって、\n　飛んだりするのの訓練代わりなんでしょ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000AA4",
+   "ptr": [
+    1158
+   ],
+   "jp": "「Jud.、後で思い切り速度出して、\n　短距離加速の練習もするつもり」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000AE8",
+   "ptr": [
+    1193
+   ],
+   "jp": "「“海兵”達も気づいてるから、いい訓練になるわ。\n　──だけどマルゴット」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000B34",
+   "ptr": [
+    1248
+   ],
+   "jp": "「え？　何？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000B44",
+   "ptr": [
+    1283
+   ],
+   "jp": "「記録確認付き合って貰ったり、撃墜数確かめ合ったり\n　いろいろだけど、こういう仕事してると、私達が\n　如何に支えられてたか、ってのが解るわよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000BD4",
+   "ptr": [
+    1338
+   ],
+   "jp": "「確かにね。何となく、自分とその周囲を体験して、\n　一回りした感じ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000C1C",
+   "ptr": [
+    1393
+   ],
+   "jp": "「一回り？　あら、まだまだ回ってないわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000C4C",
+   "ptr": [
+    1448
+   ],
+   "jp": "「何か足りないもの、あったっけ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000C70",
+   "ptr": [
+    1503
+   ],
+   "jp": "「青雷亭本舗でタルト食べてないわ。持ち帰り！\n　──奥多摩で内勤やって二週間。\n　今までのもまとめて、ホームパーティしましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000CF0",
+   "ptr": [
+    1538
+   ],
+   "jp": "「今は、それを言いに来たの。\n　──だから手伝わないわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000D30",
+   "ptr": [
+    1613
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000D40",
+   "ptr": [
+    1648
+   ],
+   "jp": "「……うん、そうだね！\n　だったら手伝い無しで、ちょっと頑張ってくる！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_10.bin:000D8C",
+   "ptr": [
+    1703
+   ],
+   "jp": "「加速勝負で全員吹っ飛ばしてくるから、\n　──ガっちゃん待っててね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

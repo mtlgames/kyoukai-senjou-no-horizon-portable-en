@@ -1,0 +1,556 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A027_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000850",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000854",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_139",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000860",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:00086C",
+   "ptr": [
+    298
+   ],
+   "jp": "VC019_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:00087C",
+   "ptr": [
+    318,
+    548
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000880",
+   "ptr": [
+    333
+   ],
+   "jp": "「トレス・エスパニア、アルカラ・デ・エナレス\n　第三特務、立花・誾、参ります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:0008D0",
+   "ptr": [
+    368
+   ],
+   "jp": "VC003_001560",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:0008E0",
+   "ptr": [
+    388,
+    1183,
+    1233
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:0008E8",
+   "ptr": [
+    403
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:0008F0",
+   "ptr": [
+    478
+   ],
+   "jp": "VC015_000620",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000900",
+   "ptr": [
+    498
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000908",
+   "ptr": [
+    513
+   ],
+   "jp": "「正純！　その相手ならば拙者が仕る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000930",
+   "ptr": [
+    528
+   ],
+   "jp": "VC019_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000940",
+   "ptr": [
+    563
+   ],
+   "jp": "「ほう……、\n　ならば返して頂きます、私の全てを！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000978",
+   "ptr": [
+    718
+   ],
+   "jp": "VC066_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000988",
+   "ptr": [
+    738
+   ],
+   "jp": "房栄",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000990",
+   "ptr": [
+    753
+   ],
+   "jp": "「フーさん、出番よ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:0009A8",
+   "ptr": [
+    928
+   ],
+   "jp": "ev14_171_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:0009B4",
+   "ptr": [
+    963
+   ],
+   "jp": "ev14_171_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:0009C0",
+   "ptr": [
+    1143
+   ],
+   "jp": "SE262",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:0009C8",
+   "ptr": [
+    1163
+   ],
+   "jp": "VC003_001570",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:0009D8",
+   "ptr": [
+    1198
+   ],
+   "jp": "「トレス・エスパニア副会長フアナ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000A00",
+   "ptr": [
+    1213
+   ],
+   "jp": "VC003_001580",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000A10",
+   "ptr": [
+    1248
+   ],
+   "jp": "「大罪武装の使い手、八大竜王の一人！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000A38",
+   "ptr": [
+    1263
+   ],
+   "jp": "VC065_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000A48",
+   "ptr": [
+    1283,
+    1683,
+    1833,
+    2018,
+    2068
+   ],
+   "jp": "フアナ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000A50",
+   "ptr": [
+    1298
+   ],
+   "jp": "「大罪武装“嫌気の怠惰”、既に展開状態です。\n　超過駆動･･･！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000A90",
+   "ptr": [
+    1483
+   ],
+   "jp": "SE263",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000A98",
+   "ptr": [
+    1518
+   ],
+   "jp": "ev14_182",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000AA4",
+   "ptr": [
+    1663
+   ],
+   "jp": "VC065_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000AB4",
+   "ptr": [
+    1698
+   ],
+   "jp": "「…え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000AC0",
+   "ptr": [
+    1713
+   ],
+   "jp": "VC001_002150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000AD0",
+   "ptr": [
+    1733,
+    1783,
+    1883
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000AD8",
+   "ptr": [
+    1748
+   ],
+   "jp": "「おっと残念だったな。\n　こいつは俺の“リアル派”だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000B10",
+   "ptr": [
+    1763
+   ],
+   "jp": "VC001_002160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000B20",
+   "ptr": [
+    1798
+   ],
+   "jp": "「俺高いところ好きだから\n　屋上まで登ってきたんだけど･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000B5C",
+   "ptr": [
+    1813
+   ],
+   "jp": "VC065_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000B6C",
+   "ptr": [
+    1848
+   ],
+   "jp": "「･･････」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000B78",
+   "ptr": [
+    1863
+   ],
+   "jp": "VC001_002170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000B88",
+   "ptr": [
+    1898
+   ],
+   "jp": "「ちょうどいい…\n　その大罪武装、俺にくんね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000BBC",
+   "ptr": [
+    1958
+   ],
+   "jp": "ev14_190A",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000BC8",
+   "ptr": [
+    1998
+   ],
+   "jp": "VC065_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000BD8",
+   "ptr": [
+    2033
+   ],
+   "jp": "「きゃ、きゃああああああっ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000BF8",
+   "ptr": [
+    2048
+   ],
+   "jp": "VC065_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_00.bin:000C08",
+   "ptr": [
+    2083
+   ],
+   "jp": "「火事よ～～！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_03_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:00038C",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:000390",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:00039C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:0003A8",
+   "ptr": [
+    243,
+    373,
+    408,
+    533,
+    848
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:0003B0",
+   "ptr": [
+    258
+   ],
+   "jp": "「ほ、ほら、早く青梅まで行きましょう！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:0003DC",
+   "ptr": [
+    338,
+    443,
+    498,
+    568,
+    718,
+    753
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:0003E4",
+   "ptr": [
+    353
+   ],
+   "jp": "「高尾」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:0003F0",
+   "ptr": [
+    388
+   ],
+   "jp": "「あ、そ、そうですね！　高尾です！\n　高尾は天狗の住むところで天狗の御面が\n　特産品なんですよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:000454",
+   "ptr": [
+    423
+   ],
+   "jp": "「ゆるキャラ戦隊で、顔と股間に天狗面つけた\n　高尾戦隊テングメンってのが\n　最近は夜の街を警備に出て走り回ってるんです！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:0004D0",
+   "ptr": [
+    458
+   ],
+   "jp": "「アンタ高尾の方に土下座しなさい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:0004F4",
+   "ptr": [
+    513
+   ],
+   "jp": "「ねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:000500",
+   "ptr": [
+    548
+   ],
+   "jp": "「え？　あ、喜美！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:000518",
+   "ptr": [
+    583
+   ],
+   "jp": "「何ビクってしてるのよ？\n　デートったら、まず、手をつなぐものよ？\n　ほら、ミトツダイラも、向こう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:00057C",
+   "ptr": [
+    663
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:00058C",
+   "ptr": [
+    678
+   ],
+   "jp": "「え、ええ、そ、それがいいですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:0005B4",
+   "ptr": [
+    733
+   ],
+   "jp": "「浅間……。\n　アンタ、変に体重上げたり下げたりしちゃ駄目よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:0005F8",
+   "ptr": [
+    768
+   ],
+   "jp": "「この弾力は捨てがたいわ。\n　独占したいから、……そうね、\n　私達や愚弟以外にこんなことさせちゃ駄目」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_00.bin:000660",
+   "ptr": [
+    863
+   ],
+   "jp": "「な、何を訳の解らない事言ってるんですかっ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

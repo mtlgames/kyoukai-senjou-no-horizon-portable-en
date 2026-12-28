@@ -1,0 +1,241 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C007_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:0003F4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:0003F8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:000404",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:000410",
+   "ptr": [
+    243,
+    373,
+    503,
+    918
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:00041C",
+   "ptr": [
+    258
+   ],
+   "jp": "「おい、貴様ら、ちょっと困った事になった」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:000448",
+   "ptr": [
+    338,
+    788,
+    823
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:000450",
+   "ptr": [
+    353
+   ],
+   "jp": "「は？　何よ一体。\n　姉エロゲが山のように隠してあるのが\n　家族にバレたか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:0004A0",
+   "ptr": [
+    388
+   ],
+   "jp": "「馬鹿者。それはもう三日前に通過した。\n　つまりアレだ。拙僧、異端審問官になる予定だが、\n　ここのところで負けを喫しもしたろう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:000524",
+   "ptr": [
+    468
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:000530",
+   "ptr": [
+    483
+   ],
+   "jp": "「早い話が、実力不足の懸念があると？\n　君の判断かい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:00056C",
+   "ptr": [
+    518
+   ],
+   "jp": "「いや、うちの判断だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:000584",
+   "ptr": [
+    598
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:00058C",
+   "ptr": [
+    613
+   ],
+   "jp": "「それは面倒だな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:0005A4",
+   "ptr": [
+    693,
+    953
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:0005AC",
+   "ptr": [
+    708
+   ],
+   "jp": "「は？　親が反対すると何か面倒ごとがあるのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:0005E0",
+   "ptr": [
+    803
+   ],
+   "jp": "「いや、ウッキーの家、当然、家族全員半竜だから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:000614",
+   "ptr": [
+    838
+   ],
+   "jp": "「怒るとスゲー怖いというか、\n　向こうはあんまし怖くしてない\n　つもりなんだろうけど破壊力が違う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:000678",
+   "ptr": [
+    933
+   ],
+   "jp": "「役に立たないなら寝具屋を継げとか、\n　面倒でなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_01.bin:0006B4",
+   "ptr": [
+    968
+   ],
+   "jp": "「異端審問官か寝具屋か、というのも凄い選択だなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

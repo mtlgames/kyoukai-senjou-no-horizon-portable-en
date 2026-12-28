@@ -1,0 +1,130 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A033_00_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_00.bin:0001F8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_00.bin:0001FC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_058",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_00.bin:000208",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_00.bin:000214",
+   "ptr": [
+    303,
+    408
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_00.bin:00021C",
+   "ptr": [
+    318
+   ],
+   "jp": "「あら、誾、記録確認……、\n　って、倫敦でのドレイク戦じゃない。\n　何？　あんだけ暴れてまだ足りなかったの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_00.bin:00028C",
+   "ptr": [
+    338,
+    373,
+    443
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_00.bin:000290",
+   "ptr": [
+    353
+   ],
+   "jp": "「Jud.、決着がついていませんからね。記録の\n　確認が出来るなら、停められた続きもシミュレート\n　出来る筈。ちょっと見てみようと思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_00.bin:000318",
+   "ptr": [
+    388
+   ],
+   "jp": "「来られますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_00.bin:00032C",
+   "ptr": [
+    423
+   ],
+   "jp": "「いや、いいわ。\n　とりあえずアンタの方の首尾を見せてよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_00.bin:000368",
+   "ptr": [
+    458
+   ],
+   "jp": "「Jud.、では、──続きの勝負と参りましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

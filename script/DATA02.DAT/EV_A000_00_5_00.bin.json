@@ -1,0 +1,202 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A000_00_5_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_00.bin:0002A0",
+   "ptr": [
+    43
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_00.bin:0002A4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_275",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_00.bin:0002B0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_00.bin:0002BC",
+   "ptr": [
+    238
+   ],
+   "jp": "VC022_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_00.bin:0002CC",
+   "ptr": [
+    258,
+    473,
+    543
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_00.bin:0002DC",
+   "ptr": [
+    273
+   ],
+   "jp": "「コラコラ、後からやって来て勝手に寝ない。\n　生きてるのは鈴だけ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_00.bin:000324",
+   "ptr": [
+    288
+   ],
+   "jp": "SE098",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_00.bin:00032C",
+   "ptr": [
+    383
+   ],
+   "jp": "VC142_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_00.bin:00033C",
+   "ptr": [
+    403,
+    613
+   ],
+   "jp": "ヤクザ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_00.bin:000344",
+   "ptr": [
+    418
+   ],
+   "jp": "「うるせえぞ、オメエら！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_00.bin:000360",
+   "ptr": [
+    453
+   ],
+   "jp": "VC022_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_00.bin:000370",
+   "ptr": [
+    488
+   ],
+   "jp": "「あらあら、魔神族も地に落ちたわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_00.bin:000398",
+   "ptr": [
+    523
+   ],
+   "jp": "VC022_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_00.bin:0003A8",
+   "ptr": [
+    558
+   ],
+   "jp": "「んじゃ皆、これから実技。\n　魔神族の倒し方、よーく見てなさい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_00.bin:0003EC",
+   "ptr": [
+    593
+   ],
+   "jp": "VC142_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_00.bin:0003FC",
+   "ptr": [
+    628
+   ],
+   "jp": "「てめえ～～！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

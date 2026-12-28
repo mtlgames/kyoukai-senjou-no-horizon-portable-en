@@ -1,0 +1,195 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C005_07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C005_07.bin:0002A8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_07.bin:0002AC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG15_158",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_07.bin:0002B8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_07.bin:0002C4",
+   "ptr": [
+    303,
+    373,
+    443,
+    548,
+    583,
+    618
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_07.bin:0002D0",
+   "ptr": [
+    318
+   ],
+   "jp": "「……随分と久しぶりだ、ハワード卿。\n　まさかここを、再会の場所に選ぶとは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_07.bin:000320",
+   "ptr": [
+    338,
+    408,
+    478,
+    513
+   ],
+   "jp": "ハワード",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_07.bin:00032C",
+   "ptr": [
+    353
+   ],
+   "jp": "「それがまた、懐かしさというものでして。\n　貴方にはまだ理解出来ないものかも\n　しれませんがね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_07.bin:00038C",
+   "ptr": [
+    388
+   ],
+   "jp": "「いえ、ノスタルジアとて商品価値となるものだ。\n　我が事としては無理かも知れませんが、\n　他人事としては理解が出来る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_07.bin:000404",
+   "ptr": [
+    423
+   ],
+   "jp": "「成程。ならば貴方にもいずれ、\n　そういうものが得られるのかも\n　しれませんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_07.bin:000454",
+   "ptr": [
+    458
+   ],
+   "jp": "「そのときは、私を相手に\n　ノスタルジアの商売を\n　してくれるのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_07.bin:00049C",
+   "ptr": [
+    493
+   ],
+   "jp": "「商人と盗人は世界で最古の職業。\n　世界の何処にだっています」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_07.bin:0004DC",
+   "ptr": [
+    528
+   ],
+   "jp": "「私じゃなくても他の誰かが、\n　思いがけない形で貸し借りをする\n　ことになるかもしれませんよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_07.bin:00053C",
+   "ptr": [
+    563
+   ],
+   "jp": "「ならばハワード卿。\n　貴方のノスタルジアを、ここにいる\n　商人と取引することは可能か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_07.bin:000598",
+   "ptr": [
+    598
+   ],
+   "jp": "「折角、英国に再訪し、\n　懐かしい商売敵と再会したのだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_07.bin:0005D4",
+   "ptr": [
+    633
+   ],
+   "jp": "「あの輸送艦で茶でも飲みながら、\n　英国の今について聞いてみたいものだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

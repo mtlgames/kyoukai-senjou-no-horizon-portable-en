@@ -1,0 +1,363 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A046_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:0004B0",
+   "ptr": [
+    43
+   ],
+   "jp": "M15",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:0004B4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG24_112_116_119_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:0004C8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:0004D4",
+   "ptr": [
+    338
+   ],
+   "jp": "ev24_180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:0004E0",
+   "ptr": [
+    358
+   ],
+   "jp": "SE067",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:0004E8",
+   "ptr": [
+    408
+   ],
+   "jp": "VC070_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:0004F8",
+   "ptr": [
+    428,
+    563,
+    778,
+    928,
+    1068
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:000504",
+   "ptr": [
+    443
+   ],
+   "jp": "「抜けただと…！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:00051C",
+   "ptr": [
+    503
+   ],
+   "jp": "ev24_181_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:000528",
+   "ptr": [
+    543
+   ],
+   "jp": "VC070_000430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:000538",
+   "ptr": [
+    578
+   ],
+   "jp": "「それは何だ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:00054C",
+   "ptr": [
+    593
+   ],
+   "jp": "SE066",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:000554",
+   "ptr": [
+    628
+   ],
+   "jp": "VC006_001410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:000564",
+   "ptr": [
+    648,
+    828,
+    878,
+    978,
+    1138
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:00056C",
+   "ptr": [
+    663
+   ],
+   "jp": "「これが、\n　EXカリバー・コールブランドにござる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:0005A0",
+   "ptr": [
+    758
+   ],
+   "jp": "VC070_000440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:0005B0",
+   "ptr": [
+    793
+   ],
+   "jp": "「…コールブランド！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:0005CC",
+   "ptr": [
+    808
+   ],
+   "jp": "VC006_001420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:0005DC",
+   "ptr": [
+    843
+   ],
+   "jp": "「２つのEXカリバーが精霊界より与えられた剣で\n　あるのなら、折れたコールブランドを補修するのは、\n　やはり精霊界に御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:000658",
+   "ptr": [
+    858
+   ],
+   "jp": "VC006_001430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:000668",
+   "ptr": [
+    893
+   ],
+   "jp": "「つまり、それは地脈の中であり、\n　EXカリバー・カリバーンが放つ\n　光りの中で御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:0006C0",
+   "ptr": [
+    908
+   ],
+   "jp": "VC070_000450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:0006D0",
+   "ptr": [
+    943
+   ],
+   "jp": "「では、カリバーンはコールブランドを保管するための\n　鍵だったというのか！？　この鍵で扉を開き、\n　コールブランドを取り出せと…！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:000758",
+   "ptr": [
+    958
+   ],
+   "jp": "VC006_001440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:000768",
+   "ptr": [
+    993
+   ],
+   "jp": "「そのことに気づいたものを王として認めよう、と、\n　そういうことで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:0007B4",
+   "ptr": [
+    1048
+   ],
+   "jp": "VC070_000460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:0007C4",
+   "ptr": [
+    1083
+   ],
+   "jp": "「……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:0007D0",
+   "ptr": [
+    1118
+   ],
+   "jp": "VC006_001450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_01.bin:0007E0",
+   "ptr": [
+    1153
+   ],
+   "jp": "「さあ、対のEXカリバーはここに抜かれ申した！\n　王にふさわしい２人を、英国はいかがする！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

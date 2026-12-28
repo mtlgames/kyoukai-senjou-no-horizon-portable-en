@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0045C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0045C.map:000020",
+   "ptr": [],
+   "jp": "再戦！ﾐﾄﾂﾀﾞｲﾗ対ｳｵﾙｼﾝｶﾞﾑ",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0045C.map:000060",
+   "ptr": [],
+   "jp": "「倫敦市街、突入する点蔵達の護衛をしていた\\n　ミトツダイラは、自分を狙う気配に気づき、\\n　自然公園と市街の合間で離脱する。\\n　敵の正体は、ウオルシンガムであった」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

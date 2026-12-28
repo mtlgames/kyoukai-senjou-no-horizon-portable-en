@@ -1,0 +1,807 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A000_00_5_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000A34",
+   "ptr": [
+    43
+   ],
+   "jp": "M21",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000A38",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_275",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000A44",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000A50",
+   "ptr": [
+    238
+   ],
+   "jp": "VC022_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000A60",
+   "ptr": [
+    258,
+    858,
+    1128,
+    2243,
+    2383
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000A70",
+   "ptr": [
+    273
+   ],
+   "jp": "「はい、最初の実技終了。次は…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000A94",
+   "ptr": [
+    288
+   ],
+   "jp": "VC001_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000AA4",
+   "ptr": [
+    308
+   ],
+   "jp": "声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000AA8",
+   "ptr": [
+    323
+   ],
+   "jp": "「おいおい、皆、何やってんの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000ACC",
+   "ptr": [
+    508
+   ],
+   "jp": "VC014_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000ADC",
+   "ptr": [
+    528,
+    1888
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000AE4",
+   "ptr": [
+    543
+   ],
+   "jp": "「トーリ君…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000AF4",
+   "ptr": [
+    558
+   ],
+   "jp": "VC001_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000B04",
+   "ptr": [
+    578,
+    628,
+    698,
+    748,
+    928,
+    1258,
+    1308,
+    1538,
+    1678,
+    1728,
+    1778,
+    2048,
+    2193,
+    2313
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000B0C",
+   "ptr": [
+    593
+   ],
+   "jp": "「うん、俺俺。\n　ってなんだよ皆。\n　俺、葵・トーリはここにいるぜ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000B54",
+   "ptr": [
+    608
+   ],
+   "jp": "VC001_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000B64",
+   "ptr": [
+    643
+   ],
+   "jp": "「しっかし皆、こんな所で奇遇だな。\n　やっぱ皆も並んだのかよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000BA8",
+   "ptr": [
+    678
+   ],
+   "jp": "VC001_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000BB8",
+   "ptr": [
+    713
+   ],
+   "jp": "「今日発売されたR元服（１５）のエロゲ\n　“ぬるはちっ！”。これ超泣かせるらしくて\n　初回限定が朝から行列でさあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000C2C",
+   "ptr": [
+    728
+   ],
+   "jp": "VC001_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000C3C",
+   "ptr": [
+    763
+   ],
+   "jp": "「俺、今日帰宅したらこれPCにインストールして、\n　涙ポロポロこぼしながらエロいことするんだ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000C9C",
+   "ptr": [
+    838
+   ],
+   "jp": "VC022_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000CAC",
+   "ptr": [
+    873
+   ],
+   "jp": "「おいこら君、何か変なもの見えてない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000CD8",
+   "ptr": [
+    908
+   ],
+   "jp": "VC001_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000CE8",
+   "ptr": [
+    943
+   ],
+   "jp": "「うん、今はこれだな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000D04",
+   "ptr": [
+    958
+   ],
+   "jp": "SE226",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000D0C",
+   "ptr": [
+    1023
+   ],
+   "jp": "ev01_323",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000D18",
+   "ptr": [
+    1108
+   ],
+   "jp": "VC022_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000D28",
+   "ptr": [
+    1143
+   ],
+   "jp": "「！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000D34",
+   "ptr": [
+    1238
+   ],
+   "jp": "VC001_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000D44",
+   "ptr": [
+    1273
+   ],
+   "jp": "「あのさ、皆、ちょっと聞いてくれ。\n　前々から話してたと思うんだけど…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000D90",
+   "ptr": [
+    1288
+   ],
+   "jp": "VC001_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000DA0",
+   "ptr": [
+    1323
+   ],
+   "jp": "「明日、俺、コクろうと思うわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000DC0",
+   "ptr": [
+    1338
+   ],
+   "jp": "VC004_000075",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000DD0",
+   "ptr": [
+    1358
+   ],
+   "jp": "一同",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000DD8",
+   "ptr": [
+    1373
+   ],
+   "jp": "「…え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000DE4",
+   "ptr": [
+    1448
+   ],
+   "jp": "VC017_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000DF4",
+   "ptr": [
+    1468,
+    1608,
+    1998
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000DFC",
+   "ptr": [
+    1483
+   ],
+   "jp": "「フフフ愚弟。いきなり出てきてコクり予告とは、\n　エロゲの包み持ってる人間の台詞じゃないわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000E5C",
+   "ptr": [
+    1518
+   ],
+   "jp": "VC001_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000E6C",
+   "ptr": [
+    1553
+   ],
+   "jp": "「おいおい、姉ちゃん！　明日コクるから、\n　これはエロゲ卒業のために買ってきたんだぜ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000EC8",
+   "ptr": [
+    1588
+   ],
+   "jp": "VC017_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000ED8",
+   "ptr": [
+    1623
+   ],
+   "jp": "「じゃあ愚弟、\n　相手は誰かゲロしなさい、さあ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000F0C",
+   "ptr": [
+    1658
+   ],
+   "jp": "VC001_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000F1C",
+   "ptr": [
+    1693
+   ],
+   "jp": "「馬っ鹿、知ってるだろう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000F3C",
+   "ptr": [
+    1708
+   ],
+   "jp": "VC001_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000F4C",
+   "ptr": [
+    1743
+   ],
+   "jp": "「…ホライゾンだよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000F64",
+   "ptr": [
+    1758
+   ],
+   "jp": "VC001_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000F74",
+   "ptr": [
+    1793
+   ],
+   "jp": "「明日で十年目なんだ、\n　ホライゾンがいなくなってから。\n　だから、明日コクって来る。もう逃げねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000FD8",
+   "ptr": [
+    1868
+   ],
+   "jp": "VC014_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000FE8",
+   "ptr": [
+    1903
+   ],
+   "jp": "「…トーリ君…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:000FFC",
+   "ptr": [
+    1978
+   ],
+   "jp": "VC017_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:00100C",
+   "ptr": [
+    2013
+   ],
+   "jp": "「じゃあ愚弟、今日はいろいろ準備の日よね。\n　そして、今日が最後の普通の日？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:00105C",
+   "ptr": [
+    2028
+   ],
+   "jp": "VC001_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:00106C",
+   "ptr": [
+    2063
+   ],
+   "jp": "「安心しなよ、姉ちゃん。\n　俺は何にも出来ねえけど、高望みは忘れねえから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:0010B8",
+   "ptr": [
+    2078
+   ],
+   "jp": "SE255",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:0010C0",
+   "ptr": [
+    2173
+   ],
+   "jp": "VC001_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:0010D0",
+   "ptr": [
+    2208
+   ],
+   "jp": "「先生、今の聞いてたかよ？　俺の恥ずかしい話！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:001104",
+   "ptr": [
+    2223
+   ],
+   "jp": "VC022_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:001114",
+   "ptr": [
+    2258
+   ],
+   "jp": "「…人間って怒りが頂点に達すると\n　音が聞こえなくなるんだけど？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:001158",
+   "ptr": [
+    2293
+   ],
+   "jp": "VC001_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:001168",
+   "ptr": [
+    2328
+   ],
+   "jp": "「おいおい先生、もう一度だけ言うぞ。\n　…今日が終わって無事明日になったら、\n　俺、コクりに行くんだ…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:0011D0",
+   "ptr": [
+    2363
+   ],
+   "jp": "VC022_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:0011E0",
+   "ptr": [
+    2398
+   ],
+   "jp": "「よっしゃあ、死亡フラグゲット―――！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_5_01.bin:00120C",
+   "ptr": [
+    2413
+   ],
+   "jp": "SE023",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

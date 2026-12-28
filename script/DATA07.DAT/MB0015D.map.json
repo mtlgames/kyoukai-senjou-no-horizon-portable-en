@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0015D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0015D.map:000020",
+   "ptr": [],
+   "jp": "安芸究極ボス\"話せば解る\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0015D.map:000060",
+   "ptr": [],
+   "jp": "「ガリレオ教授が副長から第二特務に\\n　移行する際、新規戦士団を獲得した。\\n　その力を模擬戦として試したいそうなので、\\n　本気の勝負と覚悟して臨まれたし」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

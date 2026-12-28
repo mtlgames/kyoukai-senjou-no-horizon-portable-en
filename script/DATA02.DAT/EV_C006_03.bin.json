@@ -1,0 +1,308 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C006_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:0004C8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:0004CC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:0004D8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:0004E4",
+   "ptr": [
+    303,
+    373,
+    478,
+    1013,
+    1163
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:0004EC",
+   "ptr": [
+    318
+   ],
+   "jp": "「……出場を重ねてみても、\n　三河の状況が随分と変わったと、\n　そうとしか言えぬで御座るな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:00054C",
+   "ptr": [
+    338,
+    408,
+    443,
+    808
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:000554",
+   "ptr": [
+    353
+   ],
+   "jp": "「地脈が、湾を中心に随分と\n　落ち込んだというか、歪みましたね。\n　代わりに怪異の発生率は下がりました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:0005BC",
+   "ptr": [
+    388
+   ],
+   "jp": "「そのあたりの情報、\n　これからも取得してきた方が\n　よう御座ろうか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:000604",
+   "ptr": [
+    423
+   ],
+   "jp": "「まあ、折々に、で大丈夫だと思います。\n　三河も危険な場所ですからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:00064C",
+   "ptr": [
+    458
+   ],
+   "jp": "「点蔵君が無理をする場所は、\n　別にあると思いますよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:000684",
+   "ptr": [
+    493
+   ],
+   "jp": "「……Jud.。\n　しかし、三河がこうなってしまうと、\n　関東行きのルートなども面倒に御座るなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:0006E4",
+   "ptr": [
+    573,
+    608,
+    643,
+    678,
+    713,
+    863,
+    918
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:0006EC",
+   "ptr": [
+    588
+   ],
+   "jp": "「そのあたりは、こちらの領分だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:000710",
+   "ptr": [
+    623
+   ],
+   "jp": "「P.A.Odaと交渉するか、\n　またはP.A.Odaを含む他国を\n　強引に抜けていくか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:000760",
+   "ptr": [
+    658
+   ],
+   "jp": "「まあ、いずれ決めるさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:00077C",
+   "ptr": [
+    693
+   ],
+   "jp": "「今回、クロスユナイトが\n　拾ってきてくれた情報から、\n　三河以東のルートの見当をつけてみる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:0007DC",
+   "ptr": [
+    728
+   ],
+   "jp": "「これからも、必要に応じて頼むぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:000800",
+   "ptr": [
+    823
+   ],
+   "jp": "「正純、先ほど同じような事を\n　点蔵君に言ったばかりです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:00083C",
+   "ptr": [
+    878
+   ],
+   "jp": "「そうなのか。\n　あー、すまんな。ただ、それくらい\n　有用に捉えてると言うことなんだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:000894",
+   "ptr": [
+    933
+   ],
+   "jp": "「これからも宜しく頼むぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:0008B0",
+   "ptr": [
+    1028
+   ],
+   "jp": "「……Jud.。\n　こちらこそ、で御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:0008DC",
+   "ptr": [
+    1108
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:0008E4",
+   "ptr": [
+    1123
+   ],
+   "jp": "「そうそう、\n　頼りにしてっから宜しくなー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_03.bin:000914",
+   "ptr": [
+    1178
+   ],
+   "jp": "「くっそおー！\n　最後に変なの来た！　来たで御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

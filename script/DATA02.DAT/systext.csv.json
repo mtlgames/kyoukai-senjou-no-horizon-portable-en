@@ -1,0 +1,117 @@
+{
+ "sources": [
+  "DATA02.DAT/systext.csv"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/systext.csv:000019",
+   "ptr": [],
+   "jp": "境界線上のホライゾン PORTABLE",
+   "en": "",
+   "max": null,
+   "box": "system",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/systext.csv:000067",
+   "ptr": [],
+   "jp": "セーブできませんでした。",
+   "en": "",
+   "max": null,
+   "box": "system",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/systext.csv:0000AE",
+   "ptr": [],
+   "jp": "セーブデータをセーブできませんでした。\\n\\nセーブを終了しますか？",
+   "en": "",
+   "max": null,
+   "box": "system",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/systext.csv:000131",
+   "ptr": [],
+   "jp": "セーブが中断されました。\\n\\nセーブを終了しますか？",
+   "en": "",
+   "max": null,
+   "box": "system",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/systext.csv:00019F",
+   "ptr": [],
+   "jp": "記録メディアの空き容量が不足しています。\\nセーブデータをセーブするには、\\n記録メディアに2000KB以上の空き容量が\\n必要です。\\nセーブを終了しますか？",
+   "en": "",
+   "max": null,
+   "box": "system",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/systext.csv:000297",
+   "ptr": [],
+   "jp": "記録メディアのセーブデータを削除しますか？",
+   "en": "",
+   "max": null,
+   "box": "system",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/systext.csv:0002FD",
+   "ptr": [],
+   "jp": "ロードできませんでした。",
+   "en": "",
+   "max": null,
+   "box": "system",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/systext.csv:000344",
+   "ptr": [],
+   "jp": "セーブデータが壊れています。\\n",
+   "en": "",
+   "max": null,
+   "box": "system",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/systext.csv:000393",
+   "ptr": [],
+   "jp": "セーブデータをロードできませんでした。\\n\\nロードを終了しますか？",
+   "en": "",
+   "max": null,
+   "box": "system",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/systext.csv:000416",
+   "ptr": [],
+   "jp": "ロードが中断されました。\\n\\nロードを終了しますか？",
+   "en": "",
+   "max": null,
+   "box": "system",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/systext.csv:000489",
+   "ptr": [],
+   "jp": "セーブを終了しますか？",
+   "en": "",
+   "max": null,
+   "box": "system",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

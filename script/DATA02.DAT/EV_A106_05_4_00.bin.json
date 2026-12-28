@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A106_05_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A106_05_4_00.bin:000244",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_05_4_00.bin:000248",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_054r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_05_4_00.bin:000254",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_05_4_00.bin:000260",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "極東戦士団女子",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_05_4_00.bin:000270",
+   "ptr": [
+    258
+   ],
+   "jp": "「はい、では今まで通り、\n　私達が立てこもる建物をルールに従って\n　解放して下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_05_4_00.bin:0002C4",
+   "ptr": [
+    293
+   ],
+   "jp": "「こっちはスポーツマンシップに則り、頑張ります！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_05_4_00.bin:0002F8",
+   "ptr": [
+    423
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_05_4_00.bin:000304",
+   "ptr": [
+    438
+   ],
+   "jp": "「……完全にスポーツですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_05_4_00.bin:000324",
+   "ptr": [
+    518
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_05_4_00.bin:00032C",
+   "ptr": [
+    533
+   ],
+   "jp": "「……間違いなく、そのノリで御座るなコレ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

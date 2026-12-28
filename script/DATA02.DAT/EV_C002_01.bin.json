@@ -1,0 +1,330 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C002_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:000518",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:00051C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG00_003_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:000528",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:000534",
+   "ptr": [
+    303,
+    373,
+    443,
+    688,
+    758,
+    1078,
+    1208,
+    1243
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:000540",
+   "ptr": [
+    318
+   ],
+   "jp": "「さてトーリ様、ホライゾン、レベルが\n　三十路倍数となり、見事な学生人生を歩んでいると\n　思うのですが、さて、どうでしょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:0005BC",
+   "ptr": [
+    338,
+    408,
+    498,
+    723
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:0005C4",
+   "ptr": [
+    353
+   ],
+   "jp": "「いやオメエ、どうでしょう、\n　って言われたって、どうよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:000604",
+   "ptr": [
+    388
+   ],
+   "jp": "「そうですね。\n　とりあえず祝ったりするなら、どうされますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:000648",
+   "ptr": [
+    423
+   ],
+   "jp": "「そりゃあまあ、祝うならまずは青雷亭とか──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:000678",
+   "ptr": [
+    458
+   ],
+   "jp": "「トーリ様、自分の職場で自分で料理作って\n　祝ってどうするのですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:0006C0",
+   "ptr": [
+    513
+   ],
+   "jp": "「え！？　別に俺や浅間が厨房入って和洋合わせて\n　作ってやるよ！　任せとけ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:000710",
+   "ptr": [
+    593
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:000718",
+   "ptr": [
+    608
+   ],
+   "jp": "「──あの、何で私が頭数入ってるんですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:000748",
+   "ptr": [
+    703
+   ],
+   "jp": "「──和洋合わせるためです。確かに浅間様の料理も\n　合わせてならば“あり”ですな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:00079C",
+   "ptr": [
+    738
+   ],
+   "jp": "「だろ？　あとはネイトのところから肉とか\n　持ってきて貰うか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:0007E0",
+   "ptr": [
+    773
+   ],
+   "jp": "「確かに、シロジロ様のところから取り寄せるより\n　安心ですね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:000824",
+   "ptr": [
+    853
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:000830",
+   "ptr": [
+    868
+   ],
+   "jp": "「ハイッ、何か失礼な事言ったね今！\n　うちは高いけどボるよ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:000874",
+   "ptr": [
+    948,
+    983
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:00087C",
+   "ptr": [
+    963
+   ],
+   "jp": "「だから駄目なんじゃない？\n　──あ、ホライゾンの祝いなら、私達も行くわ。\n　魔女のデザートくらいは出せるのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:0008F0",
+   "ptr": [
+    998
+   ],
+   "jp": "「ホライゾン、良くないデザートと悪いデザート、\n　どっちがいい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:000934",
+   "ptr": [
+    1093
+   ],
+   "jp": "「両方頂きましょう。見て判断します」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:00095C",
+   "ptr": [
+    1173
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:000964",
+   "ptr": [
+    1188
+   ],
+   "jp": "「毎度思うけど、ホライゾン、男前だよねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:000994",
+   "ptr": [
+    1223
+   ],
+   "jp": "「成程、つまり学生として男前度が上がったと、\n　そう考えて良さそうですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_01.bin:0009E0",
+   "ptr": [
+    1258
+   ],
+   "jp": "「ホライゾン、これからも男前度を上げていく\n　所存であります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

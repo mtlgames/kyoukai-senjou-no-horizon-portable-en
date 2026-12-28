@@ -1,0 +1,739 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C014_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000D84",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000D88",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000D94",
+   "ptr": [
+    108,
+    993
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000DA0",
+   "ptr": [
+    243,
+    393,
+    503,
+    613,
+    888,
+    1128,
+    1183,
+    1373,
+    1428,
+    1463,
+    1518,
+    1623,
+    1678,
+    1788,
+    1843,
+    1898,
+    1953,
+    2178,
+    2268,
+    2418,
+    2568,
+    2693,
+    2843,
+    2898,
+    2968,
+    3038,
+    3093,
+    3163,
+    3218,
+    3273,
+    3363,
+    3398
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000DA8",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、今日の内勤終了、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000DC8",
+   "ptr": [
+    338,
+    448,
+    558,
+    648,
+    1318,
+    1553,
+    1588,
+    1713,
+    2363,
+    2788,
+    2933,
+    3003,
+    3128,
+    3308
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000DD0",
+   "ptr": [
+    353
+   ],
+   "jp": "「おーい、浅間ー、何か食わせて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000DF4",
+   "ptr": [
+    408
+   ],
+   "jp": "「また直球勝負で来ましたね……。\n　青雷亭にはいかないんですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000E38",
+   "ptr": [
+    463
+   ],
+   "jp": "「和食が食いたいんだわ。\n　姉ちゃんも最近、こっちじゃん？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000E78",
+   "ptr": [
+    518
+   ],
+   "jp": "「確かに、……忙しくなってきて、帰りに何処か寄ろう、\n　って余裕がちょっと無くなってますからね。帰り道で\n　寄れる場所を考えると、うちか、鈴さんところですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000F18",
+   "ptr": [
+    573
+   ],
+   "jp": "「いや、俺は道順じゃなくて浅間の飯がいいの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000F48",
+   "ptr": [
+    628
+   ],
+   "jp": "「……そんな事言っても、\n　フツーのものしか出ませんよ？　うち」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000F8C",
+   "ptr": [
+    663
+   ],
+   "jp": "「んー……、頼むー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000FA4",
+   "ptr": [
+    778
+   ],
+   "jp": "BG99_900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000FB0",
+   "ptr": [
+    813
+   ],
+   "jp": "null",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000FB8",
+   "ptr": [
+    903
+   ],
+   "jp": "「……ええと、小皿も用意して、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000FDC",
+   "ptr": [
+    958
+   ],
+   "jp": "BG03_003",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:000FE8",
+   "ptr": [
+    1143
+   ],
+   "jp": "「──はい、トーリ君、夕食の用意、出来ましたよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:00101C",
+   "ptr": [
+    1198
+   ],
+   "jp": "「トーリ君？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:00102C",
+   "ptr": [
+    1333,
+    1803
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:00103C",
+   "ptr": [
+    1388
+   ],
+   "jp": "「寝ちゃってますか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:001058",
+   "ptr": [
+    1443
+   ],
+   "jp": "「ふふ、寝てるときは可愛いんですけどねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:001088",
+   "ptr": [
+    1478
+   ],
+   "jp": "「あ、……意外と鼻が高い……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:0010A8",
+   "ptr": [
+    1533
+   ],
+   "jp": "「……トーリ君ー？　起きないと冷めますよ──？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:0010DC",
+   "ptr": [
+    1568
+   ],
+   "jp": "「ん……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:0010E8",
+   "ptr": [
+    1603
+   ],
+   "jp": "「浅間ー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:0010F8",
+   "ptr": [
+    1638
+   ],
+   "jp": "「……寝言？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:001108",
+   "ptr": [
+    1693
+   ],
+   "jp": "「……ええと何です？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:001120",
+   "ptr": [
+    1728
+   ],
+   "jp": "「……頑張るからさあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:001138",
+   "ptr": [
+    1858
+   ],
+   "jp": "「──大丈夫、手伝いますよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:001158",
+   "ptr": [
+    1913
+   ],
+   "jp": "「頑張らないで、\n　と言っても頑張っちゃうんでしょうけどね。\n　……だから、私も頑張れるし、手伝いますよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:0011C4",
+   "ptr": [
+    1968
+   ],
+   "jp": "「だから……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:0011D4",
+   "ptr": [
+    2123,
+    2213,
+    2513
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:0011DC",
+   "ptr": [
+    2138
+   ],
+   "jp": "「和食の匂いがするわ──！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:0011FC",
+   "ptr": [
+    2193
+   ],
+   "jp": "「きゃああああ！？　いきなり何です喜美は！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:00122C",
+   "ptr": [
+    2228
+   ],
+   "jp": "「くんくんくんくん！　愚弟の匂いもするわ！\n　そこね！？　まさか浅間、\n　愚弟を和食で頂く気だったの！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:001298",
+   "ptr": [
+    2283
+   ],
+   "jp": "「しーまーせーん、って。──あ、トーリ君？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:0012C8",
+   "ptr": [
+    2378
+   ],
+   "jp": "「──あ？　……ああ、悪い悪い、\n　マジ寝でオチてたっぽい。やべえ、\n　オートで経験値稼いでたエロRPGが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:001338",
+   "ptr": [
+    2433
+   ],
+   "jp": "「相変わらずですねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:001354",
+   "ptr": [
+    2528
+   ],
+   "jp": "「フフ、でも、二人で夕食タイムだったの？\n　小皿も二枚ずつ用意して」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:00139C",
+   "ptr": [
+    2583
+   ],
+   "jp": "「い、いや、だって、見てるだけって、\n　出来る訳無いじゃ無いですか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:0013E4",
+   "ptr": [
+    2708
+   ],
+   "jp": "「あ！　喜美！　何処へ行くんです！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:00140C",
+   "ptr": [
+    2803
+   ],
+   "jp": "「あー、……浅間、飯～」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:001428",
+   "ptr": [
+    2858
+   ],
+   "jp": "「もう……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:001438",
+   "ptr": [
+    2913
+   ],
+   "jp": "「仕方ないですね。食べて泉入ったら、\n　上まで送って行きますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:00147C",
+   "ptr": [
+    2948
+   ],
+   "jp": "「あ、うん、そんな感じで頼む。\n　あと、明日用に通神関係見ておいてくれるか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:0014CC",
+   "ptr": [
+    2983
+   ],
+   "jp": "「契約関係も、ちょっと使い方が荒いので、\n　補充しておきますね。あとは──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:00151C",
+   "ptr": [
+    3018
+   ],
+   "jp": "「夕飯だし、“歌のベスト重箱”でも見るか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:001548",
+   "ptr": [
+    3053
+   ],
+   "jp": "「……行儀悪いけど、\n　まあ、時間が時間がそうですしね。\n　そうしましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:001598",
+   "ptr": [
+    3108
+   ],
+   "jp": "「ん──……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:0015A8",
+   "ptr": [
+    3143
+   ],
+   "jp": "「どうしたんだ？　浅間」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:0015C4",
+   "ptr": [
+    3178
+   ],
+   "jp": "「いえ、……何だか、いつも通りですよね、って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:0015F4",
+   "ptr": [
+    3233
+   ],
+   "jp": "「これからもいろいろあって、たくさん要らんこととか\n　あると思うんですけど……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:001648",
+   "ptr": [
+    3288
+   ],
+   "jp": "「トーリ君はどんどん先行ってくださいね？\n　──何かあったら、仕方ないですね、\n　って言いながら私が手助けしますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:0016C0",
+   "ptr": [
+    3323
+   ],
+   "jp": "「……うん。浅間にしか、そういうの頼めないしな。\n　そうする」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:001700",
+   "ptr": [
+    3378
+   ],
+   "jp": "「そうそう、……そのつもりで、\n　気兼ねなく好きなことして下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_10.bin:001744",
+   "ptr": [
+    3413
+   ],
+   "jp": "「私の方も、そういうトーリ君を助けていくの、\n　楽しいですから、ね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

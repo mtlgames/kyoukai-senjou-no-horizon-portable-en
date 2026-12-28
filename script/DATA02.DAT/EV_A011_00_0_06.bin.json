@@ -1,0 +1,165 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A011_00_0_06.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_06.bin:000210",
+   "ptr": [
+    43
+   ],
+   "jp": "M34",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_06.bin:000214",
+   "ptr": [
+    73
+   ],
+   "jp": "BG12_168",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_06.bin:000220",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_06.bin:00022C",
+   "ptr": [
+    298
+   ],
+   "jp": "VC001_001750",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_06.bin:00023C",
+   "ptr": [
+    318,
+    418
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_06.bin:000244",
+   "ptr": [
+    333
+   ],
+   "jp": "「平行線だ。だから俺も言う、\n　……オマエは人の命を持っていないじゃないか、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_06.bin:000298",
+   "ptr": [
+    348
+   ],
+   "jp": "VC002_000450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_06.bin:0002A8",
+   "ptr": [
+    368,
+    468
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_06.bin:0002B4",
+   "ptr": [
+    383
+   ],
+   "jp": "「平行線ですね。だから、ホライゾンは言います。\n　……ホライゾンには人の魂があると」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_06.bin:00030C",
+   "ptr": [
+    398
+   ],
+   "jp": "VC001_001760",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_06.bin:00031C",
+   "ptr": [
+    433
+   ],
+   "jp": "「オマエは死を望むんだろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_06.bin:00033C",
+   "ptr": [
+    448
+   ],
+   "jp": "VC002_000460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_06.bin:00034C",
+   "ptr": [
+    483
+   ],
+   "jp": "「ホライゾンは生きていたいです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

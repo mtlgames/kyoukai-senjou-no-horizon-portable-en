@@ -1,0 +1,367 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_79_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000584",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000588",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000594",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:0005A0",
+   "ptr": [
+    243,
+    1188
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:0005A8",
+   "ptr": [
+    258
+   ],
+   "jp": "「おーし、よくやった！　出来るもんだなあ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:0005DC",
+   "ptr": [
+    338,
+    953,
+    988,
+    1223,
+    1258
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:0005EC",
+   "ptr": [
+    353
+   ],
+   "jp": "「IZUMOの人達も驚いてたわねえ。\n　ホント、よく殴り合ったもんだわ。\n　身内でやってたら偉いことになってたわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:00065C",
+   "ptr": [
+    433
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000664",
+   "ptr": [
+    448
+   ],
+   "jp": "「ええ、思った以上にひどい展開でしたね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000694",
+   "ptr": [
+    528
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:0006A4",
+   "ptr": [
+    543
+   ],
+   "jp": "「でも、これ、\n　訓練とレア以外に何の意味がありますの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:0006E0",
+   "ptr": [
+    623,
+    658,
+    693
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:0006E8",
+   "ptr": [
+    638
+   ],
+   "jp": "「それ以上を望むのも何だけどさ、\n　単純に言えば武蔵側へのフィードバックだろうさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000740",
+   "ptr": [
+    673
+   ],
+   "jp": "「今後、あたしたち以外の戦士団の装備、戦術、\n　そして武蔵のそれらに対する強化策、」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000798",
+   "ptr": [
+    708
+   ],
+   "jp": "「そういったものへの情報として、\n　最前線で勝ってきた連中のデータは重要さ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:0007E8",
+   "ptr": [
+    788,
+    823,
+    858,
+    1023,
+    1058,
+    1093
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:0007F4",
+   "ptr": [
+    803
+   ],
+   "jp": "「Jud.、──単純に言いまして、\n　もし私どもが皆様の戦術と能力を理解、再現\n　出来るならば、出力関係の調整にもよりますが、」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000870",
+   "ptr": [
+    838
+   ],
+   "jp": "「皆様の代理として戦場の一翼を担う事が出来ます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:0008A4",
+   "ptr": [
+    873
+   ],
+   "jp": "「勿論、私どもは前線に出られませんので、\n　防御系の手助けが中心となりますが。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000900",
+   "ptr": [
+    968
+   ],
+   "jp": "「──将来の武蔵のための情報蓄積。\n　それを叶える情報処理は、」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000944",
+   "ptr": [
+    1003
+   ],
+   "jp": "「武蔵に任せるだけではなく、\n　IZUMOの巨大な施設を用いた方が早い、\n　ってわけ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000998",
+   "ptr": [
+    1038
+   ],
+   "jp": "「……とはいえ、皆様も感じておられました通り、\n　内容は確実ではありません。\n　精査のやり直しなども必要かと思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000A10",
+   "ptr": [
+    1073
+   ],
+   "jp": "「そこから逆算すると、\n　皆様の情報から得た分のフィードバックは、」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000A58",
+   "ptr": [
+    1108
+   ],
+   "jp": "「関東、有明に到着後にまとめていくことが\n　出来るかと。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000A9C",
+   "ptr": [
+    1203
+   ],
+   "jp": "「関東かー……。今が聖連によって欧州航路を\n　ぐるぐるしてるわけだから、\n　気が長い話だなー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000B00",
+   "ptr": [
+    1238
+   ],
+   "jp": "「ま、そんなわけで。\n　欧州航路を使って自分達を鍛えたり、\n　積み重ねていけるのはいいことだわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000B60",
+   "ptr": [
+    1273
+   ],
+   "jp": "「時期を見たらIZUMOにそれを提出するのも手ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000B90",
+   "ptr": [
+    1353
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_79_4_01.bin:000B98",
+   "ptr": [
+    1368
+   ],
+   "jp": "「先は長いが、することはある、か。\n　──じゃあ無為では無いわけだし、\n　やってみようか、皆」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

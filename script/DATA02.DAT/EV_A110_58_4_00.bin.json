@@ -1,0 +1,115 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_58_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_58_4_00.bin:0001EC",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_58_4_00.bin:0001F0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_58_4_00.bin:0001FC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_58_4_00.bin:000208",
+   "ptr": [
+    243
+   ],
+   "jp": "“武蔵野”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_58_4_00.bin:000214",
+   "ptr": [
+    258
+   ],
+   "jp": "「……そういうわけで“武蔵”様からの依頼で\n　皆様と模擬戦をすることになりました。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_58_4_00.bin:000274",
+   "ptr": [
+    338
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_58_4_00.bin:000284",
+   "ptr": [
+    353
+   ],
+   "jp": "「あー、そういう訳じゃしょうがないかー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_58_4_00.bin:0002B4",
+   "ptr": [
+    433
+   ],
+   "jp": "“奥多摩”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_58_4_00.bin:0002C0",
+   "ptr": [
+    448
+   ],
+   "jp": "「そういう訳じゃしょうがないかと\n　判断出来ますね……。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

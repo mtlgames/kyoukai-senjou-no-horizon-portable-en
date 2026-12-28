@@ -1,0 +1,84 @@
+{
+ "sources": [
+  "DATA02.DAT/sample_bg02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample_bg02.bin:0004CC",
+   "ptr": [
+    43,
+    133,
+    398,
+    648,
+    933
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_bg02.bin:0004D4",
+   "ptr": [
+    58,
+    198,
+    448,
+    698,
+    1013
+   ],
+   "jp": "bg_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_bg02.bin:0004DC",
+   "ptr": [
+    73,
+    248,
+    498,
+    748,
+    1093
+   ],
+   "jp": "bg_002",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_bg02.bin:0004E4",
+   "ptr": [
+    88,
+    298,
+    548,
+    1173
+   ],
+   "jp": "bg_006",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_bg02.bin:0004EC",
+   "ptr": [
+    103,
+    348,
+    598
+   ],
+   "jp": "bg_007",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

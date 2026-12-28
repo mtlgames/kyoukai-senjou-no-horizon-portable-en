@@ -1,0 +1,208 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C006_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C006_02.bin:000340",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_02.bin:000344",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_02.bin:000350",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_02.bin:00035C",
+   "ptr": [
+    303,
+    448,
+    483,
+    683,
+    773
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_02.bin:000364",
+   "ptr": [
+    318
+   ],
+   "jp": "「……ここで、トーリ殿が\n　ミトツダイラ殿の胸を揉んだのも、\n　もはや過去の事に御座るなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_02.bin:0003C0",
+   "ptr": [
+    358,
+    413,
+    538,
+    593,
+    628,
+    718
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_02.bin:0003D0",
+   "ptr": [
+    373
+   ],
+   "jp": "「……いきなりそういう振りは\n　無しにしませんの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_02.bin:000408",
+   "ptr": [
+    428
+   ],
+   "jp": "「ただ、第一特務、\n　こんなところで何してますの？\n　当時のことを思い返しに？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_02.bin:000458",
+   "ptr": [
+    463
+   ],
+   "jp": "「いや、当時のことを記録にまとめる\n　必要があるので御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_02.bin:000498",
+   "ptr": [
+    498
+   ],
+   "jp": "「ネシンバラ殿が現場の記録はまとめて\n　御座るが、後のまとめは自分ら\n　第一班の仕事で御座るし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_02.bin:0004F8",
+   "ptr": [
+    553
+   ],
+   "jp": "「第一特務は\n　大変ですわねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_02.bin:000520",
+   "ptr": [
+    608
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_02.bin:000530",
+   "ptr": [
+    643
+   ],
+   "jp": "「私が胸を貸した記録、\n　まさか後世に残しますの？\n　抹消出来ませんの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_02.bin:00057C",
+   "ptr": [
+    698
+   ],
+   "jp": "「な、何言ってるで御座るか！\n　自分がフラれたとか、そういう記録だって\n　鋼の意思で残さねばならんので御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_02.bin:0005EC",
+   "ptr": [
+    733
+   ],
+   "jp": "「それ、言ってて悲しくなりませんの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_02.bin:000614",
+   "ptr": [
+    788
+   ],
+   "jp": "「まあ、そうやって\n　人類の歴史は進んでいくので\n　御座るよ、多分……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

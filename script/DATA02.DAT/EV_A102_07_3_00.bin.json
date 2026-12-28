@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_07_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_07_3_00.bin:0001B0",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_3_00.bin:0001B4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_155r_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_3_00.bin:0001C0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_3_00.bin:0001CC",
+   "ptr": [
+    243,
+    373
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_3_00.bin:0001DC",
+   "ptr": [
+    258
+   ],
+   "jp": "「はーい、じゃあ前に続いて今回も要石による浄化ね？\n　手を抜かずに行くのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_3_00.bin:00022C",
+   "ptr": [
+    338
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_3_00.bin:000234",
+   "ptr": [
+    353
+   ],
+   "jp": "「接地だけで三河が正されるなら、安いものだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_3_00.bin:000264",
+   "ptr": [
+    388
+   ],
+   "jp": "「おうおう、じゃあしっかりやってもらわないとね。\n　──ハイ、スタート！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

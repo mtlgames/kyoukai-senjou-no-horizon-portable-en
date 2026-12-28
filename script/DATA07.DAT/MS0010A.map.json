@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0010A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0010A.map:000020",
+   "ptr": [],
+   "jp": "アデーレ対砲撃",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0010A.map:000060",
+   "ptr": [],
+   "jp": "「そしてホライゾン奪還戦が始まる。\\n　三河西側のルートで行く武蔵勢は聖連側の\\n　地上砲撃を前にすることとなった。\\n　あわや、というところで皆の盾になったのは\\n　アデーレの機動殻であった」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

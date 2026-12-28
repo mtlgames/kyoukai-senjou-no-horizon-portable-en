@@ -1,0 +1,180 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_14_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_01.bin:000304",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_01.bin:000308",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_058",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_01.bin:000314",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_01.bin:000320",
+   "ptr": [
+    323,
+    513
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_01.bin:000328",
+   "ptr": [
+    338
+   ],
+   "jp": "「……つーか、雲抜けたら\n　ヘヴンエリア・ヴィーヴルとか、\n　どんなギャグよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_01.bin:000378",
+   "ptr": [
+    358,
+    678
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_01.bin:000380",
+   "ptr": [
+    373
+   ],
+   "jp": "「究極ボス級のがいきなりだもんねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_01.bin:0003A8",
+   "ptr": [
+    453,
+    548,
+    583,
+    713
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_01.bin:0003B8",
+   "ptr": [
+    468
+   ],
+   "jp": "「はは、何事もいい経験よ。\n　そう思った方が何もかも得よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_01.bin:0003F8",
+   "ptr": [
+    528
+   ],
+   "jp": "「はいはい。──で、先生、結局昨夜、\n　私達が雲の中から帰ってきた後、どうなったの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_01.bin:000450",
+   "ptr": [
+    563
+   ],
+   "jp": "「Jud.、“見下し魔山”とは\n　武蔵側で回線が持てたわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_01.bin:000488",
+   "ptr": [
+    598
+   ],
+   "jp": "「“見下し魔山”の方から、\n　武蔵の新型フレームのライセンスとか、\n　いろいろ持ち込みあったみたい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_01.bin:0004EC",
+   "ptr": [
+    693
+   ],
+   "jp": "「ああ、何だかんだで\n　ライセンス生産は機密事項多いもんね。武蔵も\n　コレで魔術都市化が可能になったわけだ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_01.bin:00055C",
+   "ptr": [
+    728
+   ],
+   "jp": "「そういうこと。まあ、\n　向こうは向こうで今後も動いていくようだけど、\n　交流持てるなんてレアねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

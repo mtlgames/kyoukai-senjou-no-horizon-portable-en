@@ -1,0 +1,477 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A038_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000504",
+   "ptr": [
+    43
+   ],
+   "jp": "M06",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000508",
+   "ptr": [
+    73
+   ],
+   "jp": "BG20_161",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000514",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000520",
+   "ptr": [
+    298
+   ],
+   "jp": "VC070_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000530",
+   "ptr": [
+    318,
+    763,
+    813,
+    863,
+    913,
+    983,
+    1033,
+    1173
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:00053C",
+   "ptr": [
+    333
+   ],
+   "jp": "「どうなのだ、武蔵の副会長」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:00055C",
+   "ptr": [
+    368
+   ],
+   "jp": "VC003_002010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:00056C",
+   "ptr": [
+    388,
+    458,
+    543,
+    593,
+    643,
+    693,
+    1083,
+    1223
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000574",
+   "ptr": [
+    403
+   ],
+   "jp": "「Jud.、もはや極東は、暫定支配を\n　解除することを辞さない。なぜならば、\n　私たちの長が、もう決めてしまったのです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:0005E8",
+   "ptr": [
+    438
+   ],
+   "jp": "VC003_002020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:0005F8",
+   "ptr": [
+    473
+   ],
+   "jp": "「誰が一番強いのか、やってみようじゃないか、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:00062C",
+   "ptr": [
+    488
+   ],
+   "jp": "M23",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000630",
+   "ptr": [
+    523
+   ],
+   "jp": "VC003_002030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000640",
+   "ptr": [
+    558
+   ],
+   "jp": "「武蔵は、大罪武装を返却した教導院、国家、\n　そして非保有国に対し、\n　同盟を結ぶ用意がある」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:0006A0",
+   "ptr": [
+    573
+   ],
+   "jp": "VC003_002040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:0006B0",
+   "ptr": [
+    608
+   ],
+   "jp": "「つまり、大罪武装を返却した国や、\n　持たない国の味方となり…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:0006F4",
+   "ptr": [
+    623
+   ],
+   "jp": "VC003_002050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000704",
+   "ptr": [
+    658
+   ],
+   "jp": "「戦力均衡の崩れを、\n　武蔵自らが補填するということだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000740",
+   "ptr": [
+    673
+   ],
+   "jp": "VC003_002060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000750",
+   "ptr": [
+    708
+   ],
+   "jp": "「妖精女王、この同盟の第一相手として、\n　英国・オクスフォード教導院を選びたい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:0007A4",
+   "ptr": [
+    743
+   ],
+   "jp": "VC070_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:0007B4",
+   "ptr": [
+    778
+   ],
+   "jp": "「――断る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:0007C4",
+   "ptr": [
+    793
+   ],
+   "jp": "VC070_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:0007D4",
+   "ptr": [
+    828
+   ],
+   "jp": "「その同盟に魅力があるのは認めよう。しかし、\n　空を自由に移動でき、強力なステルスシステムを\n　有する武蔵は危険な存在だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000850",
+   "ptr": [
+    843
+   ],
+   "jp": "VC070_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000860",
+   "ptr": [
+    878
+   ],
+   "jp": "「もし、武蔵が国家の主権を持ち出して\n　他国を極東から追い出そうとするならば…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:0008B4",
+   "ptr": [
+    893
+   ],
+   "jp": "VC070_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:0008C4",
+   "ptr": [
+    928
+   ],
+   "jp": "「我々は武蔵に対して総攻撃を開始し、\n　この場において殲滅する。――構えろ、諸兄」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000918",
+   "ptr": [
+    963
+   ],
+   "jp": "VC070_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000928",
+   "ptr": [
+    998
+   ],
+   "jp": "「さて、すべての判断をくだす前に聞こう。\n　貴様らは未熟な思想で他国に混乱を\n　もたらしに行くのだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:00098C",
+   "ptr": [
+    1013
+   ],
+   "jp": "VC070_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:00099C",
+   "ptr": [
+    1048
+   ],
+   "jp": "「それを認めろと、同盟しろというなら、\n　その見返りは何だ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:0009DC",
+   "ptr": [
+    1063
+   ],
+   "jp": "VC003_002070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:0009EC",
+   "ptr": [
+    1098
+   ],
+   "jp": "「Jud.、英国を、武蔵の貿易拠点にします。\n　武蔵は貿易によって\n　英国を強化する手伝いをしたいと考えている」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000A58",
+   "ptr": [
+    1153
+   ],
+   "jp": "VC070_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000A68",
+   "ptr": [
+    1188
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000A70",
+   "ptr": [
+    1203
+   ],
+   "jp": "VC003_002080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_1_00.bin:000A80",
+   "ptr": [
+    1238
+   ],
+   "jp": "「どうだろう妖精女王、\n　もう少し、話をしてみないか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

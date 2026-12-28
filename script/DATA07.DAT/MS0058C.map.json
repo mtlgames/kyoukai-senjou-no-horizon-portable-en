@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0058C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0058C.map:000020",
+   "ptr": [],
+   "jp": "祭りの準備",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0058C.map:000060",
+   "ptr": [],
+   "jp": "「武蔵はIZUMOに入る前に、艦の補修準備として\\n　破損箇所を搬出していた。\\n　その手伝いとして、皆も動かねばならない」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

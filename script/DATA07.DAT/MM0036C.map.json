@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0036C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0036C.map:000020",
+   "ptr": [],
+   "jp": "会議",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0036C.map:000060",
+   "ptr": [],
+   "jp": "「女装が出たりもしたが、会議は開始された。\\n　それは相対戦の結果を理由に武蔵の危険性を\\n　掲げ、”保護”することで武蔵を英国に\\n　足止めしようという英国の策を、\\n　どのようにして解除するか、から始まった」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0079D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0079D.map:000020",
+   "ptr": [],
+   "jp": "安芸・補給",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0079D.map:000060",
+   "ptr": [],
+   "jp": "「安芸での補給は主に流体燃料である。\\n　大拠点として、充実した補給が得られるが、\\n　敵地であることも理解せねばならない」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

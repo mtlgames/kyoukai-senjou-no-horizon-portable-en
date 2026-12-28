@@ -1,0 +1,429 @@
+{
+ "sources": [
+  "DATA02.DAT/SPT_G015_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:000E88",
+   "ptr": [
+    1743,
+    1803,
+    1838,
+    2023,
+    2083,
+    2118,
+    2303,
+    2378,
+    2413,
+    2573,
+    2633,
+    2693,
+    2768,
+    2828,
+    2888,
+    2948,
+    3008,
+    3043,
+    3213,
+    3273,
+    3333,
+    3393,
+    3453,
+    3513,
+    3573,
+    3633,
+    3668
+   ],
+   "jp": "VC015_001330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:000E98",
+   "ptr": [
+    1758
+   ],
+   "jp": "「Jud.！\n　ホライゾン様、青雷亭行きで御座るか？\n　拙者、護衛につくで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:000EE8",
+   "ptr": [
+    1818
+   ],
+   "jp": "「Jud.！\n　ホライゾン様、御帰還で御座るか？\n　拙者、護衛につくで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:000F34",
+   "ptr": [
+    1853
+   ],
+   "jp": "「Jud.！\n　ホライゾン様、鈴殿の湯屋経由で帰るで御座るか？\n　拙者、護衛につくで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:000F8C",
+   "ptr": [
+    2038
+   ],
+   "jp": "「Jud.！\n　正純、青雷亭で食事して帰らぬか？\n　少々、次の試験が面倒で御座ってな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:000FE4",
+   "ptr": [
+    2098
+   ],
+   "jp": "「Jud.！\n　正純、少々、どこかで一息入れて帰らぬか？\n　腹が減ってるで御座ろう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:001038",
+   "ptr": [
+    2133
+   ],
+   "jp": "「Jud.！\n　正純、鈴殿の湯屋経由で帰りに御座るな？\n　ならば拙者も行くで御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:00108C",
+   "ptr": [
+    2318
+   ],
+   "jp": "「Jud.！\n　喜美殿、青雷亭で食事して帰るので？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:0010C0",
+   "ptr": [
+    2333
+   ],
+   "jp": "「だったら拙者も同道致す。\n　少々、歩法で聞きたいことが御座ってな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:00110C",
+   "ptr": [
+    2393
+   ],
+   "jp": "「Jud.！\n　喜美殿、浅間殿とミトツダイラ様と帰りに御座るか。\n　次のライブ、期待して御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:00116C",
+   "ptr": [
+    2428
+   ],
+   "jp": "「Jud.！\n　喜美殿、鈴殿の湯屋経由で帰りに御座るな？\n　磨いてあげる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:0011B4",
+   "ptr": [
+    2443
+   ],
+   "jp": "「よく解らんが、拙者も行くで御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:0011DC",
+   "ptr": [
+    2588
+   ],
+   "jp": "「Jud.！\n　今日は皆、青雷亭に寄って帰るで御座るか？\n　拙者も？　──Jud.に御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:001230",
+   "ptr": [
+    2648
+   ],
+   "jp": "「Jud.！\n　今日は皆、鈴殿の湯屋に寄って帰るで御座るか？\n　拙者も？　──楽しみに御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:00128C",
+   "ptr": [
+    2708
+   ],
+   "jp": "「Jud.！\n　今日は皆、ミトツダイラ様の焼き肉屋に\n　寄って帰るで御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:0012D8",
+   "ptr": [
+    2723
+   ],
+   "jp": "「拙者も？　──頑張るで御座るよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:001300",
+   "ptr": [
+    2783
+   ],
+   "jp": "「Jud.！\n　今日は皆、浅間神社に寄って帰るで御座るか？\n　拙者も？　──契約更新に御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:00135C",
+   "ptr": [
+    2843
+   ],
+   "jp": "「Jud.！\n　今日は皆、橋上でダベって行くで御座るか？\n　拙者も？　──作戦会議に御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:0013B8",
+   "ptr": [
+    2903
+   ],
+   "jp": "「Jud.！\n　今日は皆、ここで解散に御座るか。\n　──ではまた明日、さらばに御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:00140C",
+   "ptr": [
+    2963
+   ],
+   "jp": "「Jud.！\n　今日は皆、訓練で御座るな？\n　拙者の用意？　──万端に御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:001458",
+   "ptr": [
+    3023
+   ],
+   "jp": "「Jud.！\n　今日は皆、訓練で御座るか？\n　拙者が指導を？　──Jud.に御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:0014A4",
+   "ptr": [
+    3058
+   ],
+   "jp": "「Jud.！\n　今日は皆、学食で一息に御座るな？\n　拙者も？　──何か出るので御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:0014FC",
+   "ptr": [
+    3153
+   ],
+   "jp": "VC015_001340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:00150C",
+   "ptr": [
+    3168
+   ],
+   "jp": "「Jud.！\n　気をつけて帰られよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:001530",
+   "ptr": [
+    3228
+   ],
+   "jp": "「Jud.！\n　帰りには警護隊をつけようか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:00155C",
+   "ptr": [
+    3288
+   ],
+   "jp": "「Jud.！\n　こちらは夜間訓練に御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:001588",
+   "ptr": [
+    3348
+   ],
+   "jp": "「Jud.！\n　今日は風呂入って寝るに御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:0015B8",
+   "ptr": [
+    3408
+   ],
+   "jp": "「Jud.！\n　今日は肉食って風呂入って寝るで御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:0015F0",
+   "ptr": [
+    3468
+   ],
+   "jp": "「Jud.！\n　今日は草食って風呂入って寝るで御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:001628",
+   "ptr": [
+    3528
+   ],
+   "jp": "「Jud.！\n　今日は魚食って風呂入って寝るで御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:001660",
+   "ptr": [
+    3588
+   ],
+   "jp": "「Jud.！\n　途中まで帰り道、同道するで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:001690",
+   "ptr": [
+    3648
+   ],
+   "jp": "「Jud.！\n　今日は自己練して帰るで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G015_01.bin:0016BC",
+   "ptr": [
+    3683
+   ],
+   "jp": "「Jud.！\n　今日は青雷亭に寄って帰るで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

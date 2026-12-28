@@ -1,0 +1,215 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A108_53_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A108_53_4_01.bin:0003DC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_53_4_01.bin:0003E0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_53_4_01.bin:0003EC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_53_4_01.bin:0003F8",
+   "ptr": [
+    303,
+    393,
+    663
+   ],
+   "jp": "フローレス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_53_4_01.bin:000404",
+   "ptr": [
+    318
+   ],
+   "jp": "「あー、負けたけどいい勝負！　鍛え直さないと！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_53_4_01.bin:000438",
+   "ptr": [
+    338,
+    493,
+    928
+   ],
+   "jp": "ペデロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_53_4_01.bin:000440",
+   "ptr": [
+    353
+   ],
+   "jp": "「そうだな、妹よ、我々にはまだ上がある。\n　そういうことだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_53_4_01.bin:000480",
+   "ptr": [
+    408
+   ],
+   "jp": "「兄貴、たまにはいいこと言うんだね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_53_4_01.bin:0004AC",
+   "ptr": [
+    508
+   ],
+   "jp": "「……では、第三特務、これにて！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_53_4_01.bin:0004D0",
+   "ptr": [
+    588
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_53_4_01.bin:0004D4",
+   "ptr": [
+    603
+   ],
+   "jp": "「Jud.、──皆様にも宜しく。\n　こちらで楽しくやってます、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_53_4_01.bin:000514",
+   "ptr": [
+    678
+   ],
+   "jp": "「じゃ、ムネさん、また今度」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_53_4_01.bin:000534",
+   "ptr": [
+    758
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_53_4_01.bin:00053C",
+   "ptr": [
+    773
+   ],
+   "jp": "「ええ、また機会あったら、お手合わせを」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_53_4_01.bin:000568",
+   "ptr": [
+    893
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_53_4_01.bin:000570",
+   "ptr": [
+    908
+   ],
+   "jp": "「確かに、いい勝負だった。またいずれ、勝負しよう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_53_4_01.bin:0005A4",
+   "ptr": [
+    943
+   ],
+   "jp": "「ああ、次も楽しみだ。その次も、と行きたいな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

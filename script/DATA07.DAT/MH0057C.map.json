@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0057C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0057C.map:000020",
+   "ptr": [],
+   "jp": "武神の修復と訓練",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0057C.map:000060",
+   "ptr": [],
+   "jp": "「戦闘や、長時間運用の疲弊によって、\\n　作業用武神の故障率が上がってきた。\\n　IZUMO製の部品を堺で調達出来たので、\\n　短時間ながらその補修に務めたい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

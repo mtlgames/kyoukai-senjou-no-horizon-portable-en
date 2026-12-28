@@ -1,0 +1,395 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C017_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:0005DC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:0005E0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:0005EC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:0005F8",
+   "ptr": [
+    183,
+    358,
+    748,
+    1103,
+    1193,
+    1438
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:000600",
+   "ptr": [
+    198
+   ],
+   "jp": "「ほら、喜美、大丈夫ですから、もう出て下さいよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:000634",
+   "ptr": [
+    218,
+    253,
+    323,
+    393,
+    488,
+    618,
+    783,
+    913,
+    1138,
+    1343
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:00063C",
+   "ptr": [
+    233
+   ],
+   "jp": "「え？　まだちょっとこのあたり、\n　留めがテンション足りなくない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:000684",
+   "ptr": [
+    268
+   ],
+   "jp": "「それと、こっちの食い込ませ方が足りなくて\n　緩んでるわね。んー……、鈴？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:0006D4",
+   "ptr": [
+    288
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:0006D8",
+   "ptr": [
+    303
+   ],
+   "jp": "「ん。だ、大丈夫、ちょっと絞める、よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:000704",
+   "ptr": [
+    338
+   ],
+   "jp": "「あんっ。──あ、そこそこ、いい感じいい感じ。\n　そこよ──！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:000748",
+   "ptr": [
+    373
+   ],
+   "jp": "「き、喜美は変な声出さないで下さいっ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:000770",
+   "ptr": [
+    408
+   ],
+   "jp": "「フフ、でも充分ね。最後の合わせも出来たし──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:0007A4",
+   "ptr": [
+    503
+   ],
+   "jp": "「フフ、そういうところで遊び人衣装、どうかしら？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:0007D8",
+   "ptr": [
+    583,
+    653,
+    878
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:0007E0",
+   "ptr": [
+    598
+   ],
+   "jp": "「おお！　──姉ちゃん、本格的だな！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:00080C",
+   "ptr": [
+    633
+   ],
+   "jp": "「そう？　愚弟、こういうの、好き？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:000834",
+   "ptr": [
+    668
+   ],
+   "jp": "「うんうん、格好良いし、俺も着てみたい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:000860",
+   "ptr": [
+    763
+   ],
+   "jp": "「喜美……、トーリ君に渡しちゃ駄目ですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:000890",
+   "ptr": [
+    798
+   ],
+   "jp": "「あら管理社会の代表みたいなこと言って。\n　──でも愚弟、どう？　触ってみたい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:0008E4",
+   "ptr": [
+    893
+   ],
+   "jp": "「触るのは無しだろ姉ちゃん。\n　──だけど、抱きかかえたりってのはしてみたいよな。\n　折角のウサギネタなんだし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:000954",
+   "ptr": [
+    928
+   ],
+   "jp": "「フフ、──だって、ね？\n　どう？　ミトツダイラ、浅間」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:000990",
+   "ptr": [
+    1008
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:0009A0",
+   "ptr": [
+    1023
+   ],
+   "jp": "「な、何でこっちに振りますの！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:0009C4",
+   "ptr": [
+    1118
+   ],
+   "jp": "「まあ、姉弟、仲がいいのがトーリ君と喜美ですし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:0009F8",
+   "ptr": [
+    1153
+   ],
+   "jp": "「そう？　じゃあ御茶淹れて貰おうかしら。\n　ウサギの姉としては、弟に御菓子食べさせて\n　貰ったりしたいわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:000A64",
+   "ptr": [
+    1208
+   ],
+   "jp": "「そ、そういう手で来ましたが！\n　──ホライゾンも何か言ってやって下さい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:000AB4",
+   "ptr": [
+    1288
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:000AC0",
+   "ptr": [
+    1303
+   ],
+   "jp": "「正直、喜美様は別腹の世界ですので、ええ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:000AEC",
+   "ptr": [
+    1358
+   ],
+   "jp": "「ほら！　ほら聞いた！？　じゃあこれから当分、\n　この格好で甘えまくろうかしら？　浅間？　ウサギは\n　寂しいと死んじゃうんだけど、構ってくれる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_03.bin:000B80",
+   "ptr": [
+    1453
+   ],
+   "jp": "「構うも何も、\n　構ってくる気がするんですけどねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

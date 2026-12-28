@@ -1,0 +1,213 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A045_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_00.bin:000304",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_00.bin:000308",
+   "ptr": [
+    73
+   ],
+   "jp": "BG22_228",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_00.bin:000314",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_00.bin:000320",
+   "ptr": [
+    238
+   ],
+   "jp": "VC064_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_00.bin:000330",
+   "ptr": [
+    258,
+    308,
+    378
+   ],
+   "jp": "セグンド",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_00.bin:00033C",
+   "ptr": [
+    273
+   ],
+   "jp": "「皆、聞いてくれ。これより最後の戦闘に入る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_00.bin:00036C",
+   "ptr": [
+    288
+   ],
+   "jp": "VC064_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_00.bin:00037C",
+   "ptr": [
+    323
+   ],
+   "jp": "「憶えておいてくれ。どうであろうとも、\n　この結果は、僕達のものなのだと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_00.bin:0003C8",
+   "ptr": [
+    358
+   ],
+   "jp": "VC064_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_00.bin:0003D8",
+   "ptr": [
+    393
+   ],
+   "jp": "「では、行くよ。英国艦隊たる武蔵…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_00.bin:000400",
+   "ptr": [
+    483
+   ],
+   "jp": "BG22_222",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_00.bin:00040C",
+   "ptr": [
+    643
+   ],
+   "jp": "VC024_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_00.bin:00041C",
+   "ptr": [
+    663
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_00.bin:000428",
+   "ptr": [
+    678
+   ],
+   "jp": "「アルマダ艦隊、来ます！　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_00.bin:000450",
+   "ptr": [
+    693
+   ],
+   "jp": "VC012_000560",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_00.bin:000460",
+   "ptr": [
+    713
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_00.bin:00046C",
+   "ptr": [
+    728
+   ],
+   "jp": "「最終局面ですね。全力で応対します！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

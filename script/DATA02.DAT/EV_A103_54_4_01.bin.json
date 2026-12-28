@@ -1,0 +1,241 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_54_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:000408",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:00040C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG99_121_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:000418",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:000424",
+   "ptr": [
+    243
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:00042C",
+   "ptr": [
+    258
+   ],
+   "jp": "「……去ったか。\n　倒すよりも、この方がいいかもしれんな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:000468",
+   "ptr": [
+    338
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:00046C",
+   "ptr": [
+    353
+   ],
+   "jp": "「しかし、砂が多くてなかなか面倒です。\n　帰ったら整備しなければ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:0004B0",
+   "ptr": [
+    433,
+    878
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:0004BC",
+   "ptr": [
+    448
+   ],
+   "jp": "「でも、何で今更、\n　街道にこんなにモンスター湧いたんでしょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:000500",
+   "ptr": [
+    528,
+    563,
+    618,
+    973
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:00050C",
+   "ptr": [
+    543
+   ],
+   "jp": "「羽柴勢やP.A.Odaの動き。\n　そして他の勢力の流れから、各地で彼らが住める場所が\n　荒らされてしまったんだと思う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:000580",
+   "ptr": [
+    578
+   ],
+   "jp": "「町づてではない最短距離を狙うと、\n　危険地帯も突っ切ることになるからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:0005CC",
+   "ptr": [
+    633
+   ],
+   "jp": "「普通ならこういう妖物のいるあたりは通らないけど、\n　それが出来る国力があるなら、やるしねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:000630",
+   "ptr": [
+    713,
+    748,
+    783
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:000638",
+   "ptr": [
+    728
+   ],
+   "jp": "「航空艦なら安全が確保しやすいけど、\n　他国はステルスかけないのも多いからな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:000688",
+   "ptr": [
+    763
+   ],
+   "jp": "「……いきおい、音に敏感な連中は、\n　もっと静かな方に逃げてくるのさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:0006D0",
+   "ptr": [
+    798
+   ],
+   "jp": "「戦争によって国交断絶して、\n　使われなくなった街道とかにね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:000710",
+   "ptr": [
+    893
+   ],
+   "jp": "「戦争、面倒ですねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_54_4_01.bin:00072C",
+   "ptr": [
+    988
+   ],
+   "jp": "「それを収めていくのも、僕達の役目だよ。\n　早く復帰して、何とかしたいところだねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

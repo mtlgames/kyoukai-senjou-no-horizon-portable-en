@@ -1,0 +1,359 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C017_06.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:000688",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:00068C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:000698",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:0006A4",
+   "ptr": [
+    303,
+    508,
+    598,
+    728,
+    763,
+    1003,
+    1133,
+    1168,
+    1318,
+    1353,
+    1578,
+    1613
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:0006AC",
+   "ptr": [
+    318
+   ],
+   "jp": "「あー、きみあさ三人で\n　通算１００ミッションクリアー！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:0006E8",
+   "ptr": [
+    358,
+    693,
+    1263
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:0006F8",
+   "ptr": [
+    373
+   ],
+   "jp": "「え！？　もうそんなになりましたの？\n　随分と早かったですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:00073C",
+   "ptr": [
+    453,
+    563,
+    1098,
+    1448
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:000744",
+   "ptr": [
+    468
+   ],
+   "jp": "「ええ、さっき“武蔵”さんからそう言われました。\n　この三人だと基本ド安定ですから、\n　パーティ固めてみるとあっという間ですけどね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:0007C8",
+   "ptr": [
+    523
+   ],
+   "jp": "「ともあれ疲れたわー。──揉ませっ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:0007F0",
+   "ptr": [
+    578
+   ],
+   "jp": "「何を訳の解らない事言ってるんですか。\n　大体、トーリ君と外出てるときはウキウキしてるのに、\n　何で私達だと疲労しまくりなんです？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:000874",
+   "ptr": [
+    613
+   ],
+   "jp": "「だって愚弟、私が何もしなくても避けるから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:0008A4",
+   "ptr": [
+    708
+   ],
+   "jp": "「……確かに回避能力は高いですわよね。我が王……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:0008D8",
+   "ptr": [
+    743
+   ],
+   "jp": "「こっちはこっちで攻撃力高いから、\n　ミッションクリアに影響は無いんだけど、愚弟とだと\n　逃げ回ってても笑えるから気が楽なのよねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:00095C",
+   "ptr": [
+    778
+   ],
+   "jp": "「──でも、そこはそれ、って感じね。\n　うちらの付き合い長いけど、いい節目だから、\n　今度の休日は何処か行く？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:0009CC",
+   "ptr": [
+    898
+   ],
+   "jp": "BG17_146",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:0009D8",
+   "ptr": [
+    1018
+   ],
+   "jp": "「そんな訳で鈴の湯屋にきちゃった……！\n　カモン熱湯！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:000A14",
+   "ptr": [
+    1113
+   ],
+   "jp": "「て、展開早っ！　何かスっ飛ばしてますよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:000A44",
+   "ptr": [
+    1148
+   ],
+   "jp": "「ククク、いいじゃない。\n　この時間帯はスパタイムだし、\n　泡の出る御風呂で磨きっこしましょ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:000AA4",
+   "ptr": [
+    1183
+   ],
+   "jp": "「ミトツダイラも、浅間の胸の下側テーパーに\n　手を突っ込むチャンスよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:000AF0",
+   "ptr": [
+    1278
+   ],
+   "jp": "「またそうやって人体格差の話に突入ですのね……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:000B24",
+   "ptr": [
+    1333
+   ],
+   "jp": "「いいじゃない。このところの疲労取りもだけど、\n　私のエステ系術式、ここのところ使ってなくて\n　溜まってるから、一気に消費してあげるわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:000BB0",
+   "ptr": [
+    1368
+   ],
+   "jp": "「大椿系の上位術式、\n　浅間だってそうそう使えないでしょ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:000BF0",
+   "ptr": [
+    1463
+   ],
+   "jp": "「た、確かにそうですねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:000C10",
+   "ptr": [
+    1543
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:000C14",
+   "ptr": [
+    1558
+   ],
+   "jp": "「え、ええと、何か、飲む？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:000C34",
+   "ptr": [
+    1593
+   ],
+   "jp": "「そうね。御酒でも何でも有りでメニュー頂戴。\n　あと、カラオケのセット有る？\n　浅間が防音術式持ってるから、一式貸して」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_06.bin:000CAC",
+   "ptr": [
+    1628
+   ],
+   "jp": "「折角の節目だものね。体も心も、楽に行きたいわ。\n　──でしょ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

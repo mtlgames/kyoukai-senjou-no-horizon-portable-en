@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0206A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0206A.map:000020",
+   "ptr": [],
+   "jp": "邪魔な岩をどかして",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0206A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで邪魔な岩をどかすことに\\n　なりました。\\n　額に汗して頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

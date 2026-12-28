@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0356C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0356C.map:000020",
+   "ptr": [],
+   "jp": "アルバイト\"屋台村の建築\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0356C.map:000060",
+   "ptr": [],
+   "jp": "「讃岐はうどん王国だ。屋台村が各地に\\n　建立されている。\\n　その援助を頼まれたが、アルバイトとして\\n　出張って欲しい。\\n　ああ、建築じゃない。味見だ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,498 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A050_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000698",
+   "ptr": [
+    43
+   ],
+   "jp": "M34",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:00069C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG26_324_BG2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:0006AC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:0006B8",
+   "ptr": [
+    298
+   ],
+   "jp": "VC064_000530",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:0006C8",
+   "ptr": [
+    318,
+    418,
+    468,
+    518
+   ],
+   "jp": "セグンド",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:0006D4",
+   "ptr": [
+    333
+   ],
+   "jp": "「終わってしまったんだなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:0006F4",
+   "ptr": [
+    348
+   ],
+   "jp": "VC065_000370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000704",
+   "ptr": [
+    368,
+    568,
+    618,
+    668,
+    803
+   ],
+   "jp": "フアナ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:00070C",
+   "ptr": [
+    383
+   ],
+   "jp": "「終わったのではありません。\n　新しくなったのですよ、総長。\n　新しい祭が、また始まるのです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:00076C",
+   "ptr": [
+    398
+   ],
+   "jp": "VC064_000540",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:00077C",
+   "ptr": [
+    433
+   ],
+   "jp": "「俺達は金があれば使ってしまう。\n　情熱に任せて祭をやって、嫌なことは忘れてしまう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:0007D4",
+   "ptr": [
+    448
+   ],
+   "jp": "VC064_000550",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:0007E4",
+   "ptr": [
+    483
+   ],
+   "jp": "「約束してたんだよな……\n　レパントの海戦が終わったら火祭に行こうって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000830",
+   "ptr": [
+    498
+   ],
+   "jp": "VC064_000560",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000840",
+   "ptr": [
+    533
+   ],
+   "jp": "「新しい火祭に行く僕を、\n　皆はゆるしてくれるだろうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:00087C",
+   "ptr": [
+    548
+   ],
+   "jp": "VC065_000380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:00088C",
+   "ptr": [
+    583
+   ],
+   "jp": "「嫌なことを忘れてしまう、というのは\n　強がりでしょうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:0008C8",
+   "ptr": [
+    598
+   ],
+   "jp": "VC065_000390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:0008D8",
+   "ptr": [
+    633
+   ],
+   "jp": "「私も総長も、今の誾や、他の皆でさえ、\n　忘れることなんて出来ないでしょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000928",
+   "ptr": [
+    648
+   ],
+   "jp": "VC065_000400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000938",
+   "ptr": [
+    683
+   ],
+   "jp": "「ならば、情熱に任せて祭をするのは、\n　忘れるためではなく･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000978",
+   "ptr": [
+    743
+   ],
+   "jp": "ev26_338_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000984",
+   "ptr": [
+    783
+   ],
+   "jp": "VC065_000410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000994",
+   "ptr": [
+    818
+   ],
+   "jp": "「楽しいことがこれからもあるさと、\n　そう信じるためですよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:0009D4",
+   "ptr": [
+    888
+   ],
+   "jp": "ev26_338_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:0009E0",
+   "ptr": [
+    1123
+   ],
+   "jp": "BG20_161",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:0009EC",
+   "ptr": [
+    1218
+   ],
+   "jp": "VC070_000520",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:0009FC",
+   "ptr": [
+    1238,
+    1418,
+    1558,
+    1628
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000A08",
+   "ptr": [
+    1253
+   ],
+   "jp": "「ダッドリー！　武蔵に祝辞を送っておけ！\n　メアリには触れずに、ただ戦勝を祝うものをな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000A64",
+   "ptr": [
+    1328
+   ],
+   "jp": "VC083_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000A74",
+   "ptr": [
+    1348,
+    1488
+   ],
+   "jp": "ダッドリー",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000A80",
+   "ptr": [
+    1363
+   ],
+   "jp": "「Tes.！　じょ、女王陛下」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000A9C",
+   "ptr": [
+    1398
+   ],
+   "jp": "VC070_000530",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000AAC",
+   "ptr": [
+    1433
+   ],
+   "jp": "「何だ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000AB8",
+   "ptr": [
+    1468
+   ],
+   "jp": "VC083_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000AC8",
+   "ptr": [
+    1503
+   ],
+   "jp": "「以前より楽しそうです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000AE4",
+   "ptr": [
+    1538
+   ],
+   "jp": "VC070_000540",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000AF4",
+   "ptr": [
+    1573
+   ],
+   "jp": "「楽しいのではない。\n　私にも心配事が出来たと、それを喜んでいるのだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000B3C",
+   "ptr": [
+    1608
+   ],
+   "jp": "VC070_000550",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_0_00.bin:000B4C",
+   "ptr": [
+    1643
+   ],
+   "jp": "「行くぞ、トランプの連中、\n　タルみすぎだと叱ってやらねばな…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

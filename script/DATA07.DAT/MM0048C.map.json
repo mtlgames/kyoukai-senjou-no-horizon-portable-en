@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0048C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0048C.map:000020",
+   "ptr": [],
+   "jp": "武蔵一回転",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0048C.map:000060",
+   "ptr": [],
+   "jp": "「艦上での戦闘を終えた武蔵がアルマダの艦を\\n　捉えようとしたとき、敵艦は自爆した。\\n　背後からサンマルティンに追われる武蔵は、\\n　アルマダ終了の確証となる敵艦撃沈のため、\\n　サンマルティンの背後に回る方法をとった」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

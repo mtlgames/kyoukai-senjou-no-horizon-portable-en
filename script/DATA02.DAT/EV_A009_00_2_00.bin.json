@@ -1,0 +1,710 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A009_00_2_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000930",
+   "ptr": [
+    68,
+    1103
+   ],
+   "jp": "ev11_056",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:00093C",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000948",
+   "ptr": [
+    293
+   ],
+   "jp": "VC523_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000958",
+   "ptr": [
+    313
+   ],
+   "jp": "隊員Ｂ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000960",
+   "ptr": [
+    328
+   ],
+   "jp": "「ここは我らが防ぐ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000978",
+   "ptr": [
+    403
+   ],
+   "jp": "VC522_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000988",
+   "ptr": [
+    423,
+    523
+   ],
+   "jp": "隊員Ａ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000990",
+   "ptr": [
+    438
+   ],
+   "jp": "「だから、行けよ総長！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:0009AC",
+   "ptr": [
+    453
+   ],
+   "jp": "VC001_001290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:0009BC",
+   "ptr": [
+    473,
+    593
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:0009C4",
+   "ptr": [
+    488
+   ],
+   "jp": "「おいおい、オマエら。\n　耐えることは出来ても、あまり無茶は……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000A08",
+   "ptr": [
+    503
+   ],
+   "jp": "VC522_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000A18",
+   "ptr": [
+    538
+   ],
+   "jp": "「しょうがないだろ、他に方法がないんだからな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000A4C",
+   "ptr": [
+    573
+   ],
+   "jp": "VC001_001300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000A5C",
+   "ptr": [
+    608
+   ],
+   "jp": "「誰か！？\n　誰か、教皇総長の大罪武装に相対出来る方は\n　おられませんか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000AAC",
+   "ptr": [
+    623
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000AB4",
+   "ptr": [
+    658
+   ],
+   "jp": "VC003_001150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000AC4",
+   "ptr": [
+    678,
+    948,
+    998,
+    1273,
+    1548,
+    1598,
+    1718,
+    1788,
+    2058,
+    2108
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000ACC",
+   "ptr": [
+    693
+   ],
+   "jp": "『私がいるぞ！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000AE0",
+   "ptr": [
+    788
+   ],
+   "jp": "M06",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000AE4",
+   "ptr": [
+    828,
+    1428
+   ],
+   "jp": "BG11_204_BG1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000AF4",
+   "ptr": [
+    928
+   ],
+   "jp": "VC003_001160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000B04",
+   "ptr": [
+    963
+   ],
+   "jp": "「武蔵アリアダスト教導院、生徒会副会長、\n　本多・正純！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000B40",
+   "ptr": [
+    978
+   ],
+   "jp": "VC003_001170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000B50",
+   "ptr": [
+    1013
+   ],
+   "jp": "「K.P.A.Italia教皇総長\n　インノケンティウスとの\n　相対による一騎打ちを望む！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000BA4",
+   "ptr": [
+    1203
+   ],
+   "jp": "VC061_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000BB4",
+   "ptr": [
+    1223,
+    1323,
+    1648,
+    1958,
+    2008,
+    2243,
+    2293
+   ],
+   "jp": "インノケンティウス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000BC8",
+   "ptr": [
+    1238
+   ],
+   "jp": "「……ほう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000BD8",
+   "ptr": [
+    1253
+   ],
+   "jp": "VC003_001180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000BE8",
+   "ptr": [
+    1288
+   ],
+   "jp": "『聖連の代表であるならば、この一騎打ち\n　逃げはしないであろうな！？』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000C30",
+   "ptr": [
+    1303
+   ],
+   "jp": "VC061_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000C40",
+   "ptr": [
+    1338
+   ],
+   "jp": "「よかろう。……その相対、受けよう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000C68",
+   "ptr": [
+    1528
+   ],
+   "jp": "VC003_001190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000C78",
+   "ptr": [
+    1563
+   ],
+   "jp": "「聖下！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000C84",
+   "ptr": [
+    1578
+   ],
+   "jp": "VC003_001200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000C94",
+   "ptr": [
+    1613
+   ],
+   "jp": "「ここは足場が悪い。\n　戦場を、あちらの西側広場に移したいのだが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000CDC",
+   "ptr": [
+    1628
+   ],
+   "jp": "VC061_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000CEC",
+   "ptr": [
+    1663
+   ],
+   "jp": "『駄目だ！　そこが嫌ならこちらに来い！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000D18",
+   "ptr": [
+    1698
+   ],
+   "jp": "VC003_001210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000D28",
+   "ptr": [
+    1733
+   ],
+   "jp": "「……Jud.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000D38",
+   "ptr": [
+    1768
+   ],
+   "jp": "VC003_001220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000D48",
+   "ptr": [
+    1803
+   ],
+   "jp": "「では、少々お待ちを……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000D64",
+   "ptr": [
+    1818
+   ],
+   "jp": "SE248",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000D6C",
+   "ptr": [
+    1883
+   ],
+   "jp": "ev11_208_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000D78",
+   "ptr": [
+    1938
+   ],
+   "jp": "VC061_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000D88",
+   "ptr": [
+    1973
+   ],
+   "jp": "『？』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000D90",
+   "ptr": [
+    1988
+   ],
+   "jp": "VC061_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000DA0",
+   "ptr": [
+    2023
+   ],
+   "jp": "『……貴様ぁ』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000DB0",
+   "ptr": [
+    2038
+   ],
+   "jp": "VC003_001230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000DC0",
+   "ptr": [
+    2073
+   ],
+   "jp": "「そちらに行くまで待ってもらえるのですよね？\n　ええ、こっちへ来いと仰ったのは聖下ですし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000E1C",
+   "ptr": [
+    2088
+   ],
+   "jp": "VC003_001240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000E2C",
+   "ptr": [
+    2123
+   ],
+   "jp": "「それに、聖連の代表が、\n　まさか相対の一騎打ちで約束したことを守らないとか\n　そんなことは無いですよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000E98",
+   "ptr": [
+    2183
+   ],
+   "jp": "ev11_216",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000EA4",
+   "ptr": [
+    2223
+   ],
+   "jp": "VC061_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000EB4",
+   "ptr": [
+    2258
+   ],
+   "jp": "「貴様……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000EC4",
+   "ptr": [
+    2273
+   ],
+   "jp": "VC061_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_00.bin:000ED4",
+   "ptr": [
+    2308
+   ],
+   "jp": "「そちらが来ないのであれば、\n　こちらから行くまでのこと！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

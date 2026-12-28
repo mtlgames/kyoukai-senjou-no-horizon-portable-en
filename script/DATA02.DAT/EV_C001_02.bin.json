@@ -1,0 +1,361 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C001_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:0006A4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:0006A8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:0006B4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:0006C0",
+   "ptr": [
+    303,
+    373,
+    1228,
+    1393
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:0006C8",
+   "ptr": [
+    318
+   ],
+   "jp": "「つーわけでセージュン、\n　学生でレベル５０単位越えたって感じなんだけど、\n　どんな意味よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:000728",
+   "ptr": [
+    338,
+    408
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:000730",
+   "ptr": [
+    353
+   ],
+   "jp": "「そうだなあ……、\n　単純に言えば中堅クラスにはなったってことか。\n　交渉関係も結構充実しただろ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:000794",
+   "ptr": [
+    388
+   ],
+   "jp": "「いや、俺、そこらへんあんま使わないし。\n　それに学生やってんのに学生ってのもどーよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:0007EC",
+   "ptr": [
+    423
+   ],
+   "jp": "「どっちかっていうと“学生専念”という意味での\n　“学生”だろう。\n　そうでなければ他にスタイル変えたら退学だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:00085C",
+   "ptr": [
+    503
+   ],
+   "jp": "イトケン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:000868",
+   "ptr": [
+    518
+   ],
+   "jp": "「でも、“学生専念”というならば、\n　どういう“専念”なんだろうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:0008B0",
+   "ptr": [
+    598
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:0008B8",
+   "ptr": [
+    613
+   ],
+   "jp": "「やっぱ部活や委員会活動に\n　血道あげるのがメインでしょ。\n　これこそ学生の華……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:000910",
+   "ptr": [
+    693
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:000918",
+   "ptr": [
+    708
+   ],
+   "jp": "「でもでも、同棲とか隠れて始めて\n　ちょっとウキウキってのも学生の華だよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:000968",
+   "ptr": [
+    888
+   ],
+   "jp": "三要",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:000970",
+   "ptr": [
+    903,
+    1618
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:000980",
+   "ptr": [
+    1073
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:000988",
+   "ptr": [
+    1088
+   ],
+   "jp": "「あ！　三要先生！　何処へ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:0009A8",
+   "ptr": [
+    1243
+   ],
+   "jp": "「……つーかうちの方、\n　あからさまな同棲しかいねえじゃん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:0009E8",
+   "ptr": [
+    1263
+   ],
+   "jp": "東",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:0009EC",
+   "ptr": [
+    1278
+   ],
+   "jp": "「……え！？　な、何だよ皆！　こっちの方見て！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:000A20",
+   "ptr": [
+    1358
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:000A28",
+   "ptr": [
+    1373
+   ],
+   "jp": "「よく考えたらハイディとか点蔵や、\n　ナイトにナルゼ達もそうなのよねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:000A74",
+   "ptr": [
+    1408
+   ],
+   "jp": "「……で、結局、“学生”って何だ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:000A9C",
+   "ptr": [
+    1488
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:000AAC",
+   "ptr": [
+    1503
+   ],
+   "jp": "「……何でしょうね。一体……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:000ACC",
+   "ptr": [
+    1603,
+    1638
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_02.bin:000AD8",
+   "ptr": [
+    1653
+   ],
+   "jp": "「……誰も“学生の本分は学業だ”、\n　と言わないのは何故ですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

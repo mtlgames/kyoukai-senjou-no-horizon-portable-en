@@ -1,0 +1,1291 @@
+{
+ "sources": [
+  "DATA02.DAT/taimen_offset.csb"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000CD0",
+   "ptr": [
+    832
+   ],
+   "jp": "キャラ名",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000CDC",
+   "ptr": [
+    836
+   ],
+   "jp": "キャラ番号",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.1",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000CE8",
+   "ptr": [
+    840
+   ],
+   "jp": "Tn Xオフセット",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.2",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000CF8",
+   "ptr": [
+    844
+   ],
+   "jp": "Tn Yオフセット",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.3",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000D08",
+   "ptr": [
+    848
+   ],
+   "jp": "Tu Xオフセット",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.4",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000D18",
+   "ptr": [
+    852
+   ],
+   "jp": "Tu Yオフセット",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.5",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000D28",
+   "ptr": [
+    856
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000D44",
+   "ptr": [
+    880
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000D64",
+   "ptr": [
+    904
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000D80",
+   "ptr": [
+    928
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000DA0",
+   "ptr": [
+    952
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000DC4",
+   "ptr": [
+    976
+   ],
+   "jp": "テンゾー",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000DE4",
+   "ptr": [
+    1000
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000E08",
+   "ptr": [
+    1024
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000E28",
+   "ptr": [
+    1048
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000E48",
+   "ptr": [
+    1072
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000E70",
+   "ptr": [
+    1096
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000E8C",
+   "ptr": [
+    1120
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000EAC",
+   "ptr": [
+    1144
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000EC8",
+   "ptr": [
+    1168
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000EE4",
+   "ptr": [
+    1192
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000F00",
+   "ptr": [
+    1216
+   ],
+   "jp": "スズ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000F1C",
+   "ptr": [
+    1240
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000F38",
+   "ptr": [
+    1264
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000F54",
+   "ptr": [
+    1288
+   ],
+   "jp": "ギン",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000F70",
+   "ptr": [
+    1312
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000F90",
+   "ptr": [
+    1336
+   ],
+   "jp": "酒井",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000FB0",
+   "ptr": [
+    1360
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000FD8",
+   "ptr": [
+    1384
+   ],
+   "jp": "三要",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:000FF4",
+   "ptr": [
+    1408
+   ],
+   "jp": "武蔵",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001010",
+   "ptr": [
+    1432
+   ],
+   "jp": "浅草",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:00102C",
+   "ptr": [
+    1456
+   ],
+   "jp": "品川",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001048",
+   "ptr": [
+    1480
+   ],
+   "jp": "多摩",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001064",
+   "ptr": [
+    1504
+   ],
+   "jp": "村山",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001080",
+   "ptr": [
+    1528
+   ],
+   "jp": "武蔵野",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:00109C",
+   "ptr": [
+    1552
+   ],
+   "jp": "奥多摩",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0010B8",
+   "ptr": [
+    1576
+   ],
+   "jp": "高尾",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0010D4",
+   "ptr": [
+    1600
+   ],
+   "jp": "青梅",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0010F0",
+   "ptr": [
+    1624
+   ],
+   "jp": "泰造",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001110",
+   "ptr": [
+    1648
+   ],
+   "jp": "三科",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:00112C",
+   "ptr": [
+    1672
+   ],
+   "jp": "本多正信",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001150",
+   "ptr": [
+    1696
+   ],
+   "jp": "バンゾックα",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001178",
+   "ptr": [
+    1720
+   ],
+   "jp": "小西",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001198",
+   "ptr": [
+    1744
+   ],
+   "jp": "バンゾックβ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0011C0",
+   "ptr": [
+    1768
+   ],
+   "jp": "ヨシナオ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0011E4",
+   "ptr": [
+    1792
+   ],
+   "jp": "御広敷",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001204",
+   "ptr": [
+    1816
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001224",
+   "ptr": [
+    1840
+   ],
+   "jp": "東",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:00123C",
+   "ptr": [
+    1864
+   ],
+   "jp": "ペルソナ君",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001264",
+   "ptr": [
+    1888
+   ],
+   "jp": "ハッサン",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001288",
+   "ptr": [
+    1912
+   ],
+   "jp": "イトケン",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0012AC",
+   "ptr": [
+    1936
+   ],
+   "jp": "ネンジ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0012C8",
+   "ptr": [
+    1960
+   ],
+   "jp": "汎用男子",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0012E8",
+   "ptr": [
+    1984
+   ],
+   "jp": "汎用女子",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001308",
+   "ptr": [
+    2008
+   ],
+   "jp": "インノケンティウス",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001334",
+   "ptr": [
+    2032
+   ],
+   "jp": "ガリレオ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:00135C",
+   "ptr": [
+    2056
+   ],
+   "jp": "KPA.Itaria隊長",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001380",
+   "ptr": [
+    2080
+   ],
+   "jp": "セクンド",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0013A0",
+   "ptr": [
+    2104
+   ],
+   "jp": "フアナ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0013BC",
+   "ptr": [
+    2128
+   ],
+   "jp": "房栄",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0013DC",
+   "ptr": [
+    2152
+   ],
+   "jp": "バルデス兄",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001400",
+   "ptr": [
+    2176
+   ],
+   "jp": "バルデス妹",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001420",
+   "ptr": [
+    2200
+   ],
+   "jp": "ベラスケス",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001444",
+   "ptr": [
+    2224
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001464",
+   "ptr": [
+    2248
+   ],
+   "jp": "トランプ1ウォルター・ローリー",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001498",
+   "ptr": [
+    2272
+   ],
+   "jp": "トランプ2ウォルシンガム",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0014C4",
+   "ptr": [
+    2296
+   ],
+   "jp": "トランプ3ハットン",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0014F0",
+   "ptr": [
+    2320
+   ],
+   "jp": "トランプ4グレイス・オマリ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001520",
+   "ptr": [
+    2344
+   ],
+   "jp": "トランプ5-1ドレイク",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:00154C",
+   "ptr": [
+    2368
+   ],
+   "jp": "トランプ5-2ホーキンス",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:00157C",
+   "ptr": [
+    2392
+   ],
+   "jp": "トランプ5-3キャベンディッシュ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0015B0",
+   "ptr": [
+    2416
+   ],
+   "jp": "シェイクスピア",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0015D4",
+   "ptr": [
+    2440
+   ],
+   "jp": "トランプ7ハワード",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0015FC",
+   "ptr": [
+    2464
+   ],
+   "jp": "トランプ8ニコラス･ベーコン",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:00162C",
+   "ptr": [
+    2488
+   ],
+   "jp": "ベン・ジョンソン",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001658",
+   "ptr": [
+    2512
+   ],
+   "jp": "トランプ10-1セシル",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001684",
+   "ptr": [
+    2536
+   ],
+   "jp": "ダッドリー",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0016A8",
+   "ptr": [
+    2560
+   ],
+   "jp": "鬼男",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0016C8",
+   "ptr": [
+    2584
+   ],
+   "jp": "鬼女",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0016E8",
+   "ptr": [
+    2608
+   ],
+   "jp": "青雷亭店主",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001708",
+   "ptr": [
+    2632
+   ],
+   "jp": "品川のヤクザ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001730",
+   "ptr": [
+    2656
+   ],
+   "jp": "魔神",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001750",
+   "ptr": [
+    2680
+   ],
+   "jp": "ミリアム",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001774",
+   "ptr": [
+    2704
+   ],
+   "jp": "幽霊の少女",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001794",
+   "ptr": [
+    2728
+   ],
+   "jp": "山椿",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0017B4",
+   "ptr": [
+    2752
+   ],
+   "jp": "提督",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0017D0",
+   "ptr": [
+    2776
+   ],
+   "jp": "松平元信",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0017F4",
+   "ptr": [
+    2800
+   ],
+   "jp": "黒裳",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001814",
+   "ptr": [
+    2824
+   ],
+   "jp": "本田・忠勝",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001838",
+   "ptr": [
+    2848
+   ],
+   "jp": "鹿角",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001854",
+   "ptr": [
+    2872
+   ],
+   "jp": "弘中・隆包",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001874",
+   "ptr": [
+    2896
+   ],
+   "jp": "マイキャラ男子",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001898",
+   "ptr": [
+    2920
+   ],
+   "jp": "マイキャラ女子",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0018BC",
+   "ptr": [
+    2944
+   ],
+   "jp": "ウォルシンガム本体",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0018E8",
+   "ptr": [
+    2968
+   ],
+   "jp": "前田利家",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001908",
+   "ptr": [
+    2992
+   ],
+   "jp": "ネンジ壊",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001928",
+   "ptr": [
+    3016
+   ],
+   "jp": "KPA.Italia戦士団",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001950",
+   "ptr": [
+    3040
+   ],
+   "jp": "三征西班牙戦士団",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001978",
+   "ptr": [
+    3064
+   ],
+   "jp": "英国戦士団",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001998",
+   "ptr": [
+    3088
+   ],
+   "jp": "種子島男子",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0019B8",
+   "ptr": [
+    3112
+   ],
+   "jp": "種子島女子",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0019D8",
+   "ptr": [
+    3136
+   ],
+   "jp": "極東戦士団",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:0019F8",
+   "ptr": [
+    3160
+   ],
+   "jp": "ウズイ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001A18",
+   "ptr": [
+    3184
+   ],
+   "jp": "エリマキ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001A3C",
+   "ptr": [
+    3208
+   ],
+   "jp": "ハナミ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001A5C",
+   "ptr": [
+    3232
+   ],
+   "jp": "ツキノワ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset.csb:001A80",
+   "ptr": [
+    3256
+   ],
+   "jp": "ミルトン",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset.0",
+   "status": "review",
+   "notes": ""
+  }
+ ]
+}

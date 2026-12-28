@@ -1,0 +1,1182 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_R017_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0016FC",
+   "ptr": [
+    43
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001700",
+   "ptr": [
+    73,
+    1053,
+    1918,
+    3218
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:00170C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001718",
+   "ptr": [
+    243,
+    278,
+    643,
+    3628,
+    3758,
+    3813,
+    3848,
+    3883,
+    3918,
+    3988,
+    4023,
+    4058,
+    4093,
+    4223,
+    4448,
+    4483,
+    4518
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001724",
+   "ptr": [
+    258
+   ],
+   "jp": "「皆様、聖連から、究極ダンジョンを三つクリアした\n　皆様に対し、評価の祝辞が来ています」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001780",
+   "ptr": [
+    293
+   ],
+   "jp": "「なお、実質、これにて聖連の依頼は終了となります。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0017C4",
+   "ptr": [
+    433,
+    3723,
+    3953,
+    4708,
+    4743,
+    4778,
+    4813,
+    4963,
+    5053,
+    5528,
+    5563,
+    5823
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0017CC",
+   "ptr": [
+    448
+   ],
+   "jp": "「えーと、エロゲで言うとエンディング？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0017F8",
+   "ptr": [
+    468,
+    2343,
+    4188,
+    4908,
+    4998,
+    5733,
+    5768
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001804",
+   "ptr": [
+    483
+   ],
+   "jp": "「フツーのゲームで言っても\n　エンディングではないでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001844",
+   "ptr": [
+    658
+   ],
+   "jp": "「いろいろ解釈はあるかと思いますが、\n　とりあえずは祝辞を御覧下さい。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001898",
+   "ptr": [
+    763
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0018A0",
+   "ptr": [
+    798,
+    1433,
+    2873
+   ],
+   "jp": "BG14_269",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0018AC",
+   "ptr": [
+    918,
+    1538,
+    1573,
+    1608,
+    1643,
+    1678,
+    1713,
+    1748,
+    1783,
+    2978,
+    3013,
+    3048,
+    3083
+   ],
+   "jp": "インノケンティウス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0018C0",
+   "ptr": [
+    933
+   ],
+   "jp": "「よう、久しぶりだな、武蔵の小僧共。\n　最上位の、何だ？\n　ナンタラダンジョンを三つ鎮圧したか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001920",
+   "ptr": [
+    1238
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:00192C",
+   "ptr": [
+    1253
+   ],
+   "jp": "「究極ダンジョンって、\n　言いたくなかったんですかねアレ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001968",
+   "ptr": [
+    1273
+   ],
+   "jp": "御広敷",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001970",
+   "ptr": [
+    1288
+   ],
+   "jp": "「まあ、旧派代表ですから、\n　体裁があるんじゃないかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0019AC",
+   "ptr": [
+    1553
+   ],
+   "jp": "「──ともあれ、見事な仕事だった」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0019D0",
+   "ptr": [
+    1588
+   ],
+   "jp": "「貴様らが諸事を片付けた御陰で、\n　羽柴やM.H.R.R.の侵攻に対し、\n　少なからぬ準備の余裕を欧州諸国は得た」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001A3C",
+   "ptr": [
+    1623
+   ],
+   "jp": "「そしてまた、貴様らの提出した戦闘記録から、\n　各国はそれぞれの強化案や、\n　各所の鎮圧や解決の道を得ることも出来よう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001AB4",
+   "ptr": [
+    1658
+   ],
+   "jp": "「──聖連、旧派代表として礼を言う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001ADC",
+   "ptr": [
+    1693
+   ],
+   "jp": "「──とでも思ったか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001AF4",
+   "ptr": [
+    1728
+   ],
+   "jp": "「何処のミッションも、\n　鎮圧したとてすぐに戻ってしまうようなもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001B3C",
+   "ptr": [
+    1763
+   ],
+   "jp": "「一時なりの成果や、記録は有り難いがな。\n　だが現実のところ、その成果は永遠ではない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001B94",
+   "ptr": [
+    1798
+   ],
+   "jp": "「では何故、それをさせたか、──解るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001BC0",
+   "ptr": [
+    2023
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001BC8",
+   "ptr": [
+    2038
+   ],
+   "jp": "「嫌がらせか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001BDC",
+   "ptr": [
+    2118
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001BE4",
+   "ptr": [
+    2133
+   ],
+   "jp": "「い、いや、そうじゃないで御座るよ！？　正純殿！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001C18",
+   "ptr": [
+    2213,
+    2248,
+    2523,
+    2703,
+    2738,
+    3418
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001C20",
+   "ptr": [
+    2228
+   ],
+   "jp": "「Jud.、私達のしたことは各国の対羽柴や\n　M.H.R.R.に対しての間接的アシストで\n　あったことは確かだ。だが、それ以上に──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001C9C",
+   "ptr": [
+    2263
+   ],
+   "jp": "「武蔵と私達を、国際基準の入り口に立たせるためか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001CD0",
+   "ptr": [
+    2358
+   ],
+   "jp": "「何と、嫌がらせではなかったのですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001CF8",
+   "ptr": [
+    2488
+   ],
+   "jp": "黒藻",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001D00",
+   "ptr": [
+    2503
+   ],
+   "jp": "「いじめ　かっこわるい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001D1C",
+   "ptr": [
+    2538
+   ],
+   "jp": "「言いたい事は解るが、えーと、つまりこうだ。\n　各国の間接的アシストをさせながら、\n　対羽柴の決め手となる松平勢力を強化する……、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001DA4",
+   "ptr": [
+    2668,
+    4413,
+    5338
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001DB4",
+   "ptr": [
+    2683
+   ],
+   "jp": "「それによって、聖連各国は、\n　武蔵に恩を売ることにもなりますわね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001E00",
+   "ptr": [
+    2718
+   ],
+   "jp": "「Jud.、無論、\n　向こうはそれを認めないだろうけどな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001E38",
+   "ptr": [
+    2753
+   ],
+   "jp": "「──暫定支配下の一航空都市艦を\n　将来の頼りにするなど、聖連にとって、\n　あってはならないことだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001E9C",
+   "ptr": [
+    2993
+   ],
+   "jp": "「武蔵よ、貴様らの目の前に何がある？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001EC4",
+   "ptr": [
+    3028
+   ],
+   "jp": "「独立を謳い、外界への開拓を謳った\n　貴様らの目の前にある狭い欧州、\n　どれだけの制覇をしたというのだ？　なあ、おい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001F3C",
+   "ptr": [
+    3063
+   ],
+   "jp": "「──武蔵、貴様らに授業を与えよう。\n　自由課題のという、最も難しいものをな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001F8C",
+   "ptr": [
+    3098
+   ],
+   "jp": "「──もしその気があれば、\n　我々と同等を目指してみるといい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001FCC",
+   "ptr": [
+    3383,
+    3453
+   ],
+   "jp": "酒井",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:001FD4",
+   "ptr": [
+    3398
+   ],
+   "jp": "「……おいおい、随分勝手言って、終わりにするねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002008",
+   "ptr": [
+    3433
+   ],
+   "jp": "「酒井学長、これから私達は──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:00202C",
+   "ptr": [
+    3468
+   ],
+   "jp": "「ま、好きにしろ、ってことだな。\n　向こうもいろいろ準備中だ。こっちも、\n　満足するまでやっていこう、って話になるさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0020A4",
+   "ptr": [
+    3643
+   ],
+   "jp": "「それについて、一提案があります。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0020D4",
+   "ptr": [
+    3738
+   ],
+   "jp": "「え？　何？　難しい事」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0020F0",
+   "ptr": [
+    3773
+   ],
+   "jp": "「いえ、単純な事です。もしされるのならば、\n　という最終目標の提示をさせて頂きます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002148",
+   "ptr": [
+    3828
+   ],
+   "jp": "「それは、”全称号獲得をすること”です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002174",
+   "ptr": [
+    3863
+   ],
+   "jp": "「私どもの方で、それを記録化し、\n　聖連に提出いたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0021B0",
+   "ptr": [
+    3898
+   ],
+   "jp": "「それを行った際、聖連側から“完全に一周”を\n　示す称号が頂けますが、\n　代償として、皆様の能力や、」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002218",
+   "ptr": [
+    3933
+   ],
+   "jp": "「全クリア状況なども全て初期化となります。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002254",
+   "ptr": [
+    3968
+   ],
+   "jp": "「それって、\n　ループ世界みたいな二周目があるってこと？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002290",
+   "ptr": [
+    4003
+   ],
+   "jp": "「ループ構造は末世のシステム上、あり得ませんし、\n　そういうことではありません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0022E4",
+   "ptr": [
+    4038
+   ],
+   "jp": "「世界の流れは武蔵とは別であるので、三河戦、\n　アルマダ海戦は私どもの記録から再現します」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002340",
+   "ptr": [
+    4073
+   ],
+   "jp": "「上位以上の展開については、\n　もう一度仕切り直しとして、\n　各国に対応を御願いします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002398",
+   "ptr": [
+    4108
+   ],
+   "jp": "「各国も、また私どもが各所鎮圧に向かうのを\n　歓迎するでしょう。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0023E4",
+   "ptr": [
+    4203
+   ],
+   "jp": "「ですが、ホライゾン達の関係の初期化というのは\n　出来るのですか？　記憶喪失にでも？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:00243C",
+   "ptr": [
+    4238
+   ],
+   "jp": "「……ぶっちゃけ、日常のドタバタやってばかりだった\n　気がしますし、何度も同じようなことしてた気が\n　しますが？　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0024B8",
+   "ptr": [
+    4318,
+    5433
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0024C0",
+   "ptr": [
+    4333
+   ],
+   "jp": "「た、確かに……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0024D4",
+   "ptr": [
+    4428
+   ],
+   "jp": "「つまり、こういう記録を見た、\n　というチェックを外すだけですのね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:00251C",
+   "ptr": [
+    4463
+   ],
+   "jp": "「そういうことです。\n　記憶消去できるような記録の同一外出しは\n　考えておりません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002570",
+   "ptr": [
+    4498
+   ],
+   "jp": "「聖連に最大の仕事を果たした後、\n　とりあえず全て知った上の、\n　仕切り直しでやってみる二周目以降がある、」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0025DC",
+   "ptr": [
+    4533
+   ],
+   "jp": "「と、そんな風にお考え下さい。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002608",
+   "ptr": [
+    4673
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002614",
+   "ptr": [
+    4688
+   ],
+   "jp": "「だけど、そこまで持って行くのは相当だよね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002648",
+   "ptr": [
+    4723
+   ],
+   "jp": "「ま、だから最終目標ではあるけど、\n　そういうものがあるって事にしておけ、\n　って話なんだろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0026A8",
+   "ptr": [
+    4758
+   ],
+   "jp": "「国際基準として強くなったと思ったら、\n　そこで一息でもいいしな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0026EC",
+   "ptr": [
+    4793
+   ],
+   "jp": "「まあいい。世界が俺達を見ているのが解ったんだ。\n　次からの動きのために、\n　俺達もやることやっていこうぜ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002758",
+   "ptr": [
+    4828
+   ],
+   "jp": "「──だからホライゾン」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002774",
+   "ptr": [
+    4923
+   ],
+   "jp": "「何でしょう、トーリ様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002790",
+   "ptr": [
+    4978
+   ],
+   "jp": "「シメの一言、行くけどいい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0027B0",
+   "ptr": [
+    5013
+   ],
+   "jp": "「ああ“行こうぜ皆”ですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0027D0",
+   "ptr": [
+    5068
+   ],
+   "jp": "「言うなあー！　先に言うなあ──！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0027F8",
+   "ptr": [
+    5148
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002800",
+   "ptr": [
+    5163
+   ],
+   "jp": "「フフ、でも愚弟、これからもいつもはやっぱり、\n　それになると思うわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002848",
+   "ptr": [
+    5243
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:00284C",
+   "ptr": [
+    5258
+   ],
+   "jp": "「ん。だから、……それでいい、よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002874",
+   "ptr": [
+    5353
+   ],
+   "jp": "「そうですわね。\n　いつも通りという、それが大事ですわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0028B0",
+   "ptr": [
+    5448
+   ],
+   "jp": "「いつも通りでも、\n　どことなく変わっていくのが私達ですしね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:0028F0",
+   "ptr": [
+    5543
+   ],
+   "jp": "「よし、じゃあ、そうだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:00290C",
+   "ptr": [
+    5578
+   ],
+   "jp": "「──行こうぜ皆。自由な空気を吸いによ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002938",
+   "ptr": [
+    5618
+   ],
+   "jp": "全員",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002940",
+   "ptr": [
+    5633
+   ],
+   "jp": "「──Jud.！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002954",
+   "ptr": [
+    5748
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:002964",
+   "ptr": [
+    5783
+   ],
+   "jp": "「……ホントに同じ事言いましたねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R017_00.bin:00298C",
+   "ptr": [
+    5838
+   ],
+   "jp": "「だからオチをつけるなあ──！　非道かオメエは！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

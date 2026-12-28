@@ -1,0 +1,311 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C018_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:000798",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:00079C",
+   "ptr": [
+    73,
+    1258
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:0007A8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:0007B4",
+   "ptr": [
+    303,
+    338,
+    428,
+    463,
+    498,
+    643,
+    1423,
+    1813,
+    1848,
+    1883
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:0007BC",
+   "ptr": [
+    318
+   ],
+   "jp": "「──点蔵様、先ほど“武蔵”様から聞いたのですが、\n　どうやら私達、\n　百回ほど一緒にミッションへ出場したようです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:000830",
+   "ptr": [
+    353
+   ],
+   "jp": "「これも一つの節目ですね。\n　今日は、帰りにどこかでお祝いしましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:00087C",
+   "ptr": [
+    373,
+    533,
+    568,
+    1023,
+    1458,
+    1758
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:000884",
+   "ptr": [
+    388
+   ],
+   "jp": "「そうで御座るな。\n　しかし百回……、\n　随分と回数を重ねたもので御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:0008D0",
+   "ptr": [
+    443
+   ],
+   "jp": "「ふふ、私、数えてましたよ？　ただ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:0008FC",
+   "ptr": [
+    478
+   ],
+   "jp": "「百を超えたら、もう、数えなくてもいいでしょう、\n　ってそう思っていたら、\n　カウントを教えていただけて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:000968",
+   "ptr": [
+    513
+   ],
+   "jp": "「また百、数えてしまうことになりそうですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:000998",
+   "ptr": [
+    548
+   ],
+   "jp": "「メアリ殿……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:0009AC",
+   "ptr": [
+    583
+   ],
+   "jp": "「──向こう、雲の流れが綺麗で御座るな。\n　ほら、あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:0009E8",
+   "ptr": [
+    658
+   ],
+   "jp": "「……え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:0009F8",
+   "ptr": [
+    853,
+    1593
+   ],
+   "jp": "BG07_106_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:000A04",
+   "ptr": [
+    1038
+   ],
+   "jp": "「ミ、ミトツダイラ殿！\n　後生に御座るので何処か外食にいい店を！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:000A48",
+   "ptr": [
+    1078
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:000A58",
+   "ptr": [
+    1093
+   ],
+   "jp": "「安い後生があったものですわねー……。\n　これから何度も使うことになりますわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:000AAC",
+   "ptr": [
+    1438
+   ],
+   "jp": "「あの、点蔵様？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:000AC0",
+   "ptr": [
+    1473
+   ],
+   "jp": "「あ、──ああ、メアリ殿、今日は風が強う御座るな。\n　それで、あの、外食ならば、\n　いい店があるので御座るが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:000B34",
+   "ptr": [
+    1773
+   ],
+   "jp": "「ええと、このレストランで……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:000B58",
+   "ptr": [
+    1828
+   ],
+   "jp": "「……まあ、これ、私の方も今日はここにしようと、\n　そう思っていたんですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:000BA8",
+   "ptr": [
+    1863
+   ],
+   "jp": "「だったら決まりですね。\n　ここを今日の記念の場にしましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_02.bin:000BE8",
+   "ptr": [
+    1898
+   ],
+   "jp": "「これからの百回、\n　こういうのを楽しみにして続けていきましょうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

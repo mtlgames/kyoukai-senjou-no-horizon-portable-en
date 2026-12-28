@@ -1,0 +1,115 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_09_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_09_4_00.bin:0001EC",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_4_00.bin:0001F0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG99_121_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_4_00.bin:0001FC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_4_00.bin:000208",
+   "ptr": [
+    243
+   ],
+   "jp": "山賊",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_4_00.bin:000210",
+   "ptr": [
+    258
+   ],
+   "jp": "「ヒャッハー！　僕達は堺近くに住む賊学生です！\n　おっかないです！　ここが俺達の基地の入り口だけど\n　危険だから来ないで下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_4_00.bin:000290",
+   "ptr": [
+    338
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_4_00.bin:00029C",
+   "ptr": [
+    353
+   ],
+   "jp": "「誰がそう真面目になれと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_4_00.bin:0002B8",
+   "ptr": [
+    433
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_4_00.bin:0002BC",
+   "ptr": [
+    448
+   ],
+   "jp": "「では鎮圧しましょう。要するに賊は迷惑です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

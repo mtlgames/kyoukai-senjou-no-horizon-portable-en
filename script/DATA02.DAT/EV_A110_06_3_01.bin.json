@@ -1,0 +1,91 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_06_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_06_3_01.bin:000190",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_3_01.bin:000194",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_3_01.bin:0001A0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_3_01.bin:0001AC",
+   "ptr": [
+    243
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_3_01.bin:0001BC",
+   "ptr": [
+    258
+   ],
+   "jp": "「お？　戻って来たわね？\n　慣れれば楽な試験だから、\n　経験得るには丁度いいわねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_3_01.bin:000210",
+   "ptr": [
+    338
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_3_01.bin:000218",
+   "ptr": [
+    353
+   ],
+   "jp": "「前から思ってたけど、\n　罠って解ってて気をつけるのは有りなんかね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

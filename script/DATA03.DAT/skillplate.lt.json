@@ -1,0 +1,68 @@
+{
+ "sources": [
+  "DATA03.DAT/skillplate.lt",
+  "DATA03.DAT/layout.pak/skillplate.lt"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/skillplate.lt:000008",
+   "ptr": [],
+   "jp": "枠",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/skillplate.lt:000138",
+   "ptr": [],
+   "jp": "枠|オブジェクト",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/skillplate.lt:000268",
+   "ptr": [],
+   "jp": "プレート下地",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/skillplate.lt:0004C8",
+   "ptr": [],
+   "jp": "文字",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/skillplate.lt:0005F8",
+   "ptr": [],
+   "jp": "ランク",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/skillplate.lt:000728",
+   "ptr": [],
+   "jp": "スキル種類",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

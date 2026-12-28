@@ -1,0 +1,649 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C001_05.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000CAC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000CB0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000CBC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000CC8",
+   "ptr": [
+    303,
+    373,
+    688,
+    1293,
+    1383
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000CD0",
+   "ptr": [
+    318
+   ],
+   "jp": "「……トーリ殿」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000CE4",
+   "ptr": [
+    338,
+    523,
+    593,
+    723,
+    1198,
+    1328,
+    1953,
+    2848
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000CEC",
+   "ptr": [
+    353
+   ],
+   "jp": "「あ？　何だよテンゾー、やなことでもあったの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000D20",
+   "ptr": [
+    388
+   ],
+   "jp": "「いや、“武蔵”殿から聞いたので御座るが、自分ら、\n　共にミッション出て百回越えたとか、\n　そんな感じだそうで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000D90",
+   "ptr": [
+    488,
+    558,
+    913
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000D9C",
+   "ptr": [
+    503
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000DAC",
+   "ptr": [
+    538
+   ],
+   "jp": "「こ、この野郎、あからさまに嫌そうな顔した！\n　したな！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000DEC",
+   "ptr": [
+    573
+   ],
+   "jp": "「金にならんわ気分は悪くなるわで、\n　ろくな情報じゃないな、今のは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000E34",
+   "ptr": [
+    608
+   ],
+   "jp": "「つーか、ろくな情報じゃないなら、\n　少しは良くなるように祝ったりしねえ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000E84",
+   "ptr": [
+    703
+   ],
+   "jp": "「祝うって、何処でするので御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000EAC",
+   "ptr": [
+    738
+   ],
+   "jp": "「青雷亭は流石に自前過ぎるか……。\n　だったら浅間神社とか──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000EF0",
+   "ptr": [
+    818
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000EF8",
+   "ptr": [
+    833
+   ],
+   "jp": "「あ、泉で禊祓はいいですけど、\n　シロジロ君が稲荷系列なので、純粋に祝えるか、\n　となるとちょっとズレますよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000F68",
+   "ptr": [
+    928
+   ],
+   "jp": "「系列違いで祝うのにも代演だな。\n　流石にそれは無駄が多い」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000FA8",
+   "ptr": [
+    1008
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000FB8",
+   "ptr": [
+    1023
+   ],
+   "jp": "「じゃあ、うちのレストランか焼き肉屋では？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000FE8",
+   "ptr": [
+    1103
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:000FF0",
+   "ptr": [
+    1118
+   ],
+   "jp": "「それ、全員集まるいつものパターンになって\n　ミトツダイラが被害を受けるんじゃない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:001048",
+   "ptr": [
+    1213
+   ],
+   "jp": "「じゃあ流れ解散で」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:001060",
+   "ptr": [
+    1308
+   ],
+   "jp": "「早っ！　諦めるの早いで御座るよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:001088",
+   "ptr": [
+    1343
+   ],
+   "jp": "「いや、別にオメエ祝ってもしょうがねえじゃん。\n　うん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:0010C4",
+   "ptr": [
+    1398
+   ],
+   "jp": "「いやいや、祝うのはトーリ殿も含めた三人の友情とか\n　団結とか──、無いで御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:00111C",
+   "ptr": [
+    1478
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:001124",
+   "ptr": [
+    1493
+   ],
+   "jp": "「もう教室でやっちゃいなさいよ。\n　浅間やミトツダイラが何か持ってくるでしょうし、\n　私もラフ切るのが楽でいいわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:001198",
+   "ptr": [
+    1573
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:0011A4",
+   "ptr": [
+    1588
+   ],
+   "jp": "「ではその方向でまとめましょうか。\n　皆様、思い思いテキトーで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:0011E8",
+   "ptr": [
+    1668
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:0011F0",
+   "ptr": [
+    1683
+   ],
+   "jp": "「Jud.、何か余ってたかなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:001214",
+   "ptr": [
+    1763
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:00121C",
+   "ptr": [
+    1778
+   ],
+   "jp": "「安いものを探すか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:001238",
+   "ptr": [
+    1858,
+    2658
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:001244",
+   "ptr": [
+    1873
+   ],
+   "jp": "「ええと、何か食べれるんですよね！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:00126C",
+   "ptr": [
+    1968
+   ],
+   "jp": "「待て──！　何か悪い方向に転がってる！\n　そうだな！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:0012A8",
+   "ptr": [
+    2088,
+    2983
+   ],
+   "jp": "BG14_269",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:0012B4",
+   "ptr": [
+    2253,
+    2323,
+    3183
+   ],
+   "jp": "インノケンティウス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:0012C8",
+   "ptr": [
+    2268
+   ],
+   "jp": "「……は？　武蔵総長がよくわからんが祝いだと？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:0012FC",
+   "ptr": [
+    2288,
+    3148
+   ],
+   "jp": "ガリレオ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:001308",
+   "ptr": [
+    2303
+   ],
+   "jp": "「何やら、また騒ぎをやっているそうだな。\n　どうする元少年」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:001348",
+   "ptr": [
+    2338
+   ],
+   "jp": "「嫌味の一発でも送ってやりたいが、大人げないな。\n　まあいい、うちの方で先日の残りがあったろう、\n　余り物だと送ってやれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:0013C4",
+   "ptr": [
+    2458
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:0013D0",
+   "ptr": [
+    2563
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:0013D8",
+   "ptr": [
+    2578
+   ],
+   "jp": "「おい！　何か教皇総長からデカいケーキが来たぞ！\n　葵宛てだ！　何でだ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:001428",
+   "ptr": [
+    2673
+   ],
+   "jp": "「うわ！　初めて総長のこと尊敬しましたよ自分！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:00145C",
+   "ptr": [
+    2753
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:001468",
+   "ptr": [
+    2768
+   ],
+   "jp": "「どこから情報拾ったのか解らないけど、\n　駄目な話が何だか丸く収まりそうだね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:0014BC",
+   "ptr": [
+    2863
+   ],
+   "jp": "「オメエらモノをハッキリ言い過ぎだ！\n　でも食うぞ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:0014F4",
+   "ptr": [
+    3163
+   ],
+   "jp": "「……何だかすごい勢いで謝辞が届いたぞ。\n　余り物だと言うか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_05.bin:001538",
+   "ptr": [
+    3198
+   ],
+   "jp": "「……あいつら、\n　敵と味方の区別の基準がよくわからんなあ、おい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

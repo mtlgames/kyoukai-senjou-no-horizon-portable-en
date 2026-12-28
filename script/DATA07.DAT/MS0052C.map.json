@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0052C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0052C.map:000020",
+   "ptr": [],
+   "jp": "対サン・マルティン",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0052C.map:000060",
+   "ptr": [],
+   "jp": "「サン・マルティンの攻撃に対し、その違和感を\\n　見破ろうとするアデーレと鈴達。\\n　一方で、防空のために浅間も出場していた」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

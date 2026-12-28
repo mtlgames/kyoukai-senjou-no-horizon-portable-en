@@ -1,0 +1,462 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A005_00_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:0006C4",
+   "ptr": [
+    43
+   ],
+   "jp": "M06",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:0006C8",
+   "ptr": [
+    73,
+    1398
+   ],
+   "jp": "BG07_278",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:0006D4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:0006E0",
+   "ptr": [
+    238
+   ],
+   "jp": "VC010_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:0006F0",
+   "ptr": [
+    258,
+    308,
+    358,
+    428,
+    538,
+    638,
+    728,
+    798
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:000700",
+   "ptr": [
+    273
+   ],
+   "jp": "「武蔵の騎士代表として」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:00071C",
+   "ptr": [
+    288
+   ],
+   "jp": "VC010_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:00072C",
+   "ptr": [
+    323
+   ],
+   "jp": "「“銀狼（アルジョント・ルウ）”\n　ネイト・ミトツダイラが尋ねますわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:000774",
+   "ptr": [
+    338
+   ],
+   "jp": "VC010_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:000784",
+   "ptr": [
+    373
+   ],
+   "jp": "「主不在のこの極東で、\n　あなたたちは、なにをもって\n　わたくしたち騎士を従えさせるつもりですの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:0007E8",
+   "ptr": [
+    408
+   ],
+   "jp": "VC010_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:0007F8",
+   "ptr": [
+    443
+   ],
+   "jp": "「え…？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:000804",
+   "ptr": [
+    518
+   ],
+   "jp": "VC010_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:000814",
+   "ptr": [
+    553
+   ],
+   "jp": "「ちょ、ちょっと、どういうことですの？\n　わたくしは相対する相手を望みましたのに！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:00086C",
+   "ptr": [
+    568
+   ],
+   "jp": "VC016_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:00087C",
+   "ptr": [
+    588,
+    1673
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:000880",
+   "ptr": [
+    603
+   ],
+   "jp": "「あの、わたし、じ、自分で、来たんです。\n　話聞いたら、わたしかな、って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:0008CC",
+   "ptr": [
+    618
+   ],
+   "jp": "VC010_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:0008DC",
+   "ptr": [
+    653
+   ],
+   "jp": "「鈴…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:0008E8",
+   "ptr": [
+    708
+   ],
+   "jp": "VC010_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:0008F8",
+   "ptr": [
+    743
+   ],
+   "jp": "（まさか、気づかれましたの…？）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:00091C",
+   "ptr": [
+    778
+   ],
+   "jp": "VC010_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:00092C",
+   "ptr": [
+    813
+   ],
+   "jp": "「武蔵騎士団、そして領主代表、\n　ネイト・ミトツダイラが領民に宣言いたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:00097C",
+   "ptr": [
+    933
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:000988",
+   "ptr": [
+    1033
+   ],
+   "jp": "VC001_000520",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:000998",
+   "ptr": [
+    1053
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:0009A0",
+   "ptr": [
+    1068
+   ],
+   "jp": "「よくねえな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:0009B0",
+   "ptr": [
+    1143
+   ],
+   "jp": "VC004_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:0009C0",
+   "ptr": [
+    1163,
+    1213,
+    1263
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:0009CC",
+   "ptr": [
+    1178
+   ],
+   "jp": "「向井君！　とめて！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:0009E4",
+   "ptr": [
+    1193
+   ],
+   "jp": "VC004_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:0009F4",
+   "ptr": [
+    1228
+   ],
+   "jp": "「武蔵の騎士は、市民と戦い――\n　負けるつもりなんだ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:000A30",
+   "ptr": [
+    1243
+   ],
+   "jp": "VC004_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:000A40",
+   "ptr": [
+    1278
+   ],
+   "jp": "「それは、この武蔵から騎士がいなくなるということ。\n　武蔵は戦いたくても戦えなくなるんだ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:000AA0",
+   "ptr": [
+    1438
+   ],
+   "jp": "SE237",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:000AA8",
+   "ptr": [
+    1653
+   ],
+   "jp": "VC016_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_00.bin:000AB8",
+   "ptr": [
+    1688
+   ],
+   "jp": "「あっ、助け…て」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

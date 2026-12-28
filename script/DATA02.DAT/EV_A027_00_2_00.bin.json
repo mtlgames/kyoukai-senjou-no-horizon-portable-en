@@ -1,0 +1,117 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A027_00_2_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A027_00_2_00.bin:0001D4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_2_00.bin:0001D8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_058",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_2_00.bin:0001E4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_2_00.bin:0001F0",
+   "ptr": [
+    303,
+    408
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_2_00.bin:0001F8",
+   "ptr": [
+    318
+   ],
+   "jp": "「あれ？　誾さん、記録確認ですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_2_00.bin:000220",
+   "ptr": [
+    338,
+    373
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_2_00.bin:000224",
+   "ptr": [
+    353
+   ],
+   "jp": "「Jud.、\n　ちょっと英国に武蔵が到着する前の状況を\n　再確認しています」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_2_00.bin:00026C",
+   "ptr": [
+    388
+   ],
+   "jp": "「三征西班牙が武蔵を強襲した際、\n　武蔵副長と相対しましたが、\n　そこで勝負をつける方法がなかっただろうか、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_2_00.bin:0002DC",
+   "ptr": [
+    423
+   ],
+   "jp": "「成程、じゃあ、それでこれから、\n　過去の記録と一勝負ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

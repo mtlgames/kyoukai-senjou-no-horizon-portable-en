@@ -1,0 +1,351 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C016_07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:000488",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:00048C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:000498",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:0004A4",
+   "ptr": [
+    303,
+    373,
+    408,
+    443,
+    513,
+    653,
+    743,
+    798,
+    888,
+    993,
+    1028
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:0004B4",
+   "ptr": [
+    318
+   ],
+   "jp": "「──鈴、先日、\n　記録確認でここの相対を見直してましたわよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:0004F8",
+   "ptr": [
+    338,
+    478,
+    548,
+    583,
+    618,
+    688,
+    833,
+    923,
+    958,
+    1063,
+    1098
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:0004FC",
+   "ptr": [
+    353
+   ],
+   "jp": "「ん。……正直言うと、あれ、緊張してた、の」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:00052C",
+   "ptr": [
+    388
+   ],
+   "jp": "「緊張程度で済んでいるんですから充分ですわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:00055C",
+   "ptr": [
+    423
+   ],
+   "jp": "「私の場合、迷いが多くて足も止めたくなりますもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:000590",
+   "ptr": [
+    458
+   ],
+   "jp": "「鈴は、足を止めないで来たからこそ、\n　私の勝ちにつながりましたものね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:0005DC",
+   "ptr": [
+    493
+   ],
+   "jp": "「あれは、ホント、びっくり……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:000600",
+   "ptr": [
+    528
+   ],
+   "jp": "「鈴？\n　あのとき、足場の悪さに気づいてなかったのは、\n　どうしてですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:00064C",
+   "ptr": [
+    563
+   ],
+   "jp": "「え？　気づいてた、よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:000668",
+   "ptr": [
+    598
+   ],
+   "jp": "「でも、急がなきゃ、って思った、ら、\n　……足、引っかけた、の」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:0006AC",
+   "ptr": [
+    633
+   ],
+   "jp": "「焦って、頭の中、まっすぐになっちゃってた、から」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:0006E0",
+   "ptr": [
+    668
+   ],
+   "jp": "「不注意？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:0006F0",
+   "ptr": [
+    703
+   ],
+   "jp": "「あ、あんな感じ、ほら、箪笥や柱が見えてるのに、\n　ガツ、って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:000734",
+   "ptr": [
+    758
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:000744",
+   "ptr": [
+    813
+   ],
+   "jp": "「……ふふ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:000754",
+   "ptr": [
+    848
+   ],
+   "jp": "「お、おかしい？　変？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:000770",
+   "ptr": [
+    903
+   ],
+   "jp": "「失敬。──ホント、まっすぐですのね、って。\n　笑っちゃいけないんですけど、\n　あまりにも鈴らしくて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:0007D8",
+   "ptr": [
+    938
+   ],
+   "jp": "「で、でも、それ言ったら、ミトツダイラさん、も」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:00080C",
+   "ptr": [
+    973
+   ],
+   "jp": "「あまりにも、ミトツダイラさ、ん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:000830",
+   "ptr": [
+    1008
+   ],
+   "jp": "「あれは当然のことですもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:000850",
+   "ptr": [
+    1043
+   ],
+   "jp": "「鈴が焦って前に出たのも、当然のことですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:000880",
+   "ptr": [
+    1078
+   ],
+   "jp": "「ん。……そういうこと、なのかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_07.bin:0008A4",
+   "ptr": [
+    1113
+   ],
+   "jp": "「またこれからも、護って、ね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

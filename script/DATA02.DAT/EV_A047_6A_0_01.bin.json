@@ -1,0 +1,224 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A047_6A_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:00037C",
+   "ptr": [
+    68
+   ],
+   "jp": "BG22_222",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:000388",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:000394",
+   "ptr": [
+    293
+   ],
+   "jp": "VC016_000570",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:0003A4",
+   "ptr": [
+    313,
+    433
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:0003A8",
+   "ptr": [
+    328
+   ],
+   "jp": "「機鳳、撃墜･･･されました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:0003C8",
+   "ptr": [
+    343
+   ],
+   "jp": "VC012_000720",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:0003D8",
+   "ptr": [
+    363
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:0003E4",
+   "ptr": [
+    378
+   ],
+   "jp": "「助かりました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:0003F8",
+   "ptr": [
+    413
+   ],
+   "jp": "VC016_000580",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:000408",
+   "ptr": [
+    448
+   ],
+   "jp": "「あ･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:000414",
+   "ptr": [
+    543
+   ],
+   "jp": "SE196",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:00041C",
+   "ptr": [
+    588
+   ],
+   "jp": "BG26_018",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:000428",
+   "ptr": [
+    763
+   ],
+   "jp": "VC008_000480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:000438",
+   "ptr": [
+    783
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:000440",
+   "ptr": [
+    798
+   ],
+   "jp": "「燃料切れ･･･！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:000454",
+   "ptr": [
+    813
+   ],
+   "jp": "VC009_000930",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:000464",
+   "ptr": [
+    833
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_01.bin:00046C",
+   "ptr": [
+    848
+   ],
+   "jp": "「役目は果たしたわ！　後は勝つだけよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

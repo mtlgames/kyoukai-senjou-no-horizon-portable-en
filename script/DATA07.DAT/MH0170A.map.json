@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0170A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0170A.map:000020",
+   "ptr": [],
+   "jp": "航空祭",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0170A.map:000060",
+   "ptr": [],
+   "jp": "「IZUMOでは浮上島であることと、極東の\\n　航空船文化を利用して航空祭が開かれる。\\n　模擬戦なども行われるため、武蔵代表は\\n　出場をしておくこと」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A099_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:000478",
+   "ptr": [
+    43
+   ],
+   "jp": "M14",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:00047C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG25_139",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:000488",
+   "ptr": [
+    108,
+    868
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:000494",
+   "ptr": [
+    298
+   ],
+   "jp": "VC046_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:0004A4",
+   "ptr": [
+    318,
+    698
+   ],
+   "jp": "イトケン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:0004B0",
+   "ptr": [
+    333
+   ],
+   "jp": "「グッドイブニング！\n　インキュバスの伊藤・健児と申します」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:0004F0",
+   "ptr": [
+    393
+   ],
+   "jp": "ev25_140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:0004FC",
+   "ptr": [
+    468
+   ],
+   "jp": "null",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:000504",
+   "ptr": [
+    628
+   ],
+   "jp": "VC501_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:000514",
+   "ptr": [
+    648,
+    748
+   ],
+   "jp": "三征西班牙戦士団",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:000528",
+   "ptr": [
+    663
+   ],
+   "jp": "「[q:3]うわああああっ！[q:0]」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:000548",
+   "ptr": [
+    678
+   ],
+   "jp": "VC046_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:000558",
+   "ptr": [
+    713
+   ],
+   "jp": "「ハイ！　ワン・ツー、ワン・ツー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:00057C",
+   "ptr": [
+    728
+   ],
+   "jp": "VC501_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:00058C",
+   "ptr": [
+    763
+   ],
+   "jp": "「[q:3]ひぃ～～～っ[q:0]」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:0005A8",
+   "ptr": [
+    833
+   ],
+   "jp": "BG24_370B",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:0005B4",
+   "ptr": [
+    1063
+   ],
+   "jp": "VC014_001260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:0005C4",
+   "ptr": [
+    1083
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A099_00_0_00.bin:0005CC",
+   "ptr": [
+    1098
+   ],
+   "jp": "「とんでもないことに手を貸しちゃったかなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

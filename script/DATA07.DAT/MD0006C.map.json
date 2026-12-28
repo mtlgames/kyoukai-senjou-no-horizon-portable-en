@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MD0006C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MD0006C.map:000020",
+   "ptr": [],
+   "jp": "堺ダンジョン\"リンリン祭\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MD0006C.map:000060",
+   "ptr": [],
+   "jp": "「砂漠のダンジョンの奥には\\n　罠とゴブリンがいっぱいだ。\\n　リンリンリンリン罠リンリン──！！」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

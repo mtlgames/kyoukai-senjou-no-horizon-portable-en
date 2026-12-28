@@ -1,0 +1,399 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C010_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000670",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000674",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_186r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000680",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:00068C",
+   "ptr": [
+    303,
+    408,
+    498,
+    718,
+    858,
+    1058,
+    1093
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000690",
+   "ptr": [
+    318
+   ],
+   "jp": "「ミトツダイラ、さんっ、──三河の記録、見た？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:0006C4",
+   "ptr": [
+    338,
+    373,
+    463,
+    573,
+    628,
+    683,
+    753,
+    788,
+    823,
+    913,
+    968,
+    1003,
+    1148,
+    1203,
+    1588
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:0006D4",
+   "ptr": [
+    353
+   ],
+   "jp": "「Jud.、改めて確認いたしましたわ。\n　私、随分と慌てて動いてましたわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000720",
+   "ptr": [
+    388
+   ],
+   "jp": "「──今後はあのような判断をしないよう、\n　しっかりしませんと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000764",
+   "ptr": [
+    423
+   ],
+   "jp": "「ん。──でも、そういうの、もう、大丈夫だよ、ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000798",
+   "ptr": [
+    478
+   ],
+   "jp": "「？　大丈夫って……、そうなんですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:0007C4",
+   "ptr": [
+    513
+   ],
+   "jp": "「だって、トーリ君、いるから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:0007E4",
+   "ptr": [
+    588
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:0007F4",
+   "ptr": [
+    643
+   ],
+   "jp": "「まあ、確かに、我が王がいれば、\n　判断を過つ部分は無くなりますわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:00083C",
+   "ptr": [
+    698
+   ],
+   "jp": "「本当に、意義のある三河滞在でしたわ。\n　いろいろなものが得られて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000884",
+   "ptr": [
+    733
+   ],
+   "jp": "「騎士の、こ、と？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:00089C",
+   "ptr": [
+    768
+   ],
+   "jp": "「それもですけど、いろいろと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:0008BC",
+   "ptr": [
+    803
+   ],
+   "jp": "「……たとえば私、昔にホライゾンを守ると言って、\n　でも、ホライゾンがいなくなった後、\n　我が王に仕えることにしたわけですの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:00093C",
+   "ptr": [
+    838
+   ],
+   "jp": "「私はもう、我が王の騎士ですけど、だとしたら、\n　ホライゾンを守るのは誰、となるわけですのよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:0009A0",
+   "ptr": [
+    873
+   ],
+   "jp": "「それは──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:0009B0",
+   "ptr": [
+    928
+   ],
+   "jp": "「私以外にも、たくさんいましたわ。\n　我が王も含め、皆で、ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:0009F0",
+   "ptr": [
+    983
+   ],
+   "jp": "「そして、お互いがお互いをフォローするようにも\n　なっていて、御陰で私、胸張ってこう言えますの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000A54",
+   "ptr": [
+    1018
+   ],
+   "jp": "「私は、我が王の騎士ですのよ、って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000A7C",
+   "ptr": [
+    1073
+   ],
+   "jp": "「ん……、そうだね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000A94",
+   "ptr": [
+    1108
+   ],
+   "jp": "「トーリ君も、ミトツダイラさんの王様だと、\n　そう思う、よ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000AD4",
+   "ptr": [
+    1163
+   ],
+   "jp": "「有り難う、鈴」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000AE8",
+   "ptr": [
+    1218
+   ],
+   "jp": "「そういった思いや確信の始まりがここですのよね。\n　──きっと、忘れませんわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000B38",
+   "ptr": [
+    1438
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000B40",
+   "ptr": [
+    1453
+   ],
+   "jp": "「……ここで胸揉まれて王様ぶっ飛ばしたのは、\n　ノーカンかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000B84",
+   "ptr": [
+    1493
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000B8C",
+   "ptr": [
+    1508
+   ],
+   "jp": "「いやいや、忘れてないと思うなあ、ミトっつぁん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_04.bin:000BC0",
+   "ptr": [
+    1603
+   ],
+   "jp": "「──せ、折角のいい話に何てツッコミを！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_14_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_14_3_01.bin:0001EC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_14_3_01.bin:0001F0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG13_231",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_14_3_01.bin:0001FC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_14_3_01.bin:000208",
+   "ptr": [
+    243
+   ],
+   "jp": "ガリレオ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_14_3_01.bin:000214",
+   "ptr": [
+    258
+   ],
+   "jp": "「うむ。いい舞だった。皆も大丈夫だったか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_14_3_01.bin:000244",
+   "ptr": [
+    338
+   ],
+   "jp": "ネンジ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_14_3_01.bin:00024C",
+   "ptr": [
+    353
+   ],
+   "jp": "「ふふ、余裕であるぞ。\n　ナメてもらっては困る、\n　我が輩のステップをな……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_14_3_01.bin:00029C",
+   "ptr": [
+    433
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_14_3_01.bin:0002A4",
+   "ptr": [
+    448
+   ],
+   "jp": "「……どうやってるので御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

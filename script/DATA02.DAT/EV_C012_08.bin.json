@@ -1,0 +1,343 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C012_08.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:0005A0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:0005A4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:0005B0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:0005BC",
+   "ptr": [
+    303,
+    448,
+    613,
+    743,
+    1123,
+    1343,
+    1378
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:0005C8",
+   "ptr": [
+    318
+   ],
+   "jp": "「ミトツダイラさんの聖騎士も、\n　しっかり板についてきましたねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:00060C",
+   "ptr": [
+    358,
+    413,
+    483,
+    1218,
+    1253,
+    1288
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:00061C",
+   "ptr": [
+    373
+   ],
+   "jp": "「ふふ、元が騎士ですから、\n　術式が使えるようになったくらいですけどね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:000668",
+   "ptr": [
+    428
+   ],
+   "jp": "「でも、スタイルとして騎士である事が\n　明確になったのは、嬉しいですわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:0006B4",
+   "ptr": [
+    463
+   ],
+   "jp": "「自分、従士なので、\n　従士スタイル欲しかったんですけどねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:0006F8",
+   "ptr": [
+    498
+   ],
+   "jp": "「ある意味、区分が難しい位置ですものねえ、\n　従士って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:000734",
+   "ptr": [
+    578,
+    1028
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:000740",
+   "ptr": [
+    593
+   ],
+   "jp": "「おっと、解説が欲しいのかい！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:000764",
+   "ptr": [
+    628
+   ],
+   "jp": "「本職が解説されてどーするんですか。というか、\n　代わりになるスタイルって、何ですかねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:0007C0",
+   "ptr": [
+    708
+   ],
+   "jp": "イトケン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:0007CC",
+   "ptr": [
+    723
+   ],
+   "jp": "「ははは、やっぱり、裏方として手伝ったり、\n　というなら、工士あたりじゃないのかい！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:000828",
+   "ptr": [
+    758
+   ],
+   "jp": "「いや、\n　工士はどっちかっていうと欧州発のスタイルで、\n　これは都市づきのものですからねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:00088C",
+   "ptr": [
+    838
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:000894",
+   "ptr": [
+    853
+   ],
+   "jp": "「格闘士や、侍もまた違うだろうしな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:0008C0",
+   "ptr": [
+    933
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:0008D0",
+   "ptr": [
+    948
+   ],
+   "jp": "「だとしたら、やっぱり学生ね。学生の中で、\n　自分の装備やスキルを備えて、\n　従士としていくのがいいと思うわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:000940",
+   "ptr": [
+    1043
+   ],
+   "jp": "「自称従士……！　そういうことだね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:000968",
+   "ptr": [
+    1138
+   ],
+   "jp": "「じ、自称作家が何か言ってますよ！　くっそ！\n　──あ、くそとか言っちゃいけません。\n　いけませんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:0009D0",
+   "ptr": [
+    1233
+   ],
+   "jp": "「でもまあ、私達のように方向性を突き詰めるのも、\n　それはそれで苦労がありますわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:000A24",
+   "ptr": [
+    1268
+   ],
+   "jp": "「アデーレの方は奔獣もありますから、\n　形としては私達よりもずっと一個性が\n　高いじゃありませんの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:000A88",
+   "ptr": [
+    1303
+   ],
+   "jp": "「そういったものを有用して従士としての自分を\n　作っていった方がいいと思いますの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:000ADC",
+   "ptr": [
+    1358
+   ],
+   "jp": "「成程ー……。\n　奔獣に恥かかせるようなことは出来ませんしね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_08.bin:000B1C",
+   "ptr": [
+    1393
+   ],
+   "jp": "「肩書きよりも、ってやつですね。うん。\n　愚痴ってないで前向きにいこうと思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

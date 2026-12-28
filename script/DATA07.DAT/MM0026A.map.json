@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0026A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0026A.map:000020",
+   "ptr": [],
+   "jp": "英国介入",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0026A.map:000060",
+   "ptr": [],
+   "jp": "「三征西班牙の襲撃を凌いだ武蔵だったが、\\n　英国の空域に入るやいなや、英国側からの\\n　領空侵入を問われる事となる。\\n　英国の守護役である通称”トランプ”の四人が\\n　武蔵に乗り込み、短時間の勝負が開始された」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

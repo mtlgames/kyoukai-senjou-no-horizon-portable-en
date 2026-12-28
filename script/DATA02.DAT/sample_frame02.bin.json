@@ -1,0 +1,132 @@
+{
+ "sources": [
+  "DATA02.DAT/sample_frame02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample_frame02.bin:0002A0",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_frame02.bin:0002A8",
+   "ptr": [
+    93
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_frame02.bin:0002B4",
+   "ptr": [
+    178
+   ],
+   "jp": "Tn010_00a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_frame02.bin:0002C0",
+   "ptr": [
+    223,
+    258,
+    338,
+    413,
+    488,
+    623
+   ],
+   "jp": "ミト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_frame02.bin:0002C8",
+   "ptr": [
+    238
+   ],
+   "jp": "背景と背景フレームを開いてから\n場所と時刻のバナーを表示しましたわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_frame02.bin:00030C",
+   "ptr": [
+    273
+   ],
+   "jp": "次に時刻のみ変えてみますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_frame02.bin:000328",
+   "ptr": [
+    353
+   ],
+   "jp": "時刻のみ変えるコマンドも用意していますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_frame02.bin:000354",
+   "ptr": [
+    428
+   ],
+   "jp": "場所も変えてみましょうか\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_frame02.bin:000370",
+   "ptr": [
+    503
+   ],
+   "jp": "片方だけ無しにすることもできます\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_frame02.bin:000394",
+   "ptr": [
+    638
+   ],
+   "jp": "クリアコマンドで自動的にクローズされますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

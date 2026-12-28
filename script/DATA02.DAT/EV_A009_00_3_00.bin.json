@@ -1,0 +1,478 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A009_00_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:00058C",
+   "ptr": [
+    43
+   ],
+   "jp": "M15",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:000590",
+   "ptr": [
+    73
+   ],
+   "jp": "BG11_323r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:00059C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:0005A8",
+   "ptr": [
+    298
+   ],
+   "jp": "VC020_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:0005B8",
+   "ptr": [
+    318,
+    418,
+    538,
+    608,
+    748,
+    848,
+    948,
+    1178,
+    1358
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:0005C0",
+   "ptr": [
+    333
+   ],
+   "jp": "「トレス・エスパニア、アルカラ・デ・エナレス所属、\n　第一特務、ストライクフォーサー、\n　――立花・宗茂です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:000630",
+   "ptr": [
+    348
+   ],
+   "jp": "VC015_000310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:000640",
+   "ptr": [
+    368,
+    468,
+    678,
+    798,
+    898,
+    1128,
+    1308
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:000648",
+   "ptr": [
+    383
+   ],
+   "jp": "「極東、武蔵アリアダスト教導院所属、臨時副長、\n　ストライクフォーサー、――本多・二代だ。\n　……一人か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:0006B4",
+   "ptr": [
+    398
+   ],
+   "jp": "VC020_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:0006C4",
+   "ptr": [
+    433
+   ],
+   "jp": "「ええ。そちらも一人で？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:0006E0",
+   "ptr": [
+    448
+   ],
+   "jp": "VC015_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:0006F0",
+   "ptr": [
+    483
+   ],
+   "jp": "「友人がいないのでな。\n　総長からの流体供給も来ておらん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:00072C",
+   "ptr": [
+    518
+   ],
+   "jp": "VC020_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:00073C",
+   "ptr": [
+    553
+   ],
+   "jp": "「ええっと……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:000750",
+   "ptr": [
+    588
+   ],
+   "jp": "VC020_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:000760",
+   "ptr": [
+    623
+   ],
+   "jp": "「私に勝てると思っているのですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:000788",
+   "ptr": [
+    658
+   ],
+   "jp": "VC015_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:000798",
+   "ptr": [
+    693
+   ],
+   "jp": "「拙者、あの時は本気ではあり申さん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:0007C0",
+   "ptr": [
+    728
+   ],
+   "jp": "VC020_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:0007D0",
+   "ptr": [
+    763
+   ],
+   "jp": "「私もです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:0007E0",
+   "ptr": [
+    778
+   ],
+   "jp": "VC015_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:0007F0",
+   "ptr": [
+    813
+   ],
+   "jp": "「五割に御座った」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:000804",
+   "ptr": [
+    828
+   ],
+   "jp": "VC020_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:000814",
+   "ptr": [
+    863
+   ],
+   "jp": "「三〇％でしたね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:000828",
+   "ptr": [
+    878
+   ],
+   "jp": "VC015_000350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:000838",
+   "ptr": [
+    913
+   ],
+   "jp": "「いや、二割五分」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:00084C",
+   "ptr": [
+    928
+   ],
+   "jp": "VC020_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:00085C",
+   "ptr": [
+    963
+   ],
+   "jp": "「ええ、一五％で」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:000870",
+   "ptr": [
+    988
+   ],
+   "jp": "SE249",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:000878",
+   "ptr": [
+    1053
+   ],
+   "jp": "ev11_342",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:000884",
+   "ptr": [
+    1108
+   ],
+   "jp": "VC015_000360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:000894",
+   "ptr": [
+    1143,
+    1193
+   ],
+   "jp": "「……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:0008A0",
+   "ptr": [
+    1158
+   ],
+   "jp": "VC020_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:0008B0",
+   "ptr": [
+    1288
+   ],
+   "jp": "VC015_000370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:0008C0",
+   "ptr": [
+    1323
+   ],
+   "jp": "「ならば……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:0008D0",
+   "ptr": [
+    1338
+   ],
+   "jp": "VC020_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_00.bin:0008E0",
+   "ptr": [
+    1373
+   ],
+   "jp": "「ここからは本気で！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

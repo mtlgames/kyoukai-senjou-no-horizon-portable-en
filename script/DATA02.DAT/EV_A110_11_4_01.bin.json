@@ -1,0 +1,180 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_11_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_11_4_01.bin:0002C4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_4_01.bin:0002C8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_4_01.bin:0002D4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_4_01.bin:0002E0",
+   "ptr": [
+    243,
+    408,
+    443,
+    498,
+    648
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_4_01.bin:0002E8",
+   "ptr": [
+    258
+   ],
+   "jp": "「──はい、皆、お疲れ様でした。\n　基本、どんな感じでした？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_4_01.bin:000328",
+   "ptr": [
+    338,
+    373
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_4_01.bin:000334",
+   "ptr": [
+    353
+   ],
+   "jp": "「どちらかというと、安全確保という感じの作業ですね。\n　武蔵のためにもなるので、\n　また機会あったらこちらこそ宜しくです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_4_01.bin:0003B0",
+   "ptr": [
+    388
+   ],
+   "jp": "「でも、武蔵の中も随分と落ち着いたものですよね。\n　去年のアレとかに比べると」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_4_01.bin:000400",
+   "ptr": [
+    423
+   ],
+   "jp": "「そう言って貰えると有り難いですね。\n　──艦内や艦周辺の方、」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_4_01.bin:000444",
+   "ptr": [
+    458
+   ],
+   "jp": "「うちで結界や常時加護を組み替えていますから、\n　去年のようなことにはならない筈です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_4_01.bin:00049C",
+   "ptr": [
+    513
+   ],
+   "jp": "「費用が掛かると“武蔵”さんから\n　チェック来てしまうので、\n　完全に好きに出来ないのが残念ですけどね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_4_01.bin:000504",
+   "ptr": [
+    593
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_4_01.bin:00050C",
+   "ptr": [
+    608
+   ],
+   "jp": "「フフ、でもそのおかげで、IZUMOにおける\n　この時期でも安定した生活が出来るんだから、\n　凄いものよね。浅間様々だわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_4_01.bin:000584",
+   "ptr": [
+    663
+   ],
+   "jp": "「い、いや、そんなこと無いですよ？\n　ええ。いつもどおりですって……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_01_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_00.bin:0001BC",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_00.bin:0001C0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_00.bin:0001CC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_00.bin:0001D8",
+   "ptr": [
+    243,
+    278,
+    313,
+    348,
+    383
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_00.bin:0001E0",
+   "ptr": [
+    258
+   ],
+   "jp": "「来るわね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_00.bin:0001F4",
+   "ptr": [
+    293
+   ],
+   "jp": "「フフ、非神刀だか何だか知らないけど、\n　刀って言うならもっとエロいデザインに\n　しときなさいよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_00.bin:000258",
+   "ptr": [
+    328
+   ],
+   "jp": "「力だけの相手なら、\n　このグラシアス・葵がすぐに道をつけてあげる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_00.bin:0002A0",
+   "ptr": [
+    363
+   ],
+   "jp": "「それで終わりの門を開くから、\n　ソッコでクシャマンにするのよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_00.bin:0002E4",
+   "ptr": [
+    398
+   ],
+   "jp": "「──非神だろうと何だろうと、\n　私を見上げるようにしてあげるわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

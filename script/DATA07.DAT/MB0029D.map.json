@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0029D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0029D.map:000020",
+   "ptr": [],
+   "jp": "下関究極ボス\"絵描き魂\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0029D.map:000060",
+   "ptr": [],
+   "jp": "「三征西班牙のベラスケスが\\n　アルマダのときの再確認をしたいと\\n　相対を求めている。\\n　覚悟を決めて出場をして欲しい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

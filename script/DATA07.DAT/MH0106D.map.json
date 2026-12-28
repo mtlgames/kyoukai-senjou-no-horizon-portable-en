@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0106D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0106D.map:000020",
+   "ptr": [],
+   "jp": "隠れTsirhc",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0106D.map:000060",
+   "ptr": [],
+   "jp": "「極東でTsirhcを神奏していた人々は、\\n　その多くが禁教令によって\\n　九州に逃げてきていた。\\n　今では、神道も”隠れ”設定によって\\n　Tsirhc教譜の神奏が可能だが、\\n　その事実を広めることが肝要である」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

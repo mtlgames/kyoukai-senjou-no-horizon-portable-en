@@ -1,0 +1,213 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A041_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_00.bin:000360",
+   "ptr": [
+    43
+   ],
+   "jp": "M33",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_00.bin:000364",
+   "ptr": [
+    73
+   ],
+   "jp": "BG11_204_BG2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_00.bin:000374",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_00.bin:000380",
+   "ptr": [
+    178
+   ],
+   "jp": "VC009_000500",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_00.bin:000390",
+   "ptr": [
+    198
+   ],
+   "jp": "ナルゼの声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_00.bin:00039C",
+   "ptr": [
+    213
+   ],
+   "jp": "「どういうことなのよマルゴット！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_00.bin:0003C0",
+   "ptr": [
+    253
+   ],
+   "jp": "BG22_051",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_00.bin:0003CC",
+   "ptr": [
+    413
+   ],
+   "jp": "VC009_000510",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_00.bin:0003DC",
+   "ptr": [
+    433,
+    683,
+    803
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_00.bin:0003E4",
+   "ptr": [
+    448
+   ],
+   "jp": "「……私ならいいのよ、盾になって死んだって、\n　それでマルゴットが生きてくれるならいいの。\n　なんだって出来るわ！　マルゴットのためだもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_00.bin:000470",
+   "ptr": [
+    663
+   ],
+   "jp": "VC009_000520",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_00.bin:000480",
+   "ptr": [
+    698
+   ],
+   "jp": "「――って、何？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_00.bin:000494",
+   "ptr": [
+    733
+   ],
+   "jp": "VC017_000610",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_00.bin:0004A4",
+   "ptr": [
+    753
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_00.bin:0004AC",
+   "ptr": [
+    768
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_00.bin:0004BC",
+   "ptr": [
+    783
+   ],
+   "jp": "VC009_000530",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_00.bin:0004CC",
+   "ptr": [
+    818
+   ],
+   "jp": "「な、何よ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

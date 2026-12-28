@@ -1,0 +1,247 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C008_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:000384",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:000388",
+   "ptr": [
+    73
+   ],
+   "jp": "BG00_004_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:000394",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:0003A0",
+   "ptr": [
+    243,
+    428,
+    588,
+    678,
+    748,
+    803,
+    838
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:0003A8",
+   "ptr": [
+    258
+   ],
+   "jp": "「よーし、黒嬢二型のライセンス生産品、御到着～」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:0003DC",
+   "ptr": [
+    338,
+    373,
+    463,
+    498,
+    533,
+    623,
+    713
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:0003E4",
+   "ptr": [
+    353
+   ],
+   "jp": "「とりあえず調整出来たが、\n　流石に武蔵での部品の方が少なくなったさねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:000434",
+   "ptr": [
+    388
+   ],
+   "jp": "「ま、図面は取ったから、出来る部分は\n　強度と重量面から叶えていく事になるか。\n　うちの技術を上げるのにもいいだろうさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:0004AC",
+   "ptr": [
+    443
+   ],
+   "jp": "「やっぱ作るの大変？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:0004C4",
+   "ptr": [
+    478
+   ],
+   "jp": "「大変なのは当然だろうさ。\n　ただ、それを作る際に得られるものが大きい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:000510",
+   "ptr": [
+    513
+   ],
+   "jp": "「うちの技術でも“こんな軽いのや硬いの作れない”\n　ってのが解ったとき、\n　それを叶える方法を探すことになるしね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:000584",
+   "ptr": [
+    548
+   ],
+   "jp": "「そういう手探りを皆でやって、\n　技術を高めていくってのは、技術レベルだけじゃなく、\n　機関部の連帯って意味でも重要なのさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:000600",
+   "ptr": [
+    603
+   ],
+   "jp": "「……おおう、\n　つまりナイちゃん達、機関部の役にたってる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:000640",
+   "ptr": [
+    638
+   ],
+   "jp": "「いや、どっちかってーと、\n　再現出来なくてうめいてる時間の方が長いから、\n　“有り難いけど迷惑”ってヤツだろうさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:0006B8",
+   "ptr": [
+    693
+   ],
+   "jp": "「あー……、キビシーよねそこらへんって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:0006E4",
+   "ptr": [
+    728
+   ],
+   "jp": "「ま、気にすんな。こういう課題が無いとダラけるしさ。\n　武蔵が技術の何でも一番って訳じゃないのが解って、\n　いい刺激さ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:00075C",
+   "ptr": [
+    763
+   ],
+   "jp": "「うっわマサやんマジにキビシー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:000784",
+   "ptr": [
+    818
+   ],
+   "jp": "「あ、でも、機関部の皆には部品の生産や調整\n　有り難うって言っておいて。ホント、\n　コレがないとやっていけないところがあるし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_03.bin:000804",
+   "ptr": [
+    853
+   ],
+   "jp": "「さて、今日はちょっとこれから、\n　試乗で飛んでみよっかなー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_T000_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:000350",
+   "ptr": [
+    38,
+    73,
+    108,
+    143,
+    178,
+    213,
+    248,
+    283,
+    318,
+    353,
+    388,
+    423,
+    458,
+    493,
+    528,
+    563,
+    598,
+    633,
+    668,
+    703,
+    738,
+    773,
+    808
+   ],
+   "jp": "システム",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:00035C",
+   "ptr": [
+    53
+   ],
+   "jp": "●メインコマンド『錬金室』について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:000380",
+   "ptr": [
+    88
+   ],
+   "jp": "『錬金室』は、武器・防具を強化する『錬金強化』と、\n素材を合成してアイテムを作成する『アイテム合成』、\nそして錬金強化を解除する『分解』をする場所です。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:000418",
+   "ptr": [
+    123
+   ],
+   "jp": "いずれも、スタイル・錬金術士のみが許された技能と\nなりますので、まずは『教室』で誰かを錬金術士に\nスタイルチェンジ（転職）させて下さい。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:0004A0",
+   "ptr": [
+    158
+   ],
+   "jp": "●錬金強化について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:0004B4",
+   "ptr": [
+    193
+   ],
+   "jp": "『錬金強化』は、『強化玉』と呼ばれる強化アイテムを\n武器や防具に付加する事を指します。強化玉自体が持つ\n様々な能力により、付加された物が強化されます。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:00054C",
+   "ptr": [
+    228
+   ],
+   "jp": "武器・防具にも下位・上位・最上位の３ランクがあり、\nそれぞれ、『玉』の取り付けられる量が、１・３・４と\n決められています。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:0005C8",
+   "ptr": [
+    263
+   ],
+   "jp": "●強化アイテム『強化玉』について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:0005EC",
+   "ptr": [
+    298
+   ],
+   "jp": "『強化玉』には様々な能力があります。\nここではその代表的なものを説明します。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:00063C",
+   "ptr": [
+    333
+   ],
+   "jp": "■１次属性：火/水/風/地/重力/霊/懐柔/恫喝/説得\n武器と防具で相性値を持つ属性で、\n組み合わせによって有利不利が決まっています。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:0006BC",
+   "ptr": [
+    368
+   ],
+   "jp": "■２次属性：毒/マヒ/睡魔/姿勢制御/行動不能/etc\n『状態異常』と呼ばれる、バッドステータスに\n関わる能力で、それぞれの上限値は100％です。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:000744",
+   "ptr": [
+    403
+   ],
+   "jp": "武器はそれらをランダムで発症させる能力を、\n防具はそれらに抵抗する能力（抵抗値）を持ちます。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:0007A4",
+   "ptr": [
+    438
+   ],
+   "jp": "発症率と抵抗値が最高値で同率だった場合には\n抵抗値が優先されます。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:0007E8",
+   "ptr": [
+    473
+   ],
+   "jp": "■補助技能：ＡＣ強化/攻撃力幅＋/攻撃回数幅＋/etc\n武器・防具の性能を上げる能力です。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:000840",
+   "ptr": [
+    508
+   ],
+   "jp": "■ランクアッパー\n武器・防具のランク（下位→上位等）を変動させます。\nランクが上がると能力値が全体的に上昇します。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:0008B4",
+   "ptr": [
+    543
+   ],
+   "jp": "但し、そのランクに満たない者には装備出来ない物と\nなってしまいますので、その点だけは注意して下さい。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:00091C",
+   "ptr": [
+    578
+   ],
+   "jp": "■Free枠＋\n武器・防具にスキル用のスロットを増設する能力を\n持ちます。但し、最大値である30個は超えません。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:000988",
+   "ptr": [
+    613
+   ],
+   "jp": "●アイテム合成について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:0009A0",
+   "ptr": [
+    648
+   ],
+   "jp": "『アイテム合成』とは、異なる２つの素材を掛け合わせ、\n全く別の錬金アイテムを生産する技術です。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:000A00",
+   "ptr": [
+    683
+   ],
+   "jp": "●分解について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:000A10",
+   "ptr": [
+    718
+   ],
+   "jp": "『分解』とは、強化済みの武器や防具から『玉』を\n外す技術です。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:000A50",
+   "ptr": [
+    753
+   ],
+   "jp": "但し、『分解』を行うと、強化素材としていた\n武器防具が元々上位や最上位であったとしても、\n下位の並属性に下がってしまいます。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:000ACC",
+   "ptr": [
+    788
+   ],
+   "jp": "●錬金強化に於ける錬金術士の技量差について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_04.bin:000AF8",
+   "ptr": [
+    823
+   ],
+   "jp": "錬金強化に於いて、錬金術士のレベルでボーナス値が\n付くものがあります。頑張って育成しましょう。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

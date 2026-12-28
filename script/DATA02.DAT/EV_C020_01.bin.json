@@ -1,0 +1,219 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C020_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C020_01.bin:000390",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_01.bin:000394",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_01.bin:0003A0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_01.bin:0003AC",
+   "ptr": [
+    303,
+    408,
+    633,
+    668
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_01.bin:0003B4",
+   "ptr": [
+    318
+   ],
+   "jp": "「幾度か出場して解りましたが、\n　三河も随分と変わったものですね……。\n　あの当時とは、随分と……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_01.bin:000418",
+   "ptr": [
+    338,
+    373,
+    598,
+    723,
+    758
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_01.bin:000424",
+   "ptr": [
+    353
+   ],
+   "jp": "「ところがどっこい立花様。\n　よく考えたら立花ご夫妻、\n　三河についたその日に三河ドカンです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_01.bin:000484",
+   "ptr": [
+    388
+   ],
+   "jp": "「変わったかどうかなど解る筈も\n　ないような気が」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_01.bin:0004B8",
+   "ptr": [
+    423
+   ],
+   "jp": "「いえ、一応、上空からも\n　見ておりましたし、現場に行くまでには結構町の中を\n　移動していたもので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_01.bin:00051C",
+   "ptr": [
+    503,
+    853
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_01.bin:000528",
+   "ptr": [
+    518
+   ],
+   "jp": "「まさかマジ答えが返ってくるとはな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_01.bin:000554",
+   "ptr": [
+    613
+   ],
+   "jp": "「仕方有りません。\n　今回は引き分けと言うことに\n　しておきましょう……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_01.bin:0005A0",
+   "ptr": [
+    648
+   ],
+   "jp": "「いえ、私の負けでいいですよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_01.bin:0005C0",
+   "ptr": [
+    683
+   ],
+   "jp": "「三河の崩壊現場を見て、\n　記憶が“懐かしい三河”を想像して\n　いるだけ、ということもありますしね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_01.bin:000624",
+   "ptr": [
+    738
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_01.bin:000634",
+   "ptr": [
+    773
+   ],
+   "jp": "「……ウルキアガ様、\n　この方、ちょっと、\n　聖人か何かでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_01.bin:000678",
+   "ptr": [
+    868
+   ],
+   "jp": "「この者ならばうちのクラスでも\n　生きていけるかもしれんな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

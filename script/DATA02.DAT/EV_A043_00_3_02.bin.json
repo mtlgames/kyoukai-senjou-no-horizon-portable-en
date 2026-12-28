@@ -1,0 +1,450 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A043_00_3_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:0005C0",
+   "ptr": [
+    43
+   ],
+   "jp": "M23",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:0005C4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG23_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:0005D0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:0005DC",
+   "ptr": [
+    298
+   ],
+   "jp": "VC004_000610",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:0005EC",
+   "ptr": [
+    318,
+    548,
+    598,
+    783,
+    1048,
+    1203,
+    1273
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:0005F8",
+   "ptr": [
+    333
+   ],
+   "jp": "「『行け、マクベス。\n　行け、王位の簒奪者。王を救え！』」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:000634",
+   "ptr": [
+    348
+   ],
+   "jp": "VC078_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:000644",
+   "ptr": [
+    368,
+    733,
+    998,
+    1133,
+    1343,
+    1413
+   ],
+   "jp": "シェイクスピア",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:000654",
+   "ptr": [
+    383
+   ],
+   "jp": "「無理だよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:000664",
+   "ptr": [
+    458
+   ],
+   "jp": "ev23_387",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:000670",
+   "ptr": [
+    478
+   ],
+   "jp": "SE067",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:000678",
+   "ptr": [
+    528
+   ],
+   "jp": "VC004_000620",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:000688",
+   "ptr": [
+    563
+   ],
+   "jp": "「君の舞台の中だからできる。\n　君のマクベスを術式的に分解し書き換えた」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:0006D4",
+   "ptr": [
+    578
+   ],
+   "jp": "VC004_000630",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:0006E4",
+   "ptr": [
+    613
+   ],
+   "jp": "「物語ってのは柔軟なんだ。\n　それを下地に別の物語を作ることだって出来る\n　行け、マクベス。己の勝利で悲劇を止めろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:000758",
+   "ptr": [
+    673
+   ],
+   "jp": "ev23_393_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:000764",
+   "ptr": [
+    713
+   ],
+   "jp": "VC078_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:000774",
+   "ptr": [
+    748
+   ],
+   "jp": "「笑え…王よ…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:000788",
+   "ptr": [
+    763
+   ],
+   "jp": "VC004_000640",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:000798",
+   "ptr": [
+    798
+   ],
+   "jp": "「簒奪者は王と共にある」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:0007B4",
+   "ptr": [
+    828
+   ],
+   "jp": "BG23_397",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:0007C0",
+   "ptr": [
+    978
+   ],
+   "jp": "VC078_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:0007D0",
+   "ptr": [
+    1013
+   ],
+   "jp": "「私…、どっちだろう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:0007EC",
+   "ptr": [
+    1028
+   ],
+   "jp": "VC004_000650",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:0007FC",
+   "ptr": [
+    1063
+   ],
+   "jp": "「僕のことを好きな方でいいんじゃないかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:000828",
+   "ptr": [
+    1078
+   ],
+   "jp": "M41",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:00082C",
+   "ptr": [
+    1113
+   ],
+   "jp": "VC078_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:00083C",
+   "ptr": [
+    1148
+   ],
+   "jp": "「え？　あっ、ちょっと、何？　何いきなり！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:00086C",
+   "ptr": [
+    1183
+   ],
+   "jp": "VC004_000660",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:00087C",
+   "ptr": [
+    1218
+   ],
+   "jp": "「…だって、僕はここにいるんだから。\n　それに、ほら！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:0008B8",
+   "ptr": [
+    1253
+   ],
+   "jp": "VC004_000670",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:0008C8",
+   "ptr": [
+    1288
+   ],
+   "jp": "「大罪武装を頂いていくよ！\n　何故なら僕はマクベスだから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:000904",
+   "ptr": [
+    1323
+   ],
+   "jp": "VC078_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:000914",
+   "ptr": [
+    1358
+   ],
+   "jp": "「全く…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:000920",
+   "ptr": [
+    1393
+   ],
+   "jp": "VC078_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_02.bin:000930",
+   "ptr": [
+    1428
+   ],
+   "jp": "「まあ、一人くらいは、\n　マクベスと共にいたい王がいても、いいのかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

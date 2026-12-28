@@ -1,0 +1,200 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_61_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_61_4_00.bin:0003B8",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_61_4_00.bin:0003BC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_61_4_00.bin:0003C8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_61_4_00.bin:0003D4",
+   "ptr": [
+    243
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_61_4_00.bin:0003E4",
+   "ptr": [
+    258
+   ],
+   "jp": "「──ええと、アデーレ？\n　何だか貴女、IZUMOの戦闘シミュレータに\n　鈴と一緒にエントリーされてるんだけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_61_4_00.bin:000450",
+   "ptr": [
+    338,
+    778
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_61_4_00.bin:00045C",
+   "ptr": [
+    353
+   ],
+   "jp": "「はあ！？　な、何で自分が！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_61_4_00.bin:000480",
+   "ptr": [
+    503
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_61_4_00.bin:000488",
+   "ptr": [
+    518
+   ],
+   "jp": "「……向井は何故なんだろうな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_61_4_00.bin:0004A8",
+   "ptr": [
+    598
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_61_4_00.bin:0004B0",
+   "ptr": [
+    613
+   ],
+   "jp": "「何でベルさん……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_61_4_00.bin:0004C8",
+   "ptr": [
+    693
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_61_4_00.bin:0004D0",
+   "ptr": [
+    708
+   ],
+   "jp": "「そうですね、何で鈴さんが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_61_4_00.bin:0004F4",
+   "ptr": [
+    793
+   ],
+   "jp": "「こっち！　こっちに視線向けましょうよ皆！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_61_4_00.bin:000524",
+   "ptr": [
+    893
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_61_4_00.bin:000528",
+   "ptr": [
+    908
+   ],
+   "jp": "「ん、アデーレ、がんば、ろっ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

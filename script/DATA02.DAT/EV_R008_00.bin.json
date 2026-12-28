@@ -1,0 +1,204 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_R008_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_R008_00.bin:000364",
+   "ptr": [
+    43
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R008_00.bin:000368",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R008_00.bin:000374",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R008_00.bin:000380",
+   "ptr": [
+    243
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R008_00.bin:00038C",
+   "ptr": [
+    258
+   ],
+   "jp": "「皆様、聖連から、武蔵の国際評価成果を上げている\n　皆様に対し、評価の通神が来ています。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R008_00.bin:0003F0",
+   "ptr": [
+    363
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R008_00.bin:0003F8",
+   "ptr": [
+    398
+   ],
+   "jp": "BG99_003",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R008_00.bin:000404",
+   "ptr": [
+    518,
+    553,
+    683,
+    773,
+    808
+   ],
+   "jp": "インノケンティウス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R008_00.bin:000418",
+   "ptr": [
+    533
+   ],
+   "jp": "「──武蔵の小僧共、\n　総合レベルが目標に近付いたようじゃあないか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R008_00.bin:000460",
+   "ptr": [
+    568
+   ],
+   "jp": "「あまり馬鹿やって長引かせずに、\n　一気に攻めきっていけよ？\n　なあ、おい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R008_00.bin:0004AC",
+   "ptr": [
+    648,
+    738
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R008_00.bin:0004B4",
+   "ptr": [
+    663
+   ],
+   "jp": "「Jud.、了解だ。早い段階で最上位に行き、\n　そちらの役に立ちたいと思う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R008_00.bin:000500",
+   "ptr": [
+    698
+   ],
+   "jp": "「ふむ、随分と殊勝だなあ。何か企んでいるか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R008_00.bin:000530",
+   "ptr": [
+    753
+   ],
+   "jp": "「武蔵と私達の強化、\n　それを得た後の事くらいは考えているさ。\n　そうだろう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R008_00.bin:000580",
+   "ptr": [
+    788
+   ],
+   "jp": "「Tes.、そのくらいは許容の内だ。\n　国際評価の最上位、手を抜かずに来いよ？\n　──待っている、とは言わん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R008_00.bin:0005EC",
+   "ptr": [
+    823
+   ],
+   "jp": "「こちらは先を見ているからなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

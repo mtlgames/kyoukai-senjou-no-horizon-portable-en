@@ -1,0 +1,300 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C016_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:000408",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:00040C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_213_215",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:00041C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:000428",
+   "ptr": [
+    303,
+    373,
+    443,
+    513,
+    583,
+    653,
+    778,
+    903,
+    938
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:000434",
+   "ptr": [
+    318
+   ],
+   "jp": "「──おや、どうしました、鈴様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:000458",
+   "ptr": [
+    338,
+    408,
+    478,
+    548,
+    618,
+    688,
+    833,
+    868,
+    973
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:00045C",
+   "ptr": [
+    353
+   ],
+   "jp": "「え？　あ、いや、な、何でも無い、よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:000488",
+   "ptr": [
+    388
+   ],
+   "jp": "「このような、小等部の前で……、一体」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:0004B0",
+   "ptr": [
+    423
+   ],
+   "jp": "「う、うん、何でも無い、から」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:0004D0",
+   "ptr": [
+    458
+   ],
+   "jp": "「待ち人ですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:0004E4",
+   "ptr": [
+    493,
+    563
+   ],
+   "jp": "「う、ううんっ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:0004F8",
+   "ptr": [
+    528
+   ],
+   "jp": "「捜し物ですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:00050C",
+   "ptr": [
+    598
+   ],
+   "jp": "「ホライゾンとトーリ様と出会ったネタを\n　思い出していたのですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:000550",
+   "ptr": [
+    633
+   ],
+   "jp": "「え？　し、知ってるの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:00056C",
+   "ptr": [
+    668
+   ],
+   "jp": "「記録確認で聞きましたもので。\n　──どうです？　鈴様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:0005A8",
+   "ptr": [
+    703
+   ],
+   "jp": "「え？　何、を？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:0005BC",
+   "ptr": [
+    733
+   ],
+   "jp": "BG06_208",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:0005C8",
+   "ptr": [
+    793
+   ],
+   "jp": "「一丁、上に行ってみますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:0005E8",
+   "ptr": [
+    848
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:0005F8",
+   "ptr": [
+    883
+   ],
+   "jp": "「……ううん。\n　行くならトーリ君や、皆も一緒が、いい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:000634",
+   "ptr": [
+    918
+   ],
+   "jp": "「鈴様の我が儘は珍しいですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:000654",
+   "ptr": [
+    953
+   ],
+   "jp": "「──尊重しましょう。それでいいですね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_03.bin:000680",
+   "ptr": [
+    988
+   ],
+   "jp": "「ん、……またいつか、ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

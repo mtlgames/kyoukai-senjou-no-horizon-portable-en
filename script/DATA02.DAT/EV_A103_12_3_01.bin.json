@@ -1,0 +1,143 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_12_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_12_3_01.bin:000258",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_3_01.bin:00025C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG99_121_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_3_01.bin:000268",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_3_01.bin:000274",
+   "ptr": [
+    243,
+    393,
+    448,
+    483,
+    538
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_3_01.bin:00027C",
+   "ptr": [
+    258
+   ],
+   "jp": "「皆、お疲れ様でした。暑いですから、\n　こっちの日陰にどうぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_3_01.bin:0002BC",
+   "ptr": [
+    338
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_3_01.bin:0002C4",
+   "ptr": [
+    353
+   ],
+   "jp": "「フフ、ホントに暑いわね。\n　これもさっきの牙守のせい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_3_01.bin:000300",
+   "ptr": [
+    408
+   ],
+   "jp": "「はい、大型妖物の場合、地脈を浸蝕しますから。\n　地脈が熱気を持つように加工されているんでしょうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_3_01.bin:000368",
+   "ptr": [
+    463
+   ],
+   "jp": "「ある意味、この土地ならではの淀みが、\n　ああいう形になって、この環境を強化してしまう、\n　ということです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_3_01.bin:0003D4",
+   "ptr": [
+    498
+   ],
+   "jp": "「ちゃんとしてれば\n　土地神になれたと思うんですが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_12_3_01.bin:000410",
+   "ptr": [
+    553
+   ],
+   "jp": "「あ、解説しちゃってますね。\n　すみません、飲み物すぐ出します」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

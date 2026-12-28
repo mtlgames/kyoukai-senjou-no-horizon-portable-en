@@ -1,0 +1,67 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A108_00_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A108_00_4_01.bin:000130",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_00_4_01.bin:000134",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_00_4_01.bin:000140",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_00_4_01.bin:00014C",
+   "ptr": [
+    243
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_00_4_01.bin:00015C",
+   "ptr": [
+    258
+   ],
+   "jp": "「ハイ、お疲れ様。航空戦力相手に辞さないのが\n　見せられたのは良かったわね。今後は向こうもムキに\n　なってくるから、気をつけるのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

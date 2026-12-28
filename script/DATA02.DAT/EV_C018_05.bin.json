@@ -1,0 +1,410 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C018_05.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000828",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:00082C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000838",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000844",
+   "ptr": [
+    303,
+    413,
+    958,
+    1123,
+    1288,
+    1378,
+    1523,
+    1633
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:00084C",
+   "ptr": [
+    318
+   ],
+   "jp": "「え、ええと、点蔵様？　先ほど、向井様から\n　調整いただいたこの衣装、着てみましたけど、\n　どうでしょうか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:0008BC",
+   "ptr": [
+    358,
+    658,
+    773,
+    1053,
+    1088,
+    1213,
+    1323,
+    1468,
+    1578,
+    2028
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:0008C4",
+   "ptr": [
+    373,
+    1303,
+    1393
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:0008D4",
+   "ptr": [
+    428
+   ],
+   "jp": "「ど、どうです……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:0008EC",
+   "ptr": [
+    508
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:0008F4",
+   "ptr": [
+    523
+   ],
+   "jp": "「上着と胸の隙間に手ー突っ込んでみたいとか、\n　ならない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000934",
+   "ptr": [
+    603
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:00093C",
+   "ptr": [
+    618
+   ],
+   "jp": "「忍者プレイってのも、また新しいわよね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:00096C",
+   "ptr": [
+    673
+   ],
+   "jp": "「な、何で御座るかその発想の豊かさ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000994",
+   "ptr": [
+    788
+   ],
+   "jp": "「──Jud.！　御見事に御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:0009B8",
+   "ptr": [
+    868,
+    923
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:0009BC",
+   "ptr": [
+    883
+   ],
+   "jp": "「あ、で、でも、ちょっと、いい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:0009E0",
+   "ptr": [
+    938
+   ],
+   "jp": "「これでもいいけど、点蔵君、少し、マフラーとか、\n　アレンジ、してる、よね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000A30",
+   "ptr": [
+    973
+   ],
+   "jp": "「Jud.、そうですね。着崩しというか、\n　傍目には解らないところで……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000A78",
+   "ptr": [
+    1068
+   ],
+   "jp": "「あー、息がしやすいように、\n　とか、そういうアレで御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000AB8",
+   "ptr": [
+    1103
+   ],
+   "jp": "「スカーフの丈調整のようなもので御座るよ。\n　ええと、メアリ殿の場合……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000B04",
+   "ptr": [
+    1138
+   ],
+   "jp": "「あ、は、はい……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000B1C",
+   "ptr": [
+    1228
+   ],
+   "jp": "「ちょっとよう御座るか？\n　ええと、ここをこうして、こちらをこう重ねて……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000B6C",
+   "ptr": [
+    1338
+   ],
+   "jp": "「──で、しっかり伸ばして、ええと……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000B98",
+   "ptr": [
+    1483
+   ],
+   "jp": "「うむ、これでよう御座る。──メアリ殿？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000BC4",
+   "ptr": [
+    1538
+   ],
+   "jp": "「え！？　あ、は、はいっ。何でしょう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000BF0",
+   "ptr": [
+    1593
+   ],
+   "jp": "「似合って御座るよ？　ベストに御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000C1C",
+   "ptr": [
+    1648
+   ],
+   "jp": "「Jud.……！\n　点蔵様のアレンジも頂いて、\n　本当にお揃いですね、点蔵様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000C68",
+   "ptr": [
+    1838
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000C70",
+   "ptr": [
+    1853
+   ],
+   "jp": "「良かったですね、メアリ。\n　点蔵君、いつも衣装、アレですから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000CB4",
+   "ptr": [
+    1933
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000CBC",
+   "ptr": [
+    1948
+   ],
+   "jp": "「そうね。……点蔵合わせは至難だもの。\n　今まで良く頑張ったわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_05.bin:000D00",
+   "ptr": [
+    2043
+   ],
+   "jp": "「い、今、何か否定されて御座るな！？\n　そうで御座るな！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

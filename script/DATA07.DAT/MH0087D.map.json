@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0087D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0087D.map:000020",
+   "ptr": [],
+   "jp": "きみとあさまで6\"きみとあさまで\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0087D.map:000060",
+   "ptr": [],
+   "jp": "「きみとあさまで６\\n　隠竜を倒し、一息をついた浅間は改めて喜美と\\n　ミトツダイラにバンドメンバーの了承を得る。\\n　そしてバンド名を決めるため、\\n　夜通し会議となるのであった」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

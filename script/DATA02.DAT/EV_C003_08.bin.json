@@ -1,0 +1,323 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C003_08.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:0005AC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:0005B0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG26_349_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:0005BC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:0005C8",
+   "ptr": [
+    263,
+    413,
+    543,
+    613,
+    743,
+    778,
+    1038,
+    1393
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:0005D0",
+   "ptr": [
+    278,
+    1318
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:0005E0",
+   "ptr": [
+    358,
+    1003
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:0005E8",
+   "ptr": [
+    373
+   ],
+   "jp": "「あれ？　どうしたんですか正純、こんなところで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:00061C",
+   "ptr": [
+    428
+   ],
+   "jp": "「え？　ああ、そっちこそどうしたんだ。浅間……、\n　葵姉もミトツダイラも一緒か」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:000670",
+   "ptr": [
+    508,
+    578,
+    873,
+    908,
+    1228,
+    1303,
+    1358
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:000680",
+   "ptr": [
+    523
+   ],
+   "jp": "「Jud.、私達は浅間神社の手伝いで\n　劇場艦の整調に来ましたの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:0006C0",
+   "ptr": [
+    558
+   ],
+   "jp": "「記録の確認見たが、\n　去年は随分と無茶をしたもんだなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:000700",
+   "ptr": [
+    593
+   ],
+   "jp": "「怪異退治じゃなく、\n　各国と渡り合ってる今年の方が無茶ですわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:000748",
+   "ptr": [
+    628
+   ],
+   "jp": "「確かになあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:00075C",
+   "ptr": [
+    708,
+    1133
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:000764",
+   "ptr": [
+    723
+   ],
+   "jp": "「あらあら浸り込んで。\n　去年の今頃、アンタは何してたの？　貧乳政治家」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:0007B0",
+   "ptr": [
+    758
+   ],
+   "jp": "「去年の今頃だと、基本、\n　父の使いっ走りばかりやっていたよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:0007F0",
+   "ptr": [
+    793
+   ],
+   "jp": "「それが今、こういう立場にあるとはなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:00081C",
+   "ptr": [
+    888
+   ],
+   "jp": "「私だって同様ですわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:000834",
+   "ptr": [
+    923
+   ],
+   "jp": "「当時は総長連合に入ってましたけど、\n　みそっかすに近くて、\n　第五特務の位置を得るのは苦労しましたもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:0008A0",
+   "ptr": [
+    1018
+   ],
+   "jp": "「でも、正純の場合はいろいろですね。\n　副会長になったり、三河で皆を代表したりと、\n　大きく何度も変わってる気がします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:000918",
+   "ptr": [
+    1053
+   ],
+   "jp": "「それでも、お前達には何だか追いつけてないような\n　気がするんだよなー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:000964",
+   "ptr": [
+    1148
+   ],
+   "jp": "「ミトツダイラには追いつけるんじゃないの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:000994",
+   "ptr": [
+    1243
+   ],
+   "jp": "「え？　それってどういう……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:0009B4",
+   "ptr": [
+    1373
+   ],
+   "jp": "「お、怒るのは正純に失礼ですわね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_08.bin:0009DC",
+   "ptr": [
+    1408
+   ],
+   "jp": "「あー、大体どういうことかは解るが、\n　まあそれはそれで、な？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

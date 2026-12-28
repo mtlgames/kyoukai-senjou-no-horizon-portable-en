@@ -1,0 +1,79 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_03_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_00.bin:000168",
+   "ptr": [
+    43
+   ],
+   "jp": "SE198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_00.bin:000170",
+   "ptr": [
+    78
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_00.bin:000174",
+   "ptr": [
+    108
+   ],
+   "jp": "BG99_106_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_00.bin:000180",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_00.bin:00018C",
+   "ptr": [
+    278
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_00.bin:00019C",
+   "ptr": [
+    293
+   ],
+   "jp": "「はい皆、今日は海辺系の連中の退去ってことで、\n　頑張ってね。かなり広い範囲だけど、\n　逐一対応していくって事で。──はいスタート！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

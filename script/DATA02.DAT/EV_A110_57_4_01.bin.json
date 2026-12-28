@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_57_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_01.bin:000224",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_01.bin:000228",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_01.bin:000234",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_01.bin:000240",
+   "ptr": [
+    243,
+    488
+   ],
+   "jp": "酒井",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_01.bin:000248",
+   "ptr": [
+    258
+   ],
+   "jp": "「いやあ、もうトシだねえ。\n　身体が途中からついてこなくてさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_01.bin:000288",
+   "ptr": [
+    338
+   ],
+   "jp": "“村山”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_01.bin:000294",
+   "ptr": [
+    353
+   ],
+   "jp": "「酒井様……、何ですかその\n　“そういうことにしておこう”という口調は……。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_01.bin:0002F0",
+   "ptr": [
+    433
+   ],
+   "jp": "“多摩”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_01.bin:0002FC",
+   "ptr": [
+    448
+   ],
+   "jp": "「……これは、まず、“奥多摩”と“武蔵野”が\n　面倒なことになるような。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_01.bin:000350",
+   "ptr": [
+    503
+   ],
+   "jp": "「……俺、何かマズいことした？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

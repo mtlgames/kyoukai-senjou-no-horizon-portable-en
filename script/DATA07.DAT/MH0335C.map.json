@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0335C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0335C.map:000020",
+   "ptr": [],
+   "jp": "誘拐犯から幼女を取り戻せ！",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0335C.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで誘拐された幼女の救出です。\\n　犯人グループは教会に立て籠もっているという\\n　たれ込みが入っている。\\n　手下とは戦闘、ボスとは交渉を頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

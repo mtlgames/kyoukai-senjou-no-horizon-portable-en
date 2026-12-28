@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0227A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0227A.map:000020",
+   "ptr": [],
+   "jp": "ペガサスに乗りたい！",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0227A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけでペガサスとの交渉です。\\n　女好きで処女しか乗せないペガサスとの\\n　交渉を頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

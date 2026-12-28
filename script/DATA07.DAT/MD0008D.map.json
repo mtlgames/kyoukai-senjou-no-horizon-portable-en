@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MD0008D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MD0008D.map:000020",
+   "ptr": [],
+   "jp": "讃岐ダンジョン\"山岳で山賊\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MD0008D.map:000060",
+   "ptr": [],
+   "jp": "「讃岐の山奥に山賊化した巫女や侍達が巣くった。\\n　上手く排除を御願いしたい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

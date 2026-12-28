@@ -1,0 +1,2672 @@
+{
+ "sources": [
+  "DATA02.DAT/random_trap.csb",
+  "DATA02.DAT/random_enemy.pak/random_trap.csb"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/random_trap.csb:001DD0",
+   "ptr": [
+    508
+   ],
+   "jp": "ダンジョン名",
+   "en": "",
+   "max": null,
+   "box": "random_trap.1",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001DE0",
+   "ptr": [
+    512
+   ],
+   "jp": "ランダムID",
+   "en": "",
+   "max": null,
+   "box": "random_trap.2",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001DEC",
+   "ptr": [
+    516
+   ],
+   "jp": "メモ1",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001DF4",
+   "ptr": [
+    520
+   ],
+   "jp": "メモ2",
+   "en": "",
+   "max": null,
+   "box": "random_trap.4",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001DFC",
+   "ptr": [
+    524
+   ],
+   "jp": "場所",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001E04",
+   "ptr": [
+    528
+   ],
+   "jp": "フロア分け",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001E10",
+   "ptr": [
+    532
+   ],
+   "jp": "距離",
+   "en": "",
+   "max": null,
+   "box": "random_trap.7",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001E18",
+   "ptr": [
+    536
+   ],
+   "jp": "出現候補１",
+   "en": "",
+   "max": null,
+   "box": "random_trap.8",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001E24",
+   "ptr": [
+    540
+   ],
+   "jp": "出現候補２",
+   "en": "",
+   "max": null,
+   "box": "random_trap.9",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001E30",
+   "ptr": [
+    544
+   ],
+   "jp": "出現候補３",
+   "en": "",
+   "max": null,
+   "box": "random_trap.10",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001E3C",
+   "ptr": [
+    548
+   ],
+   "jp": "出現候補４",
+   "en": "",
+   "max": null,
+   "box": "random_trap.11",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001E48",
+   "ptr": [
+    552
+   ],
+   "jp": "出現候補５",
+   "en": "",
+   "max": null,
+   "box": "random_trap.12",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001E54",
+   "ptr": [
+    556
+   ],
+   "jp": "出現候補６",
+   "en": "",
+   "max": null,
+   "box": "random_trap.13",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001E60",
+   "ptr": [
+    560
+   ],
+   "jp": "出現候補７",
+   "en": "",
+   "max": null,
+   "box": "random_trap.14",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001E6C",
+   "ptr": [
+    564
+   ],
+   "jp": "出現候補８",
+   "en": "",
+   "max": null,
+   "box": "random_trap.15",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001E78",
+   "ptr": [
+    568
+   ],
+   "jp": "出現候補９",
+   "en": "",
+   "max": null,
+   "box": "random_trap.16",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001E84",
+   "ptr": [
+    572
+   ],
+   "jp": "出現候補１０",
+   "en": "",
+   "max": null,
+   "box": "random_trap.17",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001E94",
+   "ptr": [
+    576
+   ],
+   "jp": "出現候補１１",
+   "en": "",
+   "max": null,
+   "box": "random_trap.18",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001EA4",
+   "ptr": [
+    580
+   ],
+   "jp": "出現候補１２",
+   "en": "",
+   "max": null,
+   "box": "random_trap.19",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001EB4",
+   "ptr": [
+    584
+   ],
+   "jp": "出現候補１３",
+   "en": "",
+   "max": null,
+   "box": "random_trap.20",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001EC4",
+   "ptr": [
+    588
+   ],
+   "jp": "出現候補１４",
+   "en": "",
+   "max": null,
+   "box": "random_trap.21",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001ED4",
+   "ptr": [
+    592
+   ],
+   "jp": "出現候補１５",
+   "en": "",
+   "max": null,
+   "box": "random_trap.22",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001EE4",
+   "ptr": [
+    596
+   ],
+   "jp": "出現候補１６",
+   "en": "",
+   "max": null,
+   "box": "random_trap.23",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001EF4",
+   "ptr": [
+    600
+   ],
+   "jp": "出現候補１７",
+   "en": "",
+   "max": null,
+   "box": "random_trap.24",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001F04",
+   "ptr": [
+    604
+   ],
+   "jp": "出現候補１８",
+   "en": "",
+   "max": null,
+   "box": "random_trap.25",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001F14",
+   "ptr": [
+    608
+   ],
+   "jp": "出現候補１９",
+   "en": "",
+   "max": null,
+   "box": "random_trap.26",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001F24",
+   "ptr": [
+    612
+   ],
+   "jp": "出現候補２０",
+   "en": "",
+   "max": null,
+   "box": "random_trap.27",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001F34",
+   "ptr": [
+    616
+   ],
+   "jp": "出現候補２１",
+   "en": "",
+   "max": null,
+   "box": "random_trap.28",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001F58",
+   "ptr": [
+    636
+   ],
+   "jp": "三河修行ダンジョン\"霊属用\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001F74",
+   "ptr": [
+    644
+   ],
+   "jp": "森林",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:001F7C",
+   "ptr": [
+    648
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002040",
+   "ptr": [
+    756
+   ],
+   "jp": "三河修行ダンジョン\"霊属用\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00205C",
+   "ptr": [
+    764
+   ],
+   "jp": "森林",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002064",
+   "ptr": [
+    768
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002128",
+   "ptr": [
+    876
+   ],
+   "jp": "三河修行ダンジョン\"霊属用\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002144",
+   "ptr": [
+    884
+   ],
+   "jp": "森林",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00214C",
+   "ptr": [
+    888
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002210",
+   "ptr": [
+    996
+   ],
+   "jp": "三河修行ダンジョン\"罠用\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00222C",
+   "ptr": [
+    1000
+   ],
+   "jp": "罠中心＋ザコ",
+   "en": "",
+   "max": null,
+   "box": "random_trap.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00223C",
+   "ptr": [
+    1004
+   ],
+   "jp": "洞窟・青",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002248",
+   "ptr": [
+    1008
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002348",
+   "ptr": [
+    1116
+   ],
+   "jp": "三河修行ダンジョン\"罠用\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002364",
+   "ptr": [
+    1120
+   ],
+   "jp": "罠中心＋ザコ",
+   "en": "",
+   "max": null,
+   "box": "random_trap.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002374",
+   "ptr": [
+    1124
+   ],
+   "jp": "洞窟・青",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002380",
+   "ptr": [
+    1128
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002480",
+   "ptr": [
+    1236
+   ],
+   "jp": "三河修行ダンジョン\"罠用\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00249C",
+   "ptr": [
+    1240
+   ],
+   "jp": "罠中心＋ザコ",
+   "en": "",
+   "max": null,
+   "box": "random_trap.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0024AC",
+   "ptr": [
+    1244
+   ],
+   "jp": "洞窟・青",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0024B8",
+   "ptr": [
+    1248
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0025B8",
+   "ptr": [
+    1356
+   ],
+   "jp": "三河修行ダンジョン\"ｽﾀﾝﾀﾞｰﾄﾞ\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0025D8",
+   "ptr": [
+    1364
+   ],
+   "jp": "山岳",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0025E0",
+   "ptr": [
+    1368
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002668",
+   "ptr": [
+    1476
+   ],
+   "jp": "三河修行ダンジョン\"ｽﾀﾝﾀﾞｰﾄﾞ\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002688",
+   "ptr": [
+    1484
+   ],
+   "jp": "山岳",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002690",
+   "ptr": [
+    1488
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002718",
+   "ptr": [
+    1596
+   ],
+   "jp": "三河修行ダンジョン\"ｽﾀﾝﾀﾞｰﾄﾞ\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002738",
+   "ptr": [
+    1604
+   ],
+   "jp": "山岳",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002740",
+   "ptr": [
+    1608
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0027C8",
+   "ptr": [
+    1716
+   ],
+   "jp": "堺ダンジョン\"砂漠でヒャッハー\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0027E8",
+   "ptr": [
+    1724
+   ],
+   "jp": "砂漠",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0027F0",
+   "ptr": [
+    1728
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0028E4",
+   "ptr": [
+    1836
+   ],
+   "jp": "堺ダンジョン\"砂漠でヒャッハー\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002904",
+   "ptr": [
+    1844
+   ],
+   "jp": "砂漠",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00290C",
+   "ptr": [
+    1848
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002A00",
+   "ptr": [
+    1956
+   ],
+   "jp": "堺ダンジョン\"砂漠でヒャッハー\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002A20",
+   "ptr": [
+    1964
+   ],
+   "jp": "砂漠",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002A28",
+   "ptr": [
+    1968
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002B1C",
+   "ptr": [
+    2076
+   ],
+   "jp": "堺ダンジョン\"砂漠で宝探し\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002B38",
+   "ptr": [
+    2084
+   ],
+   "jp": "砂漠",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002B40",
+   "ptr": [
+    2088
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002C10",
+   "ptr": [
+    2192
+   ],
+   "jp": "堺ダンジョン\"砂漠で宝探し\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002C2C",
+   "ptr": [
+    2200
+   ],
+   "jp": "砂漠",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002C34",
+   "ptr": [
+    2204
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002D04",
+   "ptr": [
+    2308
+   ],
+   "jp": "堺ダンジョン\"砂漠で宝探し\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002D20",
+   "ptr": [
+    2316
+   ],
+   "jp": "砂漠",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002D28",
+   "ptr": [
+    2320
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002DF8",
+   "ptr": [
+    2424
+   ],
+   "jp": "堺ダンジョン\"リンリン祭\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002E14",
+   "ptr": [
+    2428
+   ],
+   "jp": "罠、ゴブリン中心",
+   "en": "",
+   "max": null,
+   "box": "random_trap.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002E28",
+   "ptr": [
+    2432
+   ],
+   "jp": "遺跡・茶",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002E34",
+   "ptr": [
+    2436
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002F04",
+   "ptr": [
+    2540
+   ],
+   "jp": "堺ダンジョン\"リンリン祭\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002F20",
+   "ptr": [
+    2544
+   ],
+   "jp": "罠、ゴブリン中心",
+   "en": "",
+   "max": null,
+   "box": "random_trap.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002F34",
+   "ptr": [
+    2548
+   ],
+   "jp": "遺跡・茶",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:002F40",
+   "ptr": [
+    2552
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003010",
+   "ptr": [
+    2656
+   ],
+   "jp": "堺ダンジョン\"リンリン祭\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00302C",
+   "ptr": [
+    2660
+   ],
+   "jp": "罠、ゴブリン中心",
+   "en": "",
+   "max": null,
+   "box": "random_trap.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003040",
+   "ptr": [
+    2664
+   ],
+   "jp": "遺跡・茶",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00304C",
+   "ptr": [
+    2668
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00311C",
+   "ptr": [
+    2772
+   ],
+   "jp": "讃岐ﾀﾞﾝｼﾞｮﾝ\"瀬戸内はﾋﾟｰ音連発\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00313C",
+   "ptr": [
+    2780
+   ],
+   "jp": "海岸",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003144",
+   "ptr": [
+    2784
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0031E4",
+   "ptr": [
+    2888
+   ],
+   "jp": "讃岐ﾀﾞﾝｼﾞｮﾝ\"瀬戸内はﾋﾟｰ音連発\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003204",
+   "ptr": [
+    2896
+   ],
+   "jp": "海岸",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00320C",
+   "ptr": [
+    2900
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0032AC",
+   "ptr": [
+    3004
+   ],
+   "jp": "讃岐ﾀﾞﾝｼﾞｮﾝ\"瀬戸内はﾋﾟｰ音連発\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0032CC",
+   "ptr": [
+    3012
+   ],
+   "jp": "海岸",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0032D4",
+   "ptr": [
+    3016
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003374",
+   "ptr": [
+    3120
+   ],
+   "jp": "讃岐ダンジョン\"山岳で山賊\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003390",
+   "ptr": [
+    3128
+   ],
+   "jp": "山岳",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003398",
+   "ptr": [
+    3132
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0034A4",
+   "ptr": [
+    3236
+   ],
+   "jp": "讃岐ダンジョン\"山岳で山賊\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0034C0",
+   "ptr": [
+    3244
+   ],
+   "jp": "山岳",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0034C8",
+   "ptr": [
+    3248
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0035D4",
+   "ptr": [
+    3352
+   ],
+   "jp": "讃岐ダンジョン\"山岳で山賊\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0035F0",
+   "ptr": [
+    3360
+   ],
+   "jp": "山岳",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0035F8",
+   "ptr": [
+    3364
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003704",
+   "ptr": [
+    3468
+   ],
+   "jp": "讃岐ダンジョン\"廃村に行こう！\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003724",
+   "ptr": [
+    3476
+   ],
+   "jp": "山岳",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00372C",
+   "ptr": [
+    3480
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0037A8",
+   "ptr": [
+    3584
+   ],
+   "jp": "讃岐ダンジョン\"廃村に行こう！\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0037C8",
+   "ptr": [
+    3592
+   ],
+   "jp": "山岳",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0037D0",
+   "ptr": [
+    3596
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00384C",
+   "ptr": [
+    3700
+   ],
+   "jp": "讃岐ダンジョン\"廃村に行こう！\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00386C",
+   "ptr": [
+    3708
+   ],
+   "jp": "山岳",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003874",
+   "ptr": [
+    3712
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0038F0",
+   "ptr": [
+    3816
+   ],
+   "jp": "種子島ダンジョン\"射撃防御\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00390C",
+   "ptr": [
+    3824
+   ],
+   "jp": "機関部",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003914",
+   "ptr": [
+    3828
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003A14",
+   "ptr": [
+    3932
+   ],
+   "jp": "種子島ダンジョン\"射撃防御\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003A30",
+   "ptr": [
+    3940
+   ],
+   "jp": "機関部",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003A38",
+   "ptr": [
+    3944
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003B38",
+   "ptr": [
+    4048
+   ],
+   "jp": "種子島ダンジョン\"射撃防御\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003B54",
+   "ptr": [
+    4056
+   ],
+   "jp": "機関部",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003B5C",
+   "ptr": [
+    4060
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003C5C",
+   "ptr": [
+    4164
+   ],
+   "jp": "種子島ダンジョン\"射撃術式\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003C78",
+   "ptr": [
+    4172
+   ],
+   "jp": "機関部",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003C80",
+   "ptr": [
+    4176
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003D80",
+   "ptr": [
+    4280
+   ],
+   "jp": "種子島ダンジョン\"射撃術式\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003D9C",
+   "ptr": [
+    4288
+   ],
+   "jp": "機関部",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003DA4",
+   "ptr": [
+    4292
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003EA4",
+   "ptr": [
+    4396
+   ],
+   "jp": "種子島ダンジョン\"射撃術式\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003EC0",
+   "ptr": [
+    4404
+   ],
+   "jp": "機関部",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003EC8",
+   "ptr": [
+    4408
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003FC8",
+   "ptr": [
+    4512
+   ],
+   "jp": "種子島ダンジョン\"森林異族と渉外\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003FEC",
+   "ptr": [
+    4520
+   ],
+   "jp": "森林",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:003FF4",
+   "ptr": [
+    4524
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004064",
+   "ptr": [
+    4628
+   ],
+   "jp": "種子島ダンジョン\"森林異族と渉外\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004088",
+   "ptr": [
+    4636
+   ],
+   "jp": "森林",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004090",
+   "ptr": [
+    4640
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004100",
+   "ptr": [
+    4744
+   ],
+   "jp": "種子島ダンジョン\"森林異族と渉外\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004124",
+   "ptr": [
+    4752
+   ],
+   "jp": "森林",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00412C",
+   "ptr": [
+    4756
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00419C",
+   "ptr": [
+    4860
+   ],
+   "jp": "IZUMOダンジョン\"鉱山占領\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0041B8",
+   "ptr": [
+    4868
+   ],
+   "jp": "洞窟・黄",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0041C4",
+   "ptr": [
+    4872
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0042C4",
+   "ptr": [
+    4976
+   ],
+   "jp": "IZUMOダンジョン\"鉱山占領\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0042E0",
+   "ptr": [
+    4984
+   ],
+   "jp": "洞窟・黄",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0042EC",
+   "ptr": [
+    4988
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0043EC",
+   "ptr": [
+    5092
+   ],
+   "jp": "IZUMOダンジョン\"鉱山占領\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004408",
+   "ptr": [
+    5100
+   ],
+   "jp": "洞窟・黄",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004414",
+   "ptr": [
+    5104
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004514",
+   "ptr": [
+    5208
+   ],
+   "jp": "IZUMOダンジョン\"罠いっぱい！\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004534",
+   "ptr": [
+    5212
+   ],
+   "jp": "交渉＋機械罠",
+   "en": "",
+   "max": null,
+   "box": "random_trap.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004544",
+   "ptr": [
+    5216
+   ],
+   "jp": "表層部",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00454C",
+   "ptr": [
+    5220
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00464C",
+   "ptr": [
+    5324
+   ],
+   "jp": "IZUMOダンジョン\"罠いっぱい！\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00466C",
+   "ptr": [
+    5328
+   ],
+   "jp": "交渉＋機械罠",
+   "en": "",
+   "max": null,
+   "box": "random_trap.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00467C",
+   "ptr": [
+    5332
+   ],
+   "jp": "表層部",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004684",
+   "ptr": [
+    5336
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004784",
+   "ptr": [
+    5440
+   ],
+   "jp": "IZUMOダンジョン\"罠いっぱい！\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0047A4",
+   "ptr": [
+    5444
+   ],
+   "jp": "交渉＋機械罠",
+   "en": "",
+   "max": null,
+   "box": "random_trap.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0047B4",
+   "ptr": [
+    5448
+   ],
+   "jp": "表層部",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0047BC",
+   "ptr": [
+    5452
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0048BC",
+   "ptr": [
+    5556
+   ],
+   "jp": "IZUMOダンジョン\"亡霊村\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0048D4",
+   "ptr": [
+    5564
+   ],
+   "jp": "神社",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0048DC",
+   "ptr": [
+    5568
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0049B8",
+   "ptr": [
+    5672
+   ],
+   "jp": "IZUMOダンジョン\"亡霊村\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0049D0",
+   "ptr": [
+    5680
+   ],
+   "jp": "神社",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0049D8",
+   "ptr": [
+    5684
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004AB4",
+   "ptr": [
+    5788
+   ],
+   "jp": "IZUMOダンジョン\"亡霊村\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004ACC",
+   "ptr": [
+    5796
+   ],
+   "jp": "神社",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004AD4",
+   "ptr": [
+    5800
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004BB0",
+   "ptr": [
+    5904
+   ],
+   "jp": "三河究極ダンジョン\"極東亡霊会\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004BD0",
+   "ptr": [
+    5912
+   ],
+   "jp": "洞窟・青",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004BDC",
+   "ptr": [
+    5916
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004C34",
+   "ptr": [
+    6020
+   ],
+   "jp": "三河究極ダンジョン\"艦長ズ\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004C50",
+   "ptr": [
+    6028
+   ],
+   "jp": "橋上",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004C58",
+   "ptr": [
+    6032
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004D28",
+   "ptr": [
+    6136
+   ],
+   "jp": "三河究極ダンジョン\"集まれ妖物\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004D48",
+   "ptr": [
+    6144
+   ],
+   "jp": "山岳",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004D50",
+   "ptr": [
+    6148
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004DFC",
+   "ptr": [
+    6252
+   ],
+   "jp": "堺究極ダンジョン\"地上げ交渉\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004E1C",
+   "ptr": [
+    6260
+   ],
+   "jp": "表層部",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004E24",
+   "ptr": [
+    6264
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004EDC",
+   "ptr": [
+    6368
+   ],
+   "jp": "堺究極ダンジョン\"交渉祭りだ！\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004EFC",
+   "ptr": [
+    6376
+   ],
+   "jp": "表層部",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004F04",
+   "ptr": [
+    6380
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004FBC",
+   "ptr": [
+    6484
+   ],
+   "jp": "堺究極ダンジョン\"地下水源にて\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004FDC",
+   "ptr": [
+    6492
+   ],
+   "jp": "洞窟・青",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:004FE8",
+   "ptr": [
+    6496
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0050A0",
+   "ptr": [
+    6600
+   ],
+   "jp": "讃岐究極ダンジョン\"土地竜様\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0050C0",
+   "ptr": [
+    6604
+   ],
+   "jp": "山賊集団の巣、罠有り",
+   "en": "",
+   "max": null,
+   "box": "random_trap.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0050D8",
+   "ptr": [
+    6608
+   ],
+   "jp": "山岳",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0050E0",
+   "ptr": [
+    6612
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0051BC",
+   "ptr": [
+    6716
+   ],
+   "jp": "讃岐究極ﾀﾞﾝｼﾞｮﾝ\"集まれ妖物水泳部\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0051E0",
+   "ptr": [
+    6720
+   ],
+   "jp": "水系モンスターと障害の巣、最後はシーエリアドレイク",
+   "en": "",
+   "max": null,
+   "box": "random_trap.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:005214",
+   "ptr": [
+    6724
+   ],
+   "jp": "海岸",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00521C",
+   "ptr": [
+    6728
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:005298",
+   "ptr": [
+    6832
+   ],
+   "jp": "讃岐究極ダンジョン\"讃岐の臍\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0052B8",
+   "ptr": [
+    6840
+   ],
+   "jp": "山岳",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0052C0",
+   "ptr": [
+    6844
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00539C",
+   "ptr": [
+    6948
+   ],
+   "jp": "種子島究極ダンジョン\"射撃祭\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0053BC",
+   "ptr": [
+    6952
+   ],
+   "jp": "屋内罠",
+   "en": "",
+   "max": null,
+   "box": "random_trap.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0053C4",
+   "ptr": [
+    6956
+   ],
+   "jp": "森林",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0053CC",
+   "ptr": [
+    6960
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0054A8",
+   "ptr": [
+    7064
+   ],
+   "jp": "種子島究極ﾀﾞﾝｼﾞｮﾝ\"倉庫とｺﾎﾞﾙﾄﾞと重力と\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0054D0",
+   "ptr": [
+    7072
+   ],
+   "jp": "機関部",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0054D8",
+   "ptr": [
+    7076
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00556C",
+   "ptr": [
+    7180
+   ],
+   "jp": "種子島究極ﾀﾞﾝｼﾞｮﾝ\"森が溢れた\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00558C",
+   "ptr": [
+    7184
+   ],
+   "jp": "森系モンスター＋森系ボス＋森林系障害＋罠",
+   "en": "",
+   "max": null,
+   "box": "random_trap.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0055B8",
+   "ptr": [
+    7188
+   ],
+   "jp": "森林",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0055C0",
+   "ptr": [
+    7192
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:00569C",
+   "ptr": [
+    7296
+   ],
+   "jp": "IZUMO究極ﾀﾞﾝｼﾞｮﾝ\"ﾓﾝｽﾀｰ大入り\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0056BC",
+   "ptr": [
+    7300
+   ],
+   "jp": "ボスモンスターと罠だけのランダムダンジョン（最後はレヴァイアサンが各ルームに一種ずつ並ぶ）",
+   "en": "",
+   "max": null,
+   "box": "random_trap.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:005718",
+   "ptr": [
+    7304
+   ],
+   "jp": "洞窟・青",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:005724",
+   "ptr": [
+    7308
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:005794",
+   "ptr": [
+    7412
+   ],
+   "jp": "IZUMO究極ﾀﾞﾝｼﾞｮﾝ\"梅組オンパ\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0057B4",
+   "ptr": [
+    7420
+   ],
+   "jp": "洞窟・青",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0057C0",
+   "ptr": [
+    7424
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:005890",
+   "ptr": [
+    7528
+   ],
+   "jp": "IZUMO究極ダンジョン\"全部入り\"",
+   "en": "",
+   "max": null,
+   "box": "random_trap.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0058B0",
+   "ptr": [
+    7536
+   ],
+   "jp": "洞窟・青",
+   "en": "",
+   "max": null,
+   "box": "random_trap.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_trap.csb:0058BC",
+   "ptr": [
+    7540
+   ],
+   "jp": "罠テーブル",
+   "en": "",
+   "max": null,
+   "box": "random_trap.6",
+   "status": "review",
+   "notes": ""
+  }
+ ]
+}

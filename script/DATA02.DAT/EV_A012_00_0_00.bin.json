@@ -1,0 +1,548 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A012_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000654",
+   "ptr": [
+    43
+   ],
+   "jp": "M36",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000658",
+   "ptr": [
+    73
+   ],
+   "jp": "BG12_091_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000664",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000670",
+   "ptr": [
+    238
+   ],
+   "jp": "VC003_001350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000680",
+   "ptr": [
+    258,
+    308,
+    358
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000688",
+   "ptr": [
+    273
+   ],
+   "jp": "「三河君主、ホライゾン・アリアダストは今、\n　武蔵アリアダスト教導院の推薦入学を受けた！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:0006E4",
+   "ptr": [
+    288
+   ],
+   "jp": "VC003_001360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:0006F4",
+   "ptr": [
+    323
+   ],
+   "jp": "「彼女の身柄は武蔵アリアダスト教導院生徒会と\n　総長連合預かりとする！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000740",
+   "ptr": [
+    338
+   ],
+   "jp": "VC003_001370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000750",
+   "ptr": [
+    373
+   ],
+   "jp": "「そして――\n　我々は、今後の全ての抗争の講和を、\n　後のヴェストファーレン会議に預けるものとする！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:0007B8",
+   "ptr": [
+    438,
+    903
+   ],
+   "jp": "SE252",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:0007C0",
+   "ptr": [
+    498
+   ],
+   "jp": "ev13_028",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:0007CC",
+   "ptr": [
+    598
+   ],
+   "jp": "VC011_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:0007DC",
+   "ptr": [
+    618
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:0007E4",
+   "ptr": [
+    633
+   ],
+   "jp": "「時間さね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:0007F4",
+   "ptr": [
+    723
+   ],
+   "jp": "BG13_049",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000800",
+   "ptr": [
+    853
+   ],
+   "jp": "VC061_000360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000810",
+   "ptr": [
+    873,
+    1043,
+    1158,
+    1358,
+    1458,
+    1508
+   ],
+   "jp": "インノケンティウス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000824",
+   "ptr": [
+    888
+   ],
+   "jp": "「行かせるかよ！　なあ、おい！　姫の推薦入学だと？\n　帰り着くまでが遠足だと言うことを忘れたか？\n　武蔵に戻るまでは受理無効だ馬鹿者があ～～！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:0008B4",
+   "ptr": [
+    983
+   ],
+   "jp": "ev13_064B",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:0008C0",
+   "ptr": [
+    1023
+   ],
+   "jp": "VC061_000370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:0008D0",
+   "ptr": [
+    1058
+   ],
+   "jp": "「栄光丸･･･何をしておる！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:0008F0",
+   "ptr": [
+    1073
+   ],
+   "jp": "VC502_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000900",
+   "ptr": [
+    1093,
+    1208,
+    1258,
+    1308,
+    1408,
+    1558
+   ],
+   "jp": "栄光丸艦長の声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000910",
+   "ptr": [
+    1108
+   ],
+   "jp": "「聖下、船をお借りします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:00092C",
+   "ptr": [
+    1123
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000930",
+   "ptr": [
+    1138
+   ],
+   "jp": "VC061_000380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000940",
+   "ptr": [
+    1173
+   ],
+   "jp": "「どういうことだ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000958",
+   "ptr": [
+    1188
+   ],
+   "jp": "VC502_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000968",
+   "ptr": [
+    1223
+   ],
+   "jp": "「聖下がご健在であれば、\n　K.P.A.Italia及び、\n　旧派は敗北したとは言えません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:0009B8",
+   "ptr": [
+    1238
+   ],
+   "jp": "VC502_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:0009C8",
+   "ptr": [
+    1273
+   ],
+   "jp": "「教皇の威光は地に伏してはならず、\n　どのような時でも輝くことで、\n　旧派はその不断の歴史を保つのですから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000A34",
+   "ptr": [
+    1288
+   ],
+   "jp": "VC502_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000A44",
+   "ptr": [
+    1323
+   ],
+   "jp": "「船をお借りします。\n　栄光丸とこの身があれば、\n　武蔵を止めることが出来ると判断しましたので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000AA4",
+   "ptr": [
+    1338
+   ],
+   "jp": "VC061_000390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000AB4",
+   "ptr": [
+    1373
+   ],
+   "jp": "「返す気はあるのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000ACC",
+   "ptr": [
+    1388
+   ],
+   "jp": "VC502_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000ADC",
+   "ptr": [
+    1423
+   ],
+   "jp": "「Tes.、旧派のこの身、この魂は\n　聖譜に献上しているものなれば」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000B20",
+   "ptr": [
+    1438
+   ],
+   "jp": "VC061_000400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000B30",
+   "ptr": [
+    1473
+   ],
+   "jp": "「ならば行け」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000B40",
+   "ptr": [
+    1488
+   ],
+   "jp": "VC061_000410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000B50",
+   "ptr": [
+    1523
+   ],
+   "jp": "「貴様らは時代を刻め、俺は不断を担当する。\n　全ては聖譜の導く道上にて、だ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000BA0",
+   "ptr": [
+    1538
+   ],
+   "jp": "VC502_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_00.bin:000BB0",
+   "ptr": [
+    1573
+   ],
+   "jp": "「お気遣い、至福を！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

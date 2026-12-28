@@ -1,0 +1,412 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C010_09.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000810",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000814",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000820",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:00082C",
+   "ptr": [
+    303,
+    373,
+    558,
+    1133,
+    1568
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000834",
+   "ptr": [
+    318
+   ],
+   "jp": "「ミト！　下に行ってきましたので、\n　これ、また買ってきましたよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:00087C",
+   "ptr": [
+    338,
+    408,
+    653,
+    688,
+    723,
+    943,
+    1228,
+    1378,
+    1663,
+    2003
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:00088C",
+   "ptr": [
+    353
+   ],
+   "jp": "「え？　あら、前に頂いた但馬の牛の佃煮ですわね。\n　これ、ついつい箸が進んでしまいますのよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:0008EC",
+   "ptr": [
+    388
+   ],
+   "jp": "「他、鶏のや豚のもありましたけど、どうしましょう？\n　また今度降りたとき、カタログ貰ってきましょうか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000958",
+   "ptr": [
+    423
+   ],
+   "jp": "「通神帯の方から検索も出来ますけど、\n　在庫が明確じゃないのあるんですのよね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:0009AC",
+   "ptr": [
+    503,
+    758,
+    793,
+    1038,
+    1908
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:0009B0",
+   "ptr": [
+    518
+   ],
+   "jp": "「？　──水戸領主は、下に降りないのですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:0009E0",
+   "ptr": [
+    573
+   ],
+   "jp": "「え？　ええと、それは──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000A00",
+   "ptr": [
+    668
+   ],
+   "jp": "「IZUMOは、灰色裁定ですけど、\n　六護式仏蘭西領に属しますでしょう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000A48",
+   "ptr": [
+    703
+   ],
+   "jp": "「そういう微妙なところに、極東の暫定継承権二位で、\n　六護式仏蘭西出身の者が降りたら……、\n　という懸念がありますの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000AC0",
+   "ptr": [
+    738
+   ],
+   "jp": "「そのあたり、昔に、母とちょっと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000AE4",
+   "ptr": [
+    773
+   ],
+   "jp": "「母君と、ですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000AF8",
+   "ptr": [
+    808
+   ],
+   "jp": "「Jud.、いろいろと事情がおありのようですね。\n　──私の方、大きな荷物なども担当出来ますので、\n　何か必要だったら言って下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000B78",
+   "ptr": [
+    888,
+    1323,
+    1813
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000B80",
+   "ptr": [
+    903,
+    1828
+   ],
+   "jp": "「牛！　牛よ！　但馬の牛一頭！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000BA4",
+   "ptr": [
+    958
+   ],
+   "jp": "「な、何をいきなり言ってますの！？\n　本気にされたらどうしますの！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000BEC",
+   "ptr": [
+    1053
+   ],
+   "jp": "「……牛ですか。\n　抱えようによっては可能かと思います。ええ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000C2C",
+   "ptr": [
+    1148
+   ],
+   "jp": "「あ、あの、誾さん？\n　無理に突っ走ろうとしなくていいんですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000C70",
+   "ptr": [
+    1243
+   ],
+   "jp": "「ですわねえ……。大体、食に関しては、\n　個人的に欲しい特産品ではない限り、\n　輸入も豊富ですから間に合ってますのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000CE8",
+   "ptr": [
+    1338
+   ],
+   "jp": "「何アンタ！　牛一頭、間に合ってるって言うの！？\n　だったら出して見なさい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000D38",
+   "ptr": [
+    1393
+   ],
+   "jp": "「何か無茶苦茶言ってるのがいますわ──！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000D64",
+   "ptr": [
+    1473,
+    1718
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000D6C",
+   "ptr": [
+    1488
+   ],
+   "jp": "「おーい、ネイト、前に食った瞬間表情が変わった\n　牛の佃煮買ってきたぞー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000DB8",
+   "ptr": [
+    1583
+   ],
+   "jp": "「あれ？　トーリ君も……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000DD4",
+   "ptr": [
+    1678
+   ],
+   "jp": "「──あ！　我が王！　頂きますわ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000DFC",
+   "ptr": [
+    1733
+   ],
+   "jp": "「よーしよしよし、ステイステイ。\n　つうかネイト、オメエ、降りられねえってんなら、\n　何か要り物あるときは言えよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000E70",
+   "ptr": [
+    1923
+   ],
+   "jp": "「……やはり牛ですか。\n　必要であれば言って頂ければ。ええ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_09.bin:000EB0",
+   "ptr": [
+    2018
+   ],
+   "jp": "「……というか、\n　この話題、永遠にループしませんの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

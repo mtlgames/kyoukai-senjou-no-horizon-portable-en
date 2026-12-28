@@ -1,0 +1,165 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A007_03_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_01.bin:000490",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_01.bin:000494",
+   "ptr": [
+    73
+   ],
+   "jp": "BG07_278",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_01.bin:0004A0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_01.bin:0004AC",
+   "ptr": [
+    468,
+    523,
+    1073
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_01.bin:0004B4",
+   "ptr": [
+    483
+   ],
+   "jp": "「──入った！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_01.bin:0004C8",
+   "ptr": [
+    538
+   ],
+   "jp": "「やったで御座るよ正純！　見ているで御座るか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_01.bin:0004FC",
+   "ptr": [
+    578
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_01.bin:000504",
+   "ptr": [
+    593
+   ],
+   "jp": "「余所見してるの何処の馬鹿かしら──！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_01.bin:000530",
+   "ptr": [
+    608
+   ],
+   "jp": "SE023",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_01.bin:000538",
+   "ptr": [
+    908
+   ],
+   "jp": "BG02_058",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_01.bin:000544",
+   "ptr": [
+    1088
+   ],
+   "jp": "「……いやあ、最後に迂闊だったで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_01.bin:000570",
+   "ptr": [
+    1108
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_01.bin:000578",
+   "ptr": [
+    1123
+   ],
+   "jp": "「つーかコレ、よく出来てるなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "sources": [
+  "DATA02.DAT/SPT_G020_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:000CDC",
+   "ptr": [
+    1823,
+    1883,
+    1943,
+    2003,
+    2063,
+    2123,
+    2183,
+    2243,
+    2278,
+    2483,
+    2563,
+    2618,
+    2728,
+    2788,
+    2848,
+    2908,
+    2968,
+    3028,
+    3088,
+    3148,
+    3208,
+    3243
+   ],
+   "jp": "VC020_000850",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:000CEC",
+   "ptr": [
+    1838
+   ],
+   "jp": "「帰宅の時間です！\n　誾さん、今夜は魚がいいですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:000D24",
+   "ptr": [
+    1898
+   ],
+   "jp": "「帰宅の時間です！\n　誾さん、今夜は肉料理がいいですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:000D60",
+   "ptr": [
+    1958
+   ],
+   "jp": "「帰宅の時間です！\n　誾さん、今夜は煮込み料理がいいですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:000DA0",
+   "ptr": [
+    2018
+   ],
+   "jp": "「帰宅の時間です！\n　誾さん、今夜は焼き料理がいいですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:000DDC",
+   "ptr": [
+    2078
+   ],
+   "jp": "「帰宅の時間です！\n　誾さん、今夜は軽めの夕食で」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:000E10",
+   "ptr": [
+    2138
+   ],
+   "jp": "「帰宅の時間です！\n　誾さん、今夜は鍛錬と散歩に」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:000E44",
+   "ptr": [
+    2198
+   ],
+   "jp": "「帰宅の時間です！\n　誾さん、今夜は私が夕食を」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:000E78",
+   "ptr": [
+    2258
+   ],
+   "jp": "「帰宅の時間です！\n　誾さん、明日の朝の御弁当の分も用意をしましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:000EC0",
+   "ptr": [
+    2293
+   ],
+   "jp": "「帰宅の時間です！\n　誾さん、帰りに装備の整備をしていきましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:000F04",
+   "ptr": [
+    2498
+   ],
+   "jp": "「帰宅の時間です！\n　誾さん、暗いですから、手を」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:000F38",
+   "ptr": [
+    2578
+   ],
+   "jp": "「帰宅の時間です！\n　誾さん、今日は久しぶりに\n　外食にしませんか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:000F80",
+   "ptr": [
+    2633
+   ],
+   "jp": "「帰宅の時間です！\n　誾さん、散歩をして帰りましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:000FB8",
+   "ptr": [
+    2743
+   ],
+   "jp": "「帰宅の時間です！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:000FD0",
+   "ptr": [
+    2803
+   ],
+   "jp": "「帰宅の時間です！\n　気をつけて帰りましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:001000",
+   "ptr": [
+    2863
+   ],
+   "jp": "「帰宅の時間です！\n　暗くなったものですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:001030",
+   "ptr": [
+    2923
+   ],
+   "jp": "「帰宅の時間です！\n　夕日はもう、沈みましたか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:001064",
+   "ptr": [
+    2983
+   ],
+   "jp": "「帰宅の時間です！\n　今日も充実でした」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:001090",
+   "ptr": [
+    3043
+   ],
+   "jp": "「帰宅の時間です！\n　帰りも鍛錬をしていかねば」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:0010C4",
+   "ptr": [
+    3103
+   ],
+   "jp": "「帰宅の時間です！\n　帰ってから自宅作業ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:0010F8",
+   "ptr": [
+    3163
+   ],
+   "jp": "「帰宅の時間です！\n　帰り道、気をつけましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:00112C",
+   "ptr": [
+    3223
+   ],
+   "jp": "「帰宅の時間です！\n　早めの夕食ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G020_01.bin:001158",
+   "ptr": [
+    3258
+   ],
+   "jp": "「帰宅の時間です！\n　遅めの夕食になりそうです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

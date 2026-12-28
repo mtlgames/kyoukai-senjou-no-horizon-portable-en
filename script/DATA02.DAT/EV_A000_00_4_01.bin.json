@@ -1,0 +1,495 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A000_00_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:000660",
+   "ptr": [
+    43
+   ],
+   "jp": "M28",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:000664",
+   "ptr": [
+    73
+   ],
+   "jp": "BG13_319",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:000670",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:00067C",
+   "ptr": [
+    338
+   ],
+   "jp": "VC008_000075",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:00068C",
+   "ptr": [
+    358,
+    573
+   ],
+   "jp": "ナイトとナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:00069C",
+   "ptr": [
+    373
+   ],
+   "jp": "「あっ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:0006A8",
+   "ptr": [
+    433
+   ],
+   "jp": "ev01_060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:0006B4",
+   "ptr": [
+    553
+   ],
+   "jp": "VC008_000085",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:0006C4",
+   "ptr": [
+    588
+   ],
+   "jp": "「武神…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:0006D4",
+   "ptr": [
+    603
+   ],
+   "jp": "VC004_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:0006E4",
+   "ptr": [
+    623
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:0006F0",
+   "ptr": [
+    638
+   ],
+   "jp": "「聖連、トレス・エスパニアの航空用武神か。\n　騒いでるから警告に来たってところかな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:000748",
+   "ptr": [
+    653
+   ],
+   "jp": "VC009_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:000758",
+   "ptr": [
+    673,
+    723,
+    923
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:000760",
+   "ptr": [
+    688
+   ],
+   "jp": "「航空用の足首無し。\n　戦闘好きなトレス・エスパニアらしいわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:0007A4",
+   "ptr": [
+    703
+   ],
+   "jp": "VC009_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:0007B4",
+   "ptr": [
+    738
+   ],
+   "jp": "「別に私たち、武蔵から出ようなんて考えもないのに、\n　トリガーに掛けた指を見せ付けるなんてサイテー！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:00081C",
+   "ptr": [
+    853
+   ],
+   "jp": "VC008_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:00082C",
+   "ptr": [
+    873
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:000834",
+   "ptr": [
+    888
+   ],
+   "jp": "「先生が行っちゃう！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:00084C",
+   "ptr": [
+    903
+   ],
+   "jp": "VC009_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:00085C",
+   "ptr": [
+    938
+   ],
+   "jp": "「急いで！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:00086C",
+   "ptr": [
+    953
+   ],
+   "jp": "SE225a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:000874",
+   "ptr": [
+    1093
+   ],
+   "jp": "BG01_264",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:000880",
+   "ptr": [
+    1253
+   ],
+   "jp": "VC021_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:000890",
+   "ptr": [
+    1273,
+    1373,
+    1473,
+    1573
+   ],
+   "jp": "酒井",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:000898",
+   "ptr": [
+    1288
+   ],
+   "jp": "「ところで“武蔵”さんは\n　艦橋にいなくていいの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:0008D0",
+   "ptr": [
+    1303
+   ],
+   "jp": "VC024_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:0008E0",
+   "ptr": [
+    1323,
+    1423,
+    1523
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:0008EC",
+   "ptr": [
+    1338
+   ],
+   "jp": "「難所のサガルマータ回廊も抜けましたし、\n　既に三河入港の準備は終了しており、\n　ぶっちゃけ暇です。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:00095C",
+   "ptr": [
+    1353
+   ],
+   "jp": "VC021_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:00096C",
+   "ptr": [
+    1388
+   ],
+   "jp": "「三河かぁ。俺、\n　昔の仲間から“顔を出せ”って言われてるんだよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:0009B4",
+   "ptr": [
+    1403
+   ],
+   "jp": "VC024_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:0009C4",
+   "ptr": [
+    1438
+   ],
+   "jp": "「今の三河はいろいろとございます。\n　お気をつけ下さい。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:000A08",
+   "ptr": [
+    1453
+   ],
+   "jp": "VC021_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:000A18",
+   "ptr": [
+    1488
+   ],
+   "jp": "「さて、武蔵と極東を取り巻く\n　この果てしなく面倒な世界で、\n　彼らはこれからどう生きていくのかねぇ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:000A80",
+   "ptr": [
+    1503
+   ],
+   "jp": "VC024_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:000A90",
+   "ptr": [
+    1538
+   ],
+   "jp": "「推測はいたしかねます。\n　が、いずれにせよ、聖譜によれば、\n　そろそろ世界の全てが終わりです。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:000AFC",
+   "ptr": [
+    1553
+   ],
+   "jp": "VC021_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_01.bin:000B0C",
+   "ptr": [
+    1588
+   ],
+   "jp": "「…末世か……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0174C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0174C.map:000020",
+   "ptr": [],
+   "jp": "神社参り",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0174C.map:000060",
+   "ptr": [],
+   "jp": "「IZUMOの神社に行こう、と簡単に言っても、\\n　IZUMOの山頂に存在する大社に辿り着くのは\\n　それはまた至難である」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

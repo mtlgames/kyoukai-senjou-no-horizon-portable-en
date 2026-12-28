@@ -1,0 +1,250 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A001_00_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:00032C",
+   "ptr": [
+    68
+   ],
+   "jp": "BG03_269",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:000338",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:000344",
+   "ptr": [
+    233
+   ],
+   "jp": "VC014_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:000354",
+   "ptr": [
+    253,
+    303,
+    353,
+    513
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:00035C",
+   "ptr": [
+    268
+   ],
+   "jp": "「あのー、幽霊祓いの前に、\n　皆に気をつけて欲しいことがあるんですけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:0003A8",
+   "ptr": [
+    283
+   ],
+   "jp": "VC014_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:0003B8",
+   "ptr": [
+    318
+   ],
+   "jp": "「最近、末世が近づいてるっていう噂がありますよね。\n　実際、各地で怪異が起こっているんですが…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:00041C",
+   "ptr": [
+    333
+   ],
+   "jp": "VC014_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:00042C",
+   "ptr": [
+    368
+   ],
+   "jp": "「その中でも要注意なのが、\n　“公主隠し”という名の神隠しなの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:000470",
+   "ptr": [
+    443
+   ],
+   "jp": "VC004_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:000480",
+   "ptr": [
+    463
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:00048C",
+   "ptr": [
+    478
+   ],
+   "jp": "「基本、昔の都市伝説だと思ってたんだけど、\n　去年、極東でも一件発生したとの報告がある」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:0004E8",
+   "ptr": [
+    493
+   ],
+   "jp": "VC014_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:0004F8",
+   "ptr": [
+    528
+   ],
+   "jp": "「正純のお母さんのことです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:000518",
+   "ptr": [
+    543
+   ],
+   "jp": "VC001_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:000528",
+   "ptr": [
+    563
+   ],
+   "jp": "トーリの声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:000534",
+   "ptr": [
+    578
+   ],
+   "jp": "「オッケー！　遅れた！　悪い悪い！\n　準備に手間取っちまった」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:000574",
+   "ptr": [
+    733
+   ],
+   "jp": "VC001_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:000584",
+   "ptr": [
+    753
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_00.bin:00058C",
+   "ptr": [
+    768
+   ],
+   "jp": "「さあ、始めようぜ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

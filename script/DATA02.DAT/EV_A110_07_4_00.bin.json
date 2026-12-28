@@ -1,0 +1,67 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_07_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_07_4_00.bin:000130",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_07_4_00.bin:000134",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_07_4_00.bin:000140",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_07_4_00.bin:00014C",
+   "ptr": [
+    243
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_07_4_00.bin:000154",
+   "ptr": [
+    258
+   ],
+   "jp": "「──では、また例の神社周辺で霊が\n　集まってるそうです。結構広い規模なので、\n　気をつけて行かないと駄目ですね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

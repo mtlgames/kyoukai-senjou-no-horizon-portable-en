@@ -1,0 +1,146 @@
+{
+ "sources": [
+  "DATA02.DAT/sample_taimen07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample_taimen07.bin:000454",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen07.bin:00045C",
+   "ptr": [
+    108
+   ],
+   "jp": "Tn022_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen07.bin:000468",
+   "ptr": [
+    153,
+    253,
+    318,
+    353,
+    388,
+    423,
+    678
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen07.bin:000478",
+   "ptr": [
+    168
+   ],
+   "jp": "対面のプライオリティはデフォルトでは\n左、右、中央の順に手前から奥へと配置されます\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen07.bin:0004CC",
+   "ptr": [
+    208,
+    893
+   ],
+   "jp": "Tn142_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen07.bin:0004D8",
+   "ptr": [
+    268
+   ],
+   "jp": "このように邪魔くさい時はプライオリティを変えます\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen07.bin:00050C",
+   "ptr": [
+    333
+   ],
+   "jp": "デフォルト値は\n左:22、右:21、中央:20となっているので\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen07.bin:000544",
+   "ptr": [
+    368
+   ],
+   "jp": "良い感じに設定しましょう\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen07.bin:000560",
+   "ptr": [
+    403
+   ],
+   "jp": "できれば予めプライオリティ定義を\n作っておくことをお薦めします\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen07.bin:0005A0",
+   "ptr": [
+    438
+   ],
+   "jp": "ちなみに背景のプライオリティを\n対面より手前に持ってくることもできます\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen07.bin:0005E8",
+   "ptr": [
+    693
+   ],
+   "jp": "効果的に使いこなして\nカッコイイ演出を作っていきましょう\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

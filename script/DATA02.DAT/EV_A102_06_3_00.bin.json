@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_06_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_00.bin:000210",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_00.bin:000214",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_00.bin:000220",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_00.bin:00022C",
+   "ptr": [
+    303
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_00.bin:000234",
+   "ptr": [
+    318
+   ],
+   "jp": "「ガっちゃん、\n　訓練しようとしたら“提督”から通神来てる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_00.bin:000274",
+   "ptr": [
+    398,
+    468
+   ],
+   "jp": "提督",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_00.bin:00027C",
+   "ptr": [
+    413
+   ],
+   "jp": "「おい、“双嬢”、ちょっと俺の戦闘用シュミレータ、\n　出来を見てくれるか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_00.bin:0002CC",
+   "ptr": [
+    433
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_00.bin:0002D4",
+   "ptr": [
+    448
+   ],
+   "jp": "「いいけど……、結構派手にぶちのめすわよ？\n　いいの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_00.bin:000310",
+   "ptr": [
+    483
+   ],
+   "jp": "「そこらにゃこだわってねえよ。\n　とにかくお前らが俺の最後の戦闘経験者なんだ、\n　ちと頼むぜ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

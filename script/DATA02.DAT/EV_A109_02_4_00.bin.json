@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_02_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_02_4_00.bin:0001F4",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_02_4_00.bin:0001F8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_066",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_02_4_00.bin:000204",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_02_4_00.bin:000210",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "ジョンソン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_02_4_00.bin:00021C",
+   "ptr": [
+    258
+   ],
+   "jp": "「Mate！　よくきてくれた！\n　何だか創作中に気分転換がしたくなってね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_02_4_00.bin:000268",
+   "ptr": [
+    293
+   ],
+   "jp": "「いつものメンツで被害を出したら\n　締め切りに間に合わないので\n　Youに付き合って貰おう！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_02_4_00.bin:0002C4",
+   "ptr": [
+    438
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_02_4_00.bin:0002CC",
+   "ptr": [
+    453
+   ],
+   "jp": "「何だか凄く本音を聞いたわ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

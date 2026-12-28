@@ -1,0 +1,336 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A007_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:0003A0",
+   "ptr": [
+    43
+   ],
+   "jp": "M17",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:0003A4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG07_278",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:0003B0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:0003BC",
+   "ptr": [
+    298
+   ],
+   "jp": "VC001_000850",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:0003CC",
+   "ptr": [
+    318
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:0003D4",
+   "ptr": [
+    333
+   ],
+   "jp": "「待てよ。\n　じゃあ、三河消失の責任はどこに行くんだよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:000410",
+   "ptr": [
+    348
+   ],
+   "jp": "VC003_000840",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:000420",
+   "ptr": [
+    368,
+    418,
+    488,
+    538,
+    768,
+    868
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:000428",
+   "ptr": [
+    383
+   ],
+   "jp": "「三河は君主を失い、大部分の土地を失った。\n　三河の人々は今、武蔵のインフラを利用して、\n　生活しようとしている」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:00049C",
+   "ptr": [
+    398
+   ],
+   "jp": "VC003_000850",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:0004AC",
+   "ptr": [
+    433
+   ],
+   "jp": "「ならば･･･三河をこのまま航空都市艦として認定し、\n　武蔵と連結することで存続すればいい。つまり、\n　三河は消失しない。誰も責任を取る必要はない！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:000540",
+   "ptr": [
+    468
+   ],
+   "jp": "VC003_000860",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:000550",
+   "ptr": [
+    503
+   ],
+   "jp": "「武蔵アリアダスト教導院は、ホライゾン・\n　アリアダストに対する聖連の対応について、\n　今の意見を大義名分の対案とし見直しを要求する！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:0005D8",
+   "ptr": [
+    518
+   ],
+   "jp": "VC003_000870",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:0005E8",
+   "ptr": [
+    553
+   ],
+   "jp": "「今の聖連の行いは、\n　聖譜の示す歴史再現を悪用する行為であり、\n　それは聖譜を軽んじるものである！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:000650",
+   "ptr": [
+    578
+   ],
+   "jp": "VC061_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:000660",
+   "ptr": [
+    598
+   ],
+   "jp": "声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:000664",
+   "ptr": [
+    613
+   ],
+   "jp": "『詭弁だな。詭弁でしかない』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:000684",
+   "ptr": [
+    628
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:00068C",
+   "ptr": [
+    693
+   ],
+   "jp": "ev08_127",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:000698",
+   "ptr": [
+    748
+   ],
+   "jp": "VC003_000880",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:0006A8",
+   "ptr": [
+    783
+   ],
+   "jp": "「･･･教皇総長」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:0006BC",
+   "ptr": [
+    798
+   ],
+   "jp": "VC061_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:0006CC",
+   "ptr": [
+    818
+   ],
+   "jp": "インノケンティウス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:0006E0",
+   "ptr": [
+    833
+   ],
+   "jp": "『Tes.、一つ話をしようか』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:0006FC",
+   "ptr": [
+    848
+   ],
+   "jp": "VC003_000890",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_00_0_00.bin:00070C",
+   "ptr": [
+    883
+   ],
+   "jp": "「葵、よく聞け。これからが本番だ。\n　私が必ず、ホライゾンへの道をつけてやる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

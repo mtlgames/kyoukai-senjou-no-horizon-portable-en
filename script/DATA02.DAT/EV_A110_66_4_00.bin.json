@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_66_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_00.bin:0001B0",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_00.bin:0001B4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_00.bin:0001C0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_00.bin:0001CC",
+   "ptr": [
+    243,
+    373
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_00.bin:0001DC",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、IZUMOの戦闘シミュレータに、\n　今回は交渉ネタでシロジロが追加されたわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_00.bin:00022C",
+   "ptr": [
+    338
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_00.bin:000238",
+   "ptr": [
+    353
+   ],
+   "jp": "「無理じゃないかなー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_00.bin:000254",
+   "ptr": [
+    388
+   ],
+   "jp": "「そう言わない。とりあえず調子を見る感じで\n　試験交渉の依頼来てるから、受けてくれる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

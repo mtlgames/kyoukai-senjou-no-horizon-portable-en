@@ -1,0 +1,204 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_R012_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_R012_00.bin:000364",
+   "ptr": [
+    43
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R012_00.bin:000368",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R012_00.bin:000374",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R012_00.bin:000380",
+   "ptr": [
+    243
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R012_00.bin:00038C",
+   "ptr": [
+    258
+   ],
+   "jp": "「皆様、聖連から、武蔵の国際評価成果を上げている\n　皆様に対し、評価の通神が来ています。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R012_00.bin:0003F0",
+   "ptr": [
+    363
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R012_00.bin:0003F8",
+   "ptr": [
+    398
+   ],
+   "jp": "BG99_004",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R012_00.bin:000404",
+   "ptr": [
+    518,
+    553,
+    683,
+    753,
+    808
+   ],
+   "jp": "セグンド",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R012_00.bin:000410",
+   "ptr": [
+    533
+   ],
+   "jp": "「──武蔵の諸君、武器や防具、規定数に達したね。\n　おめでとう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R012_00.bin:000454",
+   "ptr": [
+    568
+   ],
+   "jp": "「国際評価最上位への道が開けたこと、\n　フアナ君達も喜んでいたよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R012_00.bin:000498",
+   "ptr": [
+    648,
+    718
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R012_00.bin:0004A0",
+   "ptr": [
+    663
+   ],
+   "jp": "「──光栄に御座る。多くを語る権限も知識もない身で\n　御座るが、貴国の現状と未来、\n　それに対して応援を送るもので御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R012_00.bin:00051C",
+   "ptr": [
+    698
+   ],
+   "jp": "「アルマダがなければ、もっと気楽に話せたかと、\n　そう思うかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R012_00.bin:000560",
+   "ptr": [
+    733
+   ],
+   "jp": "「いや。──アルマダあってこその現在。\n　ゆえに、後ろを見ても、前には進んでいければと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R012_00.bin:0005BC",
+   "ptr": [
+    768
+   ],
+   "jp": "「Tes.、そのつもりで、上を狙ってくれ。\n　国際評価の最上位となるといろいろ面倒だけど、\n　やりがいはあると思うよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R012_00.bin:000630",
+   "ptr": [
+    823
+   ],
+   "jp": "「──頑張ってくれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

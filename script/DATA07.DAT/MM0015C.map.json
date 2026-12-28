@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0015C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0015C.map:000020",
+   "ptr": [],
+   "jp": "ホライゾン対栄光丸",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0015C.map:000060",
+   "ptr": [],
+   "jp": "「武蔵側の迎撃も有り、速度を落とした栄光丸は、\\n　武蔵野への砲撃を行おうとする。\\n　対抗として、ホライゾンは悲嘆の怠惰を用い、\\n　それを迎撃する」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

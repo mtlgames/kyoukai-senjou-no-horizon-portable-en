@@ -1,0 +1,327 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C015_05.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:0004C8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:0004CC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:0004D8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:0004E4",
+   "ptr": [
+    243,
+    373,
+    443,
+    478,
+    513,
+    603,
+    713,
+    768,
+    878,
+    913,
+    948,
+    1003,
+    1093,
+    1128
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:0004EC",
+   "ptr": [
+    258,
+    493
+   ],
+   "jp": "「１、２、３……、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:000504",
+   "ptr": [
+    338,
+    408,
+    568,
+    638,
+    823,
+    1038,
+    1163
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:00050C",
+   "ptr": [
+    353
+   ],
+   "jp": "「……あれ？\n　二代、こんなところで何やっているんですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:00054C",
+   "ptr": [
+    388
+   ],
+   "jp": "「Jud.、先日、喜美殿に敗れた際の確認をやって\n　御座ってな。さて、実際ではどのように身体を\n　動かしていたのかと……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:0005C4",
+   "ptr": [
+    423
+   ],
+   "jp": "「ああ、アクション能楽を観た後で身体を\n　動かしたくなるような、アレですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:000614",
+   "ptr": [
+    458
+   ],
+   "jp": "「まあ、大体そんなものかと思うで御座るが、\n　これがなかなか掴めぬもので……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:000664",
+   "ptr": [
+    528
+   ],
+   "jp": "「１、２、……ぬ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:00067C",
+   "ptr": [
+    583
+   ],
+   "jp": "「あの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:000688",
+   "ptr": [
+    618
+   ],
+   "jp": "「何で御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:00069C",
+   "ptr": [
+    653
+   ],
+   "jp": "「喜美の高嶺舞版の“通し道歌”、\n　あれ、四拍子ですけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:0006D8",
+   "ptr": [
+    728
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:0006E8",
+   "ptr": [
+    783
+   ],
+   "jp": "「成程！　拙者、喜美殿のようなオパイが無ければ\n　バランス的に理解出来ぬかと、\n　そんな風に屈しかけて御座った！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:00075C",
+   "ptr": [
+    838
+   ],
+   "jp": "「喜美も面倒な誤解を生みますねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:000784",
+   "ptr": [
+    893
+   ],
+   "jp": "「ともあれ解ったならばソッコで御座る。つまり──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:0007B8",
+   "ptr": [
+    928
+   ],
+   "jp": "「１、２、３、４……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:0007D0",
+   "ptr": [
+    963
+   ],
+   "jp": "「２、２、３……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:0007E4",
+   "ptr": [
+    1018
+   ],
+   "jp": "「──ぬ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:0007F4",
+   "ptr": [
+    1053
+   ],
+   "jp": "「引っかかりました？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:00080C",
+   "ptr": [
+    1108
+   ],
+   "jp": "「否、拍子にこだわって、\n　実際の動きをド忘れしてしまったようで……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:000854",
+   "ptr": [
+    1143
+   ],
+   "jp": "「どうだったで御座ろうか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_05.bin:000874",
+   "ptr": [
+    1178
+   ],
+   "jp": "「これは先が長いですねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

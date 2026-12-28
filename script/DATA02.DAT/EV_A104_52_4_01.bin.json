@@ -1,0 +1,241 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_52_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:0003B8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:0003BC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:0003C8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:0003D4",
+   "ptr": [
+    243,
+    393,
+    543,
+    578,
+    708,
+    838,
+    893
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:0003DC",
+   "ptr": [
+    258
+   ],
+   "jp": "「──はい、これで最後の要石も入れましたし、\n　整調作業はひとまず終了です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:00042C",
+   "ptr": [
+    338
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:000434",
+   "ptr": [
+    353
+   ],
+   "jp": "「うどんの世界を俺達が守ったのか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:00045C",
+   "ptr": [
+    408
+   ],
+   "jp": "「もの凄く語弊がありますけど、\n　まあ、大体そんな感じです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:00049C",
+   "ptr": [
+    488
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:0004A8",
+   "ptr": [
+    503
+   ],
+   "jp": "「だけど、世界はもっと広いわけだから、\n　こういう対処しても、もっと外からの影響の方が\n　大きくあって、無駄じゃないの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:000524",
+   "ptr": [
+    558
+   ],
+   "jp": "「整調した地脈で囲まれた地域は、\n　安定性が高くなるんですよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:000564",
+   "ptr": [
+    593
+   ],
+   "jp": "「だから、ここは今の世界で把握されてる地脈の外郭に\n　なりますけど、こういうところを押さえて極東を\n　囲ってしまえば、極東内は安定性が高くなります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:0005F8",
+   "ptr": [
+    673
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:000600",
+   "ptr": [
+    688
+   ],
+   "jp": "「安定したレイラインで囲み、\n　中を外からの影響を防ぐわけですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:000644",
+   "ptr": [
+    723
+   ],
+   "jp": "「そういうことです。武蔵の防護障壁で、\n　外の影響を防いでいるのに似てますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:000694",
+   "ptr": [
+    803
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:0006A0",
+   "ptr": [
+    818
+   ],
+   "jp": "「だとすると、三河とか、内憂なんですねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:0006D0",
+   "ptr": [
+    853
+   ],
+   "jp": "「それはそうですけど、\n　まずは他をきっちり押さえていくこと。\n　それが大事ですよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_01.bin:000724",
+   "ptr": [
+    908
+   ],
+   "jp": "「──今日は皆、お疲れ様でした。\n　どうも有り難う御座います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

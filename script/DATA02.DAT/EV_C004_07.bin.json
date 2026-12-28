@@ -1,0 +1,231 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C004_07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:0005B4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:0005B8",
+   "ptr": [
+    73,
+    958
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:0005C4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:0005D0",
+   "ptr": [
+    303
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:0005DC",
+   "ptr": [
+    318
+   ],
+   "jp": "「あー、ネシンバラ君、\n　このところで紙が結構充実してきたね。\n　どうしよ？　売ったりする？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:00063C",
+   "ptr": [
+    338,
+    468,
+    503,
+    1123
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:000648",
+   "ptr": [
+    353
+   ],
+   "jp": "「ああ、資材として運用するのが基礎だと思うけど、\n　文化系の部活団体なんかの分は確保してる。\n　後は自由にして貰っていいよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:0006C4",
+   "ptr": [
+    433,
+    558,
+    1158
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:0006CC",
+   "ptr": [
+    448
+   ],
+   "jp": "「うちの方も大分、そこらへんが整ったわね。\n　珍しく礼を言っておくわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:000714",
+   "ptr": [
+    483
+   ],
+   "jp": "「珍しく、って、自分で言うかフツー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:00073C",
+   "ptr": [
+    518
+   ],
+   "jp": "「それに、ナルゼ君。\n　これらの紙は僕が元々自分のサークルや部活用に\n　買っていたものだぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:000798",
+   "ptr": [
+    573
+   ],
+   "jp": "「あんだけの量、全部使い切れると思ってんの？\n　どんだけ大手よアンタ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:0007E0",
+   "ptr": [
+    718,
+    1293
+   ],
+   "jp": "BG18_269",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:0007EC",
+   "ptr": [
+    823,
+    1398
+   ],
+   "jp": "シェイクスピア",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:0007FC",
+   "ptr": [
+    838
+   ],
+   "jp": "「み・の・ほ・ど・を・し・り・な・よ、と\n　――ハイ送神」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:000838",
+   "ptr": [
+    1138
+   ],
+   "jp": "「くっそ！　またこの流れか！　こうなったら\n　意地でも超大手になってやる……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:00088C",
+   "ptr": [
+    1173
+   ],
+   "jp": "「……そしたらもっと紙が\n　必要になるだけじゃないかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_07.bin:0008C8",
+   "ptr": [
+    1413
+   ],
+   "jp": "「……でもまあ、その意気やよし、かな。\n　すぐに忘れちゃいそうだけどね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

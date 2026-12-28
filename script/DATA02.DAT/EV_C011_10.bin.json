@@ -1,0 +1,323 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C011_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:000520",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:000524",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_054r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:000530",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:00053C",
+   "ptr": [
+    303,
+    413,
+    523,
+    613,
+    648,
+    738,
+    1128
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:000544",
+   "ptr": [
+    318
+   ],
+   "jp": "「あら？　直政、下関に降りて買い物？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:00056C",
+   "ptr": [
+    358,
+    468,
+    578,
+    703,
+    868,
+    943,
+    978,
+    1183,
+    1218,
+    1253
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:000574",
+   "ptr": [
+    373
+   ],
+   "jp": "「あ？　Jud.、下関は大陸側の品も結構入るだろ？\n　食材とか調味料とか、ここで揃えておかないと、\n　なかなか面倒でさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:0005E8",
+   "ptr": [
+    428
+   ],
+   "jp": "「アンタ、意外と料理に凝るものねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:000614",
+   "ptr": [
+    483
+   ],
+   "jp": "「単に昔ごっこしてるだけかもしれんさね。\n　──武蔵の上は極東系、欧州風、\n　そこらが主なわけだからさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:00067C",
+   "ptr": [
+    538
+   ],
+   "jp": "「だったら別に大陸風があってもいいんじゃないの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:0006B0",
+   "ptr": [
+    593
+   ],
+   "jp": "「アサマチやトーリと同じ事を言うさね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:0006DC",
+   "ptr": [
+    628
+   ],
+   "jp": "「だったら他の皆も、同じ事言うわよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:000704",
+   "ptr": [
+    663
+   ],
+   "jp": "「今日はこれからどうするの？\n　また機関部入って地摺朱雀の整備？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:000748",
+   "ptr": [
+    718
+   ],
+   "jp": "「まあそんなところさね。\n　ただ、その後からはアデーレの方の手伝いして、\n　鈴の家の湯屋の整備さね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:0007AC",
+   "ptr": [
+    753
+   ],
+   "jp": "「ちっちゃい連中にモテモテねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:0007D0",
+   "ptr": [
+    833,
+    1033
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:0007D8",
+   "ptr": [
+    848
+   ],
+   "jp": "「──あれ？　直政、下関に降りて買い物か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:000808",
+   "ptr": [
+    883
+   ],
+   "jp": "「いや、下関は大陸側の──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:000828",
+   "ptr": [
+    958
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:000838",
+   "ptr": [
+    993
+   ],
+   "jp": "「……どいつもこいつも面倒さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:00085C",
+   "ptr": [
+    1048
+   ],
+   "jp": "「な、何だよ、悪い事聞いたか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:000880",
+   "ptr": [
+    1143
+   ],
+   "jp": "「フフ、結局皆、同じようにお互いを気に懸けてる、\n　ってことよ、直政。昔はアンタ、一人で炒飯食ってる\n　だけの人生歩むかと思っていたのにねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:000910",
+   "ptr": [
+    1198
+   ],
+   "jp": "「同感過ぎて感覚鈍るさね。まあいい、\n　夜食でアデーレや鈴と青雷亭に寄るけど、\n　どうせ皆そこにいるんだろ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:000980",
+   "ptr": [
+    1233
+   ],
+   "jp": "「何か用意しておくよう、言っておいてくれさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_10.bin:0009B0",
+   "ptr": [
+    1268
+   ],
+   "jp": "「──たまには極東風や欧州風も悪くない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

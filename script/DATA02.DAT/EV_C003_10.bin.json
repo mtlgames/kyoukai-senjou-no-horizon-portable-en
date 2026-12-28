@@ -1,0 +1,475 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C003_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000904",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000908",
+   "ptr": [
+    73,
+    1133
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000914",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000920",
+   "ptr": [
+    243,
+    278,
+    408,
+    498,
+    648,
+    718,
+    1353,
+    1503,
+    1688,
+    2028,
+    2063,
+    2213,
+    2248
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000928",
+   "ptr": [
+    258
+   ],
+   "jp": "「……三河に戻ってきた、というべきなのかなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000958",
+   "ptr": [
+    293
+   ],
+   "jp": "「三河、英国、それからもまたいろいろありすぎて、\n　正直、理解が追いつかないといったところか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:0009B8",
+   "ptr": [
+    373,
+    443,
+    1618,
+    1653,
+    2158
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:0009C0",
+   "ptr": [
+    388
+   ],
+   "jp": "「おーいセージュン」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:0009D8",
+   "ptr": [
+    423
+   ],
+   "jp": "「何だ？　階段ならもう昇らないぞ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000A00",
+   "ptr": [
+    458
+   ],
+   "jp": "「おい、いつから俺の心を\n　読めるようになっていたんだ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000A40",
+   "ptr": [
+    513
+   ],
+   "jp": "「気持ち悪いな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000A58",
+   "ptr": [
+    593,
+    683,
+    753,
+    1298,
+    1783
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000A60",
+   "ptr": [
+    608
+   ],
+   "jp": "「ともあれ正純、ちょっと来てくれまいか。\n　少々、委員会関係の方でモメて御座ってな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000AB8",
+   "ptr": [
+    663
+   ],
+   "jp": "「それで何で二代が来るんだ？　あと、馬鹿も」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000AE8",
+   "ptr": [
+    698
+   ],
+   "jp": "「馬鹿は知らぬで御座るが、書記の眼鏡が、\n　拙者が行けば正純は来るで御座ろう、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000B3C",
+   "ptr": [
+    733
+   ],
+   "jp": "「……その書記はモメ事前に何をやってるんだ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000B6C",
+   "ptr": [
+    768
+   ],
+   "jp": "「Jud.、そのモメ事が、つまり──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000B90",
+   "ptr": [
+    888
+   ],
+   "jp": "BG14_269",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000B9C",
+   "ptr": [
+    993,
+    1028
+   ],
+   "jp": "インノケンティウス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000BB0",
+   "ptr": [
+    1008
+   ],
+   "jp": "「はあ？　武蔵に安芸経由のルートを通らせて貿易を\n　要請しろと、そう言っているだけだ、なあ、おい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000C14",
+   "ptr": [
+    1043
+   ],
+   "jp": "「武蔵の渉外委員と運行委員、\n　そこらをドヤしつけて委員会本部にネジ込ませろ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000C68",
+   "ptr": [
+    1313
+   ],
+   "jp": "「──とまあ、教皇総長がノリノリで御座ってな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000C98",
+   "ptr": [
+    1368
+   ],
+   "jp": "「また面倒な話が来たなあ、おい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000CBC",
+   "ptr": [
+    1448,
+    1973
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000CC8",
+   "ptr": [
+    1463
+   ],
+   "jp": "「……今の、まさか……、教皇総長の真似……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000CF8",
+   "ptr": [
+    1518
+   ],
+   "jp": "「わ、悪かったな！　自分でも似てないと思ったよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000D2C",
+   "ptr": [
+    1633,
+    2228
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000D3C",
+   "ptr": [
+    1668
+   ],
+   "jp": "「……また面倒な話が来たなあ、おい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000D64",
+   "ptr": [
+    1703
+   ],
+   "jp": "「こ、こいつまで……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000D80",
+   "ptr": [
+    1798
+   ],
+   "jp": "「正純、楽しんでる場合では御座らぬ。\n　下の者達を待たせていてもいかんで御座ろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000DD4",
+   "ptr": [
+    1878
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000DDC",
+   "ptr": [
+    1893
+   ],
+   "jp": "「そうですよ正純、二代が折角まともなことを\n　言っているんですから、急ぎましょう。私も\n　安芸関係が出てくるようなので、一緒に行きます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000E64",
+   "ptr": [
+    1988
+   ],
+   "jp": "「今、しれっと相当なことを……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000E88",
+   "ptr": [
+    2043
+   ],
+   "jp": "「完全にいつも通りだな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000EA8",
+   "ptr": [
+    2078
+   ],
+   "jp": "「じゃあ行くか。\n　とりあえず、私が出なければならないようだし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000EEC",
+   "ptr": [
+    2173
+   ],
+   "jp": "「──おう。じゃあ、一丁頼むぜ、副会長」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_10.bin:000F18",
+   "ptr": [
+    2263
+   ],
+   "jp": "「──ああ、任せておけ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

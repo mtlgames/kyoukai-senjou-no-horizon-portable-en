@@ -1,0 +1,224 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A042_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:00034C",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:000350",
+   "ptr": [
+    73
+   ],
+   "jp": "BG22_294",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:00035C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:000368",
+   "ptr": [
+    298
+   ],
+   "jp": "VC079_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:000378",
+   "ptr": [
+    318
+   ],
+   "jp": "ハワード",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:000384",
+   "ptr": [
+    333
+   ],
+   "jp": "「武蔵、やばくないでしょうか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:0003A8",
+   "ptr": [
+    348
+   ],
+   "jp": "VC075_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:0003B8",
+   "ptr": [
+    368,
+    528
+   ],
+   "jp": "ドレイク",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:0003C4",
+   "ptr": [
+    383
+   ],
+   "jp": "「ああ。あのセグンドって総長、\n　左右に車輪陣を組ませてやがる。\n　おかげで装弾の隙がなく、連続攻撃が可能だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:000434",
+   "ptr": [
+    458
+   ],
+   "jp": "VC081_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:000444",
+   "ptr": [
+    478
+   ],
+   "jp": "ジョンソン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:000450",
+   "ptr": [
+    493
+   ],
+   "jp": "「それではMate、武蔵は反撃を行なえない、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:000480",
+   "ptr": [
+    508
+   ],
+   "jp": "VC075_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:000490",
+   "ptr": [
+    543
+   ],
+   "jp": "「Tes.、そういうことだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:0004AC",
+   "ptr": [
+    663
+   ],
+   "jp": "BG22_222",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:0004B8",
+   "ptr": [
+    763
+   ],
+   "jp": "VC012_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:0004C8",
+   "ptr": [
+    783
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A042_00_1_00.bin:0004D4",
+   "ptr": [
+    798
+   ],
+   "jp": "「とにかくやるしかありません。\n　皆さん、凌ぎ切りましょう！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

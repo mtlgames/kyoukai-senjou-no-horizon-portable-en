@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0248A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0248A.map:000020",
+   "ptr": [],
+   "jp": "ヤクザの嫌がらせをやめさせて",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0248A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけでヤクザを懲らしめることに\\n　なりました。\\n　交渉という線もありますが、戦闘の方が\\n　手っ取り早いので肉体言語で頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

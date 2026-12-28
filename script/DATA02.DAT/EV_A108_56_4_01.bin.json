@@ -1,0 +1,252 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A108_56_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:000460",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:000464",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:000470",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:00047C",
+   "ptr": [
+    243,
+    393,
+    653,
+    868,
+    1058
+   ],
+   "jp": "ベラスケス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:000488",
+   "ptr": [
+    258
+   ],
+   "jp": "「よーし、まあこんなものか。\n　またいつか、燻ってきたら相手してくれるか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:0004D8",
+   "ptr": [
+    338,
+    428
+   ],
+   "jp": "ハッサン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:0004E4",
+   "ptr": [
+    353
+   ],
+   "jp": "「いつでもいいですネー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:000500",
+   "ptr": [
+    408
+   ],
+   "jp": "「──よく考えたら原因お前だよ！！　くっそ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:000534",
+   "ptr": [
+    443
+   ],
+   "jp": "「オウ、焦ったときはカレーですネー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:00055C",
+   "ptr": [
+    523
+   ],
+   "jp": "ネンジ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:000564",
+   "ptr": [
+    538
+   ],
+   "jp": "「ああ、そういうときはカレーだ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:000588",
+   "ptr": [
+    618
+   ],
+   "jp": "イトケン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:000594",
+   "ptr": [
+    633
+   ],
+   "jp": "「そうとも、そういうときはカレーだね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:0005C0",
+   "ptr": [
+    668
+   ],
+   "jp": "「何かいろいろ湧いてきやがったあ──！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:0005EC",
+   "ptr": [
+    813
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:0005F0",
+   "ptr": [
+    828
+   ],
+   "jp": "「……ともあれ、私達はこれにて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:000614",
+   "ptr": [
+    883
+   ],
+   "jp": "「お？　ああ、そうだな。今度、絵ー送るよ。\n　アルマダ前の、一枚描いたやつをな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:000668",
+   "ptr": [
+    1003
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:000670",
+   "ptr": [
+    1018
+   ],
+   "jp": "「じゃ、私達はこれにて。\n　──また機会あったら、絵を御願いします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_01.bin:0006B8",
+   "ptr": [
+    1073
+   ],
+   "jp": "「おいおい、嬉しい事言うなよ。\n　──絵に情が入りすぎるだろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

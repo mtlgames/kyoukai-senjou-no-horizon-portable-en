@@ -1,0 +1,217 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_68_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_68_4_00.bin:000428",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_68_4_00.bin:00042C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_68_4_00.bin:000438",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_68_4_00.bin:000444",
+   "ptr": [
+    243,
+    278,
+    408,
+    538,
+    1003
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_68_4_00.bin:00044C",
+   "ptr": [
+    258
+   ],
+   "jp": "「──というわけで、\n　IZUMOの方で私をモデルにした交渉戦闘用の\n　仮想模造がエントリーされた」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_68_4_00.bin:0004AC",
+   "ptr": [
+    293
+   ],
+   "jp": "「どれほど出来るかは謎だが、\n　うちの交渉力向上のために試験交渉をしたい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_68_4_00.bin:0004F8",
+   "ptr": [
+    373,
+    483,
+    593
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_68_4_00.bin:000500",
+   "ptr": [
+    388
+   ],
+   "jp": "「──難しいので御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_68_4_00.bin:000520",
+   "ptr": [
+    423
+   ],
+   "jp": "「ああ、そうだと思う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_68_4_00.bin:000538",
+   "ptr": [
+    498
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_68_4_00.bin:000548",
+   "ptr": [
+    553
+   ],
+   "jp": "「あ、いや、絶望するほどじゃないと思うぞ？　うん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_68_4_00.bin:00057C",
+   "ptr": [
+    608
+   ],
+   "jp": "「そうで御座るか！　楽勝で御座るな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_68_4_00.bin:0005A4",
+   "ptr": [
+    768
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_68_4_00.bin:0005AC",
+   "ptr": [
+    783
+   ],
+   "jp": "「それって意味ないんじゃない……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_68_4_00.bin:0005D4",
+   "ptr": [
+    803
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_68_4_00.bin:0005DC",
+   "ptr": [
+    818
+   ],
+   "jp": "「いやいや、\n　交渉力高いセージュンらしい騙し討ちって感じで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_68_4_00.bin:00061C",
+   "ptr": [
+    1018
+   ],
+   "jp": "「聞こえてるぞ！　おい！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

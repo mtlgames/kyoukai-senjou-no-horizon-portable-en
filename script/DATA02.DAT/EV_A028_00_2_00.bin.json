@@ -1,0 +1,201 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A028_00_2_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A028_00_2_00.bin:0002A8",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_2_00.bin:0002AC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_2_00.bin:0002B8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_2_00.bin:0002C4",
+   "ptr": [
+    298
+   ],
+   "jp": "VC007_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_2_00.bin:0002D4",
+   "ptr": [
+    318
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_2_00.bin:0002E0",
+   "ptr": [
+    333
+   ],
+   "jp": "「第二特務、キヨナリ・ウルキアガ参上！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_2_00.bin:00030C",
+   "ptr": [
+    368
+   ],
+   "jp": "VC081_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_2_00.bin:00031C",
+   "ptr": [
+    388,
+    568
+   ],
+   "jp": "ジョンソン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_2_00.bin:000328",
+   "ptr": [
+    403
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_2_00.bin:000330",
+   "ptr": [
+    478
+   ],
+   "jp": "VC013_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_2_00.bin:000340",
+   "ptr": [
+    498,
+    618
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_2_00.bin:000348",
+   "ptr": [
+    513
+   ],
+   "jp": "「お前の相手は俺だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_2_00.bin:000360",
+   "ptr": [
+    548
+   ],
+   "jp": "VC081_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_2_00.bin:000370",
+   "ptr": [
+    583
+   ],
+   "jp": "「You、ガリレオ教授を倒したノリキと言ったか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_2_00.bin:0003A0",
+   "ptr": [
+    598
+   ],
+   "jp": "VC013_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_2_00.bin:0003B0",
+   "ptr": [
+    633
+   ],
+   "jp": "「解っているなら言わなくていい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_55_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_00.bin:000514",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_00.bin:000518",
+   "ptr": [
+    73,
+    713
+   ],
+   "jp": "BG99_121_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_00.bin:000524",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_00.bin:000530",
+   "ptr": [
+    243,
+    1238
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_00.bin:000540",
+   "ptr": [
+    258
+   ],
+   "jp": "「よーし、そういうわけで、\n　解りやすくドラゴン退治って言うのかしら、これ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_00.bin:000590",
+   "ptr": [
+    338,
+    818,
+    1063
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_00.bin:00059C",
+   "ptr": [
+    353
+   ],
+   "jp": "「二脚竜、って感じですけどね、リザードは。\n　でも、盛り上がるのは確かです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_00.bin:0005EC",
+   "ptr": [
+    473
+   ],
+   "jp": "BG20_124",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_00.bin:0005F8",
+   "ptr": [
+    578
+   ],
+   "jp": "シェイクスピア",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_00.bin:000608",
+   "ptr": [
+    593
+   ],
+   "jp": "「こ・ど・も、と。──ハイ送神」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_00.bin:00062C",
+   "ptr": [
+    833
+   ],
+   "jp": "「く、くそ！　またストーキングされてる！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_00.bin:000658",
+   "ptr": [
+    913
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_00.bin:000664",
+   "ptr": [
+    928
+   ],
+   "jp": "「ハイ、それではどうしましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_00.bin:000688",
+   "ptr": [
+    1008
+   ],
+   "jp": "御広敷",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_00.bin:000690",
+   "ptr": [
+    1023
+   ],
+   "jp": "「イチャついてるのを生け贄に捧げて\n　ドラゴン召喚ですな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_00.bin:0006CC",
+   "ptr": [
+    1078
+   ],
+   "jp": "「待て！　イチャついてないぞ！　被害者だぞ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_00.bin:0006FC",
+   "ptr": [
+    1253
+   ],
+   "jp": "「おーい、向こう来たわよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

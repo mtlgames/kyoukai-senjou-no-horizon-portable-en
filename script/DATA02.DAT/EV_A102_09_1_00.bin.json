@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_09_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_09_1_00.bin:000154",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_09_1_00.bin:000158",
+   "ptr": [
+    73
+   ],
+   "jp": "BG99_108_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_09_1_00.bin:000164",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_09_1_00.bin:000170",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "泰造",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_09_1_00.bin:000178",
+   "ptr": [
+    258
+   ],
+   "jp": "「ようし、これから入るのは三河で作られた\n　訓練用ダンジョンでな？\n　俺達も修行に使ったことがある」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_09_1_00.bin:0001DC",
+   "ptr": [
+    293
+   ],
+   "jp": "「罠中心の踏破用だから、気ー抜くなよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

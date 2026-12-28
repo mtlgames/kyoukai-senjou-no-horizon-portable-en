@@ -1,0 +1,240 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A033_00_2_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:00030C",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:000310",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:00031C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:000328",
+   "ptr": [
+    298
+   ],
+   "jp": "VC075_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:000338",
+   "ptr": [
+    318,
+    528,
+    578,
+    718
+   ],
+   "jp": "ドレイク",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:000344",
+   "ptr": [
+    333
+   ],
+   "jp": "「どうだい、俺のウォークライ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:000368",
+   "ptr": [
+    348
+   ],
+   "jp": "VC009_000380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:000378",
+   "ptr": [
+    368,
+    458,
+    648
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:000380",
+   "ptr": [
+    383
+   ],
+   "jp": "「遠吠えにしては随分と立派ね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:0003A4",
+   "ptr": [
+    438
+   ],
+   "jp": "VC009_000390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:0003B4",
+   "ptr": [
+    473
+   ],
+   "jp": "（半狼を傷つけるには、銀の武器か･･･でも、\n　さっきから投げたものが失敗させられてるわね）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:000410",
+   "ptr": [
+    508
+   ],
+   "jp": "VC075_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:000420",
+   "ptr": [
+    543
+   ],
+   "jp": "「行動の最適化ってやつだ。\n　英国の正義は、自分に害を為す相手の意図を記憶し、\n　正義を汚す行程を先読みで失敗させるようになる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:0004A0",
+   "ptr": [
+    558
+   ],
+   "jp": "VC075_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:0004B0",
+   "ptr": [
+    593
+   ],
+   "jp": "「つまりな･･･、\n　そのうちにお前の行動の何もかもが一行程になる。\n　呼吸さえもな･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:000508",
+   "ptr": [
+    628
+   ],
+   "jp": "VC009_000400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:000518",
+   "ptr": [
+    663
+   ],
+   "jp": "「く……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:000528",
+   "ptr": [
+    698
+   ],
+   "jp": "VC075_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_00.bin:000538",
+   "ptr": [
+    733
+   ],
+   "jp": "「さあ、行くぜ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

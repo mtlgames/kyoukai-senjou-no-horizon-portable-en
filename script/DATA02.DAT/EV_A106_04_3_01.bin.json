@@ -1,0 +1,115 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A106_04_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A106_04_3_01.bin:0001EC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_3_01.bin:0001F0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_054r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_3_01.bin:0001FC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_3_01.bin:000208",
+   "ptr": [
+    243
+   ],
+   "jp": "極東戦士団",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_3_01.bin:000214",
+   "ptr": [
+    258
+   ],
+   "jp": "「ううむ……。作戦は悪くないと思うんだ。\n　装備が悪いのだろうか。ううむ……。\n　そんなつもりはないと思うんだが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_3_01.bin:00028C",
+   "ptr": [
+    338
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_3_01.bin:000298",
+   "ptr": [
+    353
+   ],
+   "jp": "「おやおや、段々と自分に迷いが生じてきましたね。\n　さあ、もうすぐです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_3_01.bin:0002E4",
+   "ptr": [
+    433
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_3_01.bin:0002F0",
+   "ptr": [
+    448
+   ],
+   "jp": "「何かの教え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

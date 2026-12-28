@@ -1,0 +1,107 @@
+{
+ "sources": [
+  "DATA02.DAT/sample_flash00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample_flash00.bin:000378",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_flash00.bin:000380",
+   "ptr": [
+    108
+   ],
+   "jp": "Tn010_00a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_flash00.bin:00038C",
+   "ptr": [
+    153,
+    273,
+    393,
+    513,
+    633
+   ],
+   "jp": "ミト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_flash00.bin:000394",
+   "ptr": [
+    168
+   ],
+   "jp": "画面を赤くフラッシュさせてみますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_flash00.bin:0003B8",
+   "ptr": [
+    288
+   ],
+   "jp": "半透明を使って薄くしてみましょうか\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_flash00.bin:0003DC",
+   "ptr": [
+    408
+   ],
+   "jp": "コマンドのパラメータは省略することもできますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_flash00.bin:00040C",
+   "ptr": [
+    528
+   ],
+   "jp": "コマンドのパラメータを全て省略すると\n白フラッシュになりますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_flash00.bin:00044C",
+   "ptr": [
+    648
+   ],
+   "jp": "よく使う画面フラッシュのパラメータは\n新たに専用コマンドを作ってしまったほうが\nよろしいかもしれませんわね\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

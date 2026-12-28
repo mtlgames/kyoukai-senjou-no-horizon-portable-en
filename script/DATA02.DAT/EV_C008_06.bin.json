@@ -1,0 +1,335 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C008_06.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:000654",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:000658",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:000664",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:000670",
+   "ptr": [
+    303,
+    393,
+    483,
+    818,
+    1098,
+    1228,
+    1358,
+    1393
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:000678",
+   "ptr": [
+    318
+   ],
+   "jp": "「ガっちゃん、記録確認って感じでも、\n　何だかいろいろあったけど、大丈夫？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:0006C8",
+   "ptr": [
+    338,
+    428,
+    968,
+    1193
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:0006D0",
+   "ptr": [
+    353
+   ],
+   "jp": "「そうねえ、向こうも仕事でやってるんでしょうし、\n　少しはこっちも落ち着いて構えないとね、\n　って感じかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:000740",
+   "ptr": [
+    408
+   ],
+   "jp": "「おおう、ガっちゃんちょっと余裕でてきた？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:000770",
+   "ptr": [
+    443
+   ],
+   "jp": "「そうね。──何処か食べに行く？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:000794",
+   "ptr": [
+    498
+   ],
+   "jp": "「んー。じゃあ焼き肉！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:0007B0",
+   "ptr": [
+    618
+   ],
+   "jp": "BG03_054r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:0007BC",
+   "ptr": [
+    783,
+    873,
+    1003,
+    1323,
+    1468,
+    1503,
+    1558
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:0007CC",
+   "ptr": [
+    798
+   ],
+   "jp": "「あら、二人ともうちの店で早めの夕食ですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:0007FC",
+   "ptr": [
+    833
+   ],
+   "jp": "「Jud.、\n　ガっちゃんの記録確認で、まあ軽めの慰労会」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:000834",
+   "ptr": [
+    888
+   ],
+   "jp": "「──英国では大変でしたものねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:000858",
+   "ptr": [
+    983
+   ],
+   "jp": "「そう？　私もだけど、\n　アンタだってかなり手ひどく食らってたじゃない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:0008A4",
+   "ptr": [
+    1018
+   ],
+   "jp": "「私の方は人狼の回復力がありますもの。\n　あの時は復帰も早かったですわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:0008F0",
+   "ptr": [
+    1113
+   ],
+   "jp": "「だよねー。ナイちゃんが治療担当で、\n　気を失ってるミトっつぁん思い切り剥いて\n　ああだこうだと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:000954",
+   "ptr": [
+    1208
+   ],
+   "jp": "「何？　生きた資料？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:00096C",
+   "ptr": [
+    1243
+   ],
+   "jp": "「撮影したの、いる？　ミトっつぁん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:000994",
+   "ptr": [
+    1338
+   ],
+   "jp": "「──ちょ、ちょっと、\n　既に店開いてるのに何言ってますの！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:0009D8",
+   "ptr": [
+    1373
+   ],
+   "jp": "「じゃ、鶏肉と山鳥セットー。\n　野菜はテキトーでバゲット頂戴」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:000A18",
+   "ptr": [
+    1408
+   ],
+   "jp": "「あと、あまり酔わないワインをテキトーにつけて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:000A4C",
+   "ptr": [
+    1483
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:000A5C",
+   "ptr": [
+    1518
+   ],
+   "jp": "「仕方ありませんわね。\n　英国戦、共に切り抜けた仲ですもの、\n　こちらで選んで出しますわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_06.bin:000AB8",
+   "ptr": [
+    1573
+   ],
+   "jp": "「昔の反省は反省として、\n　二人とも息を抜ける時間を作って差し上げましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

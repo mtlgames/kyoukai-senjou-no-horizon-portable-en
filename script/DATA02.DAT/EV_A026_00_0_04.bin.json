@@ -1,0 +1,140 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A026_00_0_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_04.bin:0001F4",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_04.bin:0001F8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_128",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_04.bin:000204",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_04.bin:000210",
+   "ptr": [
+    238
+   ],
+   "jp": "VC153_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_04.bin:000220",
+   "ptr": [
+    258,
+    438
+   ],
+   "jp": "隆包",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_04.bin:000228",
+   "ptr": [
+    273
+   ],
+   "jp": "「俺の“身堅き節制・旧代”は、\n　相手の時間を倍に引き延ばす。\n　時は金なりってやつでな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_04.bin:000284",
+   "ptr": [
+    348
+   ],
+   "jp": "VC015_000610",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_04.bin:000294",
+   "ptr": [
+    368
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_04.bin:00029C",
+   "ptr": [
+    383
+   ],
+   "jp": "「攻撃を完全に防ぎ切る、\n　防御戦による千日手狙いで御座るか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_04.bin:0002E0",
+   "ptr": [
+    418
+   ],
+   "jp": "VC153_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_04.bin:0002F0",
+   "ptr": [
+    453
+   ],
+   "jp": "「俺がいれば他の奴らが点を入れてくれる。\n　それが俺の“副”長のあり方だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

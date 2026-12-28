@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0151A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0151A.map:000020",
+   "ptr": [],
+   "jp": "アルバイト\"英国の開拓\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0151A.map:000060",
+   "ptr": [],
+   "jp": "「英国、第三、第四階層から耕作の手伝いを\\n　申し込まれている。\\n　世話になった身だ。是非応対したい。\\n　報償も出るので頑張ってくれ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

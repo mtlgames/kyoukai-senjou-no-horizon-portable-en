@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A106_04_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A106_04_3_00.bin:000154",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_3_00.bin:000158",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_054r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_3_00.bin:000164",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_3_00.bin:000170",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "極東戦士団",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_3_00.bin:00017C",
+   "ptr": [
+    258
+   ],
+   "jp": "「よし、じゃあ、以前と同じで、\n　我々射撃防御隊があの建物を占拠したという設定だ、\n　君達は後から突入してきて欲しい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_3_00.bin:0001F4",
+   "ptr": [
+    293
+   ],
+   "jp": "「──準備を見るなよ？　絶対だぞ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C003_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:0005F0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:0005F4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:000600",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:00060C",
+   "ptr": [
+    243,
+    373,
+    1083,
+    1233
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:000614",
+   "ptr": [
+    258
+   ],
+   "jp": "「おーい、セージュン」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:00062C",
+   "ptr": [
+    338,
+    428,
+    483,
+    768,
+    953,
+    988,
+    1363
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:000634",
+   "ptr": [
+    353
+   ],
+   "jp": "「あ？　何だ？　後ろから階段上がって来て」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:000660",
+   "ptr": [
+    388
+   ],
+   "jp": "「ああ、もう一回、俺の前、\n　……五段くらい先を昇ってくんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:0006A0",
+   "ptr": [
+    443
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:0006B0",
+   "ptr": [
+    498
+   ],
+   "jp": "「お前死んでいいぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:0006C8",
+   "ptr": [
+    578,
+    863,
+    898,
+    1458
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:0006D8",
+   "ptr": [
+    593
+   ],
+   "jp": "「──あら、どうしましたの二人とも」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:000700",
+   "ptr": [
+    673
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:00070C",
+   "ptr": [
+    688
+   ],
+   "jp": "「ああ、相対戦の際、\n　パンツ下ろされたのを語り合ってたんですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:000750",
+   "ptr": [
+    783
+   ],
+   "jp": "「待て！　パンツまで下ろされてないぞ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:00077C",
+   "ptr": [
+    878
+   ],
+   "jp": "「ええと、ズボンをパンツというかどうかの判断は\n　別としまして……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:0007C4",
+   "ptr": [
+    913
+   ],
+   "jp": "「あの頃から、正純も随分と変わりましたわね。\n　開き直ったというか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:00080C",
+   "ptr": [
+    968
+   ],
+   "jp": "「……そうならざるを得ないだろ。\n　あの時も、今の現状も」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:000848",
+   "ptr": [
+    1003
+   ],
+   "jp": "「厄介な日常を、あの時から受け入れたわけだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:000878",
+   "ptr": [
+    1098
+   ],
+   "jp": "「じゃあ、セージュン！\n　今の日常としてもう一回階段を！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:0008B4",
+   "ptr": [
+    1178,
+    1268
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:0008C0",
+   "ptr": [
+    1193
+   ],
+   "jp": "「トーリ様、ちょっとこちらへ。\n　──浅間様もおりますので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:000900",
+   "ptr": [
+    1248
+   ],
+   "jp": "「え？　何々？　身体の一部接触とか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:000928",
+   "ptr": [
+    1283
+   ],
+   "jp": "「Jud.、こちらは左右の拳を使いますが、\n　宜しいでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:000968",
+   "ptr": [
+    1378
+   ],
+   "jp": "「具体的だなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_02.bin:000980",
+   "ptr": [
+    1473
+   ],
+   "jp": "「あの？　正純？\n　そこらへんまで受け入れなくていいんですのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

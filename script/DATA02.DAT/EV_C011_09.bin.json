@@ -1,0 +1,448 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C011_09.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:0007D4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:0007D8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:0007E4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:0007F0",
+   "ptr": [
+    243,
+    468,
+    503,
+    883,
+    1358,
+    1908,
+    1943
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:0007F8",
+   "ptr": [
+    258
+   ],
+   "jp": "「おーい、皆、チョコいるさね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:00081C",
+   "ptr": [
+    338
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000824",
+   "ptr": [
+    353
+   ],
+   "jp": "「食糧配給か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000838",
+   "ptr": [
+    433,
+    1263
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000840",
+   "ptr": [
+    448
+   ],
+   "jp": "「いや、違うで御座ろう。皆、というからには、\n　義理どころか無差別チョコ渡しで御座るな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:00089C",
+   "ptr": [
+    483
+   ],
+   "jp": "「まあそんなとこさね。\n　機関部でいろいろ貰っちまってさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:0008D8",
+   "ptr": [
+    518
+   ],
+   "jp": "「食べきれないから燃料に転化することも考えたけど、\n　飢えてる連中に配った方がいいだろうと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000938",
+   "ptr": [
+    598
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000944",
+   "ptr": [
+    613
+   ],
+   "jp": "「頂きます！　頂きますよ！　ええ、頂きます！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000974",
+   "ptr": [
+    693
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:00097C",
+   "ptr": [
+    708
+   ],
+   "jp": "「アデーレ……、\n　そんな前ばかり見て生きていかなくても……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:0009BC",
+   "ptr": [
+    788
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:0009C4",
+   "ptr": [
+    803
+   ],
+   "jp": "「フフ、でも直政？　そうやって皆に配っていて、\n　実は本命が一人いるとか、\n　そういうカモフラじゃないの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000A30",
+   "ptr": [
+    898
+   ],
+   "jp": "「……その発想はなかったさね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000A54",
+   "ptr": [
+    978
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000A60",
+   "ptr": [
+    993
+   ],
+   "jp": "「長い付き合いだからな。\n　そんなだったらとっくにそうなっているだろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000AAC",
+   "ptr": [
+    1073
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000AB4",
+   "ptr": [
+    1088
+   ],
+   "jp": "「て、点蔵様！\n　付き合いが長くないと渡しては駄目なんですか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000AF8",
+   "ptr": [
+    1168
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000B04",
+   "ptr": [
+    1183
+   ],
+   "jp": "「あれ？\n　“あの忍者”のスレッドがまた一気に伸びた」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000B3C",
+   "ptr": [
+    1278
+   ],
+   "jp": "「じ、自分、\n　まだ何にもリアクションして御座らぬよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000B78",
+   "ptr": [
+    1373
+   ],
+   "jp": "「つーか、欲しいの、手をあげるといいさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000BA4",
+   "ptr": [
+    1453,
+    1603
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000BAC",
+   "ptr": [
+    1468
+   ],
+   "jp": "「はいはいはいはいはいはい！！！\n　ほら、ホライゾンも手！\n　浅間もネイトも姉ちゃんも！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000C08",
+   "ptr": [
+    1548,
+    1793
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000C14",
+   "ptr": [
+    1563
+   ],
+   "jp": "「一体どういう意図ですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000C34",
+   "ptr": [
+    1618
+   ],
+   "jp": "「あ？\n　皆で貰ってかき集めてチョコフォンデュとか、\n　何かパーティしねえ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000C84",
+   "ptr": [
+    1698
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000C94",
+   "ptr": [
+    1713
+   ],
+   "jp": "「あ、でしたらうちのレストランから\n　器具を出しましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000CD4",
+   "ptr": [
+    1808
+   ],
+   "jp": "「場所は青雷亭ですかねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000CF4",
+   "ptr": [
+    1923
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_09.bin:000D04",
+   "ptr": [
+    1958
+   ],
+   "jp": "「お前ら何か理由つけて\n　騒ぎたいだけだろうさねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

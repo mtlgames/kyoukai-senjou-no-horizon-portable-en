@@ -1,0 +1,272 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A026_00_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:000450",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:000454",
+   "ptr": [
+    73
+   ],
+   "jp": "BG13_331",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:000460",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:00046C",
+   "ptr": [
+    163
+   ],
+   "jp": "SE258",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:000474",
+   "ptr": [
+    218
+   ],
+   "jp": "ev14_010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:000480",
+   "ptr": [
+    268
+   ],
+   "jp": "VC014_000840",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:000490",
+   "ptr": [
+    288
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:000498",
+   "ptr": [
+    303
+   ],
+   "jp": "「消火入りました！\n　後はお任せします！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:0004C4",
+   "ptr": [
+    318
+   ],
+   "jp": "SE259",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:0004CC",
+   "ptr": [
+    383
+   ],
+   "jp": "ev14_016",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:0004D8",
+   "ptr": [
+    438
+   ],
+   "jp": "VC066_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:0004E8",
+   "ptr": [
+    458,
+    778
+   ],
+   "jp": "房栄",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:0004F0",
+   "ptr": [
+    473
+   ],
+   "jp": "「輸送牽引帯を切断した？\n　やるわね、と。敵の動きは！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:00052C",
+   "ptr": [
+    688
+   ],
+   "jp": "VC528_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:00053C",
+   "ptr": [
+    708
+   ],
+   "jp": "部員Ａ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:000544",
+   "ptr": [
+    723
+   ],
+   "jp": "「部長！　敵が来ます！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:000560",
+   "ptr": [
+    758
+   ],
+   "jp": "VC066_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:000570",
+   "ptr": [
+    793
+   ],
+   "jp": "「陸上部退避～！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:000584",
+   "ptr": [
+    913
+   ],
+   "jp": "BG14_027",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:000590",
+   "ptr": [
+    1023
+   ],
+   "jp": "VC006_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:0005A0",
+   "ptr": [
+    1043
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_01.bin:0005A8",
+   "ptr": [
+    1058
+   ],
+   "jp": "「行くで御座るよ…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

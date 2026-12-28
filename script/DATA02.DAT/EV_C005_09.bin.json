@@ -1,0 +1,219 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C005_09.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C005_09.bin:000354",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_09.bin:000358",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_09.bin:000364",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_09.bin:000370",
+   "ptr": [
+    243,
+    278,
+    573,
+    608,
+    758,
+    793
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_09.bin:00037C",
+   "ptr": [
+    258
+   ],
+   "jp": "「ようやく武蔵の商業化がなったか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_09.bin:0003A0",
+   "ptr": [
+    293
+   ],
+   "jp": "「一時的な対処とはいえ、武蔵にこのような\n　運用が可能となれば、各国も警戒と期待を\n　せざるをえまい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_09.bin:000408",
+   "ptr": [
+    373,
+    703
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_09.bin:000410",
+   "ptr": [
+    388
+   ],
+   "jp": "「……簡単にまとめてくんね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_09.bin:000430",
+   "ptr": [
+    468,
+    503,
+    538
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_09.bin:00043C",
+   "ptr": [
+    483
+   ],
+   "jp": "「輸送艦兼貿易艦としての武蔵とは別で、完全な\n　商業艦となると、各国も本腰入れて商売や経済への\n　影響を考えないといけなくなるでしょ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_09.bin:0004C4",
+   "ptr": [
+    518
+   ],
+   "jp": "「武器を持たなくても、\n　他国に影響や警戒、いろいろなお得感を\n　与えることが出来る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_09.bin:00051C",
+   "ptr": [
+    553
+   ],
+   "jp": "「そこに生まれる駆け引きは、\n　商業艦独特のものなのよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_09.bin:000558",
+   "ptr": [
+    588
+   ],
+   "jp": "「その運用が、大体一月ほど過ぎた。\n　武蔵は商業艦としてやっていける。\n　その証明がなったわけだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_09.bin:0005BC",
+   "ptr": [
+    623
+   ],
+   "jp": "「これは大きな意味を持つな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_09.bin:0005DC",
+   "ptr": [
+    718
+   ],
+   "jp": "「まあ、よくわかんねーが、\n　武蔵が強くなったって事？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_09.bin:000618",
+   "ptr": [
+    773
+   ],
+   "jp": "「大体、そういうことだ。\n　このまま行けば武蔵から金が生まれて\n　くるから、多くの事が可能になるぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_09.bin:00067C",
+   "ptr": [
+    808
+   ],
+   "jp": "「──期待して待っていろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

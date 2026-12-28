@@ -1,0 +1,117 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_03_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_03_3_01.bin:0001E8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_3_01.bin:0001EC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG13_231",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_3_01.bin:0001F8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_3_01.bin:000204",
+   "ptr": [
+    243,
+    278,
+    428
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_3_01.bin:000214",
+   "ptr": [
+    258
+   ],
+   "jp": "「──ということで、\n　私の方もよく頂きましたし、\n　いい時間を頂きましたわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_3_01.bin:000264",
+   "ptr": [
+    293
+   ],
+   "jp": "「また今度、とは言いがたいですけど、\n　楽しい時間はまた頂きたいですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_3_01.bin:0002B0",
+   "ptr": [
+    373
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_3_01.bin:0002B8",
+   "ptr": [
+    388
+   ],
+   "jp": "「あら？\n　楽しかったらまたこういうのもいいって\n　ことかしら？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_3_01.bin:0002FC",
+   "ptr": [
+    443
+   ],
+   "jp": "「程度はありますわよ！？　程度は！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

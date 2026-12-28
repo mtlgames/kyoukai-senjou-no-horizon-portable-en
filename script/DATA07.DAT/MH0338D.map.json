@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0338D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0338D.map:000020",
+   "ptr": [],
+   "jp": "悪の空中騎馬部隊を討伐せよ",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0338D.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで悪名高い空中騎馬部隊を\\n　退治することにとなりました。\\n　不良ペガサスの蹴りに気をつけて頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

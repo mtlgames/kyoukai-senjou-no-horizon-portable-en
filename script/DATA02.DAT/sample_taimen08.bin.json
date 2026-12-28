@@ -1,0 +1,132 @@
+{
+ "sources": [
+  "DATA02.DAT/sample_taimen08.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample_taimen08.bin:000274",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen08.bin:00027C",
+   "ptr": [
+    138
+   ],
+   "jp": "Tn022_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen08.bin:000288",
+   "ptr": [
+    193
+   ],
+   "jp": "Tn142_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen08.bin:000294",
+   "ptr": [
+    238,
+    438,
+    473,
+    508,
+    543,
+    578
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen08.bin:0002A4",
+   "ptr": [
+    253
+   ],
+   "jp": "対面の表示はクローズコマンドで消さなくても\n表示だけ消したりつけたりすることができます\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen08.bin:0002FC",
+   "ptr": [
+    453
+   ],
+   "jp": "この表示状態も表示位置や\n反転状態の時と同じように継続されます\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen08.bin:00033C",
+   "ptr": [
+    488
+   ],
+   "jp": "消しっぱなしのまま忘れないように\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen08.bin:000360",
+   "ptr": [
+    523
+   ],
+   "jp": "まぁ消し忘れても\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen08.bin:000374",
+   "ptr": [
+    558
+   ],
+   "jp": "状態リセットコマンドやクリアコマンドで\n元に戻るので\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen08.bin:0003AC",
+   "ptr": [
+    593
+   ],
+   "jp": "うまく使いこなしましょう\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

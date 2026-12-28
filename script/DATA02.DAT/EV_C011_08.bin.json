@@ -1,0 +1,347 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C011_08.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:000558",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:00055C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG00_006_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:000568",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:000574",
+   "ptr": [
+    303,
+    373,
+    748,
+    783,
+    818,
+    888,
+    978,
+    1013,
+    1143,
+    1273,
+    1308
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:00057C",
+   "ptr": [
+    318
+   ],
+   "jp": "「最近、どーにも食料が少なくなってきてんだけど、\n　大丈夫さね？　これ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:0005C8",
+   "ptr": [
+    338,
+    563,
+    1108
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:0005D0",
+   "ptr": [
+    353
+   ],
+   "jp": "「武蔵が自給自足出来ないのは仕方ないとして、\n　何とか仕入れて欲しいところですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:000624",
+   "ptr": [
+    388
+   ],
+   "jp": "「つーか、日常的に食っていける程度の食料は\n　欲しいもんだけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:000668",
+   "ptr": [
+    468,
+    598,
+    653,
+    853,
+    943
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:000674",
+   "ptr": [
+    483
+   ],
+   "jp": "「値段が上がって食費も吊り上がるのは\n　勘弁して欲しいですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:0006B8",
+   "ptr": [
+    578
+   ],
+   "jp": "「一応、備蓄出しや、食符を安めに出しているので、\n　市場の値段は制御出来ていると思うんですが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:00071C",
+   "ptr": [
+    613
+   ],
+   "jp": "「ああ、浅間さんのところが最近よく御酒を\n　売り出してるのはそういう流れですか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:000774",
+   "ptr": [
+    668
+   ],
+   "jp": "「ともあれ、第六特務はこういうとき、\n　何を食べてます？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:0007B0",
+   "ptr": [
+    763
+   ],
+   "jp": "「米がありゃ何とかなるから、\n　まずは長持ちするネギと、\n　配給の卵合わせて炒飯さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:000808",
+   "ptr": [
+    798
+   ],
+   "jp": "「ネギは買って置いて正しく処置しておけば、\n　そこから伸びるしさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:00084C",
+   "ptr": [
+    833
+   ],
+   "jp": "「米がちょっと不安さね、と思ったら、\n　同じ食材で雑炊に変更さね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:000890",
+   "ptr": [
+    868
+   ],
+   "jp": "「成程ー……、\n　お米の料理はいろいろアレンジもあっていいですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:0008D4",
+   "ptr": [
+    903
+   ],
+   "jp": "「パンだっていろいろ出来るさ。乾かして荒く砕いて\n　スープに入れるとか、同じようにして\n　肉や魚のすり身と混ぜて焼くなり煮るなり……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:00095C",
+   "ptr": [
+    958
+   ],
+   "jp": "「マサさん、結構そういうの詳しいというか、\n　好きですよね、料理とか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:0009A4",
+   "ptr": [
+    993
+   ],
+   "jp": "「機関部だからかねえ。\n　手順と工夫と作業の組み合わせは性に合う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:0009E8",
+   "ptr": [
+    1028
+   ],
+   "jp": "「味はまあ、“見て解る”ってのも、\n　機関部の仕事っぽいけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:000A2C",
+   "ptr": [
+    1123
+   ],
+   "jp": "「人に教えるのも上手い、\n　というのも付け加えておいた方がいいですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:000A78",
+   "ptr": [
+    1158
+   ],
+   "jp": "「それはあたしの性じゃないさね。面倒だしさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:000AA8",
+   "ptr": [
+    1238
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:000AB0",
+   "ptr": [
+    1253
+   ],
+   "jp": "「あら、何よ、腹の減る話して……。\n　とりあえず配給の卵とか貰いに行かない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:000B00",
+   "ptr": [
+    1288
+   ],
+   "jp": "「ああ、そうさね。\n　──いつもは強がって自分で買ってたもんだけど、\n　こういうときはそうもいかんさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_08.bin:000B68",
+   "ptr": [
+    1323
+   ],
+   "jp": "「今日は何を食って仕事いくかねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

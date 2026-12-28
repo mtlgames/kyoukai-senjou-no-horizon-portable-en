@@ -1,0 +1,130 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_05_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_05_4_00.bin:0001F8",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_05_4_00.bin:0001FC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_05_4_00.bin:000208",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_05_4_00.bin:000214",
+   "ptr": [
+    243,
+    278,
+    313
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_05_4_00.bin:00021C",
+   "ptr": [
+    258
+   ],
+   "jp": "「強敵でも、大事なのは基礎的な対応と、応用です！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_05_4_00.bin:000250",
+   "ptr": [
+    293
+   ],
+   "jp": "「防護術式の内、\n　最も甘いものを隠竜の各部に掛けました！\n　これで隠竜の動きが把握しやすくなります！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_05_4_00.bin:0002B8",
+   "ptr": [
+    328
+   ],
+   "jp": "「喜美、預けます……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_05_4_00.bin:0002D4",
+   "ptr": [
+    408,
+    443
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_05_4_00.bin:0002DC",
+   "ptr": [
+    423
+   ],
+   "jp": "「フフ、浅間の術式をこちらで引き継ぎ、\n　歌と舞が続く限り保ってあげる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_05_4_00.bin:000328",
+   "ptr": [
+    458
+   ],
+   "jp": "「……一曲分しか継続保持出来ないから、\n　愚衆は早めにケリをつけるといいわ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

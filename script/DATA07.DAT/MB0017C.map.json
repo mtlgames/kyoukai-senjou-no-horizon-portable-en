@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0017C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0017C.map:000020",
+   "ptr": [],
+   "jp": "下関ボス\"地上近接\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0017C.map:000060",
+   "ptr": [],
+   "jp": "「三征西班牙の戦士団の内、物理系の\\n　アタッカーが模擬戦を求めている。\\n　お互いの戦術向上も含めて、\\n　相対をしてきて欲しい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

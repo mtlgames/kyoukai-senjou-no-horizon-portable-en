@@ -1,0 +1,813 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A043_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000DAC",
+   "ptr": [
+    43
+   ],
+   "jp": "M15",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000DB0",
+   "ptr": [
+    73,
+    823
+   ],
+   "jp": "BG22_222",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000DBC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000DC8",
+   "ptr": [
+    238
+   ],
+   "jp": "VC012_000450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000DD8",
+   "ptr": [
+    258,
+    943,
+    1103,
+    1293,
+    1413,
+    1918,
+    2118,
+    2863,
+    2913
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000DE4",
+   "ptr": [
+    273
+   ],
+   "jp": "「総員艦内退避～～！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000DFC",
+   "ptr": [
+    333
+   ],
+   "jp": "ev23_098",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000E08",
+   "ptr": [
+    373
+   ],
+   "jp": "SE277",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000E10",
+   "ptr": [
+    508
+   ],
+   "jp": "BG23_101_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000E1C",
+   "ptr": [
+    698
+   ],
+   "jp": "VC064_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000E2C",
+   "ptr": [
+    718
+   ],
+   "jp": "セグンド",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000E38",
+   "ptr": [
+    733
+   ],
+   "jp": "「今、爆破した船は、内部を爆砕術式とその触媒で\n　満たしていてね…。これで確かに、火船にて、\n　トレス・エスパニアの艦隊は損害を受けたわけだ…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000EC8",
+   "ptr": [
+    923
+   ],
+   "jp": "VC012_000460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000ED8",
+   "ptr": [
+    958
+   ],
+   "jp": "「歴史再現を逆手に取られました！　被害は！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000F08",
+   "ptr": [
+    1033
+   ],
+   "jp": "VC014_001180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000F18",
+   "ptr": [
+    1053
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000F20",
+   "ptr": [
+    1068
+   ],
+   "jp": "「大量の術式符をチャフとして、\n　自動人形の知覚系を使用不能にされています！\n　また、機鳳による爆撃も食らいました！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000F98",
+   "ptr": [
+    1083
+   ],
+   "jp": "VC012_000470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000FA8",
+   "ptr": [
+    1118
+   ],
+   "jp": "「くっ……！　こ、こういう時、どうしたら…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000FD8",
+   "ptr": [
+    1203
+   ],
+   "jp": "VC001_002800",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000FE8",
+   "ptr": [
+    1223,
+    1343,
+    1678,
+    2048
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:000FF0",
+   "ptr": [
+    1238
+   ],
+   "jp": "「終わりだ～～っ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001008",
+   "ptr": [
+    1273
+   ],
+   "jp": "VC012_000480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001018",
+   "ptr": [
+    1308
+   ],
+   "jp": "「ぬああ、この総長は煽りに来ましたよ～！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001044",
+   "ptr": [
+    1323
+   ],
+   "jp": "VC001_002810",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001054",
+   "ptr": [
+    1358
+   ],
+   "jp": "「現実を見ろ！　もうダメだアデーレ！\n　武蔵の終わりだ～！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001094",
+   "ptr": [
+    1393
+   ],
+   "jp": "VC012_000490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:0010A4",
+   "ptr": [
+    1428
+   ],
+   "jp": "「あ、総長、後ろに副王が」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:0010C0",
+   "ptr": [
+    1658
+   ],
+   "jp": "VC001_002820",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:0010D0",
+   "ptr": [
+    1693
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:0010D8",
+   "ptr": [
+    1708
+   ],
+   "jp": "SE022",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:0010E0",
+   "ptr": [
+    1898
+   ],
+   "jp": "VC012_000500",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:0010F0",
+   "ptr": [
+    1933
+   ],
+   "jp": "「あの…、総長…？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001108",
+   "ptr": [
+    2028
+   ],
+   "jp": "VC001_002830",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001118",
+   "ptr": [
+    2063
+   ],
+   "jp": "「アデーレ。\n　こういう時、どうすればいいか、解ってんだろ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001158",
+   "ptr": [
+    2098
+   ],
+   "jp": "VC012_000510",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001168",
+   "ptr": [
+    2133
+   ],
+   "jp": "「…Jud.！　誰か救けてくださ～～～いっ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001194",
+   "ptr": [
+    2148
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:00119C",
+   "ptr": [
+    2183
+   ],
+   "jp": "VC042_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:0011AC",
+   "ptr": [
+    2203
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:0011B8",
+   "ptr": [
+    2218
+   ],
+   "jp": "『アデーレ！　安心して！　お金の力で守ってあげる！\n　さあ、行くわよ――！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001208",
+   "ptr": [
+    2233
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:00120C",
+   "ptr": [
+    2293
+   ],
+   "jp": "ev23_292",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001218",
+   "ptr": [
+    2333,
+    2463
+   ],
+   "jp": "SE278",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001220",
+   "ptr": [
+    2413
+   ],
+   "jp": "VC519_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001230",
+   "ptr": [
+    2433
+   ],
+   "jp": "船乗りＡ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:00123C",
+   "ptr": [
+    2448
+   ],
+   "jp": "「なんだあれは！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001250",
+   "ptr": [
+    2543
+   ],
+   "jp": "VC520_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001260",
+   "ptr": [
+    2563
+   ],
+   "jp": "船乗りＢ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:00126C",
+   "ptr": [
+    2578
+   ],
+   "jp": "「輸送艦が、盾に？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001284",
+   "ptr": [
+    2843
+   ],
+   "jp": "VC012_000520",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001294",
+   "ptr": [
+    2878
+   ],
+   "jp": "「まさか…！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:0012A8",
+   "ptr": [
+    2893
+   ],
+   "jp": "VC012_000530",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:0012B8",
+   "ptr": [
+    2928
+   ],
+   "jp": "「防御出来ました。で、でも、また、機鳳が…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:0012E8",
+   "ptr": [
+    3003
+   ],
+   "jp": "VC024_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:0012F8",
+   "ptr": [
+    3023,
+    3073
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001304",
+   "ptr": [
+    3038
+   ],
+   "jp": "「全自動人形、自己閉鎖状態で再起動しなさい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001334",
+   "ptr": [
+    3053
+   ],
+   "jp": "VC024_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001344",
+   "ptr": [
+    3088
+   ],
+   "jp": "「総員、己の固有感覚素子にのみ頼り、\n　伝達は通神や口頭を用いなさい。そして不詳“武蔵”\n　重力障壁を再起動します。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:0013C4",
+   "ptr": [
+    3163
+   ],
+   "jp": "VC029_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:0013D4",
+   "ptr": [
+    3183
+   ],
+   "jp": "“武蔵野”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:0013E0",
+   "ptr": [
+    3198
+   ],
+   "jp": "「機鳳来ました。迎撃は――」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001400",
+   "ptr": [
+    3318
+   ],
+   "jp": "BG23_301",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:00140C",
+   "ptr": [
+    3418
+   ],
+   "jp": "VC008_000360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:00141C",
+   "ptr": [
+    3438
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_00.bin:001424",
+   "ptr": [
+    3453
+   ],
+   "jp": "「ナイちゃん達がいるよん…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

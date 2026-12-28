@@ -1,0 +1,252 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_52_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:00044C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:000450",
+   "ptr": [
+    73
+   ],
+   "jp": "BG11_351",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:00045C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:000468",
+   "ptr": [
+    243,
+    393,
+    1003,
+    1038
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:000470",
+   "ptr": [
+    258
+   ],
+   "jp": "「──ハイ、皆、お疲れ様でした。\n　かなり地脈への負担が消えたようですね。\n　有り難う御座います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:0004D4",
+   "ptr": [
+    338
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:0004E0",
+   "ptr": [
+    353
+   ],
+   "jp": "「うちの父親が御迷惑をお掛けしまして……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:00050C",
+   "ptr": [
+    408
+   ],
+   "jp": "「い、いや、\n　そういう問題じゃないから大丈夫ですよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:000548",
+   "ptr": [
+    568
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:000550",
+   "ptr": [
+    583
+   ],
+   "jp": "「どーいう問題なんだか一体」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:000570",
+   "ptr": [
+    603
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:000578",
+   "ptr": [
+    618
+   ],
+   "jp": "「でもまあ、これが少しでも役に立てばいいよね。\n　三河は武蔵にとっても大事なところだったし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:0005D8",
+   "ptr": [
+    783,
+    873,
+    908
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:0005E0",
+   "ptr": [
+    798
+   ],
+   "jp": "「拙者も、三河者が戻れる場所が出来ればと、\n　そう思うで御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:000624",
+   "ptr": [
+    838
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:00062C",
+   "ptr": [
+    853
+   ],
+   "jp": "「自分が、と言わないところが二代らしいなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:000660",
+   "ptr": [
+    888
+   ],
+   "jp": "「蜻蛉切があれば何処でも生活出来るのは、\n　英国に輸送艦で落下した際に理解出来て御座るのでな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:0006C0",
+   "ptr": [
+    923
+   ],
+   "jp": "「そういう余裕で、\n　三河へは対処していこうと思うので御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:000700",
+   "ptr": [
+    1018
+   ],
+   "jp": "「じゃあ、こういう作業を、\n　今後も続けていきたいところですね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_52_4_01.bin:000748",
+   "ptr": [
+    1053
+   ],
+   "jp": "「気が向いたら、\n　という流れですけど、頑張りましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

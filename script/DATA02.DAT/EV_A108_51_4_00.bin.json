@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A108_51_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_00.bin:000210",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_00.bin:000214",
+   "ptr": [
+    73
+   ],
+   "jp": "BG13_319",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_00.bin:000220",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_00.bin:00022C",
+   "ptr": [
+    243
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_00.bin:00023C",
+   "ptr": [
+    258
+   ],
+   "jp": "「よーし、じゃあ向こうの航空機動部隊相手だから、\n　こっちも気を抜かずに勝負していってね？\n　落ちるんじゃないわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_00.bin:0002B4",
+   "ptr": [
+    338,
+    468
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_00.bin:0002C0",
+   "ptr": [
+    353
+   ],
+   "jp": "「というか、\n　ラストにヘヴィエリア・ヴィーヴルって\n　どういうことですか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_00.bin:000310",
+   "ptr": [
+    433
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_00.bin:00031C",
+   "ptr": [
+    448
+   ],
+   "jp": "「はははわくわくするよね！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_00.bin:00033C",
+   "ptr": [
+    483
+   ],
+   "jp": "「書記！　書記が手配したんですねコレ！？\n　だったら一人で行って下さいよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

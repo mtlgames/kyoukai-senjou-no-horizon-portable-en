@@ -1,0 +1,806 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A033_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000CD4",
+   "ptr": [
+    43
+   ],
+   "jp": "M10",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000CD8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG17_237",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000CE4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000CF0",
+   "ptr": [
+    298
+   ],
+   "jp": "VC003_001770",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000D00",
+   "ptr": [
+    318
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000D08",
+   "ptr": [
+    333
+   ],
+   "jp": "「ここに武蔵、英国、\n　合同による春期学園祭の開幕を宣言する！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000D4C",
+   "ptr": [
+    493
+   ],
+   "jp": "BG17_272",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000D58",
+   "ptr": [
+    533
+   ],
+   "jp": "SE272",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000D60",
+   "ptr": [
+    643,
+    2188
+   ],
+   "jp": "Tn018_20a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000D6C",
+   "ptr": [
+    683
+   ],
+   "jp": "VC006_000610",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000D7C",
+   "ptr": [
+    703,
+    1018,
+    1138,
+    1208,
+    2398,
+    2518,
+    2638
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000D84",
+   "ptr": [
+    718
+   ],
+   "jp": "「これは、どこの鐘で御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000DA8",
+   "ptr": [
+    733
+   ],
+   "jp": "VC018_000480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000DB8",
+   "ptr": [
+    753,
+    888,
+    1068,
+    1278,
+    2328,
+    2448,
+    2568
+   ],
+   "jp": "傷有り",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000DC0",
+   "ptr": [
+    768
+   ],
+   "jp": "「Jud.、倫敦塔の礼拝所の鐘です。\n　“重双血塗れメアリ”、……メアリ・スチュアートが\n　姿を見せる合図なんです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000E30",
+   "ptr": [
+    828
+   ],
+   "jp": "ev17_268",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000E3C",
+   "ptr": [
+    868
+   ],
+   "jp": "VC018_000490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000E4C",
+   "ptr": [
+    903
+   ],
+   "jp": "「あの者の処刑について、点蔵様はどう思われますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000E84",
+   "ptr": [
+    998
+   ],
+   "jp": "VC006_000620",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000E94",
+   "ptr": [
+    1033
+   ],
+   "jp": "「そうで御座るな。……だが処刑といっても、\n　本当に命を奪うわけではなく、\n　何か違う形が用意してあるので御座ろう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000F0C",
+   "ptr": [
+    1048
+   ],
+   "jp": "VC018_000500",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000F1C",
+   "ptr": [
+    1083
+   ],
+   "jp": "「――Jud.、\n　メアリ・スチュアートは『救われる』ことに\n　なっております」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000F68",
+   "ptr": [
+    1118
+   ],
+   "jp": "VC006_000630",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000F78",
+   "ptr": [
+    1153
+   ],
+   "jp": "「それはようござった」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000F90",
+   "ptr": [
+    1188
+   ],
+   "jp": "VC006_000640",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000FA0",
+   "ptr": [
+    1223
+   ],
+   "jp": "「……失敬、過ぎた言葉に御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000FC4",
+   "ptr": [
+    1258
+   ],
+   "jp": "VC018_000510",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000FD4",
+   "ptr": [
+    1293
+   ],
+   "jp": "「いえ、いいんですよ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:000FF0",
+   "ptr": [
+    1463
+   ],
+   "jp": "BG17_243_274",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001000",
+   "ptr": [
+    1533
+   ],
+   "jp": "BG17_290_317_BG0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001014",
+   "ptr": [
+    1693
+   ],
+   "jp": "VC004_000480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001024",
+   "ptr": [
+    1713,
+    1813,
+    1933,
+    3003
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001030",
+   "ptr": [
+    1728
+   ],
+   "jp": "「……何しに来た？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001048",
+   "ptr": [
+    1743
+   ],
+   "jp": "VC078_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001058",
+   "ptr": [
+    1763,
+    1883,
+    3053,
+    3223
+   ],
+   "jp": "シェイクスピア",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001068",
+   "ptr": [
+    1778
+   ],
+   "jp": "「こっちを向かないでくれる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001088",
+   "ptr": [
+    1793
+   ],
+   "jp": "VC004_000490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001098",
+   "ptr": [
+    1828
+   ],
+   "jp": "「っ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:0010A4",
+   "ptr": [
+    1863
+   ],
+   "jp": "VC078_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:0010B4",
+   "ptr": [
+    1898
+   ],
+   "jp": "「そう、それでいい。\n　これからいろいろなことが起きるけど、\n　どうせ君は僕の“マクベス”で動けないから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001120",
+   "ptr": [
+    1913
+   ],
+   "jp": "VC004_000500",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001130",
+   "ptr": [
+    1948
+   ],
+   "jp": "「……どういうことだい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:00114C",
+   "ptr": [
+    2073
+   ],
+   "jp": "SE196",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001154",
+   "ptr": [
+    2133
+   ],
+   "jp": "BG17_285",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001160",
+   "ptr": [
+    2308
+   ],
+   "jp": "VC018_000520",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001170",
+   "ptr": [
+    2343
+   ],
+   "jp": "（これは……）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001180",
+   "ptr": [
+    2378
+   ],
+   "jp": "VC006_000650",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001190",
+   "ptr": [
+    2413
+   ],
+   "jp": "「妙で御座るな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:0011A8",
+   "ptr": [
+    2428
+   ],
+   "jp": "VC018_000530",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:0011B8",
+   "ptr": [
+    2463
+   ],
+   "jp": "「上層に行ってみませんか？　点蔵様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:0011E0",
+   "ptr": [
+    2498
+   ],
+   "jp": "VC006_000660",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:0011F0",
+   "ptr": [
+    2533
+   ],
+   "jp": "「は？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:0011FC",
+   "ptr": [
+    2548
+   ],
+   "jp": "VC018_000540",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:00120C",
+   "ptr": [
+    2583
+   ],
+   "jp": "「御案内します。\n　私が知っている――“公主隠し”の場へ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001248",
+   "ptr": [
+    2618
+   ],
+   "jp": "VC006_000670",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001258",
+   "ptr": [
+    2653
+   ],
+   "jp": "「っ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001264",
+   "ptr": [
+    2823
+   ],
+   "jp": "BG17_290_317_BG1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001278",
+   "ptr": [
+    2983
+   ],
+   "jp": "VC004_000510",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001288",
+   "ptr": [
+    3018
+   ],
+   "jp": "「シェイクスピア……、何を始めた！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:0012B0",
+   "ptr": [
+    3033
+   ],
+   "jp": "VC078_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:0012C0",
+   "ptr": [
+    3068
+   ],
+   "jp": "「舞台を用意したんだよ。\n　喜劇“空騒ぎ”という舞台をね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:0012FC",
+   "ptr": [
+    3083
+   ],
+   "jp": "SE264",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001304",
+   "ptr": [
+    3148
+   ],
+   "jp": "ev17_318",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001310",
+   "ptr": [
+    3203
+   ],
+   "jp": "VC078_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_0_00.bin:001320",
+   "ptr": [
+    3238
+   ],
+   "jp": "「……開演だ、諸君」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

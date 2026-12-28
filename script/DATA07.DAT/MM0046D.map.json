@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0046D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0046D.map:000020",
+   "ptr": [],
+   "jp": "再会",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0046D.map:000060",
+   "ptr": [],
+   "jp": "「撃破されたセグンドは死を覚悟する。\\n　だがそれを救ったのはフアナと、彼女が率いる\\n　新アルマダであった。\\n　聖連各国からアルマダの推移に疑問が提示され、\\n　アルマダ海戦は第二ラウンドと\\n　なったのである」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

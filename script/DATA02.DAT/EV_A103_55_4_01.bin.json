@@ -1,0 +1,214 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_55_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_01.bin:000414",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_01.bin:000418",
+   "ptr": [
+    73
+   ],
+   "jp": "BG99_121_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_01.bin:000424",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_01.bin:000430",
+   "ptr": [
+    243,
+    393,
+    543
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_01.bin:00043C",
+   "ptr": [
+    258
+   ],
+   "jp": "「よし、いっぱい竜とか見られて、\n　いいミッションだったね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_01.bin:00047C",
+   "ptr": [
+    338
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_01.bin:000484",
+   "ptr": [
+    353
+   ],
+   "jp": "「また“こども”とか言われるよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_01.bin:0004A8",
+   "ptr": [
+    408
+   ],
+   "jp": "「ははは！\n　本物を見てテンション上がってる僕には通じないさ。\n　……しかし、誰だ一体、盗聴に手を貸しているのは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_01.bin:00051C",
+   "ptr": [
+    488
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_01.bin:000524",
+   "ptr": [
+    503
+   ],
+   "jp": "「誰かしらね。解ったら報告してあげるわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_01.bin:000550",
+   "ptr": [
+    558
+   ],
+   "jp": "「それ一種の報告だよね！？　そうだよね！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_01.bin:000580",
+   "ptr": [
+    638
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_01.bin:000590",
+   "ptr": [
+    653
+   ],
+   "jp": "「おーい、仕事は果たしたし、そろそろ帰るわよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_01.bin:0005C4",
+   "ptr": [
+    838
+   ],
+   "jp": "BG20_124",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_01.bin:0005D0",
+   "ptr": [
+    943,
+    978
+   ],
+   "jp": "シェイクスピア",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_01.bin:0005E0",
+   "ptr": [
+    958
+   ],
+   "jp": "「んー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_55_4_01.bin:0005F0",
+   "ptr": [
+    993
+   ],
+   "jp": "「がんばったね……、は調子に乗るか。やめとこう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

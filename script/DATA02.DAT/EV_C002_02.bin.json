@@ -1,0 +1,280 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C002_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:000564",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:000568",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:000574",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:000580",
+   "ptr": [
+    303,
+    483,
+    998,
+    1223
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:00058C",
+   "ptr": [
+    318
+   ],
+   "jp": "「二代様、侍になって結構な感じになったのですが、\n　侍とは一体、何なのでしょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:0005E0",
+   "ptr": [
+    338,
+    413,
+    448,
+    538,
+    1188
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:0005E8",
+   "ptr": [
+    353
+   ],
+   "jp": "「侍で御座るか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:000600",
+   "ptr": [
+    428
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:000610",
+   "ptr": [
+    463
+   ],
+   "jp": "「言われて見ると、難しいで御座るな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:00063C",
+   "ptr": [
+    498
+   ],
+   "jp": "「やはり、“拙者”“御座る”で\n　なければいけないのでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:000680",
+   "ptr": [
+    553
+   ],
+   "jp": "「いや、ソレを言うと、父達も違ったで御座る。\n　これは無関係かと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:0006C4",
+   "ptr": [
+    633
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:0006CC",
+   "ptr": [
+    648
+   ],
+   "jp": "「──だとしたらアンタの“拙者”“御座る”って\n　何処から来たの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:000710",
+   "ptr": [
+    728,
+    1093,
+    1318
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:000718",
+   "ptr": [
+    743
+   ],
+   "jp": "「ナルゼ！　ナルゼ！\n　話を複雑にしないでください！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:000750",
+   "ptr": [
+    963
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:000758",
+   "ptr": [
+    978
+   ],
+   "jp": "「そんなわけでフォローに来たけど、ホライゾン、\n　侍ってのは、アレよ。\n　ええと、アレ。アレ。解るわね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:0007C4",
+   "ptr": [
+    1013
+   ],
+   "jp": "「──解りました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:0007D8",
+   "ptr": [
+    1108
+   ],
+   "jp": "「ええええ！？　今のでいいんですか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:000800",
+   "ptr": [
+    1203
+   ],
+   "jp": "「流石はホライゾン様に御座るな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:000828",
+   "ptr": [
+    1238
+   ],
+   "jp": "「ええ、まあ、ホライゾンなどが\n　考えてもどうしようもないことだと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_02.bin:000870",
+   "ptr": [
+    1333
+   ],
+   "jp": "「ある意味、その通りだから凄いですよねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

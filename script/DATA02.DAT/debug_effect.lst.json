@@ -1,0 +1,287 @@
+{
+ "sources": [
+  "DATA02.DAT/debug_effect.lst"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/debug_effect.lst:00000E",
+   "ptr": [],
+   "jp": " 打撃",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:000023",
+   "ptr": [],
+   "jp": " 斬撃",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:000038",
+   "ptr": [],
+   "jp": " 払い",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:00004D",
+   "ptr": [],
+   "jp": " 打突",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:000062",
+   "ptr": [],
+   "jp": " 鞭",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:000075",
+   "ptr": [],
+   "jp": " 槌",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:000088",
+   "ptr": [],
+   "jp": " 斧",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:00009B",
+   "ptr": [],
+   "jp": " 爆発（小）",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:0000B6",
+   "ptr": [],
+   "jp": " 爆発（大）",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:0000D1",
+   "ptr": [],
+   "jp": " 音譜",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:0000E6",
+   "ptr": [],
+   "jp": " 弓・銃",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:0000FD",
+   "ptr": [],
+   "jp": " ひっかく",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:000116",
+   "ptr": [],
+   "jp": " かみつく",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:00012F",
+   "ptr": [],
+   "jp": " 炎",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:000142",
+   "ptr": [],
+   "jp": " 氷",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:000155",
+   "ptr": [],
+   "jp": " 風",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:000168",
+   "ptr": [],
+   "jp": " 地",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:00017B",
+   "ptr": [],
+   "jp": " 重力",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:000190",
+   "ptr": [],
+   "jp": " 雷撃",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:0001A5",
+   "ptr": [],
+   "jp": " 猛毒ブレス",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:0001C0",
+   "ptr": [],
+   "jp": " 煙玉",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:0001D5",
+   "ptr": [],
+   "jp": " 睡眠",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:0001EA",
+   "ptr": [],
+   "jp": " 誘惑",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:0001FF",
+   "ptr": [],
+   "jp": " 超音波",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:000216",
+   "ptr": [],
+   "jp": " 咆哮",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:00022B",
+   "ptr": [],
+   "jp": " ＨＰ回復",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:000244",
+   "ptr": [],
+   "jp": " ＭＰ回復",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/debug_effect.lst:00025D",
+   "ptr": [],
+   "jp": " 割断",
+   "en": "",
+   "max": null,
+   "box": "comment",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

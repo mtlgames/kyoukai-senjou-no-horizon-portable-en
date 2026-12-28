@@ -1,0 +1,154 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_16_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_16_4_01.bin:000280",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_16_4_01.bin:000284",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_16_4_01.bin:000290",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_16_4_01.bin:00029C",
+   "ptr": [
+    243,
+    393,
+    428,
+    578
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_16_4_01.bin:0002A4",
+   "ptr": [
+    258
+   ],
+   "jp": "「──どうも、お疲れ様でした。\n　これで大体の経路の調節目処がつきました。\n　また何かあったとき、宜しければ御願いいたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_16_4_01.bin:000324",
+   "ptr": [
+    338
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_16_4_01.bin:000334",
+   "ptr": [
+    353
+   ],
+   "jp": "「浅間もいつも大変ですわね。\n　──仕事もですけど、気遣いなども」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_16_4_01.bin:000378",
+   "ptr": [
+    408
+   ],
+   "jp": "「いえいえ、それらも仕事の内です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_16_4_01.bin:00039C",
+   "ptr": [
+    443
+   ],
+   "jp": "「──本当に大変なのは私事の方ですけど、\n　まあそっちは生活密着ですから、\n　どっちも慣れですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_16_4_01.bin:000400",
+   "ptr": [
+    523
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_16_4_01.bin:000408",
+   "ptr": [
+    538
+   ],
+   "jp": "「ん？　何か言った？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_16_4_01.bin:000420",
+   "ptr": [
+    593
+   ],
+   "jp": "「え？　いつもの事ですよ。手の掛かる人達で、って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C002_06.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:0003A4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:0003A8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:0003B4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:0003C0",
+   "ptr": [
+    303,
+    408,
+    548,
+    638,
+    783,
+    818
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:0003CC",
+   "ptr": [
+    318
+   ],
+   "jp": "「ということでミトツダイラ様、聖騎士になって\n　１００倍数回ミッションに出たと言うことで、\n　何となくめでたいのではないかと判断出来ます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:000458",
+   "ptr": [
+    338,
+    373,
+    443,
+    478,
+    513,
+    603,
+    693,
+    748,
+    873
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:000468",
+   "ptr": [
+    353
+   ],
+   "jp": "「ええ、それだけ現場に出れば、\n　キャリアとしては充分ですわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:0004A8",
+   "ptr": [
+    388
+   ],
+   "jp": "「私の方も、\n　武蔵の騎士として頑張らねばいけませんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:0004E4",
+   "ptr": [
+    423
+   ],
+   "jp": "「しかし、ミトツダイラ様の“騎士”と、\n　この“聖騎士”、どう違うのでしょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:000534",
+   "ptr": [
+    458
+   ],
+   "jp": "「聖譜記述として言うと、聖騎士は十字軍とか\n　旧派付きとかいろいろあって面倒ですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:00058C",
+   "ptr": [
+    493
+   ],
+   "jp": "「ここは、旧派由来の騎士、\n　くらいでいいと思いますわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:0005C8",
+   "ptr": [
+    528
+   ],
+   "jp": "「私は武蔵在住で、武蔵内の領地を治めている\n　騎士ですが、騎士の主従として見た場合、我が王との\n　契約を結んだ騎士、となりますわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:00064C",
+   "ptr": [
+    563
+   ],
+   "jp": "「成程、そういう意味では、\n　ホライゾン、ミトツダイラ様とは\n　対等の関係なのですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:0006A4",
+   "ptr": [
+    618
+   ],
+   "jp": "「え！？　対等って、我が王と、あの、その……！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:0006D8",
+   "ptr": [
+    653
+   ],
+   "jp": "「ホライゾンが、ミトツダイラ様に主従の関係を\n　迫れない、という、そういうことですが、何か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:000738",
+   "ptr": [
+    708
+   ],
+   "jp": "「あ、いえ、別に……。そ、そうですわよね？\n　私は我が王の騎士なので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:000780",
+   "ptr": [
+    763
+   ],
+   "jp": "「ともあれ、武蔵の“聖騎士”は、武蔵に領地を\n　持っているわけではありませんが、その住居や福祉に\n　対する恩義として戦闘に従事する。そういう役ですの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:000818",
+   "ptr": [
+    798
+   ],
+   "jp": "「武蔵付き、と考えて良さそうですね。\n　──了解です、いろいろと理解出来ました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:00086C",
+   "ptr": [
+    833
+   ],
+   "jp": "「しかし今回、オチがないのが残念ですねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_06.bin:00089C",
+   "ptr": [
+    888
+   ],
+   "jp": "「……あの、無理につけなくていいんですのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

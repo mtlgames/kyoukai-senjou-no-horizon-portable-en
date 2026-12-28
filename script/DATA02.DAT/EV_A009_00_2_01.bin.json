@@ -1,0 +1,536 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A009_00_2_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000834",
+   "ptr": [
+    68,
+    1918
+   ],
+   "jp": "BG11_289",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000840",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:00084C",
+   "ptr": [
+    293
+   ],
+   "jp": "VC061_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:00085C",
+   "ptr": [
+    313,
+    433,
+    533,
+    633,
+    908,
+    958,
+    1008
+   ],
+   "jp": "インノケンティウス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000870",
+   "ptr": [
+    328
+   ],
+   "jp": "「お前の負けだぁ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000888",
+   "ptr": [
+    363
+   ],
+   "jp": "VC003_001250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000898",
+   "ptr": [
+    383,
+    483,
+    583,
+    703,
+    2038
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:0008A0",
+   "ptr": [
+    398
+   ],
+   "jp": "「え、あっ、はい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:0008B8",
+   "ptr": [
+    413
+   ],
+   "jp": "VC061_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:0008C8",
+   "ptr": [
+    448
+   ],
+   "jp": "「いいか！？　さっきの交渉と！　今ので！\n　こっちの二勝無敗だ！　いいな！？　おい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000920",
+   "ptr": [
+    463
+   ],
+   "jp": "VC003_001260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000930",
+   "ptr": [
+    498
+   ],
+   "jp": "「はいっ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000940",
+   "ptr": [
+    513
+   ],
+   "jp": "VC061_000310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000950",
+   "ptr": [
+    548
+   ],
+   "jp": "「それと、お前！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000964",
+   "ptr": [
+    563
+   ],
+   "jp": "VC003_001270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000974",
+   "ptr": [
+    598
+   ],
+   "jp": "「な、何です？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000988",
+   "ptr": [
+    613
+   ],
+   "jp": "VC061_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000998",
+   "ptr": [
+    648
+   ],
+   "jp": "「女だったらちゃんと女らしい恰好をしろ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:0009C8",
+   "ptr": [
+    683
+   ],
+   "jp": "VC003_001280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:0009D8",
+   "ptr": [
+    718
+   ],
+   "jp": "（説教来たあ――！！）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:0009F0",
+   "ptr": [
+    733
+   ],
+   "jp": "M17",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:0009F4",
+   "ptr": [
+    888
+   ],
+   "jp": "VC061_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000A04",
+   "ptr": [
+    923
+   ],
+   "jp": "「聞け！　下らぬ陽動を用いた武蔵側副会長は、\n　今、ここで俺の説教に超懺悔した！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000A58",
+   "ptr": [
+    938
+   ],
+   "jp": "VC061_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000A68",
+   "ptr": [
+    973
+   ],
+   "jp": "「正しき方法は常に勝ぁつ！\n　そして俺がいる限り、その方法は失われない！\n　皆、唱えろ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000AC4",
+   "ptr": [
+    988
+   ],
+   "jp": "VC061_000350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000AD4",
+   "ptr": [
+    1023,
+    1408
+   ],
+   "jp": "「聖譜ある世界において、\n　結果は全て正義に満ちている！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000B14",
+   "ptr": [
+    1113
+   ],
+   "jp": "ev11_056",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000B20",
+   "ptr": [
+    1373
+   ],
+   "jp": "VC534_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000B30",
+   "ptr": [
+    1393,
+    1443
+   ],
+   "jp": "イタリア戦士団",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000B40",
+   "ptr": [
+    1423
+   ],
+   "jp": "VC534_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000B50",
+   "ptr": [
+    1458
+   ],
+   "jp": "「Tes.、Tes.、Tes.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000B68",
+   "ptr": [
+    1513
+   ],
+   "jp": "VC251_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000B78",
+   "ptr": [
+    1533
+   ],
+   "jp": "イタリア戦士",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000B88",
+   "ptr": [
+    1548
+   ],
+   "jp": "「我らは聖譜の元に行動せり！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000BA8",
+   "ptr": [
+    1603
+   ],
+   "jp": "VC535_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000BB8",
+   "ptr": [
+    1623
+   ],
+   "jp": "イタリア戦士Ｂ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000BC8",
+   "ptr": [
+    1638
+   ],
+   "jp": "「我らは聖譜の元に結論せり！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000BE8",
+   "ptr": [
+    1693
+   ],
+   "jp": "VC536_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000BF8",
+   "ptr": [
+    1713
+   ],
+   "jp": "イタリア戦士Ｃ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000C08",
+   "ptr": [
+    1728
+   ],
+   "jp": "「我らは聖譜の元に規範せり！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000C28",
+   "ptr": [
+    2018
+   ],
+   "jp": "VC003_001290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_2_01.bin:000C38",
+   "ptr": [
+    2053
+   ],
+   "jp": "「無茶苦茶だなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C020_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:0003B0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:0003B4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:0003C0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:0003CC",
+   "ptr": [
+    303,
+    373,
+    478,
+    568,
+    658
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:0003D4",
+   "ptr": [
+    318
+   ],
+   "jp": "「──武蔵副長。\n　このところ、貴女と共に出場する事が\n　あり、非常に有り難く思っております」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:000434",
+   "ptr": [
+    338,
+    408,
+    443,
+    513,
+    623,
+    693
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:00043C",
+   "ptr": [
+    353
+   ],
+   "jp": "「拙者も、宗茂殿と出場する際は\n　非常に勉強になる事が多く、\n　有り難く思って御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:000494",
+   "ptr": [
+    388
+   ],
+   "jp": "「いや、武蔵副長、\n　私は一度貴女に負けた身、\n　勉強と言えば、私の方が」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:0004E0",
+   "ptr": [
+    423
+   ],
+   "jp": "「いや、拙者、宗茂殿には実質な\n　勝利をして御座らぬ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:000518",
+   "ptr": [
+    458
+   ],
+   "jp": "「それに、あの決着以前に\n　二度ほど負けても御座ろう。\n　だから拙者の方が勉強に御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:000570",
+   "ptr": [
+    493
+   ],
+   "jp": "「いや、私の方が」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:000584",
+   "ptr": [
+    528
+   ],
+   "jp": "「いやいや、拙者の方が」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:0005A0",
+   "ptr": [
+    583
+   ],
+   "jp": "「私の方が、\n　五倍は勉強になってますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:0005CC",
+   "ptr": [
+    638
+   ],
+   "jp": "「いや、拙者の方は、\n　七倍は勉強になって御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:000600",
+   "ptr": [
+    673
+   ],
+   "jp": "「いや、実は十二倍で」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:000618",
+   "ptr": [
+    708
+   ],
+   "jp": "「おっと、勘違いで十四倍で\n　御座った」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:000644",
+   "ptr": [
+    788
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:000648",
+   "ptr": [
+    803
+   ],
+   "jp": "「宗茂様！　宗茂様！\n　これは確実に不毛です！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:00067C",
+   "ptr": [
+    883
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_03.bin:000684",
+   "ptr": [
+    898
+   ],
+   "jp": "「つーか誰だよ、\n　コイツら東西無双とか言ったの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

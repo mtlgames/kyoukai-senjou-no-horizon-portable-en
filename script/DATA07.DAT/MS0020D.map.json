@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0020D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0020D.map:000020",
+   "ptr": [],
+   "jp": "二代対誾",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0020D.map:000060",
+   "ptr": [],
+   "jp": "「混乱の中、敵側から跳び込んできたのは\\n　誾だった。\\n　短い時間ながら、彼女と相対をするのは、\\n　彼女の夫、宗茂を倒した二代である」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

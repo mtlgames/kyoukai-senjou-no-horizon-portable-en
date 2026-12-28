@@ -1,0 +1,321 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_10_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:000634",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:000638",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_054r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:000644",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:000650",
+   "ptr": [
+    243,
+    483,
+    538,
+    728,
+    858,
+    913,
+    1143,
+    1293,
+    1493,
+    1528
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:000660",
+   "ptr": [
+    258
+   ],
+   "jp": "「……ふう、一息、といったところですわね。\n　少し食べ過ぎな気もしますけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:0006B0",
+   "ptr": [
+    428,
+    673,
+    783
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:0006B8",
+   "ptr": [
+    443
+   ],
+   "jp": "「おーいネイト、\n　IZUMOでいい肉買って来たから、\n　うちで食おうぜ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:000700",
+   "ptr": [
+    498
+   ],
+   "jp": "「え！？　わ、私、今……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:00071C",
+   "ptr": [
+    553
+   ],
+   "jp": "「──仕方無いですわね、\n　我が王の手料理となれば、\n　お伴しますわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:000764",
+   "ptr": [
+    688
+   ],
+   "jp": "「んー、じゃあネイト、\n　ちょっと歩いてカラオケでも行くか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:0007A4",
+   "ptr": [
+    743
+   ],
+   "jp": "「え？　ど、どういう流れですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:0007C8",
+   "ptr": [
+    798
+   ],
+   "jp": "「食ったら食後の運動だろ？　そうじゃね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:0007F4",
+   "ptr": [
+    873
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:000804",
+   "ptr": [
+    928
+   ],
+   "jp": "「唄っている間に、またいろいろ注文するのも、\n　いつもの流れですのよ？　解ってますの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:000860",
+   "ptr": [
+    1088,
+    1423,
+    1458
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:000868",
+   "ptr": [
+    1103
+   ],
+   "jp": "「──じゃ、これから浅間神社行って、\n　泉で一息入れましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:0008A8",
+   "ptr": [
+    1158
+   ],
+   "jp": "「は？　どういうことですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:0008C8",
+   "ptr": [
+    1238,
+    1328
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:0008D0",
+   "ptr": [
+    1253
+   ],
+   "jp": "「ええ、あれだけ食べたら禊祓ですよ禊祓。\n　それから御菓子でも作りますから\n　ゆっくりしましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:000934",
+   "ptr": [
+    1308
+   ],
+   "jp": "「二人とも、いいんですの？\n　IZUMOで遊んだりしないで……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:000970",
+   "ptr": [
+    1343
+   ],
+   "jp": "「うちは浅間神社ですから、\n　わざわざIZUMOにまで行かなくても\n　大丈夫ですよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:0009C0",
+   "ptr": [
+    1438
+   ],
+   "jp": "「それに、\n　IZUMOの食品なら結構武蔵に出回ってるものね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:0009FC",
+   "ptr": [
+    1473
+   ],
+   "jp": "「わざわざ下に行かなくても、\n　浅間に任せておけばどうにかなるわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:000A44",
+   "ptr": [
+    1508
+   ],
+   "jp": "「全く……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_01.bin:000A54",
+   "ptr": [
+    1543
+   ],
+   "jp": "「放っておかれない、というのも、罪な話ですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

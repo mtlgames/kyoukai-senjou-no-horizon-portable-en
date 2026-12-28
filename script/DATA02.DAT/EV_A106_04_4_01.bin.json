@@ -1,0 +1,265 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A106_04_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:0004D0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:0004D4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_054r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:0004E0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:0004EC",
+   "ptr": [
+    263,
+    413,
+    483,
+    573,
+    1173
+   ],
+   "jp": "極東戦士団",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:0004F8",
+   "ptr": [
+    278
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:000508",
+   "ptr": [
+    358,
+    448,
+    538
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:000514",
+   "ptr": [
+    373
+   ],
+   "jp": "「……反省は？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:000528",
+   "ptr": [
+    428
+   ],
+   "jp": "「すいませんでした……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:000544",
+   "ptr": [
+    463
+   ],
+   "jp": "「何のせいですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:000558",
+   "ptr": [
+    498
+   ],
+   "jp": "「装備……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:000568",
+   "ptr": [
+    553
+   ],
+   "jp": "「装備？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:000574",
+   "ptr": [
+    588
+   ],
+   "jp": "「い、いえ、自分達のせいですっ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:000598",
+   "ptr": [
+    748
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:0005A0",
+   "ptr": [
+    763
+   ],
+   "jp": "「……何か反省会をラスボスが仕切ってる感じね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:0005D0",
+   "ptr": [
+    783
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:0005D8",
+   "ptr": [
+    798
+   ],
+   "jp": "「まあ、研究者としては装備のせいにするのは\n　ありなのかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:000618",
+   "ptr": [
+    903
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:000620",
+   "ptr": [
+    918
+   ],
+   "jp": "「コンバットプルーフをとる過程だったら\n　ありだろうさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:000660",
+   "ptr": [
+    1078
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:000670",
+   "ptr": [
+    1093
+   ],
+   "jp": "「おーい、見直し訓練やるから全員再整列ー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_01.bin:00069C",
+   "ptr": [
+    1188
+   ],
+   "jp": "「ううっ、キツいなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_10_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_10_3_01.bin:000210",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_10_3_01.bin:000214",
+   "ptr": [
+    73
+   ],
+   "jp": "BG26_349_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_10_3_01.bin:000220",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_10_3_01.bin:00022C",
+   "ptr": [
+    243,
+    373
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_10_3_01.bin:000234",
+   "ptr": [
+    258
+   ],
+   "jp": "「ふう、いい空気ねえ。何だか凄く身体が軽いわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_10_3_01.bin:000264",
+   "ptr": [
+    338
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_10_3_01.bin:00026C",
+   "ptr": [
+    353
+   ],
+   "jp": "「……ホントに疲れ知らずですよねえ、喜美は」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_10_3_01.bin:00029C",
+   "ptr": [
+    388
+   ],
+   "jp": "「フフ、そりゃそうよ。\n　私にとって踊りは拝気の獲得方法そのもの。\n　それを皆でやって、武蔵に奉納すれば場も温まるわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_10_3_01.bin:000314",
+   "ptr": [
+    468
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_10_3_01.bin:000324",
+   "ptr": [
+    483
+   ],
+   "jp": "「全く……。\n　それって要するに、盛り上がれば勝ち、\n　ってことですわよねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0049D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0049D.map:000020",
+   "ptr": [],
+   "jp": "ダッドリー対ナルゼ",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0049D.map:000060",
+   "ptr": [],
+   "jp": "「ナルゼはダッドリーとの戦闘を開始した。\\n　かつての再戦、それをもっての\\n　自己回復と再認識とするナルゼは、\\n　しかしヒートアップで細かいこと忘れて\\n　いつもの調子を取り戻していく」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_04_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:000408",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:00040C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:000418",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:000424",
+   "ptr": [
+    193
+   ],
+   "jp": "Tn255_07a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:000430",
+   "ptr": [
+    258,
+    408,
+    498
+   ],
+   "jp": "山賊巫女",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:00043C",
+   "ptr": [
+    273
+   ],
+   "jp": "「……とまあ、ここまでやられてから言うのも何ですが、\n　こっちも好きで山賊やってるわけじゃ\n　ないんですよねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:0004AC",
+   "ptr": [
+    353,
+    443
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:0004B8",
+   "ptr": [
+    368
+   ],
+   "jp": "「羽柴に制圧された極東勢力が、\n　羽柴がM.H.R.R.に専念したことで放置、\n　となったわけだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:000514",
+   "ptr": [
+    423
+   ],
+   "jp": "「はい。羽柴がM.H.R.R.と協働するなら、\n　欧州側として動けとか何とか、だから私達を羽柴は\n　使うなとか、そんな駆け引きがあったようで……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:0005A0",
+   "ptr": [
+    458
+   ],
+   "jp": "「駆け引きって、……羽柴と、何処が？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:0005C8",
+   "ptr": [
+    513
+   ],
+   "jp": "「──安芸ですね。\n　四国側からだとすぐ乗り込めてしまうので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:000608",
+   "ptr": [
+    613
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:000610",
+   "ptr": [
+    628
+   ],
+   "jp": "「教皇総長が遠因か──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:00062C",
+   "ptr": [
+    773
+   ],
+   "jp": "BG14_269",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:000638",
+   "ptr": [
+    938
+   ],
+   "jp": "インノケンティウス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:00064C",
+   "ptr": [
+    953
+   ],
+   "jp": "「……おい、何か最近、武蔵が四国でうろうろしてるな。\n　四国に何かあったっけか？　なあ、おい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:0006AC",
+   "ptr": [
+    973
+   ],
+   "jp": "ガリレオ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_04_4_01.bin:0006B8",
+   "ptr": [
+    988
+   ],
+   "jp": "「……なかなか君は、いい性格しているぞ、元少年」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

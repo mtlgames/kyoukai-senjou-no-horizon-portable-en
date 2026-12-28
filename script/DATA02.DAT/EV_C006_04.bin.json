@@ -1,0 +1,247 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C006_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:000370",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:000374",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:000380",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:00038C",
+   "ptr": [
+    303,
+    373,
+    408,
+    443,
+    568,
+    603,
+    638,
+    728,
+    818
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:000394",
+   "ptr": [
+    318
+   ],
+   "jp": "「あの、点蔵様？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:0003A8",
+   "ptr": [
+    338,
+    478,
+    513,
+    673,
+    763
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:0003B0",
+   "ptr": [
+    353
+   ],
+   "jp": "「は？　何で御座る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:0003C8",
+   "ptr": [
+    388
+   ],
+   "jp": "「Jud.、こうして共に出場する日が\n　ありますけど、その中で、\n　たまに昔のことを思い出すんです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:000428",
+   "ptr": [
+    423
+   ],
+   "jp": "「今日は、私の正体を初めて見せて\n　しまったときの事を思い出して」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:00046C",
+   "ptr": [
+    458
+   ],
+   "jp": "「あのとき随分と私、狼狽えてましたよね。\n　今更ながらに笑ってしまって……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:0004BC",
+   "ptr": [
+    493
+   ],
+   "jp": "「いやいや、自分の方も\n　相当に狼狽えていたで御座るよ。\n　しかし……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:000504",
+   "ptr": [
+    528
+   ],
+   "jp": "「あの頃を、こうして、\n　思い出として話せるようになったのは、\n　嬉しい事で御座る、メアリ殿」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:000564",
+   "ptr": [
+    583
+   ],
+   "jp": "「そうですね。きっと今、こうして笑っていることが、\n　またいずれ、思い出して笑ってしまうような、\n　そんな過去になるのだと思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:0005E8",
+   "ptr": [
+    618
+   ],
+   "jp": "「思い出は増え続けますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:000604",
+   "ptr": [
+    653
+   ],
+   "jp": "「少なくとも、自分で自分を終えるような\n　ことをせず、良かったです。\n　点蔵様は……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:00065C",
+   "ptr": [
+    688
+   ],
+   "jp": "「何で御座る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:000670",
+   "ptr": [
+    743
+   ],
+   "jp": "「私に話せるいい思い出は、\n　ありますか？\n　出来れば聞かせて欲しいです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:0006BC",
+   "ptr": [
+    778
+   ],
+   "jp": "「外道どもの話は別として……。\n　英国でひどく狼狽えたときのことなら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_04.bin:000704",
+   "ptr": [
+    833
+   ],
+   "jp": "「……ふふ。\n　それ、私、話を合わせることが\n　できますよ？　お聞かせくださいな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

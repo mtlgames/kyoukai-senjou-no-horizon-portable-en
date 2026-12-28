@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_51_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_51_4_01.bin:0001F8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_51_4_01.bin:0001FC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_269",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_51_4_01.bin:000208",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_51_4_01.bin:000214",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "ガリレオ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_51_4_01.bin:000220",
+   "ptr": [
+    258
+   ],
+   "jp": "「おお、見事であるな……！\n　これでこちらも、心置きなく第二特務へと\n　身を移していけるというものだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_51_4_01.bin:000288",
+   "ptr": [
+    293
+   ],
+   "jp": "「またいずれ、\n　第二特務の仕事が充実してきた頃に、\n　試合をたのみたいものだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_51_4_01.bin:0002DC",
+   "ptr": [
+    438
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_51_4_01.bin:0002E4",
+   "ptr": [
+    453
+   ],
+   "jp": "「引退、というわけでも無いようだな。\n　──また勝負出来ることを望もう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

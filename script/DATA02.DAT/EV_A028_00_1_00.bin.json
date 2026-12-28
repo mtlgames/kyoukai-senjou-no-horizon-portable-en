@@ -1,0 +1,250 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A028_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:00033C",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:000340",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_272",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:00034C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:000358",
+   "ptr": [
+    298
+   ],
+   "jp": "VC083_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:000368",
+   "ptr": [
+    318,
+    453,
+    633
+   ],
+   "jp": "ダッドリー",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:000374",
+   "ptr": [
+    333
+   ],
+   "jp": "「英国の聖譜顕装が一つ、\n　大手甲“巨きなる正義・旧代”」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:0003B0",
+   "ptr": [
+    393
+   ],
+   "jp": "ev14_299_04",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:0003BC",
+   "ptr": [
+    433
+   ],
+   "jp": "VC083_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:0003CC",
+   "ptr": [
+    468
+   ],
+   "jp": "「この巨きなる正義・旧代、\n　振り下ろす力は、戦場の武器を遠隔操作する」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:000418",
+   "ptr": [
+    483
+   ],
+   "jp": "VC009_000350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:000428",
+   "ptr": [
+    503
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:000430",
+   "ptr": [
+    518
+   ],
+   "jp": "「それで周囲の武器を用い、私を狙うって？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:00045C",
+   "ptr": [
+    613
+   ],
+   "jp": "VC083_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:00046C",
+   "ptr": [
+    648
+   ],
+   "jp": "「い、今、貴女、人質なの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:000488",
+   "ptr": [
+    663
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:000490",
+   "ptr": [
+    698
+   ],
+   "jp": "VC001_002180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:0004A0",
+   "ptr": [
+    718,
+    768
+   ],
+   "jp": "トーリの声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:0004AC",
+   "ptr": [
+    733
+   ],
+   "jp": "『おいおいナメんなよ』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:0004C4",
+   "ptr": [
+    748
+   ],
+   "jp": "VC001_002190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_00.bin:0004D4",
+   "ptr": [
+    783
+   ],
+   "jp": "『いいか、世界がどうであろうとも、\n　俺は絶対に誰も見捨てねえし、\n　そこにいるナルゼは、もうちょい根性ある女だぜ』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

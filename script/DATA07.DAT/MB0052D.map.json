@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0052D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0052D.map:000020",
+   "ptr": [],
+   "jp": "IZUMO究極B\"暫定議員と話そう\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0052D.map:000060",
+   "ptr": [],
+   "jp": "「暫定議員の偉い人達と、社会見学のついでに\\n　ディベートで勝負だ。\\n　結構本気らしいので、覚悟して臨まれたし」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

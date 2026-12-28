@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0014D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0014D.map:000020",
+   "ptr": [],
+   "jp": "合流",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0014D.map:000060",
+   "ptr": [],
+   "jp": "「後悔から帰還したトーリとホライゾン。\\n　二人が一息つく間もなく、聖連側は追撃を\\n　掛けて来るが、それを正純は宣言によって\\n　牽制。二人を救い出す」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

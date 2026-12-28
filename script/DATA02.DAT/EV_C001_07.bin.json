@@ -1,0 +1,480 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C001_07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000870",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000874",
+   "ptr": [
+    73
+   ],
+   "jp": "BG08_064",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000880",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:00088C",
+   "ptr": [
+    243
+   ],
+   "jp": "オリオトライの声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:0008A0",
+   "ptr": [
+    258
+   ],
+   "jp": "「おーい、トーリ──？\n　何そんな高いトコ上がってんの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:0008DC",
+   "ptr": [
+    278,
+    408,
+    763,
+    988,
+    1118,
+    1483,
+    1613,
+    1743,
+    2003
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:0008E4",
+   "ptr": [
+    293
+   ],
+   "jp": "「おう、先生、上がって来るか？\n　屋上の上り階段の屋根だけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000928",
+   "ptr": [
+    373,
+    443,
+    1083,
+    1578
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000934",
+   "ptr": [
+    388
+   ],
+   "jp": "「よ、っと……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000948",
+   "ptr": [
+    423
+   ],
+   "jp": "「お？　よく上がってこれたな、ホライゾン」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000974",
+   "ptr": [
+    458
+   ],
+   "jp": "「いえ、喜美様達に手伝っていただきました。\n　他は──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:0009B0",
+   "ptr": [
+    538,
+    1213,
+    1838
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:0009C0",
+   "ptr": [
+    553
+   ],
+   "jp": "「銀鎖があれば余裕ですのよ？\n　でも我が王、こんなところで何を？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000A04",
+   "ptr": [
+    633,
+    1933,
+    1968
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000A0C",
+   "ptr": [
+    648
+   ],
+   "jp": "「フフ、青春！　そうよね！？\n　高いところで独りになって物思い！　そういう姿に\n　女の子はキュンキュン来ちゃうのよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000A84",
+   "ptr": [
+    728,
+    1708,
+    2098
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000A8C",
+   "ptr": [
+    743
+   ],
+   "jp": "「いや、ここに変な空き箱があるので御座るが、\n　コレは……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000ACC",
+   "ptr": [
+    778
+   ],
+   "jp": "「……ああ、エロゲの攻略やってて\n　“後ろから覗かれない場所”を探したら、\n　こういうところしか無くってさあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000B40",
+   "ptr": [
+    858
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000B48",
+   "ptr": [
+    873
+   ],
+   "jp": "「言っておくけど、私達からは丸見えよ？\n　頭大丈夫？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000B80",
+   "ptr": [
+    953
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000B88",
+   "ptr": [
+    968
+   ],
+   "jp": "「あ、一応、私が毒味通したものですね。\n　ナルゼ、判断力は残ってるようです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000BD8",
+   "ptr": [
+    1003
+   ],
+   "jp": "「……オメエら、俺がエロゲをしているのに、\n　何故、放っておいてくれねえんだ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000C2C",
+   "ptr": [
+    1098
+   ],
+   "jp": "「というか、仕事サボってコレですか。\n　少し反省した方がいいのでは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000C74",
+   "ptr": [
+    1133
+   ],
+   "jp": "「いや、俺がああだこうだ言ってる方がヤバくね？\n　今のところ、上手く回ってるから、\n　俺がエロゲやってる余裕あるんじゃね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000CF0",
+   "ptr": [
+    1228
+   ],
+   "jp": "「……正論に聞こえるから困りますわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000D18",
+   "ptr": [
+    1308
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000D20",
+   "ptr": [
+    1323
+   ],
+   "jp": "「聞こえる時点でちょっとヤバいぞミトツダイラ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000D54",
+   "ptr": [
+    1498
+   ],
+   "jp": "「つーかオメエら、狭いとこにこんな来るなって。\n　下行くぞ下──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000D98",
+   "ptr": [
+    1593
+   ],
+   "jp": "「下行ってエロゲですか。\n　あ、あと、空き箱を忘れてます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000DD4",
+   "ptr": [
+    1628
+   ],
+   "jp": "「降りるとき持ってると危ねえぞ。──テンゾー、\n　空き箱持ってってくれ。忘れて持って帰ってメアリに\n　見つかったりしねえようにしとけよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000E5C",
+   "ptr": [
+    1723
+   ],
+   "jp": "「まあそりゃそうで御座るが、\n　夜にプレイすればいいのでは？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000E9C",
+   "ptr": [
+    1758
+   ],
+   "jp": "「あ？　家では姉ちゃんと\n　アフレコ出来るタイプのやってるから駄目」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000EE4",
+   "ptr": [
+    1853
+   ],
+   "jp": "「喜美──！！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000EF8",
+   "ptr": [
+    1948
+   ],
+   "jp": "「あらあら嫉妬の大罪？\n　何だったら通神で実況してもいいわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000F3C",
+   "ptr": [
+    1983
+   ],
+   "jp": "「でも愚弟、これからは何も言わずにエロゲしに\n　屋上来たら駄目よ？　皆、気にかけてるんだから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000F9C",
+   "ptr": [
+    2018
+   ],
+   "jp": "「ああ、うん、そうする。\n　……告白シーンに乱入されると醒めるしな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_07.bin:000FE4",
+   "ptr": [
+    2113
+   ],
+   "jp": "「……何か、言ってる意味が解るから\n　どーしたもんかで御座るなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

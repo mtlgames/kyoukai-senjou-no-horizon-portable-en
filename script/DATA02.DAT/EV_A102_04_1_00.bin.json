@@ -1,0 +1,92 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_04_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_04_1_00.bin:000188",
+   "ptr": [
+    43
+   ],
+   "jp": "SE198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_1_00.bin:000190",
+   "ptr": [
+    78
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_1_00.bin:000194",
+   "ptr": [
+    108
+   ],
+   "jp": "BG99_002",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_1_00.bin:0001A0",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_1_00.bin:0001AC",
+   "ptr": [
+    278,
+    313
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_1_00.bin:0001B4",
+   "ptr": [
+    293
+   ],
+   "jp": "「三河も湾に沈んだで御座るな……。\n　昔は、恐らくこのあたりで父達と訓練したのを、\n　思い出すで御座るなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_1_00.bin:000224",
+   "ptr": [
+    328
+   ],
+   "jp": "「……昔の事を、思い出すで御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

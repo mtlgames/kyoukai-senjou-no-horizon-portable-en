@@ -1,0 +1,241 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C019_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:0003A4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:0003A8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:0003B4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:0003C0",
+   "ptr": [
+    263,
+    393,
+    463,
+    553,
+    683
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:0003C4",
+   "ptr": [
+    278
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:0003D4",
+   "ptr": [
+    358,
+    428,
+    518
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:0003DC",
+   "ptr": [
+    373
+   ],
+   "jp": "「どうしました誾さん。\n　昔を懐かしんでいるようですが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:000418",
+   "ptr": [
+    408
+   ],
+   "jp": "「あ、宗茂様。……昔を懐かしむと言うより、\n　以前の戦闘を見直したり自分の中で\n　修正を入れていたのですが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:000488",
+   "ptr": [
+    443
+   ],
+   "jp": "「Jud.、一体どうしました？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:0004A8",
+   "ptr": [
+    478
+   ],
+   "jp": "「はい。──今、こうしてみると、\n　私、随分と殺気だってましたね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:0004EC",
+   "ptr": [
+    533
+   ],
+   "jp": "「ははは、そういう誾さんも素敵ですよ。\n　隙が無いのは美しいと言うことです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:00053C",
+   "ptr": [
+    568
+   ],
+   "jp": "「いえ、もうちょっと冷静であるべきでしたが、\n　ここまでいい感じに殺気だっていたとは驚きです。\n　やはり宗茂様の事が気に掛かっていたのでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:0005D0",
+   "ptr": [
+    648
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:0005D8",
+   "ptr": [
+    663
+   ],
+   "jp": "「誾殿ー。腹が減ったので、そちらに置いている弁当、\n　少々貰えぬで御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:000628",
+   "ptr": [
+    698
+   ],
+   "jp": "「この女は……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:00063C",
+   "ptr": [
+    838
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:000644",
+   "ptr": [
+    853
+   ],
+   "jp": "「よくあるよくある」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:00065C",
+   "ptr": [
+    873
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_01.bin:000664",
+   "ptr": [
+    888
+   ],
+   "jp": "「それで決着するから怖いよなー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_16_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_16_3_00.bin:0001C4",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_16_3_00.bin:0001C8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_16_3_00.bin:0001D4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_16_3_00.bin:0001E0",
+   "ptr": [
+    243,
+    393
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_16_3_00.bin:0001F0",
+   "ptr": [
+    258
+   ],
+   "jp": "「ハイ、じゃあ今日はこれから堺の祭に繰り出すわよ？\n　自由時間中は堺名物の屋台交渉ありだから、\n　ちょっと頑張った方がいいわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_16_3_00.bin:000270",
+   "ptr": [
+    338
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_16_3_00.bin:00027C",
+   "ptr": [
+    353
+   ],
+   "jp": "「先生、何か気をつけることは？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_16_3_00.bin:0002A0",
+   "ptr": [
+    408
+   ],
+   "jp": "「時間を結構とられるわねえ……。\n　何か欲しいものや食べたいものあったら、\n　通神帯で調べておくといいわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

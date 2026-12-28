@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0044A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0044A.map:000020",
+   "ptr": [],
+   "jp": "再戦！ウルキアガ対ベーコン",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0044A.map:000060",
+   "ptr": [],
+   "jp": "「点蔵を倫敦に届けるため、加勢した主力は\\n　各地での戦闘を行った。\\n　ウルキアガも、倫敦外周の門前にて、\\n　ベーコンとの再戦を開始する」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

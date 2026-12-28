@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_05_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_05_4_00.bin:000250",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_05_4_00.bin:000254",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_271r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_05_4_00.bin:000260",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_05_4_00.bin:00026C",
+   "ptr": [
+    243,
+    533
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_05_4_00.bin:000274",
+   "ptr": [
+    258
+   ],
+   "jp": "「……よし、\n　今回は方位儀なんかも用意したし、完璧だ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_05_4_00.bin:0002B0",
+   "ptr": [
+    358
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_05_4_00.bin:0002B8",
+   "ptr": [
+    373
+   ],
+   "jp": "「私達に送って貰えば一瞬かつ安価なのに、\n　変に手間と金を掛けてない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_05_4_00.bin:000304",
+   "ptr": [
+    478
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_05_4_00.bin:000310",
+   "ptr": [
+    493
+   ],
+   "jp": "「どうして食費厳しいのに、\n　目標に必要なものにはお金惜しまないんですか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_05_4_00.bin:000360",
+   "ptr": [
+    548
+   ],
+   "jp": "「う、うるさいな！　今度こそ成功する！\n　見てろよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

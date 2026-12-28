@@ -1,0 +1,512 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_71_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:00092C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000930",
+   "ptr": [
+    138
+   ],
+   "jp": "BG14_077",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:00093C",
+   "ptr": [
+    173,
+    828,
+    1718
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000948",
+   "ptr": [
+    368,
+    458,
+    493,
+    528,
+    618,
+    708,
+    1023,
+    1148,
+    1218,
+    1253,
+    1288,
+    1488,
+    1558
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000950",
+   "ptr": [
+    383
+   ],
+   "jp": "「はい、マルゴット、お疲れ。\n　飲み物買って来たわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:00098C",
+   "ptr": [
+    423,
+    583,
+    653,
+    1078,
+    1113,
+    1183,
+    1343,
+    1398,
+    1433,
+    1523,
+    2233
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000994",
+   "ptr": [
+    438
+   ],
+   "jp": "「あ、いやいやガっちゃん。\n　戦ったのガっちゃんだって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:0009D0",
+   "ptr": [
+    473
+   ],
+   "jp": "「そういうものでもないでしょ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:0009F0",
+   "ptr": [
+    508
+   ],
+   "jp": "「──仮想とはいえ、\n　極東ではそういうものにも魂が宿るっていうし、\n　それは魔女の力の根源にも通じる考え方よ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000A60",
+   "ptr": [
+    543
+   ],
+   "jp": "「私に倒された仮想の分、\n　マルゴットだって疲れると思うの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000AA0",
+   "ptr": [
+    598
+   ],
+   "jp": "「……同人誌も、そんな感じで描いてる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000ACC",
+   "ptr": [
+    633
+   ],
+   "jp": "「そうね。──でも、それが当人だとは思わないわ。\n　私の中にある他人の像や、思いに、\n　私のものとして魂が宿って欲しいの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000B48",
+   "ptr": [
+    668
+   ],
+   "jp": "「ガっちゃん真面目だねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000B64",
+   "ptr": [
+    723
+   ],
+   "jp": "「マルゴットの方が真面目よ。\n　──飲み物受け取ってくれるから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000BA8",
+   "ptr": [
+    793
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000BB4",
+   "ptr": [
+    1038
+   ],
+   "jp": "「マルゴット、\n　さっきの試験戦闘、\n　手応えどうだった？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000BF0",
+   "ptr": [
+    1093
+   ],
+   "jp": "「うーん、相手してみると、ガっちゃん云々よりも、\n　やっぱ二人で間断なく攻められる方が面倒なんだねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000C58",
+   "ptr": [
+    1128
+   ],
+   "jp": "「一発が重いよりも、\n　手数で止まらない方が厄介っていうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000C98",
+   "ptr": [
+    1163
+   ],
+   "jp": "「でも、武神相手とか、そういうレベルになると、\n　一発が重い方がいいわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000CE8",
+   "ptr": [
+    1198
+   ],
+   "jp": "「ああ、そっか、そういう向きもあるんだっけ。\n　結構、場合が場合で切り替えて行った方が\n　いいんだろうねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000D54",
+   "ptr": [
+    1233
+   ],
+   "jp": "「このシミュレータは、\n　どっちかしか前に出た設定作れないみたいだけど、\n　それってつまり、」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000DB4",
+   "ptr": [
+    1268
+   ],
+   "jp": "「私達のコンビネーションは\n　完全に真似出来ないってことなのよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000DF8",
+   "ptr": [
+    1303
+   ],
+   "jp": "「で、手数は二人でやれば増やせるけど、\n　やっぱり決め手の重い一撃が放てるのって、\n　マルゴットだけなのよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000E64",
+   "ptr": [
+    1358
+   ],
+   "jp": "「おおう……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000E74",
+   "ptr": [
+    1413
+   ],
+   "jp": "「あ、でも、\n　誘導関係を駆使出来るのはガっちゃんだけだもんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000EB8",
+   "ptr": [
+    1448
+   ],
+   "jp": "「そこらへん、\n　ガっちゃん二人だったら手数を増やせても\n　脅威にはならないかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000F0C",
+   "ptr": [
+    1503
+   ],
+   "jp": "「マルゴット？　今はマルゴットを褒めたいのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000F40",
+   "ptr": [
+    1538
+   ],
+   "jp": "「ガっちゃん褒めるとナイちゃん嬉しいよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000F6C",
+   "ptr": [
+    1573
+   ],
+   "jp": "「……何だか、得な性格してるわね。──お互いに」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000FA0",
+   "ptr": [
+    1683
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000FAC",
+   "ptr": [
+    1853
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000FBC",
+   "ptr": [
+    1868
+   ],
+   "jp": "「ハイ、それじゃナイトとナルゼの相手、皆、\n　どんな感想？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:000FFC",
+   "ptr": [
+    1948
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:001004",
+   "ptr": [
+    1963
+   ],
+   "jp": "「飛んだ上で砲撃ってのは、\n　ぶっちゃけ強キャラ過ぎぬで御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:00104C",
+   "ptr": [
+    2043
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:001058",
+   "ptr": [
+    2058
+   ],
+   "jp": "「こいつら回避も相当出来るからなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:001084",
+   "ptr": [
+    2138,
+    2288
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:001090",
+   "ptr": [
+    2153
+   ],
+   "jp": "「ナイト君がナチュラルに酷いこというの\n　どうにかならない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:0010D0",
+   "ptr": [
+    2248
+   ],
+   "jp": "「バラやん、それ被害妄想被害妄想、大丈夫？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_01.bin:001100",
+   "ptr": [
+    2303
+   ],
+   "jp": "「その言い方！　その言い方だよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

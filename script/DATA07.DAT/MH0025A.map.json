@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0025A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0025A.map:000020",
+   "ptr": [],
+   "jp": "武蔵上の新年",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0025A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで新年となりました。\\n　年男勝負が浅間神社でありますので頑張れ。\\n　女子も関係なく参加可能である。\\n　獲得EXPが高いので、頑張って制限時間の\\n　５ターン以内に勝負をつけよう」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

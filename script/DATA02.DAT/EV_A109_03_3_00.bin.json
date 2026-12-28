@@ -1,0 +1,67 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_03_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_03_3_00.bin:000130",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_3_00.bin:000134",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_027",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_3_00.bin:000140",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_3_00.bin:00014C",
+   "ptr": [
+    243
+   ],
+   "jp": "ドレイク",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_3_00.bin:000158",
+   "ptr": [
+    258
+   ],
+   "jp": "「ようし、じゃあ今回も練習開始だ！　前と同じで、\n　勝ったら焼き肉奢ってやっから頑張れよ！\n　──俺もな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

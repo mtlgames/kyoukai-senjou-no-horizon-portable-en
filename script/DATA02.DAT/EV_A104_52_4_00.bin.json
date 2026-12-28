@@ -1,0 +1,154 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_52_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_00.bin:000280",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_00.bin:000284",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_00.bin:000290",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_00.bin:00029C",
+   "ptr": [
+    243,
+    278,
+    428,
+    578
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_00.bin:0002A4",
+   "ptr": [
+    258
+   ],
+   "jp": "「──こちら、\n　四国の方では神道インフラだけが頼りなので、\n　聖連はお手上げとなる訳ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_00.bin:000304",
+   "ptr": [
+    293
+   ],
+   "jp": "「そんなわけで武蔵の出場と地脈整調、\n　宜しくお願いします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_00.bin:000344",
+   "ptr": [
+    373
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_00.bin:00034C",
+   "ptr": [
+    388
+   ],
+   "jp": "「なかなか面倒なものねえ……。\n　でも、ここを押さえないとどうなるの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_00.bin:000398",
+   "ptr": [
+    443
+   ],
+   "jp": "「地脈は世界中で繋がっていて、何処かの異変が、\n　別の離れた箇所で異変を同期させることがあるんです。\n　だから、解ってる分は、何とかしたいんですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_00.bin:00042C",
+   "ptr": [
+    523
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_00.bin:000438",
+   "ptr": [
+    538
+   ],
+   "jp": "「世界の安定のため、と考えると、\n　こういう欧州歴史外の場所でも意味がありますねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_52_4_00.bin:000490",
+   "ptr": [
+    593
+   ],
+   "jp": "「勿論、私達極東勢にとっては、\n　四国の安定ですけどね。──頑張りましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

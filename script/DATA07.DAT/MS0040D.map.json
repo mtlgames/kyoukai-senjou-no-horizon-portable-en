@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0040D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0040D.map:000020",
+   "ptr": [],
+   "jp": "正純対エリザベス",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0040D.map:000060",
+   "ptr": [],
+   "jp": "「正純は、武蔵の貿易力を餌に、\\n　英国と武蔵の同盟と貿易を望む」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

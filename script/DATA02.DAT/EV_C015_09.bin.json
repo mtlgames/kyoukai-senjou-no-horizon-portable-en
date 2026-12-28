@@ -1,0 +1,486 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C015_09.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000860",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000864",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000870",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:00087C",
+   "ptr": [
+    263,
+    413,
+    448,
+    518,
+    553,
+    588,
+    698,
+    733,
+    1473,
+    1508,
+    1653,
+    1688,
+    1723,
+    1758
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000884",
+   "ptr": [
+    278,
+    713,
+    1488,
+    1968
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000894",
+   "ptr": [
+    358,
+    483,
+    623,
+    1543,
+    1578
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000898",
+   "ptr": [
+    373
+   ],
+   "jp": "「……？　どうした、の？　二代、さん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:0008C0",
+   "ptr": [
+    428
+   ],
+   "jp": "「ああ、鈴殿で御座るか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:0008DC",
+   "ptr": [
+    463
+   ],
+   "jp": "「……先日、三河での記録確認からの父と、\n　戦闘して勝利して御座ってな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000928",
+   "ptr": [
+    498
+   ],
+   "jp": "「うん。勝った、ね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000944",
+   "ptr": [
+    533
+   ],
+   "jp": "「どうにも心が落ち着かぬと言うか、\n　さて、これで良かったのだろうか、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000990",
+   "ptr": [
+    568
+   ],
+   "jp": "「あれが父であれば、これで終わりかと、そう思う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:0009C4",
+   "ptr": [
+    603
+   ],
+   "jp": "「あれが父でないならば、\n　あの戦闘や自分の思いは何なので御座ろうか、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000A10",
+   "ptr": [
+    638
+   ],
+   "jp": "「で、でも、本物じゃない、よ、ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000A34",
+   "ptr": [
+    748
+   ],
+   "jp": "「厳格に言うなら、そうで御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000A58",
+   "ptr": [
+    828,
+    863
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000A60",
+   "ptr": [
+    843
+   ],
+   "jp": "「でも、本物かどうかは、自分がそれをどう思うか、\n　という考え方もあるものね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000AB0",
+   "ptr": [
+    878
+   ],
+   "jp": "「都合のいいものを本物だと思い、\n　そうじゃないものを偽物とする。\n　そこの判断が面倒なことになってるんじゃないの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000B28",
+   "ptr": [
+    958
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000B34",
+   "ptr": [
+    973
+   ],
+   "jp": "「……現実と妄想の間を行く\n　同人作家ならではだね……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000B70",
+   "ptr": [
+    1053
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000B78",
+   "ptr": [
+    1068
+   ],
+   "jp": "「またコイツらの変な病気が出たさ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000BA0",
+   "ptr": [
+    1148,
+    1298
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000BAC",
+   "ptr": [
+    1163
+   ],
+   "jp": "「え！？　だ、出してませんよ！？\n　変なもの、出してませんよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000BF0",
+   "ptr": [
+    1243
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000C00",
+   "ptr": [
+    1258
+   ],
+   "jp": "「ふふ、アデーレ、落ち着きなさいな。\n　そして黙って病院へ行くのです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000C48",
+   "ptr": [
+    1313
+   ],
+   "jp": "「何で出したことが前提なんですかー！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000C70",
+   "ptr": [
+    1523
+   ],
+   "jp": "「……毎度毎度思うが、\n　連鎖するのは何故で御座るかなー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000CAC",
+   "ptr": [
+    1558
+   ],
+   "jp": "「でも、さっきの、だけど……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000CCC",
+   "ptr": [
+    1593
+   ],
+   "jp": "「二代さんのお父さん、生きてたら、\n　三河から今までの間、……強くなってるよ、ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000D20",
+   "ptr": [
+    1668
+   ],
+   "jp": "「────」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000D30",
+   "ptr": [
+    1703
+   ],
+   "jp": "「……確かに、あれは当時の記録からのもの。\n　あれ以後、時を経た父では御座らぬな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000D84",
+   "ptr": [
+    1738
+   ],
+   "jp": "「自分が時を経ていれば、\n　過去の父を追い越せるのは当然に御座るか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000DCC",
+   "ptr": [
+    1773
+   ],
+   "jp": "「忝い。落とし処が見えてきたように御座る。\n　皆の方、何やら共食いが始まっているので、\n　そちらに行くとするで御座るか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000E44",
+   "ptr": [
+    1953,
+    1988
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000E4C",
+   "ptr": [
+    2003
+   ],
+   "jp": "「……あれ？　誾さんがオチをつけないんですね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000E80",
+   "ptr": [
+    2083
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_09.bin:000E84",
+   "ptr": [
+    2098
+   ],
+   "jp": "「ち、違います！　何か誤解があります！！\n　ありますからね！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

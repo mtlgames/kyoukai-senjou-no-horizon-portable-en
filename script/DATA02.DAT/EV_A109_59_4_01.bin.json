@@ -1,0 +1,93 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_59_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_59_4_01.bin:000174",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_59_4_01.bin:000178",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_59_4_01.bin:000184",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_59_4_01.bin:000190",
+   "ptr": [
+    243,
+    278,
+    313
+   ],
+   "jp": "グレイス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_59_4_01.bin:00019C",
+   "ptr": [
+    258
+   ],
+   "jp": "「やっぱ武蔵はデカいねえ。\n　──私の方も、今後はもっとデカいの相手にしていく\n　ような戦術をとれるようにしないと駄目だね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_59_4_01.bin:000218",
+   "ptr": [
+    293
+   ],
+   "jp": "「そっち、いろいろと艦の充実が図れてると思うけど、\n　人員は大事にしなよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_59_4_01.bin:000268",
+   "ptr": [
+    328
+   ],
+   "jp": "「家族いなくなったら家は保たないんだから、\n　そのつもりでな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

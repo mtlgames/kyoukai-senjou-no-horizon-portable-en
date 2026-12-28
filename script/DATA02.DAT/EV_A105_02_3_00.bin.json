@@ -1,0 +1,127 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_02_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_02_3_00.bin:000280",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_02_3_00.bin:000284",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_02_3_00.bin:000290",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_02_3_00.bin:00029C",
+   "ptr": [
+    303
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_02_3_00.bin:0002A4",
+   "ptr": [
+    318
+   ],
+   "jp": "「──よし、準備は出来たわ。\n　今回は新術式をウルキアガにぶち込んでみるつもり」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_02_3_00.bin:0002F8",
+   "ptr": [
+    338
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_02_3_00.bin:000300",
+   "ptr": [
+    353
+   ],
+   "jp": "「ウッキー硬いから本気で行けて有り難いよねえ。\n　こっちも射撃用の加速術式組んだから\n　使ってみるつもり」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_02_3_00.bin:00036C",
+   "ptr": [
+    473
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_02_3_00.bin:000378",
+   "ptr": [
+    578
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_02_3_00.bin:000384",
+   "ptr": [
+    593
+   ],
+   "jp": "「……何だか非常に悪い予感がするが、まあいいか。\n　──こっちも加速器関係を手入れしてきたからな。\n　さて結果はどうなるか、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

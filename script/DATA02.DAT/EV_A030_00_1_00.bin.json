@@ -1,0 +1,215 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A030_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_00.bin:0002A0",
+   "ptr": [
+    68
+   ],
+   "jp": "BG16_108",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_00.bin:0002AC",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_00.bin:0002B8",
+   "ptr": [
+    173,
+    558
+   ],
+   "jp": "SE266",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_00.bin:0002C0",
+   "ptr": [
+    223
+   ],
+   "jp": "Tn018_20a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_00.bin:0002CC",
+   "ptr": [
+    323
+   ],
+   "jp": "VC018_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_00.bin:0002DC",
+   "ptr": [
+    343
+   ],
+   "jp": "傷有り",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_00.bin:0002E4",
+   "ptr": [
+    358
+   ],
+   "jp": "「よくそう簡単に引き抜けるものだな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_00.bin:00030C",
+   "ptr": [
+    373
+   ],
+   "jp": "VC006_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_00.bin:00031C",
+   "ptr": [
+    393,
+    443,
+    528,
+    613
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_00.bin:000324",
+   "ptr": [
+    408
+   ],
+   "jp": "「ちょっとしたコツで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_00.bin:000344",
+   "ptr": [
+    423
+   ],
+   "jp": "VC006_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_00.bin:000354",
+   "ptr": [
+    458
+   ],
+   "jp": "「先に、まっすぐ刺すので御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_00.bin:000378",
+   "ptr": [
+    473
+   ],
+   "jp": "SE267",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_00.bin:000380",
+   "ptr": [
+    508
+   ],
+   "jp": "VC006_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_00.bin:000390",
+   "ptr": [
+    543
+   ],
+   "jp": "「こうすれば、刃が地面に切り込み、\n　穴が広がるで御座る。あとは……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_00.bin:0003D8",
+   "ptr": [
+    593
+   ],
+   "jp": "VC006_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_00.bin:0003E8",
+   "ptr": [
+    628
+   ],
+   "jp": "「ごらんの通りで御座る。\n　では、ちょっと広い所でも、\n　同じようにやってみようで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_19_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_00.bin:000154",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_00.bin:000158",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_155r_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_00.bin:000164",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_00.bin:000170",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_00.bin:000180",
+   "ptr": [
+    258
+   ],
+   "jp": "「──じゃ、\n　向こうはK.P.A.Italiaの聖騎士団」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_00.bin:0001B4",
+   "ptr": [
+    293
+   ],
+   "jp": "「彼らの方からは、\n　しっかり相手をしてくれてることに、\n　礼も来てるわ。頑張ってね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

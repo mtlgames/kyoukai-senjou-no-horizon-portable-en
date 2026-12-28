@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_70_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_00.bin:00029C",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_00.bin:0002A0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_00.bin:0002AC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_00.bin:0002B8",
+   "ptr": [
+    243,
+    608
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_00.bin:0002C8",
+   "ptr": [
+    258
+   ],
+   "jp": "「よーし、じゃあ、IZUMOの戦闘シミュレータに\n　ナイトとナルゼがエントリーされたって言うから、\n　試験戦闘にいこっか。ええと、組み合わせは──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_00.bin:000358",
+   "ptr": [
+    398
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_00.bin:000360",
+   "ptr": [
+    413
+   ],
+   "jp": "「私が主体で、\n　順番は“私・マルゴット・私”って感じ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_00.bin:00039C",
+   "ptr": [
+    433
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_00.bin:0003A4",
+   "ptr": [
+    448
+   ],
+   "jp": "「わあお、ガっちゃん大入りってところだねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_00.bin:0003D4",
+   "ptr": [
+    623
+   ],
+   "jp": "「成程ね。じゃあそこらへん気をつけて、\n　こっちもチェックを始めましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

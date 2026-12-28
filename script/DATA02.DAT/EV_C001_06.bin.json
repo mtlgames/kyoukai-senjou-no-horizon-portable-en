@@ -1,0 +1,331 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C001_06.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:00058C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:000590",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:00059C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:0005A8",
+   "ptr": [
+    303,
+    373,
+    443,
+    738,
+    1358
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:0005B4",
+   "ptr": [
+    318
+   ],
+   "jp": "「さてトーリ様、ぶっちゃけ、\n　当艦ちょっとヤバい状況です。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:0005FC",
+   "ptr": [
+    338,
+    408,
+    478,
+    513
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:000604",
+   "ptr": [
+    353
+   ],
+   "jp": "「あー……、シロとかから聞いたんだけど、\n　いろいろ足りないんだっけ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:000650",
+   "ptr": [
+    388
+   ],
+   "jp": "「Jud.、というか、現状で耐久度と食料が\n　１５％切るなど、狙ってもなかなか出来ないことかと。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:0006BC",
+   "ptr": [
+    423
+   ],
+   "jp": "「ぶっちゃけピンチ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:0006D4",
+   "ptr": [
+    458
+   ],
+   "jp": "「Jud.、どう考えてもピンチですが、\n　恐ろしいことにトーリ様に相談しても\n　どうにもなりません。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:000740",
+   "ptr": [
+    493
+   ],
+   "jp": "「うーん、俺、流石に武蔵の耐久度あげたり\n　食料出したり出来ねえからなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:00078C",
+   "ptr": [
+    528
+   ],
+   "jp": "「あ！　でも、水なら出せる！　出せるよ！\n　ちょっと待ってろよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:0007D0",
+   "ptr": [
+    543
+   ],
+   "jp": "SE291",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:0007D8",
+   "ptr": [
+    703,
+    793,
+    848,
+    883,
+    1263
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:0007E4",
+   "ptr": [
+    718
+   ],
+   "jp": "「そういうわけでトーリ様がタァイホされたので、\n　ここからはホライゾンの仕切りです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:00083C",
+   "ptr": [
+    753
+   ],
+   "jp": "「では、\n　本艦の耐久度と食料をどうにかして下さい。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:000880",
+   "ptr": [
+    808,
+    863
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:000890",
+   "ptr": [
+    898
+   ],
+   "jp": "「……アデーレ様、ホライゾン、タァイホされそうな\n　案件を思いついたのですが、\n　代わりに試してみる気はありませんか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:000908",
+   "ptr": [
+    978
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:000914",
+   "ptr": [
+    993
+   ],
+   "jp": "「ちょ、ちょっと！　何言ってるんですか！\n　自分、変な事に巻き込まれたくないですよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:00096C",
+   "ptr": [
+    1073
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:000978",
+   "ptr": [
+    1088
+   ],
+   "jp": "「国宝級の警戒のされ方であるな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:00099C",
+   "ptr": [
+    1168
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:0009A4",
+   "ptr": [
+    1183
+   ],
+   "jp": "「あー、とりあえずこういうときは\n　節制していくのがいいかと思いますよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:0009F0",
+   "ptr": [
+    1278
+   ],
+   "jp": "「じゃあそんな感じで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_06.bin:000A08",
+   "ptr": [
+    1373
+   ],
+   "jp": "「かなり投げやりですが、確かにそれしかありませんね。\n　全艦あげて対処いたしますので、\n　指示などを改めて御願いいたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

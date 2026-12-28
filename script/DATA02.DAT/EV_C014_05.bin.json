@@ -1,0 +1,462 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C014_05.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000814",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000818",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000824",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000830",
+   "ptr": [
+    303,
+    678,
+    838,
+    1338,
+    1953
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000838",
+   "ptr": [
+    318
+   ],
+   "jp": "「浅間、この前の、\n　三河で戦艦落とした記録確認のデータ、持ってる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000880",
+   "ptr": [
+    338,
+    583,
+    733,
+    768,
+    803,
+    988,
+    1023,
+    1208,
+    1243,
+    1468,
+    1673,
+    1823,
+    1858,
+    2008
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000888",
+   "ptr": [
+    353
+   ],
+   "jp": "「え？　ええ、ありますよ？　必要ですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:0008B4",
+   "ptr": [
+    433,
+    1118,
+    1153,
+    1583,
+    1618
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:0008BC",
+   "ptr": [
+    448
+   ],
+   "jp": "「あ、うん。──でもアレ、アサマチ凄かったよねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:0008F0",
+   "ptr": [
+    528,
+    933,
+    1768
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000900",
+   "ptr": [
+    543
+   ],
+   "jp": "「Jud.、私も品川から見てましたけど、\n　まさか戦艦落とすとは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000940",
+   "ptr": [
+    598
+   ],
+   "jp": "「あー……、あれはまあ、私の方としては狙いを定めて\n　“会わせた”だけで、\n　あとはほとんど術式なんですよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:0009B0",
+   "ptr": [
+    693
+   ],
+   "jp": "「そりゃそうでしょうけど、浅間の術式じゃないの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:0009E4",
+   "ptr": [
+    748
+   ],
+   "jp": "「私の術式ですよ？　ただ、拝気量に関しては、\n　トーリ君のように武蔵側から流体燃料を貰って\n　思い切り加圧してるんです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000A5C",
+   "ptr": [
+    783
+   ],
+   "jp": "「私、一応は浅間神社の二位代表なので、\n　武蔵の神道と流体燃料など\n　管理してるじゃないですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000ABC",
+   "ptr": [
+    818
+   ],
+   "jp": "「だから武蔵側からの許可があれば、\n　防御用にそれを使えるんですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000B04",
+   "ptr": [
+    853
+   ],
+   "jp": "「つまり、いつも撃ってる術式を強化して、\n　ああしたわけね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000B44",
+   "ptr": [
+    948
+   ],
+   "jp": "「いつも何てもの射ってるんですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000B6C",
+   "ptr": [
+    1003
+   ],
+   "jp": "「い、いや、人に向けてはやってませんって！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000B9C",
+   "ptr": [
+    1038
+   ],
+   "jp": "「あと、この春で階位も上位になったので、\n　術式がぎりぎり間に合った、\n　という感でもあるんですよ、あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000C08",
+   "ptr": [
+    1133
+   ],
+   "jp": "「まあ、よく考えたら、アサマチの地位って、\n　武蔵の神道や通神やインフラやら何やら管理してる\n　大臣クラスだもんねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000C84",
+   "ptr": [
+    1168
+   ],
+   "jp": "「ぶっちゃけ、\n　アサマチが倒れたら武蔵って航行不能？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000CC0",
+   "ptr": [
+    1223
+   ],
+   "jp": "「いえ、それはないですよ。\n　父さんもいますし、\n　大部分は自動化されてますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000D14",
+   "ptr": [
+    1258
+   ],
+   "jp": "「判断待ちの案件は滞りますけど、\n　それも判例許可で通るものが多いので。\n　だから、下に降りたりもフツーに出来ますよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000D8C",
+   "ptr": [
+    1353
+   ],
+   "jp": "「でも、そんな人間に昼飯タカったり\n　覗き行ったりしてる馬鹿って……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000DD4",
+   "ptr": [
+    1433
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000DDC",
+   "ptr": [
+    1448
+   ],
+   "jp": "「フフ、でも浅間、一人だと、いろいろな仕事が気に\n　なって、仕事がなくても“来るんじゃないか”って、\n　町に出たり出来なくなっちゃうタイプだものね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000E70",
+   "ptr": [
+    1483
+   ],
+   "jp": "「確かにまあ、そうですね。……だから、うち来て\n　馬鹿やられたり、遊びに誘われたりするのは、\n　いい息抜きです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000EE0",
+   "ptr": [
+    1598
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000EF0",
+   "ptr": [
+    1633
+   ],
+   "jp": "「……完全に、“出来る愛人”じゃないかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000F1C",
+   "ptr": [
+    1688
+   ],
+   "jp": "「な、何ですかその心外な評価！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000F40",
+   "ptr": [
+    1783
+   ],
+   "jp": "「いいじゃありませんの。戦艦落としながらも\n　日常雑事に夢中になれるのは、高めのバランス取り\n　ですわ。充実度が半端ないでしょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000FC4",
+   "ptr": [
+    1838
+   ],
+   "jp": "「確かに……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:000FD4",
+   "ptr": [
+    1873
+   ],
+   "jp": "「あ、でも、ナイト、ナルゼ、さっきのデータ、\n　何に使うんです？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:001018",
+   "ptr": [
+    1968
+   ],
+   "jp": "「Jud.、同人誌で、アンタの正式装備の背中側が\n　よく解らなくて。ちょっと欲しかったのよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_05.bin:001074",
+   "ptr": [
+    2023
+   ],
+   "jp": "「ま、またそういうネタを……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

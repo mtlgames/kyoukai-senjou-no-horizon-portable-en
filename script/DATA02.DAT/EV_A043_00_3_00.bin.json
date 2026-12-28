@@ -1,0 +1,352 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A043_00_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:00042C",
+   "ptr": [
+    43
+   ],
+   "jp": "M15",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:000430",
+   "ptr": [
+    73
+   ],
+   "jp": "BG22_341_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:00043C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:000448",
+   "ptr": [
+    208
+   ],
+   "jp": "BG23_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:000454",
+   "ptr": [
+    368
+   ],
+   "jp": "VC078_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:000464",
+   "ptr": [
+    388,
+    578,
+    718,
+    868,
+    1008
+   ],
+   "jp": "シェイクスピア",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:000474",
+   "ptr": [
+    403
+   ],
+   "jp": "「来たね、王位の簒奪者」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:000490",
+   "ptr": [
+    418
+   ],
+   "jp": "VC004_000550",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:0004A0",
+   "ptr": [
+    438,
+    508,
+    628,
+    768,
+    818,
+    938
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:0004AC",
+   "ptr": [
+    453
+   ],
+   "jp": "「マクベスを終えてくれ、シェイクスピア。\n　――僕は、これから行かなきゃならない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:000500",
+   "ptr": [
+    488
+   ],
+   "jp": "VC004_000560",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:000510",
+   "ptr": [
+    523
+   ],
+   "jp": "「そして一つ問うよ。十数年前、\n　僕と一緒に孤児院にいた彼女と彼女の、\n　どっちが君なんだろうね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:000574",
+   "ptr": [
+    558
+   ],
+   "jp": "VC078_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:000584",
+   "ptr": [
+    593
+   ],
+   "jp": "「解らないの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:000598",
+   "ptr": [
+    608
+   ],
+   "jp": "VC004_000570",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:0005A8",
+   "ptr": [
+    643
+   ],
+   "jp": "「Jud.、解らないさ。\n　だって君はあの時、一人だったんだから。\n　トマス、No.14、シェイクスピア」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:00060C",
+   "ptr": [
+    698
+   ],
+   "jp": "VC078_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:00061C",
+   "ptr": [
+    733
+   ],
+   "jp": "「･･････」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:000628",
+   "ptr": [
+    748
+   ],
+   "jp": "VC004_000580",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:000638",
+   "ptr": [
+    783
+   ],
+   "jp": "「自分の中にもう一人の自分を持つ。\n　天才肌の人間にはよくある話だね。\n　だから今の君がどちらか僕には解らない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:0006A8",
+   "ptr": [
+    798
+   ],
+   "jp": "VC004_000590",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:0006B8",
+   "ptr": [
+    833
+   ],
+   "jp": "「そして僕は君のいる場所へ行く。\n　批評を浴びて饒舌に語られる場所に」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:000700",
+   "ptr": [
+    848
+   ],
+   "jp": "VC078_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:000710",
+   "ptr": [
+    883
+   ],
+   "jp": "「じゃあ、もし僕が勝ったら、\n　英国に残って、僕がどちらなのか確かめてよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:00075C",
+   "ptr": [
+    918
+   ],
+   "jp": "VC004_000600",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:00076C",
+   "ptr": [
+    953
+   ],
+   "jp": "「え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:000778",
+   "ptr": [
+    988
+   ],
+   "jp": "VC078_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_00.bin:000788",
+   "ptr": [
+    1023
+   ],
+   "jp": "「行けよバーナムの軍勢」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

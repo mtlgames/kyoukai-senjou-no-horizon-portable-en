@@ -1,0 +1,585 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A031_00_0_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:00079C",
+   "ptr": [
+    68,
+    1378
+   ],
+   "jp": "BG16_198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:0007A8",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:0007B4",
+   "ptr": [
+    293
+   ],
+   "jp": "VC005_000400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:0007C4",
+   "ptr": [
+    313,
+    363,
+    483,
+    583,
+    1668,
+    1888
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:0007D0",
+   "ptr": [
+    328
+   ],
+   "jp": "「譲歩、有り難いことだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:0007EC",
+   "ptr": [
+    343
+   ],
+   "jp": "VC005_000410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:0007FC",
+   "ptr": [
+    378
+   ],
+   "jp": "「だがもう一声」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000810",
+   "ptr": [
+    413
+   ],
+   "jp": "VC079_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000820",
+   "ptr": [
+    433,
+    1558,
+    1608,
+    1838
+   ],
+   "jp": "ハワード",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:00082C",
+   "ptr": [
+    448
+   ],
+   "jp": "「！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000838",
+   "ptr": [
+    463
+   ],
+   "jp": "VC005_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000848",
+   "ptr": [
+    498
+   ],
+   "jp": "「向井、聞いているか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000864",
+   "ptr": [
+    513
+   ],
+   "jp": "VC003_001620",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000874",
+   "ptr": [
+    533,
+    693,
+    758,
+    1013
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:00087C",
+   "ptr": [
+    548
+   ],
+   "jp": "「待て、ベルトーニ。\n　それはお前が決定すべきことじゃない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:0008BC",
+   "ptr": [
+    563
+   ],
+   "jp": "VC005_000430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:0008CC",
+   "ptr": [
+    598
+   ],
+   "jp": "「Jud.、では副会長、頼む」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:0008E8",
+   "ptr": [
+    673
+   ],
+   "jp": "VC003_001630",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:0008F8",
+   "ptr": [
+    708
+   ],
+   "jp": "「Jud.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000904",
+   "ptr": [
+    723
+   ],
+   "jp": "M34",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000908",
+   "ptr": [
+    738
+   ],
+   "jp": "VC003_001640",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000918",
+   "ptr": [
+    773
+   ],
+   "jp": "「向井、君を臨時の外交大使として、倫敦に派遣する」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:00094C",
+   "ptr": [
+    893
+   ],
+   "jp": "BG16_301_BG1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:00095C",
+   "ptr": [
+    993
+   ],
+   "jp": "VC003_001650",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:00096C",
+   "ptr": [
+    1028
+   ],
+   "jp": "『通神の自由と、アデーレ、君を護衛につける』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:00099C",
+   "ptr": [
+    1043
+   ],
+   "jp": "VC001_002260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:0009AC",
+   "ptr": [
+    1063,
+    1163
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:0009B4",
+   "ptr": [
+    1078
+   ],
+   "jp": "『チョロいチョロい、\n　ベルさんが少しでも違うと思ったら\n　『駄目』って言えばいいから』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000A0C",
+   "ptr": [
+    1093
+   ],
+   "jp": "VC016_000430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000A1C",
+   "ptr": [
+    1113,
+    1213
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000A20",
+   "ptr": [
+    1128
+   ],
+   "jp": "「それだけで、いいの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000A3C",
+   "ptr": [
+    1143
+   ],
+   "jp": "VC001_002270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000A4C",
+   "ptr": [
+    1178
+   ],
+   "jp": "『俺がベルさんに頼んでるってことは、\n　ベルさんのそれがいいってことだぜ？』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000A9C",
+   "ptr": [
+    1193
+   ],
+   "jp": "VC016_000440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000AAC",
+   "ptr": [
+    1228
+   ],
+   "jp": "「……じゃあ、やる、ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000AC8",
+   "ptr": [
+    1538
+   ],
+   "jp": "VC079_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000AD8",
+   "ptr": [
+    1573
+   ],
+   "jp": "「Tes.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000AE4",
+   "ptr": [
+    1588
+   ],
+   "jp": "VC079_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000AF4",
+   "ptr": [
+    1623
+   ],
+   "jp": "「祭を七日、休日を一日、準備を……、\n　そうですね、ここまできたら五日の一三日で、\n　合意と致しましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000B60",
+   "ptr": [
+    1648
+   ],
+   "jp": "VC005_000440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000B70",
+   "ptr": [
+    1683
+   ],
+   "jp": "「では、二日の整理期間の後、\n　学園祭期間に入るということで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000BB0",
+   "ptr": [
+    1698
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000BB8",
+   "ptr": [
+    1763
+   ],
+   "jp": "ev16_322",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000BC4",
+   "ptr": [
+    1818
+   ],
+   "jp": "VC079_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000BD4",
+   "ptr": [
+    1853
+   ],
+   "jp": "「Tes.、いい御商売と結果を」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000BF4",
+   "ptr": [
+    1868
+   ],
+   "jp": "VC005_000450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_02.bin:000C04",
+   "ptr": [
+    1903
+   ],
+   "jp": "「Jud.、いい御商売と結果を」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

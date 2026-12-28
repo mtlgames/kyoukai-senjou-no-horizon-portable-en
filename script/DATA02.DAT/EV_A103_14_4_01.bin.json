@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_14_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_14_4_01.bin:0001B0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_14_4_01.bin:0001B4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_14_4_01.bin:0001C0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_14_4_01.bin:0001CC",
+   "ptr": [
+    243,
+    373
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_14_4_01.bin:0001D4",
+   "ptr": [
+    258
+   ],
+   "jp": "「はい、皆、お疲れ様でした。\n　拝殿の脇、御茶と御菓子が用意してありますので、\n　よければどうぞ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_14_4_01.bin:000238",
+   "ptr": [
+    338
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_14_4_01.bin:000244",
+   "ptr": [
+    353
+   ],
+   "jp": "「頂きまーす！　──というか、この淀み、\n　ホントにいつになったら消えるんでしょうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_14_4_01.bin:00029C",
+   "ptr": [
+    388
+   ],
+   "jp": "「三河の整調をしっかりやるなら、\n　一度極東が平和にならないと駄目でしょうね。\n　正体の課題だと、そう思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

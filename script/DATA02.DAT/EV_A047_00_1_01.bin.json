@@ -1,0 +1,371 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A047_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:0004CC",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:0004D0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG24_329",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:0004DC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:0004E8",
+   "ptr": [
+    198
+   ],
+   "jp": "ev25_069_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:0004F4",
+   "ptr": [
+    233
+   ],
+   "jp": "VC068_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:000504",
+   "ptr": [
+    253,
+    1068
+   ],
+   "jp": "フローレス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:000510",
+   "ptr": [
+    268
+   ],
+   "jp": "「……兄貴！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:000520",
+   "ptr": [
+    283
+   ],
+   "jp": "VC067_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:000530",
+   "ptr": [
+    303,
+    1118
+   ],
+   "jp": "ペデロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:000538",
+   "ptr": [
+    318
+   ],
+   "jp": "「妹よ。――この勝負に敬遠は無いぞ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:000560",
+   "ptr": [
+    333
+   ],
+   "jp": "SE149",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:000568",
+   "ptr": [
+    413
+   ],
+   "jp": "ev25_081",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:000574",
+   "ptr": [
+    453
+   ],
+   "jp": "VC013_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:000584",
+   "ptr": [
+    473,
+    1168
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:00058C",
+   "ptr": [
+    488
+   ],
+   "jp": "「……ここだ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:0005A0",
+   "ptr": [
+    503,
+    928
+   ],
+   "jp": "SE023",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:0005A8",
+   "ptr": [
+    598
+   ],
+   "jp": "BG25_162",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:0005B4",
+   "ptr": [
+    828
+   ],
+   "jp": "VC002_001190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:0005C4",
+   "ptr": [
+    848
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:0005D0",
+   "ptr": [
+    863
+   ],
+   "jp": "「ノリキ様の負けですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:0005EC",
+   "ptr": [
+    878
+   ],
+   "jp": "VC001_002860",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:0005FC",
+   "ptr": [
+    898
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:000604",
+   "ptr": [
+    913
+   ],
+   "jp": "「ライナーキャッチでアウト。だが――」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:00062C",
+   "ptr": [
+    993
+   ],
+   "jp": "ev25_090_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:000638",
+   "ptr": [
+    1048
+   ],
+   "jp": "VC068_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:000648",
+   "ptr": [
+    1083
+   ],
+   "jp": "「兄貴！　その手……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:000664",
+   "ptr": [
+    1098
+   ],
+   "jp": "VC067_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:000674",
+   "ptr": [
+    1133
+   ],
+   "jp": "「我らが魔球の勝利……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:000690",
+   "ptr": [
+    1148
+   ],
+   "jp": "VC013_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_01.bin:0006A0",
+   "ptr": [
+    1183
+   ],
+   "jp": "「――Jud.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

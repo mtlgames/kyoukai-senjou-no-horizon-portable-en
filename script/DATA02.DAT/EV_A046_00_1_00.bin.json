@@ -1,0 +1,336 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A046_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:0006A4",
+   "ptr": [
+    68
+   ],
+   "jp": "BG24_112_116_119",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:0006B8",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:0006C4",
+   "ptr": [
+    308
+   ],
+   "jp": "ev24_164_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:0006D0",
+   "ptr": [
+    343
+   ],
+   "jp": "ev24_164_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:0006DC",
+   "ptr": [
+    673
+   ],
+   "jp": "SE067",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:0006E4",
+   "ptr": [
+    863
+   ],
+   "jp": "VC070_000380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:0006F4",
+   "ptr": [
+    883,
+    1198,
+    1298,
+    1448
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:000700",
+   "ptr": [
+    898
+   ],
+   "jp": "「メアリ…舞台は終わりだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:00071C",
+   "ptr": [
+    913
+   ],
+   "jp": "M15",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:000720",
+   "ptr": [
+    1178
+   ],
+   "jp": "VC070_000390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:000730",
+   "ptr": [
+    1213
+   ],
+   "jp": "「人の住む場所に下りた妖精は、\n　もはや森には戻れない。人魚が泡と消えるように、\n　睡蓮の花をここで摘み取らせてもらう！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:0007AC",
+   "ptr": [
+    1228
+   ],
+   "jp": "VC006_001380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:0007BC",
+   "ptr": [
+    1248,
+    1398,
+    1618
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:0007C4",
+   "ptr": [
+    1263
+   ],
+   "jp": "「そのセリフ、メアリ殿がその剣を抜いてから、\n　もう一度言うで御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:000810",
+   "ptr": [
+    1278
+   ],
+   "jp": "VC070_000400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:000820",
+   "ptr": [
+    1313
+   ],
+   "jp": "「メアリが、\n　EXカリバー・カリバーンを抜くだと…！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:00085C",
+   "ptr": [
+    1328
+   ],
+   "jp": "VC018_000900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:00086C",
+   "ptr": [
+    1348
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:000874",
+   "ptr": [
+    1363
+   ],
+   "jp": "「わ、私、その剣抜けなかったんですけど…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:0008A0",
+   "ptr": [
+    1378
+   ],
+   "jp": "VC006_001390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:0008B0",
+   "ptr": [
+    1413
+   ],
+   "jp": "「方法が、違ったので御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:0008D0",
+   "ptr": [
+    1428
+   ],
+   "jp": "VC070_000410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:0008E0",
+   "ptr": [
+    1463
+   ],
+   "jp": "「戯言を……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:0008F4",
+   "ptr": [
+    1478
+   ],
+   "jp": "SE280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:0008FC",
+   "ptr": [
+    1543
+   ],
+   "jp": "ev24_177",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:000908",
+   "ptr": [
+    1598
+   ],
+   "jp": "VC006_001400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_1_00.bin:000918",
+   "ptr": [
+    1633
+   ],
+   "jp": "「英国の護りの剣に要求する！\n　精霊より預けられ、しかし折れしEXカリバーよ。\n　その姿を精霊の空間、地脈の鞘より現せ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

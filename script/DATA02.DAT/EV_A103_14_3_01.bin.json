@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_14_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_14_3_01.bin:0001C4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_14_3_01.bin:0001C8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_14_3_01.bin:0001D4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_14_3_01.bin:0001E0",
+   "ptr": [
+    243,
+    393
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_14_3_01.bin:0001E8",
+   "ptr": [
+    258
+   ],
+   "jp": "「皆、お疲れ様でした。\n　拝殿の脇、御茶が用意してありますので、\n　一息どうぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_14_3_01.bin:000238",
+   "ptr": [
+    338
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_14_3_01.bin:000248",
+   "ptr": [
+    353
+   ],
+   "jp": "「じゃ頂きますわ。\n　──しかし、なかなかこの怪異の淀みも、\n　しつこいですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_14_3_01.bin:00029C",
+   "ptr": [
+    408
+   ],
+   "jp": "「こればっかりは、\n　三河がまず整調されないと駄目でしょうねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

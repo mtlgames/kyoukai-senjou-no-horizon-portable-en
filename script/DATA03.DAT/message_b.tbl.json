@@ -1,0 +1,91 @@
+{
+ "sources": [
+  "DATA03.DAT/message_b.tbl"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/message_b.tbl:0000BA",
+   "ptr": [
+    84
+   ],
+   "jp": "ヘルパー効果　ハイディの「後押し」！\\n交渉時、味方P全員が与えるダメージ量が+10％される",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_b.tbl:000113",
+   "ptr": [
+    100
+   ],
+   "jp": "ヘルパー効果　ペルソナ君の「鋼の壁」！\\n戦闘時、味方P全員の受けるダメージ量が-10％される",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_b.tbl:00016E",
+   "ptr": [
+    116
+   ],
+   "jp": "ヘルパー効果　ネンジの「粘着」！\\n戦闘時、味方P側のイニシャーチブが+10％される",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_b.tbl:0001BF",
+   "ptr": [
+    132
+   ],
+   "jp": "ヘルパー効果　ハッサンの「カレー」！\\n戦闘中、1ターン終了の度、味方P側のPHPが+5％回復する",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_b.tbl:00021B",
+   "ptr": [
+    148
+   ],
+   "jp": "ヘルパー効果　御広敷の「礼賛」！\\n戦闘中、1ターン終了の度、味方P側のPMPが+3％回復する",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_b.tbl:000273",
+   "ptr": [
+    164
+   ],
+   "jp": "ヘルパー効果　伊藤・健児の「淫靡」！\\n戦闘時、味方P全員が与えるダメージ量が＋5％される",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_b.tbl:0002CC",
+   "ptr": [
+    180
+   ],
+   "jp": "ヘルパー効果　東の「弁護」！\\n交渉時、味方P全員の受けるダメージ量が-10％される",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

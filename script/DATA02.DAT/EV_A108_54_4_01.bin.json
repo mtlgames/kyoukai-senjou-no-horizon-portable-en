@@ -1,0 +1,239 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A108_54_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:000518",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:00051C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:000528",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:000534",
+   "ptr": [
+    243,
+    373,
+    783,
+    1013,
+    1243
+   ],
+   "jp": "隆包",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:00053C",
+   "ptr": [
+    258
+   ],
+   "jp": "「ようし、バットは折れなかったし、\n　俺の調整次第ってところか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:000580",
+   "ptr": [
+    338
+   ],
+   "jp": "房栄",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:000588",
+   "ptr": [
+    353
+   ],
+   "jp": "「あらあら、来てみたらタカさん強がりねえ、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:0005B8",
+   "ptr": [
+    388
+   ],
+   "jp": "「お前はまた、亭主を持ち上げねえなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:0005E4",
+   "ptr": [
+    528
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:0005F4",
+   "ptr": [
+    543
+   ],
+   "jp": "「あらら、夫婦ですわね、夫婦……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:000618",
+   "ptr": [
+    748
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:00061C",
+   "ptr": [
+    763
+   ],
+   "jp": "「……では、隆包主将、私達はこれにて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:000644",
+   "ptr": [
+    798
+   ],
+   "jp": "「おう、元気にやってろよ！　約束だ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:00066C",
+   "ptr": [
+    978
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:000674",
+   "ptr": [
+    993
+   ],
+   "jp": "「──では、隆包主将、\n　また機会ありましたら御願いします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:0006B4",
+   "ptr": [
+    1028
+   ],
+   "jp": "「はは、復帰を狙ってる顔だな。──頑張れよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:0006E4",
+   "ptr": [
+    1208
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:0006EC",
+   "ptr": [
+    1223
+   ],
+   "jp": "「では、また暇だったら\n　お手合わせ御願いするで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_54_4_01.bin:000728",
+   "ptr": [
+    1258
+   ],
+   "jp": "「あー……、\n　暇かどうか言われると難しいんだよなコレが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

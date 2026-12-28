@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0091A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0091A.map:000020",
+   "ptr": [],
+   "jp": "怪異撃退",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0091A.map:000060",
+   "ptr": [],
+   "jp": "「三河近辺の地脈の乱れが、神道要所である\\n　安芸に伝播して怪異を呼んでいる。\\n　艦外に来る怪異を禊祓せよ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

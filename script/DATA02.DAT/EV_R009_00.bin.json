@@ -1,0 +1,165 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_R009_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_R009_00.bin:0002FC",
+   "ptr": [
+    43
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R009_00.bin:000300",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R009_00.bin:00030C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R009_00.bin:000318",
+   "ptr": [
+    243
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R009_00.bin:000324",
+   "ptr": [
+    258
+   ],
+   "jp": "「皆様、聖連から、武蔵の国際評価成果を上げている\n　皆様に対し、評価の通神が来ています。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R009_00.bin:000388",
+   "ptr": [
+    363
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R009_00.bin:000390",
+   "ptr": [
+    398
+   ],
+   "jp": "BG99_004",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R009_00.bin:00039C",
+   "ptr": [
+    518,
+    553,
+    703
+   ],
+   "jp": "セグンド",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R009_00.bin:0003A8",
+   "ptr": [
+    533
+   ],
+   "jp": "「──武蔵の諸君、武器や防具、\n　結構作っているようだね。\n　目標に随分と近付いたようだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R009_00.bin:000404",
+   "ptr": [
+    568
+   ],
+   "jp": "「今は休戦というか、中立的な身として、\n　君達が強化されるのは頼もしいよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R009_00.bin:000450",
+   "ptr": [
+    648
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R009_00.bin:000458",
+   "ptr": [
+    663
+   ],
+   "jp": "「いや、まだまだ折り返しで御座る。\n　期待に応えるためにも、頑張る用意なので、\n　見守っていただければ、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R009_00.bin:0004C4",
+   "ptr": [
+    718
+   ],
+   "jp": "「Tes.、うちも頑張らないとなあ。\n　……うん、いろいろ頼むよ？　武蔵の諸君」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C018_06.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000590",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000594",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_221",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:0005A0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:0005AC",
+   "ptr": [
+    243,
+    373,
+    443,
+    583,
+    618,
+    708,
+    763,
+    853,
+    888,
+    923,
+    1238,
+    1308,
+    1363
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:0005B4",
+   "ptr": [
+    258
+   ],
+   "jp": "「倫敦も久しぶりですね……。\n　今の時期は過ごしやすくて……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:0005F4",
+   "ptr": [
+    338,
+    408,
+    478,
+    513,
+    548,
+    653,
+    798,
+    1008,
+    1043
+   ],
+   "jp": "グレイス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000600",
+   "ptr": [
+    353
+   ],
+   "jp": "「あれ？　メアリか。妖精女王に会いに来たのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000634",
+   "ptr": [
+    388
+   ],
+   "jp": "「いえ、皆で買い物に来ていて、軽い自由時間です。\n　点蔵様が昼食の場所取りに行かれたので、\n　私は市場の確認を」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:0006A4",
+   "ptr": [
+    423
+   ],
+   "jp": "「成程なあ。もう見事に武蔵の住人ってわけだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:0006D4",
+   "ptr": [
+    458
+   ],
+   "jp": "「Jud.、その節は御世話になりました。\n　グラニュエールの方は……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000718",
+   "ptr": [
+    493
+   ],
+   "jp": "「ああ、新造艦が出来つつある。\n　流石に金を出させたよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000754",
+   "ptr": [
+    528
+   ],
+   "jp": "「こう言ったら何だけど、\n　皆、変わりなく元気にやってる。そっちはそっちで、\n　気兼ねなくやっていたらいい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:0007C0",
+   "ptr": [
+    563
+   ],
+   "jp": "「まあ、あの連中の中だと、\n　こっちを気に掛けている暇も無いか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000804",
+   "ptr": [
+    598
+   ],
+   "jp": "「そうですね。それに、皆のことだけじゃなく、\n　点蔵様との生活だけでも毎日が大変です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:00085C",
+   "ptr": [
+    633
+   ],
+   "jp": "「第四階層では、しっかり生活していたつもりですし、\n　村の人や子供達のフォローなども\n　していたつもりなんですけど……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:0008D4",
+   "ptr": [
+    668
+   ],
+   "jp": "「惚れた男と町で生活、ってなると違うか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000900",
+   "ptr": [
+    723
+   ],
+   "jp": "「毎日が勉強です。先日も、洗濯用洗剤の量多くして、\n　水場を泡だらけにしてしまって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000958",
+   "ptr": [
+    778
+   ],
+   "jp": "「点蔵様が他の洗濯物も持って来て下さって、\n　難を逃れました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000998",
+   "ptr": [
+    813
+   ],
+   "jp": "「良い生活だ。そして、いい苦労してる。\n　──昔と違って、苦労しなければ、\n　ってのとは違うな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:0009F8",
+   "ptr": [
+    868
+   ],
+   "jp": "「……そうかもしれませんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000A18",
+   "ptr": [
+    903
+   ],
+   "jp": "「頑張ろう、っていうのが、義務じゃなく、\n　その分楽しくなるから、と、そう思えますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000A74",
+   "ptr": [
+    938
+   ],
+   "jp": "「英国の皆に伝えておいて下さい。\n　武蔵で充実している、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000AB4",
+   "ptr": [
+    1023
+   ],
+   "jp": "「英国は“英国の皆”で、\n　武蔵の連中は単に“皆”だからなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000AF4",
+   "ptr": [
+    1058
+   ],
+   "jp": "「こりゃ当分、亡命から戻らんだろ、\n　妖精女王はどういう顔するか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000B38",
+   "ptr": [
+    1253
+   ],
+   "jp": "「点蔵様！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000B48",
+   "ptr": [
+    1273
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000B50",
+   "ptr": [
+    1288
+   ],
+   "jp": "「メアリ殿、帰りに買い物していく市場の方は──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000B84",
+   "ptr": [
+    1323
+   ],
+   "jp": "「Jud.、食事の後で行きましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_06.bin:000BA8",
+   "ptr": [
+    1378
+   ],
+   "jp": "「皆さんが喜びそうなものが、ありましたよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A005_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:0004B4",
+   "ptr": [
+    43
+   ],
+   "jp": "M28",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:0004B8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG07_278",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:0004C4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:0004D0",
+   "ptr": [
+    238
+   ],
+   "jp": "VC011_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:0004E0",
+   "ptr": [
+    258,
+    308,
+    623,
+    673,
+    773,
+    1143
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:0004E8",
+   "ptr": [
+    273
+   ],
+   "jp": "「接続（コンタクト）！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:000504",
+   "ptr": [
+    288
+   ],
+   "jp": "VC011_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:000514",
+   "ptr": [
+    323
+   ],
+   "jp": "「あたしの走狗（マウス）はちょっと特殊でね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:000544",
+   "ptr": [
+    338
+   ],
+   "jp": "SE235",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:00054C",
+   "ptr": [
+    543
+   ],
+   "jp": "ev07_066",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:000558",
+   "ptr": [
+    603
+   ],
+   "jp": "VC011_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:000568",
+   "ptr": [
+    638
+   ],
+   "jp": "「重武神『地摺朱雀』。あたしが地上にいたころ、\n　戦場で見つけた武神の破片の寄せ集め」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:0005C0",
+   "ptr": [
+    653
+   ],
+   "jp": "VC011_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:0005D0",
+   "ptr": [
+    688
+   ],
+   "jp": "「いまじゃあたしの走狗が宿って機関部一の腕自慢さ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:000604",
+   "ptr": [
+    703
+   ],
+   "jp": "VC010_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:000614",
+   "ptr": [
+    723
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:000624",
+   "ptr": [
+    738
+   ],
+   "jp": "「また変に派手好きですわね、直政は」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:00064C",
+   "ptr": [
+    753
+   ],
+   "jp": "VC011_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:00065C",
+   "ptr": [
+    788
+   ],
+   "jp": "「さあ、どうだい。コイツとやれるヤツはいるかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:000690",
+   "ptr": [
+    943
+   ],
+   "jp": "VC005_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:0006A0",
+   "ptr": [
+    963
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:0006AC",
+   "ptr": [
+    978
+   ],
+   "jp": "「直政。術式による契約のために、\n　ハイディの仲介支援を用いる。文句はないな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:0006FC",
+   "ptr": [
+    1053
+   ],
+   "jp": "VC042_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:00070C",
+   "ptr": [
+    1073
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:000718",
+   "ptr": [
+    1088
+   ],
+   "jp": "「シロくん、町のほうは気にしないで！　機関部と\n　交渉して、地摺朱雀の『労働』が建物に\n　向かったときは止めるようにしてもらったから！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:0007A0",
+   "ptr": [
+    1123
+   ],
+   "jp": "VC011_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_00.bin:0007B0",
+   "ptr": [
+    1158
+   ],
+   "jp": "「ありがたいねえ。\n　気にせず暴れていいってか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

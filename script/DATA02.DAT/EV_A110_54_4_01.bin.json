@@ -1,0 +1,215 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_54_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_01.bin:000418",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_01.bin:00041C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG20_124_6",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_01.bin:000428",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_01.bin:000434",
+   "ptr": [
+    368,
+    438
+   ],
+   "jp": "正信",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_01.bin:00043C",
+   "ptr": [
+    383
+   ],
+   "jp": "「ふむ、……正純、いい結果だ、と言いたいところだが、\n　まだまだ攻めの手が甘いな。私が隙を幾度か\n　見せたときに、それを見切れなかったな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_01.bin:0004C8",
+   "ptr": [
+    403
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_01.bin:0004D0",
+   "ptr": [
+    418
+   ],
+   "jp": "「Jud.、手落ちだったと、\n　思い出して解ります……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_01.bin:000508",
+   "ptr": [
+    453
+   ],
+   "jp": "「……まあいい、\n　失敗したのは小西の方ばかりだったからな。\n　全く小西は……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_01.bin:000558",
+   "ptr": [
+    533,
+    858,
+    988
+   ],
+   "jp": "小西",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_01.bin:000560",
+   "ptr": [
+    548
+   ],
+   "jp": "「ぬ……！　そ、そう来ますか……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_01.bin:000588",
+   "ptr": [
+    628,
+    953
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_01.bin:000590",
+   "ptr": [
+    643
+   ],
+   "jp": "「……オメエら実は仲悪くね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_01.bin:0005B0",
+   "ptr": [
+    763
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_01.bin:0005C0",
+   "ptr": [
+    778
+   ],
+   "jp": "「ハイ、そういうわけで、皆、\n　いい結果が出せて幸いねー。誇っていいわよ？\n　暫定議員に訓練といえど勝ったんだから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_01.bin:000634",
+   "ptr": [
+    873
+   ],
+   "jp": "「ははは、これでも私ども、\n　武蔵の中では相当の実力者で──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_01.bin:000674",
+   "ptr": [
+    968
+   ],
+   "jp": "「おーし、帰って俺の家でメシ食うか皆ー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_01.bin:0006A0",
+   "ptr": [
+    1003
+   ],
+   "jp": "「あっ、人の話を……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

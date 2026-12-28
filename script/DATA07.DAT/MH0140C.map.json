@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0140C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0140C.map:000020",
+   "ptr": [],
+   "jp": "武神団と喧嘩１",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0140C.map:000060",
+   "ptr": [],
+   "jp": "「三征西班牙の武神団と、練習空域の取り合いで\\n　喧嘩が発生した。\\n　喧嘩ならば、仲の良い証拠だ。やってしまえ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

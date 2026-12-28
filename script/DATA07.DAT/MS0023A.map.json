@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0023A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0023A.map:000020",
+   "ptr": [],
+   "jp": "トランプ対武蔵勢戦",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0023A.map:000060",
+   "ptr": [],
+   "jp": "「ナルゼが耐えた事により、武蔵側では\\n　増援が駆けつけることが叶った。\\n　主力を相手とするのは、ウルキアガ、\\n　ノリキである」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

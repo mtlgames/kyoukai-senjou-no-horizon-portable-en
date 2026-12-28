@@ -1,0 +1,299 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C006_05.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:000460",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:000464",
+   "ptr": [
+    73
+   ],
+   "jp": "BG26_401",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:000470",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:00047C",
+   "ptr": [
+    243,
+    393,
+    518,
+    553,
+    753,
+    933,
+    968
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:000484",
+   "ptr": [
+    258
+   ],
+   "jp": "「む……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:000490",
+   "ptr": [
+    338,
+    448,
+    483,
+    608,
+    663,
+    718,
+    808,
+    863,
+    898,
+    1023,
+    1058
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:000498",
+   "ptr": [
+    353
+   ],
+   "jp": "「どうなさいました？\n　点蔵様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:0004BC",
+   "ptr": [
+    408
+   ],
+   "jp": "「いや、軽く仮眠を取っていたら、\n　メアリ殿にひっぱたかれた\n　夢をみてしまって……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:000514",
+   "ptr": [
+    463
+   ],
+   "jp": "「あ、それ……。\n　多分、私が原因です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:000540",
+   "ptr": [
+    498
+   ],
+   "jp": "「私が、つい当時のことを思い出してくすくす笑って\n　いたら、感情の精霊達がそれを点蔵様に教えよう\n　として、そうなったのかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:0005C0",
+   "ptr": [
+    533
+   ],
+   "jp": "「成程」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:0005CC",
+   "ptr": [
+    568
+   ],
+   "jp": "「……あのとき、メアリ殿が女性と\n　気づかなかったのは、諜報の忍者として\n　失態で御座ったなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:00062C",
+   "ptr": [
+    623
+   ],
+   "jp": "「ええ。私も、女だと思われないように\n　結構力を込めてましたから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:000670",
+   "ptr": [
+    678
+   ],
+   "jp": "「あ、あの、私、普段はあんな風には\n　叩かないですからね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:0006B0",
+   "ptr": [
+    733
+   ],
+   "jp": "「もっとそこそこに、というか、\n　点蔵様、……試してみます？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:0006F0",
+   "ptr": [
+    768
+   ],
+   "jp": "「……して貰うと、\n　夢見でそういうシーンがあっても、\n　驚かなくなるで御座ろうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:000744",
+   "ptr": [
+    823
+   ],
+   "jp": "「あ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:000750",
+   "ptr": [
+    878
+   ],
+   "jp": "「や、やっぱり、やめましょう。\n　ええ、今の提案、無しで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:00078C",
+   "ptr": [
+    913
+   ],
+   "jp": "「点蔵様には御迷惑でも。\n　私のことはちゃんと憶えておいて\n　欲しいですから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:0007DC",
+   "ptr": [
+    948
+   ],
+   "jp": "「Jud.、自分もで御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:0007F8",
+   "ptr": [
+    983
+   ],
+   "jp": "「じゃあ、正式なひっぱたきは、\n　機会あったら、ということで。\n　……変な話で御座るが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:000850",
+   "ptr": [
+    1038
+   ],
+   "jp": "「ふふ。\n　確かに変な話ですけど、そうですね。\n　そのときは、宜しく御願いいたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_05.bin:0008A8",
+   "ptr": [
+    1073
+   ],
+   "jp": "「また、そういうことも、\n　いい思い出になるんでしょうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

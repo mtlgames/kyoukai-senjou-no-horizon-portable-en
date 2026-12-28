@@ -1,0 +1,263 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A033_00_6_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:000390",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:000394",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_234",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:0003A0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:0003AC",
+   "ptr": [
+    238
+   ],
+   "jp": "VC041_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:0003BC",
+   "ptr": [
+    258,
+    328
+   ],
+   "jp": "御広敷",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:0003C4",
+   "ptr": [
+    273
+   ],
+   "jp": "「あれ？　あ！　あああああっ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:0003E8",
+   "ptr": [
+    308
+   ],
+   "jp": "VC041_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:0003F8",
+   "ptr": [
+    343
+   ],
+   "jp": "「な、何ですかウッキー君！\n　小生の信仰と戦おうとするとは！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:000438",
+   "ptr": [
+    528
+   ],
+   "jp": "VC007_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:000448",
+   "ptr": [
+    548,
+    733
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:000454",
+   "ptr": [
+    563
+   ],
+   "jp": "「む！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:000460",
+   "ptr": [
+    578
+   ],
+   "jp": "VC080_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:000470",
+   "ptr": [
+    598,
+    803,
+    853
+   ],
+   "jp": "ベーコン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:00047C",
+   "ptr": [
+    613
+   ],
+   "jp": "「あ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:000484",
+   "ptr": [
+    678
+   ],
+   "jp": "BG18_269",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:000490",
+   "ptr": [
+    713
+   ],
+   "jp": "VC007_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:0004A0",
+   "ptr": [
+    748
+   ],
+   "jp": "「拙僧の仲間が、\n　演劇空間の術式から逃れたのであるな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:0004DC",
+   "ptr": [
+    783
+   ],
+   "jp": "VC080_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:0004EC",
+   "ptr": [
+    818
+   ],
+   "jp": "「ちぇ！\n　客が一人醒めたくらいで壊れない結界にして\n　欲しかったね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:000534",
+   "ptr": [
+    833
+   ],
+   "jp": "VC080_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_01.bin:000544",
+   "ptr": [
+    868
+   ],
+   "jp": "「じゃあ、ここではこれにて！\n　以後は他の舞台にてお楽しみを！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

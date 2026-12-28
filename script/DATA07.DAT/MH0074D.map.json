@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0074D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0074D.map:000020",
+   "ptr": [],
+   "jp": "雅楽祭準備",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0074D.map:000060",
+   "ptr": [],
+   "jp": "「きみとあさまで０．５\\n　1647年。安芸で行われる春期学園祭。\\n　その雅楽祭の準備を浅間達は行うことにした。\\n　劇場艦の構築である」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C004_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C004_01.bin:0002D4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_01.bin:0002D8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_01.bin:0002E4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_01.bin:0002F0",
+   "ptr": [
+    303,
+    408
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_01.bin:0002F8",
+   "ptr": [
+    318
+   ],
+   "jp": "「お？　ネシンバラ、何やってんの\n　こんなとこで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_01.bin:00032C",
+   "ptr": [
+    338,
+    373,
+    443,
+    478,
+    513,
+    663
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_01.bin:000338",
+   "ptr": [
+    353
+   ],
+   "jp": "「ああ、ほら、以前の幽霊祓いがあったじゃない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_01.bin:000368",
+   "ptr": [
+    388
+   ],
+   "jp": "「あのとき、準備で買い付けておいて\n　使ってなかった紙があるから、それのチェック。\n　在庫にしてると、紙はヘタりやすいからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_01.bin:0003E8",
+   "ptr": [
+    423
+   ],
+   "jp": "「絵描きじゃないのに随分と気にするなあ。\n　やっぱそういうもんなの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_01.bin:000430",
+   "ptr": [
+    458
+   ],
+   "jp": "「ああ、この紙は海外に送って印刷してもらうんだよ。\n　極東の印刷は木版だけど、海外の印刷は鉄版」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_01.bin:000494",
+   "ptr": [
+    493
+   ],
+   "jp": "「紙は向こうの方がしっかりしたのが使えるけど、\n　海外では紙は貴重でね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_01.bin:0004E0",
+   "ptr": [
+    528
+   ],
+   "jp": "「だから極東で海外向けの製紙を行って、\n　それを向こうに送って鉄版印刷して貰うのさ。\n　一種の和洋折衷だね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_01.bin:00054C",
+   "ptr": [
+    608
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_01.bin:000554",
+   "ptr": [
+    623
+   ],
+   "jp": "「オタクが珍しく真面目なことを\n　言うておるわ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_01.bin:00058C",
+   "ptr": [
+    678
+   ],
+   "jp": "「うるさいな！　君達と一緒に\n　いつも印刷回してるだろ！？\n　静かにしててくれ。紙が腐る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

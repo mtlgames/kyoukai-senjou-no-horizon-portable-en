@@ -1,0 +1,143 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A106_03_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A106_03_3_01.bin:000244",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_03_3_01.bin:000248",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_03_3_01.bin:000254",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_03_3_01.bin:000260",
+   "ptr": [
+    243,
+    373,
+    428,
+    483
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_03_3_01.bin:000268",
+   "ptr": [
+    258
+   ],
+   "jp": "「──お疲れ様でした。\n　結構、興味を持ってくれる人が多くて\n　有り難いですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_03_3_01.bin:0002B8",
+   "ptr": [
+    338,
+    518
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_03_3_01.bin:0002C0",
+   "ptr": [
+    353
+   ],
+   "jp": "「アンタもまあ、神道代表とはいえ、\n　こういうの大変ねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_03_3_01.bin:000300",
+   "ptr": [
+    388
+   ],
+   "jp": "「いえいえ、大体は各国側の方でも\n　奨励してくれるところが多いので、楽ですよ？\n　各国側としても国力の補助になりますしね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_03_3_01.bin:00037C",
+   "ptr": [
+    443
+   ],
+   "jp": "「一番困るのは、改宗だと思われることですね。\n　神道はどちらかというと外郭的なものなんですけど、\n　欧州の教譜は内面的なのと実利が重なってますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_03_3_01.bin:000410",
+   "ptr": [
+    498
+   ],
+   "jp": "「まあ、神道も、“困ったら来て下さいね”なので、\n　押しつけしなくていいのは楽です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_03_3_01.bin:000468",
+   "ptr": [
+    533
+   ],
+   "jp": "「フフ、まあその調子ね。\n　面倒だと思ったらすぐ呼びなさいよ？\n　憂さ晴らしには付き合うわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

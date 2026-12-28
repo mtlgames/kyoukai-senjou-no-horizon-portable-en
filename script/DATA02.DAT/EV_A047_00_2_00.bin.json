@@ -1,0 +1,606 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A047_00_2_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:00098C",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000990",
+   "ptr": [
+    73
+   ],
+   "jp": "BG22_193",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:00099C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:0009A8",
+   "ptr": [
+    238
+   ],
+   "jp": "VC016_000540",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:0009B8",
+   "ptr": [
+    258
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:0009BC",
+   "ptr": [
+    273
+   ],
+   "jp": "「い、今の、ほう、げき…、なに…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:0009E0",
+   "ptr": [
+    348
+   ],
+   "jp": "VC024_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:0009F0",
+   "ptr": [
+    368
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:0009FC",
+   "ptr": [
+    383
+   ],
+   "jp": "「御安心ください、防御致しました。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000A2C",
+   "ptr": [
+    503,
+    2103
+   ],
+   "jp": "BG22_222",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000A38",
+   "ptr": [
+    603
+   ],
+   "jp": "VC012_000580",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000A48",
+   "ptr": [
+    623,
+    1078,
+    1333,
+    1533,
+    2283,
+    2383
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000A54",
+   "ptr": [
+    638
+   ],
+   "jp": "「反撃、発射！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000A68",
+   "ptr": [
+    698
+   ],
+   "jp": "ev24_310_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000A74",
+   "ptr": [
+    738
+   ],
+   "jp": "SE281",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000A7C",
+   "ptr": [
+    958
+   ],
+   "jp": "VC029_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000A8C",
+   "ptr": [
+    978,
+    1028,
+    1383,
+    1433,
+    1483,
+    2333
+   ],
+   "jp": "“武蔵野”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000A98",
+   "ptr": [
+    993
+   ],
+   "jp": "「砲弾、通過！　サン・マルティン、\n　該当区域から離脱しています！　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000AE8",
+   "ptr": [
+    1008
+   ],
+   "jp": "VC029_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000AF8",
+   "ptr": [
+    1043
+   ],
+   "jp": "「アデーレ様。\n　サン・マルティンはおそらく左舷後方に移動中です。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000B48",
+   "ptr": [
+    1058
+   ],
+   "jp": "VC012_000590",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000B58",
+   "ptr": [
+    1093
+   ],
+   "jp": "「七時の方向、砲撃構え！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000B74",
+   "ptr": [
+    1108
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000B7C",
+   "ptr": [
+    1143
+   ],
+   "jp": "Tf026_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000B88",
+   "ptr": [
+    1198
+   ],
+   "jp": "VC026_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000B98",
+   "ptr": [
+    1218
+   ],
+   "jp": "“品川”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000BA4",
+   "ptr": [
+    1233
+   ],
+   "jp": "『低速弾飛来！　右舷後方です。──以上！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000BD0",
+   "ptr": [
+    1313
+   ],
+   "jp": "VC012_000600",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000BE0",
+   "ptr": [
+    1348
+   ],
+   "jp": "「えっ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000BF0",
+   "ptr": [
+    1363
+   ],
+   "jp": "VC029_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000C00",
+   "ptr": [
+    1398
+   ],
+   "jp": "「恐らく、サン・マルティンは高尾の後方に移動したと\n　推測されます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000C48",
+   "ptr": [
+    1413
+   ],
+   "jp": "VC029_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000C58",
+   "ptr": [
+    1448
+   ],
+   "jp": "「しかしどうなのでしょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000C74",
+   "ptr": [
+    1463
+   ],
+   "jp": "VC029_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000C84",
+   "ptr": [
+    1498
+   ],
+   "jp": "「サン・マルティンによる砲撃の、\n　１発目と２発目の関係と、２発目と３発目の関係に、\n　何か違うものを感じております。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000D04",
+   "ptr": [
+    1513
+   ],
+   "jp": "VC012_000610",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000D14",
+   "ptr": [
+    1548
+   ],
+   "jp": "「え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000D20",
+   "ptr": [
+    1668
+   ],
+   "jp": "BG24_370B",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000D2C",
+   "ptr": [
+    1768
+   ],
+   "jp": "VC025_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000D3C",
+   "ptr": [
+    1788
+   ],
+   "jp": "“浅草”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000D48",
+   "ptr": [
+    1803
+   ],
+   "jp": "「低速弾飛来！　左舷前方、浅草正面。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000D78",
+   "ptr": [
+    1818
+   ],
+   "jp": "SE250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000D80",
+   "ptr": [
+    1868
+   ],
+   "jp": "SE277",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000D88",
+   "ptr": [
+    2263
+   ],
+   "jp": "VC012_000620",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000D98",
+   "ptr": [
+    2298
+   ],
+   "jp": "「逆側？\n　“武蔵野”さん、サン・マルティンの移動速度は？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000DD8",
+   "ptr": [
+    2313
+   ],
+   "jp": "VC029_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000DE8",
+   "ptr": [
+    2348
+   ],
+   "jp": "「全速力ならあの位置に移動するのも可能かと。\n　ですが、余波も出さずに全速で移動など、\n　できるはずが…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000E54",
+   "ptr": [
+    2363
+   ],
+   "jp": "VC012_000630",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_00.bin:000E64",
+   "ptr": [
+    2398
+   ],
+   "jp": "「もしかして…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

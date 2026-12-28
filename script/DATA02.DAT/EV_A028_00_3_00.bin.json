@@ -1,0 +1,239 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A028_00_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:000354",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:000358",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:000364",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:000370",
+   "ptr": [
+    178
+   ],
+   "jp": "SE033",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:000378",
+   "ptr": [
+    358
+   ],
+   "jp": "VC004_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:000388",
+   "ptr": [
+    378,
+    508
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:000394",
+   "ptr": [
+    393
+   ],
+   "jp": "「いきなりで悪いけど、まあ、何とかなったかな･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:0003C8",
+   "ptr": [
+    488
+   ],
+   "jp": "VC004_000430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:0003D8",
+   "ptr": [
+    523
+   ],
+   "jp": "「え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:0003E4",
+   "ptr": [
+    538
+   ],
+   "jp": "VC078_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:0003F4",
+   "ptr": [
+    558,
+    608,
+    743,
+    793
+   ],
+   "jp": "シェイクスピア",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:000404",
+   "ptr": [
+    573
+   ],
+   "jp": "「なかなか面白い術式だね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:000420",
+   "ptr": [
+    588
+   ],
+   "jp": "VC078_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:000430",
+   "ptr": [
+    623
+   ],
+   "jp": "「作家同士、と言っておこうか。\n　あの程度の表現で、相手作家が焼け落ちるとは\n　思っていないだろう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:000498",
+   "ptr": [
+    683
+   ],
+   "jp": "ev14_383B_03",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:0004A8",
+   "ptr": [
+    723
+   ],
+   "jp": "VC078_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:0004B8",
+   "ptr": [
+    758
+   ],
+   "jp": "「これが今回用意した脚本、第二悲劇“マクベス”」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:0004EC",
+   "ptr": [
+    773
+   ],
+   "jp": "VC078_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_3_00.bin:0004FC",
+   "ptr": [
+    808
+   ],
+   "jp": "「さあ、開演だよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

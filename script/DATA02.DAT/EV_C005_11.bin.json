@@ -1,0 +1,552 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C005_11.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000ACC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000AD0",
+   "ptr": [
+    58
+   ],
+   "jp": "SE198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000AD8",
+   "ptr": [
+    108
+   ],
+   "jp": "BG99_002",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000AE4",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000AF0",
+   "ptr": [
+    338,
+    2458,
+    2633
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000AF8",
+   "ptr": [
+    353
+   ],
+   "jp": "「つーわけでシロ、折角水着新調したっつーから、\n　抱き枕用のネタに写真撮ってやろうと思ったんだが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000B5C",
+   "ptr": [
+    908
+   ],
+   "jp": "ev00_005_00a_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000B6C",
+   "ptr": [
+    943
+   ],
+   "jp": "ev00_005_00a_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000B7C",
+   "ptr": [
+    978
+   ],
+   "jp": "ev00_005_00a_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000B8C",
+   "ptr": [
+    1018
+   ],
+   "jp": "ev00_005_00b_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000B9C",
+   "ptr": [
+    1053
+   ],
+   "jp": "ev00_005_00b_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000BAC",
+   "ptr": [
+    1088
+   ],
+   "jp": "ev00_005_00b_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000BBC",
+   "ptr": [
+    1128
+   ],
+   "jp": "ev00_005_00c_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000BCC",
+   "ptr": [
+    1163
+   ],
+   "jp": "ev00_005_00c_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000BDC",
+   "ptr": [
+    1198
+   ],
+   "jp": "ev00_005_00c_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000BEC",
+   "ptr": [
+    1238
+   ],
+   "jp": "ev00_005_00d_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000BFC",
+   "ptr": [
+    1273
+   ],
+   "jp": "ev00_005_00d_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000C0C",
+   "ptr": [
+    1308
+   ],
+   "jp": "ev00_005_00d_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000C1C",
+   "ptr": [
+    1348
+   ],
+   "jp": "ev00_005_00e_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000C2C",
+   "ptr": [
+    1383
+   ],
+   "jp": "ev00_005_00e_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000C3C",
+   "ptr": [
+    1418
+   ],
+   "jp": "ev00_005_00e_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000C4C",
+   "ptr": [
+    1458
+   ],
+   "jp": "ev00_005_00f_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000C5C",
+   "ptr": [
+    1493
+   ],
+   "jp": "ev00_005_00f_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000C6C",
+   "ptr": [
+    1528
+   ],
+   "jp": "ev00_005_00f_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000C7C",
+   "ptr": [
+    1568
+   ],
+   "jp": "ev00_005_00j_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000C8C",
+   "ptr": [
+    1603
+   ],
+   "jp": "ev00_005_00j_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000C9C",
+   "ptr": [
+    1638
+   ],
+   "jp": "ev00_005_00j_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000CAC",
+   "ptr": [
+    2168
+   ],
+   "jp": "ev00_005_00a_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000CBC",
+   "ptr": [
+    2208
+   ],
+   "jp": "ev00_005_00b_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000CCC",
+   "ptr": [
+    2248
+   ],
+   "jp": "ev00_005_00c_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000CDC",
+   "ptr": [
+    2288
+   ],
+   "jp": "ev00_005_00d_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000CEC",
+   "ptr": [
+    2328
+   ],
+   "jp": "ev00_005_00e_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000CFC",
+   "ptr": [
+    2368
+   ],
+   "jp": "ev00_005_00f_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000D0C",
+   "ptr": [
+    2408
+   ],
+   "jp": "ev00_005_00j_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000D1C",
+   "ptr": [
+    2473
+   ],
+   "jp": "「砂浜に穴掘って銭風呂作って何やってんのオメエ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000D50",
+   "ptr": [
+    2493,
+    2563,
+    2668
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000D5C",
+   "ptr": [
+    2508
+   ],
+   "jp": "「解らんのか？　気持ちいいんだ、小銭の感触がな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000D90",
+   "ptr": [
+    2528,
+    2598
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000D98",
+   "ptr": [
+    2543
+   ],
+   "jp": "「凄く解らないので御座るが、\n　どうしたもので御座ろうか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000DD8",
+   "ptr": [
+    2578
+   ],
+   "jp": "「──点蔵、それは貴様が貧乏だからだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000E00",
+   "ptr": [
+    2613
+   ],
+   "jp": "「言い切った！　言いきったで御座るな！？\n　トーリ殿！　何か一発！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000E48",
+   "ptr": [
+    2648
+   ],
+   "jp": "「……仕方ねえ、俺が全裸で入って\n　その小銭になすりつけてやるか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000E90",
+   "ptr": [
+    2683
+   ],
+   "jp": "「……そんなことして楽しいか貴様ら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000EB8",
+   "ptr": [
+    2703
+   ],
+   "jp": "点蔵とトーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_11.bin:000EC8",
+   "ptr": [
+    2718
+   ],
+   "jp": "「──お前だよ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

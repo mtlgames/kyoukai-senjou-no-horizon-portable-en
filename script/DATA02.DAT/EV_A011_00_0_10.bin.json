@@ -1,0 +1,374 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A011_00_0_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:00056C",
+   "ptr": [
+    43
+   ],
+   "jp": "M32",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:000570",
+   "ptr": [
+    73
+   ],
+   "jp": "BG12_168",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:00057C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:000588",
+   "ptr": [
+    198
+   ],
+   "jp": "ev12_298",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:000594",
+   "ptr": [
+    233
+   ],
+   "jp": "VC002_000640",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:0005A4",
+   "ptr": [
+    253,
+    353,
+    453,
+    773
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:0005B0",
+   "ptr": [
+    268
+   ],
+   "jp": "「平行線です。\n　貴方は、かつてのホライゾンを助けようとして、\n　きっとこう叫んだ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:000608",
+   "ptr": [
+    283
+   ],
+   "jp": "VC001_001980",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:000618",
+   "ptr": [
+    303,
+    403,
+    588,
+    723,
+    1328
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:000620",
+   "ptr": [
+    318
+   ],
+   "jp": "「『今、そこに行く』。\n　そうしたら、ホライゾンは……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:00065C",
+   "ptr": [
+    333
+   ],
+   "jp": "VC002_000650",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:00066C",
+   "ptr": [
+    368
+   ],
+   "jp": "「『来ないで』と、言ったはずです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:000690",
+   "ptr": [
+    383
+   ],
+   "jp": "VC001_001990",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:0006A0",
+   "ptr": [
+    418
+   ],
+   "jp": "「俺は……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:0006B0",
+   "ptr": [
+    433
+   ],
+   "jp": "VC002_000660",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:0006C0",
+   "ptr": [
+    468
+   ],
+   "jp": "「平行線です。平行線ゆえ、来ないでとホライゾンは\n　言います。では、共に境界線上に至るためには、\n　どのような言葉が必要なのですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:000748",
+   "ptr": [
+    528
+   ],
+   "jp": "ev12_299",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:000754",
+   "ptr": [
+    568
+   ],
+   "jp": "VC001_002000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:000764",
+   "ptr": [
+    603
+   ],
+   "jp": "「……ホライゾン。\n　過去の罪を否定するために俺は言う。\n　俺一人では救えねえんだったら……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:0007C4",
+   "ptr": [
+    663
+   ],
+   "jp": "ev12_307_03",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:0007D0",
+   "ptr": [
+    703
+   ],
+   "jp": "VC001_002010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:0007E0",
+   "ptr": [
+    738
+   ],
+   "jp": "「そこは危ねえよ。\n　だから、救いに行くけど……、\n　お前もこっちへ来い、ホライゾン」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:000838",
+   "ptr": [
+    753
+   ],
+   "jp": "VC002_000670",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:000848",
+   "ptr": [
+    788
+   ],
+   "jp": "「……ん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:000854",
+   "ptr": [
+    803
+   ],
+   "jp": "M36",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:000858",
+   "ptr": [
+    863
+   ],
+   "jp": "ev12_312",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:000864",
+   "ptr": [
+    1078
+   ],
+   "jp": "ev12_317_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:000870",
+   "ptr": [
+    1113
+   ],
+   "jp": "ev12_317_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:00087C",
+   "ptr": [
+    1308
+   ],
+   "jp": "VC001_002020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_10.bin:00088C",
+   "ptr": [
+    1343
+   ],
+   "jp": "「…………！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

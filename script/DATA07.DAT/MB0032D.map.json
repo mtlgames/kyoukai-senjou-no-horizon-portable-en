@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0032D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0032D.map:000020",
+   "ptr": [],
+   "jp": "英国究極ボス\"詩人の活動\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0032D.map:000060",
+   "ptr": [],
+   "jp": "「ジョンソンが新しい詩作を考えている。\\n　話を聞いて、彼の言語野を刺激して欲しいが、\\n　戦闘になるのは確実なので\\n　覚悟して臨まれたし」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

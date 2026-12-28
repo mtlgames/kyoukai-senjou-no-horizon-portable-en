@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_06_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_01.bin:00023C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_01.bin:000240",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_01.bin:00024C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_01.bin:000258",
+   "ptr": [
+    303
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_01.bin:000260",
+   "ptr": [
+    318
+   ],
+   "jp": "「──で、“提督”、こんなもんでいい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_01.bin:00028C",
+   "ptr": [
+    338,
+    488
+   ],
+   "jp": "提督",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_01.bin:000294",
+   "ptr": [
+    353
+   ],
+   "jp": "「俺、こんな弱かったっけ……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_01.bin:0002B8",
+   "ptr": [
+    453
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_01.bin:0002C0",
+   "ptr": [
+    468
+   ],
+   "jp": "「うわ、男の見栄張り。格好悪いわよ？　大丈夫？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_3_01.bin:0002F4",
+   "ptr": [
+    503
+   ],
+   "jp": "「いや、そうじゃねえだろ。\n　──もうちょっと設定直すかなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

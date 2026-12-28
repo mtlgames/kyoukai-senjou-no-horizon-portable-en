@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_11_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_11_1_01.bin:000154",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_1_01.bin:000158",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_1_01.bin:000164",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_1_01.bin:000170",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_1_01.bin:000178",
+   "ptr": [
+    258
+   ],
+   "jp": "「──はい、皆、お疲れ様でした」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_1_01.bin:00019C",
+   "ptr": [
+    293
+   ],
+   "jp": "「IZUMOの方からもいろいろ報告が来てて、\n　成果が認められてます。\n　いい仕事、どうも有り難う御座いました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_50_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_50_4_01.bin:00039C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_50_4_01.bin:0003A0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG22_329",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_50_4_01.bin:0003AC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_50_4_01.bin:0003B8",
+   "ptr": [
+    303,
+    588,
+    643,
+    773,
+    863
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_50_4_01.bin:0003C0",
+   "ptr": [
+    318
+   ],
+   "jp": "「ふう、……そういうわけで、\n　何とか鎮めることができましたね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_50_4_01.bin:000404",
+   "ptr": [
+    338,
+    738,
+    828
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_50_4_01.bin:00040C",
+   "ptr": [
+    353
+   ],
+   "jp": "「これで土地神も、納得行ったってところかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_50_4_01.bin:00043C",
+   "ptr": [
+    433,
+    528
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_50_4_01.bin:00044C",
+   "ptr": [
+    448
+   ],
+   "jp": "「智、ちょっと、ちょっと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_50_4_01.bin:000468",
+   "ptr": [
+    543
+   ],
+   "jp": "「……土地神って、あれ、嘘ですわよね？\n　今回のマジに亡霊でしたわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_50_4_01.bin:0004B4",
+   "ptr": [
+    603
+   ],
+   "jp": "「あー、一応、土地神の苦情関係なのは本当ですよ？\n　それのバックアップで亡霊が出てきたわけなので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_50_4_01.bin:000518",
+   "ptr": [
+    658
+   ],
+   "jp": "「どちらにしろ、土地神が騒ぐというのは、\n　三河全域がまだまだ収まっていないということです。\n　気長な整調作業が必要そうですね。それには──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_50_4_01.bin:0005A8",
+   "ptr": [
+    753
+   ],
+   "jp": "「浅間ー？　ミトツダイラ？\n　どうせなら土地神の神社に挨拶しに行かない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_50_4_01.bin:0005F4",
+   "ptr": [
+    788
+   ],
+   "jp": "「……私が言おうとした正解を、\n　喜美は気楽に言いますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_50_4_01.bin:000630",
+   "ptr": [
+    843
+   ],
+   "jp": "「は？　どういうこと？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_50_4_01.bin:00064C",
+   "ptr": [
+    878
+   ],
+   "jp": "「いつものことです。\n　──じゃあ行きましょうか、いつも通りに」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

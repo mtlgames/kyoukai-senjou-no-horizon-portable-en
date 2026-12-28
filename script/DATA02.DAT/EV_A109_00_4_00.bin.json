@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_00_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_00.bin:0001B0",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_00.bin:0001B4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_221",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_00.bin:0001C0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_00.bin:0001CC",
+   "ptr": [
+    243,
+    373
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_00.bin:0001DC",
+   "ptr": [
+    258
+   ],
+   "jp": "「ハイ、それじゃ皆、また猫が逃げたっぽいから、\n　聞き込みしながら探してくれる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_00.bin:000230",
+   "ptr": [
+    338
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_00.bin:00023C",
+   "ptr": [
+    353
+   ],
+   "jp": "「何だかまた見つからない気がするんだけどー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_00.bin:00026C",
+   "ptr": [
+    388
+   ],
+   "jp": "「それはそれで依頼だからね。\n　──ハイ皆、ダッシュ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

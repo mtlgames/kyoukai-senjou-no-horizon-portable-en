@@ -1,0 +1,393 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C010_05.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:0006EC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:0006F0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_221",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:0006FC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000708",
+   "ptr": [
+    303,
+    393,
+    448,
+    633,
+    1098,
+    1228,
+    1433,
+    1678,
+    1713
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000718",
+   "ptr": [
+    318
+   ],
+   "jp": "「んー……。何だか、自由時間とは言え、\n　倫敦に降りてみると微妙に緊張しますわね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000770",
+   "ptr": [
+    338
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:00077C",
+   "ptr": [
+    353
+   ],
+   "jp": "「まあ、確かに自然公園の木々を伐採した屋根に\n　丸太叩き込んだりがありましたから、\n　ミトツダイラ様を記憶している輩も多いかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:0007FC",
+   "ptr": [
+    408
+   ],
+   "jp": "「そ、そう言われると確かに厳しい立場ですわね、\n　私……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000838",
+   "ptr": [
+    463
+   ],
+   "jp": "「……と、あら？　あれは──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000858",
+   "ptr": [
+    563,
+    598,
+    688
+   ],
+   "jp": "ウオルシンガム",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000868",
+   "ptr": [
+    578
+   ],
+   "jp": "「……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000874",
+   "ptr": [
+    613
+   ],
+   "jp": "「Hello……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000888",
+   "ptr": [
+    648
+   ],
+   "jp": "「Jud.、──御機嫌よう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:0008A4",
+   "ptr": [
+    703
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:0008B4",
+   "ptr": [
+    873,
+    1623
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:0008BC",
+   "ptr": [
+    888
+   ],
+   "jp": "「──何あれ？　監視に来たのかしら？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:0008E4",
+   "ptr": [
+    968,
+    1003,
+    1323,
+    1378
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:0008EC",
+   "ptr": [
+    983
+   ],
+   "jp": "「いや、そうじゃねえだろ。たまたま見かけたんで、\n　こっちに挨拶、そんな感じだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000940",
+   "ptr": [
+    1018
+   ],
+   "jp": "「良かったなネイト、どーでもいい相手、\n　ってんじゃなくて、敵意残ってる相手、\n　ってのでもなくて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:0009A4",
+   "ptr": [
+    1113
+   ],
+   "jp": "「……Jud.、少なくとも、戦った当人同士、\n　警戒する間柄になってなくて良かったですわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:0009FC",
+   "ptr": [
+    1193
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000A08",
+   "ptr": [
+    1208
+   ],
+   "jp": "「ミトツダイラさんの方からは、\n　警戒心が無いんですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000A44",
+   "ptr": [
+    1243
+   ],
+   "jp": "「油断はしてませんけど、\n　──最終的には勝ちましたもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000A80",
+   "ptr": [
+    1338
+   ],
+   "jp": "「あー、だったらここ歩くときも、\n　もうちょい堂々な？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000ABC",
+   "ptr": [
+    1393
+   ],
+   "jp": "「俺の護衛は騎士のオメエなんだから、\n　オメエが緊張してるとこっちも警戒しちまう。\n　──楽しく行こうぜ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000B28",
+   "ptr": [
+    1448
+   ],
+   "jp": "「──Jud.、何かあったら私が動けばいいだけです\n　ものね。即座の判断が出来ない狼ではありませんわ。\n　我が王の前、楽しく行きましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000BB0",
+   "ptr": [
+    1528
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000BB8",
+   "ptr": [
+    1543
+   ],
+   "jp": "「フフ、じゃあ、まずは何処かで肉料理？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000BE4",
+   "ptr": [
+    1638
+   ],
+   "jp": "「焼き肉は場所選ばないと\n　とんでもないもの食わされるわよ……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000C28",
+   "ptr": [
+    1693
+   ],
+   "jp": "「だったら、屋台回りで、馴染みの噴水に行きましょう。\n　柑橘系は駄目ですけど、祭が過ぎた今でも\n　いろいろな料理の匂いがしてますわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_05.bin:000CAC",
+   "ptr": [
+    1728
+   ],
+   "jp": "「噴水の縁に座って、一息を過ごしたいですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

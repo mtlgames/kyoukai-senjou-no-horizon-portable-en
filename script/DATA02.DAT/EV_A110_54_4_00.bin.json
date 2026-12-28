@@ -1,0 +1,115 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_54_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_00.bin:0001EC",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_00.bin:0001F0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG20_124_6",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_00.bin:0001FC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_00.bin:000208",
+   "ptr": [
+    243
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_00.bin:000218",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、今日は社会見学の一環として、\n　暫定議員相手のディベートよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_00.bin:000260",
+   "ptr": [
+    398
+   ],
+   "jp": "正信",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_00.bin:000268",
+   "ptr": [
+    413
+   ],
+   "jp": "「──そういうことだ。\n　訓練の一環として行って欲しい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_00.bin:0002A4",
+   "ptr": [
+    433
+   ],
+   "jp": "小西",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_54_4_00.bin:0002AC",
+   "ptr": [
+    448
+   ],
+   "jp": "「そうですな。私達としても学生の方々と話が\n　出来るのはなかなか無い機会。\n　お互い、いい経験を……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

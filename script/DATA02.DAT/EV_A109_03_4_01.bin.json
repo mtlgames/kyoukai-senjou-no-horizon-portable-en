@@ -1,0 +1,228 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_03_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:000414",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:000418",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_221",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:000424",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:000430",
+   "ptr": [
+    243,
+    928
+   ],
+   "jp": "キャベンディッシュ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:000444",
+   "ptr": [
+    258
+   ],
+   "jp": "「──皆さん、練習の方、お疲れ様でした。\n　部長がいつもの店を予約してますので、\n　今日は焼き肉ということでおつきあい下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:0004C4",
+   "ptr": [
+    338,
+    628,
+    698
+   ],
+   "jp": "ドレイク",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:0004D0",
+   "ptr": [
+    353
+   ],
+   "jp": "「おーい、行くぞお前ら。\n　キャンセル出ると俺が怒られるから全員出席な」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:00051C",
+   "ptr": [
+    433
+   ],
+   "jp": "ホーキンス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:000528",
+   "ptr": [
+    448
+   ],
+   "jp": "「……完全に体育会系ですが、\n　これもまた、悪くはないものです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:00056C",
+   "ptr": [
+    593,
+    663
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:000574",
+   "ptr": [
+    608
+   ],
+   "jp": "「しかしまあ、\n　まさかあの倫敦戦からこうなるとは\n　思わなかったわ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:0005C0",
+   "ptr": [
+    643
+   ],
+   "jp": "「食われなくて良かったな。\n　──国の方針ってのは面倒でかなわねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:000608",
+   "ptr": [
+    678
+   ],
+   "jp": "「アンタが焼き肉誘うのは国の方針？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:000630",
+   "ptr": [
+    713
+   ],
+   "jp": "「いや、単なる空腹。──俺のな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:000654",
+   "ptr": [
+    833,
+    983
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:00065C",
+   "ptr": [
+    848
+   ],
+   "jp": "「体育会系かー。\n　……うちも騒いだ後は皆で食事だったりするから、\n　そっち系かなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:0006B4",
+   "ptr": [
+    943
+   ],
+   "jp": "「打ち上げでも騒ぐから、苦労しますよねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_01.bin:0006E4",
+   "ptr": [
+    998
+   ],
+   "jp": "「あー、御免、\n　どっちかっていうと\n　騒ぎに荷担する方だからねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

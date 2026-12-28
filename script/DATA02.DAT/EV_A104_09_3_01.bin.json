@@ -1,0 +1,115 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_09_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_09_3_01.bin:0001EC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_3_01.bin:0001F0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_3_01.bin:0001FC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_3_01.bin:000208",
+   "ptr": [
+    243
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_3_01.bin:000210",
+   "ptr": [
+    258
+   ],
+   "jp": "「よし、……と。これで、安芸までに大体が揃う目処が\n　ついたと思います。あと、もうちょっと詰めて、\n　交換するところは一気に交換ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_3_01.bin:000298",
+   "ptr": [
+    338
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_3_01.bin:0002A0",
+   "ptr": [
+    353
+   ],
+   "jp": "「なかなかやることあるわねえ……。\n　でももうちょっとで祭なら、頑張らないとね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_3_01.bin:0002F4",
+   "ptr": [
+    433
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_3_01.bin:000304",
+   "ptr": [
+    448
+   ],
+   "jp": "「あら、\n　直政の乗ってる廃棄用の輸送艦が来てますわね？\n　そろそろ退出の時間ですわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

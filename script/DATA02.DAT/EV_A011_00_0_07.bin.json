@@ -1,0 +1,190 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A011_00_0_07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_07.bin:000244",
+   "ptr": [
+    43
+   ],
+   "jp": "M34",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_07.bin:000248",
+   "ptr": [
+    73
+   ],
+   "jp": "BG12_168",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_07.bin:000254",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_07.bin:000260",
+   "ptr": [
+    298
+   ],
+   "jp": "VC001_001770",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_07.bin:000270",
+   "ptr": [
+    318,
+    418,
+    518
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_07.bin:000278",
+   "ptr": [
+    333
+   ],
+   "jp": "「オマエは俺に何も出来ねえと思ってるよな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_07.bin:0002A4",
+   "ptr": [
+    348
+   ],
+   "jp": "VC002_000470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_07.bin:0002B4",
+   "ptr": [
+    368,
+    468
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_07.bin:0002C0",
+   "ptr": [
+    383
+   ],
+   "jp": "「貴方には出来ることがあります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_07.bin:0002E4",
+   "ptr": [
+    398
+   ],
+   "jp": "VC001_001780",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_07.bin:0002F4",
+   "ptr": [
+    433
+   ],
+   "jp": "「オマエと俺の納得はどこにもないだろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_07.bin:000320",
+   "ptr": [
+    448
+   ],
+   "jp": "VC002_000480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_07.bin:000330",
+   "ptr": [
+    483
+   ],
+   "jp": "「平行線ですね。だから、ホライゾンは言います。\n　……ホライゾンは\n　お互いの納得の位置を知っていると」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_07.bin:000398",
+   "ptr": [
+    498
+   ],
+   "jp": "VC001_001790",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_07.bin:0003A8",
+   "ptr": [
+    533
+   ],
+   "jp": "「それは、どこだいホライゾン？\n　平行線の俺たちが、共に納得できる位置は、\n　一体どこにある？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

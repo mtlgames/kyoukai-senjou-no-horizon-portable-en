@@ -1,0 +1,2592 @@
+{
+ "sources": [
+  "DATA02.DAT/SPT_G007_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:005EA8",
+   "ptr": [
+    2573
+   ],
+   "jp": "VC007_000590",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:005EB8",
+   "ptr": [
+    2588
+   ],
+   "jp": "「新年になったか。\n　……幸あれと言うべきかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:005EEC",
+   "ptr": [
+    2673,
+    2773,
+    2873,
+    2973,
+    3073,
+    3173,
+    3273,
+    3373,
+    3473,
+    3573,
+    3673,
+    3773,
+    3873,
+    3973,
+    4073,
+    4173,
+    4273,
+    4373,
+    4473,
+    4573,
+    4673,
+    4773,
+    4873,
+    4973,
+    5073,
+    5173,
+    5273,
+    5373,
+    5473,
+    5573,
+    5673,
+    5773,
+    5873,
+    5973,
+    6073,
+    6213,
+    6353,
+    6493,
+    6633,
+    6773,
+    6913,
+    7053,
+    7193,
+    7473,
+    7613,
+    7753,
+    7893,
+    8033,
+    8173,
+    8313,
+    8453,
+    8593,
+    8733,
+    8873,
+    8973,
+    9073,
+    9173,
+    9273,
+    9473,
+    9573,
+    9673,
+    9873,
+    9973,
+    10073,
+    10173,
+    10273,
+    10373,
+    10473,
+    10573,
+    10673,
+    10773,
+    10873,
+    10973,
+    11073,
+    11173,
+    11273,
+    11373,
+    11473,
+    11573,
+    11673,
+    11773,
+    11873,
+    12753,
+    12813,
+    12873,
+    12933,
+    12993,
+    13053,
+    13113,
+    13173,
+    13233,
+    13268,
+    13423,
+    13573,
+    13683,
+    13833,
+    13983,
+    14093,
+    14243,
+    14393,
+    14503,
+    14653,
+    14803,
+    14913,
+    15063,
+    15213,
+    15323,
+    15473,
+    15623,
+    15733,
+    15883,
+    16033,
+    16143,
+    16293,
+    16443,
+    16553,
+    16703,
+    16853,
+    16963,
+    17113,
+    17263,
+    17373,
+    17523,
+    17673,
+    17783,
+    17933,
+    18083,
+    18193,
+    18343,
+    18493,
+    18603,
+    18753,
+    18903,
+    19013,
+    19163,
+    19313,
+    19423,
+    19573,
+    19723,
+    19833,
+    19983,
+    20133,
+    20243,
+    20393,
+    20543,
+    20653,
+    20803,
+    20953,
+    21063,
+    21163,
+    21263,
+    21323,
+    21423,
+    21523,
+    21583,
+    21683,
+    21783,
+    21843,
+    21943,
+    22043,
+    22103,
+    22203,
+    22303,
+    22363,
+    22463,
+    22563,
+    22623,
+    22723,
+    22823,
+    22883,
+    22983,
+    23083,
+    23143,
+    23243,
+    23343,
+    23403,
+    23503,
+    23603,
+    23663,
+    23763,
+    23863,
+    23923,
+    24023,
+    24123,
+    24183
+   ],
+   "jp": "VC007_000610",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:005EFC",
+   "ptr": [
+    2688
+   ],
+   "jp": "「……いい朝だ。\n　今日で一月の半ばとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:005F2C",
+   "ptr": [
+    2788
+   ],
+   "jp": "「……いい朝だ。\n　今日で一月の終わりとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:005F5C",
+   "ptr": [
+    2888
+   ],
+   "jp": "「……いい朝だ。\n　……今日で二月となる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:005F88",
+   "ptr": [
+    2988
+   ],
+   "jp": "「……いい朝だ。\n　今日で二月の半ばとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:005FB8",
+   "ptr": [
+    3088
+   ],
+   "jp": "「……いい朝だ。\n　今日で二月の終わりとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:005FE8",
+   "ptr": [
+    3188
+   ],
+   "jp": "「……いい朝だ。\n　……今日で三月となる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006014",
+   "ptr": [
+    3288
+   ],
+   "jp": "「……いい朝だ。\n　今日で三月の半ばとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006044",
+   "ptr": [
+    3388
+   ],
+   "jp": "「……いい朝だ。\n　今日で三月の終わりとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006074",
+   "ptr": [
+    3488
+   ],
+   "jp": "「……いい朝だ。\n　……今日で四月となる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0060A0",
+   "ptr": [
+    3588
+   ],
+   "jp": "「……いい朝だ。\n　今日で四月の半ばとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0060D0",
+   "ptr": [
+    3688
+   ],
+   "jp": "「……いい朝だ。\n　今日で四月の終わりとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006100",
+   "ptr": [
+    3788
+   ],
+   "jp": "「……いい朝だ。\n　……今日で五月となる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00612C",
+   "ptr": [
+    3888
+   ],
+   "jp": "「……いい朝だ。\n　今日で五月の半ばとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00615C",
+   "ptr": [
+    3988
+   ],
+   "jp": "「……いい朝だ。\n　今日で五月の終わりとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00618C",
+   "ptr": [
+    4088
+   ],
+   "jp": "「……いい朝だ。\n　……今日で六月となる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0061B8",
+   "ptr": [
+    4188
+   ],
+   "jp": "「……いい朝だ。\n　今日で六月の半ばとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0061E8",
+   "ptr": [
+    4288
+   ],
+   "jp": "「……いい朝だ。\n　今日で六月の終わりとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006218",
+   "ptr": [
+    4388
+   ],
+   "jp": "「……いい朝だ。\n　……今日で七月となる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006244",
+   "ptr": [
+    4488
+   ],
+   "jp": "「……いい朝だ。\n　今日で七月の半ばとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006274",
+   "ptr": [
+    4588
+   ],
+   "jp": "「……いい朝だ。\n　今日で七月の終わりとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0062A4",
+   "ptr": [
+    4688
+   ],
+   "jp": "「……いい朝だ。\n　……今日で八月となる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0062D0",
+   "ptr": [
+    4788
+   ],
+   "jp": "「……いい朝だ。\n　今日で八月の半ばとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006300",
+   "ptr": [
+    4888
+   ],
+   "jp": "「……いい朝だ。\n　今日で八月の終わりとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006330",
+   "ptr": [
+    4988
+   ],
+   "jp": "「……いい朝だ。\n　……今日で九月となる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00635C",
+   "ptr": [
+    5088
+   ],
+   "jp": "「……いい朝だ。\n　今日で九月の半ばとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00638C",
+   "ptr": [
+    5188
+   ],
+   "jp": "「……いい朝だ。\n　今日で九月の終わりとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0063BC",
+   "ptr": [
+    5288
+   ],
+   "jp": "「……いい朝だ。\n　……今日で十月となる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0063E8",
+   "ptr": [
+    5388
+   ],
+   "jp": "「……いい朝だ。\n　今日で十月の半ばとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006418",
+   "ptr": [
+    5488
+   ],
+   "jp": "「……いい朝だ。\n　今日で十月の終わりとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006448",
+   "ptr": [
+    5588
+   ],
+   "jp": "「……いい朝だ。\n　……今日で十一月となる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006478",
+   "ptr": [
+    5688
+   ],
+   "jp": "「……いい朝だ。\n　今日で十一月の半ばとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0064A8",
+   "ptr": [
+    5788
+   ],
+   "jp": "「……いい朝だ。\n　今日で十一月の終わりとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0064DC",
+   "ptr": [
+    5888
+   ],
+   "jp": "「……いい朝だ。\n　……今日で十二月となる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00650C",
+   "ptr": [
+    5988
+   ],
+   "jp": "「……いい朝だ。\n　今日で十二月の半ばとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00653C",
+   "ptr": [
+    6088
+   ],
+   "jp": "「……いい朝だ。\n　今日で十二月の終わりとなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006570",
+   "ptr": [
+    6228
+   ],
+   "jp": "「……いい朝だ。\n　聖誕祭が近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006598",
+   "ptr": [
+    6368
+   ],
+   "jp": "「……いい朝だ。\n　海水浴の時期が近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0065C4",
+   "ptr": [
+    6508
+   ],
+   "jp": "「……いい朝だ。\n　聖バレンタインが近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0065F4",
+   "ptr": [
+    6648
+   ],
+   "jp": "「……いい朝だ。\n　ホワイトデーが近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006620",
+   "ptr": [
+    6788
+   ],
+   "jp": "「……いい朝だ。\n　新年が近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006644",
+   "ptr": [
+    6928
+   ],
+   "jp": "「……いい朝だ。\n　春期学園祭が近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006670",
+   "ptr": [
+    7068
+   ],
+   "jp": "「……いい朝だ。\n　学園祭が近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006698",
+   "ptr": [
+    7208
+   ],
+   "jp": "「……いい朝だ。\n　体育祭が近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0066C0",
+   "ptr": [
+    7333
+   ],
+   "jp": "VC007_000630",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0066D0",
+   "ptr": [
+    7348
+   ],
+   "jp": "「……いい朝だ。\n　身体測定が近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0066F8",
+   "ptr": [
+    7488
+   ],
+   "jp": "「……いい朝だ。\n　一学期中間テストが近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006728",
+   "ptr": [
+    7628
+   ],
+   "jp": "「……いい朝だ。\n　二学期中間テストが近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006758",
+   "ptr": [
+    7768
+   ],
+   "jp": "「……いい朝だ。\n　一学期末テストが近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006788",
+   "ptr": [
+    7908
+   ],
+   "jp": "「……いい朝だ。\n　二学期末テストが近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0067B8",
+   "ptr": [
+    8048
+   ],
+   "jp": "「……いい朝だ。\n　三学期末テストが近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0067E8",
+   "ptr": [
+    8188
+   ],
+   "jp": "「……いい朝だ。\n　……夏休みが近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006814",
+   "ptr": [
+    8328
+   ],
+   "jp": "「……いい朝だ。\n　冬休みが近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00683C",
+   "ptr": [
+    8468
+   ],
+   "jp": "「……いい朝だ。\n　春休みが近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006864",
+   "ptr": [
+    8608
+   ],
+   "jp": "「……いい朝だ。\n　夏休み終了が近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006890",
+   "ptr": [
+    8748
+   ],
+   "jp": "「……いい朝だ。\n　冬休み終了が近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0068BC",
+   "ptr": [
+    8888
+   ],
+   "jp": "「……いい朝だ。\n　春休み終了が近いぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0068E8",
+   "ptr": [
+    8988
+   ],
+   "jp": "「……いい朝だ。\n　今日は聖誕祭だぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006924",
+   "ptr": [
+    9088
+   ],
+   "jp": "「……いい朝だ。\n　今日から海水浴が可能だぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006968",
+   "ptr": [
+    9188
+   ],
+   "jp": "「……いい朝だ。\n　今日は聖バレンタインだぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0069AC",
+   "ptr": [
+    9288
+   ],
+   "jp": "「……いい朝だ。\n　今日はホワイトデーだぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0069F0",
+   "ptr": [
+    9373
+   ],
+   "jp": "VC007_000600",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006A00",
+   "ptr": [
+    9388
+   ],
+   "jp": "「……いい朝だ。\n　新年だ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006A34",
+   "ptr": [
+    9488
+   ],
+   "jp": "「……いい朝だ。\n　今日から春期学園祭だぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006A78",
+   "ptr": [
+    9588
+   ],
+   "jp": "「……いい朝だ。\n　今日から学園祭だぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006AB8",
+   "ptr": [
+    9688
+   ],
+   "jp": "「……いい朝だ。\n　今日から体育祭だぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006AF8",
+   "ptr": [
+    9773
+   ],
+   "jp": "VC007_000640",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006B08",
+   "ptr": [
+    9788
+   ],
+   "jp": "「……いい朝だ。\n　今日は身体測定だぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006B48",
+   "ptr": [
+    9888
+   ],
+   "jp": "「……いい朝だ。\n　今日から一学期の中間テストだぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006B94",
+   "ptr": [
+    9988
+   ],
+   "jp": "「……いい朝だ。\n　今日から二学期の中間テストだぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006BE0",
+   "ptr": [
+    10088
+   ],
+   "jp": "「……いい朝だ。\n　今日から一学期の期末テストだぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006C2C",
+   "ptr": [
+    10188
+   ],
+   "jp": "「……いい朝だ。\n　今日から二学期の期末テストだぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006C78",
+   "ptr": [
+    10288
+   ],
+   "jp": "「……いい朝だ。\n　今日から三学期の期末テストだぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006CC4",
+   "ptr": [
+    10388
+   ],
+   "jp": "「……いい朝だ。\n　今日から夏休みだぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006D04",
+   "ptr": [
+    10488
+   ],
+   "jp": "「……いい朝だ。\n　今日から冬休みだぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006D44",
+   "ptr": [
+    10588
+   ],
+   "jp": "「……いい朝だ。\n　今日から春休みだぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006D84",
+   "ptr": [
+    10688
+   ],
+   "jp": "「……いい朝だ。\n　今日で夏休み終了だぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006DC4",
+   "ptr": [
+    10788
+   ],
+   "jp": "「……いい朝だ。\n　今日で冬休み終了だぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006E04",
+   "ptr": [
+    10888
+   ],
+   "jp": "「……いい朝だ。\n　今日で春休みも終了だぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006E48",
+   "ptr": [
+    10988
+   ],
+   "jp": "「……いい朝だ。\n　今日は冬至だそうだな。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006E88",
+   "ptr": [
+    11088
+   ],
+   "jp": "「……いい朝だ。\n　今日は立春だそうだな。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006EC8",
+   "ptr": [
+    11188
+   ],
+   "jp": "「……いい朝だ。\n　今日は夏至だそうだな。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006F08",
+   "ptr": [
+    11288
+   ],
+   "jp": "「……いい朝だ。\n　今日は立秋だそうだな。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006F48",
+   "ptr": [
+    11388
+   ],
+   "jp": "「……いい朝だ。\n　今日は七草だそうだな。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006F88",
+   "ptr": [
+    11488
+   ],
+   "jp": "「……いい朝だ。\n　今日は節分だそうだな。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:006FC8",
+   "ptr": [
+    11588
+   ],
+   "jp": "「……いい朝だ。\n　今日はひな祭りだそうだな。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00700C",
+   "ptr": [
+    11688
+   ],
+   "jp": "「……いい朝だ。\n　今日はこどもの日だそうだな。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007054",
+   "ptr": [
+    11788
+   ],
+   "jp": "「……いい朝だ。\n　今日は海開きだぞ。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007090",
+   "ptr": [
+    11888
+   ],
+   "jp": "「……いい朝だ。\n　今日は星祭りだそうだな。\n　一応貴様に幸あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0070D4",
+   "ptr": [
+    11973,
+    12033,
+    12133,
+    12193,
+    12293,
+    12353,
+    12453,
+    12553,
+    12613
+   ],
+   "jp": "VC007_000650",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0070E4",
+   "ptr": [
+    11988
+   ],
+   "jp": "「……いい朝だ。\n　食料が残り30%を切ったぞ。\n　……反省の用意は良いか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007130",
+   "ptr": [
+    12048
+   ],
+   "jp": "「……いい朝だ。\n　食料が残り15%を切ったぞ。\n　……反省の用意は良いか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00717C",
+   "ptr": [
+    12148
+   ],
+   "jp": "「……いい朝だ。\n　水が残り30%を切ったぞ。\n　……反省の用意は良いか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0071C8",
+   "ptr": [
+    12208
+   ],
+   "jp": "「……いい朝だ。\n　水が残り15%を切ったぞ。\n　……反省の用意は良いか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007214",
+   "ptr": [
+    12308
+   ],
+   "jp": "「……いい朝だ。\n　燃料が残り30%を切ったぞ。\n　……反省の用意は良いか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007260",
+   "ptr": [
+    12368
+   ],
+   "jp": "「……いい朝だ。\n　燃料が残り15%を切ったぞ。\n　……反省の用意は良いか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0072AC",
+   "ptr": [
+    12468
+   ],
+   "jp": "「……いい朝だ。\n　艦の耐久度が50%を切ったぞ。\n　……反省の用意は良いか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0072FC",
+   "ptr": [
+    12568
+   ],
+   "jp": "「……いい朝だ。\n　艦の耐久度が30%を切ったぞ。\n　……反省の用意は良いか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00734C",
+   "ptr": [
+    12628
+   ],
+   "jp": "「……いい朝だ。\n　艦の耐久度が15%を切ったぞ。\n　……反省の用意は良いか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00739C",
+   "ptr": [
+    12768
+   ],
+   "jp": "「……いい朝だ。\n　絶好の姉日和だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0073C4",
+   "ptr": [
+    12828
+   ],
+   "jp": "「……いい朝だ。\n　装備を干さねばな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0073EC",
+   "ptr": [
+    12888
+   ],
+   "jp": "「……いい朝だ。\n　メシも美味いな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007414",
+   "ptr": [
+    12948
+   ],
+   "jp": "「……いい朝だ。\n　朝から鳥が元気だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007440",
+   "ptr": [
+    13008
+   ],
+   "jp": "「……いい朝だ。\n　こういう日が続けばいい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007470",
+   "ptr": [
+    13068
+   ],
+   "jp": "「……いい朝だ。\n　平和であるな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007494",
+   "ptr": [
+    13128
+   ],
+   "jp": "「……いい朝だ。\n　他に言う事があるか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0074C0",
+   "ptr": [
+    13188
+   ],
+   "jp": "「……いい朝だ。\n　姉を探しに行かねばな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0074F0",
+   "ptr": [
+    13248
+   ],
+   "jp": "「……いい朝だ。\n　フェードアウトしそうなくらいだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007528",
+   "ptr": [
+    13283
+   ],
+   "jp": "「……いい朝だ。\n　一応貴様に幸あれ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007554",
+   "ptr": [
+    13438
+   ],
+   "jp": "「……いい朝だ。\n　三河は怪異が盛んだそうだな。\n　それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007598",
+   "ptr": [
+    13588
+   ],
+   "jp": "「……いい朝だ。\n　三河では運送のバイトが増えるのだ。\n　それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0075E4",
+   "ptr": [
+    13698
+   ],
+   "jp": "「……いい朝だ。\n　三河でも朝は変わらない。\n　これもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007624",
+   "ptr": [
+    13848
+   ],
+   "jp": "「……いい朝だ。\n　堺は中東らしい賑やかな街だな。\n　それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00766C",
+   "ptr": [
+    13998
+   ],
+   "jp": "「……いい朝だ。\n　堺では中東の文化が主体だな。\n　そえもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0076B0",
+   "ptr": [
+    14108
+   ],
+   "jp": "「……いい朝だ。\n　堺もまた朝はすがすがしい。\n　これもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0076F4",
+   "ptr": [
+    14258
+   ],
+   "jp": "「……いい朝だ。\n　讃岐は麦食が基本だな。\n　それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007734",
+   "ptr": [
+    14408
+   ],
+   "jp": "「……いい朝だ。\n　讃岐は聖譜記述だと未開だが、朝は変わらぬ。\n　これもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007788",
+   "ptr": [
+    14518
+   ],
+   "jp": "「……いい朝だ。\n　讃岐の朝日はいつもと逆から昇る感覚があるな。\n　それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0077DC",
+   "ptr": [
+    14668
+   ],
+   "jp": "「……いい朝だ。\n　安芸は旧派の聖地で堅苦しいが、\n　まあ、それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007828",
+   "ptr": [
+    14818
+   ],
+   "jp": "「……いい朝だ。\n　安芸は旧派にとってはフォローが利いているな。\n　これもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00787C",
+   "ptr": [
+    14928
+   ],
+   "jp": "「……いい朝だ。\n　安芸はいつもいい朝だな。\n　それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0078BC",
+   "ptr": [
+    15078
+   ],
+   "jp": "「……いい朝だ。\n　種子島の朝はすがすがしいな。\n　それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007900",
+   "ptr": [
+    15228
+   ],
+   "jp": "「……いい朝だ。\n　種子島は空気がいい。\n　これもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00793C",
+   "ptr": [
+    15338
+   ],
+   "jp": "「……いい朝だ。\n　種子島の空は流れが良いな。\n　これもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007980",
+   "ptr": [
+    15488
+   ],
+   "jp": "「……いい朝だ。\n　平戸は結構蒸し暑くてな。\n　まあ、それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0079C8",
+   "ptr": [
+    15638
+   ],
+   "jp": "「……いい朝だ。\n　平戸は人通りが多くてやりにくいな。\n　まあ、それもまた一興か」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007A1C",
+   "ptr": [
+    15748
+   ],
+   "jp": "「……いい朝だ。\n　平戸は旧派が結構多いな。\n　それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007A5C",
+   "ptr": [
+    15898
+   ],
+   "jp": "「……いい朝だ。\n　下関は霊場の一つだな。\n　それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007A9C",
+   "ptr": [
+    16048
+   ],
+   "jp": "「……いい朝だ。\n　下関は辛い料理が多いな。\n　それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007ADC",
+   "ptr": [
+    16158
+   ],
+   "jp": "「……いい朝だ。\n　下関の海は激しいな。\n　それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007B18",
+   "ptr": [
+    16308
+   ],
+   "jp": "「……いい朝だ。\n　英国は異端の土地か……。\n　それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007B58",
+   "ptr": [
+    16458
+   ],
+   "jp": "「……いい朝だ。\n　英国。異端。素晴らしいな。\n　これもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007B9C",
+   "ptr": [
+    16568
+   ],
+   "jp": "「……いい朝だ。\n　英国は食事が粗っぽいが、\n　それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007BDC",
+   "ptr": [
+    16718
+   ],
+   "jp": "「……いい朝だ。\n　IZUMOは空気が静かだな。\n　それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007C1C",
+   "ptr": [
+    16868
+   ],
+   "jp": "「……いい朝だ。\n　IZUMOは航空艦の行き来が多い土地だ。\n　それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007C68",
+   "ptr": [
+    16978
+   ],
+   "jp": "「……いい朝だ。\n　IZUMOではつい外に飛び出してしまうな。\n　まあ、それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007CBC",
+   "ptr": [
+    17128
+   ],
+   "jp": "「……いい朝だ。\n　ここは魔女共の土地か……。\n　それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007D00",
+   "ptr": [
+    17278
+   ],
+   "jp": "「……いい朝だ。\n　魔術ばかりで、ある意味ウキウキするな。\n　これもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007D50",
+   "ptr": [
+    17388
+   ],
+   "jp": "「……いい朝だ。\n　魔女の土地でも変わらんな。\n　それもまた一興」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007D94",
+   "ptr": [
+    17538
+   ],
+   "jp": "「……いい朝だ。\n　聖騎士は微妙に堅苦しいな。\n　これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007DE0",
+   "ptr": [
+    17688
+   ],
+   "jp": "「……いい朝だ。\n　聖騎士は変に視線を浴びるな。\n　これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007E2C",
+   "ptr": [
+    17798
+   ],
+   "jp": "「……いい朝だ。\n　聖騎士は戒律が厳しいな。\n　これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007E74",
+   "ptr": [
+    17948
+   ],
+   "jp": "「……いい朝だ。\n　格闘士は術が無いので微妙に物足りないな。\n　これも試練と言うことか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007ECC",
+   "ptr": [
+    18098
+   ],
+   "jp": "「……いい朝だ。\n　格闘士は打撃主体で押しまくらねばな。\n　これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007F20",
+   "ptr": [
+    18208
+   ],
+   "jp": "「……いい朝だ。\n　格闘士は回避主体か……。\n　これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007F68",
+   "ptr": [
+    18358
+   ],
+   "jp": "「……いい朝だ。\n　黒魔術にまさか手を染めるとはな。\n　これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:007FB8",
+   "ptr": [
+    18508
+   ],
+   "jp": "「……いい朝だ。\n　黒魔術師……、拙僧、白いのだがな。\n　これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00800C",
+   "ptr": [
+    18618
+   ],
+   "jp": "「……いい朝だ。\n　黒魔術師は、空を飛ぶのに箒か……。\n　これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008060",
+   "ptr": [
+    18768
+   ],
+   "jp": "「……いい朝だ。\n　白魔術……、白でも魔術……。\n　これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0080AC",
+   "ptr": [
+    18918
+   ],
+   "jp": "「……いい朝だ。\n　白魔術は意外に旧派に近い気もするな。\n　まあ、これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008108",
+   "ptr": [
+    19028
+   ],
+   "jp": "「……いい朝だ。\n　白魔術師……、まさかの拙僧、真っ白である。\n　これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008164",
+   "ptr": [
+    19178,
+    19328,
+    19438,
+    19998,
+    20148,
+    20258
+   ],
+   "jp": "「……いい朝だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008178",
+   "ptr": [
+    19588
+   ],
+   "jp": "「……いい朝だ。\n　練金は勉強ばかりだな。\n　これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0081C0",
+   "ptr": [
+    19738
+   ],
+   "jp": "「……いい朝だ。\n　練金は旧派の歴史と意外に密接でな。\n　まあ、これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008218",
+   "ptr": [
+    19848
+   ],
+   "jp": "「……いい朝だ。\n　練金で昨夜実験に失敗してなあ……。\n　これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00826C",
+   "ptr": [
+    20408
+   ],
+   "jp": "「……いい朝だ。\n　忍者……、拙僧白いからなあ。\n　これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0082B8",
+   "ptr": [
+    20558
+   ],
+   "jp": "「……いい朝だ。\n　忍者であってもいい朝だ。\n　……これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008304",
+   "ptr": [
+    20668
+   ],
+   "jp": "「……いい朝だ。\n　忍者でも空を飛んでいいのだろうか。\n　これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008358",
+   "ptr": [
+    20818
+   ],
+   "jp": "「……いい朝だ。\n　工士は建築バイトとあまり変わらんな。\n　これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0083AC",
+   "ptr": [
+    20968
+   ],
+   "jp": "「……いい朝だ。\n　工士はすることが日常的に多いな。\n　これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0083FC",
+   "ptr": [
+    21078
+   ],
+   "jp": "「……いい朝だ。\n　工士がいなけりゃ始まらない、か。\n　これも試練ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00844C",
+   "ptr": [
+    21178
+   ],
+   "jp": "「……いい朝だ。\n　夜が冷え込むが、これもまた\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008490",
+   "ptr": [
+    21278
+   ],
+   "jp": "「……いい朝だ。\n　拙僧、寒さはあまり感じないが、\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0084D8",
+   "ptr": [
+    21338
+   ],
+   "jp": "「……いい朝だ。\n　最近は神道が祝い事ばかりか。これもまた\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008528",
+   "ptr": [
+    21438
+   ],
+   "jp": "「……いい朝だ。\n　節分はよく解らんが、きっとそれも\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008574",
+   "ptr": [
+    21538
+   ],
+   "jp": "「……いい朝だ。\n　霜が降りていたが、あれもまた\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0085BC",
+   "ptr": [
+    21598
+   ],
+   "jp": "「……いい朝だ。\n　昨夜は雪がちらついたが、\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008600",
+   "ptr": [
+    21698
+   ],
+   "jp": "「……いい朝だ。\n　春の花が咲いていたぞ。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008640",
+   "ptr": [
+    21798
+   ],
+   "jp": "「……いい朝だ。\n　最近は花の匂いが漂うが、あれもまた\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00868C",
+   "ptr": [
+    21858
+   ],
+   "jp": "「……いい朝だ。\n　寒いような気もするが、これもまた\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0086D8",
+   "ptr": [
+    21958
+   ],
+   "jp": "「……いい朝だ。\n　微妙に日差しが高い。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008718",
+   "ptr": [
+    22058
+   ],
+   "jp": "「……いい朝だ。\n　南からの日が暖かいぞ。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008758",
+   "ptr": [
+    22118
+   ],
+   "jp": "「……いい朝だ。\n　晴れ間の良い季節だ。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008798",
+   "ptr": [
+    22218
+   ],
+   "jp": "「……いい朝だ。\n　影が段々伸びてきたぞ。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0087D8",
+   "ptr": [
+    22318
+   ],
+   "jp": "「……いい朝だ。\n　もう春も終わるか。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008814",
+   "ptr": [
+    22378
+   ],
+   "jp": "「……いい朝だ。\n　夜の風が緩やかになったな。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008858",
+   "ptr": [
+    22478
+   ],
+   "jp": "「……いい朝だ。\n　梅雨の季節だとすれば、これは\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0088A0",
+   "ptr": [
+    22578
+   ],
+   "jp": "「……いい朝だ。\n　外は雨だが、これもまた\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0088E0",
+   "ptr": [
+    22638
+   ],
+   "jp": "「……いい朝だ。\n　湿度が高いから食材を使い切らねば。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:00892C",
+   "ptr": [
+    22738
+   ],
+   "jp": "「……いい朝だ。\n　暑くなって来たが、これもまた\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008974",
+   "ptr": [
+    22838
+   ],
+   "jp": "「……いい朝だ。\n　朝飯もサッパリが合う。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0089B4",
+   "ptr": [
+    22898
+   ],
+   "jp": "「……いい朝だ。\n　冷水だけで贅沢な季節だ。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:0089F8",
+   "ptr": [
+    22998
+   ],
+   "jp": "「……いい朝だ。\n　果物が美味い時期だ。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008A38",
+   "ptr": [
+    23098
+   ],
+   "jp": "「……いい朝だ。\n　昼からは蒸し暑いだろうが、\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008A7C",
+   "ptr": [
+    23158
+   ],
+   "jp": "「……いい朝だ。\n　太鼓が聞こえるが、祭が何処かであるのか。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008AD0",
+   "ptr": [
+    23258
+   ],
+   "jp": "「……いい朝だ。\n　涼しくなったのは朝方だけか。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008B18",
+   "ptr": [
+    23358
+   ],
+   "jp": "「……いい朝だ。\n　朝の空気が澄み始めたな。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008B5C",
+   "ptr": [
+    23418
+   ],
+   "jp": "「……いい朝だ。\n　朝日がいい形になりだした。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008BA0",
+   "ptr": [
+    23518
+   ],
+   "jp": "「……いい朝だ。\n　朝日が涼しげな時期になったぞ。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008BE8",
+   "ptr": [
+    23618
+   ],
+   "jp": "「……いい朝だ。\n　朝飯に暖かいものが欲しいが、これもまた\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008C38",
+   "ptr": [
+    23678
+   ],
+   "jp": "「……いい朝だ。\n　身体を動かしたい空気だが、これもまた\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008C88",
+   "ptr": [
+    23778
+   ],
+   "jp": "「……いい朝だ。\n　空気が澄んできた。いいぞ。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008CCC",
+   "ptr": [
+    23878
+   ],
+   "jp": "「……いい朝だ。\n　冷たくいい空気だ。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008D08",
+   "ptr": [
+    23938
+   ],
+   "jp": "「……いい朝だ。\n　昨夜は夜更かしにいい空気だった。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008D54",
+   "ptr": [
+    24038
+   ],
+   "jp": "「……いい朝だ。\n　昨夜は雪が軽く降ったそうだ。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008D9C",
+   "ptr": [
+    24138
+   ],
+   "jp": "「……いい朝だ。\n　拙僧、寒くはないが、身が引き締まる。\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G007_00.bin:008DEC",
+   "ptr": [
+    24198
+   ],
+   "jp": "「……いい朝だ。\n　この冷え込みもまた、\n　神の思し召しだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

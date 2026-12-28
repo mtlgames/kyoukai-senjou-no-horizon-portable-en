@@ -1,0 +1,173 @@
+{
+ "sources": [
+  "DATA02.DAT/sample_sound01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample_sound01.bin:000364",
+   "ptr": [
+    58
+   ],
+   "jp": "BG01_026",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_sound01.bin:000370",
+   "ptr": [
+    93
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_sound01.bin:000374",
+   "ptr": [
+    108,
+    278
+   ],
+   "jp": "SE185",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_sound01.bin:00037C",
+   "ptr": [
+    148,
+    233,
+    563,
+    678,
+    793
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_sound01.bin:000384",
+   "ptr": [
+    163,
+    248,
+    578,
+    693,
+    808
+   ],
+   "jp": "○ボタンを押してください\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_sound01.bin:0003A0",
+   "ptr": [
+    193,
+    298
+   ],
+   "jp": "SE186",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_sound01.bin:0003A8",
+   "ptr": [
+    318
+   ],
+   "jp": "SE187",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_sound01.bin:0003B0",
+   "ptr": [
+    338
+   ],
+   "jp": "SE188",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_sound01.bin:0003B8",
+   "ptr": [
+    358
+   ],
+   "jp": "SE189",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_sound01.bin:0003C0",
+   "ptr": [
+    378
+   ],
+   "jp": "SE190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_sound01.bin:0003C8",
+   "ptr": [
+    398
+   ],
+   "jp": "SE191",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_sound01.bin:0003D0",
+   "ptr": [
+    418
+   ],
+   "jp": "SE218",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_sound01.bin:0003D8",
+   "ptr": [
+    638
+   ],
+   "jp": "SE211",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

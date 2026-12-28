@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_03_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_03_1_00.bin:000180",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_1_00.bin:000184",
+   "ptr": [
+    73
+   ],
+   "jp": "BG13_231",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_1_00.bin:000190",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_1_00.bin:00019C",
+   "ptr": [
+    263,
+    298
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_1_00.bin:0001AC",
+   "ptr": [
+    278
+   ],
+   "jp": "「さて皆様？\n　今日は私の奢りになってしまっていますけど、」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_1_00.bin:0001EC",
+   "ptr": [
+    313
+   ],
+   "jp": "「そうなったことの納得は行っていないので、\n　機嫌には注意して下さいますわね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

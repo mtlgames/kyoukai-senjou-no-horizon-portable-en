@@ -1,0 +1,337 @@
+{
+ "sources": [
+  "DATA03.DAT/SD999_99a.pak/anim.tbv"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:000198",
+   "ptr": [],
+   "jp": "//ニュートラル",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:0001A7",
+   "ptr": [],
+   "jp": "//ダメージ",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:0001B2",
+   "ptr": [],
+   "jp": "//回避",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:0001B9",
+   "ptr": [],
+   "jp": "//防御",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:0001C0",
+   "ptr": [],
+   "jp": "//防御＋ダメージ",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:0001D1",
+   "ptr": [],
+   "jp": "//反射",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:0001D8",
+   "ptr": [],
+   "jp": "//溜め、待ち、気合、我慢",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:0001F1",
+   "ptr": [],
+   "jp": "//デス(#080808を50％乗算)",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:00020B",
+   "ptr": [],
+   "jp": "//石化(グレスケ化)",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:00021E",
+   "ptr": [],
+   "jp": "//その他状態異常",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:00022F",
+   "ptr": [],
+   "jp": "//交渉・並",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:00023A",
+   "ptr": [],
+   "jp": "//交渉・懐柔",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:000247",
+   "ptr": [],
+   "jp": "//交渉・恫喝",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:000254",
+   "ptr": [],
+   "jp": "//交渉・説得",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:000261",
+   "ptr": [],
+   "jp": "//術式・並",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:00026C",
+   "ptr": [],
+   "jp": "//術式・懐柔",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:000279",
+   "ptr": [],
+   "jp": "//術式・恫喝",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:000286",
+   "ptr": [],
+   "jp": "//術式・説得",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:000293",
+   "ptr": [],
+   "jp": "//殴る",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:00029A",
+   "ptr": [],
+   "jp": "//振る",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:0002A1",
+   "ptr": [],
+   "jp": "//払う",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:0002A8",
+   "ptr": [],
+   "jp": "//突く",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:0002AF",
+   "ptr": [],
+   "jp": "//蹴る",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:0002B6",
+   "ptr": [],
+   "jp": "//体当たり",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:0002C1",
+   "ptr": [],
+   "jp": "//弓",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:0002C6",
+   "ptr": [],
+   "jp": "//銃",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:0002CB",
+   "ptr": [],
+   "jp": "//投る（武器無）",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:0002DC",
+   "ptr": [],
+   "jp": "//手を上にあげる（武器有）",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:0002F7",
+   "ptr": [],
+   "jp": "//手を上にあげる（武器無）",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:000312",
+   "ptr": [],
+   "jp": "//乱舞",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:000319",
+   "ptr": [],
+   "jp": "//舞",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:00031E",
+   "ptr": [],
+   "jp": "//特殊１（キャラ固有）",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD999_99a.pak/anim.tbv:000335",
+   "ptr": [],
+   "jp": "//特殊２（キャラ固有）",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,2136 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A002_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001D50",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001D54",
+   "ptr": [
+    73
+   ],
+   "jp": "BG04_250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001D60",
+   "ptr": [
+    108,
+    2098,
+    6693
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001D6C",
+   "ptr": [
+    223
+   ],
+   "jp": "ev05_019",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001D78",
+   "ptr": [
+    263
+   ],
+   "jp": "VC252_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001D88",
+   "ptr": [
+    283,
+    333
+   ],
+   "jp": "a1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001D8C",
+   "ptr": [
+    298
+   ],
+   "jp": "「おぉ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001D9C",
+   "ptr": [
+    313
+   ],
+   "jp": "VC252_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001DAC",
+   "ptr": [
+    348
+   ],
+   "jp": "「穿て！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001DBC",
+   "ptr": [
+    363
+   ],
+   "jp": "SE067",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001DC4",
+   "ptr": [
+    428
+   ],
+   "jp": "ev05_020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001DD0",
+   "ptr": [
+    483
+   ],
+   "jp": "VC152_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001DE0",
+   "ptr": [
+    503,
+    818,
+    868,
+    1213,
+    1353,
+    5883,
+    6143,
+    6243,
+    6293
+   ],
+   "jp": "鹿角",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001DE8",
+   "ptr": [
+    518
+   ],
+   "jp": "「手先に通します！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001E00",
+   "ptr": [
+    578
+   ],
+   "jp": "ev05_045",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001E0C",
+   "ptr": [
+    618
+   ],
+   "jp": "VC151_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001E1C",
+   "ptr": [
+    638,
+    688,
+    1163,
+    1283,
+    1573,
+    2513,
+    2563,
+    2613,
+    2713,
+    2873,
+    5823,
+    6093,
+    6193,
+    7023,
+    7073,
+    7173,
+    7393
+   ],
+   "jp": "忠勝",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001E24",
+   "ptr": [
+    653
+   ],
+   "jp": "「鹿角、動くなよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001E3C",
+   "ptr": [
+    668
+   ],
+   "jp": "VC151_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001E4C",
+   "ptr": [
+    703
+   ],
+   "jp": "「……結べ、蜻蛉切」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001E64",
+   "ptr": [
+    718
+   ],
+   "jp": "SE242",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001E6C",
+   "ptr": [
+    798
+   ],
+   "jp": "VC152_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001E7C",
+   "ptr": [
+    833
+   ],
+   "jp": "「穂先に止まった蜻蛉が二つに断ち切られたことから\n　名付けられた神格武装、蜻蛉切……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001ED4",
+   "ptr": [
+    848
+   ],
+   "jp": "VC152_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001EE4",
+   "ptr": [
+    883
+   ],
+   "jp": "「穂先に載せた名を断ち切ることで\n　その本体を割断するなど、非理論的です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001F30",
+   "ptr": [
+    923
+   ],
+   "jp": "BG05_064",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001F3C",
+   "ptr": [
+    1143
+   ],
+   "jp": "VC151_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001F4C",
+   "ptr": [
+    1178
+   ],
+   "jp": "「これから我は殿の守りにつこうと思う。\n　お前はどうする？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001F8C",
+   "ptr": [
+    1193
+   ],
+   "jp": "VC152_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001F9C",
+   "ptr": [
+    1228
+   ],
+   "jp": "「出来れば一度、\n　着替えておきたいところでしたが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001FD8",
+   "ptr": [
+    1263
+   ],
+   "jp": "VC151_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001FE8",
+   "ptr": [
+    1298
+   ],
+   "jp": "「鹿角？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:001FF4",
+   "ptr": [
+    1333
+   ],
+   "jp": "VC152_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002004",
+   "ptr": [
+    1368
+   ],
+   "jp": "「……敵です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002014",
+   "ptr": [
+    1383
+   ],
+   "jp": "SE032",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00201C",
+   "ptr": [
+    1553
+   ],
+   "jp": "VC151_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00202C",
+   "ptr": [
+    1588
+   ],
+   "jp": "「っ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002038",
+   "ptr": [
+    1603,
+    6323
+   ],
+   "jp": "SE230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002040",
+   "ptr": [
+    1683
+   ],
+   "jp": "ev05_070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00204C",
+   "ptr": [
+    1738,
+    6458
+   ],
+   "jp": "null",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002054",
+   "ptr": [
+    1928
+   ],
+   "jp": "ev05_071",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002060",
+   "ptr": [
+    2068
+   ],
+   "jp": "M17",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002064",
+   "ptr": [
+    2323
+   ],
+   "jp": "VC020_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002074",
+   "ptr": [
+    2343,
+    2393,
+    2443,
+    2663,
+    2763,
+    2813,
+    2963,
+    3533,
+    3683,
+    5563,
+    5773
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00207C",
+   "ptr": [
+    2358
+   ],
+   "jp": "「お初にお目にかかります。トレス・エスパニア所属、\n　『神速』ガルシア・デ・セヴァリョスを襲名しました\n　立花・宗茂、戦種はストライクフォーサーです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002114",
+   "ptr": [
+    2373
+   ],
+   "jp": "VC020_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002124",
+   "ptr": [
+    2408
+   ],
+   "jp": "「そして……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002134",
+   "ptr": [
+    2423
+   ],
+   "jp": "VC020_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002144",
+   "ptr": [
+    2458
+   ],
+   "jp": "「大罪武装の一つ、『悲嘆の怠惰』を預かる者、\n　八大竜王と呼ばれる者の一人でもあります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0021A0",
+   "ptr": [
+    2493
+   ],
+   "jp": "VC151_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0021B0",
+   "ptr": [
+    2528
+   ],
+   "jp": "「おおっ。ノリノリだな、お前！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0021D4",
+   "ptr": [
+    2543
+   ],
+   "jp": "VC151_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0021E4",
+   "ptr": [
+    2578
+   ],
+   "jp": "「『悲嘆の怠惰』には三つの機能があるわな。\n　普通の剣砲としての機能。\n　蜻蛉切と同じように相手を削ぐ通常駆動」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002254",
+   "ptr": [
+    2593
+   ],
+   "jp": "VC151_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002264",
+   "ptr": [
+    2628
+   ],
+   "jp": "「そして、大規模破壊武装としての超過駆動。\n　それは、刃に映り憶えた\n　射程距離上のものを削ぎ落とす」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0022CC",
+   "ptr": [
+    2643
+   ],
+   "jp": "VC020_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0022DC",
+   "ptr": [
+    2678
+   ],
+   "jp": "「ええ。発動させたら、\n　悲嘆を示す『掻き毟り』が走ります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00231C",
+   "ptr": [
+    2693
+   ],
+   "jp": "VC151_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00232C",
+   "ptr": [
+    2728
+   ],
+   "jp": "「…約三キロが有効射程か。\n　見たところ、撃てるのはあと一発ってとこだろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00237C",
+   "ptr": [
+    2743
+   ],
+   "jp": "VC020_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00238C",
+   "ptr": [
+    2778
+   ],
+   "jp": "「Tes.、ここからなら、\n　北西か南東の地脈炉が射程距離に入ります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0023D0",
+   "ptr": [
+    2793
+   ],
+   "jp": "VC020_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0023E0",
+   "ptr": [
+    2828
+   ],
+   "jp": "「残り一発でどちらかを破壊すれば、三基の地脈炉が\n　抽出した流体は逃げ場を得て爆発は回避され、\n　三河を失わずにすみます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00245C",
+   "ptr": [
+    2853
+   ],
+   "jp": "VC151_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00246C",
+   "ptr": [
+    2888
+   ],
+   "jp": "「……だがよ、\n　三河の持ち主はそれを望んではいねえみてえだぜ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0024B0",
+   "ptr": [
+    2943
+   ],
+   "jp": "VC020_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0024C0",
+   "ptr": [
+    2978,
+    4718
+   ],
+   "jp": "「……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0024CC",
+   "ptr": [
+    2993
+   ],
+   "jp": "VC149_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0024DC",
+   "ptr": [
+    3013,
+    3283,
+    3333,
+    3383,
+    3433,
+    3483,
+    3583,
+    3633,
+    3733,
+    3783,
+    3833,
+    3883,
+    3933,
+    3983,
+    4033,
+    4083,
+    4218,
+    5233,
+    5283,
+    5613
+   ],
+   "jp": "元信",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0024E4",
+   "ptr": [
+    3028
+   ],
+   "jp": "「全国の皆、こんばんはあ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002504",
+   "ptr": [
+    3123
+   ],
+   "jp": "M15",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002508",
+   "ptr": [
+    3163,
+    5113
+   ],
+   "jp": "BG05_105",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002514",
+   "ptr": [
+    3263
+   ],
+   "jp": "VC149_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002524",
+   "ptr": [
+    3298
+   ],
+   "jp": "「いいかい、皆。今、末世が来ているというよね？\n　末世とは、この世の滅び、\n　それは最高のエンターテインメントだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002598",
+   "ptr": [
+    3313
+   ],
+   "jp": "VC149_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0025A8",
+   "ptr": [
+    3348
+   ],
+   "jp": "「君達は今、『末世』という\n　未来のない『卒業』を前にしているんだよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0025F0",
+   "ptr": [
+    3363
+   ],
+   "jp": "VC149_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002600",
+   "ptr": [
+    3398
+   ],
+   "jp": "「面白いよね？\n　末世を迎えたくないのだとしたら、考えて、考えて、\n　末世を覆し、その先へ進まないと駄目なんだから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002674",
+   "ptr": [
+    3413
+   ],
+   "jp": "VC149_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002684",
+   "ptr": [
+    3448
+   ],
+   "jp": "「残された貴重な時間を使って考え、\n　たいへんよく出来ました、な答えを出した人には\n　ご褒美をあげよう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0026EC",
+   "ptr": [
+    3463
+   ],
+   "jp": "VC149_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0026FC",
+   "ptr": [
+    3498
+   ],
+   "jp": "「これは、末世を覆せるかもしれないものだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002728",
+   "ptr": [
+    3513
+   ],
+   "jp": "VC020_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002738",
+   "ptr": [
+    3548
+   ],
+   "jp": "「それは……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00274C",
+   "ptr": [
+    3563
+   ],
+   "jp": "VC149_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00275C",
+   "ptr": [
+    3598
+   ],
+   "jp": "「大罪武装だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00276C",
+   "ptr": [
+    3613
+   ],
+   "jp": "VC149_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00277C",
+   "ptr": [
+    3648
+   ],
+   "jp": "「解りやすく言うと……、\n　大罪武装を手に入れた者は、\n　末世を左右できる力を得る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0027D0",
+   "ptr": [
+    3663
+   ],
+   "jp": "VC020_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0027E0",
+   "ptr": [
+    3698
+   ],
+   "jp": "「大罪武装を各国に配ったのは貴方ではないですか！\n　それを、全て手に入れろとは……、八つの大罪武装を\n　巡って戦争を起こせというんですか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002870",
+   "ptr": [
+    3713
+   ],
+   "jp": "VC149_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002880",
+   "ptr": [
+    3748
+   ],
+   "jp": "「八つ？　違うよ、九つだよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0028A0",
+   "ptr": [
+    3763
+   ],
+   "jp": "VC149_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0028B0",
+   "ptr": [
+    3798
+   ],
+   "jp": "「八つの大罪武装のモデル。\n　八つの想念を論じたエウアグリオスは、\n　実は九つ目の悪についても述べているんだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002920",
+   "ptr": [
+    3813
+   ],
+   "jp": "VC149_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002930",
+   "ptr": [
+    3848
+   ],
+   "jp": "「八つの想念に含まれない、その九つ目が『嫉妬』だ。\n　全ての罪は妬みより生まれるのだよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00298C",
+   "ptr": [
+    3863
+   ],
+   "jp": "VC149_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00299C",
+   "ptr": [
+    3898
+   ],
+   "jp": "「先生は思うんだ、\n　エウアグリオスはそれが露わになるのを恐れて\n　『嫉妬』を大罪に含めなかった」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002A00",
+   "ptr": [
+    3913
+   ],
+   "jp": "VC149_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002A10",
+   "ptr": [
+    3948
+   ],
+   "jp": "「そして、グレゴリオス一世が後に追加することで\n　新参のイメージを与えて、\n　その存在を卑小化したんだと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002A7C",
+   "ptr": [
+    3963
+   ],
+   "jp": "VC149_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002A8C",
+   "ptr": [
+    3998
+   ],
+   "jp": "「噂を聞いたことがないかい？\n　大罪武装は人間を材料としている、と。\n　それは本当だよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002AE4",
+   "ptr": [
+    4013
+   ],
+   "jp": "VC149_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002AF4",
+   "ptr": [
+    4048
+   ],
+   "jp": "「ホライゾン・アリアダスト。\n　――つまり、自動人形P-01s、その魂こそが\n　『嫉妬』の大罪武装『焦がれの全域』そのものだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002B70",
+   "ptr": [
+    4063
+   ],
+   "jp": "VC149_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002B80",
+   "ptr": [
+    4098
+   ],
+   "jp": "「今日、ホライゾンを見たよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002BA0",
+   "ptr": [
+    4158
+   ],
+   "jp": "ev05_162",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002BAC",
+   "ptr": [
+    4198
+   ],
+   "jp": "VC149_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002BBC",
+   "ptr": [
+    4233
+   ],
+   "jp": "「手を振ってくれていた」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002BD8",
+   "ptr": [
+    4403
+   ],
+   "jp": "BG05_152",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002BE4",
+   "ptr": [
+    4563
+   ],
+   "jp": "VC003_000370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002BF4",
+   "ptr": [
+    4583,
+    4753
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002BFC",
+   "ptr": [
+    4598
+   ],
+   "jp": "「……っ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002C08",
+   "ptr": [
+    4613
+   ],
+   "jp": "VC002_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002C18",
+   "ptr": [
+    4633,
+    4703
+   ],
+   "jp": "P-01s",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002C20",
+   "ptr": [
+    4648
+   ],
+   "jp": "「どうかなさいましたか？　正純様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002C44",
+   "ptr": [
+    4683
+   ],
+   "jp": "VC002_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002C54",
+   "ptr": [
+    4733
+   ],
+   "jp": "VC003_000380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002C64",
+   "ptr": [
+    4768
+   ],
+   "jp": "「どうして……、魂ある自動人形を大罪武装にした！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002C98",
+   "ptr": [
+    4888
+   ],
+   "jp": "BG05_165",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002CA4",
+   "ptr": [
+    4988
+   ],
+   "jp": "VC021_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002CB4",
+   "ptr": [
+    5008
+   ],
+   "jp": "酒井",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002CBC",
+   "ptr": [
+    5023
+   ],
+   "jp": "「……この十年、\n　一体、何が変わったって言うんだろうねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002CFC",
+   "ptr": [
+    5213
+   ],
+   "jp": "VC149_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002D0C",
+   "ptr": [
+    5248
+   ],
+   "jp": "「あとは君ら次第だ。\n　世界大戦が起きるかも知れないし、\n　極東の完全支配もありえる……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002D68",
+   "ptr": [
+    5263
+   ],
+   "jp": "VC149_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002D78",
+   "ptr": [
+    5298
+   ],
+   "jp": "「だが、見たいよなあ。\n　史上初の聖譜記述にもない世界大戦ってのを」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002DC0",
+   "ptr": [
+    5388
+   ],
+   "jp": "BG05_104",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002DCC",
+   "ptr": [
+    5503
+   ],
+   "jp": "Tf149_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002DD8",
+   "ptr": [
+    5543
+   ],
+   "jp": "VC020_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002DE8",
+   "ptr": [
+    5578
+   ],
+   "jp": "「ならば……、ここで止めます！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002E0C",
+   "ptr": [
+    5593
+   ],
+   "jp": "VC149_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002E1C",
+   "ptr": [
+    5628
+   ],
+   "jp": "「いい答えだ！\n　だが、それでは少しばかり困るから……。\n　そこの副長、ちょっとどうにかしなさい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002E80",
+   "ptr": [
+    5753
+   ],
+   "jp": "VC020_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002E90",
+   "ptr": [
+    5788
+   ],
+   "jp": "「本多・忠勝……！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002EA8",
+   "ptr": [
+    5803
+   ],
+   "jp": "VC151_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002EB8",
+   "ptr": [
+    5838
+   ],
+   "jp": "「残り三分ってとこか……。止めるぜ学級崩壊！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002EEC",
+   "ptr": [
+    5863
+   ],
+   "jp": "VC152_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002EFC",
+   "ptr": [
+    5898
+   ],
+   "jp": "「『悲嘆の怠惰』は発射されました。\n　まだ収束していないだけで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002F40",
+   "ptr": [
+    5913
+   ],
+   "jp": "M23",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002F44",
+   "ptr": [
+    5973
+   ],
+   "jp": "ev05_254",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002F50",
+   "ptr": [
+    6073
+   ],
+   "jp": "VC151_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002F60",
+   "ptr": [
+    6108
+   ],
+   "jp": "「女房の指輪を魂にしてみたら、\n　……まあ口の悪さがそのまんまでよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002FA8",
+   "ptr": [
+    6123
+   ],
+   "jp": "VC152_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:002FB8",
+   "ptr": [
+    6158
+   ],
+   "jp": "「……現在、当自動人形は余力状態で\n　節約動作しております。\n　御用などありましたら急ぎお願いいたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:003024",
+   "ptr": [
+    6173
+   ],
+   "jp": "VC151_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:003034",
+   "ptr": [
+    6208
+   ],
+   "jp": "「じゃ、鹿角の残した命令通りに一丁頼むわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:003060",
+   "ptr": [
+    6223
+   ],
+   "jp": "VC152_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:003070",
+   "ptr": [
+    6258
+   ],
+   "jp": "「Jud.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00307C",
+   "ptr": [
+    6273
+   ],
+   "jp": "VC152_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00308C",
+   "ptr": [
+    6308
+   ],
+   "jp": "「忠勝様……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0030A0",
+   "ptr": [
+    6403
+   ],
+   "jp": "ev05_277",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0030AC",
+   "ptr": [
+    6578
+   ],
+   "jp": "VC019_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0030BC",
+   "ptr": [
+    6598,
+    7123,
+    7343,
+    7443
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0030C0",
+   "ptr": [
+    6613
+   ],
+   "jp": "「蜻蛉切で大罪武装の攻撃を割断したのですか。\n　一体、どれほどの技量を？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00310C",
+   "ptr": [
+    6783
+   ],
+   "jp": "BG05_167",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:003118",
+   "ptr": [
+    7003
+   ],
+   "jp": "VC151_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:003128",
+   "ptr": [
+    7038
+   ],
+   "jp": "「ん？\n　…別に難しいこたしてねえよ。\n　鹿角に飲ませて、直接割っただけだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:003174",
+   "ptr": [
+    7053
+   ],
+   "jp": "VC151_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:003184",
+   "ptr": [
+    7088
+   ],
+   "jp": "「我の勝ち逃げってことでいいんだよな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0031AC",
+   "ptr": [
+    7103
+   ],
+   "jp": "VC019_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0031BC",
+   "ptr": [
+    7138
+   ],
+   "jp": "「世襲のルールがあります。\n　二代目の忠勝様と宗茂様の再戦の機会は\n　あるかと思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:003214",
+   "ptr": [
+    7153
+   ],
+   "jp": "VC151_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:003224",
+   "ptr": [
+    7188
+   ],
+   "jp": "「負けず嫌いだな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:00323C",
+   "ptr": [
+    7203
+   ],
+   "jp": "SE231",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:003244",
+   "ptr": [
+    7268
+   ],
+   "jp": "ev05_296",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:003250",
+   "ptr": [
+    7323
+   ],
+   "jp": "VC019_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:003260",
+   "ptr": [
+    7358
+   ],
+   "jp": "「これは……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:003274",
+   "ptr": [
+    7373
+   ],
+   "jp": "VC151_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:003284",
+   "ptr": [
+    7408
+   ],
+   "jp": "「再戦したいのなら、二代目に渡してくれ。\n　そっちのボウズと対等の勝負になるようにな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0032DC",
+   "ptr": [
+    7423
+   ],
+   "jp": "VC019_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A002_00_0_00.bin:0032EC",
+   "ptr": [
+    7458
+   ],
+   "jp": "「Tes.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

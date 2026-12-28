@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0097A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0097A.map:000020",
+   "ptr": [],
+   "jp": "アルバイト\"下関の祭\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0097A.map:000060",
+   "ptr": [],
+   "jp": "「下関での祭の時期になった。\\n　儀式の形容が強い祭の中では、\\n　水垢離などが奨励されるが、\\n　その水汲みを御願いしたい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

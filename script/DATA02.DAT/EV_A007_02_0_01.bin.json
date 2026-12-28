@@ -1,0 +1,734 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A007_02_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000968",
+   "ptr": [
+    43
+   ],
+   "jp": "M28",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:00096C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_108",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000978",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000984",
+   "ptr": [
+    298
+   ],
+   "jp": "VC003_001090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000994",
+   "ptr": [
+    318
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:00099C",
+   "ptr": [
+    333
+   ],
+   "jp": "「血が…大丈夫なのか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:0009B8",
+   "ptr": [
+    368
+   ],
+   "jp": "VC014_000480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:0009C8",
+   "ptr": [
+    388,
+    438,
+    523,
+    573,
+    623,
+    858,
+    1008,
+    1888,
+    1938
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:0009D0",
+   "ptr": [
+    403
+   ],
+   "jp": "「大丈夫です。喜美は負けません。\n　だって、喜美が今までに泣いたのは\n　トーリ君のことで一回だけ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000A34",
+   "ptr": [
+    418
+   ],
+   "jp": "VC014_000490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000A44",
+   "ptr": [
+    453
+   ],
+   "jp": "「だからトーリ君が見ている以上、喜美は負けません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000A78",
+   "ptr": [
+    468
+   ],
+   "jp": "M23",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000A7C",
+   "ptr": [
+    503
+   ],
+   "jp": "VC014_000500",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000A8C",
+   "ptr": [
+    538
+   ],
+   "jp": "「昔、トーリ君、ホライゾンと一緒に\n　意識ないまま三河に連れて行かれ\n　戻ってきたときは一人で…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000AF0",
+   "ptr": [
+    553
+   ],
+   "jp": "VC014_000510",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000B00",
+   "ptr": [
+    588
+   ],
+   "jp": "「何も食べないから痩せていって…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000B24",
+   "ptr": [
+    603
+   ],
+   "jp": "VC014_000520",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000B34",
+   "ptr": [
+    638
+   ],
+   "jp": "「そんなトーリ君の目を覚まさせたのが、\n　喜美なんです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000B70",
+   "ptr": [
+    698
+   ],
+   "jp": "ev09_164",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000B7C",
+   "ptr": [
+    738
+   ],
+   "jp": "VC017_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000B8C",
+   "ptr": [
+    758,
+    808,
+    908,
+    958,
+    1058,
+    1108,
+    1523,
+    1658,
+    1708,
+    1758,
+    2298
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000B94",
+   "ptr": [
+    773
+   ],
+   "jp": "「いい！？　アンタはホライゾンじゃないのよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000BC4",
+   "ptr": [
+    788
+   ],
+   "jp": "VC017_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000BD4",
+   "ptr": [
+    823
+   ],
+   "jp": "「ホライゾンが死んだからって、\n　アンタが死ぬ理由にはならないわ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000C1C",
+   "ptr": [
+    838
+   ],
+   "jp": "VC014_000530",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000C2C",
+   "ptr": [
+    873
+   ],
+   "jp": "「すごかったそうですよ、喜美。\n　トーリ君の口に塩とか突っ込んで、\n　ムリヤリ目を覚まさせたんです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000C90",
+   "ptr": [
+    888
+   ],
+   "jp": "VC017_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000CA0",
+   "ptr": [
+    923
+   ],
+   "jp": "（ほら、もっと動いて！　声をあげて！\n　めいっぱい泣いて！）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000CE0",
+   "ptr": [
+    938
+   ],
+   "jp": "VC017_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000CF0",
+   "ptr": [
+    973
+   ],
+   "jp": "「思い出しなさい！　アンタの感情を！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000D18",
+   "ptr": [
+    988
+   ],
+   "jp": "VC014_000540",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000D28",
+   "ptr": [
+    1023
+   ],
+   "jp": "「そして、トーリ君が意志を明らかにしたら……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000D58",
+   "ptr": [
+    1038
+   ],
+   "jp": "VC017_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000D68",
+   "ptr": [
+    1073
+   ],
+   "jp": "「血と肉と、震えと、涙と、ホライゾンが失ったもの、\n　少しは取り返せた？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000DB4",
+   "ptr": [
+    1088
+   ],
+   "jp": "VC017_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000DC4",
+   "ptr": [
+    1123
+   ],
+   "jp": "「戻ってきた？　いいえ、アンタ、ホライゾンの\n　ところに行くことすらできなかったのよ。\n　この、……愚弟！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000E30",
+   "ptr": [
+    1503
+   ],
+   "jp": "VC017_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000E40",
+   "ptr": [
+    1538
+   ],
+   "jp": "「そうね、あの時、私はこういったわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000E68",
+   "ptr": [
+    1598
+   ],
+   "jp": "ev09_186",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000E74",
+   "ptr": [
+    1638
+   ],
+   "jp": "VC017_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000E84",
+   "ptr": [
+    1673
+   ],
+   "jp": "「大丈夫よ。いい？　アンタは、これからずっと、\n　泣くように生きなさい。笑うときも、怒るときも、\n　生まれたばかりのように」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000F00",
+   "ptr": [
+    1688
+   ],
+   "jp": "VC017_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000F10",
+   "ptr": [
+    1723
+   ],
+   "jp": "「そしてそれができない人を救いなさい。\n　あなたは、人が生まれてから失ったり\n　奪われたりしたものを取り返す生き方をなさい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000F8C",
+   "ptr": [
+    1738
+   ],
+   "jp": "VC017_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000F9C",
+   "ptr": [
+    1773
+   ],
+   "jp": "「わたしはそれを手伝ってあげる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000FC0",
+   "ptr": [
+    1868
+   ],
+   "jp": "VC014_000550",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:000FD0",
+   "ptr": [
+    1903
+   ],
+   "jp": "「それで、トーリ君が泣いている喜美と一緒に\n　うちに来て……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:001010",
+   "ptr": [
+    1918
+   ],
+   "jp": "VC014_000560",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:001020",
+   "ptr": [
+    1953
+   ],
+   "jp": "「だから、喜美にはみんな頭あがらないんです。\n　トーリ君を向こうに行かせなかったので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:001078",
+   "ptr": [
+    1978
+   ],
+   "jp": "SE020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:001080",
+   "ptr": [
+    2043
+   ],
+   "jp": "ev09_203",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:00108C",
+   "ptr": [
+    2143
+   ],
+   "jp": "VC015_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:00109C",
+   "ptr": [
+    2163,
+    2348
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:0010A4",
+   "ptr": [
+    2178
+   ],
+   "jp": "「届いた！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:0010B4",
+   "ptr": [
+    2238
+   ],
+   "jp": "ev09_204",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:0010C0",
+   "ptr": [
+    2278
+   ],
+   "jp": "VC017_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:0010D0",
+   "ptr": [
+    2313
+   ],
+   "jp": "「何で、泣くように叫ばないの？　ふふ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:0010F8",
+   "ptr": [
+    2328
+   ],
+   "jp": "VC015_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_01.bin:001108",
+   "ptr": [
+    2363
+   ],
+   "jp": "「――！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

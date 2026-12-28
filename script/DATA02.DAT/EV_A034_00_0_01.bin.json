@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A034_00_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A034_00_0_01.bin:0001D8",
+   "ptr": [
+    68
+   ],
+   "jp": "BG19_154_BG1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_0_01.bin:0001E8",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_0_01.bin:0001F4",
+   "ptr": [
+    293
+   ],
+   "jp": "VC014_001030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_0_01.bin:000204",
+   "ptr": [
+    313,
+    363
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_0_01.bin:00020C",
+   "ptr": [
+    328
+   ],
+   "jp": "「出来ました！　急ぎましょう！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_0_01.bin:000230",
+   "ptr": [
+    343
+   ],
+   "jp": "VC014_001040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_0_01.bin:000240",
+   "ptr": [
+    378
+   ],
+   "jp": "「一人でも相対に負ければ、トーリ君への相対権限を\n　相手に与えてしまうことになります･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_0_01.bin:00029C",
+   "ptr": [
+    393
+   ],
+   "jp": "VC017_000540",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_0_01.bin:0002AC",
+   "ptr": [
+    413
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_0_01.bin:0002B4",
+   "ptr": [
+    428
+   ],
+   "jp": "「愚弟大ピンチね…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_64_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_64_4_00.bin:000314",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_64_4_00.bin:000318",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_64_4_00.bin:000324",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_64_4_00.bin:000330",
+   "ptr": [
+    303,
+    463,
+    498
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_64_4_00.bin:000338",
+   "ptr": [
+    318
+   ],
+   "jp": "「誾さん、先生からの話で、\n　IZUMOの戦闘シミュレータに誾さんを\n　登録しておきました！　私が！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_64_4_00.bin:00039C",
+   "ptr": [
+    338,
+    373,
+    408,
+    553
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_64_4_00.bin:0003A0",
+   "ptr": [
+    353
+   ],
+   "jp": "「宗茂様、極東語が変です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_64_4_00.bin:0003BC",
+   "ptr": [
+    388
+   ],
+   "jp": "「つまりアレですね。宗茂様が\n　私を戦闘シミュレータに登録しておいた、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_64_4_00.bin:000408",
+   "ptr": [
+    423
+   ],
+   "jp": "「先生からそれが完了の報告があった、と。\n　──何故、そのようなことをしたのですか、宗茂様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_64_4_00.bin:000468",
+   "ptr": [
+    478
+   ],
+   "jp": "「三河、アルマダと、\n　私達が越えていかねばならない基準は、\n　まず、当時の自分達だからです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_64_4_00.bin:0004C8",
+   "ptr": [
+    513
+   ],
+   "jp": "「でも誾さんの場合、\n　動きを外から一番良く見ているのは私ですから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_64_4_00.bin:000510",
+   "ptr": [
+    568
+   ],
+   "jp": "「……またそういうことを、しれっと言われますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_64_4_00.bin:000544",
+   "ptr": [
+    728
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_64_4_00.bin:000554",
+   "ptr": [
+    743
+   ],
+   "jp": "「ハイそんな感じで試験戦闘行くわよー！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

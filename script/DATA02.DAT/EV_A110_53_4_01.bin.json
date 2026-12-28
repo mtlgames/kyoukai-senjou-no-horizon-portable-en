@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_53_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_01.bin:000210",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_01.bin:000214",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_01.bin:000220",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_01.bin:00022C",
+   "ptr": [
+    303
+   ],
+   "jp": "“品川”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_01.bin:000238",
+   "ptr": [
+    318
+   ],
+   "jp": "「──Jud.、こちらの欠点など把握が出来ました。\n　以後、精査して出直したいと判断します。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_01.bin:0002A0",
+   "ptr": [
+    338,
+    373
+   ],
+   "jp": "“高尾”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_01.bin:0002AC",
+   "ptr": [
+    353
+   ],
+   "jp": "「思った以上に自分達の幅がありませんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_01.bin:0002D8",
+   "ptr": [
+    388
+   ],
+   "jp": "「艦長の個人能力が繰艦判断の決め手となりますので、\n　今後もまた御相手を宜しくお願いいたします。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_01.bin:000348",
+   "ptr": [
+    468
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_01.bin:000358",
+   "ptr": [
+    483
+   ],
+   "jp": "「──ハイ、上等上等。じゃあ皆、今後の武蔵が\n　ちょっと良くなったと言うことで有り難う。\n　帰って一息入れてくれる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

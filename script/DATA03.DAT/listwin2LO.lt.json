@@ -1,0 +1,48 @@
+{
+ "sources": [
+  "DATA03.DAT/listwin2LO.lt",
+  "DATA03.DAT/layout.pak/listwin2LO.lt"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/listwin2LO.lt:000008",
+   "ptr": [],
+   "jp": "listwin配置3",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2LO.lt:000138",
+   "ptr": [],
+   "jp": "listwin配置2",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2LO.lt:000268",
+   "ptr": [],
+   "jp": "listwin配置1",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2LO.lt:000398",
+   "ptr": [],
+   "jp": "listwin描画",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

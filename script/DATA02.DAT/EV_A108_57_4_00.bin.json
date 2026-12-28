@@ -1,0 +1,117 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A108_57_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_00.bin:0001E8",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_00.bin:0001EC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_00.bin:0001F8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_00.bin:000204",
+   "ptr": [
+    243,
+    278,
+    333
+   ],
+   "jp": "フアナ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_00.bin:00020C",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、武蔵の皆さん？　先に言っておきますが、\n　この戦闘はアルマダの意趣返しというわけではなく、」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_00.bin:000274",
+   "ptr": [
+    293
+   ],
+   "jp": "「サンマルティンの敵討ちとか、\n　私の戦術の取り返しとか、\n　そういうものではなく……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_00.bin:0002CC",
+   "ptr": [
+    348
+   ],
+   "jp": "「──そういうものだということで宜しいですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_00.bin:0002FC",
+   "ptr": [
+    428
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_00.bin:00030C",
+   "ptr": [
+    443
+   ],
+   "jp": "「端折られたけど試験戦闘開始──！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

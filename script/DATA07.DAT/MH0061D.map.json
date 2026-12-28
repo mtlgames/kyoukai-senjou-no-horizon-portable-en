@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0061D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0061D.map:000020",
+   "ptr": [],
+   "jp": "商業バトリング",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0061D.map:000060",
+   "ptr": [],
+   "jp": "「堺は幾つもの商人団が国ごとや文化ごとに\\n　集まる場所だ。皆、遊びも兼ねて自分達の\\n　ランクをつけて交渉を行い、それによって\\n　商業権の強弱を決める。\\n　報酬も出るぞ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

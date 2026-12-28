@@ -1,0 +1,225 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A028_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:0003E0",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:0003E4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_272",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:0003F0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:0003FC",
+   "ptr": [
+    298
+   ],
+   "jp": "VC009_000360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:00040C",
+   "ptr": [
+    318,
+    693
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:000414",
+   "ptr": [
+    333
+   ],
+   "jp": "「勝負はここまでね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:00042C",
+   "ptr": [
+    368
+   ],
+   "jp": "VC083_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:00043C",
+   "ptr": [
+    388,
+    763
+   ],
+   "jp": "ダッドリー",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:000448",
+   "ptr": [
+    403
+   ],
+   "jp": "「何をする気？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:00045C",
+   "ptr": [
+    463
+   ],
+   "jp": "ev14_311",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:000468",
+   "ptr": [
+    503
+   ],
+   "jp": "VC014_000850",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:000478",
+   "ptr": [
+    523
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:000480",
+   "ptr": [
+    538
+   ],
+   "jp": "「非貫通、耐ショック式矢、撃ちます！\n　ナルゼ、上手く当たって離脱して下さい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:0004D4",
+   "ptr": [
+    673
+   ],
+   "jp": "VC009_000370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:0004E4",
+   "ptr": [
+    708
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:0004EC",
+   "ptr": [
+    743
+   ],
+   "jp": "VC083_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:0004FC",
+   "ptr": [
+    778
+   ],
+   "jp": "「落ちなさい！　な、何て野蛮な方法を…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_1_01.bin:000528",
+   "ptr": [
+    793
+   ],
+   "jp": "SE033",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

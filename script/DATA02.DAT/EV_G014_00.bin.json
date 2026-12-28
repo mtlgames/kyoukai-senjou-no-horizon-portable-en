@@ -1,0 +1,55 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_G014_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_G014_00.bin:000124",
+   "ptr": [
+    33
+   ],
+   "jp": "M21",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_G014_00.bin:000128",
+   "ptr": [
+    153
+   ],
+   "jp": "SE210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_G014_00.bin:000130",
+   "ptr": [
+    253
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_G014_00.bin:000138",
+   "ptr": [
+    268
+   ],
+   "jp": "SPT_G014_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

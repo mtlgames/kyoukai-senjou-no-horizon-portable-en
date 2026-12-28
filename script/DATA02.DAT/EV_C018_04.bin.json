@@ -1,0 +1,256 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C018_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:000428",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:00042C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:000438",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:000444",
+   "ptr": [
+    303,
+    393,
+    463,
+    518,
+    608,
+    733
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:00044C",
+   "ptr": [
+    318
+   ],
+   "jp": "「点蔵様？　点蔵様にはまだまだ足りませんけど、\n　忍者になってレベルが５０の節目を迎えました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:0004AC",
+   "ptr": [
+    338,
+    428,
+    553,
+    643,
+    678
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:0004B4",
+   "ptr": [
+    353
+   ],
+   "jp": "「Jud.、──忍者は鍛え上げるのも手間のかかる\n　スタイル。それをしっかりそこまで仕上げたのは、\n　見事に御座るよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:000528",
+   "ptr": [
+    408
+   ],
+   "jp": "「ふふ、これで点蔵様の横にいるのに、\n　少しは相応しくなったということでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:00057C",
+   "ptr": [
+    443
+   ],
+   "jp": "「い、いや、メアリ殿はそのままで充分で御座るよ？\n　自分の方が、メアリ殿に相応しくなるために\n　努力を積まねば」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:0005EC",
+   "ptr": [
+    478
+   ],
+   "jp": "「まあ、……だったら二人で競争ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:000614",
+   "ptr": [
+    533
+   ],
+   "jp": "「でも、私、妹にもよく叱られてましたけど、\n　遅めの方なので、点蔵様に引っ張って頂かないと\n　いけませんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:000680",
+   "ptr": [
+    568
+   ],
+   "jp": "「Jud.、忍者としては自分の方に一日の長あり、\n　というところで御座ろうか。ただ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:0006D8",
+   "ptr": [
+    623
+   ],
+   "jp": "「ただ？　何です？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:0006F0",
+   "ptr": [
+    658
+   ],
+   "jp": "「メアリ殿に自分が追いつく、と考えた場合、\n　それはメアリ殿に誠実であることで御座ろうな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:00074C",
+   "ptr": [
+    693
+   ],
+   "jp": "「──自分が手を引くとき、メアリ殿もこちらの手を\n　引いているのだと、そう考えて頂ければ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:0007A8",
+   "ptr": [
+    748
+   ],
+   "jp": "「……Jud.、競争で、また、ひっぱりっこですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:0007D8",
+   "ptr": [
+    968
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:0007E0",
+   "ptr": [
+    983
+   ],
+   "jp": "「……浅間、凄いものが展開してたけど、生きてる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:000814",
+   "ptr": [
+    1003
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_04.bin:00081C",
+   "ptr": [
+    1018
+   ],
+   "jp": "「いやあ、……こういうのが生で見られるとは、\n　解らないものですねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0040D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0040D.map:000020",
+   "ptr": [],
+   "jp": "畑の見回りを頼む",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0040D.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで最近野菜泥棒が出没する畑の\\n　見回りを頼まれました。\\n　空腹の輩は何を仕掛けてくるか\\n　解ったものではないので頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

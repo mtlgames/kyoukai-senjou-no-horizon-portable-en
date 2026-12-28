@@ -1,0 +1,500 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A005_00_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:0005F0",
+   "ptr": [
+    68
+   ],
+   "jp": "BG07_278",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:0005FC",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000608",
+   "ptr": [
+    158
+   ],
+   "jp": "SE238",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000610",
+   "ptr": [
+    213
+   ],
+   "jp": "ev07_243_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:00061C",
+   "ptr": [
+    263
+   ],
+   "jp": "VC010_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:00062C",
+   "ptr": [
+    283,
+    468,
+    568,
+    828,
+    898,
+    1058,
+    1218,
+    1408
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:00063C",
+   "ptr": [
+    298
+   ],
+   "jp": "「大丈夫ですわ…騎士は民を救うものですもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:00066C",
+   "ptr": [
+    358
+   ],
+   "jp": "ev07_244_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000678",
+   "ptr": [
+    398
+   ],
+   "jp": "VC016_000350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000688",
+   "ptr": [
+    418,
+    518,
+    618
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:00068C",
+   "ptr": [
+    433
+   ],
+   "jp": "「あ、ありが、とう…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:0006A4",
+   "ptr": [
+    448
+   ],
+   "jp": "VC010_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:0006B4",
+   "ptr": [
+    483
+   ],
+   "jp": "「安心なさい。わたくしを誰だと思っているのです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:0006E8",
+   "ptr": [
+    498
+   ],
+   "jp": "VC016_000360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:0006F8",
+   "ptr": [
+    533
+   ],
+   "jp": "「ミトツ、ダイラさん…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000714",
+   "ptr": [
+    548
+   ],
+   "jp": "VC010_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000724",
+   "ptr": [
+    583
+   ],
+   "jp": "「騎士の魂が民を救うのは騎士道の義務ですわ。\n　この相対、不覚にもわたくしの勝ちですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000780",
+   "ptr": [
+    598
+   ],
+   "jp": "VC016_000370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000790",
+   "ptr": [
+    633
+   ],
+   "jp": "「はい…私の、負けです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:0007AC",
+   "ptr": [
+    808
+   ],
+   "jp": "VC010_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:0007BC",
+   "ptr": [
+    843
+   ],
+   "jp": "「武蔵の騎士ネイト・アルジョント・ルウ・\n　ミトツダイラ、武蔵アリアダスト教導院総長連合\n　第五特務として、総長麾下に加わりたいと思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000848",
+   "ptr": [
+    878
+   ],
+   "jp": "VC010_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000858",
+   "ptr": [
+    913
+   ],
+   "jp": "「あの…昨日は申し訳ございませんでした」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000884",
+   "ptr": [
+    988
+   ],
+   "jp": "VC001_000530",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000894",
+   "ptr": [
+    1008,
+    1128,
+    1288,
+    1338,
+    1458
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:00089C",
+   "ptr": [
+    1023
+   ],
+   "jp": "「は？　何が？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:0008B0",
+   "ptr": [
+    1038
+   ],
+   "jp": "VC010_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:0008C0",
+   "ptr": [
+    1073
+   ],
+   "jp": "「わたくし、ひどいこと言いましたわ。\n　ここで、『フラれてしまえばいいんですわ』って…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:00091C",
+   "ptr": [
+    1108
+   ],
+   "jp": "VC001_000540",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:00092C",
+   "ptr": [
+    1143
+   ],
+   "jp": "「馬っ鹿、オマエ、別にそんなん気にすんなよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:00095C",
+   "ptr": [
+    1198
+   ],
+   "jp": "VC010_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:00096C",
+   "ptr": [
+    1233
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000974",
+   "ptr": [
+    1268
+   ],
+   "jp": "VC001_000550",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000984",
+   "ptr": [
+    1303
+   ],
+   "jp": "「俺はオマエの期待値以上の男だぜ？　だから、\n　もし気にしているなら、ホライゾンを救うのに\n　手を貸せよ。そして救ったらこう言えよな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000A0C",
+   "ptr": [
+    1318
+   ],
+   "jp": "VC001_000560",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000A1C",
+   "ptr": [
+    1353
+   ],
+   "jp": "「『わたくしがいたおかげで\n　フラれずに済みましたわね』\n　って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000A60",
+   "ptr": [
+    1388
+   ],
+   "jp": "VC010_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000A70",
+   "ptr": [
+    1423
+   ],
+   "jp": "「………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000A7C",
+   "ptr": [
+    1438
+   ],
+   "jp": "VC001_000570",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_3_01.bin:000A8C",
+   "ptr": [
+    1473
+   ],
+   "jp": "「頼むぜ、オマエは俺たちの騎士なんだから。\n　ずっと昔に約束したよな？　…騎士さま」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C004_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:0004D0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:0004D4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:0004E0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:0004EC",
+   "ptr": [
+    243,
+    373,
+    408,
+    443,
+    478,
+    603,
+    638,
+    818,
+    1173
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:0004F8",
+   "ptr": [
+    258
+   ],
+   "jp": "「はーい、貨物こっちでえーす。\n　──あ、書記、何しに来たんですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:000540",
+   "ptr": [
+    338,
+    513,
+    568,
+    693
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:00054C",
+   "ptr": [
+    353
+   ],
+   "jp": "「ああ、前にあった英国襲撃の後さ、\n　品川がどうなったか今更ながらに\n　見に来たのさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:0005A4",
+   "ptr": [
+    388
+   ],
+   "jp": "「あ、それでしたら第六特務が詳しいんじゃ\n　ないでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:0005E4",
+   "ptr": [
+    423
+   ],
+   "jp": "「確かフレーム補強とかいろいろ入れたって\n　言ってましたよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:000624",
+   "ptr": [
+    458
+   ],
+   "jp": "「結果として武蔵の強化になったから、\n　あの大騒ぎも無駄じゃなかったとか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:000670",
+   "ptr": [
+    493
+   ],
+   "jp": "「そんなことも聞いたので、\n　大丈夫じゃないでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:0006AC",
+   "ptr": [
+    528
+   ],
+   "jp": "「それはどちらかというと、お互いに\n　フォローし合ってるだけの気もするけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:0006FC",
+   "ptr": [
+    583
+   ],
+   "jp": "「まあ、当事者がとやかく言うことじゃ\n　ないかもなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:000738",
+   "ptr": [
+    618
+   ],
+   "jp": "「書記には書記の仕事があるから、\n　それを頑張った方がいいと思いますよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:000784",
+   "ptr": [
+    653
+   ],
+   "jp": "「ぶっちゃけここらは自分達の\n　仕事場でもありますし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:0007BC",
+   "ptr": [
+    708
+   ],
+   "jp": "「だよなあ……。\n　じゃあ、青梅の方で本を作る準備でも\n　始めようかな。有り難う、バルフェット君」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:000820",
+   "ptr": [
+    833
+   ],
+   "jp": "「あ、どうもです。\n　……って、御礼を言われるようなこと\n　言いましたっけ自分」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:000870",
+   "ptr": [
+    953
+   ],
+   "jp": "イトケン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:00087C",
+   "ptr": [
+    968
+   ],
+   "jp": "「それが青春というものだよ、アデーレ君！\n　ほら、去って行く彼を見て御覧！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:0008CC",
+   "ptr": [
+    1118
+   ],
+   "jp": "ハッサン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:0008D8",
+   "ptr": [
+    1133
+   ],
+   "jp": "「青春の味はカレーですネー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_03.bin:0008F8",
+   "ptr": [
+    1188
+   ],
+   "jp": "「あ、いや、自分……、\n　仕事に戻りますんで……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

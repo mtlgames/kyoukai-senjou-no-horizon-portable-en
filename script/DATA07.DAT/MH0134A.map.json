@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0134A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0134A.map:000020",
+   "ptr": [],
+   "jp": "下関・補給",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0134A.map:000060",
+   "ptr": [],
+   "jp": "「下関では学生向けの用品や衣料、食料を\\n　多く補給する事が出来る。\\n　特に衣料は三征西班牙側の恩恵と言える」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_08_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_08_3_01.bin:0001C4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_08_3_01.bin:0001C8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_129",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_08_3_01.bin:0001D4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_08_3_01.bin:0001E0",
+   "ptr": [
+    243,
+    393
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_08_3_01.bin:0001E8",
+   "ptr": [
+    258
+   ],
+   "jp": "「よーし、そんなところで。いい出来さ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_08_3_01.bin:000210",
+   "ptr": [
+    338
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_08_3_01.bin:000214",
+   "ptr": [
+    353
+   ],
+   "jp": "「武神、大じょ、ぶ？　あんな風、して」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_08_3_01.bin:00023C",
+   "ptr": [
+    408
+   ],
+   "jp": "「まあ、そこらも含めた訓練さ。\n　気にしない気にしない。必要な事さね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

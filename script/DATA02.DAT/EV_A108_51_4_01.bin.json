@@ -1,0 +1,236 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A108_51_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:000488",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:00048C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:000498",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:0004A4",
+   "ptr": [
+    243,
+    643
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:0004B4",
+   "ptr": [
+    258
+   ],
+   "jp": "「──はいお帰り～。いい結果を出したわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:0004E0",
+   "ptr": [
+    338
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:0004EC",
+   "ptr": [
+    353
+   ],
+   "jp": "「いやあ、\n　メカ戦にモンスター戦と大入りですねコレ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:000528",
+   "ptr": [
+    433
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:000534",
+   "ptr": [
+    448
+   ],
+   "jp": "「しかし、機鳳のデザインに実際の竜を使用か。\n　どちらかというと機竜寄りのデザインで機鳳を\n　作るということなのだろうな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:0005B0",
+   "ptr": [
+    548
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:0005B8",
+   "ptr": [
+    563
+   ],
+   "jp": "「それがここで墜とされてていいのかしらねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:0005EC",
+   "ptr": [
+    658
+   ],
+   "jp": "「ははは、それについては、\n　三征西班牙側も驚いていたわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:000628",
+   "ptr": [
+    803
+   ],
+   "jp": "BG13_278",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:000634",
+   "ptr": [
+    968
+   ],
+   "jp": "セグンド",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:000640",
+   "ptr": [
+    983
+   ],
+   "jp": "「びっくりだねえ、フアナ君」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:000660",
+   "ptr": [
+    1003
+   ],
+   "jp": "フアナ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:000668",
+   "ptr": [
+    1018
+   ],
+   "jp": "「ビックリ……、え、ええ、驚きですね、総長」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:000698",
+   "ptr": [
+    1098
+   ],
+   "jp": "フローレス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_51_4_01.bin:0006A4",
+   "ptr": [
+    1113
+   ],
+   "jp": "「二人とも、無理に向こうに合わせなくても\n　いいんじゃないですかねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

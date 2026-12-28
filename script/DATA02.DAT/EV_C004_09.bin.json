@@ -1,0 +1,249 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C004_09.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:0003E0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:0003E4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG17_290_317_BG0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:0003F8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:000404",
+   "ptr": [
+    303,
+    373,
+    463,
+    518,
+    663,
+    753,
+    788,
+    878
+   ],
+   "jp": "シェイクスピア",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:000414",
+   "ptr": [
+    318
+   ],
+   "jp": "「あれ？　何かまたいるね。\n　しかも今は別スタイルなの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:000450",
+   "ptr": [
+    338,
+    408,
+    573,
+    608,
+    698,
+    843,
+    933
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:00045C",
+   "ptr": [
+    353
+   ],
+   "jp": "「ああ、ちょっと訳ありでね。\n　学生以外の別のスタイルも\n　試してみようと思ったのさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:0004B4",
+   "ptr": [
+    388
+   ],
+   "jp": "「何事も経験というやつだね。\n　僕も体験資料としてたまにやるよ。\n　ドレイクやグレイスが遊んでくれる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:00051C",
+   "ptr": [
+    423
+   ],
+   "jp": "「君、友人いたのか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:000538",
+   "ptr": [
+    478
+   ],
+   "jp": "「失礼な物言いだな……！\n　これでもパブで同じ時間を過ごすくらいの\n　余裕はあるよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:00058C",
+   "ptr": [
+    533
+   ],
+   "jp": "「そっちはどうなんだい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:0005A8",
+   "ptr": [
+    588
+   ],
+   "jp": "「学生ネタで話をしたら\n　総ツッコミがくるくらいの\n　余裕の無さだよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:0005F0",
+   "ptr": [
+    623
+   ],
+   "jp": "「更には飛躍して武蔵最強の前髪枠を\n　いじめたことにされるし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:000630",
+   "ptr": [
+    678,
+    768
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:000640",
+   "ptr": [
+    713
+   ],
+   "jp": "「あ、そのあと、\n　女装に“オメエも言葉選べ”って\n　体育座りで説教された」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:00068C",
+   "ptr": [
+    803
+   ],
+   "jp": "「……御免、もう一回。\n　油断してたら軸が折れたから\n　メモし忘れた」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:0006D4",
+   "ptr": [
+    858
+   ],
+   "jp": "「だからやだよ二度も言うの！\n　言ってておかしくなるぞ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:000714",
+   "ptr": [
+    893
+   ],
+   "jp": "「あー、あと、言っておくけどさ、\n　君のソレ、自分が悪いから。\n　──多分そう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_09.bin:000764",
+   "ptr": [
+    948
+   ],
+   "jp": "「多分じゃないのは解ってるって。\n　あー、くそ、平穏欲しいなあ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0139D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0139D.map:000020",
+   "ptr": [],
+   "jp": "三征西班牙船団を警戒",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0139D.map:000060",
+   "ptr": [],
+   "jp": "「三征西班牙の高速船が巡回している。\\n　こちらへの偵察と警戒ということで、\\n　国家間の暗黙はあるが、\\n　やはり踏み込まれすぎてもよくない。\\n　適度に牽制を頼む」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

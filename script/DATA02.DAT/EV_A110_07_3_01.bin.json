@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_07_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_07_3_01.bin:000210",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_07_3_01.bin:000214",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_07_3_01.bin:000220",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_07_3_01.bin:00022C",
+   "ptr": [
+    243,
+    468
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_07_3_01.bin:000234",
+   "ptr": [
+    258
+   ],
+   "jp": "「──はい、報告して終了です。\n　どうも地脈の関係か、\n　あそこに霊が集まりやすくなってるようですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_07_3_01.bin:00029C",
+   "ptr": [
+    338
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_07_3_01.bin:0002A4",
+   "ptr": [
+    353
+   ],
+   "jp": "「IZUMOなんて歴史が浅い土地の筈なのに、\n　……何であんなにいるのかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_07_3_01.bin:0002F0",
+   "ptr": [
+    433
+   ],
+   "jp": "大",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_07_3_01.bin:0002F4",
+   "ptr": [
+    448
+   ],
+   "jp": "「IZUMOは浮上都市としては歴史浅いけど、\n　元は下の大地を岩盤ごと持ち上げたものだしね。\n　何かそこらの影響あるのかも」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_07_3_01.bin:00036C",
+   "ptr": [
+    483
+   ],
+   "jp": "「そのあたりが確かに何かありそうですね。\n　もっと深いところまで見られればいいんですけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

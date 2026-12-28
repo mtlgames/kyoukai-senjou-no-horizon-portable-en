@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0135C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0135C.map:000020",
+   "ptr": [],
+   "jp": "三征西班牙技術開発",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0135C.map:000060",
+   "ptr": [],
+   "jp": "「アルマダの反省を活かすために三征西班牙は\\n　航空艦隊の見直しと精鋭化を検討している。\\n　その試験として、戦闘相手を募集しているので\\n　上昇収集も兼ねて出向くように」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

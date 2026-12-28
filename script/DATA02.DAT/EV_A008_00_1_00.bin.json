@@ -1,0 +1,719 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A008_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000AF4",
+   "ptr": [
+    43
+   ],
+   "jp": "M06",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000AF8",
+   "ptr": [
+    73,
+    2418
+   ],
+   "jp": "BG12_142",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000B04",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000B10",
+   "ptr": [
+    238
+   ],
+   "jp": "VC004_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000B20",
+   "ptr": [
+    258,
+    308,
+    358,
+    868,
+    1003,
+    1138,
+    1438,
+    1488,
+    1538,
+    1588,
+    1638,
+    1698,
+    1748
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000B2C",
+   "ptr": [
+    273
+   ],
+   "jp": "「ねえみんな、聞いてくれる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000B4C",
+   "ptr": [
+    288
+   ],
+   "jp": "VC004_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000B5C",
+   "ptr": [
+    323
+   ],
+   "jp": "「誰も、戦争が好きな人なんていないと思う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000B88",
+   "ptr": [
+    338
+   ],
+   "jp": "VC004_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000B98",
+   "ptr": [
+    373
+   ],
+   "jp": "「だけど、精一杯生きることに価値を認めるならば、\n　生き切らねば死んでしまう戦場というのは、\n　価値だらけの場所だと、僕は思う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000C18",
+   "ptr": [
+    548
+   ],
+   "jp": "ev10_020_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000C24",
+   "ptr": [
+    583
+   ],
+   "jp": "ev10_020_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000C30",
+   "ptr": [
+    808
+   ],
+   "jp": "ev10_053",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000C3C",
+   "ptr": [
+    848
+   ],
+   "jp": "VC004_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000C4C",
+   "ptr": [
+    883
+   ],
+   "jp": "「だから、今回のみんなの参加が自由か強制かは\n　わからないけど、参加したなら前向きにいこう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000CAC",
+   "ptr": [
+    943
+   ],
+   "jp": "ev10_055",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000CB8",
+   "ptr": [
+    983
+   ],
+   "jp": "VC004_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000CC8",
+   "ptr": [
+    1018
+   ],
+   "jp": "「どうだいみんな。\n　危険なときに救ってくれる友はいる？\n　絶望したときに叫ぶ名前はちゃんとある？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000D2C",
+   "ptr": [
+    1078
+   ],
+   "jp": "ev10_030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000D38",
+   "ptr": [
+    1118
+   ],
+   "jp": "VC004_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000D48",
+   "ptr": [
+    1153
+   ],
+   "jp": "「俺がヒーローだと、\n　安っぽいけど高らかな信仰は持っている？\n　そして何より――」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000D9C",
+   "ptr": [
+    1418
+   ],
+   "jp": "VC004_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000DAC",
+   "ptr": [
+    1453
+   ],
+   "jp": "「帰るべきところはあるかい、登場人物たち」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000DD8",
+   "ptr": [
+    1468
+   ],
+   "jp": "VC004_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000DE8",
+   "ptr": [
+    1503
+   ],
+   "jp": "「じゃぁ、プロットを示そう。\n　僕たちの進むべき道は――」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000E24",
+   "ptr": [
+    1518
+   ],
+   "jp": "VC004_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000E34",
+   "ptr": [
+    1553
+   ],
+   "jp": "「一直線だよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000E44",
+   "ptr": [
+    1568
+   ],
+   "jp": "VC004_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000E54",
+   "ptr": [
+    1603
+   ],
+   "jp": "「K.P.A.Italiaと\n　トレス・エスパニアという大国の\n　用意した密集陣形や英雄たちに、航空艦や武神たち」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000EBC",
+   "ptr": [
+    1618
+   ],
+   "jp": "VC004_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000ECC",
+   "ptr": [
+    1653
+   ],
+   "jp": "「これらを撃破してホライゾン・アリアダストを\n　取り返し、大罪武装を確保すれば、もはやどの国も\n　この武蔵に戦闘力があると注目せざるを得なくなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000F60",
+   "ptr": [
+    1678
+   ],
+   "jp": "VC004_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000F70",
+   "ptr": [
+    1713
+   ],
+   "jp": "「さぁ、行ってくれるかい登場人物たち。\n　迷わず一直線に行って、\n　この話を盛り上げてくれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000FCC",
+   "ptr": [
+    1728
+   ],
+   "jp": "VC004_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:000FDC",
+   "ptr": [
+    1763
+   ],
+   "jp": "「――そして主人公。\n　そろそろ何か言ったらどうだい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:001018",
+   "ptr": [
+    1853
+   ],
+   "jp": "BG10_103",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:001024",
+   "ptr": [
+    1908
+   ],
+   "jp": "Tn012_19a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:001030",
+   "ptr": [
+    1968
+   ],
+   "jp": "SE032",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:001038",
+   "ptr": [
+    2088
+   ],
+   "jp": "VC012_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:001048",
+   "ptr": [
+    2108,
+    2158
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:001054",
+   "ptr": [
+    2123
+   ],
+   "jp": "「あいたぁ―――！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:00106C",
+   "ptr": [
+    2138
+   ],
+   "jp": "VC012_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:00107C",
+   "ptr": [
+    2173
+   ],
+   "jp": "「いきなり何するんですかぁ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:00109C",
+   "ptr": [
+    2248
+   ],
+   "jp": "VC063_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:0010AC",
+   "ptr": [
+    2268
+   ],
+   "jp": "イタリア隊長",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:0010BC",
+   "ptr": [
+    2283
+   ],
+   "jp": "「……重装甲従士だと！？　いつの時代の代物だ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:0010F0",
+   "ptr": [
+    2378
+   ],
+   "jp": "M28",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:0010F4",
+   "ptr": [
+    2518
+   ],
+   "jp": "VC039_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:001104",
+   "ptr": [
+    2538,
+    2693,
+    2743
+   ],
+   "jp": "ヨシナオ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:001110",
+   "ptr": [
+    2553
+   ],
+   "jp": "「ただ、壁としての重装甲、か」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:001130",
+   "ptr": [
+    2583
+   ],
+   "jp": "Tf040_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:00113C",
+   "ptr": [
+    2623
+   ],
+   "jp": "VC040_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:00114C",
+   "ptr": [
+    2643
+   ],
+   "jp": "ヨシナオの妻",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:00115C",
+   "ptr": [
+    2658
+   ],
+   "jp": "「なにか嬉しいことでも？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:001178",
+   "ptr": [
+    2673
+   ],
+   "jp": "VC039_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:001188",
+   "ptr": [
+    2708
+   ],
+   "jp": "「いや、嬉しいなど…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:0011A0",
+   "ptr": [
+    2723
+   ],
+   "jp": "VC039_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_1_00.bin:0011B0",
+   "ptr": [
+    2758
+   ],
+   "jp": "「武蔵の代表たちが戦っているのだからな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

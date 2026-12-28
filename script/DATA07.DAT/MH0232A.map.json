@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0232A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0232A.map:000020",
+   "ptr": [],
+   "jp": "鬼女を退治してよ！",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0232A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで鬼女を\\n　退治することになりました。\\n　色香に惑わされることなく頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

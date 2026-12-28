@@ -1,0 +1,261 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C011_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:000534",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:000538",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:000544",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:000550",
+   "ptr": [
+    243,
+    373,
+    443,
+    553,
+    623,
+    693,
+    803,
+    893,
+    963,
+    1273
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:000558",
+   "ptr": [
+    258
+   ],
+   "jp": "「おーい、シロ。ちょっといいさね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:000580",
+   "ptr": [
+    338,
+    408,
+    498,
+    588,
+    658,
+    748,
+    858,
+    928,
+    1068,
+    1238
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:00058C",
+   "ptr": [
+    353
+   ],
+   "jp": "「何だ一体。金が掛かるなら駄目だぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:0005B4",
+   "ptr": [
+    388
+   ],
+   "jp": "「いや、ちょっと記録確認みたいな感じで、\n　以前にアンタとやった戦闘を\n　リピートしてみたんだけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:00061C",
+   "ptr": [
+    423
+   ],
+   "jp": "「何だ。金が掛かったのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:00063C",
+   "ptr": [
+    458
+   ],
+   "jp": "「いや、あたし結構本気でアンタのこと殺そうとしてた\n　気がしてさ。そっちとしてはどうだったさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:0006A0",
+   "ptr": [
+    513,
+    568,
+    763,
+    818,
+    873,
+    1083,
+    1198,
+    1253,
+    1288
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:0006B0",
+   "ptr": [
+    603
+   ],
+   "jp": "「……我々の間には、価値観の相違というものがある。\n　そう思わんか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:0006F8",
+   "ptr": [
+    638
+   ],
+   "jp": "「んー。まあ気にしてないならいいけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:000724",
+   "ptr": [
+    673
+   ],
+   "jp": "「気にしていたらどうするつもりだ。金で解決か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:000758",
+   "ptr": [
+    708
+   ],
+   "jp": "「いや、もう一回やっか、って、それだけ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:000784",
+   "ptr": [
+    908
+   ],
+   "jp": "「……今のが価値観の差ってやつさね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:0007AC",
+   "ptr": [
+    943
+   ],
+   "jp": "「そういうことだ。話は済んだか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:0007D0",
+   "ptr": [
+    978
+   ],
+   "jp": "「Jud.、そんな感じさ。そんじゃ仕事だから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_03.bin:0007FC",
+   "ptr": [
+    1183
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

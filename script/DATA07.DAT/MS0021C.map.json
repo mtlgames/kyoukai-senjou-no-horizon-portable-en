@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0021C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0021C.map:000020",
+   "ptr": [],
+   "jp": "二代対誾２",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0021C.map:000060",
+   "ptr": [],
+   "jp": "「混乱の中、誾は敵側に本多・二代を見つけて\\n　跳び込んでいく。\\n　短い時間ながら、彼女と相対をするのは、\\n　夫、宗茂を倒した相手だからである」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

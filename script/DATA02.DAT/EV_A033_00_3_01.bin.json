@@ -1,0 +1,169 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A033_00_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_01.bin:000260",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_01.bin:000264",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_058",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_01.bin:000270",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_01.bin:00027C",
+   "ptr": [
+    303,
+    373,
+    408,
+    513,
+    548
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_01.bin:000280",
+   "ptr": [
+    318
+   ],
+   "jp": "「……と、このようなところでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_01.bin:0002A8",
+   "ptr": [
+    338,
+    443,
+    478
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_01.bin:0002B0",
+   "ptr": [
+    353
+   ],
+   "jp": "「へえ、あのまま勝負を続けていたら、\n　こうなったと思う？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_01.bin:0002F0",
+   "ptr": [
+    388
+   ],
+   "jp": "「いえ、違うでしょう。今回は、向こうの出方が\n　解った上での勝負です。ドレイク閣下は、次に勝負が\n　あった場合、違う攻撃をしてくるでしょうし……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_01.bin:000384",
+   "ptr": [
+    423
+   ],
+   "jp": "「これは、自分の中の収まりのための私闘です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_01.bin:0003B4",
+   "ptr": [
+    458
+   ],
+   "jp": "「そう、だったら良かった、加わらなくてね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_01.bin:0003E0",
+   "ptr": [
+    493
+   ],
+   "jp": "「──とはいえ立花・誾、あのとき、アンタが\n　介入してくれて救かったわ。礼を言うのは立場を\n　解ってない勘違いだろうから言わないけどね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_01.bin:000468",
+   "ptr": [
+    528
+   ],
+   "jp": "「Jud.、自分の介入が、少しでも意味があったと\n　教えて頂けて幸いです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_3_01.bin:0004B0",
+   "ptr": [
+    563
+   ],
+   "jp": "「──またいずれ、同じ戦場で。\n　宜しくお願いいたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

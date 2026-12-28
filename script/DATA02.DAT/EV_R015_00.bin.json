@@ -1,0 +1,214 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_R015_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_R015_00.bin:000460",
+   "ptr": [
+    43
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R015_00.bin:000464",
+   "ptr": [
+    73,
+    783
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R015_00.bin:000470",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R015_00.bin:00047C",
+   "ptr": [
+    243
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R015_00.bin:000488",
+   "ptr": [
+    258
+   ],
+   "jp": "「皆様、聖連から、究極ダンジョンを一つクリアした\n　皆様に対し、評価の祝辞が来ています。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R015_00.bin:0004EC",
+   "ptr": [
+    363
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R015_00.bin:0004F4",
+   "ptr": [
+    398
+   ],
+   "jp": "BG13_278",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R015_00.bin:000500",
+   "ptr": [
+    578,
+    648
+   ],
+   "jp": "隆包",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R015_00.bin:000508",
+   "ptr": [
+    593
+   ],
+   "jp": "「──Tes.、武蔵の男子共、女子諸君。\n　いい仕事をしたそうだな。聖連を代表して感謝する。\n　有り難うな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R015_00.bin:000570",
+   "ptr": [
+    613
+   ],
+   "jp": "房栄",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R015_00.bin:000578",
+   "ptr": [
+    628
+   ],
+   "jp": "「あの手の場所は、放置しててもいいんだけど、\n　とりあえず鎮圧すれば国としての評価にもなるのよね。\n　だからお互い、いい流れを持てたんじゃないかな、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R015_00.bin:000610",
+   "ptr": [
+    663
+   ],
+   "jp": "「こっちも、欧州全体がポジティブな雰囲気になれば、\n　いろいろ変わる。──今後も頼むぞ、お前ら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R015_00.bin:000674",
+   "ptr": [
+    908,
+    963
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R015_00.bin:00067C",
+   "ptr": [
+    923
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R015_00.bin:00068C",
+   "ptr": [
+    978
+   ],
+   "jp": "「……誰？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R015_00.bin:00069C",
+   "ptr": [
+    1058
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R015_00.bin:0006A4",
+   "ptr": [
+    1073
+   ],
+   "jp": "「相手したろ！？　忙しいからって忘れるなよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

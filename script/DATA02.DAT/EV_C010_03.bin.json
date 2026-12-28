@@ -1,0 +1,324 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C010_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:000514",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:000518",
+   "ptr": [
+    73
+   ],
+   "jp": "BG07_106_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:000524",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:000530",
+   "ptr": [
+    243,
+    373,
+    408,
+    978,
+    1203,
+    1238
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:000540",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、今日の内勤も終了ですわね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:000568",
+   "ptr": [
+    338
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:000570",
+   "ptr": [
+    353
+   ],
+   "jp": "「お疲れ様です。ミトが入ってから、\n　食糧管理が充実してますよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:0005B4",
+   "ptr": [
+    388
+   ],
+   "jp": "「Jud.、私が入ったからには、\n　というところですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:0005EC",
+   "ptr": [
+    423
+   ],
+   "jp": "「日々の食事を頂く上で、\n　その大元を管理出来るとなったら、\n　ちゃんとしませんと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:000640",
+   "ptr": [
+    503
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:00064C",
+   "ptr": [
+    518
+   ],
+   "jp": "「いやあ……、意外に余波があってですね。\n　犬達の散歩トレインしていると、御駄賃代わりに\n　御菓子を貰えるようになったりで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:0006C8",
+   "ptr": [
+    598
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:0006CC",
+   "ptr": [
+    613
+   ],
+   "jp": "「う、うちも、前の広場で、\n　食品の屋台、賑わってる、ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:000708",
+   "ptr": [
+    693
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:000710",
+   "ptr": [
+    708
+   ],
+   "jp": "「そうね、\n　最近、充実でスタイルもよくなってきて……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:00074C",
+   "ptr": [
+    788
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:000754",
+   "ptr": [
+    803
+   ],
+   "jp": "「うん、何と胸がこんなに大きくなりましたー！\n　的な」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:00078C",
+   "ptr": [
+    883
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:000794",
+   "ptr": [
+    898
+   ],
+   "jp": "「……何か怪しいショッピング入ってね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:0007C0",
+   "ptr": [
+    993
+   ],
+   "jp": "「ま、まあ、食の充実は、生活の充実の第一歩ですわ。\n　後は──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:000804",
+   "ptr": [
+    1073
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:00080C",
+   "ptr": [
+    1088
+   ],
+   "jp": "「──Jud.、\n　福利厚生の充実、と言ったところだな。\n　それはこちらでやるべき仕事だ。頑張らせて貰う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:000874",
+   "ptr": [
+    1168
+   ],
+   "jp": "黒藻",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:00087C",
+   "ptr": [
+    1183
+   ],
+   "jp": "「がんばる　がんばる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:000898",
+   "ptr": [
+    1218
+   ],
+   "jp": "「Jud.、そうして頂けると有り難いですわ。\n　──でも、領地を治めるのは騎士の役目とはいえ、\n　流石に武蔵を治めるのは大変ですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_03.bin:00091C",
+   "ptr": [
+    1253
+   ],
+   "jp": "「ある程度、武蔵が落ち着いたなら、\n　また前線に出て行きたくもありますわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

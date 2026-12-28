@@ -1,0 +1,449 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C017_05.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000660",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000664",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000670",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:00067C",
+   "ptr": [
+    303,
+    393,
+    448,
+    573,
+    643,
+    753,
+    843,
+    878,
+    948,
+    983,
+    1108,
+    1143,
+    1253,
+    1288
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000684",
+   "ptr": [
+    318
+   ],
+   "jp": "「愚弟？　さっき“武蔵”に聞いたんだけど、\n　今回で私達、一緒に百回出場なんだって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:0006DC",
+   "ptr": [
+    338,
+    483,
+    518,
+    608,
+    698,
+    808,
+    913,
+    1018,
+    1053,
+    1198
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:0006E4",
+   "ptr": [
+    353
+   ],
+   "jp": "「ああ、確かそうだよな。\n　……百回か、何か凄くね？\n　後百回やったら一万回かあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000738",
+   "ptr": [
+    408
+   ],
+   "jp": "「フフ、間違ってるようで合ってるようなネタで\n　素敵よ愚弟」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000778",
+   "ptr": [
+    463
+   ],
+   "jp": "「ただ、こう言ったら何だけど、\n　愚弟を独占しちゃってないかしら？\n　そのあたり、大丈夫？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:0007D4",
+   "ptr": [
+    498
+   ],
+   "jp": "「え？　大丈夫だよ。\n　ミッションは仕事だから私情ねえし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000810",
+   "ptr": [
+    533
+   ],
+   "jp": "「俺としても久しぶりに\n　姉ちゃんと長くいられて楽しいし。\n　あ、これ私情か。どうしよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000868",
+   "ptr": [
+    588
+   ],
+   "jp": "「フフフ慌て者ね愚弟！　でもいいわ、楽しければ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:00089C",
+   "ptr": [
+    623
+   ],
+   "jp": "「姉ちゃんは、俺といて楽しい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:0008C0",
+   "ptr": [
+    658
+   ],
+   "jp": "「愚弟も、私といて楽しいでしょ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:0008E4",
+   "ptr": [
+    713
+   ],
+   "jp": "「──うん。スゲーそういう感じ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000908",
+   "ptr": [
+    768
+   ],
+   "jp": "「フフ、改めて言ってみると、不思議ねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000938",
+   "ptr": [
+    823
+   ],
+   "jp": "「何が？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000944",
+   "ptr": [
+    858
+   ],
+   "jp": "「何だか昔からいろいろあって、\n　今も馬鹿みたいにたくさんそういうの\n　増えているけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:00099C",
+   "ptr": [
+    893
+   ],
+   "jp": "「私、今でも愚弟の“楽しい”の大部分、\n　囲っちゃってる気がするのよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:0009E8",
+   "ptr": [
+    928
+   ],
+   "jp": "「姉ちゃんもそんな感じ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000A04",
+   "ptr": [
+    963
+   ],
+   "jp": "「んー……。そうね。あまり深く考えたことないけど、\n　きっと私達、お互いの“楽しい”を\n　全力で担当してる気がするわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000A7C",
+   "ptr": [
+    998
+   ],
+   "jp": "「だから愚弟？　何かつまんないなー、とかなったら、\n　私のところに来るのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000ACC",
+   "ptr": [
+    1033
+   ],
+   "jp": "「んー、……でも俺、姉ちゃんのこと、\n　つまらないときの解消役にはしたくねえんだけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000B24",
+   "ptr": [
+    1068
+   ],
+   "jp": "「それに俺、いつも楽しい方がいいぜ？\n　姉ちゃんもそうだろ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000B64",
+   "ptr": [
+    1123
+   ],
+   "jp": "「──馬鹿ねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000B78",
+   "ptr": [
+    1158
+   ],
+   "jp": "「“独占”じゃなくて、“前提”ね、私も愚弟も」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000BA8",
+   "ptr": [
+    1213
+   ],
+   "jp": "「いや、だって、普通、そうじゃね？\n　楽しくないの、好きなやついねえだろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000BF4",
+   "ptr": [
+    1268
+   ],
+   "jp": "「そうね。だったら、\n　これに浸らないのが損ってことかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000C34",
+   "ptr": [
+    1303
+   ],
+   "jp": "「──他の皆も、浸りに来て、\n　皆、前提になっちゃえばいいのにねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000C7C",
+   "ptr": [
+    1443
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000C88",
+   "ptr": [
+    1458
+   ],
+   "jp": "「……テツガク的ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000CA4",
+   "ptr": [
+    1478
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000CB4",
+   "ptr": [
+    1493
+   ],
+   "jp": "「というか、\n　もはや完全一体型じゃありませんの、あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000CF0",
+   "ptr": [
+    1573
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_05.bin:000CF8",
+   "ptr": [
+    1588
+   ],
+   "jp": "「というか、\n　私達を何の担当だと思ってるんでしょうねえ、\n　喜美って……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

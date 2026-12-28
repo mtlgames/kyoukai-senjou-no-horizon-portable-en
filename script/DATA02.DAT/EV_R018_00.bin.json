@@ -1,0 +1,339 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_R018_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:0005A8",
+   "ptr": [
+    43
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:0005AC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:0005B8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:0005C4",
+   "ptr": [
+    243,
+    278,
+    503,
+    728,
+    1223,
+    1258
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:0005D0",
+   "ptr": [
+    258
+   ],
+   "jp": "「では皆様、\n　聖連に全ての情報と物資などを提出いたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:000610",
+   "ptr": [
+    293
+   ],
+   "jp": "「一応、この行為は“グレートアポカリプス”と\n　名付けられております。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:000664",
+   "ptr": [
+    373
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:000670",
+   "ptr": [
+    388
+   ],
+   "jp": "「何だー！？　何だ皆、その視線は！？\n　格好いい名前だろ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:0006B0",
+   "ptr": [
+    468,
+    823,
+    953
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:0006B8",
+   "ptr": [
+    483
+   ],
+   "jp": "「で？　使うとどうなるんだっけ？　完全初期化？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:0006EC",
+   "ptr": [
+    518
+   ],
+   "jp": "「Jud.、何から何まで、三河よりスタートした\n　時点の状態になります。というか、なりました。\n　今、使用しましたので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:000760",
+   "ptr": [
+    598
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:000768",
+   "ptr": [
+    613
+   ],
+   "jp": "「え！？　早くないですか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:000788",
+   "ptr": [
+    693
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:000790",
+   "ptr": [
+    708
+   ],
+   "jp": "「全く変化の感覚ないんだけど、そういうもんなの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:0007C4",
+   "ptr": [
+    743
+   ],
+   "jp": "「Jud.、記憶などはそのままですので。しかし、\n　皆様のレベルなども１に戻っていますし、\n　物品類も全部提出してますのでお気をつけ下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:00084C",
+   "ptr": [
+    838
+   ],
+   "jp": "「え！？　俺のエロゲや同人誌も消去！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:000878",
+   "ptr": [
+    918
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:000884",
+   "ptr": [
+    933
+   ],
+   "jp": "「そこらは初期化じゃなくて捨てました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:0008AC",
+   "ptr": [
+    968
+   ],
+   "jp": "「待て！\n　聖連に保管させて嫌がらせがスジだろオメエ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:0008E8",
+   "ptr": [
+    1048
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:0008F8",
+   "ptr": [
+    1063
+   ],
+   "jp": "「でもまあ、何だか掃除されたみたいですわねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:00092C",
+   "ptr": [
+    1238
+   ],
+   "jp": "「前にも言いましたが、他国は関係ないので、\n　三河からアルマダ海戦までは武蔵の記録から\n　シミュレートしたものを再現します」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:0009A8",
+   "ptr": [
+    1273
+   ],
+   "jp": "「その解釈以外、今までと変わる流れはありません。\n　ただ、聖連から、“完全一周”を示す称号が\n　頂けています。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:000A20",
+   "ptr": [
+    1353,
+    1388
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:000A30",
+   "ptr": [
+    1368
+   ],
+   "jp": "「要するに鍛え直し、ってことね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R018_00.bin:000A54",
+   "ptr": [
+    1403
+   ],
+   "jp": "「じゃあ皆、──いろいろ確認！\n　自分達が今まで通りと思ってると痛い目みるわよ？\n　初心に戻って頑張りなさい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

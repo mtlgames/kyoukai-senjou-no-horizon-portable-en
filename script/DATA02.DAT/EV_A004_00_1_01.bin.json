@@ -1,0 +1,262 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A004_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:000410",
+   "ptr": [
+    43
+   ],
+   "jp": "M23",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:000414",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_155r_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:000420",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:00042C",
+   "ptr": [
+    223
+   ],
+   "jp": "ev06_162",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:000438",
+   "ptr": [
+    263
+   ],
+   "jp": "SE082",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:000440",
+   "ptr": [
+    343
+   ],
+   "jp": "VC020_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:000450",
+   "ptr": [
+    363,
+    663
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:000458",
+   "ptr": [
+    378
+   ],
+   "jp": "「……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:000464",
+   "ptr": [
+    393
+   ],
+   "jp": "VC019_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:000474",
+   "ptr": [
+    413,
+    978
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:000478",
+   "ptr": [
+    428
+   ],
+   "jp": "（極東の誇りを保とうとしたのですね……。\n　しかし……）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:0004B4",
+   "ptr": [
+    643
+   ],
+   "jp": "VC020_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:0004C4",
+   "ptr": [
+    678
+   ],
+   "jp": "「神格武装、名槍『蜻蛉切』、お返しいたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:0004F4",
+   "ptr": [
+    693
+   ],
+   "jp": "VC015_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:000504",
+   "ptr": [
+    713,
+    798
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:00050C",
+   "ptr": [
+    728
+   ],
+   "jp": "「……かたじけない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:000524",
+   "ptr": [
+    743
+   ],
+   "jp": "SE231",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:00052C",
+   "ptr": [
+    778
+   ],
+   "jp": "VC015_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:00053C",
+   "ptr": [
+    813
+   ],
+   "jp": "「本多・二代、父以上の位置を目指すことを、\n　この蜻蛉切に誓い申す」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:000584",
+   "ptr": [
+    958
+   ],
+   "jp": "VC019_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_01.bin:000594",
+   "ptr": [
+    993
+   ],
+   "jp": "（今の極東に、その意識に応えられるような人材は\n　いるのでしょうか）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

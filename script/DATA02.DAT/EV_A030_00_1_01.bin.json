@@ -1,0 +1,811 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A030_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000B04",
+   "ptr": [
+    68
+   ],
+   "jp": "BG16_108",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000B10",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000B1C",
+   "ptr": [
+    188
+   ],
+   "jp": "Tn018_20a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000B28",
+   "ptr": [
+    288
+   ],
+   "jp": "VC018_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000B38",
+   "ptr": [
+    308,
+    408,
+    543,
+    663,
+    803,
+    923,
+    1073,
+    1893,
+    1993,
+    2093,
+    2193
+   ],
+   "jp": "傷有り",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000B40",
+   "ptr": [
+    323
+   ],
+   "jp": "「貴殿なら、\n　あのEXカリバー・カリバーンを\n　抜けるかもしれんな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000B84",
+   "ptr": [
+    338
+   ],
+   "jp": "VC006_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000B94",
+   "ptr": [
+    358,
+    473,
+    593,
+    713,
+    853,
+    993,
+    1218,
+    1763,
+    1943,
+    2043,
+    2143,
+    2253,
+    2708
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000B9C",
+   "ptr": [
+    373
+   ],
+   "jp": "「無理で御座ろう。\n　メアリ様とやらでも抜けなかったので御座ろう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000BE4",
+   "ptr": [
+    388
+   ],
+   "jp": "VC018_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000BF4",
+   "ptr": [
+    423
+   ],
+   "jp": "「重双血塗れメアリは、不出来な女であったからな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000C28",
+   "ptr": [
+    438
+   ],
+   "jp": "M23",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000C2C",
+   "ptr": [
+    453
+   ],
+   "jp": "VC006_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000C3C",
+   "ptr": [
+    488
+   ],
+   "jp": "「大変で御座ろうな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000C54",
+   "ptr": [
+    523
+   ],
+   "jp": "VC018_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000C64",
+   "ptr": [
+    558
+   ],
+   "jp": "「……何故だ？\n　その生き様は英国に必要なのだぞ？\n　それを大変とは……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000CB0",
+   "ptr": [
+    573
+   ],
+   "jp": "VC006_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000CC0",
+   "ptr": [
+    608
+   ],
+   "jp": "「あらゆる損を自ら引き受けるのは、大変としか、\n　自分、言葉を持たぬで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000D10",
+   "ptr": [
+    643
+   ],
+   "jp": "VC018_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000D20",
+   "ptr": [
+    678
+   ],
+   "jp": "「では、……そんな馬鹿なことをするのは、\n　何故だと思う？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000D60",
+   "ptr": [
+    693
+   ],
+   "jp": "VC006_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000D70",
+   "ptr": [
+    728
+   ],
+   "jp": "「自分が引き受けねば、\n　誰かが損をするからで御座らんかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000DB0",
+   "ptr": [
+    783
+   ],
+   "jp": "VC018_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000DC0",
+   "ptr": [
+    818,
+    938
+   ],
+   "jp": "「……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000DCC",
+   "ptr": [
+    833
+   ],
+   "jp": "VC006_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000DDC",
+   "ptr": [
+    868
+   ],
+   "jp": "「しかし、そうだとしても、辛くなるときや、\n　傷つくときが御座ろう。そんなとき、味方に\n　なってくれる御仁が側におられるとよう御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000E64",
+   "ptr": [
+    903
+   ],
+   "jp": "VC018_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000E74",
+   "ptr": [
+    973
+   ],
+   "jp": "VC006_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000E84",
+   "ptr": [
+    1008
+   ],
+   "jp": "「いや、過ぎたこと言ったで御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000EAC",
+   "ptr": [
+    1053
+   ],
+   "jp": "VC018_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000EBC",
+   "ptr": [
+    1088
+   ],
+   "jp": "「あ、いや別に…。あっ…と！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000EDC",
+   "ptr": [
+    1103
+   ],
+   "jp": "SE237",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000EE4",
+   "ptr": [
+    1198
+   ],
+   "jp": "VC006_000310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000EF4",
+   "ptr": [
+    1233
+   ],
+   "jp": "「足場が！　危のう御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000F14",
+   "ptr": [
+    1328
+   ],
+   "jp": "SE268",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000F1C",
+   "ptr": [
+    1503
+   ],
+   "jp": "ev16_139_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000F28",
+   "ptr": [
+    1538
+   ],
+   "jp": "ev16_139_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000F34",
+   "ptr": [
+    1743
+   ],
+   "jp": "VC006_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000F44",
+   "ptr": [
+    1778
+   ],
+   "jp": "（……金髪巨乳！？）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000F5C",
+   "ptr": [
+    1818
+   ],
+   "jp": "ev16_151",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000F68",
+   "ptr": [
+    1858
+   ],
+   "jp": "M41",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000F6C",
+   "ptr": [
+    1873
+   ],
+   "jp": "VC018_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000F7C",
+   "ptr": [
+    1908
+   ],
+   "jp": "「ど、どうも、有り難う……、御座います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000FA8",
+   "ptr": [
+    1923
+   ],
+   "jp": "VC006_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000FB8",
+   "ptr": [
+    1958
+   ],
+   "jp": "「……“傷有り”、……殿？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000FD8",
+   "ptr": [
+    1973
+   ],
+   "jp": "VC018_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000FE8",
+   "ptr": [
+    2008
+   ],
+   "jp": "「Jud.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:000FF4",
+   "ptr": [
+    2023
+   ],
+   "jp": "VC006_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:001004",
+   "ptr": [
+    2058
+   ],
+   "jp": "「あの、その……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:001018",
+   "ptr": [
+    2073
+   ],
+   "jp": "VC018_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:001028",
+   "ptr": [
+    2108
+   ],
+   "jp": "「私が女だというの、\n　黙っていて頂けませんでしょうか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:001068",
+   "ptr": [
+    2123
+   ],
+   "jp": "VC006_000350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:001078",
+   "ptr": [
+    2158
+   ],
+   "jp": "「Jud.、よう御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:001090",
+   "ptr": [
+    2173
+   ],
+   "jp": "VC018_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:0010A0",
+   "ptr": [
+    2208
+   ],
+   "jp": "「……良かったです。\n　それと、あの、\n　……点蔵様で、よろしいのですよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:0010F0",
+   "ptr": [
+    2233
+   ],
+   "jp": "VC006_000360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:001100",
+   "ptr": [
+    2268
+   ],
+   "jp": "（“様”づけきたー！）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:001118",
+   "ptr": [
+    2283
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:001120",
+   "ptr": [
+    2318
+   ],
+   "jp": "VC001_002240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:001130",
+   "ptr": [
+    2338,
+    2758
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:001138",
+   "ptr": [
+    2353
+   ],
+   "jp": "『おーい、テンゾー！　ちょっと頼まれてくれね？』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:00116C",
+   "ptr": [
+    2688
+   ],
+   "jp": "VC006_000370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:00117C",
+   "ptr": [
+    2723
+   ],
+   "jp": "「[q:3]なななな何で御座るか一体！？[q:0]」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:0011A8",
+   "ptr": [
+    2738
+   ],
+   "jp": "VC001_002250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_1_01.bin:0011B8",
+   "ptr": [
+    2773
+   ],
+   "jp": "『姉ちゃんが風呂が欲しいとか\n　天才じみたこと言い始めてな。\n　だから、……温泉ねえかな？』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

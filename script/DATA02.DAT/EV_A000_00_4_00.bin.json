@@ -1,0 +1,250 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A000_00_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:000454",
+   "ptr": [
+    43
+   ],
+   "jp": "M28",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:000458",
+   "ptr": [
+    73,
+    818
+   ],
+   "jp": "BG01_235",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:000464",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:000470",
+   "ptr": [
+    238
+   ],
+   "jp": "VC022_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:000480",
+   "ptr": [
+    258,
+    938
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:000490",
+   "ptr": [
+    273
+   ],
+   "jp": "「さ、品川よ♪」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:0004A4",
+   "ptr": [
+    363
+   ],
+   "jp": "BG13_319",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:0004B0",
+   "ptr": [
+    523
+   ],
+   "jp": "VC009_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:0004C0",
+   "ptr": [
+    543,
+    1048
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:0004C8",
+   "ptr": [
+    558
+   ],
+   "jp": "「行くわよ、マルゴット」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:0004E4",
+   "ptr": [
+    573
+   ],
+   "jp": "VC008_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:0004F4",
+   "ptr": [
+    593
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:0004FC",
+   "ptr": [
+    608
+   ],
+   "jp": "「遠隔魔術師の白と黒！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:000518",
+   "ptr": [
+    663
+   ],
+   "jp": "VC008_000065",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:000528",
+   "ptr": [
+    683
+   ],
+   "jp": "ナイトとナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:000538",
+   "ptr": [
+    698
+   ],
+   "jp": "「堕天と墜天のアンサンブル！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:000558",
+   "ptr": [
+    918
+   ],
+   "jp": "VC022_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:000568",
+   "ptr": [
+    953
+   ],
+   "jp": "「術式主体の連中が追いついたわけ？\n　それで皆の術式展開の時間稼ぎに、\n　わざわざ出てきたわけだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:0005CC",
+   "ptr": [
+    1028
+   ],
+   "jp": "VC009_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_4_00.bin:0005DC",
+   "ptr": [
+    1063
+   ],
+   "jp": "「そういうこと。\n　授業中だから、シュバルツフローレンも\n　ヴァイスフローレンも使わないでおいたげる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

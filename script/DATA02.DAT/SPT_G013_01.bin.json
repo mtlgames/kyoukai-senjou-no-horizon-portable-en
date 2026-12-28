@@ -1,0 +1,375 @@
+{
+ "sources": [
+  "DATA02.DAT/SPT_G013_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000B10",
+   "ptr": [
+    1703
+   ],
+   "jp": "VC013_000800",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000B20",
+   "ptr": [
+    1718
+   ],
+   "jp": "「気をつけて帰れよ。\n　皆が心配する」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000B48",
+   "ptr": [
+    1763
+   ],
+   "jp": "VC013_000810",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000B58",
+   "ptr": [
+    1778
+   ],
+   "jp": "「おい。とっとと帰れ。\n　皆が心配する」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000B84",
+   "ptr": [
+    1823
+   ],
+   "jp": "VC013_000820",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000B94",
+   "ptr": [
+    1838
+   ],
+   "jp": "「帰り、途中まで付き合え？\n　こっちは仕事だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000BC4",
+   "ptr": [
+    1883
+   ],
+   "jp": "VC013_000830",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000BD4",
+   "ptr": [
+    1898
+   ],
+   "jp": "「早く帰れ。\n　夜にあまり喋るな。\n　怪異が来るぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000C08",
+   "ptr": [
+    1943,
+    2003
+   ],
+   "jp": "VC013_000840",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000C18",
+   "ptr": [
+    1958
+   ],
+   "jp": "「気をつけて帰れ。\n　……何だその変な頷きは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000C48",
+   "ptr": [
+    2018
+   ],
+   "jp": "「気をつけて帰れ。\n　お前は言っても解らんだろうが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000C80",
+   "ptr": [
+    2063,
+    2123,
+    2158
+   ],
+   "jp": "VC013_000850",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000C90",
+   "ptr": [
+    2078
+   ],
+   "jp": "「そろそろ帰るか。\n　今日は仕事が無い」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000CBC",
+   "ptr": [
+    2138
+   ],
+   "jp": "「そろそろ帰るか。\n　今日も仕事だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000CE4",
+   "ptr": [
+    2173
+   ],
+   "jp": "「そろそろ帰るか。\n　お前も途中までは一緒か」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000D14",
+   "ptr": [
+    2268,
+    2688,
+    2748
+   ],
+   "jp": "VC013_000740",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000D24",
+   "ptr": [
+    2283
+   ],
+   "jp": "「おい。\n　早く帰れよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000D40",
+   "ptr": [
+    2328
+   ],
+   "jp": "VC013_000780",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000D50",
+   "ptr": [
+    2343
+   ],
+   "jp": "「何だ。\n　まだ帰ってなかったのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000D78",
+   "ptr": [
+    2388,
+    2448
+   ],
+   "jp": "VC013_000710",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000D88",
+   "ptr": [
+    2403
+   ],
+   "jp": "「よう。\n　こっちはこれから夜仕事だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000DB0",
+   "ptr": [
+    2463
+   ],
+   "jp": "「よう。\n　気をつけて帰れよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000DD4",
+   "ptr": [
+    2508,
+    2568,
+    2628
+   ],
+   "jp": "VC013_000770",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000DE4",
+   "ptr": [
+    2523
+   ],
+   "jp": "「じゃあな。\n　こっちは仕事に行かねばならん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000E14",
+   "ptr": [
+    2583
+   ],
+   "jp": "「じゃあな。\n　これから弟達の迎えだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000E3C",
+   "ptr": [
+    2643
+   ],
+   "jp": "「じゃあな。\n　急がないと夕飯に間に合わん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000E6C",
+   "ptr": [
+    2703
+   ],
+   "jp": "「おい。\n　そっちは帰り道じゃないぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000E94",
+   "ptr": [
+    2763
+   ],
+   "jp": "「おい。\n　遊んでないで早く帰れよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000EBC",
+   "ptr": [
+    2783
+   ],
+   "jp": "VC013_000790",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_01.bin:000ECC",
+   "ptr": [
+    2798
+   ],
+   "jp": "「さて……。\n　これからこっちは仕事だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

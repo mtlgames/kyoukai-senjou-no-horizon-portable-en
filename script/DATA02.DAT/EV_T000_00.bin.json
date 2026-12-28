@@ -1,0 +1,343 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_T000_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:000398",
+   "ptr": [
+    38,
+    73,
+    108,
+    143,
+    178,
+    213,
+    248,
+    283,
+    318,
+    353,
+    388,
+    423,
+    458,
+    493,
+    528,
+    563,
+    598,
+    633,
+    668,
+    703,
+    738,
+    773,
+    808,
+    843,
+    878
+   ],
+   "jp": "システム",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:0003A4",
+   "ptr": [
+    53
+   ],
+   "jp": "●メインコマンド『校外』について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:0003C8",
+   "ptr": [
+    88
+   ],
+   "jp": "『校外』は、ミッションに派遣する前の準備と\nパーティーをミッションに派遣する場所です\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:000420",
+   "ptr": [
+    123
+   ],
+   "jp": "●ミッションの種類について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:00043C",
+   "ptr": [
+    158
+   ],
+   "jp": "ミッションには、メインストーリー、サブストーリー、\nチュートリアル、汎用、ダンジョン、究極ダンジョン、\nボス、究極ボスといった種類があります。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:0004CC",
+   "ptr": [
+    193
+   ],
+   "jp": "『メインストーリー・ミッション』は、１周目では\n全てを見ないと拠点を発てない重要なものです。\n※１周目エンディング以降はこの縛りはなくなります。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:00055C",
+   "ptr": [
+    228
+   ],
+   "jp": "『汎用ミッション』は、受ける・受けないは自由ですが\nストーリー・ミッションに比べてミッションMAPが長く\n報酬も良いので稼ぎたい方は受けた方が良いでしょう。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:0005F8",
+   "ptr": [
+    263
+   ],
+   "jp": "『ダンジョン』は、強敵が連続して現れるやや長めの\nミッションで、クリアするには相応の実力が必要です。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:000660",
+   "ptr": [
+    298
+   ],
+   "jp": "『究極ダンジョン』は、最上位ランクになると出現する\n長めのミッションです。帰還すると１ルーム目から\nやり直しとなるので、相応の実力と覚悟が必要です。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:0006F4",
+   "ptr": [
+    333
+   ],
+   "jp": "『ボス』は、短めですがボスクラスのみが現れる\nミッションで、クリアするには相応の実力が必要ですが\n稼ぎ場としては最高のミッションです。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:00077C",
+   "ptr": [
+    368
+   ],
+   "jp": "『究極ボス』は、最上位ランクになると出現する、\n高レベルのボスクラスのみが現れるミッションです。\n帰還すると１ルーム目からやり直しとなります。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:00080C",
+   "ptr": [
+    403
+   ],
+   "jp": "●パーティー編成について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:000828",
+   "ptr": [
+    438
+   ],
+   "jp": "予め、デフォルトで数パーティーが入っていますが、\nメンバー変更、行動順番の変更、パーティー名の変更が\n任意に出来ます。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:0008A0",
+   "ptr": [
+    473
+   ],
+   "jp": "１パーティーは、最大３人＋ヘルパー１人で構成され、\n行動順番が１番のキャラクターがパーティーリーダーと\nなります。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:000914",
+   "ptr": [
+    508
+   ],
+   "jp": "パーティー枠内にあるＳ・Ｍ・Ｌは、\nそれぞれ、近距離・中距離・遠距離を意味しています。\n各位置に合った装備を心がけましょう。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:000990",
+   "ptr": [
+    543
+   ],
+   "jp": "パーティー枠内にあるＨにはヘルパーが入ります。\nヘルパーは、パッシブのスキルを所持しており、\nミッションの手助けをしてくれます。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:000A10",
+   "ptr": [
+    578
+   ],
+   "jp": "●パーティー編成画面の『データ切替』の役割と意味\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:000A44",
+   "ptr": [
+    613
+   ],
+   "jp": "『データ切替』を選択すると、パーティーＨＰ・ＭＰと\nそのパーティーが派遣される事で生じるコスト(武蔵の\n運航に影響を与えるデータ)を切り替える事が出来ます。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:000AE0",
+   "ptr": [
+    648
+   ],
+   "jp": "パーティーＨＰとＭＰは、パーティーメンバー全員の\nＨＰ、ＭＰの総和です。\nそのパーティーの強さの目安として御使用下さい。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:000B58",
+   "ptr": [
+    683
+   ],
+   "jp": "『Musashi』は、そのパーティーが１ターン経過毎に\n武蔵のＨＰを損耗させる量で、レベルが高いキャラ程、\nその量は大きくなっていきます\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:000BDC",
+   "ptr": [
+    718
+   ],
+   "jp": "『Food』は、そのパーティーが１ミッション派遣で\n消費する、武蔵内に貯めた食料の量を表しています。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:000C40",
+   "ptr": [
+    753
+   ],
+   "jp": "『Food』の消費は、FIGHTER系、STRIDER系の\nスタイルのメンバーを派遣すると大きくなります。\n「騎士」「侍」「忍者」等が該当します。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:000CC0",
+   "ptr": [
+    788
+   ],
+   "jp": "『Atell』は、そのパーティーが１ミッション派遣で\n消費する、武蔵内に貯めた燃料の量を表しています。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:000D24",
+   "ptr": [
+    823
+   ],
+   "jp": "『Atell』の消費は、COMMANDER系、WITCHER系の\nスタイルのメンバーを派遣すると大きくなります。\n「学生」「遊び人」「巫女」等が該当します。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:000DAC",
+   "ptr": [
+    858
+   ],
+   "jp": "●ミッション選択について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_00.bin:000DC8",
+   "ptr": [
+    893
+   ],
+   "jp": "『ミッション選択』を選択すると、パーティーを\nどのミッションに派遣するかの選択画面に入ります。\n派遣する人員に制限を持つミッションもあります。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

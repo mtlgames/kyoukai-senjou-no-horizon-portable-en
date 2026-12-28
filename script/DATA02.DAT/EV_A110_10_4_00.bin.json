@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_10_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_00.bin:0001A8",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_00.bin:0001AC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_054r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_00.bin:0001B8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_00.bin:0001C4",
+   "ptr": [
+    243,
+    363
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_00.bin:0001D4",
+   "ptr": [
+    258
+   ],
+   "jp": "「──私、IZUMOに降りられませんので、\n　ちょっと暇つぶしに食事に行って来ますわ。\n　付き合われる方はおられますの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_10_4_00.bin:00024C",
+   "ptr": [
+    378
+   ],
+   "jp": "「……ま、無理に誘っても仕方ありませんわね。\n　一人で行って来ますわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

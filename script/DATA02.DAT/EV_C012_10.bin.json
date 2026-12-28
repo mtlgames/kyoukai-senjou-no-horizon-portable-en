@@ -1,0 +1,467 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C012_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:00082C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000830",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:00083C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000848",
+   "ptr": [
+    303,
+    338,
+    428
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000858",
+   "ptr": [
+    318
+   ],
+   "jp": "「アデーレ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000868",
+   "ptr": [
+    353
+   ],
+   "jp": "「クリスマスミッション、見事にクリアしましたわね？\n　皆からのプレゼントですわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:0008BC",
+   "ptr": [
+    393,
+    483,
+    633,
+    783,
+    933,
+    1058,
+    1188,
+    1568,
+    1623,
+    1773,
+    1808,
+    1938
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:0008C8",
+   "ptr": [
+    408
+   ],
+   "jp": "「え！？　クリスマスプレゼントと、\n　そう考えていいんですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:00090C",
+   "ptr": [
+    443
+   ],
+   "jp": "「そうですわね。まずは私から、\n　うちの系列店で焼き肉食べ放題券」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000950",
+   "ptr": [
+    498
+   ],
+   "jp": "「い、一発目からクリスマスっぽくないのが\n　来ましたよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:00098C",
+   "ptr": [
+    578,
+    1378,
+    1718
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000994",
+   "ptr": [
+    593
+   ],
+   "jp": "「じゃあ、\n　うちからは初詣での記念撮影一回無料券です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:0009D0",
+   "ptr": [
+    648
+   ],
+   "jp": "「それは浅間神社に来いって事ですね！？\n　そうですね！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000A0C",
+   "ptr": [
+    728
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000A14",
+   "ptr": [
+    743
+   ],
+   "jp": "「仕方ないわね。青雷亭のパン一週間分でどう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000A44",
+   "ptr": [
+    798
+   ],
+   "jp": "「そのまんま過ぎますが有り難う御座います！\n　有り難う御座います！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000A8C",
+   "ptr": [
+    878
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000A98",
+   "ptr": [
+    893
+   ],
+   "jp": "「じゃあ私からは、うちの商品券５００円分。\n　さっき刷ってきたばかりだよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000AE8",
+   "ptr": [
+    948
+   ],
+   "jp": "「な、何かいきなり生臭い感じのものが来ましたよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000B1C",
+   "ptr": [
+    1073
+   ],
+   "jp": "「ともあれどうも有り難う御座います。\n　食べ物多いですけど、これで夜に奔獣の調整して\n　いたりしても、飢えで死なずに済むかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000B9C",
+   "ptr": [
+    1153,
+    2033
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000BA4",
+   "ptr": [
+    1168
+   ],
+   "jp": "「まあ何だ、まだ今年もちょっと残ってるけど、\n　アデーレにクリスマスプレゼントで頑張り賞って\n　感じだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000C10",
+   "ptr": [
+    1203
+   ],
+   "jp": "「ああ、それいいですね！\n　自分もそう言う感じだと気楽でいいです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000C54",
+   "ptr": [
+    1283
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000C5C",
+   "ptr": [
+    1298
+   ],
+   "jp": "「え？　一年の頑張りがパンとか\n　消しゴムとかでいいのか……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000CA0",
+   "ptr": [
+    1393
+   ],
+   "jp": "「い、いや、正純、年俸じゃなくて誠意ですから！\n　誠意！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000CDC",
+   "ptr": [
+    1473
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000CE8",
+   "ptr": [
+    1488
+   ],
+   "jp": "「仕方ありません、先ほど差し上げた\n　この“謎の粉末”を一年分、\n　アデーレ様には供出するとしましょうか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000D58",
+   "ptr": [
+    1583
+   ],
+   "jp": "「いや、誠意！　誠意でいいですから！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000D84",
+   "ptr": [
+    1638
+   ],
+   "jp": "「──ともあれ皆さん、有り難う御座います。\n　たまには頑張って見るもんですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000DD4",
+   "ptr": [
+    1733
+   ],
+   "jp": "「たまには、って、\n　頑張り賞ってトーリ君が言った意味、解ってます？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000E1C",
+   "ptr": [
+    1788
+   ],
+   "jp": "「いやいや、自惚れるとろくなことになりませんから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000E50",
+   "ptr": [
+    1823
+   ],
+   "jp": "「あ、出来れば、ですけど、これからも夜とか、\n　奔獣の整備なんかやってますけど、\n　実況通神とかで暇な人、相手をお願い出来ます？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000ED4",
+   "ptr": [
+    1903
+   ],
+   "jp": "ネンジ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000EDC",
+   "ptr": [
+    1918
+   ],
+   "jp": "「寂しいのか……？　それはいかんな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000F04",
+   "ptr": [
+    1953
+   ],
+   "jp": "「いや、飢えて死にそうになるときあるので、\n　救助の手筈をですね。結構切実で」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_10.bin:000F54",
+   "ptr": [
+    2048
+   ],
+   "jp": "「オメー、ホント、\n　食生活の充実から測った方がいいんじゃねえの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

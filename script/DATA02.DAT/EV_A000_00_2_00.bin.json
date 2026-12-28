@@ -1,0 +1,224 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A000_00_2_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:000438",
+   "ptr": [
+    43
+   ],
+   "jp": "M06",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:00043C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG08_064",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:000448",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:000454",
+   "ptr": [
+    298
+   ],
+   "jp": "VC009_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:000464",
+   "ptr": [
+    318
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:00046C",
+   "ptr": [
+    333
+   ],
+   "jp": "「どう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:000478",
+   "ptr": [
+    348
+   ],
+   "jp": "VC008_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:000488",
+   "ptr": [
+    368
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:000490",
+   "ptr": [
+    383
+   ],
+   "jp": "「当たらないけど崩せそう！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:0004B0",
+   "ptr": [
+    398,
+    478
+   ],
+   "jp": "SE172",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:0004B8",
+   "ptr": [
+    663
+   ],
+   "jp": "BG01_162",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:0004C4",
+   "ptr": [
+    783
+   ],
+   "jp": "SE032",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:0004CC",
+   "ptr": [
+    878
+   ],
+   "jp": "VC022_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:0004DC",
+   "ptr": [
+    898
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:0004EC",
+   "ptr": [
+    913
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:0004F4",
+   "ptr": [
+    998
+   ],
+   "jp": "VC006_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:000504",
+   "ptr": [
+    1018
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_2_00.bin:00050C",
+   "ptr": [
+    1033
+   ],
+   "jp": "「自分が行くで御座るよ！\n　スタイル、ニンジャフォーサー、点蔵！\n　参る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

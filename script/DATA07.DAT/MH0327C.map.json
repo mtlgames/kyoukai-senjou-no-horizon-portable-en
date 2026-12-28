@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0327C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0327C.map:000020",
+   "ptr": [],
+   "jp": "鬼姫団の鎮圧",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0327C.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで最近、悪名を轟かせている\\n　『鬼姫団』と名乗るレディースの鎮圧です。\\n　彼女らのアジト潜入を頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

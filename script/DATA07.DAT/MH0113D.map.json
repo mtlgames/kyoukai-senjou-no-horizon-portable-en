@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0113D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0113D.map:000020",
+   "ptr": [],
+   "jp": "種子島建築",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0113D.map:000060",
+   "ptr": [],
+   "jp": "「種子島は工業都市だが、未完成の部分も\\n　多いため、武蔵の住人も下船して\\n　その建築に従事する事が多い。\\n　外貨を得るためにも、武蔵側でもそれを\\n　奨励する」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

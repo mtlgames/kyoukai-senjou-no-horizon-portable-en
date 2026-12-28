@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0218D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0218D.map:000020",
+   "ptr": [],
+   "jp": "世界一じゃないことを解らせて",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0218D.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで自称世界一の弓矢使いの\\n　ゴブリンアーチャーに、\\n　世界を思い知らせることになりました。\\n　弓矢勝負を頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

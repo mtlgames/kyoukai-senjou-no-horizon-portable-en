@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MZ0017D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MZ0017D.map:000020",
+   "ptr": [],
+   "jp": "IZUMO究極ﾀﾞﾝｼﾞｮﾝ”梅組オンパ”",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MZ0017D.map:000060",
+   "ptr": [],
+   "jp": "「梅組と、一部関係者の仮想で組んだ\\n　究極ダンジョンの戦闘シミュレータが遂に登場。\\n　身内限定公開なので、気兼ねなく行こう」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

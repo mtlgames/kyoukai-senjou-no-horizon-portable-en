@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_00_1_01.bin:000154",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_1_01.bin:000158",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_221",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_1_01.bin:000164",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_1_01.bin:000170",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_1_01.bin:000180",
+   "ptr": [
+    258
+   ],
+   "jp": "「はーい、\n　とりあえず猫の方は飼い主のところに戻ったそうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_1_01.bin:0001C0",
+   "ptr": [
+    293
+   ],
+   "jp": "「脱走癖があるから、\n　また御願いするときもあるだろうけど、\n　そのときは宜しくね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A043_00_2_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:000310",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:000314",
+   "ptr": [
+    73
+   ],
+   "jp": "BG23_223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:000320",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:00032C",
+   "ptr": [
+    178
+   ],
+   "jp": "VC010_000690",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:00033C",
+   "ptr": [
+    198,
+    373,
+    423,
+    473,
+    523,
+    723
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:00034C",
+   "ptr": [
+    213
+   ],
+   "jp": "「月が綺麗ですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:000364",
+   "ptr": [
+    253
+   ],
+   "jp": "BG22_329",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:000370",
+   "ptr": [
+    353
+   ],
+   "jp": "VC010_000700",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:000380",
+   "ptr": [
+    388
+   ],
+   "jp": "「かつてある異族の娘が英国に処刑された…。\n　百年戦争、エグザゴン・フランセーズを救った\n　オルレアンの娘」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:0003EC",
+   "ptr": [
+    403
+   ],
+   "jp": "VC010_000710",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:0003FC",
+   "ptr": [
+    438
+   ],
+   "jp": "「彼女は自ら死を望んだそうですわ。\n　そして彼女と共に行動した異族たちは、\n　処刑の現場から彼女の遺品を奪取しました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:000474",
+   "ptr": [
+    453
+   ],
+   "jp": "VC010_000720",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:000484",
+   "ptr": [
+    488
+   ],
+   "jp": "「その一つが鎖。天使を束縛できる力を持ち、\n　不死系異族の特性を付与改造された\n　英国製の自立道具」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:0004E8",
+   "ptr": [
+    503
+   ],
+   "jp": "VC010_000730",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:0004F8",
+   "ptr": [
+    538
+   ],
+   "jp": "「異族の力が最大となる満月の晩に…\n　生まれ故郷にて、よく戻りましたね、銀鎖」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:000548",
+   "ptr": [
+    633
+   ],
+   "jp": "VC072_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:000558",
+   "ptr": [
+    653
+   ],
+   "jp": "ウオルシンガム",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:000568",
+   "ptr": [
+    668
+   ],
+   "jp": "「……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:000574",
+   "ptr": [
+    703
+   ],
+   "jp": "VC010_000740",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_2_00.bin:000584",
+   "ptr": [
+    738
+   ],
+   "jp": "「処刑に甘んじる者を、武蔵の騎士は救いますわ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

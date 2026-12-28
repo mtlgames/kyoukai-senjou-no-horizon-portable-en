@@ -1,0 +1,345 @@
+{
+ "sources": [
+  "DATA03.DAT/SD256_17a.pak/anim.tbv",
+  "DATA03.DAT/SD257_17a.pak/anim.tbv",
+  "DATA03.DAT/SD259_17a.pak/anim.tbv",
+  "DATA03.DAT/SD260_17a.pak/anim.tbv",
+  "DATA03.DAT/SD261_17a.pak/anim.tbv",
+  "DATA03.DAT/SD262_17a.pak/anim.tbv",
+  "DATA03.DAT/SD263_17a.pak/anim.tbv",
+  "DATA03.DAT/SD345_17a.pak/anim.tbv",
+  "DATA03.DAT/SD348_17a.pak/anim.tbv"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:000198",
+   "ptr": [],
+   "jp": "//ニュートラル",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:0001A7",
+   "ptr": [],
+   "jp": "//ダメージ",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:0001B2",
+   "ptr": [],
+   "jp": "//回避",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:0001B9",
+   "ptr": [],
+   "jp": "//防御",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:0001C0",
+   "ptr": [],
+   "jp": "//防御＋ダメージ",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:0001D1",
+   "ptr": [],
+   "jp": "//反射",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:0001D8",
+   "ptr": [],
+   "jp": "//防御側準備",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:0001E5",
+   "ptr": [],
+   "jp": "//デス(#080808を50％乗算)",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:0001FF",
+   "ptr": [],
+   "jp": "//石化(グレスケ化)",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:000212",
+   "ptr": [],
+   "jp": "//その他状態異常",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:000223",
+   "ptr": [],
+   "jp": "//交渉・並",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:00022E",
+   "ptr": [],
+   "jp": "//交渉・懐柔",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:00023B",
+   "ptr": [],
+   "jp": "//交渉・恫喝",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:000248",
+   "ptr": [],
+   "jp": "//交渉・説得",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:000255",
+   "ptr": [],
+   "jp": "//術式・並",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:000260",
+   "ptr": [],
+   "jp": "//術式・懐柔",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:00026D",
+   "ptr": [],
+   "jp": "//術式・恫喝",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:00027A",
+   "ptr": [],
+   "jp": "//術式・説得",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:000287",
+   "ptr": [],
+   "jp": "//殴る",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:00028E",
+   "ptr": [],
+   "jp": "//振る",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:000295",
+   "ptr": [],
+   "jp": "//払う",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:00029C",
+   "ptr": [],
+   "jp": "//突く",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:0002A3",
+   "ptr": [],
+   "jp": "//蹴る",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:0002AA",
+   "ptr": [],
+   "jp": "//体当たり",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:0002B5",
+   "ptr": [],
+   "jp": "//弓",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:0002BA",
+   "ptr": [],
+   "jp": "//銃",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:0002BF",
+   "ptr": [],
+   "jp": "//投る（武器無）",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:0002D0",
+   "ptr": [],
+   "jp": "//手を上にあげる（武器有）",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:0002EB",
+   "ptr": [],
+   "jp": "//手を上にあげる（武器無）",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:000306",
+   "ptr": [],
+   "jp": "//乱舞",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:00030D",
+   "ptr": [],
+   "jp": "//舞",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:000312",
+   "ptr": [],
+   "jp": "//特殊１（キャラ固有）",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/SD256_17a.pak/anim.tbv:000329",
+   "ptr": [],
+   "jp": "//特殊２（キャラ固有）",
+   "en": "",
+   "max": null,
+   "box": "animation-comment",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_01_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_01_4_00.bin:0001D4",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_01_4_00.bin:0001D8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_01_4_00.bin:0001E4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_01_4_00.bin:0001F0",
+   "ptr": [
+    303,
+    408
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_01_4_00.bin:0001F8",
+   "ptr": [
+    318
+   ],
+   "jp": "「よし、じゃあ地上での合同訓練とやらに出てくるさ。\n　土産はないけど補修はあるから、\n　仕事が来ると思っててくれさね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_01_4_00.bin:000270",
+   "ptr": [
+    338,
+    373
+   ],
+   "jp": "泰造",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_01_4_00.bin:000278",
+   "ptr": [
+    353
+   ],
+   "jp": "「まあ大体は覚悟の上だ。\n　どうせだったら負荷強めに入れて、\n　何が苦手か見にいくくらいのつもりで行ってこい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_01_4_00.bin:0002E8",
+   "ptr": [
+    388
+   ],
+   "jp": "「シルキーな設定なんか組むつもりねえんだろ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_01_4_00.bin:000318",
+   "ptr": [
+    423
+   ],
+   "jp": "「ハ、元からそのつもりさね。\n　──じゃあちょっと行ってくるよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

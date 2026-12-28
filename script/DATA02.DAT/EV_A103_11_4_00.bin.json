@@ -1,0 +1,103 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_11_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_11_4_00.bin:000188",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_4_00.bin:00018C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG99_108_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_4_00.bin:000198",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_4_00.bin:0001A4",
+   "ptr": [
+    243
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_4_00.bin:0001B4",
+   "ptr": [
+    258
+   ],
+   "jp": "「うん、何か面倒だから、\n　もう皆、突入しちゃってしちゃって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_4_00.bin:0001F4",
+   "ptr": [
+    288
+   ],
+   "jp": "Tf096_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_4_00.bin:000200",
+   "ptr": [
+    333
+   ],
+   "jp": "ゴブリン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_4_00.bin:00020C",
+   "ptr": [
+    348
+   ],
+   "jp": "「あ！　お前らまたか！　また来たのかリ──ン！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

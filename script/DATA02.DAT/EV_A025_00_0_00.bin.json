@@ -1,0 +1,557 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A025_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:0007BC",
+   "ptr": [
+    43
+   ],
+   "jp": "M17",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:0007C0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG13_300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:0007CC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:0007D8",
+   "ptr": [
+    198
+   ],
+   "jp": "ev13_299",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:0007E4",
+   "ptr": [
+    233
+   ],
+   "jp": "VC004_000360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:0007F4",
+   "ptr": [
+    253,
+    303,
+    758
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000800",
+   "ptr": [
+    268
+   ],
+   "jp": "「警戒！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:00080C",
+   "ptr": [
+    283
+   ],
+   "jp": "VC004_000370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:00081C",
+   "ptr": [
+    318
+   ],
+   "jp": "「トレス・エスパニアの攻撃艦隊！\n　クラーケン級二！　ワイバーン級六！\n　位置は奥多摩上空、約五百メートル！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:00088C",
+   "ptr": [
+    353
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000894",
+   "ptr": [
+    388
+   ],
+   "jp": "Tf024_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:0008A0",
+   "ptr": [
+    443
+   ],
+   "jp": "VC024_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:0008B0",
+   "ptr": [
+    463
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:0008BC",
+   "ptr": [
+    478
+   ],
+   "jp": "『三征西班牙、クラーケン級サン・ロレンソを確認、\n　降下予測時間は三分十二秒かと。──以上』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:00091C",
+   "ptr": [
+    583
+   ],
+   "jp": "M01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000920",
+   "ptr": [
+    738
+   ],
+   "jp": "VC004_000380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000930",
+   "ptr": [
+    773
+   ],
+   "jp": "「来るよ！\n　敵の先陣は、トレス・エスパニア陸上部だ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:00096C",
+   "ptr": [
+    863
+   ],
+   "jp": "BG14_128",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000978",
+   "ptr": [
+    963
+   ],
+   "jp": "VC066_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000988",
+   "ptr": [
+    983,
+    1403,
+    1588,
+    1753,
+    1918
+   ],
+   "jp": "房栄",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000990",
+   "ptr": [
+    998
+   ],
+   "jp": "「さあて行くわよ、陸上部！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:0009B0",
+   "ptr": [
+    1058
+   ],
+   "jp": "ev13_317",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:0009BC",
+   "ptr": [
+    1098
+   ],
+   "jp": "VC528_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:0009CC",
+   "ptr": [
+    1118,
+    1218
+   ],
+   "jp": "部員Ａ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:0009D4",
+   "ptr": [
+    1133
+   ],
+   "jp": "「On your mark」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:0009E8",
+   "ptr": [
+    1148
+   ],
+   "jp": "VC530_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:0009F8",
+   "ptr": [
+    1168,
+    1268,
+    1453
+   ],
+   "jp": "部員達",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000A00",
+   "ptr": [
+    1183
+   ],
+   "jp": "「mark」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000A0C",
+   "ptr": [
+    1198
+   ],
+   "jp": "VC528_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000A1C",
+   "ptr": [
+    1233,
+    1283
+   ],
+   "jp": "「Get set」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000A2C",
+   "ptr": [
+    1248
+   ],
+   "jp": "VC530_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000A3C",
+   "ptr": [
+    1343
+   ],
+   "jp": "ev13_318",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000A48",
+   "ptr": [
+    1383
+   ],
+   "jp": "VC066_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000A58",
+   "ptr": [
+    1418
+   ],
+   "jp": "「行きなさいな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000A6C",
+   "ptr": [
+    1433
+   ],
+   "jp": "VC530_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000A7C",
+   "ptr": [
+    1468
+   ],
+   "jp": "「行くぜトレス・エスパニア陸上部、幅跳び部隊！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000AB0",
+   "ptr": [
+    1528
+   ],
+   "jp": "ev13_319",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000ABC",
+   "ptr": [
+    1568
+   ],
+   "jp": "VC066_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000ACC",
+   "ptr": [
+    1603
+   ],
+   "jp": "「飛ばせ、八艘！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000AE0",
+   "ptr": [
+    1618
+   ],
+   "jp": "SE256",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000AE8",
+   "ptr": [
+    1733
+   ],
+   "jp": "VC066_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000AF8",
+   "ptr": [
+    1768
+   ],
+   "jp": "「次！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000B04",
+   "ptr": [
+    1858
+   ],
+   "jp": "BG13_319",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000B10",
+   "ptr": [
+    1898
+   ],
+   "jp": "VC066_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A025_00_0_00.bin:000B20",
+   "ptr": [
+    1933
+   ],
+   "jp": "「総員投擲！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

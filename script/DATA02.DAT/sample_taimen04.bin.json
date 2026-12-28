@@ -1,0 +1,286 @@
+{
+ "sources": [
+  "DATA02.DAT/sample_taimen04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:0005C8",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:0005D0",
+   "ptr": [
+    218,
+    403,
+    723,
+    868,
+    1078,
+    1168,
+    1223,
+    1313,
+    1348,
+    1428
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:0005D8",
+   "ptr": [
+    233
+   ],
+   "jp": "左対面はデフォルトで反転表示されます。\n内部パラメータも反転状態となります。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:000628",
+   "ptr": [
+    253,
+    1133,
+    1278
+   ],
+   "jp": "ミト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:000630",
+   "ptr": [
+    268
+   ],
+   "jp": "右側は反転してませんのね\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:00064C",
+   "ptr": [
+    348,
+    458,
+    648,
+    778,
+    1023
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:000654",
+   "ptr": [
+    363
+   ],
+   "jp": "真ん中も反転してないぜ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:00066C",
+   "ptr": [
+    418
+   ],
+   "jp": "ちょっとトーリ君、反転して出てきてみてください\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:00069C",
+   "ptr": [
+    473
+   ],
+   "jp": "オッケー、任せとけ！\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:0006B4",
+   "ptr": [
+    663
+   ],
+   "jp": "よっしゃばっちし！\nオッケーオッケー！\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:0006DC",
+   "ptr": [
+    738
+   ],
+   "jp": "あ、あのートーリ君…そうじゃなくてですね\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:000708",
+   "ptr": [
+    793
+   ],
+   "jp": "ジョークだよジョーク！\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:000720",
+   "ptr": [
+    883
+   ],
+   "jp": "だ、大丈夫なんでしょうか……\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:000740",
+   "ptr": [
+    1038
+   ],
+   "jp": "待たせたな！\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:000750",
+   "ptr": [
+    1093
+   ],
+   "jp": "今度はうまくいきましたね\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:00076C",
+   "ptr": [
+    1148
+   ],
+   "jp": "さすがですわ、我が王！\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:000784",
+   "ptr": [
+    1183
+   ],
+   "jp": "既に反転済みの左対面をさらに反転させるには\n反転しないようにしてください\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:0007D0",
+   "ptr": [
+    1238
+   ],
+   "jp": "ほらこのとおり\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:0007E0",
+   "ptr": [
+    1293
+   ],
+   "jp": "や、ややこしいですわね…\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:0007FC",
+   "ptr": [
+    1328
+   ],
+   "jp": "対面反転デフォルトコマンドを使うことで\n左対面、右対面、中央対面それぞれの\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:000848",
+   "ptr": [
+    1363
+   ],
+   "jp": "デフォルトの反転状態に戻すことができます\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen04.bin:000874",
+   "ptr": [
+    1443
+   ],
+   "jp": "もし足りないコマンドや欲しいコマンドがあったら\n気軽に言ってくださいね\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

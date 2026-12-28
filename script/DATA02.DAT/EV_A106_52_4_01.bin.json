@@ -1,0 +1,214 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A106_52_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A106_52_4_01.bin:00034C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_52_4_01.bin:000350",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_271r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_52_4_01.bin:00035C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_52_4_01.bin:000368",
+   "ptr": [
+    193
+   ],
+   "jp": "Tf172_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_52_4_01.bin:000374",
+   "ptr": [
+    238,
+    463,
+    688
+   ],
+   "jp": "森の人",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_52_4_01.bin:00037C",
+   "ptr": [
+    253
+   ],
+   "jp": "「負けたのね──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_52_4_01.bin:000390",
+   "ptr": [
+    333
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_52_4_01.bin:000398",
+   "ptr": [
+    348
+   ],
+   "jp": "「いや、道を空けて貰ったというところだろう、\n　同じ生きていく者同士、勝ち負けではないからな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_52_4_01.bin:0003F8",
+   "ptr": [
+    428
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_52_4_01.bin:000400",
+   "ptr": [
+    443
+   ],
+   "jp": "「住み処を移した分、\n　水場などはこっちで用意をしておいたさ。\n　後は好きにしろ、ってことさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_52_4_01.bin:000460",
+   "ptr": [
+    478
+   ],
+   "jp": "「かたじけない──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_52_4_01.bin:000478",
+   "ptr": [
+    558,
+    783
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_52_4_01.bin:000484",
+   "ptr": [
+    573
+   ],
+   "jp": "「でもコレ、\n　しばらくしたらまた別の縄張りマップが\n　出来ますよねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_52_4_01.bin:0004D0",
+   "ptr": [
+    653
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_52_4_01.bin:0004D8",
+   "ptr": [
+    668
+   ],
+   "jp": "「そのときはそのときで御座ろう。\n　──また同じように、拙者達の出番で御座るよ。\n　そうで御座ろう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_52_4_01.bin:000540",
+   "ptr": [
+    703
+   ],
+   "jp": "「また来てね──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_52_4_01.bin:000554",
+   "ptr": [
+    798
+   ],
+   "jp": "「信頼感……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

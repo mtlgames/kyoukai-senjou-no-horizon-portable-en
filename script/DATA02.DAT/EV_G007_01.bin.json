@@ -1,0 +1,55 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_G007_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_G007_01.bin:0000BC",
+   "ptr": [
+    33
+   ],
+   "jp": "M21",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_G007_01.bin:0000C0",
+   "ptr": [
+    48
+   ],
+   "jp": "SE210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_G007_01.bin:0000C8",
+   "ptr": [
+    148
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_G007_01.bin:0000D4",
+   "ptr": [
+    163
+   ],
+   "jp": "SPT_G007_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

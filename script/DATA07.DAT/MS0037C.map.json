@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0037C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0037C.map:000020",
+   "ptr": [],
+   "jp": "ハットン対正純",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0037C.map:000060",
+   "ptr": [],
+   "jp": "「春期学園祭中、古本をあさっていた正純は、\\n　気がついたら白骨に押さえ込まれて\\n　爆発していた。\\n　たまにそういうこともあるのだ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

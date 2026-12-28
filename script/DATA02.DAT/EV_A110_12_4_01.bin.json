@@ -1,0 +1,165 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_12_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_12_4_01.bin:0002D0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_12_4_01.bin:0002D4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_12_4_01.bin:0002E0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_12_4_01.bin:0002EC",
+   "ptr": [
+    243,
+    623,
+    658
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_12_4_01.bin:0002FC",
+   "ptr": [
+    258
+   ],
+   "jp": "「──ハイお疲れ。何か見えた？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_12_4_01.bin:000320",
+   "ptr": [
+    338
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_12_4_01.bin:000328",
+   "ptr": [
+    353
+   ],
+   "jp": "「私達の隊は、向こうまで突き抜けちゃったわ。\n　内部があっても、意外と小さいかも」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_12_4_01.bin:00037C",
+   "ptr": [
+    433
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_12_4_01.bin:000388",
+   "ptr": [
+    448
+   ],
+   "jp": "「こちらは気流に沿って動いたところ、\n　椀を被せたような軌道になったな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_12_4_01.bin:0003D4",
+   "ptr": [
+    528
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_12_4_01.bin:0003DC",
+   "ptr": [
+    543
+   ],
+   "jp": "「だとすると、単なる雲じゃなくて、\n　気流を纏った何かかもね、あれ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_12_4_01.bin:000428",
+   "ptr": [
+    638
+   ],
+   "jp": "「成程ねえ……。\n　雲自体はかき消えたから、自然現象かどうか、\n　ちょっと判別しづらいわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_12_4_01.bin:000484",
+   "ptr": [
+    673
+   ],
+   "jp": "「ま、今度機会があったらまた宜しく。\n　次はIZUMO側からも\n　アプローチを御願いしてみるわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

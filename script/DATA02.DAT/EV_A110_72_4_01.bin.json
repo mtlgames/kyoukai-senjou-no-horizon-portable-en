@@ -1,0 +1,499 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_72_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000AAC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000AB0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000ABC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000AC8",
+   "ptr": [
+    308,
+    343,
+    508,
+    638,
+    808,
+    1028,
+    1173,
+    1283,
+    1713,
+    1843,
+    2303,
+    2433,
+    2563,
+    2618,
+    2673
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000AD8",
+   "ptr": [
+    323
+   ],
+   "jp": "「ふう、なかなかいい再現度でしたわね。\n　楽しめましたわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000B14",
+   "ptr": [
+    358
+   ],
+   "jp": "「でも、\n　IZUMOにはほとんど降りたことがありませんけど、\n　変わったことをしてますのねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000B74",
+   "ptr": [
+    438,
+    473,
+    1593
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000B7C",
+   "ptr": [
+    453
+   ],
+   "jp": "「何だか、話によるとコレ、\n　立体映像と音声による仮想舞台の応用らしいですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000BD0",
+   "ptr": [
+    488
+   ],
+   "jp": "「攻撃なんかも、\n　仮想模造の私達が放ってるんじゃなくて、\n　そういう術式を重ねてるんだとか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000C30",
+   "ptr": [
+    523
+   ],
+   "jp": "「ああ、ちょっと軽めに感じたのは、そのせいですのね。\n　でもコレ、よく出来てますわねえ……。\n　ええと、こっちの私」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000CA4",
+   "ptr": [
+    553,
+    1328
+   ],
+   "jp": "Tn010_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000CB0",
+   "ptr": [
+    653,
+    2578
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000CC0",
+   "ptr": [
+    753,
+    1473
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000CC8",
+   "ptr": [
+    768
+   ],
+   "jp": "「もうちょっと盛ってあげてもいいのにねえ。\n　……あ、盛ってあげる、というのは、\n　盛って上げるという駆け詞よ？　季語は無し」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000D48",
+   "ptr": [
+    823
+   ],
+   "jp": "「早速！　早速攻撃が来ましたわね！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000D70",
+   "ptr": [
+    1043
+   ],
+   "jp": "「──Jud.、我が王、私の仮想、どうでしたの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000DA0",
+   "ptr": [
+    1063,
+    1118,
+    1228,
+    1808,
+    2398,
+    2488
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000DA8",
+   "ptr": [
+    1078
+   ],
+   "jp": "「ああ、うん。……やっぱ本物の方がいいな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000DD4",
+   "ptr": [
+    1133
+   ],
+   "jp": "「だって、いつも俺の前に立ってくれるネイトと\n　正面から当たるって、あんまり気分よくねえもん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000E34",
+   "ptr": [
+    1188
+   ],
+   "jp": "「……あっちは偽物ですのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000E54",
+   "ptr": [
+    1243
+   ],
+   "jp": "「いや、ネイトがデータ提出したわけだろ？\n　胸とかも」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000E8C",
+   "ptr": [
+    1298
+   ],
+   "jp": "「そっち！？　そっちは関係ありませんのよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000EBC",
+   "ptr": [
+    1488
+   ],
+   "jp": "「……何だか、本物より胸が無いかしら、この仮想」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000EF0",
+   "ptr": [
+    1608
+   ],
+   "jp": "「……防御力を上げるためかもしれませんね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000F20",
+   "ptr": [
+    1728
+   ],
+   "jp": "「そ、そんなことしてませんのよ！？　ちょっと！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000F54",
+   "ptr": [
+    1823
+   ],
+   "jp": "「そうとも！　ネイトはそんなことしねえよ！\n　それがそのままだ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000F98",
+   "ptr": [
+    1858
+   ],
+   "jp": "「正しいですけど語弊がある気がしますのよ──！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000FCC",
+   "ptr": [
+    2018
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:000FDC",
+   "ptr": [
+    2033
+   ],
+   "jp": "「よっし終了ね。\n　──結構派手な再現だったと思うけど、\n　どうかしら？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:001028",
+   "ptr": [
+    2113
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:001030",
+   "ptr": [
+    2128
+   ],
+   "jp": "「……何か専用BGM流れてなかったかしら？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:00105C",
+   "ptr": [
+    2208
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:001068",
+   "ptr": [
+    2223
+   ],
+   "jp": "「ノリノリですよね第五特務……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:00108C",
+   "ptr": [
+    2318
+   ],
+   "jp": "「え、ええと、そのあたりは──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:0010B0",
+   "ptr": [
+    2413
+   ],
+   "jp": "「俺の一番の騎士だから、\n　そのくらいは当然っちゃ当然だわな。なあネイト」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:0010FC",
+   "ptr": [
+    2448
+   ],
+   "jp": "「い、いや、専用曲なら智もナルゼやマルゴットと\n　共用ですけど持ってますし、\n　喜美だってありますのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:001168",
+   "ptr": [
+    2503
+   ],
+   "jp": "「俺はネイトの話してんの。それでいいじゃん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:001198",
+   "ptr": [
+    2633
+   ],
+   "jp": "「Jud.、それでいいですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_01.bin:0011B8",
+   "ptr": [
+    2688
+   ],
+   "jp": "「ノリノリで専用曲、\n　仮想でも再現がなっていて幸いですわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

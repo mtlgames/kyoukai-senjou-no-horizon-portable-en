@@ -1,0 +1,268 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C004_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:000464",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:000468",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:000474",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:000480",
+   "ptr": [
+    243,
+    393,
+    428,
+    533,
+    568,
+    658,
+    1063
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:00048C",
+   "ptr": [
+    258
+   ],
+   "jp": "「あー……。\n　やっぱ学生が一番気楽な気がする」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:0004C0",
+   "ptr": [
+    338,
+    463,
+    498,
+    603
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:0004C8",
+   "ptr": [
+    353
+   ],
+   "jp": "「つーか、俺達学生だろ。\n　スタイル的に変更は利くけどよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:000504",
+   "ptr": [
+    408
+   ],
+   "jp": "「まあね。\n　でも、今更ながらにこう思うよ。\n　学生でいられるってのは貴重だ、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:000558",
+   "ptr": [
+    443
+   ],
+   "jp": "「どいつもこいつも、学生とは別の顔を\n　もって世の中渡るのが多すぎる。\n　もっと中途半端じゃ駄目なのかなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:0005C4",
+   "ptr": [
+    478
+   ],
+   "jp": "「中途半端はだめじゃねえよ。\n　中途半端の、だからこその楽しさってのも\n　あるじゃん？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:00061C",
+   "ptr": [
+    513
+   ],
+   "jp": "「何事もテキトーでも、何も言われねえの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:000648",
+   "ptr": [
+    548
+   ],
+   "jp": "「それでいて、うまく言ったら褒めてもらえるしね。\n　──でも、そういう優しいのが、納得いかなく\n　なっていくんだろうなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:0006C8",
+   "ptr": [
+    583
+   ],
+   "jp": "「まあいいや、今は学生。極東の学生。\n　それで、何処まで行けるのか\n　試してみようと僕は思う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:000728",
+   "ptr": [
+    618
+   ],
+   "jp": "「何？　やる気になったのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:000748",
+   "ptr": [
+    673
+   ],
+   "jp": "「ああ、つまり、──覚醒したのさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:00076C",
+   "ptr": [
+    688
+   ],
+   "jp": "SE290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:000774",
+   "ptr": [
+    828
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:000780",
+   "ptr": [
+    933
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:000788",
+   "ptr": [
+    948
+   ],
+   "jp": "「さて、そういうわけで\n　……と、あれ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:0007B4",
+   "ptr": [
+    963
+   ],
+   "jp": "SE194",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_10.bin:0007BC",
+   "ptr": [
+    1078
+   ],
+   "jp": "「く、くそ！\n　油断した！　こういう時間差で\n　ネタが差し込まれてくるとは！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

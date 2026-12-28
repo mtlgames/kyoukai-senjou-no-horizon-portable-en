@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0059D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0059D.map:000020",
+   "ptr": [],
+   "jp": "祭り",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0059D.map:000060",
+   "ptr": [],
+   "jp": "「搬出した破損部品を焼きながら、\\n　戦勝の祭が始まる。\\n　その中では悲喜こもごもあり、\\n　武蔵に拾われた誾にも失意とは別のものが\\n　やってくる」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

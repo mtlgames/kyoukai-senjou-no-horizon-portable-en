@@ -1,0 +1,130 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A005_00_2_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_01.bin:000220",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_01.bin:000224",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_058",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_01.bin:000230",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_01.bin:00023C",
+   "ptr": [
+    243,
+    393,
+    483
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_01.bin:000244",
+   "ptr": [
+    258
+   ],
+   "jp": "「あー、スッキリしたさあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_01.bin:000260",
+   "ptr": [
+    338,
+    428
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_01.bin:000264",
+   "ptr": [
+    353
+   ],
+   "jp": "「き、記録確認？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_01.bin:000278",
+   "ptr": [
+    408
+   ],
+   "jp": "「あ？　一応介入もありの疑似再現だから、\n　余裕余裕、今更の記録見るんだから、\n　このくらいはしてやらんといかんさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_01.bin:0002EC",
+   "ptr": [
+    443
+   ],
+   "jp": "「レンチのようなもので、殴りまくった、ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_01.bin:000318",
+   "ptr": [
+    498
+   ],
+   "jp": "「それでも潰れないんだから、\n　あのエリマキって何さね一体……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

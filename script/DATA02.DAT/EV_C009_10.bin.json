@@ -1,0 +1,344 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C009_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:000568",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:00056C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:000578",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:000584",
+   "ptr": [
+    243,
+    373,
+    443,
+    533,
+    773,
+    903,
+    973,
+    1103,
+    1138,
+    1173,
+    1323
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:00058C",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて……、今日も内勤終了、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:0005B0",
+   "ptr": [
+    338,
+    408
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:0005BC",
+   "ptr": [
+    353
+   ],
+   "jp": "「お疲れ様です。今日はこれから何処へ？　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:0005F0",
+   "ptr": [
+    388
+   ],
+   "jp": "「ええ、今日はこれから青雷亭でミニライブ。\n　愛繕と、きみあさ三人は難しいから、\n　それぞれ一人ずつ唄う、って感じで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:000668",
+   "ptr": [
+    423
+   ],
+   "jp": "「成程。内勤が長く、\n　訓練などに費やされるかと思っていましたが。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:0006B8",
+   "ptr": [
+    458
+   ],
+   "jp": "「訓練は別でやってるわよ。\n　仲間内とは時間が重ならないときにね。\n　私はどっちかって言うとその方が好みだから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:000728",
+   "ptr": [
+    478,
+    1068
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:000730",
+   "ptr": [
+    493
+   ],
+   "jp": "「ガっちゃーん、青雷亭そろそろ行こうよ。\n　ソーチョーが準備出来そうだ、って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:000780",
+   "ptr": [
+    548
+   ],
+   "jp": "「Jud.！　じゃ“武蔵”、後は頼んだわ。\n　また宜しくね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:0007BC",
+   "ptr": [
+    668
+   ],
+   "jp": "BG02_035r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:0007C8",
+   "ptr": [
+    788
+   ],
+   "jp": "「──さてさて、\n　唄う前にちょっと何か飲んでおきたいわねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:000808",
+   "ptr": [
+    868,
+    938
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:000814",
+   "ptr": [
+    883
+   ],
+   "jp": "「こちらの水などどうですか。ええ、単なる水ですが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:000848",
+   "ptr": [
+    918
+   ],
+   "jp": "「怪しいから頂くわ。単なる水でしょうし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:000874",
+   "ptr": [
+    953
+   ],
+   "jp": "「ナルゼ様も、段々となれてきましたね。\n　……ホライゾン、もっと技を磨かねば」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:0008C4",
+   "ptr": [
+    988
+   ],
+   "jp": "「意味が不明だけど……、でもまあ、ここや、\n　ここに来てる連中あっての今って考えると、そういう\n　“飽きない日常”ってのはいいものなのかもね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:000954",
+   "ptr": [
+    1083
+   ],
+   "jp": "「安定してない、ってことかもよ？\n　同人誌の売り上げとか、それで大丈夫？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:0009A0",
+   "ptr": [
+    1118
+   ],
+   "jp": "「そこらはどうにでもなるわよ。\n　元々、なかったとことから始めたんだし。\n　それに──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:0009F8",
+   "ptr": [
+    1153
+   ],
+   "jp": "「空飛んでる魔女が、安定している、\n　ってのも変な話だものね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:000A38",
+   "ptr": [
+    1188
+   ],
+   "jp": "「マルゴット、支えて貰ったり、支えたりがあるけど、\n　変に安定しないよう、これからも上見て行くわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:000AA0",
+   "ptr": [
+    1268
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:000AA8",
+   "ptr": [
+    1283
+   ],
+   "jp": "「ナイト、ナルゼ、次、そっちの順番です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_10.bin:000AD4",
+   "ptr": [
+    1338
+   ],
+   "jp": "「──Jud.！　じゃあ行くわよマルゴット、\n　“愛繕”の新曲というか、作りかけだけど、\n　唄いながら作るつもりで行きましょう！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

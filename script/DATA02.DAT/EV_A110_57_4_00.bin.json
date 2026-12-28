@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_57_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_00.bin:000224",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_00.bin:000228",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_00.bin:000234",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_00.bin:000240",
+   "ptr": [
+    243,
+    393
+   ],
+   "jp": "酒井",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_00.bin:000248",
+   "ptr": [
+    258
+   ],
+   "jp": "「つーわけで、何だろうね？\n　俺までかり出されてきてるけど、\n　皆そんなに暇？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_00.bin:000298",
+   "ptr": [
+    338
+   ],
+   "jp": "“高尾”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_00.bin:0002A4",
+   "ptr": [
+    353
+   ],
+   "jp": "「……というか酒井様、なるべく負けないように\n　御願いいたします。“武蔵”様がどう動かれるか\n　解りませんので。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_00.bin:000320",
+   "ptr": [
+    408
+   ],
+   "jp": "「いや、俺、あんまりやる気ないんだけどさ。\n　どうしたもんかねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_00.bin:000368",
+   "ptr": [
+    488
+   ],
+   "jp": "“青梅”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_57_4_00.bin:000374",
+   "ptr": [
+    503
+   ],
+   "jp": "「酒井様、もっと、もっと弾けていきましょう！\n　自動人形なのでどうすればいいかは解りませんが。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

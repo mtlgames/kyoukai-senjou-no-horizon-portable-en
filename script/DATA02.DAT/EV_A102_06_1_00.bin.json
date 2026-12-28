@@ -1,0 +1,91 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_06_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_06_1_00.bin:000190",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_1_00.bin:000194",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_1_00.bin:0001A0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_1_00.bin:0001AC",
+   "ptr": [
+    303
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_1_00.bin:0001B4",
+   "ptr": [
+    318
+   ],
+   "jp": "「よっしガっちゃん、ちょっと訓練として、\n　“提督”との戦闘シミュレーション、\n　やってみようか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_1_00.bin:000218",
+   "ptr": [
+    338
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_1_00.bin:000220",
+   "ptr": [
+    353
+   ],
+   "jp": "「いいわよ？\n　あのオッサン、何だかんだで強かったものね。\n　このランクでも、いい練習になると思うわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0004A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0004A.map:000020",
+   "ptr": [],
+   "jp": "ホライゾン奪われる",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0004A.map:000060",
+   "ptr": [],
+   "jp": "「三河当主、松平・元信によって三河は消失した。\\n　その際に彼は、武蔵の自動人形P-01sが\\n　自分の娘、ホライゾンであり、各国に配られた\\n　大罪武装の統括制御役だと言う。\\n　彼女への告白を考えていたトーリは、\\n　多摩へと急ぐ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

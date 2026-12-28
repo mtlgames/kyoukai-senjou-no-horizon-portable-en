@@ -1,0 +1,115 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_08_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_08_3_01.bin:000200",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_08_3_01.bin:000204",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_271r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_08_3_01.bin:000210",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_08_3_01.bin:00021C",
+   "ptr": [
+    303
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_08_3_01.bin:00022C",
+   "ptr": [
+    318
+   ],
+   "jp": "「お？　早かったわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_08_3_01.bin:000244",
+   "ptr": [
+    358
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_08_3_01.bin:00024C",
+   "ptr": [
+    373
+   ],
+   "jp": "「いや、ダミーなのに喜美が霊に驚いちゃって……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_08_3_01.bin:000280",
+   "ptr": [
+    453
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_08_3_01.bin:000288",
+   "ptr": [
+    468
+   ],
+   "jp": "「フフ、偽物でも怖いものは怖いのよ～」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

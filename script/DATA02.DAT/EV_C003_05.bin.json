@@ -1,0 +1,269 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C003_05.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:000424",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:000428",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_035r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:000434",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:000440",
+   "ptr": [
+    303,
+    373,
+    408,
+    478,
+    623
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:000448",
+   "ptr": [
+    318
+   ],
+   "jp": "「あの、正純様？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:00045C",
+   "ptr": [
+    338,
+    443,
+    533,
+    588,
+    658,
+    693,
+    728
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:000464",
+   "ptr": [
+    353
+   ],
+   "jp": "「ん？\n　何だメアリ、何か頼むなら気にせずやってくれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:00049C",
+   "ptr": [
+    388
+   ],
+   "jp": "「Jud.、\n　じゃあ、皆さんで頂けそうなものを\n　注文しておきますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:0004E0",
+   "ptr": [
+    423
+   ],
+   "jp": "「──それで、正純様、\n　先日は英国の倫敦戦の記録を\n　見ていらっしゃいましたね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:000534",
+   "ptr": [
+    458
+   ],
+   "jp": "「ああ、反省がてらにな。\n　何というか、ろくなことしてないなあ、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:00057C",
+   "ptr": [
+    493
+   ],
+   "jp": "「でも、浅間様の支援もあって正純様が無事で、\n　私達も救かりました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:0005C4",
+   "ptr": [
+    548
+   ],
+   "jp": "「……え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:0005D4",
+   "ptr": [
+    603
+   ],
+   "jp": "「──あ、そうか。亡命の手筈か」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:0005F8",
+   "ptr": [
+    638
+   ],
+   "jp": "「Jud.、ある意味、\n　点蔵様との仲を国家的に認めて頂きましたし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:00063C",
+   "ptr": [
+    673
+   ],
+   "jp": "「そういうことになるのかな……。だとしたら、\n　あの馬鹿騒ぎも悪い事じゃなかったっていう\n　事か……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:0006A4",
+   "ptr": [
+    708
+   ],
+   "jp": "「だけどその場合、私、\n　メアリとクロスユナイトの仲を\n　取り持ったってことかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:0006F8",
+   "ptr": [
+    743
+   ],
+   "jp": "「なかなか無い体験だなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:000718",
+   "ptr": [
+    963
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:000724",
+   "ptr": [
+    978
+   ],
+   "jp": "「あー！　また“あの忍者”のスレッドが！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:000750",
+   "ptr": [
+    998
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_05.bin:000758",
+   "ptr": [
+    1013
+   ],
+   "jp": "「あはははは！\n　ホントにコイツら何処で見てんのかしら！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A047_00_2_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:0004B4",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:0004B8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG22_222",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:0004C4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:0004D0",
+   "ptr": [
+    238
+   ],
+   "jp": "VC012_000680",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:0004E0",
+   "ptr": [
+    258,
+    413,
+    1143
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:0004EC",
+   "ptr": [
+    273
+   ],
+   "jp": "「やりました…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:000500",
+   "ptr": [
+    288
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:000508",
+   "ptr": [
+    323
+   ],
+   "jp": "VC016_000560",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:000518",
+   "ptr": [
+    343
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:00051C",
+   "ptr": [
+    358
+   ],
+   "jp": "『おなじ、くる、さいしょ、の！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:000540",
+   "ptr": [
+    393
+   ],
+   "jp": "VC012_000690",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:000550",
+   "ptr": [
+    428
+   ],
+   "jp": "「え！？　まさか、三艦めが？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:000570",
+   "ptr": [
+    503
+   ],
+   "jp": "VC029_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:000580",
+   "ptr": [
+    523
+   ],
+   "jp": "“武蔵野”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:00058C",
+   "ptr": [
+    538
+   ],
+   "jp": "「正面防御、間に合いません！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:0005AC",
+   "ptr": [
+    598
+   ],
+   "jp": "ev24_393_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:0005B8",
+   "ptr": [
+    638
+   ],
+   "jp": "VC074_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:0005C8",
+   "ptr": [
+    658,
+    708,
+    843
+   ],
+   "jp": "グレイス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:0005D4",
+   "ptr": [
+    673
+   ],
+   "jp": "「まったく、英国も手を貸す気がないってんだから\n　情けない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:000614",
+   "ptr": [
+    688
+   ],
+   "jp": "VC074_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:000624",
+   "ptr": [
+    723
+   ],
+   "jp": "「でも、私は恩を返すよ、武蔵！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:000648",
+   "ptr": [
+    783
+   ],
+   "jp": "ev24_394",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:000654",
+   "ptr": [
+    823
+   ],
+   "jp": "VC074_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:000664",
+   "ptr": [
+    858
+   ],
+   "jp": "「高速艦のボディープレス！　くらいな！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:000690",
+   "ptr": [
+    873
+   ],
+   "jp": "SE277",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:000698",
+   "ptr": [
+    1123
+   ],
+   "jp": "VC012_000700",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_02.bin:0006A8",
+   "ptr": [
+    1158
+   ],
+   "jp": "「感謝します、グレイスさん！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

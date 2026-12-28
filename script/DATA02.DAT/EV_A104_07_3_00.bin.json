@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_07_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_07_3_00.bin:000210",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_3_00.bin:000214",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_3_00.bin:000220",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_3_00.bin:00022C",
+   "ptr": [
+    243,
+    468
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_3_00.bin:00023C",
+   "ptr": [
+    258
+   ],
+   "jp": "「ハイ、また来たわよ？　讃岐の方から\n　海水浴場建築現場の整地と清掃。清掃の方は\n　相変わらずの妖物追い払いだから気をつけてね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_3_00.bin:0002C0",
+   "ptr": [
+    338
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_3_00.bin:0002C8",
+   "ptr": [
+    353
+   ],
+   "jp": "「ここはまあ……、俺達の領分というところか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_3_00.bin:0002F8",
+   "ptr": [
+    433
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_3_00.bin:000300",
+   "ptr": [
+    448
+   ],
+   "jp": "「ゴミ拾いとか面倒なんだよねー……。\n　翼が揺れるから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_3_00.bin:00033C",
+   "ptr": [
+    483
+   ],
+   "jp": "「ハイハイ、まあいろいろあるだろうけど、\n　向こうも困ってるからしっかり御願いね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

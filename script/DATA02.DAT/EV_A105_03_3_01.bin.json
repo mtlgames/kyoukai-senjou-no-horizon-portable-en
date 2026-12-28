@@ -1,0 +1,336 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_03_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:000654",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:000658",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:000664",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:000670",
+   "ptr": [
+    303,
+    448,
+    668,
+    798,
+    833,
+    868,
+    1368
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:00067C",
+   "ptr": [
+    318
+   ],
+   "jp": "「おや、浅間様、どちらへ？　どのような御用件で？\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:0006BC",
+   "ptr": [
+    358,
+    413,
+    503,
+    538,
+    763,
+    1148,
+    1238,
+    1273,
+    1558
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:0006C4",
+   "ptr": [
+    373,
+    518
+   ],
+   "jp": "「え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:0006D0",
+   "ptr": [
+    428
+   ],
+   "jp": "「ちょっとこれから、高尾に」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:0006F0",
+   "ptr": [
+    463
+   ],
+   "jp": "「浅間様達も、修練ですか？　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:000718",
+   "ptr": [
+    553
+   ],
+   "jp": "「いや、ちょっと、息抜きです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:000738",
+   "ptr": [
+    633,
+    1463
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:000740",
+   "ptr": [
+    648
+   ],
+   "jp": "「デートよ！　羨ましいでしょう！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:000768",
+   "ptr": [
+    683
+   ],
+   "jp": "「……私の脳内にある“デート”とは、\n　随分と違ったもののようですが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:0007B0",
+   "ptr": [
+    778
+   ],
+   "jp": "「“武蔵”さんの想定する“デート”って、\n　どんなです？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:0007EC",
+   "ptr": [
+    813
+   ],
+   "jp": "「……そうですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:000800",
+   "ptr": [
+    848
+   ],
+   "jp": "「──空いた時間で、\n　甲板など日当たりの良いところで、\n　ふと空を眺め、」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:00084C",
+   "ptr": [
+    883
+   ],
+   "jp": "「流体反応など無関係に世界を見渡しつつ、\n　お相手に御茶などサーブしつつ、\n　業務など無関係な雑談を。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:0008BC",
+   "ptr": [
+    963,
+    1183
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:0008CC",
+   "ptr": [
+    978
+   ],
+   "jp": "「──ああ、酒井学長といつもしていることですのね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:000900",
+   "ptr": [
+    1163
+   ],
+   "jp": "「へ、変な事言うから睨まれたじゃないですか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:000930",
+   "ptr": [
+    1198
+   ],
+   "jp": "「い、いや、あんな反応来るとは……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:000958",
+   "ptr": [
+    1253
+   ],
+   "jp": "「ともあれ、まあ、ちょっと息抜きに、\n　デートという感じなんです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:00099C",
+   "ptr": [
+    1288
+   ],
+   "jp": "「──一応、高尾から青梅に牽引帯で回って、\n　村山に行く予定ですけど……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:0009E8",
+   "ptr": [
+    1383
+   ],
+   "jp": "「息抜き、ですか……。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:000A0C",
+   "ptr": [
+    1478
+   ],
+   "jp": "「フフ、じゃあ行きましょ？　“武蔵”も、\n　アデーレ達の訓練を頼むわね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_03_3_01.bin:000A58",
+   "ptr": [
+    1573
+   ],
+   "jp": "「あ。だ、駄目ですよ喜美！\n　私の腕を引っ張ったら！\n　私がエスコートするんですから！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

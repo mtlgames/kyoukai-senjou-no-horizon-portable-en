@@ -1,0 +1,238 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A047_00_2_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:0002C8",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:0002CC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG22_222",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:0002D8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:0002E4",
+   "ptr": [
+    298
+   ],
+   "jp": "VC012_000640",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:0002F4",
+   "ptr": [
+    318,
+    368,
+    468,
+    653
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:000300",
+   "ptr": [
+    333
+   ],
+   "jp": "「解りました！\n　サン・マルティンは二艦います！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:000334",
+   "ptr": [
+    348
+   ],
+   "jp": "VC012_000650",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:000344",
+   "ptr": [
+    383
+   ],
+   "jp": "「一艦の位置がバレそうになったら、\n　もう一つのサン・マルティンで逆側から撃って、\n　かく乱していたんです！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:0003B4",
+   "ptr": [
+    398
+   ],
+   "jp": "VC029_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:0003C4",
+   "ptr": [
+    418
+   ],
+   "jp": "“武蔵野”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:0003D0",
+   "ptr": [
+    433
+   ],
+   "jp": "「Jud.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:0003DC",
+   "ptr": [
+    448
+   ],
+   "jp": "VC012_000660",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:0003EC",
+   "ptr": [
+    483
+   ],
+   "jp": "「さあ、一気にサン・マルティンを叩きますよ！\n　浅間さん！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:00042C",
+   "ptr": [
+    543
+   ],
+   "jp": "ev25_130_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:000438",
+   "ptr": [
+    583
+   ],
+   "jp": "VC014_001220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:000448",
+   "ptr": [
+    603
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:000450",
+   "ptr": [
+    618
+   ],
+   "jp": "「了解。\n　結界祓い、行きます…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:000478",
+   "ptr": [
+    633
+   ],
+   "jp": "VC012_000670",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_2_01.bin:000488",
+   "ptr": [
+    668
+   ],
+   "jp": "「砲撃！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

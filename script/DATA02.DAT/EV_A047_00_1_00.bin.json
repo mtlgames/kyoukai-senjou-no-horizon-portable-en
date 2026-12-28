@@ -1,0 +1,225 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A047_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:0003C4",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:0003C8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG24_329",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:0003D4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:0003E0",
+   "ptr": [
+    298
+   ],
+   "jp": "VC068_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:0003F0",
+   "ptr": [
+    318
+   ],
+   "jp": "フローレス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:0003FC",
+   "ptr": [
+    333
+   ],
+   "jp": "「兄貴危ない！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:000410",
+   "ptr": [
+    368
+   ],
+   "jp": "VC067_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:000420",
+   "ptr": [
+    388,
+    853
+   ],
+   "jp": "ペデロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:000428",
+   "ptr": [
+    403
+   ],
+   "jp": "「えっ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:000434",
+   "ptr": [
+    463
+   ],
+   "jp": "ev24_400_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:000440",
+   "ptr": [
+    503
+   ],
+   "jp": "SE022",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:000448",
+   "ptr": [
+    623
+   ],
+   "jp": "VC013_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:000458",
+   "ptr": [
+    643,
+    903
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:000460",
+   "ptr": [
+    658
+   ],
+   "jp": "「忘れ物だから返した」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:000478",
+   "ptr": [
+    833
+   ],
+   "jp": "VC067_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:000488",
+   "ptr": [
+    868
+   ],
+   "jp": "「君は…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:000498",
+   "ptr": [
+    883
+   ],
+   "jp": "VC013_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_1_00.bin:0004A8",
+   "ptr": [
+    918
+   ],
+   "jp": "「３発殴って、バルデス兄妹を倒せ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

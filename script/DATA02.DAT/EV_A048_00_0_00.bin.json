@@ -1,0 +1,1663 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A048_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001BEC",
+   "ptr": [
+    43
+   ],
+   "jp": "M17",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001BF0",
+   "ptr": [
+    73,
+    658
+   ],
+   "jp": "BG26_127",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001BFC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001C08",
+   "ptr": [
+    238
+   ],
+   "jp": "VC065_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001C18",
+   "ptr": [
+    258,
+    308,
+    793,
+    1963,
+    3928,
+    5753
+   ],
+   "jp": "フアナ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001C20",
+   "ptr": [
+    273
+   ],
+   "jp": "「既に武蔵は私たちの主力艦隊を通り過ぎました。\n　これより、後方より追撃戦を行います！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001C7C",
+   "ptr": [
+    288
+   ],
+   "jp": "VC065_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001C8C",
+   "ptr": [
+    323
+   ],
+   "jp": "「武蔵は勝利条件が揃わず、\n　私たちを振り切れませんので、\n　敗北するしかなくなります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001CE4",
+   "ptr": [
+    413
+   ],
+   "jp": "BG22_222",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001CF0",
+   "ptr": [
+    513
+   ],
+   "jp": "VC012_000730",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001D00",
+   "ptr": [
+    533,
+    3123,
+    3173
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001D0C",
+   "ptr": [
+    548
+   ],
+   "jp": "「あの、皆さん！　お願いがあります！\n　今の状況から逆転する方法です！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001D58",
+   "ptr": [
+    613
+   ],
+   "jp": "SE283",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001D60",
+   "ptr": [
+    773
+   ],
+   "jp": "VC065_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001D70",
+   "ptr": [
+    808
+   ],
+   "jp": "「武蔵がステルス障壁を展開！？\n　この空域を離脱することで\n　アルマダ海戦を放棄するつもりですか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001DD8",
+   "ptr": [
+    883
+   ],
+   "jp": "VC064_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001DE8",
+   "ptr": [
+    903,
+    2398,
+    6283,
+    6333,
+    6418,
+    6603,
+    6863
+   ],
+   "jp": "セグンド",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001DF4",
+   "ptr": [
+    918
+   ],
+   "jp": "「今の武蔵では離脱まで行けないよ。\n　すぐに姿を現すはずだ。総員監視状態！\n　見つけ次第砲撃を！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001E58",
+   "ptr": [
+    933
+   ],
+   "jp": "VC518_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001E68",
+   "ptr": [
+    953,
+    1018
+   ],
+   "jp": "船員",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001E70",
+   "ptr": [
+    968
+   ],
+   "jp": "「下方に船影出現！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001E88",
+   "ptr": [
+    983
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001E8C",
+   "ptr": [
+    998
+   ],
+   "jp": "VC518_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001E9C",
+   "ptr": [
+    1033
+   ],
+   "jp": "「上空、巨大飛行物が現出します！\n　――武蔵左右一番艦先端です！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001EE0",
+   "ptr": [
+    1048,
+    1463
+   ],
+   "jp": "ev26_158_01_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001EF0",
+   "ptr": [
+    1063
+   ],
+   "jp": "SE265",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001EF8",
+   "ptr": [
+    1393
+   ],
+   "jp": "ev26_158_01_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001F08",
+   "ptr": [
+    1428
+   ],
+   "jp": "ev26_158_01_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001F18",
+   "ptr": [
+    1613
+   ],
+   "jp": "ev26_158_01_4",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001F28",
+   "ptr": [
+    1943
+   ],
+   "jp": "VC065_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001F38",
+   "ptr": [
+    1978
+   ],
+   "jp": "「垂直に、いえ、これは･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001F58",
+   "ptr": [
+    2218
+   ],
+   "jp": "SE245",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001F60",
+   "ptr": [
+    2253
+   ],
+   "jp": "ev26_166_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001F6C",
+   "ptr": [
+    2378
+   ],
+   "jp": "VC064_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001F7C",
+   "ptr": [
+    2413
+   ],
+   "jp": "「天上での後方宙返りを行うというのか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001FA8",
+   "ptr": [
+    2583
+   ],
+   "jp": "BG22_222_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001FB4",
+   "ptr": [
+    3103
+   ],
+   "jp": "VC012_000740",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001FC4",
+   "ptr": [
+    3138
+   ],
+   "jp": "「サンマルティンの背後を取ります！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001FEC",
+   "ptr": [
+    3153
+   ],
+   "jp": "VC012_000750",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:001FFC",
+   "ptr": [
+    3188
+   ],
+   "jp": "「総長！　副王ホライゾン！　お願いします！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:00202C",
+   "ptr": [
+    3373
+   ],
+   "jp": "BG26_171",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002038",
+   "ptr": [
+    3533
+   ],
+   "jp": "VC002_001200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002048",
+   "ptr": [
+    3553,
+    3653,
+    3793,
+    4558,
+    4608,
+    4708,
+    4808,
+    4858,
+    5003,
+    5103,
+    5303,
+    5353,
+    5403,
+    5573
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002054",
+   "ptr": [
+    3568
+   ],
+   "jp": "「トーリ様、この戦闘、ホライゾンは勝利を望みます！\n　勝利の目的を有したからです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0020A8",
+   "ptr": [
+    3583
+   ],
+   "jp": "VC001_002870",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0020B8",
+   "ptr": [
+    3603,
+    4423,
+    4658,
+    4758,
+    5053,
+    5253
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0020C0",
+   "ptr": [
+    3618
+   ],
+   "jp": "「ようやく、俺と同じだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0020DC",
+   "ptr": [
+    3633
+   ],
+   "jp": "VC002_001210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0020EC",
+   "ptr": [
+    3668
+   ],
+   "jp": "「行きます！　悲嘆の怠惰！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:00210C",
+   "ptr": [
+    3683
+   ],
+   "jp": "SE174",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002114",
+   "ptr": [
+    3773
+   ],
+   "jp": "VC002_001220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002124",
+   "ptr": [
+    3808
+   ],
+   "jp": "「敵の迎撃が来ます！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:00213C",
+   "ptr": [
+    3868
+   ],
+   "jp": "ev26_185_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002148",
+   "ptr": [
+    3908
+   ],
+   "jp": "VC065_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002158",
+   "ptr": [
+    3943
+   ],
+   "jp": "「大罪による掻き毟りを捕らえなさい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002180",
+   "ptr": [
+    3958
+   ],
+   "jp": "SE082",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002188",
+   "ptr": [
+    4038
+   ],
+   "jp": "M23",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:00218C",
+   "ptr": [
+    4098
+   ],
+   "jp": "ev26_193",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002198",
+   "ptr": [
+    4138
+   ],
+   "jp": "VC066_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0021A8",
+   "ptr": [
+    4158
+   ],
+   "jp": "房栄",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0021B0",
+   "ptr": [
+    4173
+   ],
+   "jp": "「私達だっているんですよ、と！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0021D4",
+   "ptr": [
+    4233
+   ],
+   "jp": "ev26_191_04",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0021E0",
+   "ptr": [
+    4273
+   ],
+   "jp": "VC153_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0021F0",
+   "ptr": [
+    4293,
+    6173
+   ],
+   "jp": "隆包",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0021F8",
+   "ptr": [
+    4308
+   ],
+   "jp": "「副会長！　少しはいいとこ作らせろ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002220",
+   "ptr": [
+    4403
+   ],
+   "jp": "VC001_002880",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002230",
+   "ptr": [
+    4438
+   ],
+   "jp": "「今度はこっちが押されてんぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002250",
+   "ptr": [
+    4498
+   ],
+   "jp": "ev26_203",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:00225C",
+   "ptr": [
+    4538
+   ],
+   "jp": "VC002_001230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:00226C",
+   "ptr": [
+    4573
+   ],
+   "jp": "「大罪武装“拒絶の強欲”。\n　先ほどウルキアガ様経由で\n　ネシンバラ様から頂いたものです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0022C8",
+   "ptr": [
+    4588
+   ],
+   "jp": "VC002_001240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0022D8",
+   "ptr": [
+    4623
+   ],
+   "jp": "「ホライゾンは強欲の感情を手に入れたら、\n　トーリ様にとって迷惑をかける女になると思います。\n　それでもいいですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002350",
+   "ptr": [
+    4638
+   ],
+   "jp": "VC001_002890",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002360",
+   "ptr": [
+    4673
+   ],
+   "jp": "「……安心しろ。俺はずっとここにいる\n　そう決めたんだ。迷惑なんかじゃねぇ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0023B0",
+   "ptr": [
+    4688
+   ],
+   "jp": "VC002_001250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0023C0",
+   "ptr": [
+    4723
+   ],
+   "jp": "「…トーリ様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0023D0",
+   "ptr": [
+    4738
+   ],
+   "jp": "VC001_002900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0023E0",
+   "ptr": [
+    4773
+   ],
+   "jp": "「え、何！？\n　ひょとして…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002400",
+   "ptr": [
+    4788
+   ],
+   "jp": "VC002_001260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002410",
+   "ptr": [
+    4823
+   ],
+   "jp": "「一回しか言いません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002428",
+   "ptr": [
+    4838
+   ],
+   "jp": "VC002_001270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002438",
+   "ptr": [
+    4873
+   ],
+   "jp": "「ホライゾンは感情を理解できません。\n　しかしホライゾンはきっと感情を解っていない\n　だけなのだと判断できます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0024A8",
+   "ptr": [
+    4933
+   ],
+   "jp": "ev26_221_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0024B4",
+   "ptr": [
+    4983
+   ],
+   "jp": "VC002_001280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0024C4",
+   "ptr": [
+    5018
+   ],
+   "jp": "「…だけど\n　解らないのはいやです\n　トーリ様！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0024F8",
+   "ptr": [
+    5033
+   ],
+   "jp": "VC001_002910",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002508",
+   "ptr": [
+    5068
+   ],
+   "jp": "「いいじゃねえか！\n　もっと多くを望もうぜホライゾン」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002540",
+   "ptr": [
+    5083
+   ],
+   "jp": "VC002_001290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002550",
+   "ptr": [
+    5118
+   ],
+   "jp": "「Jud.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:00255C",
+   "ptr": [
+    5133
+   ],
+   "jp": "M09L",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002564",
+   "ptr": [
+    5193
+   ],
+   "jp": "ev26_243_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002570",
+   "ptr": [
+    5233
+   ],
+   "jp": "VC001_002920",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002580",
+   "ptr": [
+    5268
+   ],
+   "jp": "「ホライゾン、忘れるな。お前はもう望んだんだ。\n　戦いで救い、得ようと。その強欲が世界を救うさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0025E4",
+   "ptr": [
+    5283
+   ],
+   "jp": "VC002_001300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0025F4",
+   "ptr": [
+    5318
+   ],
+   "jp": "「ならばトーリ様、二人合わせて倍にして、\n　世界を二倍傷つけて二倍救いましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002648",
+   "ptr": [
+    5333
+   ],
+   "jp": "VC002_001310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002658",
+   "ptr": [
+    5368
+   ],
+   "jp": "「人々がどれだけ敵対しようと傷つけ合おうと、\n　世界を喪失から救えるならホライゾンは満足です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0026B8",
+   "ptr": [
+    5383
+   ],
+   "jp": "VC002_001320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0026C8",
+   "ptr": [
+    5418
+   ],
+   "jp": "「それが、ホライゾンの強欲です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0026EC",
+   "ptr": [
+    5433
+   ],
+   "jp": "SE250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0026F4",
+   "ptr": [
+    5498
+   ],
+   "jp": "ev26_259_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002700",
+   "ptr": [
+    5553
+   ],
+   "jp": "VC002_001330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002710",
+   "ptr": [
+    5588
+   ],
+   "jp": "「哀しまぬ幸いを望みなさい、境界線上の強欲よ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002744",
+   "ptr": [
+    5603
+   ],
+   "jp": "SE254a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:00274C",
+   "ptr": [
+    5698
+   ],
+   "jp": "ev26_267",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002758",
+   "ptr": [
+    5733
+   ],
+   "jp": "VC065_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002768",
+   "ptr": [
+    5768
+   ],
+   "jp": "「サンマルティン二番艦！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002784",
+   "ptr": [
+    5783
+   ],
+   "jp": "SE277",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:00278C",
+   "ptr": [
+    5993
+   ],
+   "jp": "BG26_184",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002798",
+   "ptr": [
+    6153
+   ],
+   "jp": "VC153_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0027A8",
+   "ptr": [
+    6188
+   ],
+   "jp": "「止まった！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0027B8",
+   "ptr": [
+    6263
+   ],
+   "jp": "VC064_000350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0027C8",
+   "ptr": [
+    6298
+   ],
+   "jp": "「今だ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0027D4",
+   "ptr": [
+    6313
+   ],
+   "jp": "VC064_000360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0027E4",
+   "ptr": [
+    6348
+   ],
+   "jp": "「皆で勝とう！　主砲！　目標、武蔵！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:00280C",
+   "ptr": [
+    6363
+   ],
+   "jp": "SE284",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002814",
+   "ptr": [
+    6398
+   ],
+   "jp": "VC064_000370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002824",
+   "ptr": [
+    6433
+   ],
+   "jp": "「砲撃！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002830",
+   "ptr": [
+    6448
+   ],
+   "jp": "SE281",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002838",
+   "ptr": [
+    6533
+   ],
+   "jp": "　",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:00283C",
+   "ptr": [
+    6548
+   ],
+   "jp": "「武蔵とサンマルティンの砲撃合戦は、\n　サンマルティン二番艦の犠牲によって\n　サンマルティン側に勝利が訪れる。―その筈だった」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0028BC",
+   "ptr": [
+    6583
+   ],
+   "jp": "VC064_000380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0028CC",
+   "ptr": [
+    6618
+   ],
+   "jp": "「あれは…？　武蔵艦橋上にいるのは…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0028F8",
+   "ptr": [
+    6678
+   ],
+   "jp": "ev26_284",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002904",
+   "ptr": [
+    6753
+   ],
+   "jp": "ev26_285",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002910",
+   "ptr": [
+    6793
+   ],
+   "jp": "VC018_000990",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002920",
+   "ptr": [
+    6813,
+    7033
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002928",
+   "ptr": [
+    6828
+   ],
+   "jp": "「…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002934",
+   "ptr": [
+    6843
+   ],
+   "jp": "VC064_000390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002944",
+   "ptr": [
+    6878
+   ],
+   "jp": "「メアリ・スチュアート！\n　いや、僕にとってはチューダーか･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002984",
+   "ptr": [
+    6893
+   ],
+   "jp": "SE280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:00298C",
+   "ptr": [
+    6958
+   ],
+   "jp": "ev26_291_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:002998",
+   "ptr": [
+    7013
+   ],
+   "jp": "VC018_001000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0029A8",
+   "ptr": [
+    7048
+   ],
+   "jp": "「エクスカリバー・コールブランド。\n　私がこれから大事に思うものを、護って下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_00.bin:0029FC",
+   "ptr": [
+    7063
+   ],
+   "jp": "SE285",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

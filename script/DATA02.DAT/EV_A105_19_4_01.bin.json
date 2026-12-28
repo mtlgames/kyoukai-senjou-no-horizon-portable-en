@@ -1,0 +1,265 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_19_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:00042C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:000430",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_155r_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:00043C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:000448",
+   "ptr": [
+    243,
+    278,
+    763
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:000450",
+   "ptr": [
+    258
+   ],
+   "jp": "「ちょっと気になったので相手のことを\n　調べてみたんだが、向こうの騎士団、\n　そろそろ解体になるらしい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:0004B8",
+   "ptr": [
+    293
+   ],
+   "jp": "「新規騎士団を組むとのことなんだが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:0004E4",
+   "ptr": [
+    373,
+    408,
+    538,
+    573
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:0004F0",
+   "ptr": [
+    388
+   ],
+   "jp": "「装備なんかも、\n　今の時代にはあれだけだとついていけないしね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:000534",
+   "ptr": [
+    423
+   ],
+   "jp": "「……K.P.A.Italiaは安芸に敵が\n　乗り込んでくることも想定し始めた、\n　ということかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:00058C",
+   "ptr": [
+    503
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:00059C",
+   "ptr": [
+    518
+   ],
+   "jp": "「本土決戦でもする気ですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:0005BC",
+   "ptr": [
+    553
+   ],
+   "jp": "「この人数の騎士だと、\n　乗り込まれたときには拠点防御くらいしか\n　出来ないよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:00060C",
+   "ptr": [
+    588
+   ],
+   "jp": "「全体の流れの一つとしての、\n　解体と再構成だろうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:000644",
+   "ptr": [
+    668
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:000650",
+   "ptr": [
+    683
+   ],
+   "jp": "「……ならばこの訓練は、\n　彼らなりの納得の方法ということか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:000690",
+   "ptr": [
+    778
+   ],
+   "jp": "「前向きに考えるためのものだろう。\n　どちらにしろ、\n　世界は動いているということだな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:0006EC",
+   "ptr": [
+    938,
+    973
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:0006F4",
+   "ptr": [
+    953
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:000704",
+   "ptr": [
+    988
+   ],
+   "jp": "「……ギャグ、欲しくね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:000720",
+   "ptr": [
+    1008
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_19_4_01.bin:00072C",
+   "ptr": [
+    1023
+   ],
+   "jp": "「まあ、たまには宜しいかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

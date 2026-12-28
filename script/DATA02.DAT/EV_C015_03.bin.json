@@ -1,0 +1,217 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C015_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C015_03.bin:0003AC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_03.bin:0003B0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_03.bin:0003BC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_03.bin:0003C8",
+   "ptr": [
+    303,
+    338,
+    408,
+    498,
+    608
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_03.bin:0003D0",
+   "ptr": [
+    318
+   ],
+   "jp": "「正純、ちょっといいで御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_03.bin:0003F4",
+   "ptr": [
+    353
+   ],
+   "jp": "「──さっき“武蔵”殿から話を聞いたので御座るが、\n　拙者と正純、二人でミッション出たのが\n　百回越えたそうに御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_03.bin:00046C",
+   "ptr": [
+    373,
+    443,
+    553
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_03.bin:000474",
+   "ptr": [
+    388
+   ],
+   "jp": "「へえ、そんなに一緒に出場していたのか。\n　確かによく同行してるなあ、と思ったが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_03.bin:0004C8",
+   "ptr": [
+    423
+   ],
+   "jp": "「回数自体に意味は無いと思うが、\n　とりあえず長く重ねてこられたということに感謝では\n　御座るな。──正純、これからも頼むで御座るぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_03.bin:000550",
+   "ptr": [
+    458
+   ],
+   "jp": "「ああ、こちらこそ、だ。元が戦闘系じゃないので、\n　後ろや横を任せられるわけにはいかないけどな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_03.bin:0005B4",
+   "ptr": [
+    513
+   ],
+   "jp": "「……祝いとしたいが、こういう場合は、\n　しかしどうすれば」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_03.bin:0005F4",
+   "ptr": [
+    568
+   ],
+   "jp": "「……私もよく知らないぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_03.bin:000610",
+   "ptr": [
+    623
+   ],
+   "jp": "「まあ、テキトーに喜美殿や浅間殿に\n　聞いてみるで御座るか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_03.bin:000650",
+   "ptr": [
+    843
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_03.bin:000658",
+   "ptr": [
+    858
+   ],
+   "jp": "「……ネタよ。ネタになるわよこれは……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_03.bin:000684",
+   "ptr": [
+    878
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_03.bin:00068C",
+   "ptr": [
+    893
+   ],
+   "jp": "「うん、ありあり、ありだと思うなー、コレ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

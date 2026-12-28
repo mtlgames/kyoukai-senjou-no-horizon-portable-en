@@ -1,0 +1,386 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A047_00_5_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:0005D4",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:0005D8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG25_311",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:0005E4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:0005F0",
+   "ptr": [
+    198
+   ],
+   "jp": "ev25_367",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:0005FC",
+   "ptr": [
+    233
+   ],
+   "jp": "SE089",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:000604",
+   "ptr": [
+    353
+   ],
+   "jp": "VC011_000430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:000614",
+   "ptr": [
+    373,
+    883,
+    1018,
+    1118,
+    1218
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:00061C",
+   "ptr": [
+    388
+   ],
+   "jp": "「地摺朱雀！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:00062C",
+   "ptr": [
+    583
+   ],
+   "jp": "ev25_371_01_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:00063C",
+   "ptr": [
+    618
+   ],
+   "jp": "ev25_371_01_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:00064C",
+   "ptr": [
+    638
+   ],
+   "jp": "M23",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:000650",
+   "ptr": [
+    813
+   ],
+   "jp": "VC066_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:000660",
+   "ptr": [
+    833,
+    1068,
+    1168,
+    1433
+   ],
+   "jp": "房栄",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:000668",
+   "ptr": [
+    848
+   ],
+   "jp": "「……え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:000678",
+   "ptr": [
+    863
+   ],
+   "jp": "VC011_000440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:000688",
+   "ptr": [
+    898
+   ],
+   "jp": "「――私の妹さ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:00069C",
+   "ptr": [
+    958
+   ],
+   "jp": "ev25_377_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:0006A8",
+   "ptr": [
+    998
+   ],
+   "jp": "VC011_000450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:0006B8",
+   "ptr": [
+    1033
+   ],
+   "jp": "「村が襲われたとき、地摺朱雀は動かなくてね……。\n　そのとき、妹が言ったのさ。もう息もないような\n　状態だったのに、“使って”って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:00073C",
+   "ptr": [
+    1048
+   ],
+   "jp": "VC066_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:00074C",
+   "ptr": [
+    1083
+   ],
+   "jp": "「……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:000758",
+   "ptr": [
+    1098
+   ],
+   "jp": "VC011_000460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:000768",
+   "ptr": [
+    1133
+   ],
+   "jp": "「だから、使うさ。――あたしはね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:00078C",
+   "ptr": [
+    1148
+   ],
+   "jp": "VC066_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:00079C",
+   "ptr": [
+    1183
+   ],
+   "jp": "「！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:0007A8",
+   "ptr": [
+    1198
+   ],
+   "jp": "VC011_000470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:0007B8",
+   "ptr": [
+    1233
+   ],
+   "jp": "「起きろ！　地摺朱雀！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:0007D4",
+   "ptr": [
+    1293
+   ],
+   "jp": "ev25_380_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:0007E0",
+   "ptr": [
+    1333
+   ],
+   "jp": "SE086",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:0007E8",
+   "ptr": [
+    1413
+   ],
+   "jp": "VC066_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_00.bin:0007F8",
+   "ptr": [
+    1448
+   ],
+   "jp": "「……止めて！　道征き白虎！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

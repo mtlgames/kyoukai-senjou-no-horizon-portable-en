@@ -1,0 +1,127 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A031_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_00.bin:0001A8",
+   "ptr": [
+    43
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_00.bin:0001AC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG16_108",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_00.bin:0001B8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_00.bin:0001C4",
+   "ptr": [
+    253
+   ],
+   "jp": "Tn018_20a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_00.bin:0001D0",
+   "ptr": [
+    293
+   ],
+   "jp": "VC006_000380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_00.bin:0001E0",
+   "ptr": [
+    313
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_00.bin:0001E8",
+   "ptr": [
+    328
+   ],
+   "jp": "「では傷有り殿、\n　武蔵から持って来た家屋を軽く組みつつ、\n　パイプラインを張るで御座るよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_00.bin:000248",
+   "ptr": [
+    343
+   ],
+   "jp": "VC018_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_00.bin:000258",
+   "ptr": [
+    363
+   ],
+   "jp": "傷有り",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_1_00.bin:000260",
+   "ptr": [
+    378
+   ],
+   "jp": "「解りました。作業を始めましょうか、点蔵様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

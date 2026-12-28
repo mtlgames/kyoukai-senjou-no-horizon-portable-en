@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_53_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_00.bin:0001B0",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_00.bin:0001B4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_00.bin:0001C0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_00.bin:0001CC",
+   "ptr": [
+    303,
+    338
+   ],
+   "jp": "“品川”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_00.bin:0001D8",
+   "ptr": [
+    318
+   ],
+   "jp": "「──というわけで、今回は模擬戦として\n　私達右舷側の艦長と試合を御願いいたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_00.bin:000230",
+   "ptr": [
+    353
+   ],
+   "jp": "「手を抜く事は考えておりませんので、\n　対応頂ければ、と。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_00.bin:000278",
+   "ptr": [
+    373
+   ],
+   "jp": "“多摩”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_53_4_00.bin:000284",
+   "ptr": [
+    388
+   ],
+   "jp": "「何かあっても、いろいろ方法はあると思うので\n　大丈夫かと判断します。そのようなところで\n　スタート宜しいでしょうか。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

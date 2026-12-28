@@ -1,0 +1,218 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_54_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_54_4_01.bin:0004C4",
+   "ptr": [
+    43
+   ],
+   "jp": "SE198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_54_4_01.bin:0004CC",
+   "ptr": [
+    78
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_54_4_01.bin:0004D0",
+   "ptr": [
+    108
+   ],
+   "jp": "BG99_106_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_54_4_01.bin:0004DC",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_54_4_01.bin:0004E8",
+   "ptr": [
+    298,
+    513,
+    848
+   ],
+   "jp": "ウオルター",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_54_4_01.bin:0004F4",
+   "ptr": [
+    313,
+    528,
+    863
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_54_4_01.bin:000504",
+   "ptr": [
+    458
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_54_4_01.bin:00050C",
+   "ptr": [
+    473
+   ],
+   "jp": "「……うむ、いい試合で御座った」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_54_4_01.bin:000530",
+   "ptr": [
+    658
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_54_4_01.bin:000538",
+   "ptr": [
+    673
+   ],
+   "jp": "「……通じてるのか？　大丈夫か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_54_4_01.bin:00055C",
+   "ptr": [
+    793,
+    933,
+    988,
+    1138
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_54_4_01.bin:000564",
+   "ptr": [
+    808
+   ],
+   "jp": "「……元気そうで何よりです。\n　ミルトンと一緒に、妹のことを頼みますね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_54_4_01.bin:0005B0",
+   "ptr": [
+    948
+   ],
+   "jp": "「では、──またいずれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_54_4_01.bin:0005CC",
+   "ptr": [
+    1003
+   ],
+   "jp": "「点蔵様、出てきても大丈夫ですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_54_4_01.bin:0005F4",
+   "ptr": [
+    1083
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_54_4_01.bin:0005FC",
+   "ptr": [
+    1098
+   ],
+   "jp": "「あ、いや、気づかれて御座ったか。\n　……邪魔せぬようにと思って御座ったが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_54_4_01.bin:00064C",
+   "ptr": [
+    1153
+   ],
+   "jp": "「大丈夫です。\n　さあ、私達も帰りましょう。\n　──武蔵へと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

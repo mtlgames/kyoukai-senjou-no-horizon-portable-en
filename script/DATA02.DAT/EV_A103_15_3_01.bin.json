@@ -1,0 +1,93 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_15_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_15_3_01.bin:000174",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_3_01.bin:000178",
+   "ptr": [
+    73
+   ],
+   "jp": "BG05_323",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_3_01.bin:000184",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_3_01.bin:000190",
+   "ptr": [
+    243,
+    278,
+    313
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_3_01.bin:0001A0",
+   "ptr": [
+    258
+   ],
+   "jp": "「はい、皆お疲れー。\n　これで今年の武蔵のクリスマスも賑やかになりそうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_3_01.bin:0001EC",
+   "ptr": [
+    293
+   ],
+   "jp": "「産業委員からも感謝の通神文来てるから、\n　皆に回しておくわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_3_01.bin:00022C",
+   "ptr": [
+    328
+   ],
+   "jp": "「そんなわけで、有り難うね、皆」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

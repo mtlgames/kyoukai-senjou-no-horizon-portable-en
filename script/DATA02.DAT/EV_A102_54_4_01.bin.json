@@ -1,0 +1,310 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_54_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:0007DC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:0007E0",
+   "ptr": [
+    138,
+    938,
+    1588
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:0007EC",
+   "ptr": [
+    173,
+    973,
+    1623
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:0007F8",
+   "ptr": [
+    408,
+    813,
+    848
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:000800",
+   "ptr": [
+    423
+   ],
+   "jp": "「父上、鹿角様……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:000818",
+   "ptr": [
+    483
+   ],
+   "jp": "忠勝",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:000820",
+   "ptr": [
+    498
+   ],
+   "jp": "「……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:00082C",
+   "ptr": [
+    558
+   ],
+   "jp": "鹿角",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:000834",
+   "ptr": [
+    573,
+    828,
+    1143,
+    1328
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:000844",
+   "ptr": [
+    863
+   ],
+   "jp": "「……御指南、感謝で御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:000864",
+   "ptr": [
+    1128,
+    1258,
+    1483,
+    1538
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:00086C",
+   "ptr": [
+    1223,
+    1313,
+    1368,
+    1448
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:000870",
+   "ptr": [
+    1238
+   ],
+   "jp": "「宗茂様？　どうされました？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:000890",
+   "ptr": [
+    1273
+   ],
+   "jp": "「Jud.、……実際の忠勝公は、\n　もっと強かったはずだと、\n　そんなことを思っていました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:0008E8",
+   "ptr": [
+    1383
+   ],
+   "jp": "「私も、そのように思います。でも──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:000910",
+   "ptr": [
+    1463
+   ],
+   "jp": "「きっと忠勝公は、\n　今回は宗茂様を無事に帰してくれたのですよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:000954",
+   "ptr": [
+    1498
+   ],
+   "jp": "「そうですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:000964",
+   "ptr": [
+    1553
+   ],
+   "jp": "「──早く次へ行けと、\n　そう言っておられるのでしょう。\n　あの方は、見事な方でしたから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:0009C0",
+   "ptr": [
+    1758
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:0009D0",
+   "ptr": [
+    1773
+   ],
+   "jp": "「──よし、見事だったわ！\n　ここまで行けるようになると感慨深いわねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:000A20",
+   "ptr": [
+    1853
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:000A28",
+   "ptr": [
+    1868
+   ],
+   "jp": "「こちらの方でもいい計測が出ています。\n　三河の地脈整調も一段落、と持って行けそうですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:000A84",
+   "ptr": [
+    1948
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_54_4_01.bin:000A8C",
+   "ptr": [
+    1963
+   ],
+   "jp": "「土地の整調っても、結構いろいろあるんだなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

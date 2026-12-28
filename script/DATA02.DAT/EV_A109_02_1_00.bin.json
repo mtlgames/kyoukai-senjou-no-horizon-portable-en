@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_02_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_02_1_00.bin:000154",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_02_1_00.bin:000158",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_066",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_02_1_00.bin:000164",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_02_1_00.bin:000170",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "ジョンソン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_02_1_00.bin:00017C",
+   "ptr": [
+    258
+   ],
+   "jp": "「Mate！　よくきてくれた！\n　流石に同じメンツで戦闘など見ていても\n　マンネリでね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_02_1_00.bin:0001D4",
+   "ptr": [
+    293
+   ],
+   "jp": "「ここは一つ、別のものを体験したい。\n　Youに付き合って貰おう！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

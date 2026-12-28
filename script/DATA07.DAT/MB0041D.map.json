@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0041D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0041D.map:000020",
+   "ptr": [],
+   "jp": "英国究極ボス\"艦戦指南\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0041D.map:000060",
+   "ptr": [],
+   "jp": "「オマリが新型グラニュエールの戦闘訓練相手を\\n　探している。\\n　救けられた身だ。相対して試して欲しい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_08_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_08_4_01.bin:000200",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_08_4_01.bin:000204",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_271r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_08_4_01.bin:000210",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_08_4_01.bin:00021C",
+   "ptr": [
+    303
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_08_4_01.bin:00022C",
+   "ptr": [
+    318
+   ],
+   "jp": "「お？　出てきた出てきた。どうだった？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_08_4_01.bin:000258",
+   "ptr": [
+    358
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_08_4_01.bin:000260",
+   "ptr": [
+    373
+   ],
+   "jp": "「ダミーでも駄目なものは駄目よね！\n　ハイそういうこと！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_08_4_01.bin:00029C",
+   "ptr": [
+    453
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_08_4_01.bin:0002AC",
+   "ptr": [
+    468
+   ],
+   "jp": "「この反応。前向きなのかどうなのか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

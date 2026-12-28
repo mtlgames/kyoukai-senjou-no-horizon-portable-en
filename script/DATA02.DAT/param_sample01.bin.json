@@ -1,0 +1,551 @@
+{
+ "sources": [
+  "DATA02.DAT/param_sample01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000774",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:00077C",
+   "ptr": [
+    108
+   ],
+   "jp": "Tn010_00a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000788",
+   "ptr": [
+    153
+   ],
+   "jp": "ミト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000790",
+   "ptr": [
+    973,
+    1093,
+    1253,
+    1853
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000798",
+   "ptr": [
+    988,
+    1268
+   ],
+   "jp": "トーリデース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:0007A8",
+   "ptr": [
+    1013
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:0007B4",
+   "ptr": [
+    1028
+   ],
+   "jp": "ホライゾンデース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:0007C8",
+   "ptr": [
+    1053
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:0007D0",
+   "ptr": [
+    1068
+   ],
+   "jp": "正純デース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:0007DC",
+   "ptr": [
+    1108
+   ],
+   "jp": "ネシンバラデース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:0007F0",
+   "ptr": [
+    1133
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:0007FC",
+   "ptr": [
+    1148
+   ],
+   "jp": "シロジロデース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:00080C",
+   "ptr": [
+    1173
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000814",
+   "ptr": [
+    1188
+   ],
+   "jp": "点蔵デース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000820",
+   "ptr": [
+    1213
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:00082C",
+   "ptr": [
+    1228
+   ],
+   "jp": "ウルキアガデース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000840",
+   "ptr": [
+    1293
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000848",
+   "ptr": [
+    1308
+   ],
+   "jp": "ナルゼデース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000858",
+   "ptr": [
+    1333
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000868",
+   "ptr": [
+    1348
+   ],
+   "jp": "ミトツダイラデース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:00087C",
+   "ptr": [
+    1373
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000884",
+   "ptr": [
+    1388
+   ],
+   "jp": "直政デース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000890",
+   "ptr": [
+    1413
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:00089C",
+   "ptr": [
+    1428
+   ],
+   "jp": "アデーレデース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:0008AC",
+   "ptr": [
+    1453
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:0008B4",
+   "ptr": [
+    1468
+   ],
+   "jp": "ノリキデース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:0008C4",
+   "ptr": [
+    1493
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:0008CC",
+   "ptr": [
+    1508
+   ],
+   "jp": "浅間デース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:0008D8",
+   "ptr": [
+    1533
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:0008E0",
+   "ptr": [
+    1548
+   ],
+   "jp": "二代デース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:0008EC",
+   "ptr": [
+    1573
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:0008F0",
+   "ptr": [
+    1588
+   ],
+   "jp": "鈴デース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:0008FC",
+   "ptr": [
+    1613
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000904",
+   "ptr": [
+    1628
+   ],
+   "jp": "喜美デース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000910",
+   "ptr": [
+    1653
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000918",
+   "ptr": [
+    1668
+   ],
+   "jp": "メアリデース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000928",
+   "ptr": [
+    1693
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:00092C",
+   "ptr": [
+    1708
+   ],
+   "jp": "誾デース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000938",
+   "ptr": [
+    1733
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000940",
+   "ptr": [
+    1748
+   ],
+   "jp": "宗茂デース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:00094C",
+   "ptr": [
+    1773
+   ],
+   "jp": "[モブ夫]",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000958",
+   "ptr": [
+    1788
+   ],
+   "jp": "[モブ夫]デース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000968",
+   "ptr": [
+    1813
+   ],
+   "jp": "[モブ子]",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000974",
+   "ptr": [
+    1828
+   ],
+   "jp": "[モブ子]デース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample01.bin:000984",
+   "ptr": [
+    1868
+   ],
+   "jp": "エラーデース\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

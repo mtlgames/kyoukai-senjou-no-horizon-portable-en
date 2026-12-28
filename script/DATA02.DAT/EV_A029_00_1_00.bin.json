@@ -1,0 +1,254 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A029_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:0004CC",
+   "ptr": [
+    43
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:0004D0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG20_083",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:0004DC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:0004E8",
+   "ptr": [
+    303,
+    373,
+    483,
+    848
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:0004F0",
+   "ptr": [
+    318
+   ],
+   "jp": "「よーし、じゃあこっち、\n　術式で打ち込んで固めちゃうから、\n　ミトっつぁん押さえてー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:000548",
+   "ptr": [
+    338,
+    428,
+    753
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:000558",
+   "ptr": [
+    353
+   ],
+   "jp": "「Jud.、こっちでいいんですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:00057C",
+   "ptr": [
+    388
+   ],
+   "jp": "「あ、いやいや、こっちこっち」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:00059C",
+   "ptr": [
+    443
+   ],
+   "jp": "「え？　こっちですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:0005B8",
+   "ptr": [
+    498
+   ],
+   "jp": "「は？　いやいやいや、右右右、\n　あ、御免、そっちから見て左」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:0005F8",
+   "ptr": [
+    658,
+    1168
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:000600",
+   "ptr": [
+    673
+   ],
+   "jp": "「えーと、自分が出ようで御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:000628",
+   "ptr": [
+    768
+   ],
+   "jp": "「第一特務？　お気遣いすみませんが、一応、\n　ここは女子区画ですので、なるべく任せて下さいませ。\n　逆に、そちらの方、御願いいたしますわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:0006B4",
+   "ptr": [
+    863
+   ],
+   "jp": "「水場関係ね。こっちに引くの難しそうだから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:0006E4",
+   "ptr": [
+    943
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:0006EC",
+   "ptr": [
+    958
+   ],
+   "jp": "「廃材切って来たで御座るぞー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:00070C",
+   "ptr": [
+    1038,
+    1133
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:000714",
+   "ptr": [
+    1053
+   ],
+   "jp": "「あー、それ、こっちだ。くれるか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:00073C",
+   "ptr": [
+    1148
+   ],
+   "jp": "「……さて、クロスユナイト、\n　次の場所を組もうと思うが、どうする？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_1_00.bin:000784",
+   "ptr": [
+    1183
+   ],
+   "jp": "「そうで御座るな……。\n　まずは一つ、解体から始めるで御座るか……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

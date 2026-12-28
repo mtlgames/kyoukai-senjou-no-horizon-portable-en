@@ -1,0 +1,573 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A033_00_2_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000748",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:00074C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000758",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000764",
+   "ptr": [
+    198
+   ],
+   "jp": "ev18_356",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000770",
+   "ptr": [
+    218
+   ],
+   "jp": "SE273",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000778",
+   "ptr": [
+    328
+   ],
+   "jp": "VC075_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000788",
+   "ptr": [
+    348,
+    948,
+    1018,
+    1473
+   ],
+   "jp": "ドレイク",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000794",
+   "ptr": [
+    363
+   ],
+   "jp": "「うがあああっ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:0007A8",
+   "ptr": [
+    378
+   ],
+   "jp": "VC009_000410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:0007B8",
+   "ptr": [
+    398,
+    448,
+    578,
+    848,
+    1088,
+    1238,
+    1373,
+    1573,
+    1753
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:0007C0",
+   "ptr": [
+    413
+   ],
+   "jp": "「強化系魔法は正義を汚さず、否定はされない。\n　でも、ウォークライを放つ負荷に加えて、\n　数十倍の強化系魔法が加われば……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:00083C",
+   "ptr": [
+    428
+   ],
+   "jp": "VC009_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:00084C",
+   "ptr": [
+    463
+   ],
+   "jp": "「いかに人狼の身体とて\n　耐えられる限界を超える･･･！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000884",
+   "ptr": [
+    558
+   ],
+   "jp": "VC009_000430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000894",
+   "ptr": [
+    593
+   ],
+   "jp": "「これで･･･勝利･･･？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:0008AC",
+   "ptr": [
+    688
+   ],
+   "jp": "SE022",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:0008B4",
+   "ptr": [
+    828
+   ],
+   "jp": "VC009_000440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:0008C4",
+   "ptr": [
+    863
+   ],
+   "jp": "「くっ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:0008D0",
+   "ptr": [
+    928
+   ],
+   "jp": "VC075_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:0008E0",
+   "ptr": [
+    963
+   ],
+   "jp": "「久しぶりに目ぇ醒めたぜ俺！\n　やるじゃねえか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000914",
+   "ptr": [
+    998
+   ],
+   "jp": "VC075_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000924",
+   "ptr": [
+    1033
+   ],
+   "jp": "「この血は補充しねえとな･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000944",
+   "ptr": [
+    1068
+   ],
+   "jp": "VC009_000450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000954",
+   "ptr": [
+    1103
+   ],
+   "jp": "（…マルゴット…！）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:00096C",
+   "ptr": [
+    1118
+   ],
+   "jp": "SE079",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000974",
+   "ptr": [
+    1218
+   ],
+   "jp": "VC009_000460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000984",
+   "ptr": [
+    1253
+   ],
+   "jp": "「……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000990",
+   "ptr": [
+    1313
+   ],
+   "jp": "ev18_369",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:00099C",
+   "ptr": [
+    1353
+   ],
+   "jp": "VC009_000470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:0009AC",
+   "ptr": [
+    1388
+   ],
+   "jp": "「立花・誾･･･？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:0009C0",
+   "ptr": [
+    1403
+   ],
+   "jp": "VC019_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:0009D0",
+   "ptr": [
+    1423,
+    1523,
+    1623,
+    1803
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:0009D4",
+   "ptr": [
+    1438
+   ],
+   "jp": "「Tes.、役職付きだからでしょうか。\n　妙な空間に巻き込まれたと思えば、テクノヘクセンと\n　狼男の殺し合いに介入することになるとは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000A58",
+   "ptr": [
+    1453
+   ],
+   "jp": "VC075_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000A68",
+   "ptr": [
+    1488
+   ],
+   "jp": "「だったらどうする？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000A80",
+   "ptr": [
+    1503
+   ],
+   "jp": "VC019_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000A90",
+   "ptr": [
+    1538
+   ],
+   "jp": "「正します、英国の正義を！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000AB0",
+   "ptr": [
+    1553
+   ],
+   "jp": "VC009_000480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000AC0",
+   "ptr": [
+    1588
+   ],
+   "jp": "「ま、待ちなさい…\n　私の負けと、勝手に決めないでよ･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000AFC",
+   "ptr": [
+    1603
+   ],
+   "jp": "VC019_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000B0C",
+   "ptr": [
+    1638
+   ],
+   "jp": "「あなたは弱かったのです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000B28",
+   "ptr": [
+    1653
+   ],
+   "jp": "SE176",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000B30",
+   "ptr": [
+    1733
+   ],
+   "jp": "VC009_000490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000B40",
+   "ptr": [
+    1768
+   ],
+   "jp": "「鎮静の術式…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000B54",
+   "ptr": [
+    1783
+   ],
+   "jp": "VC019_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_2_01.bin:000B64",
+   "ptr": [
+    1818
+   ],
+   "jp": "「眠っていてください」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

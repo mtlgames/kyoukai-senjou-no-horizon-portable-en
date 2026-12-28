@@ -1,0 +1,358 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C002_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:0005BC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:0005C0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:0005CC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:0005D8",
+   "ptr": [
+    303,
+    408,
+    478,
+    1023,
+    1058,
+    1188,
+    1223,
+    1353
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:0005E4",
+   "ptr": [
+    318
+   ],
+   "jp": "「浅間様、何だか話に聞きましたが、ホライゾン、\n　巫女になってミッション出場し始めて、\n　どうやら百回の単位を越えたそうです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:000664",
+   "ptr": [
+    338,
+    373,
+    443,
+    763,
+    928,
+    1318,
+    1408
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:00066C",
+   "ptr": [
+    353
+   ],
+   "jp": "「あ、それはこちらでも計測してました。\n　おめでとう御座います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:0006B0",
+   "ptr": [
+    388
+   ],
+   "jp": "「一つのスタイルと長く続けることもですが、\n　ちゃんと実戦に出てるのは更に凄いですよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:000708",
+   "ptr": [
+    423
+   ],
+   "jp": "「いや、浅間さんのレベルに届くのはまだまだです。\n　即座にドォン射てるようにならねば」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:000760",
+   "ptr": [
+    458
+   ],
+   "jp": "「……あまりそこらは真似しなくていいですからね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:000794",
+   "ptr": [
+    493
+   ],
+   "jp": "「では、あと何度ミッションに出れば、\n　浅間様のようなオパーイにレベルアップしますか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:0007EC",
+   "ptr": [
+    573
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:0007F8",
+   "ptr": [
+    588
+   ],
+   "jp": "「ええ！？　そうなんですか！？\n　は、はよ出場！　巫女で出場ですよ自分！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:000844",
+   "ptr": [
+    668,
+    818,
+    873
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:000854",
+   "ptr": [
+    683
+   ],
+   "jp": "「落ち着きましょうアデーレ。\n　幾ら何でも巫女になって出場するくらいで\n　胸が大きくなるわけありませんわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:0008C0",
+   "ptr": [
+    778
+   ],
+   "jp": "「ミト、\n　……たまのまともな判断を有り難う御座います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:0008FC",
+   "ptr": [
+    833
+   ],
+   "jp": "「ふふ、何か語弊があるようですけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:000924",
+   "ptr": [
+    888
+   ],
+   "jp": "「……でも、実際のところ、どうなんですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:000954",
+   "ptr": [
+    943
+   ],
+   "jp": "「……あの、ちょっと、ホライゾン？\n　ネタの収拾が……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:000990",
+   "ptr": [
+    1038
+   ],
+   "jp": "「Jud.、何でしょう。まさか、方法が無いとでも？\n　──それではどうやってアデーレ様や\n　ミトツダイラ様が救われると？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:000A08",
+   "ptr": [
+    1073
+   ],
+   "jp": "「──あ、鈴様は大丈夫なので気になさらないように」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:000A3C",
+   "ptr": [
+    1153
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:000A40",
+   "ptr": [
+    1168
+   ],
+   "jp": "「──え！？　わ、私？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:000A5C",
+   "ptr": [
+    1203
+   ],
+   "jp": "「ともあれ浅間様には\n　いろいろと御世話になっております」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:000A98",
+   "ptr": [
+    1238
+   ],
+   "jp": "「トーリ様の契約なども含め、浅間様がいなければ、\n　ホライゾン達、回ってませんからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:000AF0",
+   "ptr": [
+    1333
+   ],
+   "jp": "「いえいえ、ホライゾンこそ、\n　皆の中心としてトーリ君といてくれて有り難いですよ。\n　私も頑張る甲斐があります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:000B60",
+   "ptr": [
+    1368
+   ],
+   "jp": "「そう言って頂けると幸いです。\n　──しかし、巫女の話をしてませんねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_04.bin:000BAC",
+   "ptr": [
+    1423
+   ],
+   "jp": "「えーと、誰が原因なのかというか何というか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

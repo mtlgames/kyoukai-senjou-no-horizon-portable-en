@@ -1,0 +1,282 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C003_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:000490",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:000494",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:0004A0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:0004AC",
+   "ptr": [
+    303,
+    373,
+    408,
+    478,
+    618,
+    863,
+    918
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:0004B4",
+   "ptr": [
+    318
+   ],
+   "jp": "「浅間、\n　この前、英国でハットンに追いかけられた記録\n　見てたんだけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:000500",
+   "ptr": [
+    338,
+    443,
+    513,
+    548,
+    583,
+    768
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:000508",
+   "ptr": [
+    353
+   ],
+   "jp": "「ええ、私が正純にぶつかっちゃった、あれですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:00053C",
+   "ptr": [
+    388
+   ],
+   "jp": "「どっちかっていうと\n　こっちがぶつかった気もするんだが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:00057C",
+   "ptr": [
+    423
+   ],
+   "jp": "「まあいい。\n　──あのとき、対霊術式を私が持ってたら、\n　どうなったかなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:0005CC",
+   "ptr": [
+    458
+   ],
+   "jp": "「それはそれで、意味が無かったと思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:0005F8",
+   "ptr": [
+    493
+   ],
+   "jp": "「……そうなのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:000610",
+   "ptr": [
+    528
+   ],
+   "jp": "「はい。対霊術式を持っていても、あの頃のツキノワは\n　それを能動的に使えなかったと思いますし、\n　正純もそれを思いつかなかったでしょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:000698",
+   "ptr": [
+    563
+   ],
+   "jp": "「だから、あのときの流れは、あのときで判断せず、\n　後の事……、今の流れで判断した方が正解です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:0006FC",
+   "ptr": [
+    598
+   ],
+   "jp": "「短い流れで判断しようとすると、\n　悪いことばかり目につきますしね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:000744",
+   "ptr": [
+    633
+   ],
+   "jp": "「成程なあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:000758",
+   "ptr": [
+    713
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:000760",
+   "ptr": [
+    728
+   ],
+   "jp": "「浅間……、真面目な話をいきなりしてるけど、\n　頭、大丈夫？　もっと変な話、していいのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:0007C0",
+   "ptr": [
+    783
+   ],
+   "jp": "「い・い・か・ら！\n　大体、今は正純の話なんです……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:0007FC",
+   "ptr": [
+    878
+   ],
+   "jp": "「ああ、有り難う、浅間」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:000818",
+   "ptr": [
+    933
+   ],
+   "jp": "「でもホント、いろいろとあったが、\n　今もこれからも、ということなんだろうなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:000870",
+   "ptr": [
+    1108
+   ],
+   "jp": "ツキノワ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_04.bin:00087C",
+   "ptr": [
+    1123
+   ],
+   "jp": "「ま──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

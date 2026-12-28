@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0003D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0003D.map:000020",
+   "ptr": [],
+   "jp": "三河究極ボス\"価値観とは\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0003D.map:000060",
+   "ptr": [],
+   "jp": "「三河の地脈の乱れの影響か、\\n　武蔵内に怪異が二体出た。\\n　怪異祓いの要求が来ている」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

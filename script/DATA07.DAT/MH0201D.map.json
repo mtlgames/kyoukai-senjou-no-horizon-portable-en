@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0201D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0201D.map:000020",
+   "ptr": [],
+   "jp": "幻のキノコが食べたい",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0201D.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで幻のキノコを\\n　探しに行くことになりました。\\n　直感と気合で頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

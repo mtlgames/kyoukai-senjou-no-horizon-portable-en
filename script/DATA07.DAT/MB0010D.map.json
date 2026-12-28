@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0010D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0010D.map:000020",
+   "ptr": [],
+   "jp": "安芸ボス\"武蔵の怪異祓い\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0010D.map:000060",
+   "ptr": [],
+   "jp": "「安芸周辺にたびたび出る非神刀を補足した。\\n　現場に急行し、鎮圧をされたし」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

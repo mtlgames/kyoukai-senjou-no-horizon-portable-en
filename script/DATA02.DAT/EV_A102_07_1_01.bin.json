@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_07_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_07_1_01.bin:000168",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_1_01.bin:00016C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG12_176",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_1_01.bin:000178",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_1_01.bin:000184",
+   "ptr": [
+    243,
+    298
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_1_01.bin:000194",
+   "ptr": [
+    258
+   ],
+   "jp": "「お？　戻って来た来た。\n　──君らが一番よ。頑張ったわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_1_01.bin:0001D4",
+   "ptr": [
+    313
+   ],
+   "jp": "「──そうね。\n　時間余ってるからもう一回行って来なさい。\n　いいわね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

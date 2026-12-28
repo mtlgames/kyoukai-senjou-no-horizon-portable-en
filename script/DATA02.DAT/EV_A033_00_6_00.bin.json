@@ -1,0 +1,224 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A033_00_6_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:00039C",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:0003A0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_234",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:0003AC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:0003B8",
+   "ptr": [
+    318
+   ],
+   "jp": "VC041_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:0003C8",
+   "ptr": [
+    338
+   ],
+   "jp": "御広敷",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:0003D0",
+   "ptr": [
+    353
+   ],
+   "jp": "「ウォー、ウッキー！　小生の方向いてー！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:0003FC",
+   "ptr": [
+    388
+   ],
+   "jp": "VC007_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:00040C",
+   "ptr": [
+    408,
+    593
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:000418",
+   "ptr": [
+    423
+   ],
+   "jp": "「御広敷が拙僧の応援…？\n　これは何かの洗脳であろうな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:000454",
+   "ptr": [
+    438
+   ],
+   "jp": "VC080_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:000464",
+   "ptr": [
+    458
+   ],
+   "jp": "声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:000468",
+   "ptr": [
+    473
+   ],
+   "jp": "「僕の相手は怪獣かあ！　きゃあ怖ーい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:000494",
+   "ptr": [
+    533
+   ],
+   "jp": "ev18_116_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:0004A0",
+   "ptr": [
+    573
+   ],
+   "jp": "VC007_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:0004B0",
+   "ptr": [
+    608
+   ],
+   "jp": "「！　印鑑？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:0004C0",
+   "ptr": [
+    843
+   ],
+   "jp": "VC080_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:0004D0",
+   "ptr": [
+    863
+   ],
+   "jp": "ベーコン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_6_00.bin:0004DC",
+   "ptr": [
+    878
+   ],
+   "jp": "「トランプ、ナンバー８\n　ニコラス・ベーコン行きまーす！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

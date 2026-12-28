@@ -1,0 +1,389 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C001_08.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:0006EC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:0006F0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:0006FC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000708",
+   "ptr": [
+    303,
+    468,
+    618,
+    768
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:00070C",
+   "ptr": [
+    318
+   ],
+   "jp": "「ん……、細かい、調、整、出来た、かな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000738",
+   "ptr": [
+    338
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000740",
+   "ptr": [
+    353
+   ],
+   "jp": "「フフ、鈴、よくやったわ。\n　これで全属性の遊び人衣装が揃ったのね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000788",
+   "ptr": [
+    433,
+    1013,
+    1143,
+    1713
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000790",
+   "ptr": [
+    448
+   ],
+   "jp": "「つーか、やっぱこういうのの\n　最終調整はベルさんだなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:0007D0",
+   "ptr": [
+    483
+   ],
+   "jp": "「何人かで着るとき、言って、ね、肌の合う部分、\n　取り替えたりする、から」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:00081C",
+   "ptr": [
+    563
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000824",
+   "ptr": [
+    578
+   ],
+   "jp": "「良く出来た嫁さん過ぎるわ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000848",
+   "ptr": [
+    633
+   ],
+   "jp": "「そ、そうか、な……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000860",
+   "ptr": [
+    713,
+    1238
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000868",
+   "ptr": [
+    728
+   ],
+   "jp": "「ええ、鈴さんのそういう技術は、皆、\n　納得出来るものになってますから。こういう専門職の\n　衣装にまで対応出来るのは凄いですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:0008E8",
+   "ptr": [
+    783
+   ],
+   "jp": "「ん。ありが、と……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000900",
+   "ptr": [
+    883,
+    918,
+    1618
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:00090C",
+   "ptr": [
+    898
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:00091C",
+   "ptr": [
+    933
+   ],
+   "jp": "「これ、鈴様のイベントになってませんか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:00094C",
+   "ptr": [
+    1028
+   ],
+   "jp": "「オ、オメエはまた流れというものを否定する言葉を！\n　いいか！　これから俺がこの衣装を着るという\n　イベントがだなあ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:0009C8",
+   "ptr": [
+    1108,
+    1428
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:0009D0",
+   "ptr": [
+    1123
+   ],
+   "jp": "「言っておくが、現在聖連監視下だから、\n　そういう違法行為をすると処罰くるぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000A20",
+   "ptr": [
+    1158
+   ],
+   "jp": "「え？　俺、代演拝気稼ぐのに\n　女装ネタも入れてんだけど？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000A60",
+   "ptr": [
+    1253
+   ],
+   "jp": "「職業系の女装は駄目なんです。\n　聖連認可の領分を乱す、ということらしくて。\n　普段の女装はいいですけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000ACC",
+   "ptr": [
+    1333
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000AD8",
+   "ptr": [
+    1348
+   ],
+   "jp": "「ああ、じゃあしょうがないですね。\n　普段のだけ、ですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000B14",
+   "ptr": [
+    1443
+   ],
+   "jp": "「……普段のも停めろよ誰か」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000B34",
+   "ptr": [
+    1523
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000B3C",
+   "ptr": [
+    1538
+   ],
+   "jp": "「ともあれ、これでまあ、使い回しも含めて、\n　遊び人での出場が安心して行えるで御座るな。\n　形から入る向きも、よう御座ろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000BB8",
+   "ptr": [
+    1633
+   ],
+   "jp": "「で、これ、何のイベントなんでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_08.bin:000BE4",
+   "ptr": [
+    1728
+   ],
+   "jp": "「ああ、うん、俺が封じられたって\n　話じゃねえのかなー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

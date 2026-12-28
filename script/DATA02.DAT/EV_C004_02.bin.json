@@ -1,0 +1,156 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C004_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C004_02.bin:000264",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_02.bin:000268",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_02.bin:000274",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_02.bin:000280",
+   "ptr": [
+    303,
+    373,
+    518
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_02.bin:000288",
+   "ptr": [
+    318
+   ],
+   "jp": "「あのさあ……、メガネ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_02.bin:0002A4",
+   "ptr": [
+    338,
+    428,
+    483,
+    553
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_02.bin:0002B0",
+   "ptr": [
+    353
+   ],
+   "jp": "「大体言いたいことは解ってるけど、\n　何だい一体」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_02.bin:0002E4",
+   "ptr": [
+    388
+   ],
+   "jp": "「アンタ、私に気があるんだったら\n　マルゴットになってくれない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_02.bin:000328",
+   "ptr": [
+    443
+   ],
+   "jp": "「余地が全くない全否定だな！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_02.bin:00034C",
+   "ptr": [
+    498
+   ],
+   "jp": "「というかミッションの出場割り当ては\n　ミッションに応じて決めてるから\n　そこらへんは偶然だよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_02.bin:0003AC",
+   "ptr": [
+    533
+   ],
+   "jp": "「……まあいいわ、あんましよくないけど、\n　ともあれ足引っ張らないように\n　宜しく頼むわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_02.bin:000408",
+   "ptr": [
+    568
+   ],
+   "jp": "「そっちこそ、前にいる人を\n　撃ったりしないように頼みたいね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,395 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C016_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000668",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:00066C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000678",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000684",
+   "ptr": [
+    323,
+    393,
+    463,
+    533,
+    733,
+    808,
+    1343,
+    1378,
+    1543,
+    1578
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000688",
+   "ptr": [
+    338,
+    823
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000698",
+   "ptr": [
+    358,
+    428,
+    498,
+    568,
+    603,
+    998,
+    1413
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:0006A0",
+   "ptr": [
+    373
+   ],
+   "jp": "「おーい、どうしたよ？　ベルさん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:0006C4",
+   "ptr": [
+    408
+   ],
+   "jp": "「あ、トーリ、君。\n　ほら、あの、英国、私、外交、官？　したよ、ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:00070C",
+   "ptr": [
+    443
+   ],
+   "jp": "「ああ、したした。それがどーしたんだ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000738",
+   "ptr": [
+    478
+   ],
+   "jp": "「う、うん、……いろいろあったけど、\n　学校と、違って、別の楽しさ、あったなあ、って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000790",
+   "ptr": [
+    513
+   ],
+   "jp": "「そう言ってくれるなら、\n　俺やセージュンも頼んだ甲斐があったな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:0007D4",
+   "ptr": [
+    548
+   ],
+   "jp": "「そ、そう？　私、ちゃんと、やれた？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:0007FC",
+   "ptr": [
+    583
+   ],
+   "jp": "「ああ。相対戦が生じるまでと、生じた後も、\n　ちゃんと連絡つけてくれたしさ。\n　いろいろと情報拾ってくれたし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:00086C",
+   "ptr": [
+    618
+   ],
+   "jp": "「俺達が会議の時、堂々としてられたのも、\n　ベルさんが知覚で大体の内部構造拾って\n　くれたからだしな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:0008D4",
+   "ptr": [
+    698
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:0008DC",
+   "ptr": [
+    713
+   ],
+   "jp": "「──そうね。私が後からその確認に入ったけど、\n　あれ、鈴がいなかったら各部を繋げて\n　考えられなかったし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000948",
+   "ptr": [
+    748
+   ],
+   "jp": "「そう、なん、だ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000960",
+   "ptr": [
+    963
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:00096C",
+   "ptr": [
+    978
+   ],
+   "jp": "「トーリ様……、\n　これから反省の儀に入りたいと思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:0009A8",
+   "ptr": [
+    1013
+   ],
+   "jp": "「待て！　待てホライゾン！　これは誤解というか、\n　ベルさんだからいい話の筈だ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:0009FC",
+   "ptr": [
+    1153
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000A04",
+   "ptr": [
+    1168
+   ],
+   "jp": "「私とかだとどうなるかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000A24",
+   "ptr": [
+    1188
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000A2C",
+   "ptr": [
+    1203
+   ],
+   "jp": "「敢えて問う度胸がスゴいで御座るな……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000A58",
+   "ptr": [
+    1358
+   ],
+   "jp": "「あ、皆、……あ、あの、ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000A78",
+   "ptr": [
+    1393
+   ],
+   "jp": "「私、したこと、間違いじゃ、なかった、ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000AA4",
+   "ptr": [
+    1428
+   ],
+   "jp": "「──Jud.！\n　先にも後にも、だからベルさんなんだぜ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000ADC",
+   "ptr": [
+    1508
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000AE4",
+   "ptr": [
+    1523
+   ],
+   "jp": "「そうですね。間違いじゃないですよ。\n　“良かった”ことです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000B24",
+   "ptr": [
+    1558
+   ],
+   "jp": "「ん……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_10.bin:000B30",
+   "ptr": [
+    1593
+   ],
+   "jp": "「これからも、頑張る、ね……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,475 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_74_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:0008C8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:0008CC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:0008D8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:0008E4",
+   "ptr": [
+    308,
+    343,
+    623,
+    658,
+    713,
+    768,
+    998,
+    1178,
+    1328,
+    1493,
+    1763,
+    1893,
+    1928,
+    2058,
+    2093
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:0008EC",
+   "ptr": [
+    323
+   ],
+   "jp": "「オッケ！　再現としては、\n　結構変わった手法を使ってるのねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000930",
+   "ptr": [
+    358
+   ],
+   "jp": "「“高嶺舞”の疑似再現なんて、\n　これ、本物より拝気使ってるでしょ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000978",
+   "ptr": [
+    438,
+    473,
+    1273,
+    1383,
+    1438,
+    1728
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000980",
+   "ptr": [
+    453
+   ],
+   "jp": "「ですねえ。\n　見たところ、擬似的に反射防御系の術式を重ねて、\n　それっぽくしてますよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:0009DC",
+   "ptr": [
+    488
+   ],
+   "jp": "「そっちの方が莫大な拝気を使いますけど、\n　喜美の再現はそれだけ大変って\n　ことになりますね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000A40",
+   "ptr": [
+    568,
+    1858,
+    2188
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000A50",
+   "ptr": [
+    583
+   ],
+   "jp": "「二人とも、そのあたりが詳しいですわねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000A80",
+   "ptr": [
+    638
+   ],
+   "jp": "「だって、\n　私の術式は化粧やら身の振る舞いなんかも\n　全てから拝気を得ているもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000AD4",
+   "ptr": [
+    673
+   ],
+   "jp": "「日常行為が術式に関係するレベルだから、\n　やっぱりそのあたりがない仮想再現は、\n　チェックが厳しくなるわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000B40",
+   "ptr": [
+    728
+   ],
+   "jp": "「でも、舞いの動きはしっかりとれていて幸いね。\n　舞いを楽しんでるのもよく解るし、\n　一番大事な部分は再現が出来てるんじゃないかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000BC8",
+   "ptr": [
+    783
+   ],
+   "jp": "「私にとっては、舞ってる楽しさが重要で、\n　戦闘云々は余録だものね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000C10",
+   "ptr": [
+    963,
+    1033,
+    1068,
+    1123
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000C18",
+   "ptr": [
+    978
+   ],
+   "jp": "「姉ちゃん！　姉ちゃん！\n　姉ちゃんの仮想を相手に踊りきったYO！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000C5C",
+   "ptr": [
+    1013
+   ],
+   "jp": "「フフフ愚弟、頑張ったわね。\n　本物相手に踊りきる準備は出来てるの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000CA4",
+   "ptr": [
+    1048
+   ],
+   "jp": "「おお！　帰りに買い物でもして、\n　その後でやってみようぜ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000CE4",
+   "ptr": [
+    1083
+   ],
+   "jp": "「今日だったらさっきの奉納して、\n　いいレベル行ける気がすんだよな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000D2C",
+   "ptr": [
+    1138
+   ],
+   "jp": "「じゃあ、何処でそこらへんシメる？　今日は」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000D5C",
+   "ptr": [
+    1193
+   ],
+   "jp": "「そうねえ……。舞を奉納するなら浅間神社だけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000D90",
+   "ptr": [
+    1288
+   ],
+   "jp": "「うち！？　うちでですか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000DB0",
+   "ptr": [
+    1343
+   ],
+   "jp": "「プライベートなら\n　うちでテーブル片付けてでもいいけど、\n　それでいいの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000E00",
+   "ptr": [
+    1398
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000E10",
+   "ptr": [
+    1453
+   ],
+   "jp": "「……うちでいいです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000E28",
+   "ptr": [
+    1508
+   ],
+   "jp": "「そういうことね。──賑やかに行きましょう。\n　愚弟も、さっきの動きをそのままじゃ駄目よ？\n　本物はもっと高いところにあるんだから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000EAC",
+   "ptr": [
+    1743
+   ],
+   "jp": "「──しかし、\n　IZUMOの仮想再現も結構頑張りますね。\n　まさか喜美まで出てくるとは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000F04",
+   "ptr": [
+    1778
+   ],
+   "jp": "「そうねえ、動きがしっかりとれているから、\n　私の舞の型を学ぶにはいいんじゃないかしら。\n　ただ、音響もうちょっと頑張って欲しいわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000F88",
+   "ptr": [
+    1873
+   ],
+   "jp": "「音響？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:000F94",
+   "ptr": [
+    1908
+   ],
+   "jp": "「私の場合、場所によって\n　調律のセッティング変えるけど、今のだと、\n　ただ大きな音を出せばいい、って感じだから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:001008",
+   "ptr": [
+    1943
+   ],
+   "jp": "「試験場の壁で音跳ねちゃうのよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:00102C",
+   "ptr": [
+    2023
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:001030",
+   "ptr": [
+    2038
+   ],
+   "jp": "「ん。……そのあたり、結構、違、う、ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:00105C",
+   "ptr": [
+    2073
+   ],
+   "jp": "「そのあたりのセッティングも\n　私がした方がいいのかしらね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:0010A0",
+   "ptr": [
+    2108
+   ],
+   "jp": "「あ、でも、そうなったら、\n　浅間やミトツダイラの仮想設定も\n　触りたくなってきちゃうわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_74_4_01.bin:0010FC",
+   "ptr": [
+    2203
+   ],
+   "jp": "「ああ、それを始めると長くなりそうですわねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

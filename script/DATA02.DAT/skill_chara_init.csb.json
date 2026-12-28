@@ -1,0 +1,1615 @@
+{
+ "sources": [
+  "DATA02.DAT/skill_chara_init.csb"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002440",
+   "ptr": [
+    296
+   ],
+   "jp": "キャラ番号",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.0",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00244C",
+   "ptr": [
+    300
+   ],
+   "jp": "メモ",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002454",
+   "ptr": [
+    308
+   ],
+   "jp": "スキル0",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.3",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00245C",
+   "ptr": [
+    312
+   ],
+   "jp": "スキル1",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.4",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002464",
+   "ptr": [
+    316
+   ],
+   "jp": "スキル2",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.5",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00246C",
+   "ptr": [
+    320
+   ],
+   "jp": "スキル3",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.6",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002474",
+   "ptr": [
+    324
+   ],
+   "jp": "スキル4",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.7",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00247C",
+   "ptr": [
+    328
+   ],
+   "jp": "スキル5",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.8",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002484",
+   "ptr": [
+    332
+   ],
+   "jp": "スキル6",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.9",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00248C",
+   "ptr": [
+    336
+   ],
+   "jp": "スキル7",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.10",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002494",
+   "ptr": [
+    340
+   ],
+   "jp": "スキル8",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.11",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00249C",
+   "ptr": [
+    344
+   ],
+   "jp": "スキル9",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.12",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0024A4",
+   "ptr": [
+    348
+   ],
+   "jp": "スキル10",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.13",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0024B0",
+   "ptr": [
+    352
+   ],
+   "jp": "スキル11",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.14",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0024BC",
+   "ptr": [
+    356
+   ],
+   "jp": "スキル12",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.15",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0024C8",
+   "ptr": [
+    360
+   ],
+   "jp": "スキル13",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.16",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0024D4",
+   "ptr": [
+    364
+   ],
+   "jp": "スキル14",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.17",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0024E0",
+   "ptr": [
+    368
+   ],
+   "jp": "スキル15",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.18",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0024EC",
+   "ptr": [
+    372
+   ],
+   "jp": "スキル16",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.19",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0024F8",
+   "ptr": [
+    376
+   ],
+   "jp": "スキル17",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.20",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002504",
+   "ptr": [
+    380
+   ],
+   "jp": "スキル18",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.21",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002510",
+   "ptr": [
+    384
+   ],
+   "jp": "スキル19",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.22",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00251C",
+   "ptr": [
+    388
+   ],
+   "jp": "スキル20",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.23",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002528",
+   "ptr": [
+    392
+   ],
+   "jp": "スキル21",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.24",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002534",
+   "ptr": [
+    396
+   ],
+   "jp": "スキル22",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.25",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002540",
+   "ptr": [
+    400
+   ],
+   "jp": "スキル23",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.26",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00254C",
+   "ptr": [
+    404
+   ],
+   "jp": "スキル24",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.27",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002558",
+   "ptr": [
+    408
+   ],
+   "jp": "スキル25",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.28",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002564",
+   "ptr": [
+    412
+   ],
+   "jp": "スキル26",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.29",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002570",
+   "ptr": [
+    416
+   ],
+   "jp": "スキル27",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.30",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00257C",
+   "ptr": [
+    420
+   ],
+   "jp": "スキル28",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.31",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002588",
+   "ptr": [
+    424
+   ],
+   "jp": "スキル29",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.32",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002594",
+   "ptr": [
+    428
+   ],
+   "jp": "スキル30",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.33",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0025A0",
+   "ptr": [
+    432
+   ],
+   "jp": "スキル31",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.34",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0025AC",
+   "ptr": [
+    436
+   ],
+   "jp": "スキル32",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.35",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0025B8",
+   "ptr": [
+    440
+   ],
+   "jp": "スキル33",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.36",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0025C4",
+   "ptr": [
+    444
+   ],
+   "jp": "スキル34",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.37",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0025D0",
+   "ptr": [
+    448
+   ],
+   "jp": "スキル35",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.38",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0025DC",
+   "ptr": [
+    452
+   ],
+   "jp": "スキル36",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.39",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0025E8",
+   "ptr": [
+    456
+   ],
+   "jp": "スキル37",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.40",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0025F4",
+   "ptr": [
+    460
+   ],
+   "jp": "スキル38",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.41",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002600",
+   "ptr": [
+    464
+   ],
+   "jp": "スキル39",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.42",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00260C",
+   "ptr": [
+    468
+   ],
+   "jp": "スキル40",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.43",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002618",
+   "ptr": [
+    472
+   ],
+   "jp": "スキル41",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.44",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002624",
+   "ptr": [
+    476
+   ],
+   "jp": "スキル42",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.45",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002630",
+   "ptr": [
+    480
+   ],
+   "jp": "スキル43",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.46",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00263C",
+   "ptr": [
+    484
+   ],
+   "jp": "スキル44",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.47",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002648",
+   "ptr": [
+    488
+   ],
+   "jp": "スキル45",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.48",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002654",
+   "ptr": [
+    492
+   ],
+   "jp": "スキル46",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.49",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002660",
+   "ptr": [
+    496
+   ],
+   "jp": "スキル47",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.50",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00266C",
+   "ptr": [
+    500
+   ],
+   "jp": "スキル48",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.51",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002678",
+   "ptr": [
+    504
+   ],
+   "jp": "スキル49",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.52",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002684",
+   "ptr": [
+    508
+   ],
+   "jp": "スキル50",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.53",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002690",
+   "ptr": [
+    512
+   ],
+   "jp": "スキル51",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.54",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00269C",
+   "ptr": [
+    516
+   ],
+   "jp": "スキル52",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.55",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0026A8",
+   "ptr": [
+    520
+   ],
+   "jp": "スキル53",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.56",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0026B4",
+   "ptr": [
+    524
+   ],
+   "jp": "スキル54",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.57",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0026C0",
+   "ptr": [
+    528
+   ],
+   "jp": "スキル55",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.58",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0026CC",
+   "ptr": [
+    532
+   ],
+   "jp": "スキル56",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.59",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0026D8",
+   "ptr": [
+    536
+   ],
+   "jp": "スキル57",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.60",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0026E4",
+   "ptr": [
+    540
+   ],
+   "jp": "スキル58",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.61",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0026F0",
+   "ptr": [
+    544
+   ],
+   "jp": "スキル59",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.62",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0026FC",
+   "ptr": [
+    548
+   ],
+   "jp": "スキル60",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.63",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002708",
+   "ptr": [
+    552
+   ],
+   "jp": "スキル61",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.64",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002714",
+   "ptr": [
+    556
+   ],
+   "jp": "スキル62",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.65",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002720",
+   "ptr": [
+    560
+   ],
+   "jp": "スキル63",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.66",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00272C",
+   "ptr": [
+    564
+   ],
+   "jp": "スキル64",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.67",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002738",
+   "ptr": [
+    568
+   ],
+   "jp": "スキル65",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.68",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002744",
+   "ptr": [
+    572
+   ],
+   "jp": "スキル66",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.69",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002750",
+   "ptr": [
+    576
+   ],
+   "jp": "スキル67",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.70",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00275C",
+   "ptr": [
+    580
+   ],
+   "jp": "スキル68",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.71",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002768",
+   "ptr": [
+    584
+   ],
+   "jp": "スキル69",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.72",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002774",
+   "ptr": [
+    588
+   ],
+   "jp": "スキル70",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.73",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002780",
+   "ptr": [
+    592
+   ],
+   "jp": "スキル71",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.74",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00278C",
+   "ptr": [
+    596
+   ],
+   "jp": "スキル72",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.75",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002798",
+   "ptr": [
+    600
+   ],
+   "jp": "スキル73",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.76",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0027A4",
+   "ptr": [
+    604
+   ],
+   "jp": "スキル74",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.77",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0027B0",
+   "ptr": [
+    608
+   ],
+   "jp": "スキル75",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.78",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0027BC",
+   "ptr": [
+    612
+   ],
+   "jp": "スキル76",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.79",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0027C8",
+   "ptr": [
+    616
+   ],
+   "jp": "スキル77",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.80",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0027D4",
+   "ptr": [
+    620
+   ],
+   "jp": "スキル78",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.81",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0027E0",
+   "ptr": [
+    624
+   ],
+   "jp": "スキル79",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.82",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0027EC",
+   "ptr": [
+    628
+   ],
+   "jp": "スキル80",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.83",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0027F8",
+   "ptr": [
+    632
+   ],
+   "jp": "スキル81",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.84",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002804",
+   "ptr": [
+    636
+   ],
+   "jp": "スキル82",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.85",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002810",
+   "ptr": [
+    640
+   ],
+   "jp": "スキル83",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.86",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00281C",
+   "ptr": [
+    644
+   ],
+   "jp": "スキル84",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.87",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002828",
+   "ptr": [
+    648
+   ],
+   "jp": "スキル85",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.88",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002834",
+   "ptr": [
+    652
+   ],
+   "jp": "スキル86",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.89",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002840",
+   "ptr": [
+    656
+   ],
+   "jp": "スキル87",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.90",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00284C",
+   "ptr": [
+    660
+   ],
+   "jp": "スキル88",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.91",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002858",
+   "ptr": [
+    664
+   ],
+   "jp": "スキル89",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.92",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002864",
+   "ptr": [
+    668
+   ],
+   "jp": "スキル90",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.93",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002870",
+   "ptr": [
+    672
+   ],
+   "jp": "スキル91",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.94",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00287C",
+   "ptr": [
+    676
+   ],
+   "jp": "スキル92",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.95",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002888",
+   "ptr": [
+    680
+   ],
+   "jp": "スキル93",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.96",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002894",
+   "ptr": [
+    684
+   ],
+   "jp": "スキル94",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.97",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0028A0",
+   "ptr": [
+    688
+   ],
+   "jp": "スキル95",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.98",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0028AC",
+   "ptr": [
+    692
+   ],
+   "jp": "スキル96",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.99",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0028B8",
+   "ptr": [
+    696
+   ],
+   "jp": "スキル97",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.100",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0028C4",
+   "ptr": [
+    700
+   ],
+   "jp": "スキル98",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.101",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0028D0",
+   "ptr": [
+    704
+   ],
+   "jp": "スキル99",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.102",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0028DC",
+   "ptr": [
+    712
+   ],
+   "jp": "初期メンバー",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0028F0",
+   "ptr": [
+    1124
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0029E4",
+   "ptr": [
+    1536
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002AD8",
+   "ptr": [
+    1948
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002BC8",
+   "ptr": [
+    2360
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002CB0",
+   "ptr": [
+    2772
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002D94",
+   "ptr": [
+    3184
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002E84",
+   "ptr": [
+    3596
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:002F70",
+   "ptr": [
+    4008
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00305C",
+   "ptr": [
+    4420
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:003158",
+   "ptr": [
+    4832
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:003234",
+   "ptr": [
+    5244
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00331C",
+   "ptr": [
+    5656
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0033F8",
+   "ptr": [
+    6068
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0034DC",
+   "ptr": [
+    6480
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:0035AC",
+   "ptr": [
+    6892
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:003684",
+   "ptr": [
+    7204
+   ],
+   "jp": "途中転入組",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:003694",
+   "ptr": [
+    7360
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:00376C",
+   "ptr": [
+    7516
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:003868",
+   "ptr": [
+    7672
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:003944",
+   "ptr": [
+    7828
+   ],
+   "jp": "立花・誾",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:003A1C",
+   "ptr": [
+    7984
+   ],
+   "jp": "立花・宗茂",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:003B0C",
+   "ptr": [
+    8140
+   ],
+   "jp": "モブ夫",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:003BE0",
+   "ptr": [
+    8296
+   ],
+   "jp": "モブ子",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:003CB0",
+   "ptr": [
+    8456
+   ],
+   "jp": "ヘルパーキャラ",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:003CC4",
+   "ptr": [
+    8612
+   ],
+   "jp": "御広敷",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:003CD8",
+   "ptr": [
+    8768
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:003CF0",
+   "ptr": [
+    8924
+   ],
+   "jp": "東",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:003D00",
+   "ptr": [
+    9080
+   ],
+   "jp": "ペルソナ君",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:003D18",
+   "ptr": [
+    9236
+   ],
+   "jp": "ハッサン",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:003D30",
+   "ptr": [
+    9252
+   ],
+   "jp": "イトケン",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/skill_chara_init.csb:003D48",
+   "ptr": [
+    9268
+   ],
+   "jp": "ネンジ",
+   "en": "",
+   "max": null,
+   "box": "skill_chara_init.1",
+   "status": "review",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,859 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A009_00_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000EB4",
+   "ptr": [
+    43,
+    3518
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000EB8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG11_323r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000EC4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000ED0",
+   "ptr": [
+    298
+   ],
+   "jp": "VC015_000380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000EE0",
+   "ptr": [
+    318,
+    548,
+    683,
+    1533,
+    2443,
+    2673,
+    2808,
+    2998,
+    3098,
+    3148,
+    3218,
+    3268,
+    3368,
+    3603,
+    3703
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000EE8",
+   "ptr": [
+    333
+   ],
+   "jp": "「……貰った！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000EFC",
+   "ptr": [
+    388
+   ],
+   "jp": "VC020_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000F0C",
+   "ptr": [
+    408,
+    498,
+    733,
+    2038,
+    3048,
+    3318
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000F14",
+   "ptr": [
+    423
+   ],
+   "jp": "「！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000F20",
+   "ptr": [
+    478
+   ],
+   "jp": "VC020_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000F30",
+   "ptr": [
+    513
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000F38",
+   "ptr": [
+    528
+   ],
+   "jp": "VC015_000390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000F48",
+   "ptr": [
+    563
+   ],
+   "jp": "「結べ、蜻蛉切！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000F5C",
+   "ptr": [
+    623
+   ],
+   "jp": "ev11_376-03",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000F68",
+   "ptr": [
+    663
+   ],
+   "jp": "VC015_000400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000F78",
+   "ptr": [
+    698
+   ],
+   "jp": "「！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000F84",
+   "ptr": [
+    713
+   ],
+   "jp": "VC020_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000F94",
+   "ptr": [
+    748
+   ],
+   "jp": "「前回の反省点を活かした無効化です！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000FBC",
+   "ptr": [
+    763
+   ],
+   "jp": "SE232",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000FC4",
+   "ptr": [
+    1043
+   ],
+   "jp": "ev11_379_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000FD0",
+   "ptr": [
+    1078
+   ],
+   "jp": "ev11_379_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000FDC",
+   "ptr": [
+    1113
+   ],
+   "jp": "ev11_379_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000FE8",
+   "ptr": [
+    1353
+   ],
+   "jp": "SE023",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:000FF0",
+   "ptr": [
+    1513
+   ],
+   "jp": "VC015_000410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001000",
+   "ptr": [
+    1548
+   ],
+   "jp": "「っ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:00100C",
+   "ptr": [
+    1563
+   ],
+   "jp": "SE050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001014",
+   "ptr": [
+    2018
+   ],
+   "jp": "VC020_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001024",
+   "ptr": [
+    2053
+   ],
+   "jp": "「……ふう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001034",
+   "ptr": [
+    2068
+   ],
+   "jp": "M34",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001038",
+   "ptr": [
+    2083,
+    2178
+   ],
+   "jp": "ev12_016",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001044",
+   "ptr": [
+    2098
+   ],
+   "jp": "SE233",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:00104C",
+   "ptr": [
+    2233
+   ],
+   "jp": "忠勝",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001054",
+   "ptr": [
+    2248,
+    2408
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001064",
+   "ptr": [
+    2263,
+    2338
+   ],
+   "jp": "ev12_015",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001070",
+   "ptr": [
+    2393
+   ],
+   "jp": "鹿角",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001078",
+   "ptr": [
+    2423
+   ],
+   "jp": "VC015_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001088",
+   "ptr": [
+    2458
+   ],
+   "jp": "「父上も、鹿角も、もういないので御座るな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:0010B8",
+   "ptr": [
+    2653
+   ],
+   "jp": "VC015_000430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:0010C8",
+   "ptr": [
+    2688
+   ],
+   "jp": "「……く」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:0010D4",
+   "ptr": [
+    2748
+   ],
+   "jp": "ev12_023",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:0010E0",
+   "ptr": [
+    2788
+   ],
+   "jp": "VC015_000890",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:0010F0",
+   "ptr": [
+    2823
+   ],
+   "jp": "「あああ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001104",
+   "ptr": [
+    2978
+   ],
+   "jp": "VC015_000450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001114",
+   "ptr": [
+    3013
+   ],
+   "jp": "「立花・宗茂。\n　……もし、お主がここより先に行けば、\n　極東の君主は失われるので御座るな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001174",
+   "ptr": [
+    3028
+   ],
+   "jp": "VC020_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001184",
+   "ptr": [
+    3063
+   ],
+   "jp": "「Tes.、それが我らが君主の望みであり、\n　それを叶えるのがサムライの務めです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:0011D4",
+   "ptr": [
+    3078
+   ],
+   "jp": "VC015_000460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:0011E4",
+   "ptr": [
+    3113
+   ],
+   "jp": "「ならば、\n　父、忠勝は貴殿に勝利したので御座るな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001220",
+   "ptr": [
+    3128
+   ],
+   "jp": "VC015_000470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001230",
+   "ptr": [
+    3163
+   ],
+   "jp": "「三河消失が父の君主の望み、父はそれを守り通した」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001264",
+   "ptr": [
+    3198
+   ],
+   "jp": "VC015_000480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001274",
+   "ptr": [
+    3233
+   ],
+   "jp": "（そして、この蜻蛉切を拙者に寄越した）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:00129C",
+   "ptr": [
+    3248
+   ],
+   "jp": "VC015_000490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:0012AC",
+   "ptr": [
+    3283
+   ],
+   "jp": "「拙者が仕えるべき君主は、\n　不等な自害の道に立たされて御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:0012F0",
+   "ptr": [
+    3298
+   ],
+   "jp": "VC020_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001300",
+   "ptr": [
+    3333
+   ],
+   "jp": "「では、どうなされます？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:00131C",
+   "ptr": [
+    3348
+   ],
+   "jp": "VC015_000500",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:00132C",
+   "ptr": [
+    3383
+   ],
+   "jp": "「その道を付けようとする貴殿を、\n　極東のサムライとして討つ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:00136C",
+   "ptr": [
+    3398
+   ],
+   "jp": "SE250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001374",
+   "ptr": [
+    3463
+   ],
+   "jp": "ev12_032",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001380",
+   "ptr": [
+    3533
+   ],
+   "jp": "VC003_001300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001390",
+   "ptr": [
+    3553,
+    3653
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001398",
+   "ptr": [
+    3568
+   ],
+   "jp": "『私だ！　もう一人の本多だ！　\n　馬鹿の流体供給がいるなら、手続きさせるが……』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:0013EC",
+   "ptr": [
+    3583
+   ],
+   "jp": "VC015_000510",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:0013FC",
+   "ptr": [
+    3618
+   ],
+   "jp": "「今は、貴殿らの声で充分！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:00141C",
+   "ptr": [
+    3633
+   ],
+   "jp": "VC003_001310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:00142C",
+   "ptr": [
+    3668
+   ],
+   "jp": "『二代、勝て……！！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001444",
+   "ptr": [
+    3683
+   ],
+   "jp": "VC015_000520",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_01.bin:001454",
+   "ptr": [
+    3718
+   ],
+   "jp": "（承知した……！）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

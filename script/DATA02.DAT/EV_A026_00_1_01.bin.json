@@ -1,0 +1,153 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A026_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_01.bin:000214",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_01.bin:000218",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_128",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_01.bin:000224",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_01.bin:000230",
+   "ptr": [
+    198
+   ],
+   "jp": "ev14_108",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_01.bin:00023C",
+   "ptr": [
+    233
+   ],
+   "jp": "VC066_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_01.bin:00024C",
+   "ptr": [
+    253,
+    303,
+    473
+   ],
+   "jp": "房栄",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_01.bin:000254",
+   "ptr": [
+    268
+   ],
+   "jp": "「朱雀の“澤”は出せないのかしらね？\n　やはり偽物？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_01.bin:00028C",
+   "ptr": [
+    283
+   ],
+   "jp": "VC066_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_01.bin:00029C",
+   "ptr": [
+    318
+   ],
+   "jp": "「左肩、“一重咆吼”」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_01.bin:0002B4",
+   "ptr": [
+    333
+   ],
+   "jp": "SE033",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_01.bin:0002BC",
+   "ptr": [
+    453
+   ],
+   "jp": "VC066_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_01.bin:0002CC",
+   "ptr": [
+    488
+   ],
+   "jp": "「さようなら、朱雀の偽物！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

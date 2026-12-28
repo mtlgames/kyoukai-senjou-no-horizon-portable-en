@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0014C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0014C.map:000020",
+   "ptr": [],
+   "jp": "ノリキ対ガリレオ",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0014C.map:000060",
+   "ptr": [],
+   "jp": "「トーリの術式によって再強化を果たした\\n　皆の前にガリレオが率いる熟練隊が壁を作る。\\n　ガリレオを引き受けるのは、先において\\n　彼に倒された経験のあるノリキであった」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

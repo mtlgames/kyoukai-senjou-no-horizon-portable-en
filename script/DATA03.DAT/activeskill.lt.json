@@ -1,0 +1,68 @@
+{
+ "sources": [
+  "DATA03.DAT/activeskill.lt",
+  "DATA03.DAT/layout.pak/activeskill.lt"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/activeskill.lt:000008",
+   "ptr": [],
+   "jp": "敵ACTIVE2",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/activeskill.lt:000138",
+   "ptr": [],
+   "jp": "敵ACTIVE1",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/activeskill.lt:000268",
+   "ptr": [],
+   "jp": "敵EMBLEM",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/activeskill.lt:000398",
+   "ptr": [],
+   "jp": "自ACTIVE2",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/activeskill.lt:0004C8",
+   "ptr": [],
+   "jp": "自ACTIVE1",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/activeskill.lt:0005F8",
+   "ptr": [],
+   "jp": "自EMBLEM",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

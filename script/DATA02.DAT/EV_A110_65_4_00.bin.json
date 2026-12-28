@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_65_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_00.bin:000154",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_00.bin:000158",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_129",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_00.bin:000164",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_00.bin:000170",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_00.bin:000178",
+   "ptr": [
+    258
+   ],
+   "jp": "「──というわけで、\n　武神との戦闘ってのもやっておきたいもんだろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_00.bin:0001C0",
+   "ptr": [
+    293
+   ],
+   "jp": "「シミュレータの方はガツガツ行く設定だから、\n　ちゃんと相手をやりきっていかんと駄目さね。\n　行くよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

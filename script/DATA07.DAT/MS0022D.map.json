@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0022D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0022D.map:000020",
+   "ptr": [],
+   "jp": "トランプ対ナルゼ戦",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0022D.map:000060",
+   "ptr": [],
+   "jp": "「トランプの主力四人に対し、向かうのは\\n　白嬢を破損し、主武装無しのナルゼである」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0278C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0278C.map:000020",
+   "ptr": [],
+   "jp": "私の義足が故障して動けない！",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0278C.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで義足のネジ探しです。\\n　細かいパーツを見つけるのは至難だが、\\n　目を皿にして頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

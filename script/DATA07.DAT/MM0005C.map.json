@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0005C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0005C.map:000020",
+   "ptr": [],
+   "jp": "翌朝",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0005C.map:000060",
+   "ptr": [],
+   "jp": "「三河は消失し、極東は君主となるべき松平を\\n　失った。この世界の管理の一端を担う聖連は、\\n　三河消失により起こる歴史再現の不備を\\n　補填するために、武蔵の譲渡を極東に要求。\\n　ホライゾンの大罪武装を取り出すため、\\n　その自害を決定した」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

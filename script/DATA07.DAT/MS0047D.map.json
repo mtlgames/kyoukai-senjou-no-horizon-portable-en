@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0047D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0047D.map:000020",
+   "ptr": [],
+   "jp": "再戦！ハットン対正純",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0047D.map:000060",
+   "ptr": [],
+   "jp": "「ハットンに追われる正純は、遂に捕縛される。\\n　危険な状況の彼女を救ったのは、\\n　ある小さな存在であった」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

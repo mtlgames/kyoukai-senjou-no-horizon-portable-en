@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0229D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0229D.map:000020",
+   "ptr": [],
+   "jp": "狼を10頭狩れ",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0229D.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで狼狩りのシーズンとなりました。\\n　目的のノルマを狩るまで頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

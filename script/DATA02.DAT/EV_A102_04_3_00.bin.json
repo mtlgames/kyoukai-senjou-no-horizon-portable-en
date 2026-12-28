@@ -1,0 +1,92 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_04_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_04_3_00.bin:0001B8",
+   "ptr": [
+    43
+   ],
+   "jp": "SE198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_3_00.bin:0001C0",
+   "ptr": [
+    78
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_3_00.bin:0001C4",
+   "ptr": [
+    108
+   ],
+   "jp": "BG99_002",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_3_00.bin:0001D0",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_3_00.bin:0001DC",
+   "ptr": [
+    278,
+    333
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_3_00.bin:0001E4",
+   "ptr": [
+    293
+   ],
+   "jp": "「さてまあ、三河に戻って初心に戻る、と。\n　父達との訓練、思い返して前向きに瞑想に御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_3_00.bin:000240",
+   "ptr": [
+    348
+   ],
+   "jp": "「懐かしがってばかりもいられんで御座るからな。\n　思い返し、イメージトレーニングを……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

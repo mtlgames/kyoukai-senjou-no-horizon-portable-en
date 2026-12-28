@@ -1,0 +1,67 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_10_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_10_4_00.bin:000130",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_10_4_00.bin:000134",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_10_4_00.bin:000140",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_10_4_00.bin:00014C",
+   "ptr": [
+    243
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_10_4_00.bin:000154",
+   "ptr": [
+    258
+   ],
+   "jp": "「……さて、今行くのは三河の訓練用ダンジョンのうち、\n　最上位とやらに対応可能なもので御座る。\n　──では皆、あそこに見える洞穴に行くで御座るぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

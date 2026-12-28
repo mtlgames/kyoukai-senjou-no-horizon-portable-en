@@ -1,0 +1,212 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A027_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_01.bin:000374",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_01.bin:000378",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_139",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_01.bin:000384",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_01.bin:000390",
+   "ptr": [
+    298
+   ],
+   "jp": "VC019_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_01.bin:0003A0",
+   "ptr": [
+    318,
+    803
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_01.bin:0003A4",
+   "ptr": [
+    333
+   ],
+   "jp": "「く…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_01.bin:0003B0",
+   "ptr": [
+    348
+   ],
+   "jp": "VC015_000630",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_01.bin:0003C0",
+   "ptr": [
+    368
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_01.bin:0003C8",
+   "ptr": [
+    383
+   ],
+   "jp": "「しのいだで御座る！　“武蔵”殿！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_01.bin:0003F0",
+   "ptr": [
+    503
+   ],
+   "jp": "BG13_300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_01.bin:0003FC",
+   "ptr": [
+    603
+   ],
+   "jp": "VC024_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_01.bin:00040C",
+   "ptr": [
+    623
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_01.bin:000418",
+   "ptr": [
+    638
+   ],
+   "jp": "「重力航行に移行します！　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_01.bin:000440",
+   "ptr": [
+    663
+   ],
+   "jp": "SE185",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_01.bin:000448",
+   "ptr": [
+    728
+   ],
+   "jp": "ev14_229",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_01.bin:000454",
+   "ptr": [
+    783
+   ],
+   "jp": "VC019_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_1_01.bin:000464",
+   "ptr": [
+    818
+   ],
+   "jp": "「くっ、逃がしましたか･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

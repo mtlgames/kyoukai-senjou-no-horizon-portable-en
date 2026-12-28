@@ -1,0 +1,308 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C002_05.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:000518",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:00051C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:000528",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:000534",
+   "ptr": [
+    303,
+    373,
+    408,
+    668,
+    928,
+    963,
+    1113,
+    1148
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:000540",
+   "ptr": [
+    318
+   ],
+   "jp": "「そんなわけで喜美様、ホライゾン、\n　遊び人になって１００倍数回のミッションに\n　出たとかで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:0005A0",
+   "ptr": [
+    338,
+    598,
+    633,
+    703,
+    833
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:0005A8",
+   "ptr": [
+    353
+   ],
+   "jp": "「フフ、よくやったわねホライゾン、\n　何か解らない事ある？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:0005E8",
+   "ptr": [
+    388
+   ],
+   "jp": "「Jud.、ぶっちゃけ、遊び人の衣装、\n　オパイ差別ではありませんか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:00062C",
+   "ptr": [
+    423
+   ],
+   "jp": "「一部の人達があれについて……、ああ、アデーレ様、\n　まだ話の途中ですので落ち着いて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:000684",
+   "ptr": [
+    503,
+    1058
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:000690",
+   "ptr": [
+    518
+   ],
+   "jp": "「ふ、振り向いただけで組み込まれましたよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:0006C0",
+   "ptr": [
+    613
+   ],
+   "jp": "「フフ、まあ、後で噛むなら噛むでいいわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:0006EC",
+   "ptr": [
+    648
+   ],
+   "jp": "「でもホライゾン？　大丈夫よ。無きゃ無いで、\n　そういうのが好きな人もいるから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:000740",
+   "ptr": [
+    683
+   ],
+   "jp": "「──ですが、その論だと、\n　あった方が好かれやすいということでは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:000788",
+   "ptr": [
+    718
+   ],
+   "jp": "「それも真理ね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:0007A0",
+   "ptr": [
+    798,
+    1243
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:0007B0",
+   "ptr": [
+    813
+   ],
+   "jp": "「喜美！　喜美！　諦めるのが早すぎますわよ！\n　もうちょっと粘って！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:0007F8",
+   "ptr": [
+    848
+   ],
+   "jp": "「……そうね。ホライゾン、大丈夫よ？\n　遊び人衣装には胸だけじゃなくて\n　オシーリもあるんだから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:00085C",
+   "ptr": [
+    943
+   ],
+   "jp": "「……成程！　これは失念しておりました。\n　ホライゾン、ちょっと反省ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:0008AC",
+   "ptr": [
+    978
+   ],
+   "jp": "「しかし、オーケツ方面ですと、\n　またアデーレ様が不利なような」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:0008F0",
+   "ptr": [
+    1073
+   ],
+   "jp": "「ふ、不利とか言われましたよ！？\n　ってか今回名指し！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:00092C",
+   "ptr": [
+    1128
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:00093C",
+   "ptr": [
+    1163
+   ],
+   "jp": "「まあ、よくある事ですので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_05.bin:00095C",
+   "ptr": [
+    1258
+   ],
+   "jp": "「……流石というか何と言いますか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

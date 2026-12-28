@@ -1,0 +1,91 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_13_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_13_4_01.bin:000190",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_13_4_01.bin:000194",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_269",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_13_4_01.bin:0001A0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_13_4_01.bin:0001AC",
+   "ptr": [
+    303
+   ],
+   "jp": "インノケンティウス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_13_4_01.bin:0001C0",
+   "ptr": [
+    318
+   ],
+   "jp": "「うーむ……。\n　また今回もあいつら、\n　ミスしなかったなあ……、おい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_13_4_01.bin:000208",
+   "ptr": [
+    338
+   ],
+   "jp": "ガリレオ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_13_4_01.bin:000214",
+   "ptr": [
+    353
+   ],
+   "jp": "「元少年、……何だかんだ言いつつ、\n　実は楽しみにしてるだろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

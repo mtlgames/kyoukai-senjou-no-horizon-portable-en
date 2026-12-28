@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MD0005A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MD0005A.map:000020",
+   "ptr": [],
+   "jp": "堺ダンジョン\"砂漠で宝探し\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MD0005A.map:000060",
+   "ptr": [],
+   "jp": "「課外授業で砂に宝探しに行ったら\\n　亡霊と墓が出てきましてね？」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

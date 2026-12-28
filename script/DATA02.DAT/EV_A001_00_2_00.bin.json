@@ -1,0 +1,460 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A001_00_2_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:0005E0",
+   "ptr": [
+    68
+   ],
+   "jp": "BG03_196",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:0005EC",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:0005F8",
+   "ptr": [
+    233
+   ],
+   "jp": "VC035_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:000608",
+   "ptr": [
+    253
+   ],
+   "jp": "声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:00060C",
+   "ptr": [
+    268
+   ],
+   "jp": "「一体こんなところで何をしている、正純」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:000638",
+   "ptr": [
+    343
+   ],
+   "jp": "VC003_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:000648",
+   "ptr": [
+    363,
+    433,
+    553,
+    823,
+    1123,
+    1323,
+    1443
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:000650",
+   "ptr": [
+    378
+   ],
+   "jp": "「…父さん…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:000660",
+   "ptr": [
+    413
+   ],
+   "jp": "VC003_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:000670",
+   "ptr": [
+    448
+   ],
+   "jp": "「まだ武蔵のことで解らないことが多いので、\n　実地で調査をしておりました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:0006BC",
+   "ptr": [
+    463
+   ],
+   "jp": "VC035_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:0006CC",
+   "ptr": [
+    483,
+    603,
+    1233,
+    1373
+   ],
+   "jp": "正信",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:0006D4",
+   "ptr": [
+    498
+   ],
+   "jp": "「お前が出てきた森にあった休憩所について、\n　何か解ったことはあるか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:000720",
+   "ptr": [
+    533
+   ],
+   "jp": "VC003_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:000730",
+   "ptr": [
+    568
+   ],
+   "jp": "「え…？　あの休憩所が、何か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:000754",
+   "ptr": [
+    583
+   ],
+   "jp": "VC035_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:000764",
+   "ptr": [
+    618
+   ],
+   "jp": "「勉強不足だな、何一つ理解がないとは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:00078C",
+   "ptr": [
+    733
+   ],
+   "jp": "VC037_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:00079C",
+   "ptr": [
+    753
+   ],
+   "jp": "乗客",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:0007A4",
+   "ptr": [
+    768
+   ],
+   "jp": "「しかしご子息、変わったものを持たれてますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:0007D4",
+   "ptr": [
+    803
+   ],
+   "jp": "VC003_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:0007E4",
+   "ptr": [
+    838
+   ],
+   "jp": "「え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:0007F0",
+   "ptr": [
+    853
+   ],
+   "jp": "M14",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:0007F4",
+   "ptr": [
+    913
+   ],
+   "jp": "ev03_204",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:000800",
+   "ptr": [
+    953
+   ],
+   "jp": "VC037_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:000810",
+   "ptr": [
+    973
+   ],
+   "jp": "小西",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:000818",
+   "ptr": [
+    988
+   ],
+   "jp": "「私の取引では、そういうのも扱っておりましてな。\n　初回盤とはまたレアな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:000864",
+   "ptr": [
+    1103
+   ],
+   "jp": "VC003_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:000874",
+   "ptr": [
+    1138
+   ],
+   "jp": "「あ、いえ。これは…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:00088C",
+   "ptr": [
+    1213
+   ],
+   "jp": "VC035_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:00089C",
+   "ptr": [
+    1248
+   ],
+   "jp": "「よく解らんが、…差し上げろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:0008BC",
+   "ptr": [
+    1303
+   ],
+   "jp": "VC003_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:0008CC",
+   "ptr": [
+    1338
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:0008D4",
+   "ptr": [
+    1353
+   ],
+   "jp": "VC035_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:0008E4",
+   "ptr": [
+    1388
+   ],
+   "jp": "「友人のものだと言うならば、\n　この後に買って届ければいい。相手は気づかん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:000934",
+   "ptr": [
+    1423
+   ],
+   "jp": "VC003_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_00.bin:000944",
+   "ptr": [
+    1458
+   ],
+   "jp": "「しかし、これは…友人の…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

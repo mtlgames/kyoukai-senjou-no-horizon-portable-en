@@ -1,0 +1,55 @@
+{
+ "sources": [
+  "DATA02.DAT/sample01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample01.bin:0000F0",
+   "ptr": [
+    58
+   ],
+   "jp": "SCRIPT DEBUG>> : ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample01.bin:000104",
+   "ptr": [
+    73
+   ],
+   "jp": "ループカウンター",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample01.bin:000118",
+   "ptr": [
+    88
+   ],
+   "jp": " : ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample01.bin:00011C",
+   "ptr": [
+    123
+   ],
+   "jp": "\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

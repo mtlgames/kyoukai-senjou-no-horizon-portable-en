@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0283A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0283A.map:000020",
+   "ptr": [],
+   "jp": "冷やし焼肉はじめました",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0283A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで夏季限定の新メニューの試食です。\\n　過度な期待はせずに完食を頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

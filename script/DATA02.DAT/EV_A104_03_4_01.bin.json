@@ -1,0 +1,274 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_03_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:000478",
+   "ptr": [
+    43
+   ],
+   "jp": "SE198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:000480",
+   "ptr": [
+    78
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:000484",
+   "ptr": [
+    108
+   ],
+   "jp": "BG99_106_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:000490",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:00049C",
+   "ptr": [
+    228,
+    928
+   ],
+   "jp": "Tf117_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:0004A8",
+   "ptr": [
+    273,
+    973
+   ],
+   "jp": "ケルピー",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:0004B4",
+   "ptr": [
+    288
+   ],
+   "jp": "「またまた押し切られたでピ──……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:0004DC",
+   "ptr": [
+    428
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:0004E0",
+   "ptr": [
+    443
+   ],
+   "jp": "「しかし、何故にこんなところにまで？\n　人里から離れて生活をするものでは？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:000530",
+   "ptr": [
+    463
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:000538",
+   "ptr": [
+    478
+   ],
+   "jp": "「誾さん、これはやはり、欧州の戦乱によって、\n　彼らの生活圏も変わったということでは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:000590",
+   "ptr": [
+    558
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:00059C",
+   "ptr": [
+    573
+   ],
+   "jp": "「そうだね。いろいろな影響が出ているのは確かだ。\n　彼らも苦労しているのだろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:0005F0",
+   "ptr": [
+    653,
+    803
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:0005F8",
+   "ptr": [
+    668
+   ],
+   "jp": "「人の世の流れが、関係ない者達にまで被害を与える、\n　ということですね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:000648",
+   "ptr": [
+    748
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:000650",
+   "ptr": [
+    763
+   ],
+   "jp": "「いや、被害与えてるのは俺達じゃね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:000678",
+   "ptr": [
+    818
+   ],
+   "jp": "「い、いや、それは言わない約束ですよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:0006A4",
+   "ptr": [
+    988
+   ],
+   "jp": "「……単に潮の流れに流されて集まったとは言えない\n　雰囲気でピ──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:0006EC",
+   "ptr": [
+    1018
+   ],
+   "jp": "Tf264_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:0006F8",
+   "ptr": [
+    1063
+   ],
+   "jp": "スライム",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_4_01.bin:000704",
+   "ptr": [
+    1078
+   ],
+   "jp": "「よくあるよくある──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

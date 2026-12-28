@@ -1,0 +1,341 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_67_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000634",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000638",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000644",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000650",
+   "ptr": [
+    308,
+    438,
+    568,
+    603,
+    1338
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:00065C",
+   "ptr": [
+    323
+   ],
+   "jp": "「まともに戦うと、意外と押せ押せであるのだな、\n　拙僧達……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:00069C",
+   "ptr": [
+    403
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:0006AC",
+   "ptr": [
+    418
+   ],
+   "jp": "「いつもの相手が壁みたいなのとか、\n　特殊なのばかりだものねえ……。\n　今度は攻めていく訓練する？　従士隊あたりと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000720",
+   "ptr": [
+    453
+   ],
+   "jp": "「従士隊、意外に旧派多くてなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000748",
+   "ptr": [
+    533,
+    963
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000754",
+   "ptr": [
+    548
+   ],
+   "jp": "「そこらへん、なかなか難しいよねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000780",
+   "ptr": [
+    583
+   ],
+   "jp": "「早めに中東や関東にでも抜けてしまえば楽なのだが、\n　現状ではそうもいかんしな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:0007D4",
+   "ptr": [
+    618
+   ],
+   "jp": "「春の訪れを待つように、\n　今は力を溜める時期ということだと、\n　そう思っておくか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000828",
+   "ptr": [
+    738,
+    868,
+    998,
+    1033,
+    1068,
+    1528
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000830",
+   "ptr": [
+    753
+   ],
+   "jp": "「自分相手というのも、妙なものだな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:00085C",
+   "ptr": [
+    833
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000864",
+   "ptr": [
+    848
+   ],
+   "jp": "「鏡相手に型を見てるのと似てないさね？　あれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000894",
+   "ptr": [
+    883
+   ],
+   "jp": "「直政もそう思うか。\n　……何というか、古い自分の間違ってるところを\n　正している感覚だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:0008F0",
+   "ptr": [
+    978
+   ],
+   "jp": "「やっぱり武道とかやってると、\n　そう思えるものなんだなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000934",
+   "ptr": [
+    1013
+   ],
+   "jp": "「やはり自分の身体の精度を上げることが\n　向上に繋がるからな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000974",
+   "ptr": [
+    1048
+   ],
+   "jp": "「古いと、それだけでズレがある。\n　……ある意味、いい反面教師だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:0009B8",
+   "ptr": [
+    1083
+   ],
+   "jp": "「無論、ここでの経験をもって、向こうが向上するなら、\n　それはまた意味があるだろう。\n　勝負を重ねて見るのも悪くはないな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000A34",
+   "ptr": [
+    1243
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000A3C",
+   "ptr": [
+    1258
+   ],
+   "jp": "「あれ？\n　何か偉そうなこと言ってた人が負けたんじゃね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000A78",
+   "ptr": [
+    1353
+   ],
+   "jp": "「貴様あ──！　最新の拙僧と勝負するか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000AA8",
+   "ptr": [
+    1433
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000AB0",
+   "ptr": [
+    1448
+   ],
+   "jp": "「だからそれが聖職者の言うことで御座るか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_67_4_01.bin:000AE0",
+   "ptr": [
+    1543
+   ],
+   "jp": "「もはやどうでもいい……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

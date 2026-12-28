@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_01_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_01_3_01.bin:0001B0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_01_3_01.bin:0001B4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_01_3_01.bin:0001C0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_01_3_01.bin:0001CC",
+   "ptr": [
+    303,
+    373
+   ],
+   "jp": "大",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_01_3_01.bin:0001D0",
+   "ptr": [
+    318
+   ],
+   "jp": "「おかえりー。ヤバそうな箇所とかあった？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_01_3_01.bin:0001FC",
+   "ptr": [
+    338
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_01_3_01.bin:000204",
+   "ptr": [
+    353
+   ],
+   "jp": "「無い方が不思議だっつーの。\n　何だかんだで船の上用だから、\n　足場が悪いとそれだけでダメージになるさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_01_3_01.bin:000270",
+   "ptr": [
+    388
+   ],
+   "jp": "「自重はどうしようもないもんねえ……。まあいいや、\n　明日には仕事出せるように整備しておくから、他、\n　何かあったら言ってね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

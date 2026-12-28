@@ -1,0 +1,152 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_13_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_01.bin:0002AC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_01.bin:0002B0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_01.bin:0002BC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_01.bin:0002C8",
+   "ptr": [
+    243,
+    623
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_01.bin:0002D8",
+   "ptr": [
+    258
+   ],
+   "jp": "「──ハイお疲れ。どうだった？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_01.bin:0002FC",
+   "ptr": [
+    338
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_01.bin:000304",
+   "ptr": [
+    353
+   ],
+   "jp": "「ナイちゃん達の隊は、上を狙ったんだけど、\n　一瞬、下に大地見えたんだよね。\n　でもあんな高度に大地見えないはずなんだけど……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_01.bin:000384",
+   "ptr": [
+    433
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_01.bin:000390",
+   "ptr": [
+    448
+   ],
+   "jp": "「拙僧達は、やはり一瞬、左に建物の影を見た。\n　航空船かと思ったが、大地となると、これは……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_01.bin:0003F0",
+   "ptr": [
+    528
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_01.bin:0003F8",
+   "ptr": [
+    543
+   ],
+   "jp": "「何となく解ってきたけど、浮上都市があるんだわ。\n　あの雲はステルス防護障壁なのよ、多分ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_01.bin:000458",
+   "ptr": [
+    638
+   ],
+   "jp": "「成程……。何か面白くなってきたわね。\n　IZUMO側の検知も重ねて、近い内に\n　結論出したいわ。──そのときは宜しくね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

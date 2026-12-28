@@ -1,0 +1,152 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_03_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_03_3_01.bin:000270",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_3_01.bin:000274",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_129",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_3_01.bin:000280",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_3_01.bin:00028C",
+   "ptr": [
+    243
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_3_01.bin:00029C",
+   "ptr": [
+    258
+   ],
+   "jp": "「はい皆終了ー。\n　鎮火出来たけど、怪我がある人はいる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_3_01.bin:0002D8",
+   "ptr": [
+    338
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_3_01.bin:0002E0",
+   "ptr": [
+    353
+   ],
+   "jp": "「フフ、そこらは自分達でもどうにか出来るけど、\n　……武蔵も疲弊してるのねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_3_01.bin:000330",
+   "ptr": [
+    433,
+    468
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_3_01.bin:00033C",
+   "ptr": [
+    448
+   ],
+   "jp": "「疲弊というか、\n　三河、アルマダと続く破損からの歪みですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_3_01.bin:00037C",
+   "ptr": [
+    483
+   ],
+   "jp": "「……耐久度も、\n　本来の航行では目に見えるような低下を\n　しないのですが。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_3_01.bin:0003D4",
+   "ptr": [
+    563
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_3_01.bin:0003DC",
+   "ptr": [
+    578
+   ],
+   "jp": "「うちもそのあたり、\n　フォローしていかないといけませんね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

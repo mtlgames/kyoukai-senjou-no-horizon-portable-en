@@ -1,0 +1,223 @@
+{
+ "sources": [
+  "DATA03.DAT/table.pak/message_m.tbl"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:0001C2",
+   "ptr": [
+    172
+   ],
+   "jp": "毒状態から回復した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:0001D9",
+   "ptr": [
+    188
+   ],
+   "jp": "恐怖状態から回復した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:0001F2",
+   "ptr": [
+    204
+   ],
+   "jp": "マヒ状態から回復した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:00020B",
+   "ptr": [
+    220
+   ],
+   "jp": "戦闘不能状態から回復した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:000228",
+   "ptr": [
+    236
+   ],
+   "jp": "石化状態から回復した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:000241",
+   "ptr": [
+    252
+   ],
+   "jp": "姿勢制御・攻撃状態から回復した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:000264",
+   "ptr": [
+    268
+   ],
+   "jp": "姿勢制御・防御状態から回復した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:000287",
+   "ptr": [
+    284
+   ],
+   "jp": "混乱状態から回復した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:0002A0",
+   "ptr": [
+    300
+   ],
+   "jp": "睡魔状態から回復した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:0002B9",
+   "ptr": [
+    316
+   ],
+   "jp": "威圧状態から回復した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:0002D3",
+   "ptr": [
+    332
+   ],
+   "jp": "脱力状態から回復した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:0002ED",
+   "ptr": [
+    348
+   ],
+   "jp": "挑発状態から回復した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:000307",
+   "ptr": [
+    364
+   ],
+   "jp": "毒のダメージを受けている！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:000325",
+   "ptr": [
+    380
+   ],
+   "jp": "HPが回復した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:000337",
+   "ptr": [
+    396
+   ],
+   "jp": "HPが減少した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:000349",
+   "ptr": [
+    412
+   ],
+   "jp": "STR、DEX、INTの能力が上昇した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:00036C",
+   "ptr": [
+    428
+   ],
+   "jp": "攻撃力が上昇した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_m.tbl:000382",
+   "ptr": [
+    444
+   ],
+   "jp": "状態異常から回復した！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0142D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0142D.map:000020",
+   "ptr": [],
+   "jp": "IZUMOの技術開発・武装改修",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0142D.map:000060",
+   "ptr": [],
+   "jp": "「IZUMOから武装が届けられ、武蔵の防御関係を\\n　中心とした補強が出来る事となった。\\n　そのためにまずは不要資材の廃棄を依頼する」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

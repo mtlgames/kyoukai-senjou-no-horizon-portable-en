@@ -1,0 +1,314 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_50_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:0004F8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:0004FC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_271r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:000508",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:000514",
+   "ptr": [
+    243
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:00051C",
+   "ptr": [
+    258
+   ],
+   "jp": "「よく考えたら究極ダンジョン扱いなので御座ったな。\n　大変な訳に御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:000568",
+   "ptr": [
+    398,
+    1013,
+    1143,
+    1178,
+    1213
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:000570",
+   "ptr": [
+    413
+   ],
+   "jp": "「しかしお前ら、何で大型の妖物なんか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:00059C",
+   "ptr": [
+    433,
+    1108
+   ],
+   "jp": "山賊女",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:0005A4",
+   "ptr": [
+    448
+   ],
+   "jp": "「い、いや、\n　実はうちは閉鎖校の出自ばかりなんですが、\n　こちらに来たとき、この子を拾っちゃって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:000608",
+   "ptr": [
+    478
+   ],
+   "jp": "Tf338_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:000614",
+   "ptr": [
+    543
+   ],
+   "jp": "ヴィーヴル",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:000620",
+   "ptr": [
+    558
+   ],
+   "jp": "「……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:00062C",
+   "ptr": [
+    638,
+    768,
+    918
+   ],
+   "jp": "山賊男",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:000634",
+   "ptr": [
+    653
+   ],
+   "jp": "「ほうら、\n　よく見るとこんなに可愛いじゃありませんか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:000670",
+   "ptr": [
+    733
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:000678",
+   "ptr": [
+    748
+   ],
+   "jp": "「まあ、欧州側、特に六護式仏蘭西に主に住む\n　ヴィーヴルがこっち来てるのも、あの国が戦争を\n　行ったりしているからでしょうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:0006F8",
+   "ptr": [
+    783
+   ],
+   "jp": "「ええ、最大の失敗は、\n　こんなに大きくなるなんて知らなかったことですが。\n　──餌代とか大変で」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:00075C",
+   "ptr": [
+    863
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:000764",
+   "ptr": [
+    878
+   ],
+   "jp": "「ははは、\n　ペットは大物の方が醍醐味あるって言いますからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:0007A4",
+   "ptr": [
+    933
+   ],
+   "jp": "「ああっ、理解者が！　──いいですよね。\n　冬場は暖かくて更にいい！\n　たまに周囲燃やしたりして山火事発生しますけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:00081C",
+   "ptr": [
+    1028
+   ],
+   "jp": "「で、どーすんだ君達。おとなしく出来るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:00084C",
+   "ptr": [
+    1123
+   ],
+   "jp": "「この子の放置も出来ませんしね。\n　安全なところに移動しようかと……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:000894",
+   "ptr": [
+    1158
+   ],
+   "jp": "「六護式仏蘭西に戻せるといいんだが、\n　向こうとは連携してないしなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:0008E0",
+   "ptr": [
+    1193
+   ],
+   "jp": "「たびたび何かあるかもしれないが、\n　それを担当するのが私達か」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_50_4_01.bin:000924",
+   "ptr": [
+    1228
+   ],
+   "jp": "「了解した。安全な場所に移動してくれ。\n　その後は、そのときまた私達が担当するからな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

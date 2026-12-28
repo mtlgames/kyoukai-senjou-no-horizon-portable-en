@@ -1,0 +1,348 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A031_00_2_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:0006F4",
+   "ptr": [
+    43
+   ],
+   "jp": "M10",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:0006F8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG17_091",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:000704",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:000710",
+   "ptr": [
+    298
+   ],
+   "jp": "VC001_002280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:000720",
+   "ptr": [
+    318
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:000728",
+   "ptr": [
+    333
+   ],
+   "jp": "「おーい、ネイト用だって、ハイディから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:000754",
+   "ptr": [
+    408
+   ],
+   "jp": "VC003_001660",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:000764",
+   "ptr": [
+    428,
+    1718
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:00076C",
+   "ptr": [
+    443
+   ],
+   "jp": "「……そんなに肉好きなのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:00078C",
+   "ptr": [
+    478
+   ],
+   "jp": "VC010_000500",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:00079C",
+   "ptr": [
+    498,
+    678,
+    1143,
+    1278
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:0007AC",
+   "ptr": [
+    513
+   ],
+   "jp": "「獣人の性質ですの……って、ホライゾン？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:0007D8",
+   "ptr": [
+    588
+   ],
+   "jp": "VC002_000820",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:0007E8",
+   "ptr": [
+    608,
+    1093
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:0007F4",
+   "ptr": [
+    623
+   ],
+   "jp": "「さあ、あーんと口を開けてください」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:00081C",
+   "ptr": [
+    658
+   ],
+   "jp": "VC010_000510",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:00082C",
+   "ptr": [
+    693
+   ],
+   "jp": "「ちょ……、な……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:000844",
+   "ptr": [
+    868
+   ],
+   "jp": "ev17_028_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:000850",
+   "ptr": [
+    903
+   ],
+   "jp": "ev17_028_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:00085C",
+   "ptr": [
+    1073
+   ],
+   "jp": "VC002_000830",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:00086C",
+   "ptr": [
+    1108
+   ],
+   "jp": "「あーん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:000878",
+   "ptr": [
+    1123
+   ],
+   "jp": "VC010_000520",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:000888",
+   "ptr": [
+    1158
+   ],
+   "jp": "「……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:000894",
+   "ptr": [
+    1218
+   ],
+   "jp": "ev17_028_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:0008A0",
+   "ptr": [
+    1258
+   ],
+   "jp": "VC010_000530",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:0008B0",
+   "ptr": [
+    1293
+   ],
+   "jp": "「～～～っ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:0008C0",
+   "ptr": [
+    1698
+   ],
+   "jp": "VC003_001670",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_00.bin:0008D0",
+   "ptr": [
+    1733
+   ],
+   "jp": "（なんだ、このノリ……）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

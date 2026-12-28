@@ -1,0 +1,2724 @@
+{
+ "sources": [
+  "DATA02.DAT/SPT_G005_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:005EA8",
+   "ptr": [
+    2573
+   ],
+   "jp": "VC005_000880",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:005EB8",
+   "ptr": [
+    2588
+   ],
+   "jp": "「新年だな。\n　……金が動くぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:005EDC",
+   "ptr": [
+    2673,
+    2773
+   ],
+   "jp": "VC005_000900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:005EEC",
+   "ptr": [
+    2688
+   ],
+   "jp": "「早起きは一文の得……！\n　……バイトの給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:005F28",
+   "ptr": [
+    2788
+   ],
+   "jp": "「早起きは一文の得……！\n　……従業員の給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:005F64",
+   "ptr": [
+    2873,
+    2973,
+    3073
+   ],
+   "jp": "VC005_000910",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:005F74",
+   "ptr": [
+    2888
+   ],
+   "jp": "「早起きは二文の得……！\n　……金が動くぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:005FA4",
+   "ptr": [
+    2988
+   ],
+   "jp": "「早起きは二文の得……！\n　……バイトの給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:005FE0",
+   "ptr": [
+    3088
+   ],
+   "jp": "「早起きは二文の得……！\n　……従業員の給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00601C",
+   "ptr": [
+    3173,
+    3273,
+    3373
+   ],
+   "jp": "VC005_000920",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00602C",
+   "ptr": [
+    3188
+   ],
+   "jp": "「早起きは三文の得……！\n　……金が動くぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00605C",
+   "ptr": [
+    3288
+   ],
+   "jp": "「早起きは三文の得……！\n　……バイトの給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006098",
+   "ptr": [
+    3388
+   ],
+   "jp": "「早起きは三文の得……！\n　……従業員の給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0060D4",
+   "ptr": [
+    3473,
+    3573,
+    3673
+   ],
+   "jp": "VC005_000930",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0060E4",
+   "ptr": [
+    3488
+   ],
+   "jp": "「早起きは四文の得……！\n　……金が動くぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006114",
+   "ptr": [
+    3588
+   ],
+   "jp": "「早起きは四文の得……！\n　……バイトの給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006150",
+   "ptr": [
+    3688
+   ],
+   "jp": "「早起きは四文の得……！\n　……従業員の給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00618C",
+   "ptr": [
+    3773,
+    3873,
+    3973
+   ],
+   "jp": "VC005_000940",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00619C",
+   "ptr": [
+    3788
+   ],
+   "jp": "「早起きは五文の得……！\n　……金が動くぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0061CC",
+   "ptr": [
+    3888
+   ],
+   "jp": "「早起きは五文の得……！\n　……バイトの給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006208",
+   "ptr": [
+    3988
+   ],
+   "jp": "「早起きは五文の得……！\n　……従業員の給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006244",
+   "ptr": [
+    4073,
+    4173,
+    4273
+   ],
+   "jp": "VC005_000950",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006254",
+   "ptr": [
+    4088
+   ],
+   "jp": "「早起きは六文の得……！\n　……金が動くぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006284",
+   "ptr": [
+    4188
+   ],
+   "jp": "「早起きは六文の得……！\n　……バイトの給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0062C0",
+   "ptr": [
+    4288
+   ],
+   "jp": "「早起きは六文の得……！\n　……従業員の給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0062FC",
+   "ptr": [
+    4373,
+    4473,
+    4573
+   ],
+   "jp": "VC005_000960",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00630C",
+   "ptr": [
+    4388
+   ],
+   "jp": "「早起きは七文の得……！\n　……金が動くぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00633C",
+   "ptr": [
+    4488
+   ],
+   "jp": "「早起きは七文の得……！\n　……バイトの給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006378",
+   "ptr": [
+    4588
+   ],
+   "jp": "「早起きは七文の得……！\n　……従業員の給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0063B4",
+   "ptr": [
+    4673,
+    4773,
+    4873
+   ],
+   "jp": "VC005_000970",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0063C4",
+   "ptr": [
+    4688
+   ],
+   "jp": "「早起きは八文の得……！\n　……金が動くぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0063F4",
+   "ptr": [
+    4788
+   ],
+   "jp": "「早起きは八文の得……！\n　……バイトの給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006430",
+   "ptr": [
+    4888
+   ],
+   "jp": "「早起きは八文の得……！\n　……従業員の給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00646C",
+   "ptr": [
+    4973,
+    5073,
+    5173
+   ],
+   "jp": "VC005_000980",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00647C",
+   "ptr": [
+    4988
+   ],
+   "jp": "「早起きは九文の得……！\n　……金が動くぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0064AC",
+   "ptr": [
+    5088
+   ],
+   "jp": "「早起きは九文の得……！\n　……バイトの給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0064E8",
+   "ptr": [
+    5188
+   ],
+   "jp": "「早起きは九文の得……！\n　……従業員の給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006524",
+   "ptr": [
+    5273,
+    5373,
+    5473
+   ],
+   "jp": "VC005_000990",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006534",
+   "ptr": [
+    5288
+   ],
+   "jp": "「早起きは十文の得……！\n　……金が動くぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006564",
+   "ptr": [
+    5388
+   ],
+   "jp": "「早起きは十文の得……！\n　……バイトの給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0065A0",
+   "ptr": [
+    5488
+   ],
+   "jp": "「早起きは十文の得……！\n　……従業員の給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0065DC",
+   "ptr": [
+    5573,
+    5673,
+    5773
+   ],
+   "jp": "VC005_001000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0065EC",
+   "ptr": [
+    5588
+   ],
+   "jp": "「早起きは十一文の得……！\n　……金が動くぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00661C",
+   "ptr": [
+    5688
+   ],
+   "jp": "「早起きは十一文の得……！\n　……バイトの給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00665C",
+   "ptr": [
+    5788
+   ],
+   "jp": "「早起きは十一文の得……！\n　……従業員の給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00669C",
+   "ptr": [
+    5873,
+    5973,
+    6073
+   ],
+   "jp": "VC005_001010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0066AC",
+   "ptr": [
+    5888
+   ],
+   "jp": "「早起きは十二文の得……！\n　……金が動くぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0066DC",
+   "ptr": [
+    5988
+   ],
+   "jp": "「早起きは十二文の得……！\n　……バイトの給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00671C",
+   "ptr": [
+    6088
+   ],
+   "jp": "「早起きは十二文の得……！\n　……従業員の給料を払う日だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00675C",
+   "ptr": [
+    6213,
+    6353,
+    6493,
+    6633,
+    6773,
+    6913,
+    7053,
+    7193,
+    7473,
+    7613,
+    7753,
+    7893,
+    8033,
+    8173,
+    8313,
+    8453,
+    8593,
+    8733,
+    8873,
+    8973,
+    9073,
+    9173,
+    9273,
+    9473,
+    9573,
+    9673,
+    9873,
+    9973,
+    10073,
+    10173,
+    10273,
+    10373,
+    10473,
+    10573,
+    10673,
+    10773,
+    10873,
+    10973,
+    11073,
+    11173,
+    11273,
+    11373,
+    11473,
+    11573,
+    11673,
+    11773,
+    11873,
+    12753,
+    12813,
+    12873,
+    12933,
+    12993,
+    13053,
+    13113,
+    13173,
+    13233,
+    13268,
+    13423,
+    13573,
+    13683,
+    13833,
+    13983,
+    14093,
+    14243,
+    14393,
+    14503,
+    14653,
+    14803,
+    14913,
+    15063,
+    15213,
+    15323,
+    15473,
+    15623,
+    15733,
+    15883,
+    16033,
+    16143,
+    16293,
+    16443,
+    16553,
+    16703,
+    16853,
+    16963,
+    17113,
+    17263,
+    17373,
+    17523,
+    17673,
+    17783,
+    17933,
+    18083,
+    18193,
+    18343,
+    18493,
+    18603,
+    18753,
+    18903,
+    19013,
+    19163,
+    19313,
+    19423,
+    19573,
+    19723,
+    19833,
+    19983,
+    20133,
+    20243,
+    20393,
+    20543,
+    20653,
+    20803,
+    20953,
+    21063,
+    21163,
+    21263,
+    21323,
+    21423,
+    21523,
+    21583,
+    21683,
+    21783,
+    21843,
+    21943,
+    22043,
+    22103,
+    22203,
+    22303,
+    22363,
+    22463,
+    22563,
+    22623,
+    22723,
+    22823,
+    22883,
+    22983,
+    23083,
+    23143,
+    23243,
+    23343,
+    23403,
+    23503,
+    23603,
+    23663,
+    23763,
+    23863,
+    23923,
+    24023,
+    24123,
+    24183
+   ],
+   "jp": "VC005_001050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00676C",
+   "ptr": [
+    6228
+   ],
+   "jp": "「儲かってるか！\n　じきにクリスマスだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0067A4",
+   "ptr": [
+    6368
+   ],
+   "jp": "「儲かってるか！\n　じきに海水浴だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0067D8",
+   "ptr": [
+    6508
+   ],
+   "jp": "「儲かってるか！\n　じきにバレンタインだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006814",
+   "ptr": [
+    6648
+   ],
+   "jp": "「儲かってるか！\n　じきにホワイトデーだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006850",
+   "ptr": [
+    6788
+   ],
+   "jp": "「儲かってるか！\n　じきに新年だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006884",
+   "ptr": [
+    6928
+   ],
+   "jp": "「儲かってるか！\n　じきに春期学園祭だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0068BC",
+   "ptr": [
+    7068
+   ],
+   "jp": "「儲かってるか！\n　じきに学園祭だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0068F0",
+   "ptr": [
+    7208
+   ],
+   "jp": "「儲かってるか！\n　じきに体育祭だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006924",
+   "ptr": [
+    7333
+   ],
+   "jp": "VC005_001060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006934",
+   "ptr": [
+    7348
+   ],
+   "jp": "「儲かってるか！\n　じきに身体測定だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00696C",
+   "ptr": [
+    7488
+   ],
+   "jp": "「儲かってるか！\n　じきに一学期中間テストだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0069AC",
+   "ptr": [
+    7628
+   ],
+   "jp": "「儲かってるか！\n　じきに二学期中間テストだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0069EC",
+   "ptr": [
+    7768
+   ],
+   "jp": "「儲かってるか！\n　じきに一学期末テストだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006A28",
+   "ptr": [
+    7908
+   ],
+   "jp": "「儲かってるか！\n　じきに二学期末テストだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006A64",
+   "ptr": [
+    8048
+   ],
+   "jp": "「儲かってるか！\n　じきに三学期末テストだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006AA0",
+   "ptr": [
+    8188
+   ],
+   "jp": "「儲かってるか！\n　……じきに夏休みだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006AD8",
+   "ptr": [
+    8328
+   ],
+   "jp": "「儲かってるか！\n　じきに冬休みだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006B0C",
+   "ptr": [
+    8468
+   ],
+   "jp": "「儲かってるか！\n　じきに春休みだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006B40",
+   "ptr": [
+    8608
+   ],
+   "jp": "「儲かってるか！\n　じきに夏休み終了だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006B78",
+   "ptr": [
+    8748
+   ],
+   "jp": "「儲かってるか！\n　じきに冬休み終了だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006BB0",
+   "ptr": [
+    8888
+   ],
+   "jp": "「儲かってるか！\n　じきに春休み終了だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006BE8",
+   "ptr": [
+    8988
+   ],
+   "jp": "「儲かってるか！\n　今日はクリスマスだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006C20",
+   "ptr": [
+    9088
+   ],
+   "jp": "「儲かってるか！\n　今日から海水浴可能だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006C5C",
+   "ptr": [
+    9188
+   ],
+   "jp": "「儲かってるか！\n　今日はバレンタインだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006C98",
+   "ptr": [
+    9288
+   ],
+   "jp": "「儲かってるか！\n　今日はホワイトデーだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006CD4",
+   "ptr": [
+    9373
+   ],
+   "jp": "VC005_000890",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006CE4",
+   "ptr": [
+    9388
+   ],
+   "jp": "「儲かってるか！\n　明けまして稼ぎ時だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006D10",
+   "ptr": [
+    9488
+   ],
+   "jp": "「儲かってるか！\n　今日から春期学園祭だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006D4C",
+   "ptr": [
+    9588
+   ],
+   "jp": "「儲かってるか！\n　今日から学園祭だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006D84",
+   "ptr": [
+    9688
+   ],
+   "jp": "「儲かってるか！\n　今日から体育祭だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006DBC",
+   "ptr": [
+    9773
+   ],
+   "jp": "VC005_001070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006DCC",
+   "ptr": [
+    9788
+   ],
+   "jp": "「儲かってるか！\n　今日は身体測定だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006E04",
+   "ptr": [
+    9888
+   ],
+   "jp": "「儲かってるか！\n　今日から一学期の中間テストだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006E48",
+   "ptr": [
+    9988
+   ],
+   "jp": "「儲かってるか！\n　今日から二学期の中間テストだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006E8C",
+   "ptr": [
+    10088
+   ],
+   "jp": "「儲かってるか！\n　今日から一学期の期末テストだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006ED0",
+   "ptr": [
+    10188
+   ],
+   "jp": "「儲かってるか！\n　今日から二学期の期末テストだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006F14",
+   "ptr": [
+    10288
+   ],
+   "jp": "「儲かってるか！\n　今日から三学期の期末テストだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006F58",
+   "ptr": [
+    10388
+   ],
+   "jp": "「儲かってるか！\n　今日から夏休みだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006F90",
+   "ptr": [
+    10488
+   ],
+   "jp": "「儲かってるか！\n　今日から冬休みだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:006FC8",
+   "ptr": [
+    10588
+   ],
+   "jp": "「儲かってるか！\n　今日から春休みだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007000",
+   "ptr": [
+    10688
+   ],
+   "jp": "「儲かってるか！\n　今日で夏休み終了だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007038",
+   "ptr": [
+    10788
+   ],
+   "jp": "「儲かってるか！\n　今日で冬休み終了だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007070",
+   "ptr": [
+    10888
+   ],
+   "jp": "「儲かってるか！\n　今日で春休みも終了だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0070AC",
+   "ptr": [
+    10988
+   ],
+   "jp": "「儲かってるか！\n　今日は冬至だ。カボチャに柚子湯だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0070F4",
+   "ptr": [
+    11088
+   ],
+   "jp": "「儲かってるか！\n　今日は立春だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007128",
+   "ptr": [
+    11188
+   ],
+   "jp": "「儲かってるか！\n　今日は夏至だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00715C",
+   "ptr": [
+    11288
+   ],
+   "jp": "「儲かってるか！\n　今日は立秋だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007190",
+   "ptr": [
+    11388
+   ],
+   "jp": "「儲かってるか！\n　今日は七草だ。粥だ。薬草だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0071D0",
+   "ptr": [
+    11488
+   ],
+   "jp": "「儲かってるか！\n　今日は節分だ。豆だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007208",
+   "ptr": [
+    11588
+   ],
+   "jp": "「儲かってるか！\n　今日はひな祭りだ。雛あられだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00724C",
+   "ptr": [
+    11688
+   ],
+   "jp": "「儲かってるか！\n　今日はこどもの日だ。ちまきだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007290",
+   "ptr": [
+    11788
+   ],
+   "jp": "「儲かってるか！\n　今日は海開きだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0072C4",
+   "ptr": [
+    11888
+   ],
+   "jp": "「儲かってるか！\n　今日は星祭りだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0072F8",
+   "ptr": [
+    11973,
+    12033,
+    12133,
+    12193,
+    12293,
+    12353,
+    12453,
+    12553,
+    12613
+   ],
+   "jp": "VC005_001090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007308",
+   "ptr": [
+    11988
+   ],
+   "jp": "「儲かってるか！\n　食料が無くなってきているぞ。\n　だが出費は勘弁しろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007350",
+   "ptr": [
+    12048
+   ],
+   "jp": "「儲かってるか！\n　食料が15%を切ったぞ。\n　だが出費は勘弁しろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007394",
+   "ptr": [
+    12148
+   ],
+   "jp": "「儲かってるか！\n　水が無くなってきているぞ。\n　だが出費は勘弁しろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0073DC",
+   "ptr": [
+    12208
+   ],
+   "jp": "「儲かってるか！\n　水が残り15%を切ったぞ。\n　だが出費は勘弁しろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007420",
+   "ptr": [
+    12308
+   ],
+   "jp": "「儲かってるか！\n　燃料が無くなってきているぞ。\n　だが出費は勘弁しろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007468",
+   "ptr": [
+    12368
+   ],
+   "jp": "「儲かってるか！\n　連絡網で聞いたが、燃料が15%を切ったぞ。\n　だが出費は勘弁しろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0074BC",
+   "ptr": [
+    12468
+   ],
+   "jp": "「儲かってるか！\n　艦の耐久度が落ちてきているぞ。\n　だが出費は勘弁しろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007508",
+   "ptr": [
+    12568
+   ],
+   "jp": "「儲かってるか！\n　艦の耐久度がかなり落ちてきているぞ。\n　だが出費は勘弁しろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007558",
+   "ptr": [
+    12628
+   ],
+   "jp": "「儲かってるか！\n　艦の耐久度が15%を切ったぞ。\n　だが出費は勘弁しろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0075A0",
+   "ptr": [
+    12768
+   ],
+   "jp": "「儲かってるか！\n　何はなくとも稼ぎ時だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0075CC",
+   "ptr": [
+    12828
+   ],
+   "jp": "「儲かってるか！\n　前向きに今日も稼ぎ時だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0075FC",
+   "ptr": [
+    12888
+   ],
+   "jp": "「儲かってるか！\n　目を覚ましたら稼ぎ時だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00762C",
+   "ptr": [
+    12948
+   ],
+   "jp": "「儲かってるか！\n　今日も朝から稼ぎ時だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007658",
+   "ptr": [
+    13008
+   ],
+   "jp": "「儲かってるか！\n　今日は帰りに稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007688",
+   "ptr": [
+    13068
+   ],
+   "jp": "「儲かってるか！\n　出場前に稼ぎ時だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0076B0",
+   "ptr": [
+    13128
+   ],
+   "jp": "「儲かってるか！\n　朝飯前に稼ぎ時だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0076D8",
+   "ptr": [
+    13188
+   ],
+   "jp": "「儲かってるか！\n　朝飯食ったら稼ぎ時だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007704",
+   "ptr": [
+    13248
+   ],
+   "jp": "「儲かってるか！\n　今日もまた稼ぎ時だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007730",
+   "ptr": [
+    13283
+   ],
+   "jp": "「儲かってるか！\n　稼ぎ時だな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007754",
+   "ptr": [
+    13438
+   ],
+   "jp": "「儲かってるか！\n　三河はいい市場だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00778C",
+   "ptr": [
+    13588
+   ],
+   "jp": "「儲かってるか！\n　三河は人足が足りなくなるな。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0077CC",
+   "ptr": [
+    13698
+   ],
+   "jp": "「儲かってるか！\n　三河の金はいつも綺麗で感心する。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007810",
+   "ptr": [
+    13848
+   ],
+   "jp": "「儲かってるか！\n　堺は騒々しくていい。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007848",
+   "ptr": [
+    13998
+   ],
+   "jp": "「儲かってるか！\n　堺に降りたら稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007878",
+   "ptr": [
+    14108
+   ],
+   "jp": "「儲かってるか！\n　堺の出店を管理する日だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0078B4",
+   "ptr": [
+    14258
+   ],
+   "jp": "「儲かってるか！\n　讃岐はうどんの土地だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0078F0",
+   "ptr": [
+    14408
+   ],
+   "jp": "「儲かってるか！\n　讃岐は潮の匂いが濃い土地だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007930",
+   "ptr": [
+    14518
+   ],
+   "jp": "「儲かってるか！\n　讃岐の名産を作れないものか……。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007974",
+   "ptr": [
+    14668
+   ],
+   "jp": "「儲かってるか！\n　安芸はいい場所だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0079AC",
+   "ptr": [
+    14818
+   ],
+   "jp": "「儲かってるか！\n　安芸は旧派の土地だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0079E4",
+   "ptr": [
+    14928
+   ],
+   "jp": "「儲かってるか！\n　安芸は観光の場所でもあるな。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007A24",
+   "ptr": [
+    15078
+   ],
+   "jp": "「儲かってるか！\n　種子島は長銃関係が豊富だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007A64",
+   "ptr": [
+    15228
+   ],
+   "jp": "「儲かってるか！\n　種子島は技術の土地だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007AA0",
+   "ptr": [
+    15338
+   ],
+   "jp": "「儲かってるか！\n　種子島は資源も豊富だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007ADC",
+   "ptr": [
+    15488
+   ],
+   "jp": "「儲かってるか！\n　平戸は海外名産の集まる土地だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007B20",
+   "ptr": [
+    15638
+   ],
+   "jp": "「儲かってるか！\n　平戸は海外に繋がる極東の場だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007B64",
+   "ptr": [
+    15748
+   ],
+   "jp": "「儲かってるか！\n　平戸は海外の住民が多い街だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007BA4",
+   "ptr": [
+    15898
+   ],
+   "jp": "「儲かってるか！\n　下関は辛子明太子。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007BDC",
+   "ptr": [
+    16048
+   ],
+   "jp": "「儲かってるか！\n　下関は歴史のある土地だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007C18",
+   "ptr": [
+    16158
+   ],
+   "jp": "「儲かってるか！\n　下関は海の交通の要所でな。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007C58",
+   "ptr": [
+    16308
+   ],
+   "jp": "「儲かってるか！\n　英国の食事の不味さには理由がある。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007CA0",
+   "ptr": [
+    16458
+   ],
+   "jp": "「儲かってるか！\n　英国はこれでなかなか菓子が美味い。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007CE8",
+   "ptr": [
+    16568
+   ],
+   "jp": "「儲かってるか！\n　英国は土地が痩せていてな……。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007D2C",
+   "ptr": [
+    16718
+   ],
+   "jp": "「儲かってるか！\n　IZUMOでは補給を安心しては行える、と。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007D78",
+   "ptr": [
+    16868
+   ],
+   "jp": "「儲かってるか！\n　IZUMOでは買い付けが多くなるな。\n　だが稼ぎ時だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007DC0",
+   "ptr": [
+    16978
+   ],
+   "jp": "「儲かってるか！\n　IZUMOでは大量生産品を買い込むのが粋だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007E0C",
+   "ptr": [
+    17128
+   ],
+   "jp": "「儲かってるか！\n　何処を見ても魔女は魔術師だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007E4C",
+   "ptr": [
+    17278
+   ],
+   "jp": "「儲かってるか！\n　ここは魔術の触媒や符が豊富な土地だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007E94",
+   "ptr": [
+    17388
+   ],
+   "jp": "「儲かってるか！\n　ここの周囲は謎ばかりのようだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007ED8",
+   "ptr": [
+    17538
+   ],
+   "jp": "「儲かってるか！\n　聖騎士はいいぞ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007F0C",
+   "ptr": [
+    17688
+   ],
+   "jp": "「儲かってるか！\n　聖騎士だと商売がしやすい。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007F4C",
+   "ptr": [
+    17798
+   ],
+   "jp": "「儲かってるか！\n　聖騎士だと旧派の信用が得やすい。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007F90",
+   "ptr": [
+    17948
+   ],
+   "jp": "「儲かってるか！\n　今日は一発殴って稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:007FC4",
+   "ptr": [
+    18098
+   ],
+   "jp": "「儲かってるか！\n　殴ってばかりで儲からないが、\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008004",
+   "ptr": [
+    18208
+   ],
+   "jp": "「儲かってるか！\n　このスタイル、節制が肝心でいいぞ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00804C",
+   "ptr": [
+    18358
+   ],
+   "jp": "「儲かってるか！\n　商談用の魔術が欲しいところだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008090",
+   "ptr": [
+    18508
+   ],
+   "jp": "「儲かってるか！\n　黒魔術を知って、触媒の知識を得る。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0080D8",
+   "ptr": [
+    18618
+   ],
+   "jp": "「儲かってるか！\n　射撃系の術を知って、必需品を蓄えたいところだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00812C",
+   "ptr": [
+    18768
+   ],
+   "jp": "「儲かってるか！\n　最近、回復術を調べ、素材を揃えているのだが……。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008180",
+   "ptr": [
+    18918
+   ],
+   "jp": "「儲かってるか！\n　“白”魔術はいいぞ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0081B8",
+   "ptr": [
+    19028
+   ],
+   "jp": "「儲かってるか！\n　白魔術師になってから信用が得やすい。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008200",
+   "ptr": [
+    19178,
+    19328,
+    19438,
+    19998,
+    20148,
+    20258
+   ],
+   "jp": "「儲かってるか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008214",
+   "ptr": [
+    19588
+   ],
+   "jp": "「儲かってるか！\n　練金はなかなか金が掛かるが魅力的だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00825C",
+   "ptr": [
+    19738
+   ],
+   "jp": "「儲かってるか！\n　練金は奥が深くていい。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008298",
+   "ptr": [
+    19848
+   ],
+   "jp": "「儲かってるか！\n　練金で楽をしようとしなければ、いけそうだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0082E8",
+   "ptr": [
+    20408
+   ],
+   "jp": "「儲かってるか！\n　忍者は隠密行動……。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008320",
+   "ptr": [
+    20558
+   ],
+   "jp": "「儲かってるか！\n　忍者は意外と私に合っているようだ……。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00836C",
+   "ptr": [
+    20668
+   ],
+   "jp": "「儲かってるか！\n　忍者のスキルは意外に商人向きだ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0083B0",
+   "ptr": [
+    20818
+   ],
+   "jp": "「儲かってるか！\n　工士は肉体労働だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0083E8",
+   "ptr": [
+    20968
+   ],
+   "jp": "「儲かってるか！\n　工士で稼いで手元に金を入れる。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00842C",
+   "ptr": [
+    21078
+   ],
+   "jp": "「儲かってるか！\n　工士の仕事は金の出入りが解りやすい。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008474",
+   "ptr": [
+    21178
+   ],
+   "jp": "「儲かってるか！\n　昨夜は気温がマイナス行ったぞ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0084B8",
+   "ptr": [
+    21278
+   ],
+   "jp": "「儲かってるか！\n　今日は防寒着がよく売れる。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0084F8",
+   "ptr": [
+    21338
+   ],
+   "jp": "「儲かってるか！\n　最近は餅や酒がよく売れる。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008538",
+   "ptr": [
+    21438
+   ],
+   "jp": "「儲かってるか！\n　豆の在庫を作らないようにしなければな。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008584",
+   "ptr": [
+    21538
+   ],
+   "jp": "「儲かってるか！\n　まだまだ冷え込みが続くか。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0085C4",
+   "ptr": [
+    21598
+   ],
+   "jp": "「儲かってるか！\n　雪が上空の雲から降ってきたぞ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008608",
+   "ptr": [
+    21698
+   ],
+   "jp": "「儲かってるか！\n　そろそろ春だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00863C",
+   "ptr": [
+    21798
+   ],
+   "jp": "「儲かってるか！\n　建築業務が多くなってきた。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00867C",
+   "ptr": [
+    21858
+   ],
+   "jp": "「儲かってるか！\n　この時期に寒い日は有り難い。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0086BC",
+   "ptr": [
+    21958
+   ],
+   "jp": "「儲かってるか！\n　暖かくなったから在庫を動かさねば。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008704",
+   "ptr": [
+    22058
+   ],
+   "jp": "「儲かってるか！\n　花が売れる時期になったぞ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008744",
+   "ptr": [
+    22118
+   ],
+   "jp": "「儲かってるか！\n　新人用の衣料なども出し放題の時期だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00878C",
+   "ptr": [
+    22218
+   ],
+   "jp": "「儲かってるか！\n　新人研修が最近は忙しい。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0087C8",
+   "ptr": [
+    22318
+   ],
+   "jp": "「儲かってるか！\n　夏用の品をそろそろ仕入れないといかん。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008814",
+   "ptr": [
+    22378
+   ],
+   "jp": "「儲かってるか！\n　冬の在庫をどうするか……。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008854",
+   "ptr": [
+    22478
+   ],
+   "jp": "「儲かってるか！\n　雨が降っても商売だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00888C",
+   "ptr": [
+    22578
+   ],
+   "jp": "「儲かってるか！\n　雨具の用意が売れる時期だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0088CC",
+   "ptr": [
+    22638
+   ],
+   "jp": "「儲かってるか！\n　意外にも食品が出回る時期だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00890C",
+   "ptr": [
+    22738
+   ],
+   "jp": "「儲かってるか！\n　暑くなって来たな。いいぞ、\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:00894C",
+   "ptr": [
+    22838
+   ],
+   "jp": "「儲かってるか！\n　夏の虫を買う客が増えた。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008988",
+   "ptr": [
+    22898
+   ],
+   "jp": "「儲かってるか！\n　スイカが美味いぞ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:0089C0",
+   "ptr": [
+    22998
+   ],
+   "jp": "「儲かってるか！\n　スイカが更に美味い季節だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008A00",
+   "ptr": [
+    23098
+   ],
+   "jp": "「儲かってるか！\n　冷房器具を売り切らねばいかん。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008A44",
+   "ptr": [
+    23158
+   ],
+   "jp": "「儲かってるか！\n　祭が多くて良い時期だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008A80",
+   "ptr": [
+    23258
+   ],
+   "jp": "「儲かってるか！\n　新学期で秋物用意だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008AB8",
+   "ptr": [
+    23358
+   ],
+   "jp": "「儲かってるか！\n　秋の流行をハイディと押さえにいかねばならん。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008B08",
+   "ptr": [
+    23418
+   ],
+   "jp": "「儲かってるか！\n　冬を見据えておけよ？\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008B40",
+   "ptr": [
+    23518
+   ],
+   "jp": "「儲かってるか！\n　紅葉が近付いてきたか。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008B7C",
+   "ptr": [
+    23618
+   ],
+   "jp": "「儲かってるか！\n　秋の遠足が小等部である時期だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008BC0",
+   "ptr": [
+    23678
+   ],
+   "jp": "「儲かってるか！\n　秋の体育祭の時期だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008BF8",
+   "ptr": [
+    23778
+   ],
+   "jp": "「儲かってるか！\n　冬物用意のピーク時期だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008C34",
+   "ptr": [
+    23878
+   ],
+   "jp": "「儲かってるか！\n　酒がそろそろ売れる時期だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008C74",
+   "ptr": [
+    23938
+   ],
+   "jp": "「儲かってるか！\n　なかなか個性の薄い月だが、\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008CB4",
+   "ptr": [
+    24038
+   ],
+   "jp": "「儲かってるか！\n　朝方、雪がちらついたぞ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008CF0",
+   "ptr": [
+    24138
+   ],
+   "jp": "「儲かってるか！\n　夜更かし用のいろいろが売れる時期だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G005_00.bin:008D38",
+   "ptr": [
+    24198
+   ],
+   "jp": "「儲かってるか！\n　受験生用のいろいろが売れる時期だ。\n　稼ぎ時だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

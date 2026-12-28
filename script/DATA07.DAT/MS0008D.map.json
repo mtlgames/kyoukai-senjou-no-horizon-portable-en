@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0008D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0008D.map:000020",
+   "ptr": [],
+   "jp": "対二代",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0008D.map:000060",
+   "ptr": [],
+   "jp": "「教皇総長との交渉は決裂した。\\n　そこに割って入ったのは\\n　武蔵王ヨシナオの指揮下となっていた\\n　警護隊隊長、本多・二代であった。\\n　彼女との相対をもって諫めようとする\\n　ヨシナオに対し、武蔵側は喜美が出場する」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

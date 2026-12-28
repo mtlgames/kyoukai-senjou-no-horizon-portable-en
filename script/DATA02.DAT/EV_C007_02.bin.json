@@ -1,0 +1,226 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C007_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:0003B0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:0003B4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:0003C0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:0003CC",
+   "ptr": [
+    243,
+    468,
+    693
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:0003D8",
+   "ptr": [
+    258
+   ],
+   "jp": "「おい、貴様ら、またちょっと困った事になった」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:000408",
+   "ptr": [
+    338,
+    788
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:000410",
+   "ptr": [
+    353
+   ],
+   "jp": "「何よオメエ、前には負けたとこ見せたから\n　家族から蔑まれたとか言ってたじゃねえか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:000468",
+   "ptr": [
+    433
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:000470",
+   "ptr": [
+    448
+   ],
+   "jp": "「先日、警護隊を倒したろう。あれでは駄目なのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:0004A4",
+   "ptr": [
+    483
+   ],
+   "jp": "「それがまた、今度は“弱いものいじめだろうアレ”と\n　言われてな。家族内の地位がもりもり下がっておる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:00050C",
+   "ptr": [
+    563
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:000518",
+   "ptr": [
+    578
+   ],
+   "jp": "「戦闘系種族の悩みだね！　いいよいいよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:000544",
+   "ptr": [
+    658
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:00054C",
+   "ptr": [
+    673
+   ],
+   "jp": "「それでまた、家業を継げと言われたのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:000578",
+   "ptr": [
+    708
+   ],
+   "jp": "「いや、\n　“弱いものいじめするヤツに寝具屋は任せられん”、\n　とか言われた」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:0005C8",
+   "ptr": [
+    803
+   ],
+   "jp": "「ああ、ベッドの上では強いのに\n　立ち向かわないと駄目か……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:000608",
+   "ptr": [
+    883
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_02.bin:000610",
+   "ptr": [
+    898
+   ],
+   "jp": "「この御仁、何か危険なこと言ってる！\n　言ってるで御座るよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,269 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C009_09.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:0003FC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:000400",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:00040C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:000418",
+   "ptr": [
+    303,
+    373,
+    408,
+    478,
+    513,
+    618,
+    653,
+    688
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:000420",
+   "ptr": [
+    318
+   ],
+   "jp": "「あー……、このところで“見下し魔山”の\n　全ミッション終了とか、よくやったもんだわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:000478",
+   "ptr": [
+    338,
+    443,
+    548,
+    583
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:000480",
+   "ptr": [
+    353
+   ],
+   "jp": "「しばらくは、別のことやってみたかったりする？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:0004B4",
+   "ptr": [
+    388
+   ],
+   "jp": "「原稿……、は毎晩やってるからいいとして、\n　“愛繕”の作曲とか、やっておきたいところね。\n　このところ、全くステージ立ってないし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:000538",
+   "ptr": [
+    423
+   ],
+   "jp": "「まあ、でも、全ミッション、まくれて良かったわ。\n　ここは魔女の総本山だし、世話になってるものね。\n　その恩返しにでもなれば幸いだわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:0005C0",
+   "ptr": [
+    458
+   ],
+   "jp": "「そうだね、まさか、この“見下し魔山”に入れるとは\n　思ってなかったし、その上で内部ミッション紹介\n　されるとか、話が上手すぎる感じ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:000648",
+   "ptr": [
+    493
+   ],
+   "jp": "「それだけ、“見下し魔山”が\n　武蔵に期待してるってことね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:000688",
+   "ptr": [
+    528
+   ],
+   "jp": "「その期待に答えられるだけのことをしてやったと、\n　そう思ってはいるけど、これは自惚れかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:0006E8",
+   "ptr": [
+    563
+   ],
+   "jp": "「いいんじゃない？\n　答えられてなくっても、追いかけで頑張るのは、\n　締め切り間際の同人誌でよくやることでしょ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:00075C",
+   "ptr": [
+    598
+   ],
+   "jp": "「そこらへん、怖がらない方がガっちゃんらしいよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:000790",
+   "ptr": [
+    633
+   ],
+   "jp": "「……そうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:0007A0",
+   "ptr": [
+    668
+   ],
+   "jp": "「同人誌も、後先考えずに描くからいいんだものね。\n　そのつもりでいかなきゃ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:0007F0",
+   "ptr": [
+    703
+   ],
+   "jp": "「じゃあ、仕事行って、\n　帰ってきたら浅間の新作描かないと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:000830",
+   "ptr": [
+    923
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:000838",
+   "ptr": [
+    938
+   ],
+   "jp": "「後先、ちょっとは考えません、か……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:000860",
+   "ptr": [
+    958
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_09.bin:000870",
+   "ptr": [
+    973
+   ],
+   "jp": "「今回は私じゃなくて幸いですわ──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

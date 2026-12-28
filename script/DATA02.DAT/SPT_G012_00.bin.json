@@ -1,0 +1,2827 @@
+{
+ "sources": [
+  "DATA02.DAT/SPT_G012_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0060FC",
+   "ptr": [
+    2613
+   ],
+   "jp": "VC012_001180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00610C",
+   "ptr": [
+    2628
+   ],
+   "jp": "「新年ですね！\n　一杯食べます！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006130",
+   "ptr": [
+    2713,
+    3013,
+    3313,
+    3613,
+    3913,
+    4213,
+    4513,
+    4813,
+    5113,
+    5413,
+    5713,
+    6013
+   ],
+   "jp": "VC012_001210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006140",
+   "ptr": [
+    2728
+   ],
+   "jp": "「おはよう御座います！\n　一月ももう半ばですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006188",
+   "ptr": [
+    2813,
+    3113,
+    3413,
+    3713,
+    4013,
+    4313,
+    4613,
+    4913,
+    5213,
+    5513,
+    5813,
+    6113
+   ],
+   "jp": "VC012_001220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006198",
+   "ptr": [
+    2828
+   ],
+   "jp": "「おはよう御座います！\n　一月ももう終わりですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0061E0",
+   "ptr": [
+    2913,
+    3213,
+    3513,
+    3813,
+    4113,
+    4413,
+    4713,
+    5013,
+    5313,
+    5613,
+    5913
+   ],
+   "jp": "VC012_001200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0061F0",
+   "ptr": [
+    2928
+   ],
+   "jp": "「おはよう御座います！\n　二月の始まりです……！\n　どんどん行きますよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00623C",
+   "ptr": [
+    3028
+   ],
+   "jp": "「おはよう御座います！\n　二月ももう半ばですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006284",
+   "ptr": [
+    3128
+   ],
+   "jp": "「おはよう御座います！\n　二月ももう終わりですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0062CC",
+   "ptr": [
+    3228
+   ],
+   "jp": "「おはよう御座います！\n　三月の始まりです……！\n　どんどん行きますよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006318",
+   "ptr": [
+    3328
+   ],
+   "jp": "「おはよう御座います！\n　三月ももう半ばですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006360",
+   "ptr": [
+    3428
+   ],
+   "jp": "「おはよう御座います！\n　三月ももう終わりですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0063A8",
+   "ptr": [
+    3528
+   ],
+   "jp": "「おはよう御座います！\n　四月の始まりです……！\n　どんどん行きますよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0063F4",
+   "ptr": [
+    3628
+   ],
+   "jp": "「おはよう御座います！\n　四月ももう半ばですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00643C",
+   "ptr": [
+    3728
+   ],
+   "jp": "「おはよう御座います！\n　四月ももう終わりですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006484",
+   "ptr": [
+    3828
+   ],
+   "jp": "「おはよう御座います！\n　五月の始まりです……！\n　どんどん行きますよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0064D0",
+   "ptr": [
+    3928
+   ],
+   "jp": "「おはよう御座います！\n　五月ももう半ばですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006518",
+   "ptr": [
+    4028
+   ],
+   "jp": "「おはよう御座います！\n　五月ももう終わりですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006560",
+   "ptr": [
+    4128
+   ],
+   "jp": "「おはよう御座います！\n　六月の始まりです……！\n　どんどん行きますよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0065AC",
+   "ptr": [
+    4228
+   ],
+   "jp": "「おはよう御座います！\n　六月ももう半ばですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0065F4",
+   "ptr": [
+    4328
+   ],
+   "jp": "「おはよう御座います！\n　六月ももう終わりですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00663C",
+   "ptr": [
+    4428
+   ],
+   "jp": "「おはよう御座います！\n　七月の始まりです……！\n　どんどん行きますよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006688",
+   "ptr": [
+    4528
+   ],
+   "jp": "「おはよう御座います！\n　七月ももう半ばですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0066D0",
+   "ptr": [
+    4628
+   ],
+   "jp": "「おはよう御座います！\n　七月ももう終わりですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006718",
+   "ptr": [
+    4728
+   ],
+   "jp": "「おはよう御座います！\n　八月の始まりです……！\n　どんどん行きますよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006764",
+   "ptr": [
+    4828
+   ],
+   "jp": "「おはよう御座います！\n　八月ももう半ばですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0067AC",
+   "ptr": [
+    4928
+   ],
+   "jp": "「おはよう御座います！\n　八月ももう終わりですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0067F4",
+   "ptr": [
+    5028
+   ],
+   "jp": "「おはよう御座います！\n　九月の始まりです……！\n　どんどん行きますよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006840",
+   "ptr": [
+    5128
+   ],
+   "jp": "「おはよう御座います！\n　九月ももう半ばですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006888",
+   "ptr": [
+    5228
+   ],
+   "jp": "「おはよう御座います！\n　九月ももう終わりですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0068D0",
+   "ptr": [
+    5328
+   ],
+   "jp": "「おはよう御座います！\n　十月の始まりです……！\n　どんどん行きますよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00691C",
+   "ptr": [
+    5428
+   ],
+   "jp": "「おはよう御座います！\n　十月ももう半ばですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006964",
+   "ptr": [
+    5528
+   ],
+   "jp": "「おはよう御座います！\n　十月ももう終わりですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0069AC",
+   "ptr": [
+    5628
+   ],
+   "jp": "「おはよう御座います！\n　十一月の始まりです……！\n　どんどん行きますよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0069F8",
+   "ptr": [
+    5728
+   ],
+   "jp": "「おはよう御座います！\n　十一月ももう半ばですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006A40",
+   "ptr": [
+    5828
+   ],
+   "jp": "「おはよう御座います！\n　十一月ももう終わりですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006A8C",
+   "ptr": [
+    5928
+   ],
+   "jp": "「おはよう御座います！\n　十二月の始まりです……！\n　どんどん行きますよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006AD8",
+   "ptr": [
+    6028
+   ],
+   "jp": "「おはよう御座います！\n　十二月ももう半ばですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006B20",
+   "ptr": [
+    6128
+   ],
+   "jp": "「おはよう御座います！\n　今年ももう終わりですよ？\n　……早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006B68",
+   "ptr": [
+    6253,
+    6393,
+    6813,
+    6953,
+    7093,
+    7233,
+    7513,
+    7653,
+    7793,
+    7933,
+    8073,
+    8213,
+    8353,
+    8493,
+    8633,
+    8773,
+    8913,
+    9013,
+    9113,
+    9513,
+    9613,
+    9713,
+    9913,
+    10013,
+    10113,
+    10213,
+    10313,
+    10413,
+    10513,
+    10613,
+    10713,
+    10813,
+    10913,
+    11013,
+    11113,
+    11213,
+    11313,
+    11413,
+    11513,
+    11613,
+    11713,
+    11813,
+    11913,
+    12793,
+    12853,
+    12913,
+    12973,
+    13033,
+    13093,
+    13153,
+    13213,
+    13273,
+    13308,
+    13453,
+    13513,
+    13573,
+    13633,
+    13708,
+    13768,
+    13828,
+    13903,
+    13938,
+    14093,
+    14243,
+    14353,
+    14503,
+    14653,
+    14763,
+    14913,
+    15063,
+    15173,
+    15323,
+    15473,
+    15583,
+    15733,
+    15883,
+    15993,
+    16143,
+    16293,
+    16403,
+    16553,
+    16703,
+    16813,
+    16963,
+    17113,
+    17223,
+    17373,
+    17523,
+    17633,
+    17783,
+    17933,
+    18043,
+    18513,
+    18663,
+    18773,
+    18923,
+    19073,
+    19183,
+    19333,
+    19483,
+    19593,
+    19743,
+    19893,
+    20003,
+    20153,
+    20303,
+    20413,
+    20563,
+    20713,
+    20823,
+    20973,
+    21138,
+    21248,
+    21398,
+    21548,
+    21658,
+    21758,
+    21858,
+    21918,
+    22018,
+    22118,
+    22178,
+    22278,
+    22378,
+    22438,
+    22538,
+    22638,
+    22698,
+    22798,
+    22898,
+    22958,
+    23058,
+    23158,
+    23218,
+    23318,
+    23418,
+    23478,
+    23578,
+    23678,
+    23738,
+    23838,
+    23938,
+    23998,
+    24098,
+    24198,
+    24258,
+    24358,
+    24458,
+    24518,
+    24618,
+    24718,
+    24778
+   ],
+   "jp": "VC012_001230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006B78",
+   "ptr": [
+    6268
+   ],
+   "jp": "「おはよう御座います！\n　もうじきクリスマスです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006BBC",
+   "ptr": [
+    6408
+   ],
+   "jp": "「おはよう御座います！\n　もうじき海水浴です。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006BFC",
+   "ptr": [
+    6533
+   ],
+   "jp": "VC012_001360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006C0C",
+   "ptr": [
+    6548
+   ],
+   "jp": "「おはよう御座います！\n　もうじきバレンタインです。\n　チョコですよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006C54",
+   "ptr": [
+    6673
+   ],
+   "jp": "VC012_001370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006C64",
+   "ptr": [
+    6688
+   ],
+   "jp": "「おはよう御座います！\n　もうじきホワイトデーです。\n　び、微妙に出費の緊張を……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006CB8",
+   "ptr": [
+    6828
+   ],
+   "jp": "「おはよう御座います！\n　もうじき新年です。\n　楽しみですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006CF8",
+   "ptr": [
+    6968
+   ],
+   "jp": "「おはよう御座います！\n　もうじき春期学園祭です。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006D3C",
+   "ptr": [
+    7108
+   ],
+   "jp": "「おはよう御座います！\n　もうじき学園祭です。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006D7C",
+   "ptr": [
+    7248
+   ],
+   "jp": "「おはよう御座います！\n　もうじき体育祭です。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006DBC",
+   "ptr": [
+    7373
+   ],
+   "jp": "VC012_001400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006DCC",
+   "ptr": [
+    7388
+   ],
+   "jp": "「おはよう御座います！\n　もうじき身体測定です。\n　ああ、うん、早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006E1C",
+   "ptr": [
+    7528
+   ],
+   "jp": "「おはよう御座います！\n　もうじき一学期中間テストです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006E68",
+   "ptr": [
+    7668
+   ],
+   "jp": "「おはよう御座います！\n　もうじき二学期中間テストです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006EB4",
+   "ptr": [
+    7808
+   ],
+   "jp": "「おはよう御座います！\n　もうじき一学期末テストです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006EFC",
+   "ptr": [
+    7948
+   ],
+   "jp": "「おはよう御座います！\n　もうじき二学期末テストです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006F44",
+   "ptr": [
+    8088
+   ],
+   "jp": "「おはよう御座います！\n　もうじき三学期末テストです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006F8C",
+   "ptr": [
+    8228
+   ],
+   "jp": "「おはよう御座います！\n　……もうじき夏休みです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:006FD0",
+   "ptr": [
+    8368
+   ],
+   "jp": "「おはよう御座います！\n　もうじき冬休みです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007010",
+   "ptr": [
+    8508
+   ],
+   "jp": "「おはよう御座います！\n　もうじき春休みです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007050",
+   "ptr": [
+    8648
+   ],
+   "jp": "「おはよう御座います！\n　もうじき夏休み終了です。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007094",
+   "ptr": [
+    8788
+   ],
+   "jp": "「おはよう御座います！\n　もうじき冬休み終了です。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0070D8",
+   "ptr": [
+    8928
+   ],
+   "jp": "「おはよう御座います！\n　もうじき春休み終了です。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00711C",
+   "ptr": [
+    9028
+   ],
+   "jp": "「おはよう御座います！\n　今日はクリスマスです。\n　食べますよー！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007160",
+   "ptr": [
+    9128
+   ],
+   "jp": "「おはよう御座います！\n　今日から海水浴可能です。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0071A4",
+   "ptr": [
+    9213
+   ],
+   "jp": "VC012_001380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0071B4",
+   "ptr": [
+    9228
+   ],
+   "jp": "「おはよう御座います！\n　今日はバレンタインです。\n　チョコ来ますかねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007204",
+   "ptr": [
+    9313
+   ],
+   "jp": "VC012_001390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007214",
+   "ptr": [
+    9328
+   ],
+   "jp": "「おはよう御座います！\n　今日はホワイトデーです。\n　自分に買っていいんですよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007268",
+   "ptr": [
+    9413
+   ],
+   "jp": "VC012_001190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007278",
+   "ptr": [
+    9428
+   ],
+   "jp": "「おはよう御座います！\n　明けまして、という感じで。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0072C0",
+   "ptr": [
+    9528
+   ],
+   "jp": "「おはよう御座います！\n　今日から春期学園祭です。\n　食べますよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007304",
+   "ptr": [
+    9628
+   ],
+   "jp": "「おはよう御座います！\n　今日から学園祭です。\n　食べますよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007344",
+   "ptr": [
+    9728
+   ],
+   "jp": "「おはよう御座います！\n　今日から体育祭です。\n　勝ちますからね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007388",
+   "ptr": [
+    9813
+   ],
+   "jp": "VC012_001410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007398",
+   "ptr": [
+    9828
+   ],
+   "jp": "「おはよう御座います！\n　今日は身体測定です。\n　う、うん……。努力ですよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0073E8",
+   "ptr": [
+    9928
+   ],
+   "jp": "「おはよう御座います！\n　今日から一学期の中間テストです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007434",
+   "ptr": [
+    10028
+   ],
+   "jp": "「おはよう御座います！\n　今日から二学期の中間テストです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007480",
+   "ptr": [
+    10128
+   ],
+   "jp": "「おはよう御座います！\n　今日から一学期の期末テストです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0074CC",
+   "ptr": [
+    10228
+   ],
+   "jp": "「おはよう御座います！\n　今日から二学期の期末テストです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007518",
+   "ptr": [
+    10328
+   ],
+   "jp": "「おはよう御座います！\n　今日から三学期の期末テストです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007564",
+   "ptr": [
+    10428
+   ],
+   "jp": "「おはよう御座います！\n　今日から夏休みです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0075A4",
+   "ptr": [
+    10528
+   ],
+   "jp": "「おはよう御座います！\n　今日から冬休みです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0075E4",
+   "ptr": [
+    10628
+   ],
+   "jp": "「おはよう御座います！\n　今日から春休みです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007624",
+   "ptr": [
+    10728
+   ],
+   "jp": "「おはよう御座います！\n　今日で夏休み終了です。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007668",
+   "ptr": [
+    10828
+   ],
+   "jp": "「おはよう御座います！\n　今日で冬休み終了です。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0076AC",
+   "ptr": [
+    10928
+   ],
+   "jp": "「おはよう御座います！\n　今日で春休みも終了です。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0076F0",
+   "ptr": [
+    11028
+   ],
+   "jp": "「おはよう御座います！\n　今日は冬至です。カボチャですよね。\n　季節変わりとして食べますよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007750",
+   "ptr": [
+    11128
+   ],
+   "jp": "「おはよう御座います！\n　今日は立春です。\n　季節変わりますねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007794",
+   "ptr": [
+    11228
+   ],
+   "jp": "「おはよう御座います！\n　今日は夏至です。\n　季節変わりますねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0077D8",
+   "ptr": [
+    11328
+   ],
+   "jp": "「おはよう御座います！\n　今日は立秋です。\n　季節変わりますねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00781C",
+   "ptr": [
+    11428
+   ],
+   "jp": "「おはよう御座います！\n　今日は七草です。粥です！　薬草です！\n　食べていいんですよね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007878",
+   "ptr": [
+    11528
+   ],
+   "jp": "「おはよう御座います！\n　今日は節分です。豆です。\n　歳の数だけなんてケチケチ言わず！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0078D0",
+   "ptr": [
+    11628
+   ],
+   "jp": "「おはよう御座います！\n　今日はひな祭りです。雛あられです。\n　食べまくりです！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007924",
+   "ptr": [
+    11728
+   ],
+   "jp": "「おはよう御座います！\n　今日はこどもの日です。ちまきです。\n　美味しいですよねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007978",
+   "ptr": [
+    11828
+   ],
+   "jp": "「おはよう御座います！\n　今日は海開きです。\n　早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0079B8",
+   "ptr": [
+    11928
+   ],
+   "jp": "「おはよう御座います！\n　今日は星祭りです。\n　屋台巡りです！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0079F8",
+   "ptr": [
+    12013,
+    12073,
+    12173,
+    12233,
+    12333,
+    12393,
+    12493,
+    12593,
+    12653
+   ],
+   "jp": "VC012_001430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007A08",
+   "ptr": [
+    12028
+   ],
+   "jp": "「おはよう御座います！\n　食料が無くなってきてます。\n　頑張って下さいね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007A54",
+   "ptr": [
+    12088
+   ],
+   "jp": "「おはよう御座います！\n　食料がかなり無いです！\n　頑張って下さいね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007A9C",
+   "ptr": [
+    12188
+   ],
+   "jp": "「おはよう御座います！\n　水が無くなってきてます。\n　頑張って下さいね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007AE8",
+   "ptr": [
+    12248
+   ],
+   "jp": "「おはよう御座います！\n　水がかなり無いです！\n　頑張って下さいね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007B30",
+   "ptr": [
+    12348
+   ],
+   "jp": "「おはよう御座います！\n　燃料が無くなってきてます。\n　頑張って下さいね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007B7C",
+   "ptr": [
+    12408
+   ],
+   "jp": "「おはよう御座います！\n　燃料がかなり無いです！\n　頑張って下さいね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007BC4",
+   "ptr": [
+    12508
+   ],
+   "jp": "「おはよう御座います！\n　艦の耐久度が落ちてきてます。\n　頑張って下さいね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007C14",
+   "ptr": [
+    12608
+   ],
+   "jp": "「おはよう御座います！\n　艦の耐久度が大分落ちてきてます。\n　頑張って下さいね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007C68",
+   "ptr": [
+    12668
+   ],
+   "jp": "「おはよう御座います！\n　艦の耐久度がかなり無いです！\n　頑張って下さいね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007CB8",
+   "ptr": [
+    12808
+   ],
+   "jp": "「おはよう御座います！\n　朝早いですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007CE4",
+   "ptr": [
+    12868
+   ],
+   "jp": "「おはよう御座います！\n　まだちょっと頭寝てます？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007D1C",
+   "ptr": [
+    12928
+   ],
+   "jp": "「おはよう御座います！\n　あ、ちょっと走ってきます！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007D54",
+   "ptr": [
+    12988
+   ],
+   "jp": "「おはよう御座います！\n　すみません、ランニングの途中なので\n　また後で！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007DA0",
+   "ptr": [
+    13048
+   ],
+   "jp": "「おはよう御座います！\n　今日は帰りに食べて帰ろうかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007DDC",
+   "ptr": [
+    13108
+   ],
+   "jp": "「おはよう御座います！\n　ランニングしてきました！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007E14",
+   "ptr": [
+    13168
+   ],
+   "jp": "「おはよう御座います！\n　犬達と遊んできました！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007E48",
+   "ptr": [
+    13228
+   ],
+   "jp": "「おはよう御座います！\n　猫達と遊んできました！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007E7C",
+   "ptr": [
+    13288
+   ],
+   "jp": "「おはよう御座います！\n　表に犬達を待たせてるので、\n　それじゃ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007EC0",
+   "ptr": [
+    13323,
+    13468
+   ],
+   "jp": "「おはよう御座います！\n　朝御飯ありますか！？\n　頂きます！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007F00",
+   "ptr": [
+    13528
+   ],
+   "jp": "「おはよう御座います！\n　昨夜の神啓聞きました？\n　ネタが凄かったですよねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007F50",
+   "ptr": [
+    13588
+   ],
+   "jp": "「おはよう御座います！\n　昨夜の神啓聞きました？\n　自分のネタ読まれましたよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007FA0",
+   "ptr": [
+    13648
+   ],
+   "jp": "「おはよう御座います！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:007FBC",
+   "ptr": [
+    13663
+   ],
+   "jp": "「ちょっとこれからランニングで\n　回って来ようとおもいますが、\n　一緒に来ます？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008010",
+   "ptr": [
+    13723
+   ],
+   "jp": "「おはよう御座います！\n　これから今日は機動殻の整備して\n　教導院ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00805C",
+   "ptr": [
+    13783
+   ],
+   "jp": "「おはよう御座います！\n　昨夜は機動殻の中で寝ちゃって、\n　身体が緊い緊い」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0080A8",
+   "ptr": [
+    13843
+   ],
+   "jp": "「おはよう御座います！\n　朝御飯ありますか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0080DC",
+   "ptr": [
+    13858
+   ],
+   "jp": "「何でそんな神のような用意を！\n　頂きます！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00810C",
+   "ptr": [
+    13918
+   ],
+   "jp": "「おはよう御座います！\n　今日はランニングしてから機動殻の整備と\n　やること盛りだくさんですよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008170",
+   "ptr": [
+    13953
+   ],
+   "jp": "「おはよう御座います！\n　今日は恐ろしい市民税の日でして……。\n　引き落とし額が恐ろしいというか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0081D4",
+   "ptr": [
+    14108
+   ],
+   "jp": "「おはよう御座います！\n　三河でまた怪異ですか－」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008208",
+   "ptr": [
+    14258
+   ],
+   "jp": "「おはよう御座います！\n　三河、陸港から遠いから\n　結構疲れますねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008250",
+   "ptr": [
+    14368
+   ],
+   "jp": "「おはよう御座います！\n　三河では、怪異の無い日が無いですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008290",
+   "ptr": [
+    14518
+   ],
+   "jp": "「おはよう御座います！\n　今日は堺がまた賑やかですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0082CC",
+   "ptr": [
+    14668
+   ],
+   "jp": "「おはよう御座います！\n　今日は堺に降りたら何を食べようかと……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008310",
+   "ptr": [
+    14778
+   ],
+   "jp": "「おはよう御座います！\n　今日は堺の出店を巡ろうかなと……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008350",
+   "ptr": [
+    14928
+   ],
+   "jp": "「おはよう御座います！\n　食事、讃岐だとうどんばかりになりますねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008398",
+   "ptr": [
+    15078
+   ],
+   "jp": "「おはよう御座います！\n　今日は讃岐がパンの日です！　美味しいですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0083E4",
+   "ptr": [
+    15188
+   ],
+   "jp": "「おはよう御座います！\n　讃岐の方で炊事の煙が上がりまくってますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00842C",
+   "ptr": [
+    15338
+   ],
+   "jp": "「おはよう御座います！\n　今日は安芸は旧派の祭ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008464",
+   "ptr": [
+    15488
+   ],
+   "jp": "「おはよう御座います！\n　また安芸の風が強い日ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0084A0",
+   "ptr": [
+    15598
+   ],
+   "jp": "「おはよう御座います！\n　安芸がまた新しい観光始めたとか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0084E0",
+   "ptr": [
+    15748
+   ],
+   "jp": "「おはよう御座います！\n　種子島だと砲撃訓練が主体なので\n　ビミョーに苦手というか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008538",
+   "ptr": [
+    15898
+   ],
+   "jp": "「おはよう御座います！\n　今日はまた、種子島特有の油の匂いがしますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008580",
+   "ptr": [
+    16008
+   ],
+   "jp": "「おはよう御座います！\n　何処からか硝煙の匂いがしますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0085BC",
+   "ptr": [
+    16158
+   ],
+   "jp": "「おはよう御座います！\n　平戸で海外の祭がまた行われるそうで。\n　屋台出ますかねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008610",
+   "ptr": [
+    16308
+   ],
+   "jp": "「おはよう御座います！\n　平戸はいつも華やかですよねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00864C",
+   "ptr": [
+    16418
+   ],
+   "jp": "「おはよう御座います！\n　今日は平戸の御菓子を買いに行こうかと……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008694",
+   "ptr": [
+    16568
+   ],
+   "jp": "「おはよう御座います！\n　今日の下関は風が強くて強くて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0086D0",
+   "ptr": [
+    16718
+   ],
+   "jp": "「おはよう御座います！\n　さっき、向こうに三征西班牙の\n　艦隊が見えましたね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008720",
+   "ptr": [
+    16828
+   ],
+   "jp": "「おはよう御座います！\n　さっき、向こうを機鳳隊が\n　通過しましたよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008768",
+   "ptr": [
+    16978
+   ],
+   "jp": "「おはよう御座います！\n　英国の食事も美味しいですよね、量的に」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0087AC",
+   "ptr": [
+    17128
+   ],
+   "jp": "「おはよう御座います！\n　今日の英国の風、上から強く来てますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0087F0",
+   "ptr": [
+    17238
+   ],
+   "jp": "「おはよう御座います！\n　英国のドレイク艦隊が西に行くのが\n　見えましたよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008840",
+   "ptr": [
+    17388
+   ],
+   "jp": "「おはよう御座います！\n　今日のIZUMOでは、いろいろな国の艦が見れますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00888C",
+   "ptr": [
+    17538
+   ],
+   "jp": "「おはよう御座います！\n　IZUMOは“一息”という感がありますねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0088D0",
+   "ptr": [
+    17648
+   ],
+   "jp": "「おはよう御座います！\n　IZUMOで大量生産の食品を買い込もうかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008914",
+   "ptr": [
+    17798
+   ],
+   "jp": "「おはよう御座います！\n　ここって、何処を見ても魔女さん達の\n　土地ですよねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008964",
+   "ptr": [
+    17948
+   ],
+   "jp": "「おはよう御座います！\n　ここの犬達とも、仲が深まってましてね、実は！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0089B0",
+   "ptr": [
+    18058
+   ],
+   "jp": "「おはよう御座います！\n　恐怖体験というか、都市伝説の土地なので\n　飽きないですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008A08",
+   "ptr": [
+    18528
+   ],
+   "jp": "「おはよう御座います！\n　さっきまで殴る訓練してました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008A44",
+   "ptr": [
+    18678
+   ],
+   "jp": "「おはよう御座います！\n　格闘士はあまりお金掛からなくていいですよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008A8C",
+   "ptr": [
+    18788
+   ],
+   "jp": "「おはよう御座います！\n　格闘士は鍛錬を重ねてナンボですねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008AD0",
+   "ptr": [
+    18938
+   ],
+   "jp": "「おはよう御座います！\n　黒魔術師、結構お金が掛かりますねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008B14",
+   "ptr": [
+    19088
+   ],
+   "jp": "「おはよう御座います！\n　黒魔術って、触媒を使いまくりですね。\n　大変です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008B60",
+   "ptr": [
+    19198
+   ],
+   "jp": "「おはよう御座います！\n　射撃系の術を勉強すると、対機動殻の知識がビミョーに……。\n　フィードバックしたいですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008BD4",
+   "ptr": [
+    19348
+   ],
+   "jp": "「おはよう御座います！\n　回復術は練習の際に有用出来ていいですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008C18",
+   "ptr": [
+    19498
+   ],
+   "jp": "「おはよう御座います！\n　白魔術は意外にもまともな術が多いですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008C5C",
+   "ptr": [
+    19608
+   ],
+   "jp": "「おはよう御座います！\n　白魔術師だと世間の見る目が違うというか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008CA4",
+   "ptr": [
+    19758
+   ],
+   "jp": "「おはよう御座います！\n　巫女の格好、似合ってます？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008CDC",
+   "ptr": [
+    19908
+   ],
+   "jp": "「おはよう御座います！\n　浅間さんと一緒というか、違うというか。\n　いや、何処がというわけではなくてですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008D48",
+   "ptr": [
+    20018
+   ],
+   "jp": "「おはよう御座います！\n　巫女の仕事は事務が多いけど、\n　意外に合ってる気がするんですよね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008DA8",
+   "ptr": [
+    20168
+   ],
+   "jp": "「おはよう御座います！\n　練金でお金を、と考えるんですけど、\n　やっぱ無理ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008DFC",
+   "ptr": [
+    20318
+   ],
+   "jp": "「おはよう御座います！\n　練金は夜更かししやすくなって危険ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008E40",
+   "ptr": [
+    20428
+   ],
+   "jp": "「おはよう御座います！\n　練金やってると学力も伸びるような……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008E84",
+   "ptr": [
+    20578
+   ],
+   "jp": "「おはよう御座います！\n　遊び人の格好、好きなんですよねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008EC4",
+   "ptr": [
+    20728
+   ],
+   "jp": "「おはよう御座います！\n　遊び人といっても、勉強すればするほど\n　指揮官系だと解りますね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008F24",
+   "ptr": [
+    20838
+   ],
+   "jp": "「おはよう御座います！\n　遊び人の衣装、パーツがときたまガツっと\n　引っかかってですね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008F80",
+   "ptr": [
+    20988
+   ],
+   "jp": "「おはよう御座います！\n　忍者は第一特務……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008FB0",
+   "ptr": [
+    21003
+   ],
+   "jp": "「犬……。\n　あ、いや、何でも無いです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:008FDC",
+   "ptr": [
+    21153
+   ],
+   "jp": "「おはよう御座います！\n　忍者、格好いいですよね。ね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009018",
+   "ptr": [
+    21263
+   ],
+   "jp": "「おはよう御座います！\n　忍者のスキルは意外に日常使えますね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00905C",
+   "ptr": [
+    21413
+   ],
+   "jp": "「おはよう御座います！\n　工士はいつものバイトの要領ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00909C",
+   "ptr": [
+    21563
+   ],
+   "jp": "「おはよう御座います！\n　工士の稼ぎって、結構なものになるんですよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0090E4",
+   "ptr": [
+    21673
+   ],
+   "jp": "「おはよう御座います！\n　工士の仕事をした後は、\n　ぐっすり眠れていい感じです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009134",
+   "ptr": [
+    21773
+   ],
+   "jp": "「おはよう御座います！\n　昨夜は凄く冷えました。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009180",
+   "ptr": [
+    21873
+   ],
+   "jp": "「おはよう御座います！\n　寒いときは機動殻の中に避難。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0091D0",
+   "ptr": [
+    21933
+   ],
+   "jp": "「おはよう御座います！\n　人からまた御餅を貰いました。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009220",
+   "ptr": [
+    22033
+   ],
+   "jp": "「おはよう御座います！\n　豆をまた袋で貰いました。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00926C",
+   "ptr": [
+    22133
+   ],
+   "jp": "「おはよう御座います！\n　こりゃ当分冷え込み続きそうです。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0092C0",
+   "ptr": [
+    22193
+   ],
+   "jp": "「おはよう御座います！\n　氷が甲板に張ってますよ。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00930C",
+   "ptr": [
+    22293
+   ],
+   "jp": "「おはよう御座います！\n　最近は、朝日が早く上がって来てます。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009364",
+   "ptr": [
+    22393
+   ],
+   "jp": "「おはよう御座います！\n　最近は、武蔵内の工事が多いですね。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0093BC",
+   "ptr": [
+    22453
+   ],
+   "jp": "「おはよう御座います！\n　昨夜はまた久しぶりに強い冷え込みでした。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009418",
+   "ptr": [
+    22553
+   ],
+   "jp": "「おはよう御座います！\n　今日は随分と暖かくなりました。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00946C",
+   "ptr": [
+    22653
+   ],
+   "jp": "「おはよう御座います！\n　御店に春の果物が大量入荷で！\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0094BC",
+   "ptr": [
+    22713
+   ],
+   "jp": "「おはよう御座います！\n　春の縁日がまた開かれてますね。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009510",
+   "ptr": [
+    22813
+   ],
+   "jp": "「おはよう御座います！\n　今日は風の強い日ですね。\n　そういう時期ですかー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00955C",
+   "ptr": [
+    22913
+   ],
+   "jp": "「おはよう御座います！\n　夏みたいな日差しの日です。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0095AC",
+   "ptr": [
+    22973
+   ],
+   "jp": "「おはよう御座います！\n　すごい暑い日ですね。春じゃないというか。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009608",
+   "ptr": [
+    23073
+   ],
+   "jp": "「おはよう御座います！\n　雨が降りまくりですよー。\n　そういう時期ですねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009658",
+   "ptr": [
+    23173
+   ],
+   "jp": "「おはよう御座います！\n　雨具の用意？　あるわけないですって。\n　そういう時期ですよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0096B0",
+   "ptr": [
+    23233
+   ],
+   "jp": "「おはよう御座います！\n　雲が怪しい感じに雨っぽくて……。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009704",
+   "ptr": [
+    23333
+   ],
+   "jp": "「おはよう御座います！\n　暑くなって来ました。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00974C",
+   "ptr": [
+    23433
+   ],
+   "jp": "「おはよう御座います！\n　来る途中、蝉が鳴いてました。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00979C",
+   "ptr": [
+    23493
+   ],
+   "jp": "「おはよう御座います！\n　来る途中でスイカ売ってるの見ました！\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0097F4",
+   "ptr": [
+    23593
+   ],
+   "jp": "「おはよう御座います！\n　スイカが美味しいんですよ！　夕食として！\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009850",
+   "ptr": [
+    23693
+   ],
+   "jp": "「おはよう御座います！\n　冷房器具？　何ですそれ？\n　そういう時期ですよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:00989C",
+   "ptr": [
+    23753
+   ],
+   "jp": "「おはよう御座います！\n　昨夜、花火の音が聞こえましたよ。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0098F0",
+   "ptr": [
+    23853
+   ],
+   "jp": "「おはよう御座います！\n　そろそろ秋物の御菓子が来る時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009934",
+   "ptr": [
+    23953
+   ],
+   "jp": "「おはよう御座います！\n　秋の流行？　何ですそれ？\n　そういう時期ですよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009980",
+   "ptr": [
+    24013
+   ],
+   "jp": "「おはよう御座います！\n　段々と夕方から冷えてきました。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:0099D4",
+   "ptr": [
+    24113
+   ],
+   "jp": "「おはよう御座います！\n　運動するのにいい空気の日が続きますね。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009A30",
+   "ptr": [
+    24213
+   ],
+   "jp": "「おはよう御座います！\n　秋の山とか、行こうかなあ……。\n　そういう時期ですよねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009A84",
+   "ptr": [
+    24273
+   ],
+   "jp": "「おはよう御座います！\n　秋の夜更かしは神啓つけて機動殻の整備！\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009AE0",
+   "ptr": [
+    24373
+   ],
+   "jp": "「おはよう御座います！\n　そろそろ格納庫が冷える時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009B20",
+   "ptr": [
+    24473
+   ],
+   "jp": "「おはよう御座います！\n　朝方、顔洗うのが怖くなってきました。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009B78",
+   "ptr": [
+    24533
+   ],
+   "jp": "「おはよう御座います！\n　ランニング中の息が白い白い。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009BC8",
+   "ptr": [
+    24633
+   ],
+   "jp": "「おはよう御座います！\n　犬達が、朝、元気でまあ。\n　そういう時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009C14",
+   "ptr": [
+    24733
+   ],
+   "jp": "「おはよう御座います！\n　日に日に年末って感じですねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G012_00.bin:009C54",
+   "ptr": [
+    24793
+   ],
+   "jp": "「おはよう御座います！\n　機動殻の中が暖かく感じる時期ですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

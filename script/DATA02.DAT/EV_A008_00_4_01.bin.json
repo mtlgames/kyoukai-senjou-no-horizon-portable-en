@@ -1,0 +1,190 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A008_00_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_01.bin:0002F8",
+   "ptr": [
+    68
+   ],
+   "jp": "BG10_404",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_01.bin:000304",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_01.bin:000310",
+   "ptr": [
+    293
+   ],
+   "jp": "VC010_000370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_01.bin:000320",
+   "ptr": [
+    313,
+    498,
+    698
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_01.bin:000330",
+   "ptr": [
+    328
+   ],
+   "jp": "「感謝の言葉を望んでも宜しくて？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_01.bin:000354",
+   "ptr": [
+    388
+   ],
+   "jp": "ev11_048-02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_01.bin:000360",
+   "ptr": [
+    428
+   ],
+   "jp": "VC001_001170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_01.bin:000370",
+   "ptr": [
+    448,
+    628
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_01.bin:000378",
+   "ptr": [
+    463
+   ],
+   "jp": "「おー、よしよし、ステイステイ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_01.bin:00039C",
+   "ptr": [
+    478
+   ],
+   "jp": "VC010_000380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_01.bin:0003AC",
+   "ptr": [
+    513
+   ],
+   "jp": "「犬じゃありませんっ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_01.bin:0003C4",
+   "ptr": [
+    608
+   ],
+   "jp": "VC001_001180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_01.bin:0003D4",
+   "ptr": [
+    643
+   ],
+   "jp": "「確かに、騎士だもんなあ、ネイトは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_01.bin:0003FC",
+   "ptr": [
+    678
+   ],
+   "jp": "VC010_000390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_01.bin:00040C",
+   "ptr": [
+    713
+   ],
+   "jp": "「……道をつけましょう、我が王。\n　貴方の喪失を、貴方が望めるように」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

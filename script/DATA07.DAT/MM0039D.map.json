@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0039D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0039D.map:000020",
+   "ptr": [],
+   "jp": "会議終了",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0039D.map:000060",
+   "ptr": [],
+   "jp": "「英国と極東の会議は、\\n　英国が武蔵を傭兵として雇い、\\n　アルマダ海戦を代理させるというものだった。\\n　かくして皆はその準備に移行する」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

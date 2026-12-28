@@ -1,0 +1,217 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_R010_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_R010_00.bin:00042C",
+   "ptr": [
+    43
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R010_00.bin:000430",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R010_00.bin:00043C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R010_00.bin:000448",
+   "ptr": [
+    243
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R010_00.bin:000454",
+   "ptr": [
+    258
+   ],
+   "jp": "「皆様、聖連から、武蔵の国際評価成果を上げている\n　皆様に対し、評価の通神が来ています。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R010_00.bin:0004B8",
+   "ptr": [
+    363
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R010_00.bin:0004C0",
+   "ptr": [
+    398
+   ],
+   "jp": "BG99_005",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R010_00.bin:0004CC",
+   "ptr": [
+    518,
+    553,
+    683,
+    793,
+    983
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R010_00.bin:0004D8",
+   "ptr": [
+    533
+   ],
+   "jp": "「武蔵の諸君、問題あるダンジョンの制圧数が、\n　目標に近付いたようだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R010_00.bin:000520",
+   "ptr": [
+    568
+   ],
+   "jp": "「手伝ってやれたら、とも思うが、\n　まあ決まりは決まりだ。\n　頑張って成果を出すといい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R010_00.bin:000578",
+   "ptr": [
+    648,
+    738,
+    908
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R010_00.bin:000580",
+   "ptr": [
+    663
+   ],
+   "jp": "「Jud.、妖精女王の期待に応えられるよう、\n　頑張りますので宜しくお願いします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R010_00.bin:0005D0",
+   "ptr": [
+    698
+   ],
+   "jp": "「そうだな。うむ。それで……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R010_00.bin:0005F0",
+   "ptr": [
+    753
+   ],
+   "jp": "「メアリですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R010_00.bin:000604",
+   "ptr": [
+    808
+   ],
+   "jp": "「そうではない！　正純だ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R010_00.bin:000624",
+   "ptr": [
+    923
+   ],
+   "jp": "「はいはい。正純？　妖精女王が、\n　メアリの代わりに話をしろって……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R010_00.bin:00066C",
+   "ptr": [
+    998
+   ],
+   "jp": "「……相変わらず面倒な連中だ。本当に」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_59_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_59_4_00.bin:00026C",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_59_4_00.bin:000270",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_59_4_00.bin:00027C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_59_4_00.bin:000288",
+   "ptr": [
+    243,
+    393,
+    428
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_59_4_00.bin:000294",
+   "ptr": [
+    258
+   ],
+   "jp": "「では皆様、──武蔵総艦長として勝負を致します。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_59_4_00.bin:0002D4",
+   "ptr": [
+    338,
+    463
+   ],
+   "jp": "“浅草”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_59_4_00.bin:0002E0",
+   "ptr": [
+    353
+   ],
+   "jp": "「……“武蔵”様、\n　そこまで事態を拡大しなくてもいいのでは。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_59_4_00.bin:00032C",
+   "ptr": [
+    408
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_59_4_00.bin:00033C",
+   "ptr": [
+    443
+   ],
+   "jp": "「……“浅草”？　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_59_4_00.bin:00035C",
+   "ptr": [
+    478
+   ],
+   "jp": "「──差し出がましい事を言いました、“武蔵”様。\n　御随意に。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_59_4_00.bin:0003A8",
+   "ptr": [
+    558
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_59_4_00.bin:0003B0",
+   "ptr": [
+    573
+   ],
+   "jp": "「何かややこしいことになってきましたよー……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

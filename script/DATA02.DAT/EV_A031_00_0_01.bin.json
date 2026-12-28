@@ -1,0 +1,488 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A031_00_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000634",
+   "ptr": [
+    43
+   ],
+   "jp": "M33",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000638",
+   "ptr": [
+    73
+   ],
+   "jp": "BG16_198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000644",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000650",
+   "ptr": [
+    298
+   ],
+   "jp": "VC005_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000660",
+   "ptr": [
+    318,
+    418,
+    468,
+    568,
+    668,
+    768,
+    878,
+    1478
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:00066C",
+   "ptr": [
+    333
+   ],
+   "jp": "「武蔵と貿易を行えば、\n　貴国は聖連に逆らったとみなされるだろう。\n　それは、我々の望むところではない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:0006D4",
+   "ptr": [
+    348
+   ],
+   "jp": "VC079_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:0006E4",
+   "ptr": [
+    368,
+    518,
+    618,
+    818,
+    1528
+   ],
+   "jp": "ハワード",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:0006F0",
+   "ptr": [
+    383
+   ],
+   "jp": "「Tes.、利益を出すことには協力いたしましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000720",
+   "ptr": [
+    398
+   ],
+   "jp": "VC005_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000730",
+   "ptr": [
+    433
+   ],
+   "jp": "「Jud.、それは有り難い申し出だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000754",
+   "ptr": [
+    448
+   ],
+   "jp": "VC005_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000764",
+   "ptr": [
+    483
+   ],
+   "jp": "「武蔵としても、英国の危難を救いたいとは思う。\n　そして、貴国が聖連に睨まれないようにする\n　必要もある」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:0007D0",
+   "ptr": [
+    498
+   ],
+   "jp": "VC079_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:0007E0",
+   "ptr": [
+    533
+   ],
+   "jp": "「そのような方法がありますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000804",
+   "ptr": [
+    548
+   ],
+   "jp": "VC005_000350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000814",
+   "ptr": [
+    583
+   ],
+   "jp": "「ある」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000820",
+   "ptr": [
+    598
+   ],
+   "jp": "VC079_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000830",
+   "ptr": [
+    633
+   ],
+   "jp": "「それは……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000844",
+   "ptr": [
+    648
+   ],
+   "jp": "VC005_000360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000854",
+   "ptr": [
+    683
+   ],
+   "jp": "「武蔵と英国が合同で行う春期学園祭だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:00087C",
+   "ptr": [
+    698
+   ],
+   "jp": "VC003_001610",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:00088C",
+   "ptr": [
+    718
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000894",
+   "ptr": [
+    733
+   ],
+   "jp": "「……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:0008A0",
+   "ptr": [
+    748
+   ],
+   "jp": "VC005_000370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:0008B0",
+   "ptr": [
+    783
+   ],
+   "jp": "「祭となれば、武蔵生徒会の屋台では肉に限らず、\n　多種多様な貿易品目を取り扱うことになるだろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000914",
+   "ptr": [
+    798
+   ],
+   "jp": "VC079_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000924",
+   "ptr": [
+    833
+   ],
+   "jp": "「Tes.、では……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000938",
+   "ptr": [
+    858
+   ],
+   "jp": "VC005_000380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000948",
+   "ptr": [
+    893
+   ],
+   "jp": "「その日数では無理ゆえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000968",
+   "ptr": [
+    908
+   ],
+   "jp": "M23",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:00096C",
+   "ptr": [
+    923
+   ],
+   "jp": "SE269",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000974",
+   "ptr": [
+    988
+   ],
+   "jp": "ev16_272",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000980",
+   "ptr": [
+    1043,
+    1233
+   ],
+   "jp": "ev16_275_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:00098C",
+   "ptr": [
+    1058,
+    1268
+   ],
+   "jp": "ev16_275_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:000998",
+   "ptr": [
+    1458
+   ],
+   "jp": "VC005_000390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:0009A8",
+   "ptr": [
+    1493
+   ],
+   "jp": "「御譲歩を！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:0009B8",
+   "ptr": [
+    1508
+   ],
+   "jp": "VC079_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_01.bin:0009C8",
+   "ptr": [
+    1543
+   ],
+   "jp": "（トッ、トリプルアクセル土下座！？）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

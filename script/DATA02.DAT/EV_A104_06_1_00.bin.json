@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_06_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_06_1_00.bin:000154",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_06_1_00.bin:000158",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_06_1_00.bin:000164",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_06_1_00.bin:000170",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_06_1_00.bin:000180",
+   "ptr": [
+    258
+   ],
+   "jp": "「ハイ、じゃあ讃岐の方から海水浴場の建築依頼とか\n　来てるわね。空から物資投下して、\n　って感じだけど、ちょっと頼むわ皆」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_06_1_00.bin:0001FC",
+   "ptr": [
+    293
+   ],
+   "jp": "「あとこの一連、\n　終わらせておくといいことあるからね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

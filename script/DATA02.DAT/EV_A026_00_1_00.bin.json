@@ -1,0 +1,286 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A026_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:0003D8",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:0003DC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_128",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:0003E8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:0003F4",
+   "ptr": [
+    238
+   ],
+   "jp": "VC069_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:000404",
+   "ptr": [
+    258
+   ],
+   "jp": "ベラスケス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:000410",
+   "ptr": [
+    273
+   ],
+   "jp": "「俺の節制・新代はよ、\n　相手側の能力を使用回数だけ分割減する」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:000454",
+   "ptr": [
+    338
+   ],
+   "jp": "SE235",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:00045C",
+   "ptr": [
+    403
+   ],
+   "jp": "ev14_046",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:000468",
+   "ptr": [
+    498
+   ],
+   "jp": "VC011_000350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:000478",
+   "ptr": [
+    518
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:000480",
+   "ptr": [
+    533
+   ],
+   "jp": "「第六特務、直政！\n　地摺朱雀の打撃力は減退されても\n　十分にいけるさね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:0004CC",
+   "ptr": [
+    593
+   ],
+   "jp": "ev14_050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:0004D8",
+   "ptr": [
+    633
+   ],
+   "jp": "VC066_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:0004E8",
+   "ptr": [
+    653,
+    703,
+    753,
+    923
+   ],
+   "jp": "房栄",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:0004F0",
+   "ptr": [
+    668
+   ],
+   "jp": "「トレス・エスパニア旗機（きき）、\n　道征き白虎、GO！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:00052C",
+   "ptr": [
+    683
+   ],
+   "jp": "VC066_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:00053C",
+   "ptr": [
+    718
+   ],
+   "jp": "「武蔵の朱雀、興味あったのよね。\n　神格武装級の四聖武神」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:000578",
+   "ptr": [
+    733
+   ],
+   "jp": "VC066_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:000588",
+   "ptr": [
+    768
+   ],
+   "jp": "「その一つはこの白虎だけど。\n　そっちの朱雀はどうなのかしらね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:0005CC",
+   "ptr": [
+    783
+   ],
+   "jp": "SE260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:0005D4",
+   "ptr": [
+    848
+   ],
+   "jp": "ev14_072",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:0005E0",
+   "ptr": [
+    903
+   ],
+   "jp": "VC066_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_1_00.bin:0005F0",
+   "ptr": [
+    938
+   ],
+   "jp": "「この白虎の能力は“道”。\n　如何なる状況や場所も大道として行く絶対の足場と\n　回避の能力。行きなさい、道征き白虎！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

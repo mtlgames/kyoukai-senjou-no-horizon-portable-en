@@ -1,0 +1,299 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C019_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:0003FC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:000400",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_221",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:00040C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:000418",
+   "ptr": [
+    243,
+    338,
+    408,
+    443,
+    533,
+    643,
+    713,
+    783,
+    818,
+    853,
+    888,
+    923
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:00041C",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、宗茂様の好きな食材も買いましたし……、\n　と、あれは？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:000460",
+   "ptr": [
+    353
+   ],
+   "jp": "「──ドレイク閣下」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:000478",
+   "ptr": [
+    373,
+    498,
+    588,
+    678,
+    748,
+    958
+   ],
+   "jp": "ドレイク",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:000484",
+   "ptr": [
+    388
+   ],
+   "jp": "「お？　何だ、立花・誾か。\n　──これから嫁で焼き肉するんだが、来るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:0004D0",
+   "ptr": [
+    423
+   ],
+   "jp": "「いえ、うちはうちで予定がありますので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:0004FC",
+   "ptr": [
+    458
+   ],
+   "jp": "「それよりお聞きしたいのですが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:000524",
+   "ptr": [
+    513
+   ],
+   "jp": "「は？　何だ？\n　仕事じゃないなら相対とかする気はないぜ？\n　俺には」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:00056C",
+   "ptr": [
+    548
+   ],
+   "jp": "「──そんなに自分、\n　殺気立っているように見えますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:0005A8",
+   "ptr": [
+    603
+   ],
+   "jp": "「いいや。──単なる冗談だ。\n　それを真に受ける性格は変わってねえな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:0005F0",
+   "ptr": [
+    658
+   ],
+   "jp": "「……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:0005FC",
+   "ptr": [
+    693
+   ],
+   "jp": "「どうしたよ？　いきなり考え込んで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:000624",
+   "ptr": [
+    728
+   ],
+   "jp": "「いえ、性格が変わっていないなら、相変わらず\n　殺気立っていると思うのですが、変わっていないのに\n　殺気立っていないわけですね？　現在」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:0006AC",
+   "ptr": [
+    763
+   ],
+   "jp": "「ややこしいな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:0006C4",
+   "ptr": [
+    798
+   ],
+   "jp": "「──答えの候補は三つです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:0006E4",
+   "ptr": [
+    833
+   ],
+   "jp": "「１：実は相変わらず殺気立っていて、\n　　　ドレイク閣下がテキトー言った」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:000730",
+   "ptr": [
+    868
+   ],
+   "jp": "「２：やはり殺気はなりを潜めていて、\n　　　ドレイク閣下がテキトー言った」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:00077C",
+   "ptr": [
+    903
+   ],
+   "jp": "「３：ドレイク閣下がテキトー言った」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:0007A4",
+   "ptr": [
+    938
+   ],
+   "jp": "「……さあ、１～３、どれでしょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_02.bin:0007C8",
+   "ptr": [
+    973
+   ],
+   "jp": "「……つうかお前さん、段々殺気立って来てねえか？\n　そう見えるぜ？　俺には」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

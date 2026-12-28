@@ -1,0 +1,208 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C006_06.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C006_06.bin:000318",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_06.bin:00031C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG26_401",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_06.bin:000328",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_06.bin:000334",
+   "ptr": [
+    303,
+    373,
+    408,
+    443,
+    733
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_06.bin:00033C",
+   "ptr": [
+    318
+   ],
+   "jp": "「メアリ殿、今日は倫敦に降りて\n　見ようでは御座らぬか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_06.bin:000378",
+   "ptr": [
+    338,
+    498,
+    553,
+    588,
+    643,
+    678
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_06.bin:000380",
+   "ptr": [
+    353
+   ],
+   "jp": "「……大丈夫なんですか？\n　倫敦に私が降りて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_06.bin:0003B0",
+   "ptr": [
+    388
+   ],
+   "jp": "「大丈夫で御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_06.bin:0003C8",
+   "ptr": [
+    423
+   ],
+   "jp": "「既に亡命手続きも出来て御座るし、\n　入国禁止の指示も出て御座らぬ。\n　気兼ねは無用で御座ろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_06.bin:000428",
+   "ptr": [
+    458
+   ],
+   "jp": "「無論、メアリ殿が嫌というなら、\n　ここでは奪っていく事はせぬで御座るよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_06.bin:000478",
+   "ptr": [
+    513
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_06.bin:000488",
+   "ptr": [
+    568
+   ],
+   "jp": "「……そうですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_06.bin:00049C",
+   "ptr": [
+    603
+   ],
+   "jp": "「どちらかというと、私の方が、\n　点蔵様が嫌だと言っても連れて行く方に\n　なるべきでした」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_06.bin:0004F8",
+   "ptr": [
+    658
+   ],
+   "jp": "「以前の倫敦案内、まだ続きが\n　あったんですけど、行きますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_06.bin:00053C",
+   "ptr": [
+    693
+   ],
+   "jp": "「第三、四階層ばかり知っていた訳じゃ\n　ないんですよ……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_06.bin:00057C",
+   "ptr": [
+    748
+   ],
+   "jp": "「楽しみで御座るな。\n　では、行くで御座るよ……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

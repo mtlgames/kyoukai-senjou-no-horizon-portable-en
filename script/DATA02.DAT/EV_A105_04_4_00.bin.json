@@ -1,0 +1,204 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_04_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_04_4_00.bin:000310",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_04_4_00.bin:000314",
+   "ptr": [
+    73
+   ],
+   "jp": "BG17_146",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_04_4_00.bin:000320",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_04_4_00.bin:00032C",
+   "ptr": [
+    303
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_04_4_00.bin:000334",
+   "ptr": [
+    318
+   ],
+   "jp": "「アサマチ、曲、決まったんかい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_04_4_00.bin:000358",
+   "ptr": [
+    338,
+    468,
+    593,
+    628
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_04_4_00.bin:000360",
+   "ptr": [
+    353
+   ],
+   "jp": "「え、ええ、コレとか、多分、行けると思います。\n　最初の方、憶えてるので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_04_4_00.bin:0003AC",
+   "ptr": [
+    433,
+    503,
+    538
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_04_4_00.bin:0003B4",
+   "ptr": [
+    448
+   ],
+   "jp": "「浅間。盛大に自爆しても構わないわよ。\n　私、初カラオケは、自分ではイケるだろうと思ってた\n　動画“マサコさん”のOPだったんだけどさー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_04_4_00.bin:00043C",
+   "ptr": [
+    483
+   ],
+   "jp": "「ああ、あの“サネトモ、右大臣になる”の回が\n　枚数凄いんですよねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_04_4_00.bin:000484",
+   "ptr": [
+    518
+   ],
+   "jp": "「そうそう。で、唄ってみたら、\n　OPしか憶えてなかったのに二番、三番があってね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_04_4_00.bin:0004D8",
+   "ptr": [
+    553
+   ],
+   "jp": "「──そういう自爆もあるから、\n　あまり気負わないでいいわよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_04_4_00.bin:000518",
+   "ptr": [
+    608
+   ],
+   "jp": "「あ、はい、でも……。\n　流行歌を歌うの、カラオケで初っての、\n　バレてますか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_04_4_00.bin:000568",
+   "ptr": [
+    643
+   ],
+   "jp": "「ヘタだったら、見逃して下さいね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_04_4_00.bin:000590",
+   "ptr": [
+    723
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_04_4_00.bin:0005A0",
+   "ptr": [
+    738
+   ],
+   "jp": "「大丈夫ですわ。──気楽に行きましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

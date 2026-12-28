@@ -1,0 +1,251 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A033_00_7_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:000478",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:00047C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_097",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:000488",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:000494",
+   "ptr": [
+    178
+   ],
+   "jp": "SE033",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:00049C",
+   "ptr": [
+    358
+   ],
+   "jp": "VC073_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:0004AC",
+   "ptr": [
+    378,
+    448,
+    673
+   ],
+   "jp": "ハットン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:0004B8",
+   "ptr": [
+    393
+   ],
+   "jp": "「ミス本多の魂に合掌――」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:0004D4",
+   "ptr": [
+    428
+   ],
+   "jp": "VC073_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:0004E4",
+   "ptr": [
+    463
+   ],
+   "jp": "「あれは…？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:0004F4",
+   "ptr": [
+    553
+   ],
+   "jp": "BG19_066",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:000500",
+   "ptr": [
+    653
+   ],
+   "jp": "VC073_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:000510",
+   "ptr": [
+    688
+   ],
+   "jp": "「まだ生きていたのデス！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:00052C",
+   "ptr": [
+    723
+   ],
+   "jp": "VC003_001780",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:00053C",
+   "ptr": [
+    743,
+    1083
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:000544",
+   "ptr": [
+    758
+   ],
+   "jp": "「男子用の制服じゃなければ即死だった！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:000570",
+   "ptr": [
+    773,
+    848
+   ],
+   "jp": "ev19_064_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:00057C",
+   "ptr": [
+    898
+   ],
+   "jp": "SE047",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:000584",
+   "ptr": [
+    933
+   ],
+   "jp": "ev19_064_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:000590",
+   "ptr": [
+    1063
+   ],
+   "jp": "VC003_001790",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_7_00.bin:0005A0",
+   "ptr": [
+    1098
+   ],
+   "jp": "「くそっ、どこに逃げれば…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

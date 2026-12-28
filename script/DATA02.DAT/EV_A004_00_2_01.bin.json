@@ -1,0 +1,1530 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A004_00_2_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001010",
+   "ptr": [
+    43
+   ],
+   "jp": "M12",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001014",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_229_239",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001024",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001030",
+   "ptr": [
+    238
+   ],
+   "jp": "VC014_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001040",
+   "ptr": [
+    258,
+    308,
+    1023,
+    1073,
+    1208,
+    1258,
+    1308,
+    1358,
+    1493,
+    1663,
+    1713,
+    1763,
+    1863,
+    1913,
+    1963,
+    2013
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001048",
+   "ptr": [
+    273
+   ],
+   "jp": "「私がしてほしいこと。三年梅組、向井・鈴。\n　……私には、好きな人がいます。\n　ずっと昔からいます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0010AC",
+   "ptr": [
+    288
+   ],
+   "jp": "VC014_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0010BC",
+   "ptr": [
+    323
+   ],
+   "jp": "「ずっと昔のことでした。\n　小等部入学式のことでした……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0010F8",
+   "ptr": [
+    338,
+    433
+   ],
+   "jp": "ev06_204",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001104",
+   "ptr": [
+    353
+   ],
+   "jp": "SE233",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:00110C",
+   "ptr": [
+    483
+   ],
+   "jp": "VC016_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:00111C",
+   "ptr": [
+    503,
+    553,
+    603,
+    738,
+    788,
+    838,
+    888,
+    1543,
+    1813,
+    2218,
+    2378,
+    2498,
+    2668,
+    2768,
+    3018
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001120",
+   "ptr": [
+    518
+   ],
+   "jp": "「私は、いやでした。教導院に行くのが、いやでした」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001154",
+   "ptr": [
+    533
+   ],
+   "jp": "VC016_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001164",
+   "ptr": [
+    568
+   ],
+   "jp": "「わたしの家は、お父さんも、お母さんも、\n　朝から働いています。二人は、こられませんでした。\n　わたしの入学式は、一人でした」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0011E4",
+   "ptr": [
+    583
+   ],
+   "jp": "VC016_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0011F4",
+   "ptr": [
+    618
+   ],
+   "jp": "「でも、お父さんも、お母さんも、心配するので、\n　泣きませんでした……。\n　けれど、本当は、おめでとうと、言ってほしくて……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001274",
+   "ptr": [
+    633
+   ],
+   "jp": "VC016_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001284",
+   "ptr": [
+    693
+   ],
+   "jp": "ev06_209",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001290",
+   "ptr": [
+    753
+   ],
+   "jp": "「教導院は、表層部の、高いところにあります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0012C0",
+   "ptr": [
+    768
+   ],
+   "jp": "VC016_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0012D0",
+   "ptr": [
+    803
+   ],
+   "jp": "「私の嫌いな階段も、長くあります。だから、\n　階段の前で考えました。おめでとうと言われないなら\n　登らなくていいか、と……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:00134C",
+   "ptr": [
+    818
+   ],
+   "jp": "VC016_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:00135C",
+   "ptr": [
+    853
+   ],
+   "jp": "「他の人たちは、私に気づかず、\n　お父さんと、お母さんと、登っていきます。\n　私は一人でした」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0013BC",
+   "ptr": [
+    868
+   ],
+   "jp": "VC016_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0013CC",
+   "ptr": [
+    903
+   ],
+   "jp": "「……だけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0013DC",
+   "ptr": [
+    963
+   ],
+   "jp": "ev06_212_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0013E8",
+   "ptr": [
+    1003
+   ],
+   "jp": "VC014_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0013F8",
+   "ptr": [
+    1038
+   ],
+   "jp": "「ねえ、どうしたの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001410",
+   "ptr": [
+    1053
+   ],
+   "jp": "VC014_000310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001420",
+   "ptr": [
+    1088
+   ],
+   "jp": "「どうして泣いてるの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:00143C",
+   "ptr": [
+    1148
+   ],
+   "jp": "ev06_213",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001448",
+   "ptr": [
+    1188
+   ],
+   "jp": "VC014_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001458",
+   "ptr": [
+    1223
+   ],
+   "jp": "「トーリ君とホライゾンでした」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001478",
+   "ptr": [
+    1238
+   ],
+   "jp": "VC014_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001488",
+   "ptr": [
+    1273
+   ],
+   "jp": "「そしてホライゾンが私の左の手をとって、\n　階段をのぼろうと、言うのでした」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0014D8",
+   "ptr": [
+    1288
+   ],
+   "jp": "VC014_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0014E8",
+   "ptr": [
+    1323
+   ],
+   "jp": "「私はききました。いいの？　と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:00150C",
+   "ptr": [
+    1338
+   ],
+   "jp": "VC014_000350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:00151C",
+   "ptr": [
+    1373
+   ],
+   "jp": "「でもトーリ君は、俺は不良なんだといって、\n　ホライゾンが笑うんです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001564",
+   "ptr": [
+    1388
+   ],
+   "jp": "VC014_000360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001574",
+   "ptr": [
+    1448
+   ],
+   "jp": "ev06_224",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001580",
+   "ptr": [
+    1508
+   ],
+   "jp": "「そして気がつきました。\n　階段の上で、みなが私達をまっていたのを」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0015C8",
+   "ptr": [
+    1523
+   ],
+   "jp": "VC016_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0015D8",
+   "ptr": [
+    1558
+   ],
+   "jp": "「トーリ君が言いました。\n　ホライゾンと二人で言いました。\n　おめでとう。これから、よろしく」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001638",
+   "ptr": [
+    1643
+   ],
+   "jp": "VC014_000370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001648",
+   "ptr": [
+    1678
+   ],
+   "jp": "「……家に帰って、お父さん、お母さんに話をしたら、\n　喜んでおめでとうと言ってくれて、がんばったねと\n　言ってくれて、私はまた泣きました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0016D4",
+   "ptr": [
+    1693
+   ],
+   "jp": "VC014_000380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0016E4",
+   "ptr": [
+    1728
+   ],
+   "jp": "「中等部は二階層目で階段がありませんでした。\n　高等部は階段がありますが、\n　私はもう一人で登れました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:00174C",
+   "ptr": [
+    1743
+   ],
+   "jp": "VC014_000390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:00175C",
+   "ptr": [
+    1778
+   ],
+   "jp": "「でも、トーリ君は入学式の時、\n　一度だけ手を取ってくれました。それは、\n　かつてホライゾンが取ってくれた左手です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0017D0",
+   "ptr": [
+    1793
+   ],
+   "jp": "VC016_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0017E0",
+   "ptr": [
+    1828
+   ],
+   "jp": "「でも、そこにホライゾンはいませんでした……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001810",
+   "ptr": [
+    1843
+   ],
+   "jp": "VC014_000400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001820",
+   "ptr": [
+    1878
+   ],
+   "jp": "「私には好きな人がいます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:00183C",
+   "ptr": [
+    1893
+   ],
+   "jp": "VC014_000410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:00184C",
+   "ptr": [
+    1928
+   ],
+   "jp": "「私はトーリ君のことが好き。\n　ホライゾンのことが好き」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001888",
+   "ptr": [
+    1943
+   ],
+   "jp": "VC014_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001898",
+   "ptr": [
+    1978
+   ],
+   "jp": "「みなのことが好き。……そして、\n　ホライゾンと一緒のトーリ君が一番好き」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0018E4",
+   "ptr": [
+    1993
+   ],
+   "jp": "VC014_000430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0018F4",
+   "ptr": [
+    2028
+   ],
+   "jp": "「お願いです。私はもう一人でも大丈夫です。\n　だから、私の手を取ってくれたように……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:00194C",
+   "ptr": [
+    2043
+   ],
+   "jp": "SE234",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001954",
+   "ptr": [
+    2198
+   ],
+   "jp": "VC016_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001964",
+   "ptr": [
+    2233
+   ],
+   "jp": "「お願い！　ホライゾンを助けて。トーリ君……！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001998",
+   "ptr": [
+    2308
+   ],
+   "jp": "VC001_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0019A8",
+   "ptr": [
+    2328,
+    2428,
+    2718,
+    2818,
+    2968,
+    3068,
+    3118,
+    3368,
+    3803
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0019B0",
+   "ptr": [
+    2343
+   ],
+   "jp": "「おいおいベルさん。ナメちゃいけねえ。\n　もとより俺は、そのつもりだぜ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:0019FC",
+   "ptr": [
+    2358
+   ],
+   "jp": "VC016_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001A0C",
+   "ptr": [
+    2393
+   ],
+   "jp": "「トーリ、君……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001A20",
+   "ptr": [
+    2408
+   ],
+   "jp": "VC001_000430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001A30",
+   "ptr": [
+    2443
+   ],
+   "jp": "「おう、そうだよー。トーリ君だよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001A58",
+   "ptr": [
+    2478
+   ],
+   "jp": "VC016_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001A68",
+   "ptr": [
+    2513
+   ],
+   "jp": "「あ、あのね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001A7C",
+   "ptr": [
+    2528
+   ],
+   "jp": "SE228",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001A84",
+   "ptr": [
+    2593
+   ],
+   "jp": "ev06_248_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001A90",
+   "ptr": [
+    2648
+   ],
+   "jp": "VC016_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001AA0",
+   "ptr": [
+    2683
+   ],
+   "jp": "「ちゃんと、私、大きくなって、る……よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001ACC",
+   "ptr": [
+    2698
+   ],
+   "jp": "VC001_000440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001ADC",
+   "ptr": [
+    2733
+   ],
+   "jp": "「ああ、衝撃的事実だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001AF4",
+   "ptr": [
+    2748
+   ],
+   "jp": "VC016_000310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001B04",
+   "ptr": [
+    2783
+   ],
+   "jp": "「だから、いつまでも、昔じゃない、から」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001B30",
+   "ptr": [
+    2798
+   ],
+   "jp": "VC001_000450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001B40",
+   "ptr": [
+    2833
+   ],
+   "jp": "「ああ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001B50",
+   "ptr": [
+    2948
+   ],
+   "jp": "VC001_000460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001B60",
+   "ptr": [
+    2983
+   ],
+   "jp": "「なあベルさん。ちょっとだけ訂正いいか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001B8C",
+   "ptr": [
+    2998
+   ],
+   "jp": "VC016_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001B9C",
+   "ptr": [
+    3033
+   ],
+   "jp": "「な、なに？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001BAC",
+   "ptr": [
+    3048
+   ],
+   "jp": "VC001_000470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001BBC",
+   "ptr": [
+    3083
+   ],
+   "jp": "「俺がベルさんの手を取るのは、\n　別に気遣ってじゃねえさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001BF8",
+   "ptr": [
+    3098
+   ],
+   "jp": "VC001_000480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001C08",
+   "ptr": [
+    3133
+   ],
+   "jp": "「ベルさん可愛いし、優しいから、\n　手を繋いでみたいのさ。……みんなもそうだろ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001C5C",
+   "ptr": [
+    3148
+   ],
+   "jp": "VC004_000115",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001C6C",
+   "ptr": [
+    3168
+   ],
+   "jp": "一同",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001C74",
+   "ptr": [
+    3183
+   ],
+   "jp": "「…Jud.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001C80",
+   "ptr": [
+    3278
+   ],
+   "jp": "VC022_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001C90",
+   "ptr": [
+    3298,
+    3593,
+    3693
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001CA0",
+   "ptr": [
+    3313
+   ],
+   "jp": "「……で、ホライゾンを助けに行くって、\n　どうする気なの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001CE0",
+   "ptr": [
+    3348
+   ],
+   "jp": "VC001_000490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001CF0",
+   "ptr": [
+    3383
+   ],
+   "jp": "「どう……って言われてもなあ、手詰まりなんだよな。\n　……おい、シロ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001D38",
+   "ptr": [
+    3458
+   ],
+   "jp": "M30",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001D3C",
+   "ptr": [
+    3473
+   ],
+   "jp": "VC005_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001D4C",
+   "ptr": [
+    3493,
+    3543,
+    3643,
+    3853,
+    3903,
+    3953,
+    4003,
+    4053
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001D58",
+   "ptr": [
+    3508
+   ],
+   "jp": "「……まあ、いいだろう。今、私達に必要なのは、\n　王や暫定議会に対する交渉役だ。\n　そのために、本多・正純をこちら側に引き込む」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001DD8",
+   "ptr": [
+    3523
+   ],
+   "jp": "VC005_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001DE8",
+   "ptr": [
+    3558
+   ],
+   "jp": "「教師オリオトライ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001E00",
+   "ptr": [
+    3573
+   ],
+   "jp": "VC022_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001E10",
+   "ptr": [
+    3608
+   ],
+   "jp": "「なに？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001E1C",
+   "ptr": [
+    3623
+   ],
+   "jp": "VC005_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001E2C",
+   "ptr": [
+    3658
+   ],
+   "jp": "「こういう状況でも\n　臨時生徒総会を開く方法がありますね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001E6C",
+   "ptr": [
+    3673
+   ],
+   "jp": "VC022_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001E7C",
+   "ptr": [
+    3708
+   ],
+   "jp": "「んー、一応あるわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001E94",
+   "ptr": [
+    3783
+   ],
+   "jp": "VC001_000500",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001EA4",
+   "ptr": [
+    3818
+   ],
+   "jp": "「へ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001EB0",
+   "ptr": [
+    3833
+   ],
+   "jp": "VC005_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001EC0",
+   "ptr": [
+    3868
+   ],
+   "jp": "「一般生徒だけで行える臨時生徒総会……、\n　その議題はただ一つ。権限者の不信任決議だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001F18",
+   "ptr": [
+    3883
+   ],
+   "jp": "VC005_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001F28",
+   "ptr": [
+    3918
+   ],
+   "jp": "「正純が来なければ副会長から解任し、\n　権限者不在とした上で臨時生徒総会を開く」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001F7C",
+   "ptr": [
+    3933
+   ],
+   "jp": "VC005_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001F8C",
+   "ptr": [
+    3968
+   ],
+   "jp": "「そして、来たならば、正式な生徒総会だ。\n　……どちらにしても、\n　私達は決断することになる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001FEC",
+   "ptr": [
+    3983
+   ],
+   "jp": "VC005_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:001FFC",
+   "ptr": [
+    4018
+   ],
+   "jp": "「ホライゾンと武蔵と極東と、\n　そして私達自身をどうするのかを」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:002040",
+   "ptr": [
+    4033
+   ],
+   "jp": "VC005_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_2_01.bin:002050",
+   "ptr": [
+    4068
+   ],
+   "jp": "「私の話は終わりだ。最後に何か言うことがあるか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

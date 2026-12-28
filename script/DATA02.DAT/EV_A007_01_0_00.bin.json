@@ -1,0 +1,988 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A007_01_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:000E9C",
+   "ptr": [
+    43
+   ],
+   "jp": "M23",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:000EA0",
+   "ptr": [
+    73,
+    1703,
+    3078
+   ],
+   "jp": "BG99_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:000EAC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:000EB8",
+   "ptr": [
+    318
+   ],
+   "jp": "VC003_000900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:000EC8",
+   "ptr": [
+    338,
+    478,
+    698,
+    1093,
+    2363,
+    2743,
+    2793,
+    2843,
+    2893,
+    2943,
+    3308,
+    3358,
+    3408,
+    3528,
+    3578,
+    3628,
+    3678
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:000ED0",
+   "ptr": [
+    353
+   ],
+   "jp": "（･･･く！　対論のつぶし合いを逆手にとられた！\n　一方的な不利だ･･･）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:000F18",
+   "ptr": [
+    368
+   ],
+   "jp": "VC061_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:000F28",
+   "ptr": [
+    388,
+    548,
+    598,
+    648,
+    1658,
+    3258,
+    3458
+   ],
+   "jp": "インノケンティウス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:000F3C",
+   "ptr": [
+    403
+   ],
+   "jp": "「本多・正純。歴史再現の誤差を認めろと言うのは、\n　自分と父親が襲名に失敗し、\n　それを『解釈』で救われなかったからか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:000FB8",
+   "ptr": [
+    458
+   ],
+   "jp": "VC003_000910",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:000FC8",
+   "ptr": [
+    493
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:000FD0",
+   "ptr": [
+    528
+   ],
+   "jp": "VC061_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:000FE0",
+   "ptr": [
+    563
+   ],
+   "jp": "「何しろお前、襲名しようとして男性化の手術を\n　受けつつも、途中で襲名がかなわなくなり･･･\n　胸とかないままなんだよなあ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:00105C",
+   "ptr": [
+    578
+   ],
+   "jp": "VC061_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:00106C",
+   "ptr": [
+    613
+   ],
+   "jp": "「性別は女のまま襲名を引きずって男の格好。\n　どうしてお前は、\n　人々の信頼を得るべきこの場に来た？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0010D4",
+   "ptr": [
+    628
+   ],
+   "jp": "VC061_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0010E4",
+   "ptr": [
+    663
+   ],
+   "jp": "「嘘ばかりのお前はそれがバレぬことをよしとし、\n　ただ人を動かすことに酔い、\n　襲名の権利に逆らいたいだけではないか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:00115C",
+   "ptr": [
+    678
+   ],
+   "jp": "VC003_000920",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:00116C",
+   "ptr": [
+    713
+   ],
+   "jp": "「私は別に･･･正体がバレぬことや、\n　人々を動かすことに酔ってなど･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0011B4",
+   "ptr": [
+    833,
+    2498
+   ],
+   "jp": "BG07_278",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0011C0",
+   "ptr": [
+    1003
+   ],
+   "jp": "VC001_000860",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0011D0",
+   "ptr": [
+    1023,
+    1143,
+    1558,
+    2113,
+    2163,
+    2213,
+    2263,
+    2313,
+    2678
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0011D8",
+   "ptr": [
+    1038
+   ],
+   "jp": "「おい、セージュン！　マジで女なのかよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001204",
+   "ptr": [
+    1073
+   ],
+   "jp": "VC003_000930",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001214",
+   "ptr": [
+    1108
+   ],
+   "jp": "「は？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001220",
+   "ptr": [
+    1123
+   ],
+   "jp": "VC001_000870",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001230",
+   "ptr": [
+    1158
+   ],
+   "jp": "「はい、確認でーす！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001248",
+   "ptr": [
+    1333
+   ],
+   "jp": "ev08_202_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001254",
+   "ptr": [
+    1368
+   ],
+   "jp": "ev08_202_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001260",
+   "ptr": [
+    1538
+   ],
+   "jp": "VC001_000880",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001270",
+   "ptr": [
+    1573
+   ],
+   "jp": "「チョ～～ォ女あ～！　ナイス貧乳～！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001298",
+   "ptr": [
+    1588
+   ],
+   "jp": "VC533_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0012A8",
+   "ptr": [
+    1608
+   ],
+   "jp": "一同",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0012B0",
+   "ptr": [
+    1623
+   ],
+   "jp": "「うおおおおおっ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0012C8",
+   "ptr": [
+    1638
+   ],
+   "jp": "VC061_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0012D8",
+   "ptr": [
+    1673
+   ],
+   "jp": "『また、戯言か？\n　話をそらさずいこうか。なぁ』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:00130C",
+   "ptr": [
+    2093
+   ],
+   "jp": "VC001_000890",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:00131C",
+   "ptr": [
+    2128
+   ],
+   "jp": "「ああ？　なあーに言ってんだオメエ！\n　さっきからオメエの言ってることは\n　全く訳が解らねえ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:00137C",
+   "ptr": [
+    2143
+   ],
+   "jp": "VC001_000900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:00138C",
+   "ptr": [
+    2178
+   ],
+   "jp": "「セージュンはな！\n　俺がやりたいことを、その答えを見つけてくれた！\n　やってやれないことはないってな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0013F8",
+   "ptr": [
+    2193
+   ],
+   "jp": "VC001_000910",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001408",
+   "ptr": [
+    2228
+   ],
+   "jp": "「それは俺が出せない答え、俺以外の、\n　誰にも出すことができない答えだ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001454",
+   "ptr": [
+    2243
+   ],
+   "jp": "VC001_000920",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001464",
+   "ptr": [
+    2278
+   ],
+   "jp": "「だから、俺はセージュンを支持する！\n　コイツだけが俺に答えをくれた！\n　それが俺にとってのコイツの絶対評価だ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0014D8",
+   "ptr": [
+    2293
+   ],
+   "jp": "VC001_000930",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0014E8",
+   "ptr": [
+    2328
+   ],
+   "jp": "「だから俺は絶対にコイツの！　コ！イ！ツ！の！\n　言ったことを絶対に支持する！　そう、絶対にだ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:00154C",
+   "ptr": [
+    2343
+   ],
+   "jp": "VC003_000940",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:00155C",
+   "ptr": [
+    2378
+   ],
+   "jp": "（……おいおい）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001570",
+   "ptr": [
+    2658
+   ],
+   "jp": "VC001_000940",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001580",
+   "ptr": [
+    2693
+   ],
+   "jp": "「セージュン、教えてくれ。ホライゾンを救うことで\n　生まれる、俺たち以外の他国の連中向けの利益って\n　あんのかな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0015F4",
+   "ptr": [
+    2708
+   ],
+   "jp": "M17",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0015F8",
+   "ptr": [
+    2723
+   ],
+   "jp": "VC003_000950",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001608",
+   "ptr": [
+    2758
+   ],
+   "jp": "「葵・トーリ。まず何よりも先に言っておく」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001634",
+   "ptr": [
+    2773
+   ],
+   "jp": "VC003_000960",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001644",
+   "ptr": [
+    2808
+   ],
+   "jp": "「各国との衝突は今後生じるだろうが、死なず、\n　死なせないように望み、協力し、力を尽くすことを\n　私たちは忘れてはならない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0016C0",
+   "ptr": [
+    2823
+   ],
+   "jp": "VC003_000970",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0016D0",
+   "ptr": [
+    2858
+   ],
+   "jp": "「政治も経済も教譜も、戦略や戦術や武装や交渉や\n　取引も全部使って、そうやって死に対する回避と\n　責任を皆で分担することを忘れるな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001754",
+   "ptr": [
+    2873
+   ],
+   "jp": "VC003_000980",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001764",
+   "ptr": [
+    2908
+   ],
+   "jp": "「全ての人がホライゾンを死なせずに済む。\n　それが世界共通となる第一の利益。そして他の利益、\n　大義名分の準備として……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0017E0",
+   "ptr": [
+    2923
+   ],
+   "jp": "VC003_000990",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0017F0",
+   "ptr": [
+    2958
+   ],
+   "jp": "「武蔵はこれより三河を併合し、そしてホライゾン・\n　アリアダストを救い出すことによって、\n　武蔵を極東の主権の中心とするために行動する」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001878",
+   "ptr": [
+    3238
+   ],
+   "jp": "VC061_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001888",
+   "ptr": [
+    3273
+   ],
+   "jp": "「居留地を見捨てるということか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0018AC",
+   "ptr": [
+    3288
+   ],
+   "jp": "VC003_001000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0018BC",
+   "ptr": [
+    3323
+   ],
+   "jp": "「見捨てない。故に武蔵は宣言する」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0018E0",
+   "ptr": [
+    3338
+   ],
+   "jp": "VC003_001010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0018F0",
+   "ptr": [
+    3373
+   ],
+   "jp": "「極東の各居留地を、一時的に独立自治都市とし、\n　内部での戦闘行為を禁じる中立の場所とする」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001950",
+   "ptr": [
+    3388
+   ],
+   "jp": "VC003_001020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001960",
+   "ptr": [
+    3423
+   ],
+   "jp": "「そして、武蔵自体は極東の主権としての\n　自律行動に入る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:00199C",
+   "ptr": [
+    3438
+   ],
+   "jp": "VC061_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0019AC",
+   "ptr": [
+    3473
+   ],
+   "jp": "「主権を持って支配から逃れ、何を望む？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0019D8",
+   "ptr": [
+    3508
+   ],
+   "jp": "VC003_001030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:0019E8",
+   "ptr": [
+    3543
+   ],
+   "jp": "「大罪武装の収拾による、末世の解明と解決だ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001A18",
+   "ptr": [
+    3558
+   ],
+   "jp": "VC003_001040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001A28",
+   "ptr": [
+    3593
+   ],
+   "jp": "「武蔵アリアダスト教導院代表、本田・正純は\n　ここに宣言する。武蔵は各国との戦闘行為を望まず、\n　末世解決の協力を求めるものであると！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001AB0",
+   "ptr": [
+    3608
+   ],
+   "jp": "VC003_001050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001AC0",
+   "ptr": [
+    3643
+   ],
+   "jp": "「しかし末世解決を障害し、大罪武装をめぐる抗争を\n　激化し、更には一人の少女の感情を奪い取ったままで\n　あるならば……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001B38",
+   "ptr": [
+    3658
+   ],
+   "jp": "VC003_001060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_01_0_00.bin:001B48",
+   "ptr": [
+    3693
+   ],
+   "jp": "「武蔵は校則法に基づき、学生間の相対をもって、\n　その対処に臨む！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

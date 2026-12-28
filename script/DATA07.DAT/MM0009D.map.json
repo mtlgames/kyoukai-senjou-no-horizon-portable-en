@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0009D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0009D.map:000020",
+   "ptr": [],
+   "jp": "対インノケンティウス",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0009D.map:000060",
+   "ptr": [],
+   "jp": "「トーリの策によって、正純は極東側としての\\n　交渉を開始する。そこに介入してきたのは\\n　聖連代表のK.P.A.Italia、\\n　教皇総長インノケンティウスであった。\\n　極東の今後とホライゾン奪還への大義名分を\\n　獲得するために正純は彼との交渉に臨む」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

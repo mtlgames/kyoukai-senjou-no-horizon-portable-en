@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0006D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0006D.map:000020",
+   "ptr": [],
+   "jp": "堺ボス\"三河からの怪異撃退\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0006D.map:000060",
+   "ptr": [],
+   "jp": "「三河近辺の地脈の乱れは、整調性の高い武蔵を\\n　怪異として追い、まとわりついてくる。\\n　艦外に来る怪異を禊祓せよ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

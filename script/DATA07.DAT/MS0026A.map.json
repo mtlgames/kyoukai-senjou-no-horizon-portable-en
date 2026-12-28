@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0026A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0026A.map:000020",
+   "ptr": [],
+   "jp": "通信手段の確保",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0026A.map:000060",
+   "ptr": [],
+   "jp": "「落下した輸送艦から、如何にして武蔵と連絡を\\n　つけるか。通神用の灯火の管理をしつつ、\\n　武蔵側にそれを伝えねばならない」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

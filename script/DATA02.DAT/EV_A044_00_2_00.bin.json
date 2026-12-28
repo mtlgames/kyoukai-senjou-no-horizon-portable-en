@@ -1,0 +1,313 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A044_00_2_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:0004F4",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:0004F8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG24_042",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:000504",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:000510",
+   "ptr": [
+    318
+   ],
+   "jp": "VC009_000760",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:000520",
+   "ptr": [
+    338,
+    473,
+    878,
+    1208
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:000528",
+   "ptr": [
+    353
+   ],
+   "jp": "（そろそろ修羅場ね！）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:000540",
+   "ptr": [
+    413
+   ],
+   "jp": "ev24_040_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:00054C",
+   "ptr": [
+    453
+   ],
+   "jp": "VC009_000770",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:00055C",
+   "ptr": [
+    488
+   ],
+   "jp": "「いくわよ！　徹夜モーーーーーード！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:000588",
+   "ptr": [
+    548
+   ],
+   "jp": "ev24_032",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:000594",
+   "ptr": [
+    588
+   ],
+   "jp": "VC083_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:0005A4",
+   "ptr": [
+    608,
+    658,
+    1013
+   ],
+   "jp": "ダッドリー",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:0005B0",
+   "ptr": [
+    623
+   ],
+   "jp": "「アーバレストの矢を追加！　一気にシメるわよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:0005E4",
+   "ptr": [
+    638
+   ],
+   "jp": "VC083_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:0005F4",
+   "ptr": [
+    673
+   ],
+   "jp": "「これで終わりね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:00060C",
+   "ptr": [
+    688
+   ],
+   "jp": "SE039",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:000614",
+   "ptr": [
+    858
+   ],
+   "jp": "VC009_000780",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:000624",
+   "ptr": [
+    893
+   ],
+   "jp": "「それはどうかしらね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:000640",
+   "ptr": [
+    953
+   ],
+   "jp": "ev24_074",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:00064C",
+   "ptr": [
+    993
+   ],
+   "jp": "VC083_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:00065C",
+   "ptr": [
+    1028
+   ],
+   "jp": "「…これは！　術式を展開するの！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:000684",
+   "ptr": [
+    1043,
+    1138
+   ],
+   "jp": "ev24_077",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:000690",
+   "ptr": [
+    1058
+   ],
+   "jp": "SE173",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:000698",
+   "ptr": [
+    1188
+   ],
+   "jp": "VC009_000790",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_00.bin:0006A8",
+   "ptr": [
+    1223
+   ],
+   "jp": "「Herrich！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

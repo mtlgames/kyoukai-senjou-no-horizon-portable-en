@@ -1,0 +1,152 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_60_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_60_4_00.bin:0002B0",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_60_4_00.bin:0002B4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_60_4_00.bin:0002C0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_60_4_00.bin:0002CC",
+   "ptr": [
+    243
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_60_4_00.bin:0002DC",
+   "ptr": [
+    258
+   ],
+   "jp": "「ハイ、そういうわけで、IZUMOの方に依頼が\n　あったらしくて、今回の仮想模造との試験戦闘の\n　モデルは点蔵とメアリになってるわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_60_4_00.bin:000360",
+   "ptr": [
+    398
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_60_4_00.bin:000368",
+   "ptr": [
+    413
+   ],
+   "jp": "「あら、点蔵様、私達もそういう分野で\n　エントリーされるようになったんですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_60_4_00.bin:0003B8",
+   "ptr": [
+    433,
+    603
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_60_4_00.bin:0003C0",
+   "ptr": [
+    448
+   ],
+   "jp": "「Jud.、武蔵の戦力として認められたということで\n　御座ろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_60_4_00.bin:000400",
+   "ptr": [
+    548
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_60_4_00.bin:000408",
+   "ptr": [
+    563
+   ],
+   "jp": "「──単にテンゾーぶちのめしたい\n　だけじゃないのかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_60_4_00.bin:000444",
+   "ptr": [
+    618
+   ],
+   "jp": "「お、思ってても誰も言わないであろう事を！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

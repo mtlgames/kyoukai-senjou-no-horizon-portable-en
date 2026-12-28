@@ -1,0 +1,321 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C015_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:000528",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:00052C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:000538",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:000544",
+   "ptr": [
+    243,
+    373,
+    408,
+    478,
+    533,
+    718,
+    808,
+    898
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:00054C",
+   "ptr": [
+    258
+   ],
+   "jp": "「宗茂殿ー。ちょっといいで御座ろうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:000574",
+   "ptr": [
+    338,
+    443,
+    608,
+    663,
+    753,
+    843,
+    953,
+    988
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:00057C",
+   "ptr": [
+    353
+   ],
+   "jp": "「──Jud.、一体何でしょうか、副長」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:0005A4",
+   "ptr": [
+    388
+   ],
+   "jp": "「先日の三河で速度勝負となったときの記録確認」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:0005D4",
+   "ptr": [
+    423
+   ],
+   "jp": "「拙者が負けた理由を確かにしたいと思って御座るが、\n　やはり宗茂殿が速かった、\n　という結論が濃厚で御座ってな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:000644",
+   "ptr": [
+    458
+   ],
+   "jp": "「私の術式は加速重視ですからね。\n　あのような短距離で零から始めると、確かに……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:000698",
+   "ptr": [
+    493
+   ],
+   "jp": "「あれは、どのような感じなので御座ろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:0006C4",
+   "ptr": [
+    548
+   ],
+   "jp": "「やはりこう、身を低くしてズギュウウウウン！\n　と？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:0006FC",
+   "ptr": [
+    623
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:00070C",
+   "ptr": [
+    678
+   ],
+   "jp": "「いえ、ちょっと違いますね。ズキュ──ウン！！\n　です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:000748",
+   "ptr": [
+    733
+   ],
+   "jp": "「ズキュ──ン！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:000760",
+   "ptr": [
+    768
+   ],
+   "jp": "「いえ、ズキュ──ウン！！　です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:000784",
+   "ptr": [
+    823
+   ],
+   "jp": "「ズキュ──ウン！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:00079C",
+   "ptr": [
+    858
+   ],
+   "jp": "「いえ、疑問に思ってはいけません。\n　感覚としては“宗茂ズキュ──ウン！！”」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:0007EC",
+   "ptr": [
+    913
+   ],
+   "jp": "「……これは勝てぬで御座るな！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:000810",
+   "ptr": [
+    968
+   ],
+   "jp": "「解って頂けましたか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:000828",
+   "ptr": [
+    1003
+   ],
+   "jp": "「武蔵副長、副長の加速術式は私のものとは違います。\n　得手不得手、あまり思い悩まぬようにするのも\n　兵法です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:000898",
+   "ptr": [
+    1163
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:00089C",
+   "ptr": [
+    1178
+   ],
+   "jp": "「宗茂様……、何て大人な」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:0008B8",
+   "ptr": [
+    1258
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_04.bin:0008C8",
+   "ptr": [
+    1273
+   ],
+   "jp": "「え？　そ、そうなんですの？　今の……、ええ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

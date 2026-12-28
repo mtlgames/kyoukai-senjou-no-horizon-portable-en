@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0314A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0314A.map:000020",
+   "ptr": [],
+   "jp": "学生ディベート大会、出場者募集",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0314A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで、学生の交渉術のレベルアップを\\n　目的に掲げたディベート大会に出場です。\\n　トーナメントを勝ち抜くことを頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

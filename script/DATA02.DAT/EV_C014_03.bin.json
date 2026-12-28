@@ -1,0 +1,432 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C014_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:0007C4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:0007C8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:0007D4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:0007E0",
+   "ptr": [
+    243,
+    298,
+    543,
+    598,
+    1108,
+    1198,
+    1253,
+    1478,
+    1628,
+    1778
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:0007E8",
+   "ptr": [
+    258
+   ],
+   "jp": "「──と、細部の調整もよし、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:00080C",
+   "ptr": [
+    313
+   ],
+   "jp": "「どうですか？\n　喜美、ミト、変なとこ、ありますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000844",
+   "ptr": [
+    393,
+    1573,
+    1873,
+    1928
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:00084C",
+   "ptr": [
+    408
+   ],
+   "jp": "「そうね……。\n　オパイが、以前よりも大きくなっているような……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000890",
+   "ptr": [
+    488,
+    883,
+    918
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:0008A0",
+   "ptr": [
+    503
+   ],
+   "jp": "「ええ、私にも、そんな風には見えて……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:0008CC",
+   "ptr": [
+    558
+   ],
+   "jp": "「い、いや、そんなことないですって。\n　錯覚！　錯覚ですって！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000910",
+   "ptr": [
+    613
+   ],
+   "jp": "「巫女服の色もありますから、\n　そういう風に見えるんだと思いますよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000958",
+   "ptr": [
+    693,
+    1348,
+    1723
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000964",
+   "ptr": [
+    708
+   ],
+   "jp": "「つまり、巫女服を着ればいいんですね！？\n　何処ですか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:0009A4",
+   "ptr": [
+    788
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:0009A8",
+   "ptr": [
+    803
+   ],
+   "jp": "「お、おちつこ、アデーレ。\n　浅間さん専用の、色、違う、し」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:0009E8",
+   "ptr": [
+    898
+   ],
+   "jp": "「そうですわね。一般用の巫女服は、\n　武蔵カラーから始まって、浅間神社の場合、\n　火属性系が本来の色に近い配色ですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000A60",
+   "ptr": [
+    933
+   ],
+   "jp": "「ただ、属性カラーは微妙に色が違いますわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000A8C",
+   "ptr": [
+    1073,
+    1143
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000A90",
+   "ptr": [
+    1088
+   ],
+   "jp": "「……火属性なのですか？\n　浅間は酒の神でもあったかと思うので、水かと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000ADC",
+   "ptr": [
+    1123
+   ],
+   "jp": "「水が主ですけど、由来では旦那が浮気の嫌疑を\n　かけてきたので、サクヤが身の証明のために産屋に\n　火ーつけて出産して見せた、というのがあるんです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000B70",
+   "ptr": [
+    1158
+   ],
+   "jp": "「成程……。旦那も大概ですが、嫁も大概という、\n　極東神話によくあるパターンですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000BC8",
+   "ptr": [
+    1213
+   ],
+   "jp": "「えーと、まあ、そんな感じです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000BEC",
+   "ptr": [
+    1268
+   ],
+   "jp": "「でも、色については、バイトでしっかり入るように\n　なるとパーソナルカラーが頂けますから、\n　そうして見るのもいいかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000C64",
+   "ptr": [
+    1363
+   ],
+   "jp": "「いや、うち、旧派なんで……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000C84",
+   "ptr": [
+    1443
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000C90",
+   "ptr": [
+    1458
+   ],
+   "jp": "「──ともあれ浅間様、\n　これで本来の正式装備というところですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000CD4",
+   "ptr": [
+    1493
+   ],
+   "jp": "「そうですね。防御側、インナースーツと\n　装甲回りはこれが正式基礎となります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000D24",
+   "ptr": [
+    1588
+   ],
+   "jp": "「フフ、じゃあ軽く祝って、\n　浅間の出来を奉納しておきましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000D68",
+   "ptr": [
+    1643
+   ],
+   "jp": "「え！？　い、いや、いいですよ。\n　見た目、あまり変わりませんし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000DAC",
+   "ptr": [
+    1738
+   ],
+   "jp": "「変わらないなんて、そんな……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000DD0",
+   "ptr": [
+    1793
+   ],
+   "jp": "「アデーレは落ち着きましょう。\n　喜美は、えーと、どうする気です？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000E18",
+   "ptr": [
+    1888
+   ],
+   "jp": "「あらあら、止める気が無くなってるのはいいことね。\n　──そうね、これから愚弟も呼んで、\n　ちょっとした舞と音楽の奉納」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_03.bin:000E90",
+   "ptr": [
+    1943
+   ],
+   "jp": "「私達の担当してる巫女が、\n　ちゃんとした正装を得たんだもの、\n　そのくらいしてもいいわよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C002_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:0004A0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:0004A4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_035r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:0004B0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:0004BC",
+   "ptr": [
+    303,
+    468,
+    503,
+    633,
+    668,
+    703,
+    738,
+    868,
+    903,
+    1088,
+    1123
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:0004C8",
+   "ptr": [
+    318
+   ],
+   "jp": "「さて皆様、今日は思い立ったのでホライゾン主催で\n　パーティです。ちなみに料理はトーリ様と浅間様が\n　メインで作られ、食材はミトツダイラ様からの供出で」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:000560",
+   "ptr": [
+    338
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:00056C",
+   "ptr": [
+    353
+   ],
+   "jp": "「お金掛からないからそれはそれでオッケーかなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:0005A0",
+   "ptr": [
+    433
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:0005B0",
+   "ptr": [
+    448
+   ],
+   "jp": "「ともあれいきなり降って湧いた話ですけど、\n　どういう流れなんですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:0005FC",
+   "ptr": [
+    483
+   ],
+   "jp": "「Jud.、今までいろいろと見て来て、\n　皆様との関係や、生活や職業、\n　そしてこれまでのことなど考えまして……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:00066C",
+   "ptr": [
+    518
+   ],
+   "jp": "「まあ、無理せず、自分のしたいようにしていくのが\n　いいだろうと、そう今は思ったもので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:0006C8",
+   "ptr": [
+    598
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:0006D0",
+   "ptr": [
+    613
+   ],
+   "jp": "「待て……。\n　今まで自分のしたいようにしてなかった\n　というのかYO……！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:000720",
+   "ptr": [
+    648
+   ],
+   "jp": "「Jud.、──発想の自由さ加減や、\n　気遣いという面でならば」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:000760",
+   "ptr": [
+    683
+   ],
+   "jp": "「まあ、ホライゾンも、それなりに気遣いや、\n　他者の邪魔になって“いらなくなる”ことを\n　恐れていたと、いうべきでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:0007DC",
+   "ptr": [
+    718
+   ],
+   "jp": "「ただまあ、世の中には邪魔以外の何ものでも無いのに\n　必要とされたりする人もいますし、\n　その人を必要とする人もいたりで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:000858",
+   "ptr": [
+    753
+   ],
+   "jp": "「だったら、そういう中にただ置かれるのではなく、\n　包括して、中に入っていくように自由であれかし、\n　と、そんなところでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:0008DC",
+   "ptr": [
+    833
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:0008E4",
+   "ptr": [
+    848
+   ],
+   "jp": "「フフ、随分と語るわねえ、ホライゾン。\n　それってまだまだ、自分の考えがまとまってないって\n　証拠でしょ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:000950",
+   "ptr": [
+    883
+   ],
+   "jp": "「Jud.、まとめていくのはこれからです。\n　ゆえに──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:000988",
+   "ptr": [
+    918
+   ],
+   "jp": "「皆様、これからも宜しくお願いいたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:0009B4",
+   "ptr": [
+    958
+   ],
+   "jp": "全員",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:0009BC",
+   "ptr": [
+    973
+   ],
+   "jp": "「──Jud.！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:0009CC",
+   "ptr": [
+    1053
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:0009D4",
+   "ptr": [
+    1068
+   ],
+   "jp": "「さあ、御料理出来ましたよ？\n　ミト、銀鎖で運んで下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:000A10",
+   "ptr": [
+    1103
+   ],
+   "jp": "「賑やかになりますね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_10.bin:000A2C",
+   "ptr": [
+    1138
+   ],
+   "jp": "「──あ、その料理はホライゾンの頼んだものです。\n　一番に切り分けるのはお任せを」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

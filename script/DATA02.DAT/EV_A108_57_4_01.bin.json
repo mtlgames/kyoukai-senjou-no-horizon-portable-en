@@ -1,0 +1,215 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A108_57_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_01.bin:0003F0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_01.bin:0003F4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_01.bin:000400",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_01.bin:00040C",
+   "ptr": [
+    243,
+    298,
+    448,
+    758,
+    948
+   ],
+   "jp": "フアナ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_01.bin:000414",
+   "ptr": [
+    258
+   ],
+   "jp": "「成程……、まだまだ私も未熟ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_01.bin:00043C",
+   "ptr": [
+    313
+   ],
+   "jp": "「今回はいい勉強になりました。\n　また、諸処の調整など行ったら、\n　御相手を御願いいたします。宜しいですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_01.bin:0004AC",
+   "ptr": [
+    393
+   ],
+   "jp": "御広敷",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_01.bin:0004B4",
+   "ptr": [
+    408
+   ],
+   "jp": "「はあ、まあ、ババ……、ああ、\n　まあ国の建前上、いいですよ、ええ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_01.bin:0004FC",
+   "ptr": [
+    463
+   ],
+   "jp": "「ババ……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_01.bin:00050C",
+   "ptr": [
+    543
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_01.bin:000514",
+   "ptr": [
+    558
+   ],
+   "jp": "「あ！　ええ、ババーンとオッケー！\n　そういうことですよ！　ええ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_01.bin:00055C",
+   "ptr": [
+    703
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_01.bin:000560",
+   "ptr": [
+    718
+   ],
+   "jp": "「……ではフアナ様、またいつか、\n　ラーメン奢って頂けると嬉しいです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_01.bin:0005A8",
+   "ptr": [
+    773
+   ],
+   "jp": "「誾、……もうちょっと、\n　いい回想を御願いしますね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_01.bin:0005E4",
+   "ptr": [
+    893
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_01.bin:0005EC",
+   "ptr": [
+    908
+   ],
+   "jp": "「副会長！　誾さんにラーメン奢ったのは本当ですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_57_4_01.bin:000620",
+   "ptr": [
+    963
+   ],
+   "jp": "「……立花・宗茂？　少し、\n　誾に喋りすぎだと言っておいて下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

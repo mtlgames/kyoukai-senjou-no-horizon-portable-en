@@ -1,0 +1,475 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A040_00_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000550",
+   "ptr": [
+    43
+   ],
+   "jp": "M06",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000554",
+   "ptr": [
+    73
+   ],
+   "jp": "BG21_068_078",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000564",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000570",
+   "ptr": [
+    298
+   ],
+   "jp": "VC249_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000580",
+   "ptr": [
+    318,
+    418,
+    538,
+    658,
+    778,
+    873
+   ],
+   "jp": "利家",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000588",
+   "ptr": [
+    333
+   ],
+   "jp": "「――一つ聞きたい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:0005A0",
+   "ptr": [
+    348
+   ],
+   "jp": "VC003_002180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:0005B0",
+   "ptr": [
+    368,
+    488,
+    608,
+    728,
+    1148,
+    1248
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:0005B8",
+   "ptr": [
+    383
+   ],
+   "jp": "「なんだ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:0005C8",
+   "ptr": [
+    398
+   ],
+   "jp": "VC249_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:0005D8",
+   "ptr": [
+    433
+   ],
+   "jp": "「“アヴァロン”に行ったことはあるかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000604",
+   "ptr": [
+    468
+   ],
+   "jp": "VC003_002190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000614",
+   "ptr": [
+    503
+   ],
+   "jp": "「……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000620",
+   "ptr": [
+    518
+   ],
+   "jp": "VC249_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000630",
+   "ptr": [
+    553
+   ],
+   "jp": "「知っていても見たことがない、\n　……というところだね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:00066C",
+   "ptr": [
+    588
+   ],
+   "jp": "VC003_002200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:00067C",
+   "ptr": [
+    623
+   ],
+   "jp": "「……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000688",
+   "ptr": [
+    638
+   ],
+   "jp": "VC249_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000698",
+   "ptr": [
+    673
+   ],
+   "jp": "「Tes.、\n　じゃあ――、まだその程度ということだよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:0006D0",
+   "ptr": [
+    708
+   ],
+   "jp": "VC003_002210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:0006E0",
+   "ptr": [
+    743
+   ],
+   "jp": "「何がだ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:0006F0",
+   "ptr": [
+    758
+   ],
+   "jp": "VC249_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000700",
+   "ptr": [
+    793
+   ],
+   "jp": "「まだまだ君達は全てを知らない。ぐるぐるぐるぐる、\n　ただ極東の上を回っていただけだ。\n　ヴェストファーレンは、さぞ遠くにあることだろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:00078C",
+   "ptr": [
+    808
+   ],
+   "jp": "SE172",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000794",
+   "ptr": [
+    853
+   ],
+   "jp": "VC249_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:0007A4",
+   "ptr": [
+    888
+   ],
+   "jp": "「さよなら。妖精女王。\n　そして、良い戦争を、――まだ何も知らぬ者達よ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:0007F0",
+   "ptr": [
+    963
+   ],
+   "jp": "BG20_161",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:0007FC",
+   "ptr": [
+    1058
+   ],
+   "jp": "VC070_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:00080C",
+   "ptr": [
+    1078,
+    1198,
+    1298
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000818",
+   "ptr": [
+    1093
+   ],
+   "jp": "「ふむ、去ったか。では、武蔵の副会長よ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000844",
+   "ptr": [
+    1128
+   ],
+   "jp": "VC003_002220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000854",
+   "ptr": [
+    1163
+   ],
+   "jp": "「――Jud.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000864",
+   "ptr": [
+    1178
+   ],
+   "jp": "VC070_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000874",
+   "ptr": [
+    1213
+   ],
+   "jp": "「傭兵王との雇用契約は解消された。\n　かくなる上は是非もない。武蔵の英国艦隊への提供を\n　受けるとしよう。――それでいいな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:0008F4",
+   "ptr": [
+    1228
+   ],
+   "jp": "VC003_002230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000904",
+   "ptr": [
+    1263
+   ],
+   "jp": "「Jud.、妖精女王」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000918",
+   "ptr": [
+    1278
+   ],
+   "jp": "VC070_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A040_00_0_01.bin:000928",
+   "ptr": [
+    1313
+   ],
+   "jp": "「これにて、今宵の宴は終了だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

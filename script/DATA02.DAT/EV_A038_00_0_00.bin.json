@@ -1,0 +1,596 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A038_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000624",
+   "ptr": [
+    43
+   ],
+   "jp": "M06",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000628",
+   "ptr": [
+    73
+   ],
+   "jp": "BG20_161",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000634",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000640",
+   "ptr": [
+    238
+   ],
+   "jp": "VC083_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000650",
+   "ptr": [
+    258
+   ],
+   "jp": "ダッドリー",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:00065C",
+   "ptr": [
+    273
+   ],
+   "jp": "「ではこれより、\n　英国、極東武蔵の、教導院間会議を執り行う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:00069C",
+   "ptr": [
+    398
+   ],
+   "jp": "VC003_001920",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:0006AC",
+   "ptr": [
+    418,
+    578,
+    628,
+    678,
+    1018,
+    1088,
+    1138,
+    1208,
+    1258
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:0006B4",
+   "ptr": [
+    433
+   ],
+   "jp": "「では、どちらから要求を？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:0006D4",
+   "ptr": [
+    508
+   ],
+   "jp": "VC070_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:0006E4",
+   "ptr": [
+    528,
+    748,
+    798,
+    848,
+    898,
+    1328
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:0006F0",
+   "ptr": [
+    543
+   ],
+   "jp": "「Tes.、どちらでも大差はあるまい。\n　武蔵の出港を許可するかどうか。\n　すべてはそこに集約するだろうからな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:00075C",
+   "ptr": [
+    558
+   ],
+   "jp": "VC003_001930",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:00076C",
+   "ptr": [
+    593
+   ],
+   "jp": "「Jud.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000778",
+   "ptr": [
+    608
+   ],
+   "jp": "VC003_001940",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000788",
+   "ptr": [
+    643
+   ],
+   "jp": "「武蔵は現在、独立した国家として、\n　大罪武装の回収と、末世解決に向けて動いている」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:0007E0",
+   "ptr": [
+    658
+   ],
+   "jp": "VC003_001950",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:0007F0",
+   "ptr": [
+    693
+   ],
+   "jp": "「これは各国の利益となることで、武蔵の方針だ。\n　よって、武蔵の出港許可をいただきたい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:00084C",
+   "ptr": [
+    728
+   ],
+   "jp": "VC070_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:00085C",
+   "ptr": [
+    763
+   ],
+   "jp": "「だめだ。その方針は英国の意志を阻害する。\n　歴史再現に任せておけば、\n　ヴェストファーレン会議は自然と起きるのだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:0008D0",
+   "ptr": [
+    778
+   ],
+   "jp": "VC070_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:0008E0",
+   "ptr": [
+    813
+   ],
+   "jp": "「ならば、そこに各国が\n　大罪武装を持ってくればいいではないか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000924",
+   "ptr": [
+    828
+   ],
+   "jp": "VC070_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000934",
+   "ptr": [
+    863
+   ],
+   "jp": "「もしそれまでに大罪武装の回収を行えば、\n　各国の戦力バランスが崩れ、\n　歴史再現に遅れが生じる可能性がある」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:0009A4",
+   "ptr": [
+    878
+   ],
+   "jp": "VC070_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:0009B4",
+   "ptr": [
+    913
+   ],
+   "jp": "「どう考えても、こちらのほうが効率がいい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:0009E0",
+   "ptr": [
+    928
+   ],
+   "jp": "VC042_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:0009F0",
+   "ptr": [
+    948
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:0009FC",
+   "ptr": [
+    963
+   ],
+   "jp": "『うっわ超正論！　腹立つ～！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000A1C",
+   "ptr": [
+    998
+   ],
+   "jp": "VC003_001960",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000A2C",
+   "ptr": [
+    1033
+   ],
+   "jp": "「しかし、武蔵はその温情に甘えるわけにはいかない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000A60",
+   "ptr": [
+    1068
+   ],
+   "jp": "VC003_001970",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000A70",
+   "ptr": [
+    1103
+   ],
+   "jp": "「極東は、三河争乱以降、姫ホライゾンを君主とし、\n　主権を有した独立国家を名乗っているが…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000AD0",
+   "ptr": [
+    1118
+   ],
+   "jp": "VC003_001980",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000AE0",
+   "ptr": [
+    1153
+   ],
+   "jp": "「その君主であるホライゾン・アリアダストは己の\n　感情を大罪武装の材料として使われている。よって、\n　大罪武装の回収は、君主の不備をなくす為である」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000B74",
+   "ptr": [
+    1188
+   ],
+   "jp": "VC003_001990",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000B84",
+   "ptr": [
+    1223
+   ],
+   "jp": "「だから、ヴェストファーレン会議に大罪武装を\n　持ち寄ればいいという考えには同意できない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000BE0",
+   "ptr": [
+    1238
+   ],
+   "jp": "VC003_002000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000BF0",
+   "ptr": [
+    1273
+   ],
+   "jp": "「私たちは大罪武装を回収し、主権を確立し、\n　末世解決をもって、他国と等しい地位につく。\n　それがヴェストファーレンの場だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000C6C",
+   "ptr": [
+    1308
+   ],
+   "jp": "VC070_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000C7C",
+   "ptr": [
+    1343
+   ],
+   "jp": "「ならば、極東は、聖連の暫定支配を覆し、\n　神州を支配しなおすつもりということか。\n　それも、１６０年前の重奏統合争乱を忘れて、だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000D00",
+   "ptr": [
+    1403
+   ],
+   "jp": "ev20_187",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000D0C",
+   "ptr": [
+    1443
+   ],
+   "jp": "VC062_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000D1C",
+   "ptr": [
+    1463
+   ],
+   "jp": "ガリレオ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000D28",
+   "ptr": [
+    1478
+   ],
+   "jp": "「独立をうたうとは…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000D44",
+   "ptr": [
+    1493
+   ],
+   "jp": "VC061_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000D54",
+   "ptr": [
+    1513
+   ],
+   "jp": "インノケンティウス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A038_00_0_00.bin:000D68",
+   "ptr": [
+    1528
+   ],
+   "jp": "「ふん、小娘め…。\n　さあ、そこからどう話を進めるつもりだ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

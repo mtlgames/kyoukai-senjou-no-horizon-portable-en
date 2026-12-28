@@ -1,0 +1,247 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C008_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:000370",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:000374",
+   "ptr": [
+    73
+   ],
+   "jp": "BG00_004_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:000380",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:00038C",
+   "ptr": [
+    243,
+    373,
+    443,
+    533,
+    623,
+    713,
+    748
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:000394",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、黒嬢のライセンス生産分が出来た、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:0003C4",
+   "ptr": [
+    338,
+    408,
+    478,
+    568,
+    658,
+    783,
+    818
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:0003CC",
+   "ptr": [
+    353
+   ],
+   "jp": "「ほぼ完全にコピー出来たと思うけど、\n　まだ調整は必要だろうさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:000414",
+   "ptr": [
+    388
+   ],
+   "jp": "「持った感じ、\n　バランスもいつも通りだから大丈夫っしょ。\n　ありがと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:00045C",
+   "ptr": [
+    423
+   ],
+   "jp": "「すぐ飛ぶかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:000470",
+   "ptr": [
+    458
+   ],
+   "jp": "「当然！　やっぱり飛んでナンボの魔女だと思うし。\n　プルーフとれてるんでしょ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:0004C4",
+   "ptr": [
+    493
+   ],
+   "jp": "「Jud.、そこらは登録も抜かり無いさ。\n　行くなら表の射出台な。今は武神出てないから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:00051C",
+   "ptr": [
+    548
+   ],
+   "jp": "「間違えて打ち出されたりしないよねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:000544",
+   "ptr": [
+    583
+   ],
+   "jp": "「そのくらいの小物だと派手に吹っ飛ぶだろうさねえ。\n　──だけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:00058C",
+   "ptr": [
+    638
+   ],
+   "jp": "「え？　何？　マサやん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:0005A8",
+   "ptr": [
+    673
+   ],
+   "jp": "「武蔵だって飛んでるだろうし、翼もあるだろうにさ。\n　──何でそんなに箒で飛ぶのが好きなんかい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:00060C",
+   "ptr": [
+    728
+   ],
+   "jp": "「んー。いろいろあるけど、いろいろあるから、\n　そこらへんは秘密かなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:000658",
+   "ptr": [
+    763
+   ],
+   "jp": "「とりあえずは、ナイちゃんにとっては、\n　箒で飛ぶ事でいろいろ掴んできたしね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:0006A8",
+   "ptr": [
+    798
+   ],
+   "jp": "「成程ねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_02.bin:0006BC",
+   "ptr": [
+    833
+   ],
+   "jp": "「ま、解るようで解らんが、無茶して壊したら\n　機関部持ち込みな。また飛べるようにしてやるさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

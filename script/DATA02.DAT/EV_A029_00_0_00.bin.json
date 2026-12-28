@@ -1,0 +1,610 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A029_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000A80",
+   "ptr": [
+    43
+   ],
+   "jp": "SE196",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000A88",
+   "ptr": [
+    78
+   ],
+   "jp": "M24",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000A8C",
+   "ptr": [
+    108
+   ],
+   "jp": "BG15_149",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000A98",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000AA4",
+   "ptr": [
+    273
+   ],
+   "jp": "VC024_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000AB4",
+   "ptr": [
+    293
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000AC0",
+   "ptr": [
+    308
+   ],
+   "jp": "「輸送艦の皆様、着陸安全地点を確認致しました。\n　英国第四階層、海岸部と判断できます。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000B24",
+   "ptr": [
+    398,
+    1188
+   ],
+   "jp": "BG15_158",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000B30",
+   "ptr": [
+    453,
+    1243,
+    2308
+   ],
+   "jp": "Tn018_20a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000B3C",
+   "ptr": [
+    493
+   ],
+   "jp": "VC018_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000B4C",
+   "ptr": [
+    513,
+    648,
+    798,
+    1303,
+    1753,
+    1968,
+    2448,
+    2578,
+    2628
+   ],
+   "jp": "傷有り",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000B54",
+   "ptr": [
+    528
+   ],
+   "jp": "「！！　船の落下地点に子供が！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000B78",
+   "ptr": [
+    588
+   ],
+   "jp": "ev15_154",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000B84",
+   "ptr": [
+    628
+   ],
+   "jp": "VC018_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000B94",
+   "ptr": [
+    663
+   ],
+   "jp": "「助けないと…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000BA8",
+   "ptr": [
+    778
+   ],
+   "jp": "VC018_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000BB8",
+   "ptr": [
+    813
+   ],
+   "jp": "「聖霊術で船の軌道を変える！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000BD8",
+   "ptr": [
+    903
+   ],
+   "jp": "BG15_160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000BE4",
+   "ptr": [
+    1003
+   ],
+   "jp": "VC006_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000BF4",
+   "ptr": [
+    1023,
+    1423,
+    1703,
+    2018,
+    2203
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000BFC",
+   "ptr": [
+    1038
+   ],
+   "jp": "「あの力は…！\n　まずいでござる！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000C24",
+   "ptr": [
+    1283
+   ],
+   "jp": "VC018_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000C34",
+   "ptr": [
+    1318
+   ],
+   "jp": "「今だ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000C40",
+   "ptr": [
+    1403
+   ],
+   "jp": "VC006_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000C50",
+   "ptr": [
+    1438
+   ],
+   "jp": "「やめるでござる！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000C68",
+   "ptr": [
+    1453
+   ],
+   "jp": "SE051",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000C70",
+   "ptr": [
+    1643
+   ],
+   "jp": "ev15_169",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000C7C",
+   "ptr": [
+    1683
+   ],
+   "jp": "VC006_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000C8C",
+   "ptr": [
+    1718
+   ],
+   "jp": "「大丈夫でござるか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000CA4",
+   "ptr": [
+    1733
+   ],
+   "jp": "VC018_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000CB4",
+   "ptr": [
+    1768
+   ],
+   "jp": "「なんてことをしてくれた！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000CD4",
+   "ptr": [
+    1828
+   ],
+   "jp": "ev15_175",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000CE0",
+   "ptr": [
+    1868
+   ],
+   "jp": "SE243",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000CE8",
+   "ptr": [
+    1948
+   ],
+   "jp": "VC018_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000CF8",
+   "ptr": [
+    1983
+   ],
+   "jp": "「あそこにはまだ子供たちが…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000D1C",
+   "ptr": [
+    1998
+   ],
+   "jp": "VC006_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000D2C",
+   "ptr": [
+    2033
+   ],
+   "jp": "「よく見るでござるよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000D48",
+   "ptr": [
+    2093
+   ],
+   "jp": "ev15_179",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000D54",
+   "ptr": [
+    2133
+   ],
+   "jp": "VC010_000480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000D64",
+   "ptr": [
+    2153
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000D74",
+   "ptr": [
+    2168
+   ],
+   "jp": "「子供達は、無事ですわ！\n　ちゃんと救っております！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000DAC",
+   "ptr": [
+    2183
+   ],
+   "jp": "VC006_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000DBC",
+   "ptr": [
+    2218
+   ],
+   "jp": "「よかったでござるな…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000DD8",
+   "ptr": [
+    2428
+   ],
+   "jp": "VC018_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000DE8",
+   "ptr": [
+    2463
+   ],
+   "jp": "「あ、あの…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000DF8",
+   "ptr": [
+    2558
+   ],
+   "jp": "VC018_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000E08",
+   "ptr": [
+    2593
+   ],
+   "jp": "「…え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000E14",
+   "ptr": [
+    2608
+   ],
+   "jp": "VC018_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_0_00.bin:000E24",
+   "ptr": [
+    2643
+   ],
+   "jp": "「いない…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

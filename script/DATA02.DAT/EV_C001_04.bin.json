@@ -1,0 +1,274 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C001_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:0004A8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:0004AC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_264",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:0004B8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:0004C4",
+   "ptr": [
+    303,
+    718,
+    753,
+    1038
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:0004CC",
+   "ptr": [
+    318
+   ],
+   "jp": "「学長先生ー。何か“武蔵”から聞いたんだけど、\n　俺達、結構欧州航路回ってるんだって？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:000528",
+   "ptr": [
+    338
+   ],
+   "jp": "酒井",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:000530",
+   "ptr": [
+    353
+   ],
+   "jp": "「ああ、回ってるというか、転々としてるっていうか、\n　な。まあ、事情が事情だ。こういう流れで\n　力蓄えたりってのもありだと思うよ、俺は」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:0005B8",
+   "ptr": [
+    433
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:0005C4",
+   "ptr": [
+    448
+   ],
+   "jp": "「私どもとしましても、あまり時期を開けずに\n　同じ航路を行くことが多くなるので航行が\n　楽ではあります。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:000638",
+   "ptr": [
+    528
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:000640",
+   "ptr": [
+    543
+   ],
+   "jp": "「だけどさあ、倉庫関係とか、欧州以外のもの搭載する\n　専用スペースがデッドになっちゃって、\n　勿体なくないかい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:0006B0",
+   "ptr": [
+    623
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:0006B8",
+   "ptr": [
+    638
+   ],
+   "jp": "「うちとしても、三河より東の浅間系列などを、\n　通神以外で補助したいんですけどね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:000710",
+   "ptr": [
+    733
+   ],
+   "jp": "「あー、すまね、結局ここら、\n　俺の指示の部分もあるしなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:000750",
+   "ptr": [
+    768
+   ],
+   "jp": "「ネイトも、水戸の方行って納豆食いたいよな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:000780",
+   "ptr": [
+    848
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:000790",
+   "ptr": [
+    863
+   ],
+   "jp": "「し、心配ではありますけど、\n　後半は関係有りませんのよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:0007D0",
+   "ptr": [
+    943
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:0007DC",
+   "ptr": [
+    958
+   ],
+   "jp": "「でもまあ、大罪武装の云々もありますが、\n　その前の安全確保というところでしょうか。\n　下準備としては有りなものでしょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:000858",
+   "ptr": [
+    1053
+   ],
+   "jp": "「焦ったら負けか。だったらまあ、\n　こういうの繰り返して行って、\n　得られるものを得ていく感じかなー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:0008C0",
+   "ptr": [
+    1133
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_04.bin:0008C8",
+   "ptr": [
+    1148
+   ],
+   "jp": "「フフ、気負わずに行きなさいよ？\n　まだまだ先は長いんだから。──ね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

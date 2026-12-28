@@ -1,0 +1,517 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A028_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:0006B8",
+   "ptr": [
+    43
+   ],
+   "jp": "M17",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:0006BC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG15_149",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:0006C8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:0006D4",
+   "ptr": [
+    198
+   ],
+   "jp": "BG14_251",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:0006E0",
+   "ptr": [
+    293
+   ],
+   "jp": "BG14_252",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:0006EC",
+   "ptr": [
+    333
+   ],
+   "jp": "　\n　　　　　　　　　　　英国\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:00070C",
+   "ptr": [
+    488
+   ],
+   "jp": "VC024_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:00071C",
+   "ptr": [
+    508
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000728",
+   "ptr": [
+    523
+   ],
+   "jp": "「本艦武蔵はこれより、英国領海圏内に入り、\n　英国側の指示船に従い周回いたします。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000788",
+   "ptr": [
+    538
+   ],
+   "jp": "VC074_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000798",
+   "ptr": [
+    558,
+    608,
+    658,
+    708
+   ],
+   "jp": "グレイスの声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:0007A8",
+   "ptr": [
+    573
+   ],
+   "jp": "『こちら英国所属、護衛艦“グラニュエール”、\n　艦長グレイス・オマリ』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:0007F0",
+   "ptr": [
+    588
+   ],
+   "jp": "VC074_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000800",
+   "ptr": [
+    623
+   ],
+   "jp": "『…妖精女王のトランプとして警告する！\n　当艦は貴艦の即座停止を命令する！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000850",
+   "ptr": [
+    638
+   ],
+   "jp": "VC074_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000860",
+   "ptr": [
+    673
+   ],
+   "jp": "『貴艦は\n　トレス・エスパニア及び聖連との関係が不透明であり、\n　さらに、英国、極東間での協調を得ていない』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:0008CC",
+   "ptr": [
+    688
+   ],
+   "jp": "VC074_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:0008DC",
+   "ptr": [
+    723
+   ],
+   "jp": "『即座の停止を行わないならば、\n　英国は貴艦の停止を実力行使する』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000920",
+   "ptr": [
+    738
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000928",
+   "ptr": [
+    773
+   ],
+   "jp": "Tf026_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000934",
+   "ptr": [
+    828
+   ],
+   "jp": "VC026_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000944",
+   "ptr": [
+    848
+   ],
+   "jp": "“品川”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000950",
+   "ptr": [
+    863
+   ],
+   "jp": "『敵襲！　数四！\n　識別は英国オクスフォード教導院、\n　生徒会、総長連合、トランプです！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:0009AC",
+   "ptr": [
+    1018
+   ],
+   "jp": "BG14_272",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:0009B8",
+   "ptr": [
+    1118
+   ],
+   "jp": "VC083_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:0009C8",
+   "ptr": [
+    1138
+   ],
+   "jp": "ダッドリー",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:0009D4",
+   "ptr": [
+    1153
+   ],
+   "jp": "「トランプ、１０の一人、\n　オクスフォード教導院・副長、\n　ロバート・ダッドリーよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000A28",
+   "ptr": [
+    1228
+   ],
+   "jp": "VC082_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000A38",
+   "ptr": [
+    1248
+   ],
+   "jp": "セシル",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000A40",
+   "ptr": [
+    1263
+   ],
+   "jp": "「１０のひとりー。\n　ふくかいちょー、うぃりあむ・せしるー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000A80",
+   "ptr": [
+    1398
+   ],
+   "jp": "VC009_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000A90",
+   "ptr": [
+    1418,
+    1538,
+    1658
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000A98",
+   "ptr": [
+    1433
+   ],
+   "jp": "「まさか英国文科系部活の盟主、\n　アスリート詩人、ベン・ジョンソンが来るなんて･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000AEC",
+   "ptr": [
+    1448
+   ],
+   "jp": "VC081_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000AFC",
+   "ptr": [
+    1468,
+    1588
+   ],
+   "jp": "ジョンソン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000B08",
+   "ptr": [
+    1483
+   ],
+   "jp": "「You、トランプは私の発案でね。\n　なるべく関わっていたいのさ。\n　だから今日は、私の秘蔵っ子でもある･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000B74",
+   "ptr": [
+    1518
+   ],
+   "jp": "VC009_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000B84",
+   "ptr": [
+    1553
+   ],
+   "jp": "「英国で今最も人気のある作家、\n　シェイクスピアとは思えないわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000BC8",
+   "ptr": [
+    1568
+   ],
+   "jp": "VC081_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000BD8",
+   "ptr": [
+    1603
+   ],
+   "jp": "「宝石とはまさに箱の中にあるものだ、違うかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000C0C",
+   "ptr": [
+    1638
+   ],
+   "jp": "VC009_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A028_00_0_00.bin:000C1C",
+   "ptr": [
+    1673
+   ],
+   "jp": "「噛ませ犬にはならないようにしないとね･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

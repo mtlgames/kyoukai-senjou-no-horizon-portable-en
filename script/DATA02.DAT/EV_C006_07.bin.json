@@ -1,0 +1,234 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C006_07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:000360",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:000364",
+   "ptr": [
+    73
+   ],
+   "jp": "BG26_401",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:000370",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:00037C",
+   "ptr": [
+    303,
+    408,
+    498,
+    658,
+    768
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:000384",
+   "ptr": [
+    318
+   ],
+   "jp": "「点蔵様、お揃いのままで\n　随分と過ごしましたね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:0003B8",
+   "ptr": [
+    338,
+    373,
+    443,
+    533,
+    568,
+    603,
+    713,
+    803
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:0003C0",
+   "ptr": [
+    353
+   ],
+   "jp": "「見事というか何というか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:0003DC",
+   "ptr": [
+    388
+   ],
+   "jp": "「……自分が英国女子制服を\n　着るわけにもいかんで御座るから、\n　お揃いとなると、こうで御座ろうなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:000448",
+   "ptr": [
+    423
+   ],
+   "jp": "「口調もお揃いでいいで御座る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:00046C",
+   "ptr": [
+    458
+   ],
+   "jp": "「それで大丈夫ですよ。\n　メアリ様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:000494",
+   "ptr": [
+    513
+   ],
+   "jp": "「まあ……。\n　忍者とは、そんなことも\n　出来るんですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:0004D0",
+   "ptr": [
+    548
+   ],
+   "jp": "「驚いたで御座るかな？\n　メアリ殿、忍者の道は厳しく御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:000510",
+   "ptr": [
+    583
+   ],
+   "jp": "「が、その一方で、いろいろと出来て\n　面白いものでも御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:000550",
+   "ptr": [
+    618
+   ],
+   "jp": "「メアリ殿が、そうやって\n　こちらのことへの理解を深めてくださるのは、\n　何とも贅沢な事で御座るなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:0005BC",
+   "ptr": [
+    673
+   ],
+   "jp": "「ふふ、でしたら、今の私を\n　点蔵様はものすごく深く理解している\n　ことになりますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:000614",
+   "ptr": [
+    728
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:000624",
+   "ptr": [
+    783
+   ],
+   "jp": "「……贅沢で御座る。\n　そうですね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_07.bin:00064C",
+   "ptr": [
+    818
+   ],
+   "jp": "「ええと、こっちの側からは、\n　勿体ないと、そういうべきで\n　御座るなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

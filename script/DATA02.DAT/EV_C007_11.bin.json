@@ -1,0 +1,541 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C007_11.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000ACC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000AD0",
+   "ptr": [
+    58
+   ],
+   "jp": "SE198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000AD8",
+   "ptr": [
+    108
+   ],
+   "jp": "BG99_002",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000AE4",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000AF0",
+   "ptr": [
+    338,
+    408,
+    2563
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000AF8",
+   "ptr": [
+    353
+   ],
+   "jp": "「おーいウッキー、抱き枕作るから写真撮らせて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000B28",
+   "ptr": [
+    373,
+    443,
+    2598,
+    2668
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000B34",
+   "ptr": [
+    388
+   ],
+   "jp": "「貴様……、\n　その物言いで通じると思っているのか……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000B70",
+   "ptr": [
+    423
+   ],
+   "jp": "「いや、ネタだから。うん。ちょっと付き合えよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000BA0",
+   "ptr": [
+    458
+   ],
+   "jp": "「──ふむ、ネタならば仕方あるまい、\n　格好良いのを頼むぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000BE0",
+   "ptr": [
+    1003
+   ],
+   "jp": "ev00_007_00a_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000BF0",
+   "ptr": [
+    1038
+   ],
+   "jp": "ev00_007_00a_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000C00",
+   "ptr": [
+    1073
+   ],
+   "jp": "ev00_007_00a_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000C10",
+   "ptr": [
+    1113
+   ],
+   "jp": "ev00_007_00b_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000C20",
+   "ptr": [
+    1148
+   ],
+   "jp": "ev00_007_00b_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000C30",
+   "ptr": [
+    1183
+   ],
+   "jp": "ev00_007_00b_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000C40",
+   "ptr": [
+    1223
+   ],
+   "jp": "ev00_007_00c_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000C50",
+   "ptr": [
+    1258
+   ],
+   "jp": "ev00_007_00c_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000C60",
+   "ptr": [
+    1293
+   ],
+   "jp": "ev00_007_00c_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000C70",
+   "ptr": [
+    1333
+   ],
+   "jp": "ev00_007_00d_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000C80",
+   "ptr": [
+    1368
+   ],
+   "jp": "ev00_007_00d_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000C90",
+   "ptr": [
+    1403
+   ],
+   "jp": "ev00_007_00d_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000CA0",
+   "ptr": [
+    1443
+   ],
+   "jp": "ev00_007_00e_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000CB0",
+   "ptr": [
+    1478
+   ],
+   "jp": "ev00_007_00e_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000CC0",
+   "ptr": [
+    1513
+   ],
+   "jp": "ev00_007_00e_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000CD0",
+   "ptr": [
+    1553
+   ],
+   "jp": "ev00_007_00f_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000CE0",
+   "ptr": [
+    1588
+   ],
+   "jp": "ev00_007_00f_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000CF0",
+   "ptr": [
+    1623
+   ],
+   "jp": "ev00_007_00f_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000D00",
+   "ptr": [
+    1663
+   ],
+   "jp": "ev00_007_00j_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000D10",
+   "ptr": [
+    1698
+   ],
+   "jp": "ev00_007_00j_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000D20",
+   "ptr": [
+    1733
+   ],
+   "jp": "ev00_007_00j_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000D30",
+   "ptr": [
+    2273
+   ],
+   "jp": "ev00_007_00a_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000D40",
+   "ptr": [
+    2313
+   ],
+   "jp": "ev00_007_00b_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000D50",
+   "ptr": [
+    2353
+   ],
+   "jp": "ev00_007_00c_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000D60",
+   "ptr": [
+    2393
+   ],
+   "jp": "ev00_007_00d_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000D70",
+   "ptr": [
+    2433
+   ],
+   "jp": "ev00_007_00e_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000D80",
+   "ptr": [
+    2473
+   ],
+   "jp": "ev00_007_00f_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000D90",
+   "ptr": [
+    2513
+   ],
+   "jp": "ev00_007_00j_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000DA0",
+   "ptr": [
+    2578
+   ],
+   "jp": "「なあウッキー、何で背ー向けるんだよオメエ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000DD0",
+   "ptr": [
+    2613
+   ],
+   "jp": "「そんなことしたら翼が背と浜に挟まるだろうが、\n　それに、背中側はなかなか見られない\n　レアな部分でな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000E38",
+   "ptr": [
+    2633,
+    2703
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000E40",
+   "ptr": [
+    2648
+   ],
+   "jp": "「……誰にとってレアなので？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000E60",
+   "ptr": [
+    2683
+   ],
+   "jp": "「まあ、メカ好きとか、いろいろであろうな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_11.bin:000E8C",
+   "ptr": [
+    2718
+   ],
+   "jp": "「……まさか返答されるとは\n　思ってなかったで御座るよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

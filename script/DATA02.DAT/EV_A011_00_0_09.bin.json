@@ -1,0 +1,936 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A011_00_0_09.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000964",
+   "ptr": [
+    68
+   ],
+   "jp": "BG12_168",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000970",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:00097C",
+   "ptr": [
+    293
+   ],
+   "jp": "VC001_001800",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:00098C",
+   "ptr": [
+    313,
+    413,
+    513,
+    613,
+    798,
+    1028,
+    1128,
+    1178,
+    1228,
+    1408,
+    1508,
+    1608,
+    1808,
+    1858,
+    1908,
+    2008,
+    2143,
+    2193
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000994",
+   "ptr": [
+    328
+   ],
+   "jp": "「ホライゾンは、その境界線上に行きたくないよな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:0009C8",
+   "ptr": [
+    343
+   ],
+   "jp": "VC002_000500",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:0009D8",
+   "ptr": [
+    363,
+    463,
+    563,
+    748,
+    928,
+    978,
+    1078,
+    1558,
+    1658,
+    1958,
+    2243,
+    2293,
+    2343
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:0009E4",
+   "ptr": [
+    378
+   ],
+   "jp": "「いいえ、……行きたいです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000A04",
+   "ptr": [
+    393
+   ],
+   "jp": "VC001_001810",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000A14",
+   "ptr": [
+    428
+   ],
+   "jp": "「連れて行って欲しくない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000A34",
+   "ptr": [
+    443
+   ],
+   "jp": "VC002_000510",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000A44",
+   "ptr": [
+    478
+   ],
+   "jp": "「いいえ、連れて行って下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000A64",
+   "ptr": [
+    493
+   ],
+   "jp": "VC001_001820",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000A74",
+   "ptr": [
+    528
+   ],
+   "jp": "「俺は何も出来ねえ男だぜ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000A94",
+   "ptr": [
+    543
+   ],
+   "jp": "VC002_000520",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000AA4",
+   "ptr": [
+    578
+   ],
+   "jp": "「いいえ、貴方には何もかもが出来ます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000ACC",
+   "ptr": [
+    593
+   ],
+   "jp": "VC001_001830",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000ADC",
+   "ptr": [
+    628
+   ],
+   "jp": "「後でオッパイ揉むこと出来ないよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000B04",
+   "ptr": [
+    688
+   ],
+   "jp": "ev12_221A",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000B10",
+   "ptr": [
+    728
+   ],
+   "jp": "VC002_000530",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000B20",
+   "ptr": [
+    763
+   ],
+   "jp": "「はあ？　何言ってるんですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000B40",
+   "ptr": [
+    778
+   ],
+   "jp": "VC001_001840",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000B50",
+   "ptr": [
+    813
+   ],
+   "jp": "「素だ！　素で返答来た！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000B70",
+   "ptr": [
+    908
+   ],
+   "jp": "VC002_000540",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000B80",
+   "ptr": [
+    943
+   ],
+   "jp": "「ホライゾンは君主であることが最善です。\n　しかし、軽食屋の店員であった方が良かったと、\n　そうも思っています」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000BF0",
+   "ptr": [
+    958
+   ],
+   "jp": "VC002_000550",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000C00",
+   "ptr": [
+    993
+   ],
+   "jp": "「……どのようにするおつもりですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000C28",
+   "ptr": [
+    1008
+   ],
+   "jp": "VC001_001850",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000C38",
+   "ptr": [
+    1043
+   ],
+   "jp": "「そんなん、両方やってりゃいいじゃん。\n　俺なんて、総長で生徒会長だけど、\n　馬鹿やってんだぜ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000C98",
+   "ptr": [
+    1058
+   ],
+   "jp": "VC002_000560",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000CA8",
+   "ptr": [
+    1093
+   ],
+   "jp": "「Jud.……！\n　正直申しまして、\n　……ホライゾンはそれを最善としたいです……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000CFC",
+   "ptr": [
+    1108
+   ],
+   "jp": "VC001_001860",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000D0C",
+   "ptr": [
+    1143
+   ],
+   "jp": "「俺もだよ、ホライゾン」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000D28",
+   "ptr": [
+    1158
+   ],
+   "jp": "VC001_001870",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000D38",
+   "ptr": [
+    1193
+   ],
+   "jp": "「……この壁、邪魔だよな。\n　これあるとオマエと一緒にネチネチできねーし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000D84",
+   "ptr": [
+    1208
+   ],
+   "jp": "VC001_001880",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000D94",
+   "ptr": [
+    1243
+   ],
+   "jp": "「これ、どうやったら壊れるんだ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000DB8",
+   "ptr": [
+    1258
+   ],
+   "jp": "SE233",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000DC0",
+   "ptr": [
+    1353
+   ],
+   "jp": "ev12_253",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000DCC",
+   "ptr": [
+    1388
+   ],
+   "jp": "VC001_001890",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000DDC",
+   "ptr": [
+    1423
+   ],
+   "jp": "「これは……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000DEC",
+   "ptr": [
+    1438
+   ],
+   "jp": "VC002_000570",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000DFC",
+   "ptr": [
+    1458
+   ],
+   "jp": "ホライゾンの声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000E0C",
+   "ptr": [
+    1473
+   ],
+   "jp": "「ホライゾンが死んだとき、ですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000E30",
+   "ptr": [
+    1488
+   ],
+   "jp": "VC001_001900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000E40",
+   "ptr": [
+    1523
+   ],
+   "jp": "「ホライゾン？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000E54",
+   "ptr": [
+    1538
+   ],
+   "jp": "VC002_000580",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000E64",
+   "ptr": [
+    1573
+   ],
+   "jp": "「どなたかが、一人で壁に触れればいいものを、\n　こちらのオパーイに触れてきた気がしましたが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000EC4",
+   "ptr": [
+    1588
+   ],
+   "jp": "VC001_001910",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000ED4",
+   "ptr": [
+    1623
+   ],
+   "jp": "「そんな単純なもんなの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000EF0",
+   "ptr": [
+    1638
+   ],
+   "jp": "VC002_000590",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000F00",
+   "ptr": [
+    1673
+   ],
+   "jp": "「あれは…？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000F10",
+   "ptr": [
+    1688
+   ],
+   "jp": "M12",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000F14",
+   "ptr": [
+    1748
+   ],
+   "jp": "ev12_256",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000F20",
+   "ptr": [
+    1788
+   ],
+   "jp": "VC001_001920",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000F30",
+   "ptr": [
+    1823
+   ],
+   "jp": "「あの頃、母親がいなくなったホライゾンは、\n　うちに一緒に住んでいたんだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000F7C",
+   "ptr": [
+    1838
+   ],
+   "jp": "VC001_001930",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000F8C",
+   "ptr": [
+    1873
+   ],
+   "jp": "「で、この日は姉ちゃんが出かけててさ、\n　寝坊した俺に代って、\n　ホライゾンが朝飯を作ってくれたんだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:000FF4",
+   "ptr": [
+    1888
+   ],
+   "jp": "VC001_001940",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:001004",
+   "ptr": [
+    1923
+   ],
+   "jp": "「でも、それが下手でさ、\n　俺、不味い、って言っちまったんだよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:001048",
+   "ptr": [
+    1938
+   ],
+   "jp": "VC002_000600",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:001058",
+   "ptr": [
+    1973
+   ],
+   "jp": "「それは……、仕方のないことでは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:00107C",
+   "ptr": [
+    1988
+   ],
+   "jp": "VC001_001950",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:00108C",
+   "ptr": [
+    2023
+   ],
+   "jp": "「…でも、ホライゾンは泣き出して、\n　飛び出していったよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:0010C8",
+   "ptr": [
+    2083
+   ],
+   "jp": "ev12_267",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:0010D4",
+   "ptr": [
+    2123
+   ],
+   "jp": "VC001_001960",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:0010E4",
+   "ptr": [
+    2158
+   ],
+   "jp": "「やっぱり、これが俺の罪なんだな……。\n　あのとき、俺が追わなければオマエは死ななかった。\n　俺に力があればオマエを救えた」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:001160",
+   "ptr": [
+    2173
+   ],
+   "jp": "VC001_001970",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:001170",
+   "ptr": [
+    2208
+   ],
+   "jp": "「俺は、……本当に何も出来ねえ馬鹿なんだよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:0011A0",
+   "ptr": [
+    2223
+   ],
+   "jp": "VC002_000610",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:0011B0",
+   "ptr": [
+    2258
+   ],
+   "jp": "「……で、これ、\n　どうやって否定なさるおつもりですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:0011EC",
+   "ptr": [
+    2273
+   ],
+   "jp": "VC002_000620",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:0011FC",
+   "ptr": [
+    2308
+   ],
+   "jp": "「分解の時間が来たということですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:001224",
+   "ptr": [
+    2323
+   ],
+   "jp": "VC002_000630",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_09.bin:001234",
+   "ptr": [
+    2358
+   ],
+   "jp": "「……どうなのですか？\n　ホライゾンと貴方が共に消えることが、\n　お互いの境界線上の在り方なのですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

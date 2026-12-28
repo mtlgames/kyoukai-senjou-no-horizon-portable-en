@@ -1,0 +1,386 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A004_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000938",
+   "ptr": [
+    68
+   ],
+   "jp": "BG05_105",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000944",
+   "ptr": [
+    103,
+    658
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000950",
+   "ptr": [
+    233
+   ],
+   "jp": "VC149_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000960",
+   "ptr": [
+    253
+   ],
+   "jp": "元信",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000968",
+   "ptr": [
+    268
+   ],
+   "jp": "「これより、授業を始めます！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000988",
+   "ptr": [
+    283,
+    1038
+   ],
+   "jp": "SE230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000990",
+   "ptr": [
+    593
+   ],
+   "jp": "M34",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000994",
+   "ptr": [
+    623
+   ],
+   "jp": "BG05_104",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:0009A0",
+   "ptr": [
+    748
+   ],
+   "jp": "ev05_375_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:0009AC",
+   "ptr": [
+    803
+   ],
+   "jp": "VC151_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:0009BC",
+   "ptr": [
+    823,
+    873,
+    1168,
+    1683
+   ],
+   "jp": "忠勝",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:0009C4",
+   "ptr": [
+    838,
+    923
+   ],
+   "jp": "「……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:0009D0",
+   "ptr": [
+    853
+   ],
+   "jp": "VC151_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:0009E0",
+   "ptr": [
+    888
+   ],
+   "jp": "「まだ出るの早いだろ、お前」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000A00",
+   "ptr": [
+    908
+   ],
+   "jp": "鹿角",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000A08",
+   "ptr": [
+    983
+   ],
+   "jp": "ev05_381_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000A14",
+   "ptr": [
+    1108
+   ],
+   "jp": "ev05_381_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000A20",
+   "ptr": [
+    1148
+   ],
+   "jp": "VC151_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000A30",
+   "ptr": [
+    1183
+   ],
+   "jp": "「……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000A3C",
+   "ptr": [
+    1358
+   ],
+   "jp": "ev05_385_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000A48",
+   "ptr": [
+    1393
+   ],
+   "jp": "ev05_385_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000A54",
+   "ptr": [
+    1623
+   ],
+   "jp": "ev05_386_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000A60",
+   "ptr": [
+    1663
+   ],
+   "jp": "VC151_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000A70",
+   "ptr": [
+    1698
+   ],
+   "jp": "「……もう、分かたれるこたあねえよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000A98",
+   "ptr": [
+    2123
+   ],
+   "jp": "BG99_900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000AA4",
+   "ptr": [
+    2158
+   ],
+   "jp": "null",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000AAC",
+   "ptr": [
+    2228
+   ],
+   "jp": "VC003_000460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000ABC",
+   "ptr": [
+    2248,
+    2298
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000AC4",
+   "ptr": [
+    2263
+   ],
+   "jp": "「聖譜暦一六四八年四月二一日午前六時。\n　自動人形P01-sは、正式に三河君主\n　ホライゾン・アリアダストと認められた」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000B38",
+   "ptr": [
+    2278
+   ],
+   "jp": "VC003_000470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_0_00.bin:000B48",
+   "ptr": [
+    2313
+   ],
+   "jp": "「同時に、指導者として三河消失の責任を取り、\n　彼女の自害が決定した。\n　執行予定時刻は同日午後六時――」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

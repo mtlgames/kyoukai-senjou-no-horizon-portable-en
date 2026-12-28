@@ -1,0 +1,140 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A012_00_0_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_02.bin:0001E0",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_02.bin:0001E4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG13_076_078",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_02.bin:0001F4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_02.bin:000200",
+   "ptr": [
+    238
+   ],
+   "jp": "VC015_000600",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_02.bin:000210",
+   "ptr": [
+    258
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_02.bin:000218",
+   "ptr": [
+    273
+   ],
+   "jp": "「まだまだ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_02.bin:00022C",
+   "ptr": [
+    348
+   ],
+   "jp": "VC004_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_02.bin:00023C",
+   "ptr": [
+    368,
+    418
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_02.bin:000248",
+   "ptr": [
+    383
+   ],
+   "jp": "「槍本多君！　そこまでだ！　時間が無いよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_02.bin:000278",
+   "ptr": [
+    398
+   ],
+   "jp": "VC004_000350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_02.bin:000288",
+   "ptr": [
+    433
+   ],
+   "jp": "「ここから先は、アリアダスト君と葵君に任せて！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

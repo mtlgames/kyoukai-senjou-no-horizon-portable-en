@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0223C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0223C.map:000020",
+   "ptr": [],
+   "jp": "トレントの枝が欲しい",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0223C.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで枝を分けてもらう交渉です。\\n　先方のメリットが全く無いのが気になるが、\\n　気にしても仕方ないので、説得を頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

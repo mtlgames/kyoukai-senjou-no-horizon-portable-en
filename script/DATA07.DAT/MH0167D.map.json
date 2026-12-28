@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0167D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0167D.map:000020",
+   "ptr": [],
+   "jp": "武蔵の技術開発・新武装",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0167D.map:000060",
+   "ptr": [],
+   "jp": "「武蔵の新武装をIZUMO側でも開発を始めた。\\n　実戦の研究をしたいらしいので、\\n　模擬戦として出場を依頼する」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

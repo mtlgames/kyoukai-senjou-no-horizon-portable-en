@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0036A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0036A.map:000020",
+   "ptr": [],
+   "jp": "狼を退治してくれ",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0036A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで狼退治です。\\n　狼も生きるために必死なのだろうが、\\n　知ったことじゃないので頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

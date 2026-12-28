@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0279D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0279D.map:000020",
+   "ptr": [],
+   "jp": "妹がｽﾗｲﾑを触りたいんだって",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0279D.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけでネンジの出番です。\\n　途中、鬼の縄張りをかすめることになるので\\n　あらぬ因縁を吹っ掛けられるかもしれないが\\n　彼を連れて目的地に急ぐことを頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

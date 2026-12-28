@@ -1,0 +1,493 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A008_00_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000850",
+   "ptr": [
+    43
+   ],
+   "jp": "M17",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000854",
+   "ptr": [
+    73,
+    623
+   ],
+   "jp": "BG10_404",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000860",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:00086C",
+   "ptr": [
+    178
+   ],
+   "jp": "SE246",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000874",
+   "ptr": [
+    273
+   ],
+   "jp": "VC006_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000884",
+   "ptr": [
+    293
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:00088C",
+   "ptr": [
+    308
+   ],
+   "jp": "「なんでござる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:0008A0",
+   "ptr": [
+    398
+   ],
+   "jp": "BG12_142",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:0008AC",
+   "ptr": [
+    498
+   ],
+   "jp": "VC004_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:0008BC",
+   "ptr": [
+    518
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:0008C8",
+   "ptr": [
+    533
+   ],
+   "jp": "「敵が増援も投入して囲んできたね…！\n　このままだと東の山沿いに追い込まれる！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:00091C",
+   "ptr": [
+    723
+   ],
+   "jp": "VC510_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:00092C",
+   "ptr": [
+    743,
+    1033,
+    1143
+   ],
+   "jp": "混成戦士",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000938",
+   "ptr": [
+    758
+   ],
+   "jp": "「潰せ！　このまま勝利しろ！\n　それこそが、極東の未練を断ち切るすべだ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000984",
+   "ptr": [
+    833
+   ],
+   "jp": "VC001_001140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000994",
+   "ptr": [
+    853,
+    923,
+    1213
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:00099C",
+   "ptr": [
+    868
+   ],
+   "jp": "「うおおーっ！\n　今！　まさしく！　俺様、超総受けー！！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:0009DC",
+   "ptr": [
+    903
+   ],
+   "jp": "VC001_001150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:0009EC",
+   "ptr": [
+    938
+   ],
+   "jp": "「おーたすーけぇープリーズ、\n　おんまわりさーーあん！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000A28",
+   "ptr": [
+    1013
+   ],
+   "jp": "VC511_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000A38",
+   "ptr": [
+    1048
+   ],
+   "jp": "「こいつ、馬鹿じゃないのか？\n　叫んだところで助けなんか来るか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000A7C",
+   "ptr": [
+    1123
+   ],
+   "jp": "VC512_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000A8C",
+   "ptr": [
+    1158
+   ],
+   "jp": "「呼べば武神でも来るっていうのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000AB4",
+   "ptr": [
+    1193
+   ],
+   "jp": "VC001_001160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000AC4",
+   "ptr": [
+    1228
+   ],
+   "jp": "「デリック最強伝説！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000ADC",
+   "ptr": [
+    1253
+   ],
+   "jp": "SE086",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000AE4",
+   "ptr": [
+    1433
+   ],
+   "jp": "ev10_419_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000AF0",
+   "ptr": [
+    1468
+   ],
+   "jp": "ev10_419_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000AFC",
+   "ptr": [
+    1698
+   ],
+   "jp": "SE196",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000B04",
+   "ptr": [
+    1733
+   ],
+   "jp": "SE225a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000B0C",
+   "ptr": [
+    1788
+   ],
+   "jp": "ev11_002",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000B18",
+   "ptr": [
+    1843
+   ],
+   "jp": "VC011_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000B28",
+   "ptr": [
+    1863,
+    1913
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000B30",
+   "ptr": [
+    1878
+   ],
+   "jp": "「デリッククレーンのカタパルトによる武神射出さ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000B64",
+   "ptr": [
+    1893
+   ],
+   "jp": "VC011_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000B74",
+   "ptr": [
+    1928
+   ],
+   "jp": "「せっかくナイトとナルゼが\n　制空権確保してくれたんだ！\n　派手に行くよ、ミト！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000BC8",
+   "ptr": [
+    1988
+   ],
+   "jp": "ev10_435_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000BD4",
+   "ptr": [
+    2028
+   ],
+   "jp": "VC010_000360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000BE4",
+   "ptr": [
+    2048
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_4_00.bin:000BF4",
+   "ptr": [
+    2063
+   ],
+   "jp": "「ただいま参りますわ、我が王！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

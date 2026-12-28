@@ -1,0 +1,117 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_10_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_10_4_01.bin:0001FC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_10_4_01.bin:000200",
+   "ptr": [
+    73
+   ],
+   "jp": "BG26_349_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_10_4_01.bin:00020C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_10_4_01.bin:000218",
+   "ptr": [
+    303,
+    448
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_10_4_01.bin:000220",
+   "ptr": [
+    318
+   ],
+   "jp": "「おーい、姉ちゃん！　いい感じだな！\n　遠くからも解ったぜ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_10_4_01.bin:000260",
+   "ptr": [
+    338,
+    393
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_10_4_01.bin:000268",
+   "ptr": [
+    353
+   ],
+   "jp": "「フフ、当然よ愚弟。\n　一切手抜き無しでやってるものね。\n　そうじゃなくっちゃ折角のお祭、楽しくないわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_10_4_01.bin:0002D0",
+   "ptr": [
+    408
+   ],
+   "jp": "「そっちはどう？　愚弟。\n　──半端してたら、一緒に踊ってあげないわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_10_4_01.bin:00031C",
+   "ptr": [
+    463
+   ],
+   "jp": "「そりゃ困るな。\n　大丈夫、うちの連中とで、こっちも派手にやってるよ。\n　──見に来るかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

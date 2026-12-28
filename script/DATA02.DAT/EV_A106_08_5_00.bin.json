@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A106_08_5_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A106_08_5_00.bin:000154",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_08_5_00.bin:000158",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_08_5_00.bin:000164",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_08_5_00.bin:000170",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "“高尾”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_08_5_00.bin:00017C",
+   "ptr": [
+    258
+   ],
+   "jp": "「そういうわけで種子島で森の住人に対する\n　ヘアケアのアルバイトが依頼されております」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_08_5_00.bin:0001D4",
+   "ptr": [
+    293
+   ],
+   "jp": "「報償など出ますので、\n　頑張っていただけたらと判断します。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A026_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_00.bin:00028C",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_00.bin:000290",
+   "ptr": [
+    73
+   ],
+   "jp": "BG13_331",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_00.bin:00029C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_00.bin:0002A8",
+   "ptr": [
+    238
+   ],
+   "jp": "VC014_000810",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_00.bin:0002B8",
+   "ptr": [
+    258,
+    413,
+    593
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_00.bin:0002C0",
+   "ptr": [
+    273
+   ],
+   "jp": "「武蔵上の火災、鎮火入ります！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_00.bin:0002E4",
+   "ptr": [
+    288
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_00.bin:0002EC",
+   "ptr": [
+    323
+   ],
+   "jp": "VC042_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_00.bin:0002FC",
+   "ptr": [
+    343
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_00.bin:000308",
+   "ptr": [
+    358
+   ],
+   "jp": "『アサマチ！\n　これが補償のついた貯水槽の位置だからね。\n　敵とかなんとか、思い切りやっちゃって！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_00.bin:00036C",
+   "ptr": [
+    393
+   ],
+   "jp": "VC014_000820",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_00.bin:00037C",
+   "ptr": [
+    428
+   ],
+   "jp": "「あの、巫女は人撃てないんですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_00.bin:0003A4",
+   "ptr": [
+    503
+   ],
+   "jp": "VC529_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_00.bin:0003B4",
+   "ptr": [
+    523
+   ],
+   "jp": "部員Ｂ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_00.bin:0003BC",
+   "ptr": [
+    538
+   ],
+   "jp": "「あ、あれは噂の射殺巫女！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_00.bin:0003DC",
+   "ptr": [
+    573
+   ],
+   "jp": "VC014_000830",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_00.bin:0003EC",
+   "ptr": [
+    608
+   ],
+   "jp": "「く……！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

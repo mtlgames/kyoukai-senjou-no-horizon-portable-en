@@ -1,0 +1,115 @@
+{
+ "sources": [
+  "DATA02.DAT/param_sample00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/param_sample00.bin:000118",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample00.bin:000120",
+   "ptr": [
+    108
+   ],
+   "jp": "Tn010_00a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample00.bin:00012C",
+   "ptr": [
+    153
+   ],
+   "jp": "ミト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample00.bin:000134",
+   "ptr": [
+    168
+   ],
+   "jp": "spt_param_s00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample00.bin:000144",
+   "ptr": [
+    183
+   ],
+   "jp": "spt_param_s01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample00.bin:000154",
+   "ptr": [
+    198
+   ],
+   "jp": "spt_param_s02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample00.bin:000164",
+   "ptr": [
+    213
+   ],
+   "jp": "spt_param_s03",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample00.bin:000174",
+   "ptr": [
+    228
+   ],
+   "jp": "spt_param_s04",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample00.bin:000184",
+   "ptr": [
+    243
+   ],
+   "jp": "spt_param_s05",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

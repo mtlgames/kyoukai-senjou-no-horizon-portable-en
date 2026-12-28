@@ -1,0 +1,117 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_15_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_15_3_00.bin:0001D4",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_3_00.bin:0001D8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_3_00.bin:0001E4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_3_00.bin:0001F0",
+   "ptr": [
+    243,
+    408
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_3_00.bin:000200",
+   "ptr": [
+    258
+   ],
+   "jp": "「ハイ、じゃあクリスマス商戦の堺で買い出し。\n　一応、武蔵側、産業委員会からの依頼だからね？\n　皆、公務だと思って気合いれてやって頂戴」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_3_00.bin:000288",
+   "ptr": [
+    338,
+    373
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_3_00.bin:000290",
+   "ptr": [
+    353
+   ],
+   "jp": "「一応補足しておくが、\n　産業委員会も渉外委員も輸入関係は行ってる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_3_00.bin:0002D8",
+   "ptr": [
+    388
+   ],
+   "jp": "「ただ、時期物の物資が足りてなくてな、\n　現地調達となった訳だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_3_00.bin:00031C",
+   "ptr": [
+    423
+   ],
+   "jp": "「そういうことね。後で私物買いに言っていいから、\n　ちょと頑張ってくれる？　内容的には争奪戦だけど、\n　そういう市場の祭だから気をつけてね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

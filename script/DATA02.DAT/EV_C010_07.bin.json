@@ -1,0 +1,421 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C010_07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000810",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000814",
+   "ptr": [
+    73,
+    1603
+   ],
+   "jp": "BG03_019_138",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000824",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000830",
+   "ptr": [
+    303,
+    373,
+    443,
+    478,
+    813,
+    1098,
+    1228,
+    1318,
+    1353,
+    1408,
+    1803,
+    1913,
+    1948,
+    2003
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000840",
+   "ptr": [
+    318
+   ],
+   "jp": "「あら、鈴、\n　今日はこちらの“向こう水”で仕事ですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:00087C",
+   "ptr": [
+    338,
+    408,
+    1768,
+    1838
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000880",
+   "ptr": [
+    353
+   ],
+   "jp": "「ん。皆、もう来てる、よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:0008A0",
+   "ptr": [
+    388
+   ],
+   "jp": "「あらあら、皆、鈴目当てですわね。\n　鈴がいるときは料理など気軽に頼めますもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:0008F4",
+   "ptr": [
+    423
+   ],
+   "jp": "「い、いいのかな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:00090C",
+   "ptr": [
+    458
+   ],
+   "jp": "「鈴の方も湯屋繁盛、いいことだと思いますわよ？\n　──聖譜記述によれば、湯屋は人々の社交場で\n　あったとも言いますし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000984",
+   "ptr": [
+    493
+   ],
+   "jp": "「さて、中には誰がいますの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:0009A4",
+   "ptr": [
+    613
+   ],
+   "jp": "BG17_146",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:0009B0",
+   "ptr": [
+    778
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:0009B8",
+   "ptr": [
+    793
+   ],
+   "jp": "「あ、また追加が来たわね。\n　──もう先に唄ってるわよ。三曲待ち」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:0009FC",
+   "ptr": [
+    828
+   ],
+   "jp": "「何ですの？　今日はまたカラオケ日和？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000A28",
+   "ptr": [
+    908
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000A30",
+   "ptr": [
+    923
+   ],
+   "jp": "「Jud.、まあ、そんなところかな。\n　ほら、去年の雅楽祭あたりから、\n　ちょっと風習になってるじゃん？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000A98",
+   "ptr": [
+    1003
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000AA0",
+   "ptr": [
+    1018
+   ],
+   "jp": "「不定期に何人か集まるとこうなるからねえ。\n　今日は人数が多そうさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000AE8",
+   "ptr": [
+    1113
+   ],
+   "jp": "「成程、……すぐには帰れそうも無いですわねえ。\n　ええと、食事は？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000B30",
+   "ptr": [
+    1193,
+    1263
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000B3C",
+   "ptr": [
+    1208
+   ],
+   "jp": "「鈴さんが、外の屋台と連絡していろいろ取り寄せ\n　可能だそうで。とはいえ自分の方、お金無いから\n　あまり自由には出来ませんけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000BBC",
+   "ptr": [
+    1243
+   ],
+   "jp": "「仕方有りませんわね。智と喜美を呼んでおきますわ。\n　浅間神社と青雷亭本舗から何か持って来て\n　くれるでしょうし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000C30",
+   "ptr": [
+    1278
+   ],
+   "jp": "「あ、そっちはもう頼みました。あと、\n　ホライゾン副王も来るとかで、今日は総長が青雷亭で\n　留守番役で、一人で嘘泣きしてるそうです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000CB4",
+   "ptr": [
+    1333
+   ],
+   "jp": "「あら、そうなんですの……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000CD4",
+   "ptr": [
+    1368
+   ],
+   "jp": "「んー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000CE4",
+   "ptr": [
+    1423
+   ],
+   "jp": "「ちょ、ちょっと私の方も、自分の食べるものを\n　用意して来ますわね？\n　先に皆、進めておいて下さいません？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000D50",
+   "ptr": [
+    1783
+   ],
+   "jp": "「あれ？　ミトツダイラ、さん……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000D78",
+   "ptr": [
+    1818
+   ],
+   "jp": "「Jud.、ちょっと行くところがあったので、\n　行って来ますわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000DB8",
+   "ptr": [
+    1853
+   ],
+   "jp": "「ん。──トーリ君に宜し、く、ね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000DE0",
+   "ptr": [
+    1928
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000DF0",
+   "ptr": [
+    1963
+   ],
+   "jp": "「──騎士として、王を放っておけませんものね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_07.bin:000E20",
+   "ptr": [
+    2018
+   ],
+   "jp": "「用意して貰ったら、すぐ戻りますわ。\n　智の料理など、おいておいて下さいな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

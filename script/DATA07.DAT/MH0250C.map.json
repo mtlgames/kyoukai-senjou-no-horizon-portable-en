@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0250C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0250C.map:000020",
+   "ptr": [],
+   "jp": "氷が欲しい",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0250C.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで氷筍を採りに行くことに\\n　なりました。\\n　規定数に到達するまで\\n　ミッションクリアとならないので頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

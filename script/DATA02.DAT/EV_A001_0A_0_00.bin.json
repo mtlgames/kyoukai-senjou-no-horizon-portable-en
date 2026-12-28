@@ -1,0 +1,740 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A001_0A_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:0007A8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:0007AC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_151",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:0007B8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:0007C4",
+   "ptr": [
+    298
+   ],
+   "jp": "VC145_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:0007D4",
+   "ptr": [
+    318,
+    438,
+    558,
+    678,
+    868,
+    1058,
+    1178,
+    1318,
+    1438,
+    1558,
+    1628,
+    1678,
+    1728,
+    1848,
+    1898
+   ],
+   "jp": "ミリアム",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:0007E0",
+   "ptr": [
+    333
+   ],
+   "jp": "「手前側のスペースを自由にして。私は奥側。\n　そして下のベッドを使いたいけど、いい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000838",
+   "ptr": [
+    368
+   ],
+   "jp": "VC043_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000848",
+   "ptr": [
+    388,
+    508,
+    628,
+    748,
+    818,
+    938,
+    988,
+    1108,
+    1248,
+    1388,
+    1508,
+    1778
+   ],
+   "jp": "東",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:00084C",
+   "ptr": [
+    403
+   ],
+   "jp": "「本当に男と一緒の部屋でいいの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000870",
+   "ptr": [
+    418
+   ],
+   "jp": "VC145_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000880",
+   "ptr": [
+    453
+   ],
+   "jp": "「いやなら出て行く？　さっき一度来て出て行ってから\n　ずっと色んなとこに抗議して、それでもダメで、\n　だからこのドアの外に立ってたんでしょ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000910",
+   "ptr": [
+    488
+   ],
+   "jp": "VC043_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000920",
+   "ptr": [
+    523
+   ],
+   "jp": "「……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:00092C",
+   "ptr": [
+    538
+   ],
+   "jp": "VC145_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:00093C",
+   "ptr": [
+    573
+   ],
+   "jp": "「ひとつ、私の方から\n　約束してほしいことがあるのだけれど、いい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000984",
+   "ptr": [
+    608
+   ],
+   "jp": "VC043_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000994",
+   "ptr": [
+    643
+   ],
+   "jp": "「約束？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:0009A0",
+   "ptr": [
+    658
+   ],
+   "jp": "VC145_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:0009B0",
+   "ptr": [
+    693
+   ],
+   "jp": "「ええ。お互いの生活に口を出さないこと。\n　そうね、極端なことを言うと、別に貴男がここに\n　女を連れ込んでも、私は何も言わないってこと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000A38",
+   "ptr": [
+    728
+   ],
+   "jp": "VC043_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000A48",
+   "ptr": [
+    763
+   ],
+   "jp": "「そ、そんなことはしないよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000A68",
+   "ptr": [
+    798
+   ],
+   "jp": "VC043_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000A78",
+   "ptr": [
+    833
+   ],
+   "jp": "「く、車椅子の移動とか、手伝おうか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000AA0",
+   "ptr": [
+    848
+   ],
+   "jp": "VC145_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000AB0",
+   "ptr": [
+    883
+   ],
+   "jp": "「別にそういうののために\n　同室になったわけじゃないでしょう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000AF4",
+   "ptr": [
+    918
+   ],
+   "jp": "VC043_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000B04",
+   "ptr": [
+    953
+   ],
+   "jp": "（一人の人間として、対等に…か）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000B28",
+   "ptr": [
+    968
+   ],
+   "jp": "VC043_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000B38",
+   "ptr": [
+    1003
+   ],
+   "jp": "「じゃあ、こっちからも約束させて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000B5C",
+   "ptr": [
+    1038
+   ],
+   "jp": "VC145_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000B6C",
+   "ptr": [
+    1073
+   ],
+   "jp": "「何の約束を？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000B80",
+   "ptr": [
+    1088
+   ],
+   "jp": "VC043_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000B90",
+   "ptr": [
+    1123
+   ],
+   "jp": "「相手が困っているように見えたら、\n　それを問うくらいは許して欲しい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000BD8",
+   "ptr": [
+    1158
+   ],
+   "jp": "VC145_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000BE8",
+   "ptr": [
+    1193
+   ],
+   "jp": "「真面目ね…じゃあ一つ問いかけようかしら。\n　さっきからビクビクしながら話してるのは\n　何故、って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000C4C",
+   "ptr": [
+    1228
+   ],
+   "jp": "VC043_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000C5C",
+   "ptr": [
+    1263
+   ],
+   "jp": "「え？　いや、あのさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000C74",
+   "ptr": [
+    1298
+   ],
+   "jp": "VC145_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000C84",
+   "ptr": [
+    1333
+   ],
+   "jp": "「可愛くて静かな女の子だったら良かった？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000CB0",
+   "ptr": [
+    1368
+   ],
+   "jp": "VC043_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000CC0",
+   "ptr": [
+    1403
+   ],
+   "jp": "「ずるい。さっきから試されてるみたいだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000CEC",
+   "ptr": [
+    1418
+   ],
+   "jp": "VC145_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000CFC",
+   "ptr": [
+    1453
+   ],
+   "jp": "「そう？\n　点数をつけるのがこっちだとしても、\n　点数を得られるのは貴方なのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000D50",
+   "ptr": [
+    1488
+   ],
+   "jp": "VC043_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000D60",
+   "ptr": [
+    1523
+   ],
+   "jp": "「女の子は点数を得られないの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000D84",
+   "ptr": [
+    1538
+   ],
+   "jp": "VC145_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000D94",
+   "ptr": [
+    1573
+   ],
+   "jp": "「だって、女の子の点数は、\n　一緒にいる男の子の点数そのものだもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000DDC",
+   "ptr": [
+    1608
+   ],
+   "jp": "VC145_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000DEC",
+   "ptr": [
+    1643
+   ],
+   "jp": "「ただ着飾っているだけなら趣味。\n　人から見た自分を着飾るようになって表現。\n　人を惹きつけられるものを御洒落」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000E5C",
+   "ptr": [
+    1658
+   ],
+   "jp": "VC145_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000E6C",
+   "ptr": [
+    1693
+   ],
+   "jp": "「そして自分が欲しい点数を持っている人の目を奪う\n　着飾りが出来たら…それを、憧れを手にした、\n　と言うのよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000EDC",
+   "ptr": [
+    1708
+   ],
+   "jp": "VC145_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000EEC",
+   "ptr": [
+    1743
+   ],
+   "jp": "「貴方はどんな人かしら？\n　正直者で、お人好しで、真面目を捨て切れなくて…\n　ちょっと自惚れ屋で早とちりね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000F58",
+   "ptr": [
+    1758
+   ],
+   "jp": "VC043_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000F68",
+   "ptr": [
+    1793
+   ],
+   "jp": "「…それが今の僕の点数？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000F84",
+   "ptr": [
+    1828
+   ],
+   "jp": "VC145_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000F94",
+   "ptr": [
+    1863
+   ],
+   "jp": "「…本当に貴方は、馬鹿で真面目なのね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000FBC",
+   "ptr": [
+    1878
+   ],
+   "jp": "VC145_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_0A_0_00.bin:000FCC",
+   "ptr": [
+    1913
+   ],
+   "jp": "「私は、馬鹿で真面目な人を疑えないの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

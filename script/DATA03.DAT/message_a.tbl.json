@@ -1,0 +1,343 @@
+{
+ "sources": [
+  "DATA03.DAT/message_a.tbl"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/message_a.tbl:0002B2",
+   "ptr": [
+    252
+   ],
+   "jp": "勝利条件：\\n10ターン以内に、敵PHPを0にして全滅させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:0002EB",
+   "ptr": [
+    268
+   ],
+   "jp": "勝利条件：\\n15ターン以内に、敵PHPを0にして全滅させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:000324",
+   "ptr": [
+    284
+   ],
+   "jp": "勝利条件：\\n20ターン以内に、敵PHPを0にして全滅させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:00035D",
+   "ptr": [
+    300
+   ],
+   "jp": "勝利条件：\\n30ターン以内に、敵PHPを0にして全滅させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:000396",
+   "ptr": [
+    316
+   ],
+   "jp": "勝利条件：\\n3ターン以内に、敵PHPを0にして全滅させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:0003CE",
+   "ptr": [
+    332
+   ],
+   "jp": "勝利条件：\\n5ターン以内に、敵PHPを0にして全滅させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:000406",
+   "ptr": [
+    348
+   ],
+   "jp": "勝利条件：\\n10ターン以内に、敵PHPを0にして全滅させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:00043F",
+   "ptr": [
+    364
+   ],
+   "jp": "勝利条件：\\n5ターン以内に、敵PHPを50％以下にしろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:000474",
+   "ptr": [
+    380
+   ],
+   "jp": "勝利条件：\\n1ターンの間、味方PHPを1以上残し、生き残れ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:0004AE",
+   "ptr": [
+    396
+   ],
+   "jp": "勝利条件：\\n3ターンの間、味方PHPを1以上残し、生き残れ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:0004E9",
+   "ptr": [
+    412
+   ],
+   "jp": "勝利条件：\\n10ターンの間、味方PHPを1以上残し、生き残れ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:000525",
+   "ptr": [
+    428
+   ],
+   "jp": "勝利条件：\\n10ターンの間、受けるダメージを総PHP10％以内に抑えろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:00056A",
+   "ptr": [
+    444
+   ],
+   "jp": "勝利条件：\\nターンオーバー前に、味方PHPを0にしろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:0005A0",
+   "ptr": [
+    460
+   ],
+   "jp": "勝利条件：\\nターンオーバー前に、味方PHPを1～5の範囲にしろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:0005DF",
+   "ptr": [
+    476
+   ],
+   "jp": "勝利条件：\\n5ターン以内に敵全滅、又は5ターン終了時にPHPを敵より上回れ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:00062A",
+   "ptr": [
+    492
+   ],
+   "jp": "勝利条件：\\n敵PHPを50％以下にしつつ、味方PHPを0にしろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:000665",
+   "ptr": [
+    508
+   ],
+   "jp": "勝利条件：\\n10ターン以内に、敵に攻撃を1回以上命中させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:0006A2",
+   "ptr": [
+    524
+   ],
+   "jp": "勝利条件：\\n1ターン以内に、敵に攻撃を1回以上命中させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:0006DE",
+   "ptr": [
+    540
+   ],
+   "jp": "勝利条件：\\n1ターン以内に、敵の攻撃を1回以上回避しろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:000718",
+   "ptr": [
+    556
+   ],
+   "jp": "勝利条件：\\n射撃攻撃を1回以上、実行しろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:000745",
+   "ptr": [
+    572
+   ],
+   "jp": "勝利条件：\\n物理攻撃・物理防御を１回以上ずつ、実行しろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:000781",
+   "ptr": [
+    588
+   ],
+   "jp": "勝利条件：\\n術式攻撃・術式防御を１回以上ずつ、実行しろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:0007BD",
+   "ptr": [
+    604
+   ],
+   "jp": "勝利条件：\\n『睦月』を１回以上、実行しろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:0007EB",
+   "ptr": [
+    620
+   ],
+   "jp": "勝利条件：\\n敵全員を状態異常『睡魔』にしろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:00081B",
+   "ptr": [
+    636
+   ],
+   "jp": "勝利条件：\\n10ターンの間、『何もしない』だけで、生き残れ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:000859",
+   "ptr": [
+    652
+   ],
+   "jp": "勝利条件：\\n5ターンの間、回避だけで、生き残れ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:00088C",
+   "ptr": [
+    668
+   ],
+   "jp": "勝利条件：\\n10ターンの間、防御だけで、生き残れ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_a.tbl:0008C0",
+   "ptr": [
+    684
+   ],
+   "jp": "勝利条件：\\n5ターンの間、防御だけで、生き残れ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

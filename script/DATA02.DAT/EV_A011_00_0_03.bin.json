@@ -1,0 +1,215 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A011_00_0_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_03.bin:000274",
+   "ptr": [
+    43
+   ],
+   "jp": "M34",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_03.bin:000278",
+   "ptr": [
+    73
+   ],
+   "jp": "BG12_168",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_03.bin:000284",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_03.bin:000290",
+   "ptr": [
+    298
+   ],
+   "jp": "VC001_001660",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_03.bin:0002A0",
+   "ptr": [
+    318,
+    418,
+    518
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_03.bin:0002A8",
+   "ptr": [
+    333
+   ],
+   "jp": "「俺はオマエに感情を戻してやる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_03.bin:0002CC",
+   "ptr": [
+    348
+   ],
+   "jp": "VC002_000370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_03.bin:0002DC",
+   "ptr": [
+    368,
+    468,
+    568
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_03.bin:0002E8",
+   "ptr": [
+    383
+   ],
+   "jp": "「全ては無駄です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_03.bin:0002FC",
+   "ptr": [
+    398
+   ],
+   "jp": "VC001_001670",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_03.bin:00030C",
+   "ptr": [
+    433
+   ],
+   "jp": "「俺はオマエの何も無駄だと思わない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_03.bin:000334",
+   "ptr": [
+    448
+   ],
+   "jp": "VC002_000380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_03.bin:000344",
+   "ptr": [
+    483
+   ],
+   "jp": "「自動人形の判断は完璧です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_03.bin:000364",
+   "ptr": [
+    498
+   ],
+   "jp": "VC001_001680",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_03.bin:000374",
+   "ptr": [
+    533
+   ],
+   "jp": "「俺はオマエの判断を完璧だとは思わない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_03.bin:0003A0",
+   "ptr": [
+    548
+   ],
+   "jp": "VC002_000390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_03.bin:0003B0",
+   "ptr": [
+    583
+   ],
+   "jp": "「平行線ですね。だから、ホライゾンは言います。\n　……ホライゾンは貴方の応答を聞きたくありません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

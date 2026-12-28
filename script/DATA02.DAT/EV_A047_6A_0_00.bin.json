@@ -1,0 +1,655 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A047_6A_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000B08",
+   "ptr": [
+    68
+   ],
+   "jp": "BG26_018",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000B14",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000B20",
+   "ptr": [
+    158
+   ],
+   "jp": "SE196",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000B28",
+   "ptr": [
+    328
+   ],
+   "jp": "VC009_000840",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000B38",
+   "ptr": [
+    348,
+    398,
+    733,
+    1233,
+    1893,
+    2508,
+    2608
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000B40",
+   "ptr": [
+    363
+   ],
+   "jp": "「マルゴット、私、貴女を手伝わないから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000B6C",
+   "ptr": [
+    378
+   ],
+   "jp": "VC009_000850",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000B7C",
+   "ptr": [
+    413
+   ],
+   "jp": "「だからこれからは、一緒に行きましょう、\n　魔女の空を高く速く飛びに行きましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000BD0",
+   "ptr": [
+    428
+   ],
+   "jp": "M36",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000BD4",
+   "ptr": [
+    503
+   ],
+   "jp": "VC008_000405",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000BE4",
+   "ptr": [
+    523,
+    1743
+   ],
+   "jp": "ナイトとナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000BF4",
+   "ptr": [
+    538
+   ],
+   "jp": "「Verwandlung！\n　新規製作された“フローレン”の召喚を\n　契約するわ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000C40",
+   "ptr": [
+    553
+   ],
+   "jp": "SE244",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000C48",
+   "ptr": [
+    573
+   ],
+   "jp": "SE225a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000C50",
+   "ptr": [
+    593
+   ],
+   "jp": "SE225b",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000C58",
+   "ptr": [
+    658
+   ],
+   "jp": "ev26_026_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000C64",
+   "ptr": [
+    713
+   ],
+   "jp": "VC009_000870",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000C74",
+   "ptr": [
+    748
+   ],
+   "jp": "「白嬢（ヴァイスフローレン）！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000C98",
+   "ptr": [
+    763
+   ],
+   "jp": "VC008_000410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000CA8",
+   "ptr": [
+    783,
+    933,
+    1943,
+    2373,
+    2558,
+    2743
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000CB0",
+   "ptr": [
+    798
+   ],
+   "jp": "「黒嬢（シュヴァルツフローレン）！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000CD8",
+   "ptr": [
+    858
+   ],
+   "jp": "ev26_032_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000CE4",
+   "ptr": [
+    913
+   ],
+   "jp": "VC008_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000CF4",
+   "ptr": [
+    948
+   ],
+   "jp": "「来てよね黒嬢！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000D08",
+   "ptr": [
+    1008
+   ],
+   "jp": "ev26_033_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000D14",
+   "ptr": [
+    1158
+   ],
+   "jp": "ev26_039_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000D20",
+   "ptr": [
+    1213
+   ],
+   "jp": "VC009_000880",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000D30",
+   "ptr": [
+    1248
+   ],
+   "jp": "「来なさい白嬢！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000D44",
+   "ptr": [
+    1308
+   ],
+   "jp": "ev26_039_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000D50",
+   "ptr": [
+    1563
+   ],
+   "jp": "SE245",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000D58",
+   "ptr": [
+    1598
+   ],
+   "jp": "ev26_041B_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000D68",
+   "ptr": [
+    1723
+   ],
+   "jp": "VC008_000435",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000D78",
+   "ptr": [
+    1758
+   ],
+   "jp": "「完成！　ツヴァイフローレン！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000D9C",
+   "ptr": [
+    1773
+   ],
+   "jp": "M28",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000DA0",
+   "ptr": [
+    1833
+   ],
+   "jp": "ev26_059",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000DAC",
+   "ptr": [
+    1873
+   ],
+   "jp": "VC009_000900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000DBC",
+   "ptr": [
+    1908
+   ],
+   "jp": "「高く飛ぶわよ、マルゴット！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000DDC",
+   "ptr": [
+    1923
+   ],
+   "jp": "VC008_000440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000DEC",
+   "ptr": [
+    1958
+   ],
+   "jp": "「速く飛ぼうか、ガっちゃん！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000E0C",
+   "ptr": [
+    2133
+   ],
+   "jp": "ev26_062_01_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000E1C",
+   "ptr": [
+    2168
+   ],
+   "jp": "ev26_062_01_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000E2C",
+   "ptr": [
+    2353
+   ],
+   "jp": "VC008_000450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000E3C",
+   "ptr": [
+    2388
+   ],
+   "jp": "「通るよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000E4C",
+   "ptr": [
+    2448
+   ],
+   "jp": "ev26_077",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000E58",
+   "ptr": [
+    2488
+   ],
+   "jp": "VC009_000910",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000E68",
+   "ptr": [
+    2523
+   ],
+   "jp": "「もっと押しつけて！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000E80",
+   "ptr": [
+    2538
+   ],
+   "jp": "VC008_000460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000E90",
+   "ptr": [
+    2573
+   ],
+   "jp": "「空気抵抗大きい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000EA8",
+   "ptr": [
+    2588
+   ],
+   "jp": "VC009_000920",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000EB8",
+   "ptr": [
+    2623
+   ],
+   "jp": "「胸が当たって気持ちいいのよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000EDC",
+   "ptr": [
+    2683
+   ],
+   "jp": "ev26_078",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000EE8",
+   "ptr": [
+    2723
+   ],
+   "jp": "VC008_000470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_6A_0_00.bin:000EF8",
+   "ptr": [
+    2758
+   ],
+   "jp": "「Herrlich！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

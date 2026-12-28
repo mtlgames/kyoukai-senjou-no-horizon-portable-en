@@ -1,0 +1,362 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A039_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000424",
+   "ptr": [
+    43
+   ],
+   "jp": "M23",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000428",
+   "ptr": [
+    73
+   ],
+   "jp": "BG21_088",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000434",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000440",
+   "ptr": [
+    298
+   ],
+   "jp": "VC001_002620",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000450",
+   "ptr": [
+    318,
+    438,
+    558,
+    688,
+    788,
+    838,
+    888
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000458",
+   "ptr": [
+    333
+   ],
+   "jp": "「よっし！　トレス・エスパニア、\n　今の答え、ちゃんと聞いたな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:00049C",
+   "ptr": [
+    348
+   ],
+   "jp": "VC019_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:0004AC",
+   "ptr": [
+    368,
+    488
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:0004B0",
+   "ptr": [
+    383
+   ],
+   "jp": "「Tes.、歴史再現の重要性を理解していないとも\n　とれる解答でしたが、\n　その一方で“解釈”の重要性は解っているかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000524",
+   "ptr": [
+    418
+   ],
+   "jp": "VC001_002630",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000534",
+   "ptr": [
+    453
+   ],
+   "jp": "「だとしたら……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000548",
+   "ptr": [
+    468
+   ],
+   "jp": "VC019_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000558",
+   "ptr": [
+    503
+   ],
+   "jp": "「簡単なことです。\n　本国に宣戦布告の用意をするよう、\n　報告いたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:0005A4",
+   "ptr": [
+    538
+   ],
+   "jp": "VC001_002640",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:0005B4",
+   "ptr": [
+    573
+   ],
+   "jp": "「そうなっちまうか。だけどよ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:0005D8",
+   "ptr": [
+    668
+   ],
+   "jp": "VC001_002650",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:0005E8",
+   "ptr": [
+    703
+   ],
+   "jp": "「オッサン、相手がどう思ってるか、\n　勝手に決めつけんじゃねえよ。それをやらねえのが、\n　純愛系エロゲの基本だろ？　だからまあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000668",
+   "ptr": [
+    718
+   ],
+   "jp": "VC069_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000678",
+   "ptr": [
+    738
+   ],
+   "jp": "ベラスケス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000684",
+   "ptr": [
+    753
+   ],
+   "jp": "「何だよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000694",
+   "ptr": [
+    768
+   ],
+   "jp": "VC001_002660",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:0006A4",
+   "ptr": [
+    803
+   ],
+   "jp": "「ホライゾンに期待してくんな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:0006C4",
+   "ptr": [
+    818
+   ],
+   "jp": "VC001_002670",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:0006D4",
+   "ptr": [
+    853
+   ],
+   "jp": "「もし、誰かがメアリってのに惚れてて、その意味が\n　ホライゾンに理解出来たら、俺たちは絶対に\n　メアリってのを救いに行く」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000750",
+   "ptr": [
+    868
+   ],
+   "jp": "VC001_002680",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000760",
+   "ptr": [
+    903
+   ],
+   "jp": "「いいか、絶対に、絶対に、絶対にだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000788",
+   "ptr": [
+    978
+   ],
+   "jp": "VC070_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:000798",
+   "ptr": [
+    998
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A039_00_1_01.bin:0007A4",
+   "ptr": [
+    1013
+   ],
+   "jp": "「これは、気が抜けんな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,1104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A035_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000E64",
+   "ptr": [
+    68,
+    3453
+   ],
+   "jp": "BG19_322",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000E70",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000E7C",
+   "ptr": [
+    158
+   ],
+   "jp": "SE033",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000E84",
+   "ptr": [
+    278
+   ],
+   "jp": "VC006_000680",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000E94",
+   "ptr": [
+    298,
+    518,
+    688,
+    738,
+    1453,
+    1538,
+    1658,
+    1828,
+    1968,
+    2173,
+    2223,
+    2403,
+    2623,
+    3573,
+    3623
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000E9C",
+   "ptr": [
+    313
+   ],
+   "jp": "「何事にござるか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000EB4",
+   "ptr": [
+    328
+   ],
+   "jp": "SE238",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000EBC",
+   "ptr": [
+    393
+   ],
+   "jp": "ev19_325",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000EC8",
+   "ptr": [
+    448
+   ],
+   "jp": "VC018_000550",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000ED8",
+   "ptr": [
+    468,
+    1233
+   ],
+   "jp": "傷有り",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000EE0",
+   "ptr": [
+    483
+   ],
+   "jp": "「大事なくて、何よりでした！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000F00",
+   "ptr": [
+    498
+   ],
+   "jp": "VC006_000690",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000F10",
+   "ptr": [
+    533
+   ],
+   "jp": "（ハレンチな。もっともっと）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000F30",
+   "ptr": [
+    613
+   ],
+   "jp": "ev19_332",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000F3C",
+   "ptr": [
+    653
+   ],
+   "jp": "M24",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000F40",
+   "ptr": [
+    668
+   ],
+   "jp": "VC006_000700",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000F50",
+   "ptr": [
+    703
+   ],
+   "jp": "「おぬし、何者にござるか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000F70",
+   "ptr": [
+    718
+   ],
+   "jp": "VC006_000710",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000F80",
+   "ptr": [
+    753
+   ],
+   "jp": "「傷有り殿ではないでござろう！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000FA4",
+   "ptr": [
+    823
+   ],
+   "jp": "ev19_332_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000FB0",
+   "ptr": [
+    863
+   ],
+   "jp": "VC070_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000FC0",
+   "ptr": [
+    883,
+    1128,
+    1283,
+    1333
+   ],
+   "jp": "傷有り（偽）",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000FD0",
+   "ptr": [
+    898
+   ],
+   "jp": "「――バレたか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000FE4",
+   "ptr": [
+    988
+   ],
+   "jp": "Tn070_19a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:000FF0",
+   "ptr": [
+    1108
+   ],
+   "jp": "VC070_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001000",
+   "ptr": [
+    1143
+   ],
+   "jp": "「Why so serious？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001018",
+   "ptr": [
+    1173
+   ],
+   "jp": "Tn018_19a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001024",
+   "ptr": [
+    1213
+   ],
+   "jp": "VC018_000560",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001034",
+   "ptr": [
+    1248
+   ],
+   "jp": "「く…。貴女は…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:00104C",
+   "ptr": [
+    1263
+   ],
+   "jp": "VC070_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:00105C",
+   "ptr": [
+    1298
+   ],
+   "jp": "「Long time my friend.\n　いや、My sister.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:00108C",
+   "ptr": [
+    1313
+   ],
+   "jp": "VC070_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:00109C",
+   "ptr": [
+    1348
+   ],
+   "jp": "「そうだな、処刑される運命の、\n　―――“重双血塗れ”メアリ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0010DC",
+   "ptr": [
+    1433
+   ],
+   "jp": "VC006_000720",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0010EC",
+   "ptr": [
+    1468
+   ],
+   "jp": "「[q:3]ええ～！？[q:0]」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001108",
+   "ptr": [
+    1483
+   ],
+   "jp": "M23",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:00110C",
+   "ptr": [
+    1518
+   ],
+   "jp": "VC006_000730",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:00111C",
+   "ptr": [
+    1553
+   ],
+   "jp": "「では、こちらのお方が…妖精女王、エリザベス様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001150",
+   "ptr": [
+    1588
+   ],
+   "jp": "VC018_000570",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001160",
+   "ptr": [
+    1608,
+    1708,
+    1758,
+    1898,
+    2038,
+    2353,
+    2473,
+    2543,
+    2673
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001168",
+   "ptr": [
+    1623
+   ],
+   "jp": "「Jud.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001174",
+   "ptr": [
+    1638
+   ],
+   "jp": "VC006_000740",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001184",
+   "ptr": [
+    1673
+   ],
+   "jp": "「で、傷有り殿、\n　貴方の処刑というのは、アルマダ海戦の…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0011C4",
+   "ptr": [
+    1688
+   ],
+   "jp": "VC018_000580",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0011D4",
+   "ptr": [
+    1723
+   ],
+   "jp": "「Jud.、海戦の発端の、\n　メアリ・スチュアートの処刑です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001210",
+   "ptr": [
+    1738
+   ],
+   "jp": "VC018_000590",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001220",
+   "ptr": [
+    1773
+   ],
+   "jp": "「フェリペ２世はエリザベスを失脚させ、メアリを女王\n　にしようと画策していましたが、それを知った\n　エリザベスが先手をうち、メアリを処刑するのです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0012B4",
+   "ptr": [
+    1808
+   ],
+   "jp": "VC006_000750",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0012C4",
+   "ptr": [
+    1843
+   ],
+   "jp": "「あなたのお命は…！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0012E0",
+   "ptr": [
+    1878
+   ],
+   "jp": "VC018_000600",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0012F0",
+   "ptr": [
+    1913
+   ],
+   "jp": "「この前もお話しましたが、\n　私は救われることになっています」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001330",
+   "ptr": [
+    1948
+   ],
+   "jp": "VC006_000760",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001340",
+   "ptr": [
+    1983
+   ],
+   "jp": "「そうでござったな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001358",
+   "ptr": [
+    2018
+   ],
+   "jp": "VC018_000610",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001368",
+   "ptr": [
+    2053
+   ],
+   "jp": "「できることならば、\n　知られたくなかったですね…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0013A0",
+   "ptr": [
+    2113
+   ],
+   "jp": "ev20_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0013AC",
+   "ptr": [
+    2153
+   ],
+   "jp": "VC006_000770",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0013BC",
+   "ptr": [
+    2188
+   ],
+   "jp": "（ええっ！？）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0013CC",
+   "ptr": [
+    2203
+   ],
+   "jp": "VC006_000780",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0013DC",
+   "ptr": [
+    2238
+   ],
+   "jp": "「傷有り殿、\n　また、襲名がとかれた頃にでも…お会いできれば…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001420",
+   "ptr": [
+    2333
+   ],
+   "jp": "VC018_000620",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001430",
+   "ptr": [
+    2368
+   ],
+   "jp": "「Jud.、また、いずれ…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:00144C",
+   "ptr": [
+    2383
+   ],
+   "jp": "VC006_000790",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:00145C",
+   "ptr": [
+    2418
+   ],
+   "jp": "「そうだ、傷有り殿。\n　す、好きな男のタイプとか、あるでござるか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0014A4",
+   "ptr": [
+    2453
+   ],
+   "jp": "VC018_000630",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0014B4",
+   "ptr": [
+    2488
+   ],
+   "jp": "「え…？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0014C0",
+   "ptr": [
+    2523
+   ],
+   "jp": "VC018_000640",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0014D0",
+   "ptr": [
+    2558
+   ],
+   "jp": "「それは言えません。でも、そのような人がいたら、\n　その人にとって一生消えない傷跡を残せるような女で\n　いたいですね…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001548",
+   "ptr": [
+    2603
+   ],
+   "jp": "VC006_000800",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001558",
+   "ptr": [
+    2638
+   ],
+   "jp": "（これは完全に線が切れたでござるな）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001580",
+   "ptr": [
+    2653
+   ],
+   "jp": "VC018_000650",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001590",
+   "ptr": [
+    2688
+   ],
+   "jp": "「では…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:00159C",
+   "ptr": [
+    2803
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0015A4",
+   "ptr": [
+    2838
+   ],
+   "jp": "VC016_000510",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0015B4",
+   "ptr": [
+    2858,
+    2908
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0015B8",
+   "ptr": [
+    2873
+   ],
+   "jp": "『だ、め…！！　行かせ、ちゃ、駄、目！！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0015E4",
+   "ptr": [
+    2888
+   ],
+   "jp": "VC016_000520",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0015F4",
+   "ptr": [
+    2923
+   ],
+   "jp": "『救い、違う！！　同じ、なの。ホライゾンと！！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001628",
+   "ptr": [
+    3073
+   ],
+   "jp": "BG20_044",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001634",
+   "ptr": [
+    3233
+   ],
+   "jp": "VC012_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001644",
+   "ptr": [
+    3253,
+    3303
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001650",
+   "ptr": [
+    3268
+   ],
+   "jp": "「メアリ様は処刑されます！！　救われるなんてうそ\n　です！　刑場によって流体に分解され、エクスカリ\n　バー・カリバーンの強化に用いられるんです！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0016E4",
+   "ptr": [
+    3283
+   ],
+   "jp": "VC012_000350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0016F4",
+   "ptr": [
+    3318
+   ],
+   "jp": "「メアリ様の救いとは\n　永遠にこの国の地脈と一体化して、\n　守りの力になることなんです！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001750",
+   "ptr": [
+    3413
+   ],
+   "jp": "M11",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001754",
+   "ptr": [
+    3553
+   ],
+   "jp": "VC006_000810",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:001764",
+   "ptr": [
+    3588
+   ],
+   "jp": "「なっ！　そ、それでは、\n　本当に処刑されてしまうのでござるか…！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0017AC",
+   "ptr": [
+    3603
+   ],
+   "jp": "VC006_000820",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A035_00_0_00.bin:0017BC",
+   "ptr": [
+    3638
+   ],
+   "jp": "「いつからそのような覚悟をなされてござった？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

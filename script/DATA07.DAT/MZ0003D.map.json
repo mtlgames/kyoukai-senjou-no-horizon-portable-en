@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MZ0003D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MZ0003D.map:000020",
+   "ptr": [],
+   "jp": "三河究極ダンジョン\"集まれ妖物\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MZ0003D.map:000060",
+   "ptr": [],
+   "jp": "「三河の地脈の乱れにより、怪異や妖物が\\n　いい感じで湾岸や山間部に集まっている。\\n　禊祓や退去を御願いしたい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

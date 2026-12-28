@@ -1,0 +1,338 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C020_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:000464",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:000468",
+   "ptr": [
+    73
+   ],
+   "jp": "BG13_270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:000474",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:000480",
+   "ptr": [
+    303,
+    373,
+    478,
+    568,
+    658,
+    798,
+    888,
+    923,
+    993,
+    1063
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:000484",
+   "ptr": [
+    318
+   ],
+   "jp": "「宗茂様、もう夜も遅いです。\n　そろそろ帰りましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:0004BC",
+   "ptr": [
+    338,
+    408,
+    443,
+    533,
+    623,
+    693,
+    728,
+    763,
+    833,
+    958,
+    1028
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:0004C4",
+   "ptr": [
+    353
+   ],
+   "jp": "「そうですね。\n　ただ、この場所からは武蔵の夜景が\n　よく見えるのです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:00050C",
+   "ptr": [
+    388
+   ],
+   "jp": "「……確かに」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:00051C",
+   "ptr": [
+    423
+   ],
+   "jp": "「三征西班牙にある立花の屋敷からは、\n　また違う夜景が見えていましたね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:000568",
+   "ptr": [
+    458
+   ],
+   "jp": "「場所は違えど、形は違えど、\n　“こういうもの”はあるのですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:0005AC",
+   "ptr": [
+    493
+   ],
+   "jp": "「……宗茂様は、意外とスタートが\n　遅いのです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:0005E0",
+   "ptr": [
+    548
+   ],
+   "jp": "「？　どういうことですか？\n　誾さん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:000608",
+   "ptr": [
+    583
+   ],
+   "jp": "「東西無双。その西側たる西国無双。\n　それは、何処にいようとも\n　叶えられるものでしょうに」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:000664",
+   "ptr": [
+    638
+   ],
+   "jp": "「はは、大丈夫ですよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:00067C",
+   "ptr": [
+    673
+   ],
+   "jp": "「何が大丈夫なのですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:000698",
+   "ptr": [
+    708
+   ],
+   "jp": "「私は、誾さんにここの\n　夜景を見て欲しかっただけですから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:0006D8",
+   "ptr": [
+    743
+   ],
+   "jp": "「西国無双の道など、誾さんを一人に\n　しなかったときに踏み出しています」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:000724",
+   "ptr": [
+    778
+   ],
+   "jp": "「だから、この夜景を見ていると、\n　こう思いませんか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:000760",
+   "ptr": [
+    813
+   ],
+   "jp": "「何をですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:000774",
+   "ptr": [
+    848
+   ],
+   "jp": "「ここに、立花の屋敷があっても、\n　いいではないかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:0007AC",
+   "ptr": [
+    903
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:0007BC",
+   "ptr": [
+    938
+   ],
+   "jp": "「宗茂様は夢を見すぎです。\n　だから──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:0007E8",
+   "ptr": [
+    973
+   ],
+   "jp": "「だから？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:0007F8",
+   "ptr": [
+    1008
+   ],
+   "jp": "「それを現実に出来るように手伝うのが、\n　妻の役目です。\n　今そう決めました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:000848",
+   "ptr": [
+    1043
+   ],
+   "jp": "「はは、では、これからも\n　宜しく御願いいたします。\n　誾さん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_10.bin:000888",
+   "ptr": [
+    1078
+   ],
+   "jp": "「お願いしますとは、\n　それはこちらが先に言うべき台詞です……。\n　全く……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

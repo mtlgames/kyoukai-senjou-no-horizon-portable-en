@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0252C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0252C.map:000020",
+   "ptr": [],
+   "jp": "家出人捜索依頼",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0252C.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで家出人探しです。\\n　古戦場で見掛けたという情報があるので\\n　その方面へ向かうと良いだろう。\\n　帰れない事情もあるかもしれないが、\\n　取り敢えずは説得を頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

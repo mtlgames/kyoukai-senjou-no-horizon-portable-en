@@ -1,0 +1,44 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_T000_08.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_T000_08.bin:000070",
+   "ptr": [
+    38,
+    73
+   ],
+   "jp": "システム",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_08.bin:00007C",
+   "ptr": [
+    53
+   ],
+   "jp": "●メインコマンド『帰宅』について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_08.bin:0000A0",
+   "ptr": [
+    88
+   ],
+   "jp": "『帰宅』は、１日の行動を終え、\n次のフェーズへ移行する為のコマンドです。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

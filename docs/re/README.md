@@ -13,6 +13,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | pack.md | PACK archives, EBOOT, disc layout | byte-identical rebuild verified, resized archives await in-game testing |
-| text.md | encoding, script format, text containers | scripts verified; other containers guessed |
+| text.md | script and table formats, EBOOT references, coverage | extraction and byte roundtrips verified, display roles provisional |
 | debug.md | script loading, save format, screens, debug tool | verified |
 | graphics.md | graphics-text survey | draft |

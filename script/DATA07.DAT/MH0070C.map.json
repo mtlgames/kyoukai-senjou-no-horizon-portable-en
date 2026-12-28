@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0070C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0070C.map:000020",
+   "ptr": [],
+   "jp": "K.P.A.Italia側の商人と交渉",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0070C.map:000060",
+   "ptr": [],
+   "jp": "「食料の買い付けにK.P.A.Italiaの商人団が\\n　讃岐にやってきた。こちらの存在を\\n　知った上での食料買い占めである。\\n　交渉によって、相手の利益を奪え」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

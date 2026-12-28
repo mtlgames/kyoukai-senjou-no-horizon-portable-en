@@ -1,0 +1,724 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_R014_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:000E7C",
+   "ptr": [
+    43
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:000E80",
+   "ptr": [
+    73,
+    1278,
+    2088,
+    3068
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:000E8C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:000E98",
+   "ptr": [
+    243,
+    278,
+    408,
+    443,
+    478,
+    513,
+    678,
+    713,
+    1573,
+    1608
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:000EA4",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて皆様、\n　武蔵の国際評価を最上位申請いたしまして、\n　聖連に受理されました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:000EF8",
+   "ptr": [
+    293
+   ],
+   "jp": "「皆様の御尽力、有り難う御座います。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:000F2C",
+   "ptr": [
+    373,
+    3648
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:000F3C",
+   "ptr": [
+    388
+   ],
+   "jp": "「武蔵の国際評価が最上位になって、\n　何が変化しますの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:000F78",
+   "ptr": [
+    423
+   ],
+   "jp": "「Jud.、まず、各拠点にて、最上位ミッション、\n　追加ミッションが選択出来るようになりました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:000FD8",
+   "ptr": [
+    458
+   ],
+   "jp": "「また、最上位の武器、防具などの生産も\n　可能になりました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001018",
+   "ptr": [
+    493
+   ],
+   "jp": "「そして、皆様のレベル上限が９９９９となりました。\n　レベル３１になりますと、\n　皆様の個人評価も最上位となります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:00108C",
+   "ptr": [
+    528
+   ],
+   "jp": "「個人評価が最上位になると、\n　必要EXPが１０％減となり、最上位の武装が\n　使用可能となります。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:0010F8",
+   "ptr": [
+    608,
+    643
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001100",
+   "ptr": [
+    623
+   ],
+   "jp": "「フフ、天井知らず、ってことね。\n　ただ、最上位の追加ミッションって、\n　相当なものなんでしょ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001164",
+   "ptr": [
+    658
+   ],
+   "jp": "「だって、一応は上位が各国の依頼だったんだもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001198",
+   "ptr": [
+    693
+   ],
+   "jp": "「Jud.、最上位では、各国が手をつけられない\n　ような、もはや災害や自然現象、行き過ぎた施設と\n　して放置状態になっているものを鎮圧して頂きます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001228",
+   "ptr": [
+    728
+   ],
+   "jp": "「これらは、究極ダンジョン、究極ボス、\n　と些か子供じみた名前で語られていますね。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001288",
+   "ptr": [
+    808
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001290",
+   "ptr": [
+    823
+   ],
+   "jp": "「何処かの同人作家の好きそうなセンスね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:0012BC",
+   "ptr": [
+    903,
+    1383
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:0012C8",
+   "ptr": [
+    918
+   ],
+   "jp": "「ち、違うよナルゼ君！\n　僕だったら“呪われた”とか“闇の眷属の”とか、\n　そんな枕をつけるね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:00132C",
+   "ptr": [
+    1038
+   ],
+   "jp": "BG18_269",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001338",
+   "ptr": [
+    1143
+   ],
+   "jp": "シェイクスピア",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001348",
+   "ptr": [
+    1158
+   ],
+   "jp": "「“こ・ど・も”……、と、ハイ送神」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001370",
+   "ptr": [
+    1398
+   ],
+   "jp": "「くっそ、何処で聞いてるんだ一体！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001398",
+   "ptr": [
+    1538
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:0013A0",
+   "ptr": [
+    1553
+   ],
+   "jp": "「だがまあ、そこらへんのをシメてこその最上位。\n　ここから先が、本当に各国に恩を売れる流れ、\n　って訳さね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001410",
+   "ptr": [
+    1588
+   ],
+   "jp": "「そういう事になります。至難ではありますが、\n　不可能な事では無いとも判断出来ます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001468",
+   "ptr": [
+    1623
+   ],
+   "jp": "「これについては、\n　聖連から祝辞と正式依頼が来ております。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:0014B4",
+   "ptr": [
+    1728
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:0014BC",
+   "ptr": [
+    1763,
+    2758
+   ],
+   "jp": "BG20_161",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:0014C8",
+   "ptr": [
+    1883,
+    1918,
+    1953,
+    2863,
+    2898,
+    2933
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:0014D4",
+   "ptr": [
+    1898
+   ],
+   "jp": "「──久しぶりだな、武蔵の諸君。\n　国際評価、最上位ランクに\n　上がって来たそうではないか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001530",
+   "ptr": [
+    1933
+   ],
+   "jp": "「ここから先においては、\n　各国も放置するような至難のミッションの\n　対応となる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001584",
+   "ptr": [
+    1968
+   ],
+   "jp": "「聖連の正式依頼としては、\n　“究極ダンジョンを、三つクリアすること”だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:0015D0",
+   "ptr": [
+    2253
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:0015D8",
+   "ptr": [
+    2268
+   ],
+   "jp": "「……妖精女王の口から“究極ダンジョン”って\n　聞くと、何か新鮮だね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001620",
+   "ptr": [
+    2288
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001628",
+   "ptr": [
+    2303
+   ],
+   "jp": "「意味も無く公用語になってるんでしょうねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:00165C",
+   "ptr": [
+    2423
+   ],
+   "jp": "BG03_151",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001668",
+   "ptr": [
+    2588
+   ],
+   "jp": "ミリアム",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001674",
+   "ptr": [
+    2603
+   ],
+   "jp": "「──でも私には関係ないわよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001698",
+   "ptr": [
+    2623
+   ],
+   "jp": "東",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:00169C",
+   "ptr": [
+    2638
+   ],
+   "jp": "「だ、だからそういうこと言うの\n　やめようよミリアム！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:0016D8",
+   "ptr": [
+    2878
+   ],
+   "jp": "「ともあれ究極ダンジョン、究極ボス、\n　どれも技や力だけではなく、根本的な耐久度なども\n　必要となるものだ。なお──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001750",
+   "ptr": [
+    2913
+   ],
+   "jp": "「場所によっては、究極ボスとして、\n　私達や同等クラス、そして麾下の者達が訓練と称して\n　相手をする場所もある」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:0017C0",
+   "ptr": [
+    2948
+   ],
+   "jp": "「軽い運動、付き合って貰うぞ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:0017E4",
+   "ptr": [
+    3173
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:0017EC",
+   "ptr": [
+    3188
+   ],
+   "jp": "「まあ、妹ったら、ラスボスみたいなことを」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001818",
+   "ptr": [
+    3268
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001820",
+   "ptr": [
+    3283
+   ],
+   "jp": "「い、いや、おそらくラスボスで御座るよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:00184C",
+   "ptr": [
+    3363
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001854",
+   "ptr": [
+    3378
+   ],
+   "jp": "「とはいえ、とりあえず究極ダンジョン三つだ。\n　それを終えたら、また何か話があるだろうけど、\n　今のところの目標だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:0018CC",
+   "ptr": [
+    3458
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:0018D8",
+   "ptr": [
+    3473
+   ],
+   "jp": "「Jud.、──皆様、シャバの空気を吸うためにも、\n　しっかりやって行きましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001928",
+   "ptr": [
+    3553
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001930",
+   "ptr": [
+    3568
+   ],
+   "jp": "「うーし、解散ー。うちで飯でも食っていくかー？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R014_00.bin:001964",
+   "ptr": [
+    3663
+   ],
+   "jp": "「な、何だかいつも通り過ぎますのよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

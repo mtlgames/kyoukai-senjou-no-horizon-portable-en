@@ -1,0 +1,295 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C018_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:000440",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:000444",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:000450",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:00045C",
+   "ptr": [
+    303,
+    408,
+    443,
+    513,
+    583,
+    618,
+    688,
+    723,
+    758
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:000464",
+   "ptr": [
+    318
+   ],
+   "jp": "「点蔵様、また、点蔵様と同じスタイルに\n　変えてみましたけど、\n　バランス、良かったでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:0004C4",
+   "ptr": [
+    338,
+    373,
+    478,
+    548,
+    653
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:0004CC",
+   "ptr": [
+    353
+   ],
+   "jp": "「Jud.、メアリ殿の器量ならば、\n　何をしてもしっかりこなしていけると思うで\n　御座るよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:000528",
+   "ptr": [
+    388
+   ],
+   "jp": "「それに、もしも難しい事があったとしても、\n　その時は自分なり、ほかの連中に声を掛けて下されば、\n　見事解決されるものかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:0005A4",
+   "ptr": [
+    423
+   ],
+   "jp": "「自分一人で背負い込んでは駄目、ということですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:0005D8",
+   "ptr": [
+    458
+   ],
+   "jp": "「だとすると、私、どんどん点蔵様を頼ってしまって\n　いいということでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:000628",
+   "ptr": [
+    493
+   ],
+   "jp": "「そうで御座るな。水汲みから掃除から買い物から、\n　何でも大丈夫に御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:000674",
+   "ptr": [
+    528
+   ],
+   "jp": "「──点蔵様？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:000688",
+   "ptr": [
+    563
+   ],
+   "jp": "「何で御座る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:00069C",
+   "ptr": [
+    598
+   ],
+   "jp": "「水汲みと掃除は一人でも出来ます。ただ──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:0006CC",
+   "ptr": [
+    633
+   ],
+   "jp": "「買い物は、都合がつく限り二人で行きたいです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:0006FC",
+   "ptr": [
+    668
+   ],
+   "jp": "「しかし、……そうなると、自分、つい夕食など、\n　自分の食べたいものを主張してしまうかもしれぬで\n　御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:000768",
+   "ptr": [
+    703
+   ],
+   "jp": "「それを作って、喜んでいただけるのが私の幸いです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:00079C",
+   "ptr": [
+    738
+   ],
+   "jp": "「でも、時たまには、一人で買い物に行って、\n　点蔵様の食べたいものを作って待っている、\n　というのもありかもしれませんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:000818",
+   "ptr": [
+    773
+   ],
+   "jp": "「そのためにも、\n　いろいろと点蔵様には\n　教えていただかないといけませんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:000868",
+   "ptr": [
+    993
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:000870",
+   "ptr": [
+    1008
+   ],
+   "jp": "「教室でやっちゃうところが、メーやん凄いよね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:0008A4",
+   "ptr": [
+    1028
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_03.bin:0008AC",
+   "ptr": [
+    1043
+   ],
+   "jp": "「忍者も停めないから命知らずだわ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/sample_taimen01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample_taimen01.bin:000250",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen01.bin:000258",
+   "ptr": [
+    108,
+    253
+   ],
+   "jp": "Tn010_00a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen01.bin:000264",
+   "ptr": [
+    153
+   ],
+   "jp": "ミト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen01.bin:00026C",
+   "ptr": [
+    168
+   ],
+   "jp": "対面を開きましたわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen01.bin:000280",
+   "ptr": [
+    308
+   ],
+   "jp": "Tn014_00a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen01.bin:00028C",
+   "ptr": [
+    353
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen01.bin:000294",
+   "ptr": [
+    368
+   ],
+   "jp": "このようにスライドで表示することもできます\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen01.bin:0002C0",
+   "ptr": [
+    498
+   ],
+   "jp": "Tn001_00a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen01.bin:0002CC",
+   "ptr": [
+    543
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen01.bin:0002D4",
+   "ptr": [
+    558
+   ],
+   "jp": "どんなエフェクトを使うかは任せたぜ！\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

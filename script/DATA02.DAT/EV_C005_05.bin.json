@@ -1,0 +1,296 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C005_05.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:00041C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:000420",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:00042C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:000438",
+   "ptr": [
+    303,
+    408,
+    443,
+    673,
+    993
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:000440",
+   "ptr": [
+    318
+   ],
+   "jp": "「そらよハイディ。\n　今更だけど、三征西班牙襲撃で\n　武蔵が食らった被害状況。機関部からの報告さ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:0004A4",
+   "ptr": [
+    338,
+    373,
+    478,
+    513,
+    548,
+    708,
+    763,
+    798,
+    888
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:0004B0",
+   "ptr": [
+    353
+   ],
+   "jp": "「はいはいはい。\n　えーと、ノリキ君の方からも\n　いろいろと報告来てるね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:0004FC",
+   "ptr": [
+    388
+   ],
+   "jp": "「大体これでまとまったかな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:00051C",
+   "ptr": [
+    423
+   ],
+   "jp": "「しかしハイディ、武蔵の会計として\n　武蔵の補修をやるのも面倒だろうさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:000568",
+   "ptr": [
+    458
+   ],
+   "jp": "「何しろ自動人形が上を管理してるから\n　水増しとか出来ないだろうし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:0005B0",
+   "ptr": [
+    493
+   ],
+   "jp": "「やる方法はいろいろあるけどねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:0005D4",
+   "ptr": [
+    528
+   ],
+   "jp": "「でも、それをしなくても、\n　人と顔を合わせることで\n　コネが出来たりとか、いろいろあるし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:000630",
+   "ptr": [
+    563
+   ],
+   "jp": "「ま、面倒なことばかりじゃない、\n　ってところかな。\n　それに──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:000674",
+   "ptr": [
+    578
+   ],
+   "jp": "SE204",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:00067C",
+   "ptr": [
+    618,
+    833
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:000688",
+   "ptr": [
+    633
+   ],
+   "jp": "「ハイディ、急ぎで出るぞ。\n　武蔵野甲板で業者との\n　屋外パーティだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:0006D0",
+   "ptr": [
+    688
+   ],
+   "jp": "「大変さねえ……。\n　あたしにゃ想像も出来ない\n　世界ってやつさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:000714",
+   "ptr": [
+    723
+   ],
+   "jp": "「でも、実質、私達にはこれが\n　役目で仕事で」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:000744",
+   "ptr": [
+    778
+   ],
+   "jp": "「……でも、外にお出かけって\n　オプションがつく機会が\n　増えて、私は御機嫌」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:000794",
+   "ptr": [
+    813
+   ],
+   "jp": "「自分達のお店で、知り合いの業者と\n　通神の遣り取りしてるのも楽しいけど、\n　こういう華やかなのも、凄く好き」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:000804",
+   "ptr": [
+    848
+   ],
+   "jp": "「おいハイディ、早くしろ。\n　急ぎで着替えだが、相手は資材業者だ。\n　派手な格好で、油断させるぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:000868",
+   "ptr": [
+    903
+   ],
+   "jp": "「ハイハイ、それじゃ\n　急ぎで行こうかシロ君。\n　じゃ、マサ、また後でね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_05.bin:0008B4",
+   "ptr": [
+    1008
+   ],
+   "jp": "「……性格の向き不向きって\n　やつさねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

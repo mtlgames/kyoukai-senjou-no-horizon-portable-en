@@ -1,0 +1,79 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A106_09_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A106_09_1_01.bin:00012C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_09_1_01.bin:000130",
+   "ptr": [
+    73
+   ],
+   "jp": "BG22_329",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_09_1_01.bin:00013C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_09_1_01.bin:000148",
+   "ptr": [
+    193
+   ],
+   "jp": "Tf104_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_09_1_01.bin:000154",
+   "ptr": [
+    238
+   ],
+   "jp": "ツリーカインド",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_09_1_01.bin:000164",
+   "ptr": [
+    253
+   ],
+   "jp": "「いい感じだったの──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

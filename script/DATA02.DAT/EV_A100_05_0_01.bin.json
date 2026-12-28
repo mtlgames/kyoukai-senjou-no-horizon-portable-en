@@ -1,0 +1,235 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A100_05_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:0003C8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:0003CC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG08_254",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:0003D8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:0003E4",
+   "ptr": [
+    243
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:0003F4",
+   "ptr": [
+    258
+   ],
+   "jp": "「──で？　男の見栄と実利の勝負はどうなったの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:000428",
+   "ptr": [
+    338
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:000430",
+   "ptr": [
+    353
+   ],
+   "jp": "「い、いや、\n　必要なものは適度な額で買って御座るよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:00046C",
+   "ptr": [
+    433
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:000474",
+   "ptr": [
+    448
+   ],
+   "jp": "「何で鉢植えや肥料とか、\n　売ってないものまで買ってるんですか点蔵君……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:0004C0",
+   "ptr": [
+    528
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:0004C8",
+   "ptr": [
+    543
+   ],
+   "jp": "「うちに飾りたかったので、丁度良かったです。\n　仕入れから持ち帰るわけにもいきませんからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:000528",
+   "ptr": [
+    623
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:00052C",
+   "ptr": [
+    638
+   ],
+   "jp": "「……成程！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:00053C",
+   "ptr": [
+    718
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:000544",
+   "ptr": [
+    733
+   ],
+   "jp": "「誾さん、閃きましたね……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:000564",
+   "ptr": [
+    813
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:000574",
+   "ptr": [
+    828
+   ],
+   "jp": "「ものすごく、何を閃いたのか聞きたくないですけど、\n　気にはなりますわ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:0005C4",
+   "ptr": [
+    908
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_05_0_01.bin:0005D0",
+   "ptr": [
+    923
+   ],
+   "jp": "「ともあれ終了だ！　──話にならん。\n　校庭を土下座で引きずるぞ貴様ら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

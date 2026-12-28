@@ -1,0 +1,141 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A106_04_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_00.bin:000270",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_00.bin:000274",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_054r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_00.bin:000280",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_00.bin:00028C",
+   "ptr": [
+    243,
+    278,
+    563
+   ],
+   "jp": "極東戦士団",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_00.bin:000298",
+   "ptr": [
+    258
+   ],
+   "jp": "「よ、よし、じゃあ、今度こそ！\n　今度こそこっちが勝つ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_00.bin:0002D4",
+   "ptr": [
+    293
+   ],
+   "jp": "「以前と同じで、我々射撃防御隊があの建物を\n　占拠したという設定だ！\n　よし、やるぞ皆！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_00.bin:000330",
+   "ptr": [
+    373
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_00.bin:00033C",
+   "ptr": [
+    388
+   ],
+   "jp": "「──空元気ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_00.bin:000354",
+   "ptr": [
+    468
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_00.bin:00035C",
+   "ptr": [
+    483
+   ],
+   "jp": "「一応は同じ極東勢だから厳しいこと言ったら\n　駄目だよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_4_00.bin:000398",
+   "ptr": [
+    578
+   ],
+   "jp": "「くそー！　今回は勝つ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

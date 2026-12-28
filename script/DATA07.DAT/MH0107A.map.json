@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0107A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0107A.map:000020",
+   "ptr": [],
+   "jp": "竜と出会う",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0107A.map:000060",
+   "ptr": [],
+   "jp": "「種子島の沖ではドラゴンウオッチングが\\n　可能である。どのような竜が来るかは謎だが、\\n　どれが来ても話し好きで、下手をすると\\n　引きずり込まれることもあるから注意したい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

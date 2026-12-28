@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0011A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0011A.map:000020",
+   "ptr": [],
+   "jp": "安芸ボス\"怪獣中決戦\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0011A.map:000060",
+   "ptr": [],
+   "jp": "「安芸の地上側に大型妖物が出現した。\\n　近隣の村に向かうまでに補足し、\\n　鎮圧をされたし。\\n　二連戦である」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

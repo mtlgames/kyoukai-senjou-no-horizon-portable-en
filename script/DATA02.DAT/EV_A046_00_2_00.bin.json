@@ -1,0 +1,610 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A046_00_2_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:0007E4",
+   "ptr": [
+    68
+   ],
+   "jp": "BG24_112_116_119_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:0007F8",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000804",
+   "ptr": [
+    463
+   ],
+   "jp": "VC070_000470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000814",
+   "ptr": [
+    483,
+    703,
+    853,
+    1083,
+    1498
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000820",
+   "ptr": [
+    498
+   ],
+   "jp": "「くっ…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000830",
+   "ptr": [
+    513
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000838",
+   "ptr": [
+    578
+   ],
+   "jp": "ev24_187",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000844",
+   "ptr": [
+    633
+   ],
+   "jp": "VC003_002410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000854",
+   "ptr": [
+    653,
+    753,
+    803,
+    903
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:00085C",
+   "ptr": [
+    668
+   ],
+   "jp": "『妖精女王！　休戦の提案を行いたい！\n　妖精女王の王位はそのままで、\n　メアリの武蔵への亡命を希望する！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:0008C8",
+   "ptr": [
+    683
+   ],
+   "jp": "VC070_000480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:0008D8",
+   "ptr": [
+    718
+   ],
+   "jp": "「なんだと！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:0008EC",
+   "ptr": [
+    733
+   ],
+   "jp": "VC003_002420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:0008FC",
+   "ptr": [
+    768
+   ],
+   "jp": "『聖譜記述を思い出してほしい。\n　あなたはこれから次期英国王に\n　あなたの甥を指名する。つまり、』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000960",
+   "ptr": [
+    783
+   ],
+   "jp": "VC003_002430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000970",
+   "ptr": [
+    818
+   ],
+   "jp": "『メアリとクロスユナイトの子供を次期英国王に\n　指名すればいい！　死によって英国を護るより、\n　命を生むことで護る方を、極東は支持したい』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:0009FC",
+   "ptr": [
+    833
+   ],
+   "jp": "VC070_000490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000A0C",
+   "ptr": [
+    868
+   ],
+   "jp": "「…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000A18",
+   "ptr": [
+    883
+   ],
+   "jp": "VC003_002440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000A28",
+   "ptr": [
+    918
+   ],
+   "jp": "『クロスユナイト、メアリと共に生還しろ。\n　そしてメアリ。転校の意志はあるか』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000A78",
+   "ptr": [
+    933
+   ],
+   "jp": "VC018_000910",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000A88",
+   "ptr": [
+    953,
+    1148,
+    1198,
+    1248,
+    1298,
+    1368,
+    1723,
+    1858
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000A90",
+   "ptr": [
+    968
+   ],
+   "jp": "「Jud.！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000A9C",
+   "ptr": [
+    1063
+   ],
+   "jp": "VC070_000500",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000AAC",
+   "ptr": [
+    1098
+   ],
+   "jp": "「なぜだ。なぜそうまでして…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000AD0",
+   "ptr": [
+    1113
+   ],
+   "jp": "M41",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000AD4",
+   "ptr": [
+    1128
+   ],
+   "jp": "VC018_000920",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000AE4",
+   "ptr": [
+    1163
+   ],
+   "jp": "「――死ねば解りますよ。\n　貴女のお陰で、ここに辿り着きました。\n　今度は私が貴女を殺します」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000B44",
+   "ptr": [
+    1178
+   ],
+   "jp": "VC018_000930",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000B54",
+   "ptr": [
+    1213
+   ],
+   "jp": "「子を産み、貴女の位置を奪うことで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000B7C",
+   "ptr": [
+    1228
+   ],
+   "jp": "VC018_000940",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000B8C",
+   "ptr": [
+    1263
+   ],
+   "jp": "「そうしたら、また一緒に遊びましょう\n　私達のアヴァロンで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000BCC",
+   "ptr": [
+    1278
+   ],
+   "jp": "VC018_000950",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000BDC",
+   "ptr": [
+    1313
+   ],
+   "jp": "「ここは英国倫敦、妖精女王の町。\n　人になることを望んだ妖精には居残れぬ場所です。\n　私は人の町で、貴女の夢を護ります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000C54",
+   "ptr": [
+    1348
+   ],
+   "jp": "VC018_000960",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000C64",
+   "ptr": [
+    1383
+   ],
+   "jp": "「…エリザベス。私の半身であり、大事な妹…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000C94",
+   "ptr": [
+    1478
+   ],
+   "jp": "VC070_000510",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000CA4",
+   "ptr": [
+    1513
+   ],
+   "jp": "「姉さんっ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000CB8",
+   "ptr": [
+    1603
+   ],
+   "jp": "BG24_290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000CC4",
+   "ptr": [
+    1703
+   ],
+   "jp": "VC018_000970",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000CD4",
+   "ptr": [
+    1738
+   ],
+   "jp": "「ありがとう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000CE4",
+   "ptr": [
+    1798
+   ],
+   "jp": "ev24_202_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000CF0",
+   "ptr": [
+    1838
+   ],
+   "jp": "VC018_000980",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000D00",
+   "ptr": [
+    1873
+   ],
+   "jp": "「……見ないで下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000D18",
+   "ptr": [
+    1888
+   ],
+   "jp": "VC006_001460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000D28",
+   "ptr": [
+    1908,
+    1958
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000D30",
+   "ptr": [
+    1923
+   ],
+   "jp": "「大丈夫に御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000D44",
+   "ptr": [
+    1938
+   ],
+   "jp": "VC006_001470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_2_00.bin:000D54",
+   "ptr": [
+    1973
+   ],
+   "jp": "「自分、貴方を見るのに、過つことは御座らぬ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

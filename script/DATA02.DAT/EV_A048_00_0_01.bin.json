@@ -1,0 +1,252 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A048_00_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:000468",
+   "ptr": [
+    68
+   ],
+   "jp": "BG26_305",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:000474",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:000480",
+   "ptr": [
+    233
+   ],
+   "jp": "VC003_002450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:000490",
+   "ptr": [
+    253,
+    1068
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:000498",
+   "ptr": [
+    268
+   ],
+   "jp": "「これにて、英国、トレス・エスパニア間における\n　歴史再現、“アルマダの海戦”を終了する！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:0004F8",
+   "ptr": [
+    363
+   ],
+   "jp": "VC064_000400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:000508",
+   "ptr": [
+    383,
+    713,
+    803
+   ],
+   "jp": "セグンド",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:000514",
+   "ptr": [
+    398,
+    638,
+    818
+   ],
+   "jp": "「……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:000520",
+   "ptr": [
+    473
+   ],
+   "jp": "VC012_000760",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:000530",
+   "ptr": [
+    493
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:00053C",
+   "ptr": [
+    508
+   ],
+   "jp": "「総員…敬礼！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:000550",
+   "ptr": [
+    603
+   ],
+   "jp": "VC018_001010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:000560",
+   "ptr": [
+    623
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:000568",
+   "ptr": [
+    693
+   ],
+   "jp": "VC064_000410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:000578",
+   "ptr": [
+    728
+   ],
+   "jp": "「――」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:000584",
+   "ptr": [
+    783
+   ],
+   "jp": "VC064_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:000594",
+   "ptr": [
+    938
+   ],
+   "jp": "null",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:00059C",
+   "ptr": [
+    1008
+   ],
+   "jp": "BG99_900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:0005A8",
+   "ptr": [
+    1048
+   ],
+   "jp": "VC003_002460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A048_00_0_01.bin:0005B8",
+   "ptr": [
+    1083
+   ],
+   "jp": "「そしてアルマダ海戦は英国の勝利で終わり、\n　我々は、IZUMOへと向かうことになった…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

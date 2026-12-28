@@ -1,0 +1,456 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C002_09.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000A20",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000A24",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000A30",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000A3C",
+   "ptr": [
+    303,
+    338,
+    1118,
+    1268,
+    1303,
+    1903,
+    2088,
+    2218,
+    2498,
+    2533
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000A48",
+   "ptr": [
+    318
+   ],
+   "jp": "「トーリ様、\n　今更ながらに三河の時の記録確認を見てみましたが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000A8C",
+   "ptr": [
+    353
+   ],
+   "jp": "「……よく考えると、ホライゾン、\n　大罪武装をマジ当てしたのって、\n　あのときくらいですかねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000AEC",
+   "ptr": [
+    583
+   ],
+   "jp": "誾の声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000AF4",
+   "ptr": [
+    598
+   ],
+   "jp": "「宗茂様！　宗茂様！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000B0C",
+   "ptr": [
+    738,
+    1398,
+    1958
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000B14",
+   "ptr": [
+    753
+   ],
+   "jp": "「つーわけでいきなり被害者出たけどよ。まあ何だ、\n　大罪武装って、無理に使うもんでもねえし、\n　それでいいんじゃね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000B8C",
+   "ptr": [
+    833,
+    1668
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000B94",
+   "ptr": [
+    848
+   ],
+   "jp": "「無理に使わなくていいのを使って当たらなかったのが\n　問題なんじゃない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000BE0",
+   "ptr": [
+    928,
+    2368,
+    2403
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000BE8",
+   "ptr": [
+    943
+   ],
+   "jp": "「でもそれ、\n　作戦立案に問題があったことになりませんか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000C28",
+   "ptr": [
+    1023
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000C34",
+   "ptr": [
+    1038
+   ],
+   "jp": "「僕か！？　僕なのか？！　や、やめてくれ、\n　僕の中の闇が増大するじゃないか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000C88",
+   "ptr": [
+    1133
+   ],
+   "jp": "「──絶好調ですな。\n　ともあれまあ、確かに、\n　不要なら撃つ必要はないですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000CD8",
+   "ptr": [
+    1213,
+    2053
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000CE0",
+   "ptr": [
+    1228
+   ],
+   "jp": "「……あら？\n　でもあれ、起動することで\n　ホライゾンに感情戻るのよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000D28",
+   "ptr": [
+    1283,
+    2383
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000D38",
+   "ptr": [
+    1318
+   ],
+   "jp": "「……誰ですか、無理に撃つ必要無いと言ったのは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000D6C",
+   "ptr": [
+    1413
+   ],
+   "jp": "「俺だあ──！　もう好きにしろ！　さあ！　さあ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000DA0",
+   "ptr": [
+    1633
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000DA8",
+   "ptr": [
+    1648
+   ],
+   "jp": "「開き直られるとつまらないよね、こういうネタ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000DD8",
+   "ptr": [
+    1683
+   ],
+   "jp": "「全裸でケツ向けて“さあ好きにしろ！”くらいは\n　振るべきよね。ラフ素材になるし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000E2C",
+   "ptr": [
+    1918
+   ],
+   "jp": "「……所詮はアマチュア」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000E48",
+   "ptr": [
+    1973
+   ],
+   "jp": "「くそお──！　俺のせいだけど何か悔しい！\n　姉ちゃん！　何か手はある！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000E98",
+   "ptr": [
+    2068
+   ],
+   "jp": "「──もう遅いから帰って寝ない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000EBC",
+   "ptr": [
+    2103
+   ],
+   "jp": "「──いいアイデアですね。\n　では、鈴様の湯屋に行って帰りましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000F04",
+   "ptr": [
+    2183,
+    2253
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000F08",
+   "ptr": [
+    2198
+   ],
+   "jp": "「う、うん、でも、ホライゾン……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000F30",
+   "ptr": [
+    2233
+   ],
+   "jp": "「何でしょう、鈴様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000F48",
+   "ptr": [
+    2268
+   ],
+   "jp": "「ん。\n　……三河の、あったから、こうやって帰れる、ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000F84",
+   "ptr": [
+    2418
+   ],
+   "jp": "「……皆さん、鈴さんを見習いましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000FAC",
+   "ptr": [
+    2513
+   ],
+   "jp": "「ツッコむタイミングは今かと思いますが、\n　まあいいでしょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_09.bin:000FEC",
+   "ptr": [
+    2548
+   ],
+   "jp": "「……こういう空気が得られるなら、\n　撃った甲斐もあったものですねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

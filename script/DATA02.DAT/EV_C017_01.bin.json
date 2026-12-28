@@ -1,0 +1,331 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C017_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:0005C8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:0005CC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:0005D8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:0005E4",
+   "ptr": [
+    303,
+    583,
+    733,
+    918,
+    1048,
+    1083,
+    1173,
+    1418
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:0005EC",
+   "ptr": [
+    318
+   ],
+   "jp": "「さあ！　浅間もミトツダイラも、私の遊び人パワーが\n　レベル５０プラスになったことを祝うのよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:000650",
+   "ptr": [
+    338,
+    1268
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:000658",
+   "ptr": [
+    353
+   ],
+   "jp": "「また喜美は……、と思いましたけど、\n　レベル５０単位は成果の形ですね。\n　飽きっぽい人が、よくそこまで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:0006C4",
+   "ptr": [
+    433,
+    678,
+    1363
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:0006D4",
+   "ptr": [
+    448
+   ],
+   "jp": "「そうですわね。やっぱり喜美との相性が\n　いいスタイルなんだと思いますわ。\n　──で、何処で祝いますの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:000740",
+   "ptr": [
+    528
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:00074C",
+   "ptr": [
+    543
+   ],
+   "jp": "「ここはやはり、青雷亭でしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:000770",
+   "ptr": [
+    598
+   ],
+   "jp": "「──え？　青雷亭だと母さんがいて、\n　今後についての説教タイムとかになりかねないわね。\n　もうちょっと安全な場所無いかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:0007F0",
+   "ptr": [
+    693
+   ],
+   "jp": "「うちのレストランか、焼き肉屋などどうですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:000824",
+   "ptr": [
+    748
+   ],
+   "jp": "「片方は上品すぎるし、\n　片方は馬鹿騒ぎに突入しそうねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:000864",
+   "ptr": [
+    763
+   ],
+   "jp": "SE204",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:00086C",
+   "ptr": [
+    863,
+    973,
+    1118
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:000874",
+   "ptr": [
+    878
+   ],
+   "jp": "「あ、姉ちゃん！\n　うち、本舗の方でパーティ用意したから、\n　祝おうぜ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:0008C0",
+   "ptr": [
+    933
+   ],
+   "jp": "「あら？　何よ愚弟、隠れて用意してたの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:0008EC",
+   "ptr": [
+    988
+   ],
+   "jp": "「何だよ姉ちゃん、昨日からいろいろ焼いたりしてたの、\n　客用じゃないぜ？　でもどうする？\n　うち使わないなら、店に出しちまうけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:000970",
+   "ptr": [
+    1063
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:000980",
+   "ptr": [
+    1098
+   ],
+   "jp": "「……何人分？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:000994",
+   "ptr": [
+    1133
+   ],
+   "jp": "「Jud.、姉ちゃんが好きにつまんでも、\n　全員には渡るぜ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:0009D0",
+   "ptr": [
+    1188
+   ],
+   "jp": "「フフ、だったらいいわ。行くわよ愚弟。\n　あと、浅間、ミトツダイラ、途中で浅間神社に寄って\n　楽器の用意して頂戴。祝いの歌と踊りは必要だもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:000A60",
+   "ptr": [
+    1283
+   ],
+   "jp": "「はいはい、トーリ君には敵いませんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:000A88",
+   "ptr": [
+    1378
+   ],
+   "jp": "「確かに、流石というか何と言うか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_01.bin:000AB0",
+   "ptr": [
+    1433
+   ],
+   "jp": "「フフ、羨ましい！？　そうね！？\n　でもホント、こういうことがあるから、\n　レベル上げは楽しいわ……！　次も頑張っちゃう！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

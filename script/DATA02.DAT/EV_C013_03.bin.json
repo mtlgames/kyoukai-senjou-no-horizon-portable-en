@@ -1,0 +1,227 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C013_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:000424",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:000428",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:000434",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:000440",
+   "ptr": [
+    243,
+    393,
+    543,
+    693
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:000448",
+   "ptr": [
+    258
+   ],
+   "jp": "「どうだ皆。\n　記録確認の中ではあったが、\n　ちゃんと仕事を果たして来たぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:000494",
+   "ptr": [
+    338
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:00049C",
+   "ptr": [
+    353
+   ],
+   "jp": "「凄い前振りが二回くらいあったで御座るが、\n　見事に果たされ申したな。\n　お見事に御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:0004F8",
+   "ptr": [
+    408
+   ],
+   "jp": "「……しかし、問題だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:000514",
+   "ptr": [
+    488,
+    998
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:00051C",
+   "ptr": [
+    503
+   ],
+   "jp": "「性格直すか、防御系の加護とか技術仕込んで\n　頑張るか、確かに問題だわー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:000568",
+   "ptr": [
+    558
+   ],
+   "jp": "「魔女が心を読んだだと……！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:00058C",
+   "ptr": [
+    638
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:000594",
+   "ptr": [
+    653
+   ],
+   "jp": "「いやいや、大体今までの流れで解ってるから。\n　うん、解ってるけど敢えて言う感じ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:0005E8",
+   "ptr": [
+    708
+   ],
+   "jp": "「……そうか。\n　しかし、オチが無いな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:000614",
+   "ptr": [
+    803
+   ],
+   "jp": "SE204",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:00061C",
+   "ptr": [
+    903
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:000624",
+   "ptr": [
+    918
+   ],
+   "jp": "「呼んだか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_03.bin:000638",
+   "ptr": [
+    1013
+   ],
+   "jp": "「呼んどらんわー！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

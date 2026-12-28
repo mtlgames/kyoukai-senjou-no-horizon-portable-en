@@ -1,0 +1,260 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C009_08.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:0004D0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:0004D4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:0004E0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:0004EC",
+   "ptr": [
+    303,
+    393,
+    503,
+    613,
+    703,
+    813
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:0004F4",
+   "ptr": [
+    318
+   ],
+   "jp": "「ナイト、そういえば“武蔵”から聞いたんだけど、\n　私達、今回で二百回ほど、\n　一緒に出場しているんだって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:000560",
+   "ptr": [
+    338,
+    448,
+    558,
+    668,
+    758
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:000568",
+   "ptr": [
+    353
+   ],
+   "jp": "「へえー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:000578",
+   "ptr": [
+    408,
+    463,
+    1083
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:000588",
+   "ptr": [
+    518
+   ],
+   "jp": "「……あまり、驚きがないわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:0005A8",
+   "ptr": [
+    573
+   ],
+   "jp": "「いや、それ言ったらガっちゃんこそ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:0005D0",
+   "ptr": [
+    628
+   ],
+   "jp": "「そうねえ……。というか、よく考えたら、\n　二人一緒に毎日箒に乗って仕事出てるし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:000624",
+   "ptr": [
+    683
+   ],
+   "jp": "「確かに……。\n　二百回とか言われても朝と夜に仕事出てるから、\n　百日分のノルマかー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:00067C",
+   "ptr": [
+    718
+   ],
+   "jp": "「そう考えると、私達の毎日って、濃密よねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:0006AC",
+   "ptr": [
+    773
+   ],
+   "jp": "「お？　ガっちゃん、前向き！　前向きだねえ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:0006E0",
+   "ptr": [
+    828
+   ],
+   "jp": "「ふふふ、前向き、いいわね。\n　とりあえず二百回記念で、\n　仕事行ったら焼き肉食べて帰りましょ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:000740",
+   "ptr": [
+    1068,
+    1138,
+    1173
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:00074C",
+   "ptr": [
+    1103
+   ],
+   "jp": "酒井",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:000754",
+   "ptr": [
+    1118
+   ],
+   "jp": "「……どーしたの？　“武蔵”さん？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:00077C",
+   "ptr": [
+    1153
+   ],
+   "jp": "「いえ、無意味に理不尽のような憤りともいえるものを\n　得まして」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_08.bin:0007C0",
+   "ptr": [
+    1188
+   ],
+   "jp": "「……。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

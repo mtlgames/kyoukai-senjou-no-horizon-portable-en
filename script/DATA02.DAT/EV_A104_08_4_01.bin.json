@@ -1,0 +1,189 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_08_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_08_4_01.bin:0002F0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_4_01.bin:0002F4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_4_01.bin:000300",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_4_01.bin:00030C",
+   "ptr": [
+    303,
+    373,
+    408
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_4_01.bin:000314",
+   "ptr": [
+    318
+   ],
+   "jp": "「──ということで、\n　讃岐から建築資材の砂を必要量いただけました。\n　これで武蔵でも海水浴場が作れますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_4_01.bin:000380",
+   "ptr": [
+    338
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_4_01.bin:000388",
+   "ptr": [
+    353
+   ],
+   "jp": "「そのためには、\n　こっちの浜も整備しなくちゃいかんわけだが、\n　どうなんさね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_4_01.bin:0003DC",
+   "ptr": [
+    388
+   ],
+   "jp": "「ええ、\n　浜のベースとなるパレット自体は\n　内舷側につけられてます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_4_01.bin:000424",
+   "ptr": [
+    423
+   ],
+   "jp": "「あとはこっちの動きだけですね。\n　砂は禊祓しておきますので、\n　いつでも動けるようにしておきます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_4_01.bin:000488",
+   "ptr": [
+    503
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_4_01.bin:000498",
+   "ptr": [
+    518
+   ],
+   "jp": "「ようやく、武蔵でもリゾートですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_4_01.bin:0004C0",
+   "ptr": [
+    598
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_4_01.bin:0004CC",
+   "ptr": [
+    613
+   ],
+   "jp": "「讃岐の“昼は海・夜はうどん”という\n　組み合わせに勝つのは至難ですが、頑張りましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_4_01.bin:000528",
+   "ptr": [
+    693
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_4_01.bin:000530",
+   "ptr": [
+    708
+   ],
+   "jp": "「……無茶言うわー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C001_09.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000810",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000814",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_186r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000820",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:00082C",
+   "ptr": [
+    303,
+    623,
+    753,
+    1058,
+    1188,
+    1223,
+    1353,
+    1388,
+    1423,
+    1838,
+    1873,
+    1908
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000834",
+   "ptr": [
+    318
+   ],
+   "jp": "「ようし、無装備つまり物理的に全裸の俺、\n　意外とミッションクリア出来るじゃん！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000888",
+   "ptr": [
+    338,
+    868,
+    1318,
+    2003
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000894",
+   "ptr": [
+    353
+   ],
+   "jp": "「無茶苦茶他人に頼ってませんでしたか、現場では」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:0008C8",
+   "ptr": [
+    433,
+    1803
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:0008D0",
+   "ptr": [
+    448
+   ],
+   "jp": "「さっきから皆の間で“HP要員”と\n　聞こえてたのは貴様で御座ったか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000918",
+   "ptr": [
+    528,
+    1708
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000924",
+   "ptr": [
+    543
+   ],
+   "jp": "「いや、防御力が減るから“削り口”とか\n　呼んでたぞ拙僧達」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000964",
+   "ptr": [
+    638
+   ],
+   "jp": "「くっそー！　言いたい放題だな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000988",
+   "ptr": [
+    718
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000990",
+   "ptr": [
+    733
+   ],
+   "jp": "「というか、どうしてそう人に迷惑掛ける選択を\n　するので御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:0009D8",
+   "ptr": [
+    768
+   ],
+   "jp": "「ああ、うん、自分らしさを追求していたらさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000A08",
+   "ptr": [
+    883
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000A18",
+   "ptr": [
+    963
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000A20",
+   "ptr": [
+    978
+   ],
+   "jp": "「ホ、ホライゾン！　落ち着きましょう！\n　最後まで聞いてからですよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000A68",
+   "ptr": [
+    1073
+   ],
+   "jp": "「おいおい、存外に未来が無いな俺！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000A90",
+   "ptr": [
+    1153,
+    1518
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000AA0",
+   "ptr": [
+    1168
+   ],
+   "jp": "「いや、我が王？　どういう事ですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000AC8",
+   "ptr": [
+    1203
+   ],
+   "jp": "「ああ、英国とか、あのあたりで俺、\n　全裸ネタとかやってたじゃん？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000B10",
+   "ptr": [
+    1238
+   ],
+   "jp": "「ああいうのが、今後も戦場で出来るのかなあ、って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000B44",
+   "ptr": [
+    1333
+   ],
+   "jp": "「……ぶっちゃけ、出来る意味、ありますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000B74",
+   "ptr": [
+    1368
+   ],
+   "jp": "「まあ、気分ってのが結構あんのかもしれねえけど、\n　全裸ネタだと、常時拝気稼げるしよ、\n　俺本人としては結構意味あんのよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000BF0",
+   "ptr": [
+    1403
+   ],
+   "jp": "「武蔵上でうろついてるときは、\n　パーティも組んでねえしな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000C30",
+   "ptr": [
+    1438
+   ],
+   "jp": "「ただ、何があるか解んねえから、\n　ちょっとオメエらに守って貰ってた感じ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000C7C",
+   "ptr": [
+    1533
+   ],
+   "jp": "「……もう、そんなこと、\n　先に教えて下さってもいいでしょうに」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000CC0",
+   "ptr": [
+    1613
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000CC8",
+   "ptr": [
+    1628
+   ],
+   "jp": "「そうだな。……ハッキリ言うが、\n　邪魔だと思ってしまった俺が悪かった」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000D14",
+   "ptr": [
+    1723
+   ],
+   "jp": "「そうであるな。……はっきり言うが、\n　“このクソ虫が……！”とか思った拙僧が悪かった」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000D70",
+   "ptr": [
+    1818
+   ],
+   "jp": "「確かに。……“害悪で御座るな……！”と\n　思った拙者、多分、正しいかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000DBC",
+   "ptr": [
+    1853
+   ],
+   "jp": "「こ、この連中は容赦ねえな！　後で憶えてろよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000DF0",
+   "ptr": [
+    1888
+   ],
+   "jp": "「だがよ、こういうのは普段感覚じゃねえとな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000E20",
+   "ptr": [
+    1923
+   ],
+   "jp": "「ともあれ、戦場では俺、好きにやってていいってのが\n　解ったから、すげえ良好。やっぱオメエらとやってて\n　良かったよ。そのままでいけるから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_09.bin:000EAC",
+   "ptr": [
+    2018
+   ],
+   "jp": "「それはよう御座いました。\n　が、……面倒な“そのまま”ですねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

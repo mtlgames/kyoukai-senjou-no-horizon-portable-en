@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0019C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0019C.map:000020",
+   "ptr": [],
+   "jp": "三征西班牙戦・直政対房栄",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0019C.map:000060",
+   "ptr": [],
+   "jp": "「一方、敵の旗機となる武神、道征き白虎の相手を\\n　任じた直政は、敵のパワーに押されていた。\\n　破壊されることも覚悟で、\\n　凌ぐことが今出来る最善の策である」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

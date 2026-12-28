@@ -1,0 +1,263 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C012_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:00046C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:000470",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_035r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:00047C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:000488",
+   "ptr": [
+    303,
+    393,
+    773,
+    923,
+    1073
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:000494",
+   "ptr": [
+    318
+   ],
+   "jp": "「あのー、自分、思うんですけどね。\n　あ、三河のことです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:0004D0",
+   "ptr": [
+    338
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:0004D8",
+   "ptr": [
+    353
+   ],
+   "jp": "「……三河、ああ、はいはい、\n　アデーレが楯になった戦闘ですね。それが何か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:000528",
+   "ptr": [
+    408
+   ],
+   "jp": "「Jud.、自分思うんですけどね。\n　あのときの自分の扱い、\n　ぞんざい過ぎませんでしたか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:000584",
+   "ptr": [
+    488
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:000590",
+   "ptr": [
+    503
+   ],
+   "jp": "「落ち着こうアデーレ君。\n　装甲が分厚くて足が遅くてペルソナ君が運べる。\n　そうして考えると君は見事な楯役だと思うよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:000608",
+   "ptr": [
+    583
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:000610",
+   "ptr": [
+    598
+   ],
+   "jp": "「でもよく考えると、砲弾受けて堪えたのって、\n　装甲ではアデーレだけど、\n　足腰ではペルソナ君よねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:000678",
+   "ptr": [
+    678
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:000680",
+   "ptr": [
+    693
+   ],
+   "jp": "「ペーやんの筋力とか、結構洒落にならねえからなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:0006B4",
+   "ptr": [
+    788
+   ],
+   "jp": "「ま、待って下さい！\n　自分、ペルソナ君さんあってこそ、ですか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:0006FC",
+   "ptr": [
+    868
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:00070C",
+   "ptr": [
+    883
+   ],
+   "jp": "「銀鎖で振り回して叩きつけてもいいんですのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:000740",
+   "ptr": [
+    938
+   ],
+   "jp": "「あっ、何かモノ扱いになってる！\n　というか楯役どころか“楯もしくは何か”ですね！？\n　今の自分！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:0007A4",
+   "ptr": [
+    1018
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:0007A8",
+   "ptr": [
+    1033
+   ],
+   "jp": "「だ、大丈夫、がんば、ろ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_02.bin:0007CC",
+   "ptr": [
+    1088
+   ],
+   "jp": "「あ－。頑張る道を間違えると\n　えらいことになりそうですけどねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

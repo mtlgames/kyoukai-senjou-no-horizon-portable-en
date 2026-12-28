@@ -1,0 +1,791 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C001_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:00132C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001330",
+   "ptr": [
+    73,
+    1888
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:00133C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001348",
+   "ptr": [
+    243,
+    373,
+    1233,
+    1613,
+    1993,
+    2143,
+    2698,
+    3138,
+    3418,
+    3893
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001350",
+   "ptr": [
+    258
+   ],
+   "jp": "「あれ？　あの馬鹿、ここにいないのか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:00137C",
+   "ptr": [
+    338
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001384",
+   "ptr": [
+    353
+   ],
+   "jp": "「……？　正純？　一体、どうしたで御座る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:0013B4",
+   "ptr": [
+    388
+   ],
+   "jp": "「ああ、昼の案件で葵に確認を取りたかったんだが、\n　またアイツ、どこ行ったのか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001408",
+   "ptr": [
+    468,
+    833,
+    1423
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001414",
+   "ptr": [
+    483
+   ],
+   "jp": "「──総長の居場所ですか？　この時間だと、\n　青雷亭はどうです？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001458",
+   "ptr": [
+    633
+   ],
+   "jp": "BG02_035r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001464",
+   "ptr": [
+    798,
+    868,
+    1328,
+    3383,
+    3703,
+    4368
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001470",
+   "ptr": [
+    813
+   ],
+   "jp": "「いえ、こちらにもトーリ様は来てませんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:00149C",
+   "ptr": [
+    848
+   ],
+   "jp": "「あれ……、副会長、すみません、\n　ちょっと読みが甘かったようです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:0014E4",
+   "ptr": [
+    883
+   ],
+   "jp": "「奥多摩で仕事中だったのですね？\n　だとしたら、あの場所は？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001524",
+   "ptr": [
+    1033
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001530",
+   "ptr": [
+    1198,
+    1518,
+    1668,
+    1723,
+    2413,
+    3988
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001538",
+   "ptr": [
+    1213
+   ],
+   "jp": "「ええ。うちには来てませんね。\n　さっき泉の方も見て来ましたし、\n　私の部屋も確認しましたけど、いませんでした」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:0015A8",
+   "ptr": [
+    1248
+   ],
+   "jp": "「成程、ここにもいないか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:0015C8",
+   "ptr": [
+    1343
+   ],
+   "jp": "「……いや、浅間様が匿っているという流れも」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:0015F8",
+   "ptr": [
+    1438
+   ],
+   "jp": "「総長と喜美さんにとって、\n　一種の愛人宅ですからねえ……、ここ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:00163C",
+   "ptr": [
+    1533
+   ],
+   "jp": "「ハイッ！　そこ！　変な事言わない！\n　大体、匿う理由が無いですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001684",
+   "ptr": [
+    1628
+   ],
+   "jp": "「理由があったら匿うのか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:0016A4",
+   "ptr": [
+    1683
+   ],
+   "jp": "「いや、まあ、その……、ええと、えーと、あれです！\n　だったらちょっと契約関係の方で\n　追跡してみましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001714",
+   "ptr": [
+    1738
+   ],
+   "jp": "「あまり精度上げるとちょっと失礼入るので\n　出来ませんけど、大体の位置は掴めますよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:00176C",
+   "ptr": [
+    2008
+   ],
+   "jp": "「結局、こっちに戻って来てしまったなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:00179C",
+   "ptr": [
+    2088,
+    4273
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:0017A4",
+   "ptr": [
+    2103
+   ],
+   "jp": "「フフ、何やってるの？\n　愚弟がこの時間にいるとしたら、\n　ほら、あの場所じゃない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:0017FC",
+   "ptr": [
+    2158
+   ],
+   "jp": "「ああ、以前の屋上の屋根上か」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:00181C",
+   "ptr": [
+    2308
+   ],
+   "jp": "BG08_064",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001828",
+   "ptr": [
+    2428
+   ],
+   "jp": "「いませんね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:00183C",
+   "ptr": [
+    2508
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001844",
+   "ptr": [
+    2523
+   ],
+   "jp": "「あら？　アンタ達、皆して何やってるの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001870",
+   "ptr": [
+    2603,
+    2753,
+    4083
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001880",
+   "ptr": [
+    2618
+   ],
+   "jp": "「智、ちょっと契約の──、\n　って、あら？　皆、何してますの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:0018C4",
+   "ptr": [
+    2713
+   ],
+   "jp": "「ああ、ちょっと葵に案件があってな。\n　話をつけておきたいんだが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001908",
+   "ptr": [
+    2768
+   ],
+   "jp": "「だったら匂いで見つけてあげますわ。\n　教導院内にいるんですのよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001950",
+   "ptr": [
+    2918
+   ],
+   "jp": "BG00_006_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:00195C",
+   "ptr": [
+    3083,
+    3173,
+    4848
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001964",
+   "ptr": [
+    3098
+   ],
+   "jp": "「あ！？　何だよオメエら、大勢揃えやがって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001994",
+   "ptr": [
+    3153
+   ],
+   "jp": "「まさか、お前、……ここで仕事を……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:0019C0",
+   "ptr": [
+    3188
+   ],
+   "jp": "「は？　馬鹿、してねえよ！　エロゲだよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:0019EC",
+   "ptr": [
+    3203
+   ],
+   "jp": "SE291",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:0019F4",
+   "ptr": [
+    3398
+   ],
+   "jp": "「トーリ様のラストイベントでまさかの退場。\n　前代未聞の展開ですが、\n　トーリ様、何故にここでエロゲを？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001A60",
+   "ptr": [
+    3433
+   ],
+   "jp": "「ああ、以前に皆が探したことがあったからなあ。\n　そのこと、考慮してたんだろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001AB4",
+   "ptr": [
+    3513,
+    4178
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001ABC",
+   "ptr": [
+    3528
+   ],
+   "jp": "「結局、エロゲで御座るか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001ADC",
+   "ptr": [
+    3608
+   ],
+   "jp": "御広敷",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001AE4",
+   "ptr": [
+    3623
+   ],
+   "jp": "「しかしこのエロゲ、\n　うちのクラスの皆がモデルですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001B20",
+   "ptr": [
+    3718
+   ],
+   "jp": "「ほほう、誰が攻略中なのか興味ありますな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001B4C",
+   "ptr": [
+    3798
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001B58",
+   "ptr": [
+    3813
+   ],
+   "jp": "「いや、葵君はフルコンプ派だから意味は無い。\n　それより、ヅカ本多君、仕事があるなら、\n　番屋に行った方がいいんじゃないか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001BD8",
+   "ptr": [
+    3908
+   ],
+   "jp": "「そうだな。ホントに面倒な男だよなー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001C04",
+   "ptr": [
+    4003
+   ],
+   "jp": "「じゃあ、私も引き取り書類などの\n　用件があるでしょうから、行きます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001C4C",
+   "ptr": [
+    4098
+   ],
+   "jp": "「だったら私も参りますわ。我が王の出迎えですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001C80",
+   "ptr": [
+    4193
+   ],
+   "jp": "「……仕事はせずとも、一人でフラつかなくなったのは\n　いいことで御座ろうな。\n　では行こうで御座るか、皆の衆」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001CF0",
+   "ptr": [
+    4288
+   ],
+   "jp": "「フフ、皆で行ったら、愚弟、どんな顔するかしら？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001D24",
+   "ptr": [
+    4383
+   ],
+   "jp": "「そんなの解りきったことです。\n　──“今、大事なトコなんだよ！”って\n　言うでしょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001D7C",
+   "ptr": [
+    4533
+   ],
+   "jp": "BG00_007_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001D88",
+   "ptr": [
+    4578
+   ],
+   "jp": "皆",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001D8C",
+   "ptr": [
+    4593
+   ],
+   "jp": "「──さあ、行きましょうか、皆」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001DB0",
+   "ptr": [
+    4743
+   ],
+   "jp": "BG14_077",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_10.bin:001DBC",
+   "ptr": [
+    4863
+   ],
+   "jp": "「つーかオメエら早く来いよな──……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

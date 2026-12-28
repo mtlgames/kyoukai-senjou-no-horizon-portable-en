@@ -1,0 +1,1034 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A007_02_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0010B0",
+   "ptr": [
+    68
+   ],
+   "jp": "BG07_263",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0010BC",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0010C8",
+   "ptr": [
+    253
+   ],
+   "jp": "VC061_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0010D8",
+   "ptr": [
+    273,
+    2443
+   ],
+   "jp": "インノケンティウス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0010EC",
+   "ptr": [
+    288
+   ],
+   "jp": "「ガリレオ、やれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001100",
+   "ptr": [
+    303
+   ],
+   "jp": "SE241",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001108",
+   "ptr": [
+    433
+   ],
+   "jp": "BG08_254",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001114",
+   "ptr": [
+    563
+   ],
+   "jp": "VC014_000470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001124",
+   "ptr": [
+    583
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:00112C",
+   "ptr": [
+    598
+   ],
+   "jp": "「そっちです！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001140",
+   "ptr": [
+    613
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001144",
+   "ptr": [
+    673
+   ],
+   "jp": "ev08_261",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001150",
+   "ptr": [
+    713
+   ],
+   "jp": "VC007_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001160",
+   "ptr": [
+    733,
+    903
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:00116C",
+   "ptr": [
+    748
+   ],
+   "jp": "「拙・僧・発・進！　この異端めが！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001194",
+   "ptr": [
+    763
+   ],
+   "jp": "SE082",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:00119C",
+   "ptr": [
+    828
+   ],
+   "jp": "ev08_266",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0011A8",
+   "ptr": [
+    883
+   ],
+   "jp": "VC007_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0011B8",
+   "ptr": [
+    918
+   ],
+   "jp": "「まさかこれは･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0011D0",
+   "ptr": [
+    933
+   ],
+   "jp": "VC062_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0011E0",
+   "ptr": [
+    953,
+    1193,
+    1653
+   ],
+   "jp": "ガリレオ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0011EC",
+   "ptr": [
+    968
+   ],
+   "jp": "「我が国に預けられた大罪武装、『淫蕩の御身』。\n　貸与品だが、それでも対人レベルでは力を発せてな。\n　効果は『触れた力は放棄され遊ぶ』というところか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001284",
+   "ptr": [
+    1123
+   ],
+   "jp": "VC013_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001294",
+   "ptr": [
+    1143
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:00129C",
+   "ptr": [
+    1158
+   ],
+   "jp": "「おおお……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0012B0",
+   "ptr": [
+    1173
+   ],
+   "jp": "VC062_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0012C0",
+   "ptr": [
+    1208
+   ],
+   "jp": "「天動説！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0012D0",
+   "ptr": [
+    1223
+   ],
+   "jp": "SE067",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0012D8",
+   "ptr": [
+    1403
+   ],
+   "jp": "BG07_278",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0012E4",
+   "ptr": [
+    1583
+   ],
+   "jp": "VC003_001070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0012F4",
+   "ptr": [
+    1603,
+    1998
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0012FC",
+   "ptr": [
+    1618
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001304",
+   "ptr": [
+    1633
+   ],
+   "jp": "VC062_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001314",
+   "ptr": [
+    1668
+   ],
+   "jp": "「先ほどの問答など、なかなか面白かった。\n　ここで授業終了といこうかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001360",
+   "ptr": [
+    1683
+   ],
+   "jp": "SE232",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001368",
+   "ptr": [
+    1828
+   ],
+   "jp": "SE078",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001370",
+   "ptr": [
+    1908
+   ],
+   "jp": "VC015_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001380",
+   "ptr": [
+    1928,
+    2068,
+    2673,
+    4023,
+    4093,
+    4163,
+    4213
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001388",
+   "ptr": [
+    1943
+   ],
+   "jp": "「極東、警護隊総隊長――」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0013A4",
+   "ptr": [
+    1978
+   ],
+   "jp": "VC003_001080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0013B4",
+   "ptr": [
+    2013
+   ],
+   "jp": "「本多･･･二代か！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0013CC",
+   "ptr": [
+    2048
+   ],
+   "jp": "VC015_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0013DC",
+   "ptr": [
+    2083
+   ],
+   "jp": "「正純か。中等部以来で御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001400",
+   "ptr": [
+    2228
+   ],
+   "jp": "M17",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001404",
+   "ptr": [
+    2303
+   ],
+   "jp": "VC039_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001414",
+   "ptr": [
+    2323,
+    2393,
+    2553,
+    2603,
+    3258,
+    3328,
+    3398,
+    3468
+   ],
+   "jp": "ヨシナオ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001420",
+   "ptr": [
+    2338
+   ],
+   "jp": "「皆、待たれよ！　武蔵王、ヨシナオであるぞ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001450",
+   "ptr": [
+    2373
+   ],
+   "jp": "VC039_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001460",
+   "ptr": [
+    2408
+   ],
+   "jp": "「教皇総長、\n　ガリレオ殿にお帰りいただきたい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001494",
+   "ptr": [
+    2423
+   ],
+   "jp": "VC061_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0014A4",
+   "ptr": [
+    2458
+   ],
+   "jp": "『ほう、ではどうするというのだ。\n　武蔵王は学生ではないゆえ、\n　学生間の抗争に参加できないはずだが』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:00150C",
+   "ptr": [
+    2533
+   ],
+   "jp": "VC039_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:00151C",
+   "ptr": [
+    2568
+   ],
+   "jp": "「そこにいる者は麻呂の警護隊隊長であります。\n　本多・忠勝の薫陶を受け、大罪武装の試作品である\n　神格武装、蜻蛉切を持っております」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0015A0",
+   "ptr": [
+    2583
+   ],
+   "jp": "VC039_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0015B0",
+   "ptr": [
+    2618
+   ],
+   "jp": "「この者に勝てるような武者がいるかどうかを持って、\n　いさめに入ろうと思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001604",
+   "ptr": [
+    2653
+   ],
+   "jp": "VC015_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001614",
+   "ptr": [
+    2688
+   ],
+   "jp": "「拙者に勝てねば敵に刃は届かぬと知れ。\n　さぁ、拙者の相手は誰でござるか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001664",
+   "ptr": [
+    2703
+   ],
+   "jp": "M06",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001668",
+   "ptr": [
+    2918
+   ],
+   "jp": "VC017_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001678",
+   "ptr": [
+    2938,
+    3953
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001680",
+   "ptr": [
+    2953
+   ],
+   "jp": "「いいわ、愚衆ども。そして愚弟。\n　賢姉が駄目なあんたと全部を助けてあげる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0016D0",
+   "ptr": [
+    3168
+   ],
+   "jp": "VC001_000950",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0016E0",
+   "ptr": [
+    3188
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0016E8",
+   "ptr": [
+    3203
+   ],
+   "jp": "「おい麻呂、麻呂。\n　姉ちゃんが勝ったら俺に王の座、譲ってくんね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001730",
+   "ptr": [
+    3238
+   ],
+   "jp": "VC039_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001740",
+   "ptr": [
+    3273
+   ],
+   "jp": "「はぁ！？　なぜ貴様なんぞに、\n　武蔵の王を譲らねばならんのだ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001784",
+   "ptr": [
+    3308
+   ],
+   "jp": "VC039_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001794",
+   "ptr": [
+    3343
+   ],
+   "jp": "（麻呂が、一体どんな思いで\n　この国の王になったのか…！）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0017D0",
+   "ptr": [
+    3378
+   ],
+   "jp": "VC039_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0017E0",
+   "ptr": [
+    3413
+   ],
+   "jp": "（かつて麻呂は麻呂の国や民を守るため、\n　武蔵の王になることを選んだのだ）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:00182C",
+   "ptr": [
+    3448
+   ],
+   "jp": "VC039_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:00183C",
+   "ptr": [
+    3483
+   ],
+   "jp": "（結果、しかしその国はつぶされ、\n　我が民がどうなったのか麻呂は知らぬ。\n　その気持ちが貴様に解るか……？）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0018A8",
+   "ptr": [
+    3498
+   ],
+   "jp": "M28",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0018AC",
+   "ptr": [
+    3793
+   ],
+   "jp": "SE220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0018B4",
+   "ptr": [
+    3933
+   ],
+   "jp": "VC017_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0018C4",
+   "ptr": [
+    3968
+   ],
+   "jp": "「さて女侍？　始める前に言っておくけど、\n　私の契約、エロ系とダンス系ばっかりだから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:00191C",
+   "ptr": [
+    4003
+   ],
+   "jp": "VC015_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:00192C",
+   "ptr": [
+    4038
+   ],
+   "jp": "（本気で戦闘用がないでござるな！）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001950",
+   "ptr": [
+    4073
+   ],
+   "jp": "VC015_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001960",
+   "ptr": [
+    4108
+   ],
+   "jp": "（警戒は必要。\n　しかし、攻撃が当たれば倒れそうな体にござる。\n　この蜻蛉切で割断するまでもない）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0019C4",
+   "ptr": [
+    4143
+   ],
+   "jp": "VC015_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:0019D4",
+   "ptr": [
+    4178
+   ],
+   "jp": "（ならばもう一度確かめたい。――速度を）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001A00",
+   "ptr": [
+    4193
+   ],
+   "jp": "VC015_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_00.bin:001A10",
+   "ptr": [
+    4228
+   ],
+   "jp": "「参る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

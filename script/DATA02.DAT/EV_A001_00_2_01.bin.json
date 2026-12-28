@@ -1,0 +1,920 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A001_00_2_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000B34",
+   "ptr": [
+    43
+   ],
+   "jp": "M14",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000B38",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_196",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000B44",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000B50",
+   "ptr": [
+    238
+   ],
+   "jp": "VC001_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000B60",
+   "ptr": [
+    258
+   ],
+   "jp": "トーリの声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000B6C",
+   "ptr": [
+    273
+   ],
+   "jp": "「おっしゃ、セージュン、いい仕事だ――！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000B98",
+   "ptr": [
+    288
+   ],
+   "jp": "SE194",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000BA0",
+   "ptr": [
+    383
+   ],
+   "jp": "VC001_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000BB0",
+   "ptr": [
+    403,
+    543,
+    593,
+    733,
+    873
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000BB8",
+   "ptr": [
+    418
+   ],
+   "jp": "「有り難よ。\n　今夜中にプレイしなきゃいけなかったんだけど、\n　ナイトとナルゼがなかなか運んでこなくてさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000C24",
+   "ptr": [
+    453
+   ],
+   "jp": "VC003_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000C34",
+   "ptr": [
+    473,
+    663,
+    803,
+    1018,
+    1333,
+    1533,
+    1943,
+    2083,
+    2468,
+    2668,
+    2808
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000C3C",
+   "ptr": [
+    488
+   ],
+   "jp": "「葵、お前顔色悪いぞ？　大丈夫か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000C64",
+   "ptr": [
+    523
+   ],
+   "jp": "VC001_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000C74",
+   "ptr": [
+    558
+   ],
+   "jp": "「気にすんな！　ちょっと走ったからな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000C9C",
+   "ptr": [
+    573
+   ],
+   "jp": "VC001_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000CAC",
+   "ptr": [
+    608
+   ],
+   "jp": "「ところで…俺、明日惚れた女にコクりに行くから、\n　前夜祭を教導院でやるんだけど、来るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000D0C",
+   "ptr": [
+    643
+   ],
+   "jp": "VC003_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000D1C",
+   "ptr": [
+    678
+   ],
+   "jp": "「行くわけないだろ、校則違反だ。\n　行くなら三河の花火を見に行くさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000D64",
+   "ptr": [
+    713
+   ],
+   "jp": "VC001_000310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000D74",
+   "ptr": [
+    748
+   ],
+   "jp": "「えー？　出来れば来て欲しかったんだけどな。\n　俺のコクる人、セージュンもよく知ってる人だから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000DD8",
+   "ptr": [
+    783
+   ],
+   "jp": "VC003_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000DE8",
+   "ptr": [
+    818
+   ],
+   "jp": "「え？\n　ちょ、ちょっと待て！　私に迷惑及ばないよな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000E24",
+   "ptr": [
+    853
+   ],
+   "jp": "VC001_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000E34",
+   "ptr": [
+    888
+   ],
+   "jp": "「どーだろうなー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000E48",
+   "ptr": [
+    913
+   ],
+   "jp": "SE195",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000E50",
+   "ptr": [
+    998
+   ],
+   "jp": "VC003_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000E60",
+   "ptr": [
+    1033
+   ],
+   "jp": "「申し訳ありません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000E78",
+   "ptr": [
+    1108
+   ],
+   "jp": "VC037_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000E88",
+   "ptr": [
+    1128,
+    1178,
+    1483,
+    1663,
+    1713,
+    1763,
+    2318,
+    2578,
+    2718
+   ],
+   "jp": "小西",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000E90",
+   "ptr": [
+    1143
+   ],
+   "jp": "「いやいや。\n　まさかここで“後悔通り”の主が来るとは。\n　十年ぶりですかねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000EE0",
+   "ptr": [
+    1158
+   ],
+   "jp": "VC037_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000EF0",
+   "ptr": [
+    1193
+   ],
+   "jp": "「昔、ここで一人、女の子が事故で亡くなりましてな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000F24",
+   "ptr": [
+    1253
+   ],
+   "jp": "BG03_220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000F30",
+   "ptr": [
+    1313
+   ],
+   "jp": "VC003_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000F40",
+   "ptr": [
+    1348
+   ],
+   "jp": "「あの石碑…ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000F58",
+   "ptr": [
+    1363
+   ],
+   "jp": "M32",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000F5C",
+   "ptr": [
+    1423
+   ],
+   "jp": "BG03_221",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000F68",
+   "ptr": [
+    1463
+   ],
+   "jp": "VC037_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000F78",
+   "ptr": [
+    1498
+   ],
+   "jp": "「Jud.\n　その子の名は、ホライゾン・アリアダスト」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000FAC",
+   "ptr": [
+    1513
+   ],
+   "jp": "VC003_000310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000FBC",
+   "ptr": [
+    1548
+   ],
+   "jp": "「アリアダストって教導院の名では？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000FE4",
+   "ptr": [
+    1643
+   ],
+   "jp": "VC037_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:000FF4",
+   "ptr": [
+    1678
+   ],
+   "jp": "「三十年前、元信公が三河の頭首となった際、\n　松平家の名を逆読みし、頭の一字を削ることによって\n　その名をマツダイラからアリアダストとしたのです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:001088",
+   "ptr": [
+    1693
+   ],
+   "jp": "VC037_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:001098",
+   "ptr": [
+    1728
+   ],
+   "jp": "「聖連への恭順を示そうとしてねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:0010BC",
+   "ptr": [
+    1743
+   ],
+   "jp": "VC037_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:0010CC",
+   "ptr": [
+    1778
+   ],
+   "jp": "「聖連は、その意志を認めた上で姓を戻させましたが、\n　その姓は幾つかのものに残りました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:001128",
+   "ptr": [
+    1853
+   ],
+   "jp": "VC035_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:001138",
+   "ptr": [
+    1873,
+    1993,
+    2218,
+    2268
+   ],
+   "jp": "正信",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:001140",
+   "ptr": [
+    1888
+   ],
+   "jp": "「聞いたことがないか？\n　元信公には、内縁の妻と子がいたと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:001180",
+   "ptr": [
+    1923
+   ],
+   "jp": "VC003_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:001190",
+   "ptr": [
+    1958
+   ],
+   "jp": "「それは…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:0011A0",
+   "ptr": [
+    1973
+   ],
+   "jp": "VC035_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:0011B0",
+   "ptr": [
+    2008
+   ],
+   "jp": "「子の名はホライゾン・アリアダストだ。憶えておけ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:0011E4",
+   "ptr": [
+    2063
+   ],
+   "jp": "VC003_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:0011F4",
+   "ptr": [
+    2098
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:0011FC",
+   "ptr": [
+    2158
+   ],
+   "jp": "ev03_232",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:001208",
+   "ptr": [
+    2198
+   ],
+   "jp": "VC035_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:001218",
+   "ptr": [
+    2233
+   ],
+   "jp": "「ホライゾン嬢を事故に遭わせたのは\n　元信公の馬車でな。\n　武蔵の改修を決めた際の式典に向かう途中だった」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:001284",
+   "ptr": [
+    2248
+   ],
+   "jp": "VC035_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:001294",
+   "ptr": [
+    2283
+   ],
+   "jp": "「ちょうど、明日で十年になる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:0012B4",
+   "ptr": [
+    2298
+   ],
+   "jp": "VC037_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:0012C4",
+   "ptr": [
+    2333
+   ],
+   "jp": "「昔のことですが、後悔通りの主にとっては後悔の\n　リアルタイムなんでしょうな。結論だけ言えば、\n　彼がホライゾン嬢を殺したのですから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:00134C",
+   "ptr": [
+    2448
+   ],
+   "jp": "VC003_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:00135C",
+   "ptr": [
+    2483
+   ],
+   "jp": "「どういうことですか？　彼が殺したって…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:001388",
+   "ptr": [
+    2558
+   ],
+   "jp": "VC037_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:001398",
+   "ptr": [
+    2593
+   ],
+   "jp": "「…………葵・トーリの後悔ですよね…。\n　後悔通りとの言葉遊びの二重の意味です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:0013EC",
+   "ptr": [
+    2648
+   ],
+   "jp": "VC003_000350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:0013FC",
+   "ptr": [
+    2683
+   ],
+   "jp": "「…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:001408",
+   "ptr": [
+    2698
+   ],
+   "jp": "VC037_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:001418",
+   "ptr": [
+    2733
+   ],
+   "jp": "「彼も負傷してホライゾン嬢と一緒に\n　三河に運び込まれました。でも、戻ってきたのは\n　彼一人…。後は、ずっと後悔です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:001490",
+   "ptr": [
+    2788
+   ],
+   "jp": "VC003_000360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_2_01.bin:0014A0",
+   "ptr": [
+    2823
+   ],
+   "jp": "（しかし、それでどうして…今笑っていられる？\n　どうして…\n　……まだ、私は、何も解ってないと言うことか…）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

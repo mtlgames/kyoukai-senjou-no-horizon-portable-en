@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0136C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0136C.map:000020",
+   "ptr": [],
+   "jp": "三征西班牙技術開発・戦術",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0136C.map:000060",
+   "ptr": [],
+   "jp": "「三河争乱以後、三征西班牙は地上戦術の研究に\\n　乗り出した。六護式仏蘭西のような近代化は\\n　聖譜記述無視となるので難しいが、\\n　可能な限りの対処策をとるようだ。\\n　研究に参加して、武蔵の戦術に役立てろ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,894 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A007_02_0_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000E28",
+   "ptr": [
+    43
+   ],
+   "jp": "M28",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000E2C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_108",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000E38",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000E44",
+   "ptr": [
+    463
+   ],
+   "jp": "VC017_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000E54",
+   "ptr": [
+    483,
+    693,
+    1713,
+    1763,
+    1813,
+    1953,
+    2143,
+    2293,
+    2443,
+    2493,
+    2663,
+    2713,
+    2863,
+    2913,
+    3333,
+    3513
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000E5C",
+   "ptr": [
+    498
+   ],
+   "jp": "「ふふ、私っていやらしい女ね。そう思わない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000E8C",
+   "ptr": [
+    553
+   ],
+   "jp": "VC015_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000E9C",
+   "ptr": [
+    573,
+    643,
+    908,
+    1128,
+    1313,
+    1663,
+    1883,
+    2783,
+    3048
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000EA4",
+   "ptr": [
+    588
+   ],
+   "jp": "（まずい！\n　この問いは舞の合間にある相対のかけ合い！\n　何か応えねば…！）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000EF0",
+   "ptr": [
+    623
+   ],
+   "jp": "VC015_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000F00",
+   "ptr": [
+    658
+   ],
+   "jp": "「…く！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000F0C",
+   "ptr": [
+    673
+   ],
+   "jp": "VC017_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000F1C",
+   "ptr": [
+    708
+   ],
+   "jp": "「残念だわ。\n　あなたにもこの味を知ってほしかったのに」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000F58",
+   "ptr": [
+    768
+   ],
+   "jp": "ev09_211",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000F64",
+   "ptr": [
+    808
+   ],
+   "jp": "SE197",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000F6C",
+   "ptr": [
+    888
+   ],
+   "jp": "VC015_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000F7C",
+   "ptr": [
+    923
+   ],
+   "jp": "「うあっ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000F8C",
+   "ptr": [
+    1108
+   ],
+   "jp": "VC015_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000F9C",
+   "ptr": [
+    1143
+   ],
+   "jp": "「まだだ！　外に戦いに出るというならば、\n　少なくともこの蜻蛉切を超えていけ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000FF0",
+   "ptr": [
+    1203
+   ],
+   "jp": "ev09_217",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:000FFC",
+   "ptr": [
+    1243
+   ],
+   "jp": "VC039_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:00100C",
+   "ptr": [
+    1263
+   ],
+   "jp": "ヨシナオ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001018",
+   "ptr": [
+    1278
+   ],
+   "jp": "「まずい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001028",
+   "ptr": [
+    1293
+   ],
+   "jp": "VC015_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001038",
+   "ptr": [
+    1328
+   ],
+   "jp": "「結べ、蜻蛉切！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:00104C",
+   "ptr": [
+    1343
+   ],
+   "jp": "SE242",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001054",
+   "ptr": [
+    1438
+   ],
+   "jp": "BG07_278",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001060",
+   "ptr": [
+    1643
+   ],
+   "jp": "VC015_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001070",
+   "ptr": [
+    1678
+   ],
+   "jp": "「無傷だと！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001084",
+   "ptr": [
+    1693
+   ],
+   "jp": "VC017_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001094",
+   "ptr": [
+    1728
+   ],
+   "jp": "「だって、その槍は名前を断ち切るんでしょう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:0010C4",
+   "ptr": [
+    1743
+   ],
+   "jp": "VC017_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:0010D4",
+   "ptr": [
+    1778
+   ],
+   "jp": "「花の名前なんて、花自身には関係ない。\n　誰かが勝手につけたものだもの\n　ファッションと同じ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001134",
+   "ptr": [
+    1793
+   ],
+   "jp": "VC017_000310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001144",
+   "ptr": [
+    1828
+   ],
+   "jp": "「それを頼りに攻撃してたら、アンタ、\n　私に届くまでに四桁は力を使う必要があるわよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:00119C",
+   "ptr": [
+    1863
+   ],
+   "jp": "VC015_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:0011AC",
+   "ptr": [
+    1898
+   ],
+   "jp": "「そんな…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:0011BC",
+   "ptr": [
+    1933
+   ],
+   "jp": "VC017_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:0011CC",
+   "ptr": [
+    1968
+   ],
+   "jp": "「目を覚ましなさい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:0011E4",
+   "ptr": [
+    1983
+   ],
+   "jp": "SE243",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:0011EC",
+   "ptr": [
+    2123
+   ],
+   "jp": "VC017_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:0011FC",
+   "ptr": [
+    2158
+   ],
+   "jp": "「アンタの間違いは３つあるわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:00121C",
+   "ptr": [
+    2273
+   ],
+   "jp": "VC017_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:00122C",
+   "ptr": [
+    2308
+   ],
+   "jp": "「１つめは、私みたいないい女に逆らったこと。\n　いい女っていうのは、\n　惚れた相手にしか負けないものなのよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001298",
+   "ptr": [
+    2423
+   ],
+   "jp": "VC017_000350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:0012A8",
+   "ptr": [
+    2458
+   ],
+   "jp": "「２つめは、速度が売りのアンタが、\n　私みたいな高貴な女に一回拒絶されたくらいで\n　すぐにそれを捨てたこと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001314",
+   "ptr": [
+    2473
+   ],
+   "jp": "VC017_000360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001324",
+   "ptr": [
+    2508
+   ],
+   "jp": "「つりあわないとわかってても、\n　何度でもアタックして根性みせなさいよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001370",
+   "ptr": [
+    2643
+   ],
+   "jp": "VC017_000370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001380",
+   "ptr": [
+    2678
+   ],
+   "jp": "「最後の１つは、アンタの仕えるべき相手は、\n　そこのコスプレみたいな武蔵王でも、\n　聖連でもなく……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:0013E8",
+   "ptr": [
+    2693
+   ],
+   "jp": "VC017_000380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:0013F8",
+   "ptr": [
+    2728
+   ],
+   "jp": "「極東のためになるからって\n　そいつらに付いていこうと思った\n　アンタの足りない頭でもないってことよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001460",
+   "ptr": [
+    2763
+   ],
+   "jp": "VC015_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001470",
+   "ptr": [
+    2798
+   ],
+   "jp": "「それは…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001480",
+   "ptr": [
+    2843
+   ],
+   "jp": "VC017_000390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001490",
+   "ptr": [
+    2878
+   ],
+   "jp": "「極東の侍なら、極東の君主に仕えるのが\n　務めってもんでしょう！　ホライゾンを救い出すのが\n　アンタのなすべきこと！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001508",
+   "ptr": [
+    2893
+   ],
+   "jp": "VC017_000400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001518",
+   "ptr": [
+    2928
+   ],
+   "jp": "「それが敵に回るなんて、なんたる不出来！\n　わかったら土下座、お座り！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001564",
+   "ptr": [
+    2988
+   ],
+   "jp": "ev09_240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001570",
+   "ptr": [
+    3028
+   ],
+   "jp": "VC015_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001580",
+   "ptr": [
+    3063
+   ],
+   "jp": "「――Jud.！！\n　拙者、考えすぎで過ちをおかすところでござった！\n　淫乱の身なれど正確なご助言かたじけのうござる！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:0015F4",
+   "ptr": [
+    3153
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001600",
+   "ptr": [
+    3313
+   ],
+   "jp": "VC017_000410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001610",
+   "ptr": [
+    3348
+   ],
+   "jp": "「愚弟、何か言うことは？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:00162C",
+   "ptr": [
+    3423
+   ],
+   "jp": "VC001_000960",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:00163C",
+   "ptr": [
+    3443
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001644",
+   "ptr": [
+    3458
+   ],
+   "jp": "「うん、すげえありがとう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001660",
+   "ptr": [
+    3493
+   ],
+   "jp": "VC017_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:001670",
+   "ptr": [
+    3528
+   ],
+   "jp": "「フフフ、で、どうすんの？\n　私が勝っちゃったんだけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:0016AC",
+   "ptr": [
+    3543
+   ],
+   "jp": "VC061_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:0016BC",
+   "ptr": [
+    3563
+   ],
+   "jp": "インノケンティウス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_02_0_02.bin:0016D0",
+   "ptr": [
+    3578
+   ],
+   "jp": "『そうだなあ。どうする気だ？　おい』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

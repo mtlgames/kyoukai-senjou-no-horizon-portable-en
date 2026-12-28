@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0004C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0004C.map:000020",
+   "ptr": [],
+   "jp": "堺ボス\"牙の岩\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0004C.map:000060",
+   "ptr": [],
+   "jp": "「牙守の岩型が堺の地殻に出現した。\\n　目立った害意はないが、\\n　周囲の地脈を乱しつつある。\\n　早めの禊祓を御願いしたい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

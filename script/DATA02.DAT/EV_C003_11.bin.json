@@ -1,0 +1,561 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C003_11.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000AA8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000AAC",
+   "ptr": [
+    58
+   ],
+   "jp": "SE198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000AB4",
+   "ptr": [
+    108
+   ],
+   "jp": "BG99_002",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000AC0",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000ACC",
+   "ptr": [
+    338,
+    2668
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000ADC",
+   "ptr": [
+    353
+   ],
+   "jp": "「正純？　喜美が、抱き枕企画しようって\n　おかしくなってて、正純の写真を……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000B2C",
+   "ptr": [
+    908
+   ],
+   "jp": "ev00_003_00a_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000B3C",
+   "ptr": [
+    943
+   ],
+   "jp": "ev00_003_00a_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000B4C",
+   "ptr": [
+    978
+   ],
+   "jp": "ev00_003_00a_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000B5C",
+   "ptr": [
+    1018
+   ],
+   "jp": "ev00_003_00b_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000B6C",
+   "ptr": [
+    1053
+   ],
+   "jp": "ev00_003_00b_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000B7C",
+   "ptr": [
+    1088
+   ],
+   "jp": "ev00_003_00b_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000B8C",
+   "ptr": [
+    1128
+   ],
+   "jp": "ev00_003_00c_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000B9C",
+   "ptr": [
+    1163
+   ],
+   "jp": "ev00_003_00c_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000BAC",
+   "ptr": [
+    1198
+   ],
+   "jp": "ev00_003_00c_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000BBC",
+   "ptr": [
+    1238
+   ],
+   "jp": "ev00_003_00d_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000BCC",
+   "ptr": [
+    1273
+   ],
+   "jp": "ev00_003_00d_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000BDC",
+   "ptr": [
+    1308
+   ],
+   "jp": "ev00_003_00d_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000BEC",
+   "ptr": [
+    1348
+   ],
+   "jp": "ev00_003_00e_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000BFC",
+   "ptr": [
+    1383
+   ],
+   "jp": "ev00_003_00e_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000C0C",
+   "ptr": [
+    1418
+   ],
+   "jp": "ev00_003_00e_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000C1C",
+   "ptr": [
+    1458
+   ],
+   "jp": "ev00_003_00f_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000C2C",
+   "ptr": [
+    1493
+   ],
+   "jp": "ev00_003_00f_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000C3C",
+   "ptr": [
+    1528
+   ],
+   "jp": "ev00_003_00f_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000C4C",
+   "ptr": [
+    1568
+   ],
+   "jp": "ev00_003_00j_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000C5C",
+   "ptr": [
+    1603
+   ],
+   "jp": "ev00_003_00j_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000C6C",
+   "ptr": [
+    1638
+   ],
+   "jp": "ev00_003_00j_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000C7C",
+   "ptr": [
+    2168
+   ],
+   "jp": "ev00_003_00a_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000C8C",
+   "ptr": [
+    2208
+   ],
+   "jp": "ev00_003_00b_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000C9C",
+   "ptr": [
+    2248
+   ],
+   "jp": "ev00_003_00c_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000CAC",
+   "ptr": [
+    2288
+   ],
+   "jp": "ev00_003_00d_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000CBC",
+   "ptr": [
+    2328
+   ],
+   "jp": "ev00_003_00e_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000CCC",
+   "ptr": [
+    2368
+   ],
+   "jp": "ev00_003_00f_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000CDC",
+   "ptr": [
+    2408
+   ],
+   "jp": "ev00_003_00j_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000CEC",
+   "ptr": [
+    2458
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000CF4",
+   "ptr": [
+    2473
+   ],
+   "jp": "「──で、何？　このまま撮り放題？\n　下からアオったりしていい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000D38",
+   "ptr": [
+    2493,
+    2598
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000D44",
+   "ptr": [
+    2508
+   ],
+   "jp": "「というか、正純様、\n　わざわざ浜に来てまで本を読まずとも」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000D84",
+   "ptr": [
+    2528
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000D90",
+   "ptr": [
+    2543
+   ],
+   "jp": "「わ、悪かったね！\n　本好きにとっては海に来るというのは\n　“海を見ながら本が読める”でしかないよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000DF8",
+   "ptr": [
+    2563
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000E00",
+   "ptr": [
+    2578
+   ],
+   "jp": "「というか皆、静かにしましょう。\n　正純も疲れてるんでしょうし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000E44",
+   "ptr": [
+    2613
+   ],
+   "jp": "「誰のせいでしょうねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000E60",
+   "ptr": [
+    2633
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000E68",
+   "ptr": [
+    2648
+   ],
+   "jp": "「ああ、誰のせいだろうな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_11.bin:000E88",
+   "ptr": [
+    2683
+   ],
+   "jp": "「ええと、──原因への苦情は、\n　一応こちらで受け付けますわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

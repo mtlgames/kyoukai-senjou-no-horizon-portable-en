@@ -1,0 +1,211 @@
+{
+ "sources": [
+  "DATA02.DAT/sample_shake00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample_shake00.bin:000518",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_shake00.bin:000520",
+   "ptr": [
+    108
+   ],
+   "jp": "Tn010_00a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_shake00.bin:00052C",
+   "ptr": [
+    153,
+    268,
+    383,
+    498,
+    608,
+    693,
+    808,
+    923,
+    1038,
+    1148,
+    1183,
+    1218,
+    1253
+   ],
+   "jp": "ミト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_shake00.bin:000534",
+   "ptr": [
+    168
+   ],
+   "jp": "背景を横揺れで振動しますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_shake00.bin:000550",
+   "ptr": [
+    283
+   ],
+   "jp": "背景を縦揺れで振動しますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_shake00.bin:00056C",
+   "ptr": [
+    398
+   ],
+   "jp": "背景をランダムで振動しますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_shake00.bin:00058C",
+   "ptr": [
+    513
+   ],
+   "jp": "背景をランダムで揺らし続けますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_shake00.bin:0005B0",
+   "ptr": [
+    623
+   ],
+   "jp": "クリアコマンドを呼ぶか、\n停止コマンドで振動は停止しますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_shake00.bin:0005EC",
+   "ptr": [
+    708
+   ],
+   "jp": "次に対面を振動させてみますわ\nまずは横揺れ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_shake00.bin:000618",
+   "ptr": [
+    823
+   ],
+   "jp": "次に縦揺れ行きますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_shake00.bin:000630",
+   "ptr": [
+    938
+   ],
+   "jp": "そしてランダム！\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_shake00.bin:000644",
+   "ptr": [
+    1053
+   ],
+   "jp": "最後に対面を揺らし続けてみましょうか\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_shake00.bin:00066C",
+   "ptr": [
+    1163
+   ],
+   "jp": "対面もクリアコマンドを呼ぶか、\n停止コマンドで停止しますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_shake00.bin:0006A8",
+   "ptr": [
+    1198
+   ],
+   "jp": "対面の縦揺れは足が切れてしまうので\n注意が必要ですわね\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_shake00.bin:0006E0",
+   "ptr": [
+    1233
+   ],
+   "jp": "予め座標を下に下げておくか\n大きめの対面で切れない程度に揺らすのが\nいいですわね\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_shake00.bin:000730",
+   "ptr": [
+    1268
+   ],
+   "jp": "ではごきげんよう\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

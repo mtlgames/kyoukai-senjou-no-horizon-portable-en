@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A100_13_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A100_13_0_00.bin:000224",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_13_0_00.bin:000228",
+   "ptr": [
+    73
+   ],
+   "jp": "BG20_124_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_13_0_00.bin:000234",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_13_0_00.bin:000240",
+   "ptr": [
+    243,
+    488
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_13_0_00.bin:000250",
+   "ptr": [
+    258
+   ],
+   "jp": "「では、今回は暫定庁舎の会議場を勉強会用に\n　借りてきましたの。ここでしっかり勉強して、\n　期末テストに臨みましょうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_13_0_00.bin:0002C8",
+   "ptr": [
+    338
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_13_0_00.bin:0002D0",
+   "ptr": [
+    353
+   ],
+   "jp": "「成程、ここなら邪魔も雑念も入らない、か。\n　──じゃあ、机と椅子を、用意しよう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_13_0_00.bin:000324",
+   "ptr": [
+    433
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_13_0_00.bin:00032C",
+   "ptr": [
+    448
+   ],
+   "jp": "「でもネイト、\n　ここで勉強中に腹が減ったらどうすんの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_13_0_00.bin:000368",
+   "ptr": [
+    503
+   ],
+   "jp": "「え？　それはまあ、ええと、\n　仕方ありませんわねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

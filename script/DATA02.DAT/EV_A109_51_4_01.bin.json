@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_51_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_51_4_01.bin:000250",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_51_4_01.bin:000254",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_027",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_51_4_01.bin:000260",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_51_4_01.bin:00026C",
+   "ptr": [
+    243,
+    533
+   ],
+   "jp": "ホーキンス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_51_4_01.bin:000278",
+   "ptr": [
+    258
+   ],
+   "jp": "「御見事でした！\n　やはり正々堂々とした勝負は美しいですね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_51_4_01.bin:0002B8",
+   "ptr": [
+    338
+   ],
+   "jp": "キャベンディッシュ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_51_4_01.bin:0002CC",
+   "ptr": [
+    353
+   ],
+   "jp": "「以前が不意打ちでしたからね。\n　今回はちゃんと出来て幸いでした」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_51_4_01.bin:000310",
+   "ptr": [
+    498
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_51_4_01.bin:000318",
+   "ptr": [
+    513
+   ],
+   "jp": "「あはは、前のも前ので面白かったけどね。\n　──魔女は不意の戦闘も前提の上だから、\n　気にしなくて大丈夫だよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_51_4_01.bin:000388",
+   "ptr": [
+    548
+   ],
+   "jp": "「──そう言って頂けると有り難い。\n　またいずれいい勝負を！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

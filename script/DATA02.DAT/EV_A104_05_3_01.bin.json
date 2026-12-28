@@ -1,0 +1,115 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_05_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_05_3_01.bin:00024C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_3_01.bin:000250",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_3_01.bin:00025C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_3_01.bin:000268",
+   "ptr": [
+    243
+   ],
+   "jp": "赤鬼",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_3_01.bin:000270",
+   "ptr": [
+    258
+   ],
+   "jp": "「はーい、皆様どうも有り難う御座いましたあ──。\n　またのお越しをお待ちしておりまあす！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_3_01.bin:0002CC",
+   "ptr": [
+    388
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_3_01.bin:0002D8",
+   "ptr": [
+    403
+   ],
+   "jp": "「何というか、意外と親切でしたね。\n　狼たちも可愛かったですし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_3_01.bin:00031C",
+   "ptr": [
+    503
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_3_01.bin:00032C",
+   "ptr": [
+    518
+   ],
+   "jp": "「しかし、何でまあ、鬼達がこんなことを……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_51_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_51_4_01.bin:000378",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_51_4_01.bin:00037C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_51_4_01.bin:000388",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_51_4_01.bin:000394",
+   "ptr": [
+    243,
+    373
+   ],
+   "jp": "“武蔵野”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_51_4_01.bin:0003A0",
+   "ptr": [
+    258
+   ],
+   "jp": "「……とまあ、そんな感じで。御粗末様でした。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_51_4_01.bin:0003DC",
+   "ptr": [
+    338
+   ],
+   "jp": "ネンジ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_51_4_01.bin:0003E4",
+   "ptr": [
+    353
+   ],
+   "jp": "「しかし、何故にこのような仕込みを？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_51_4_01.bin:00040C",
+   "ptr": [
+    388
+   ],
+   "jp": "「Jud.、IZUMOでの敗北から、\n　定期的に訓練をした方がいいかと。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_51_4_01.bin:000458",
+   "ptr": [
+    468
+   ],
+   "jp": "御広敷",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_51_4_01.bin:000460",
+   "ptr": [
+    483
+   ],
+   "jp": "「いや、それをですね？\n　一体、誰が言ったのかと……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_51_4_01.bin:000498",
+   "ptr": [
+    583,
+    618,
+    748,
+    803
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_51_4_01.bin:0004A4",
+   "ptr": [
+    598
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_51_4_01.bin:0004B4",
+   "ptr": [
+    633
+   ],
+   "jp": "「……何故皆様、こちらを見るのですか。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_51_4_01.bin:0004E8",
+   "ptr": [
+    713
+   ],
+   "jp": "酒井",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_51_4_01.bin:0004F0",
+   "ptr": [
+    728
+   ],
+   "jp": "「おーい“武蔵”さん。御茶貰える？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_51_4_01.bin:000518",
+   "ptr": [
+    763
+   ],
+   "jp": "「Jud.、──少々お待ちを。\n　今回のデータの整理をしますので。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_51_4_01.bin:000564",
+   "ptr": [
+    818
+   ],
+   "jp": "「……ともあれ皆様、お疲れ様でした。\n　麾下艦長達にいい訓練を頂きましたこと、\n　御礼申し上げます。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

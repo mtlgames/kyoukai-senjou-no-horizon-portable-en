@@ -1,0 +1,178 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A043_00_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_01.bin:00033C",
+   "ptr": [
+    43
+   ],
+   "jp": "M17",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_01.bin:000340",
+   "ptr": [
+    73
+   ],
+   "jp": "BG23_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_01.bin:00034C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_01.bin:000358",
+   "ptr": [
+    298
+   ],
+   "jp": "VC078_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_01.bin:000368",
+   "ptr": [
+    318,
+    668,
+    718,
+    768
+   ],
+   "jp": "シェイクスピア",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_01.bin:000378",
+   "ptr": [
+    333
+   ],
+   "jp": "「なかなかやるね！\n　じゃあ、いくよ。シェイクスピアの代表作、\n　四大悲劇中、最大の劇と言われる…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_01.bin:0003DC",
+   "ptr": [
+    488
+   ],
+   "jp": "SE245",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_01.bin:0003E4",
+   "ptr": [
+    523
+   ],
+   "jp": "ev23_150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_01.bin:0003F0",
+   "ptr": [
+    648
+   ],
+   "jp": "VC078_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_01.bin:000400",
+   "ptr": [
+    683
+   ],
+   "jp": "「リア王だ…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_01.bin:000410",
+   "ptr": [
+    698
+   ],
+   "jp": "VC078_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_01.bin:000420",
+   "ptr": [
+    733
+   ],
+   "jp": "「ロンドン、英国のどこからでも鑑賞可能な合同演劇。\n　お楽しみを」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_01.bin:000464",
+   "ptr": [
+    748
+   ],
+   "jp": "VC078_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_3_01.bin:000474",
+   "ptr": [
+    783
+   ],
+   "jp": "「立てブリテンの王、\n　愛娘コーデリアを失い絶叫に死す王レイアよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_09_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_09_3_00.bin:00021C",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_3_00.bin:000220",
+   "ptr": [
+    73
+   ],
+   "jp": "BG99_121_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_3_00.bin:00022C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_3_00.bin:000238",
+   "ptr": [
+    243
+   ],
+   "jp": "山賊",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_3_00.bin:000240",
+   "ptr": [
+    258
+   ],
+   "jp": "「ヒャッハー！　俺達は堺近くに住む賊学生だああああ！\n　おっかないぞおお！　ここが俺達の基地の入り口だけど\n　危険だから来るなよおおおお！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_3_00.bin:0002CC",
+   "ptr": [
+    358
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_3_00.bin:0002D4",
+   "ptr": [
+    373
+   ],
+   "jp": "「酷い誘いウケを見たわ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_3_00.bin:0002F4",
+   "ptr": [
+    453
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_09_3_00.bin:0002FC",
+   "ptr": [
+    468
+   ],
+   "jp": "「じゃ、鎮圧で御座るな。お邪魔するで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

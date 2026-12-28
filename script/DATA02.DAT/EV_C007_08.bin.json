@@ -1,0 +1,252 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C007_08.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:0003F4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:0003F8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:000404",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:000410",
+   "ptr": [
+    243,
+    373,
+    408,
+    443,
+    953
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:00041C",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、聖騎士として一週間ほど生活してみたが……。\n　これがまた、思った通りに性に合っていて\n　困りものでなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:00048C",
+   "ptr": [
+    338
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:000494",
+   "ptr": [
+    353
+   ],
+   "jp": "「あー、また何よ？　聖騎士様は格好いいなあ、とか、\n　解りやすい方にシフトしたのかよウッキー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:0004F4",
+   "ptr": [
+    388
+   ],
+   "jp": "「Jud.、聖騎士は確かに格好良くてな。\n　ぶっちゃけこの時代ではほとんど絶滅してる\n　スタイルだが、まあこれはこれでよかろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:000570",
+   "ptr": [
+    423
+   ],
+   "jp": "「ただ、騎士だから領地を治めろとか、\n　そんな話で地下の農園まで作業させられるのは\n　少々困りものだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:0005D8",
+   "ptr": [
+    458
+   ],
+   "jp": "「拙僧、どっちかっていうと肉食だからな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:000604",
+   "ptr": [
+    538
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:00060C",
+   "ptr": [
+    553
+   ],
+   "jp": "「ウルキアガは野菜とか食べるのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:000634",
+   "ptr": [
+    633
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:00063C",
+   "ptr": [
+    648
+   ],
+   "jp": "「大根とか、生でボリボリ食うイメージ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:000664",
+   "ptr": [
+    728
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:00066C",
+   "ptr": [
+    743
+   ],
+   "jp": "「ああ、あるある」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:000680",
+   "ptr": [
+    823,
+    858
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:000690",
+   "ptr": [
+    838
+   ],
+   "jp": "「お、同じ肉食派として言わせて頂きますと、\n　そんな風に野菜をボリボリ貪ったら\n　消化出来なくありませんの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:000700",
+   "ptr": [
+    873
+   ],
+   "jp": "「でも興味本位で訊きますけど、\n　実際どうなんですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_08.bin:00073C",
+   "ptr": [
+    968
+   ],
+   "jp": "「貴様ら……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

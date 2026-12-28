@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_50_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_50_4_01.bin:000224",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_50_4_01.bin:000228",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_50_4_01.bin:000234",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_50_4_01.bin:000240",
+   "ptr": [
+    243
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_50_4_01.bin:000250",
+   "ptr": [
+    258
+   ],
+   "jp": "「はい、お疲れー。大国の本当の主力、どうだった？\n　いい勉強になったなら、\n　先生としても嬉しいんだけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_50_4_01.bin:0002BC",
+   "ptr": [
+    338
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_50_4_01.bin:0002C4",
+   "ptr": [
+    353
+   ],
+   "jp": "「まさか最後が巫女代表とは……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_50_4_01.bin:0002E8",
+   "ptr": [
+    433,
+    488
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_50_4_01.bin:0002F4",
+   "ptr": [
+    448
+   ],
+   "jp": "「安芸を暫定支配している訳だからね。\n　建前として、\n　安芸を立てているということなんだろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_50_4_01.bin:000354",
+   "ptr": [
+    503
+   ],
+   "jp": "「支配国も大変なんだろうねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

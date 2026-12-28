@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0032A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0032A.map:000020",
+   "ptr": [],
+   "jp": "浅間の結界",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0032A.map:000060",
+   "ptr": [],
+   "jp": "「劇場術式の中、浅間は喜美と共にこの術式の\\n　打開策としての結界を張り、各所の皆を\\n　救いに行く」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

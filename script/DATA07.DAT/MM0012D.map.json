@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0012D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0012D.map:000020",
+   "ptr": [],
+   "jp": "極東のとるべき道",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0012D.map:000060",
+   "ptr": [],
+   "jp": "「各地の戦闘状況に助けられ、\\n　遂にトーリはホライゾンのいる審問艦に到着。\\n　そこで彼女と遣り取りをしながら、\\n　極東のとるべき道を示すことになる」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0024C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0024C.map:000020",
+   "ptr": [],
+   "jp": "三征西班牙戦・対一般戦士団",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0024C.map:000060",
+   "ptr": [],
+   "jp": "「三征西班牙の襲撃は、砲撃と延焼術式による\\n　爆撃であった。\\n　武蔵側は敵艦サン・ロレンソへの\\n　直接乗り込みでその攻撃阻止を狙う」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

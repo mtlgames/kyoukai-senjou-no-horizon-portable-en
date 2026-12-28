@@ -1,0 +1,4016 @@
+{
+ "sources": [
+  "DATA02.DAT/param_player.csb",
+  "DATA02.DAT/param.pak/param_player.csb"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/param_player.csb:002AC8",
+   "ptr": [
+    480
+   ],
+   "jp": "識別名（半角15文字まで）",
+   "en": "",
+   "max": null,
+   "box": "param_player.0",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002AE4",
+   "ptr": [
+    484
+   ],
+   "jp": "注釈",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002AEC",
+   "ptr": [
+    488
+   ],
+   "jp": "種別",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002AF4",
+   "ptr": [
+    492
+   ],
+   "jp": "キャラクター番号",
+   "en": "",
+   "max": null,
+   "box": "param_player.3",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002B08",
+   "ptr": [
+    496
+   ],
+   "jp": "性別",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002B10",
+   "ptr": [
+    500
+   ],
+   "jp": "職業",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002B18",
+   "ptr": [
+    504
+   ],
+   "jp": "役職１",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002B20",
+   "ptr": [
+    508
+   ],
+   "jp": "役職２",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002B28",
+   "ptr": [
+    512
+   ],
+   "jp": "レベル",
+   "en": "",
+   "max": null,
+   "box": "param_player.8",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002B30",
+   "ptr": [
+    516
+   ],
+   "jp": "経験値成長テーブル",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002B44",
+   "ptr": [
+    520
+   ],
+   "jp": "HP基準値・最小",
+   "en": "",
+   "max": null,
+   "box": "param_player.10",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002B54",
+   "ptr": [
+    524
+   ],
+   "jp": "HP基準値・最大",
+   "en": "",
+   "max": null,
+   "box": "param_player.11",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002B64",
+   "ptr": [
+    528
+   ],
+   "jp": "HP上限",
+   "en": "",
+   "max": null,
+   "box": "param_player.12",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002B6C",
+   "ptr": [
+    532
+   ],
+   "jp": "MP基準値・最小",
+   "en": "",
+   "max": null,
+   "box": "param_player.13",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002B7C",
+   "ptr": [
+    536
+   ],
+   "jp": "MP基準値・最大",
+   "en": "",
+   "max": null,
+   "box": "param_player.14",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002B8C",
+   "ptr": [
+    540
+   ],
+   "jp": "MP上限",
+   "en": "",
+   "max": null,
+   "box": "param_player.15",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002B94",
+   "ptr": [
+    548
+   ],
+   "jp": "STR基準値・最小",
+   "en": "",
+   "max": null,
+   "box": "param_player.17",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002BA4",
+   "ptr": [
+    552
+   ],
+   "jp": "STR基準値・最大",
+   "en": "",
+   "max": null,
+   "box": "param_player.18",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002BB4",
+   "ptr": [
+    556
+   ],
+   "jp": "STR上限",
+   "en": "",
+   "max": null,
+   "box": "param_player.19",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002BBC",
+   "ptr": [
+    560
+   ],
+   "jp": "STR賽の目",
+   "en": "",
+   "max": null,
+   "box": "param_player.20",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002BC8",
+   "ptr": [
+    568
+   ],
+   "jp": "AGL基準値・最小",
+   "en": "",
+   "max": null,
+   "box": "param_player.22",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002BD8",
+   "ptr": [
+    572
+   ],
+   "jp": "AGL基準値・最大",
+   "en": "",
+   "max": null,
+   "box": "param_player.23",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002BE8",
+   "ptr": [
+    576
+   ],
+   "jp": "AGL上限",
+   "en": "",
+   "max": null,
+   "box": "param_player.24",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002BF0",
+   "ptr": [
+    580
+   ],
+   "jp": "AGL賽の目",
+   "en": "",
+   "max": null,
+   "box": "param_player.25",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002BFC",
+   "ptr": [
+    588
+   ],
+   "jp": "DEX基準値・最小",
+   "en": "",
+   "max": null,
+   "box": "param_player.27",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002C0C",
+   "ptr": [
+    592
+   ],
+   "jp": "DEX基準値・最大",
+   "en": "",
+   "max": null,
+   "box": "param_player.28",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002C1C",
+   "ptr": [
+    596
+   ],
+   "jp": "DEX上限",
+   "en": "",
+   "max": null,
+   "box": "param_player.29",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002C24",
+   "ptr": [
+    600
+   ],
+   "jp": "DEX賽の目",
+   "en": "",
+   "max": null,
+   "box": "param_player.30",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002C30",
+   "ptr": [
+    608
+   ],
+   "jp": "PIT基準値・最小",
+   "en": "",
+   "max": null,
+   "box": "param_player.32",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002C40",
+   "ptr": [
+    612
+   ],
+   "jp": "PIT基準値・最大",
+   "en": "",
+   "max": null,
+   "box": "param_player.33",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002C50",
+   "ptr": [
+    616
+   ],
+   "jp": "PIT上限",
+   "en": "",
+   "max": null,
+   "box": "param_player.34",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002C58",
+   "ptr": [
+    620
+   ],
+   "jp": "PIT賽の目",
+   "en": "",
+   "max": null,
+   "box": "param_player.35",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002C64",
+   "ptr": [
+    628
+   ],
+   "jp": "INT基準値・最小",
+   "en": "",
+   "max": null,
+   "box": "param_player.37",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002C74",
+   "ptr": [
+    632
+   ],
+   "jp": "INT基準値・最大",
+   "en": "",
+   "max": null,
+   "box": "param_player.38",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002C84",
+   "ptr": [
+    636
+   ],
+   "jp": "INT上限",
+   "en": "",
+   "max": null,
+   "box": "param_player.39",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002C8C",
+   "ptr": [
+    640
+   ],
+   "jp": "INT賽の目",
+   "en": "",
+   "max": null,
+   "box": "param_player.40",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002C98",
+   "ptr": [
+    648
+   ],
+   "jp": "WIS基準値・最小",
+   "en": "",
+   "max": null,
+   "box": "param_player.42",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002CA8",
+   "ptr": [
+    652
+   ],
+   "jp": "WIS基準値・最大",
+   "en": "",
+   "max": null,
+   "box": "param_player.43",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002CB8",
+   "ptr": [
+    656
+   ],
+   "jp": "WIS上限",
+   "en": "",
+   "max": null,
+   "box": "param_player.44",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002CC0",
+   "ptr": [
+    660
+   ],
+   "jp": "WIS賽の目",
+   "en": "",
+   "max": null,
+   "box": "param_player.45",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002CCC",
+   "ptr": [
+    668
+   ],
+   "jp": "CHR基準値・最小",
+   "en": "",
+   "max": null,
+   "box": "param_player.47",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002CDC",
+   "ptr": [
+    672
+   ],
+   "jp": "CHR基準値・最大",
+   "en": "",
+   "max": null,
+   "box": "param_player.48",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002CEC",
+   "ptr": [
+    676
+   ],
+   "jp": "CHR上限",
+   "en": "",
+   "max": null,
+   "box": "param_player.49",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002CF4",
+   "ptr": [
+    680
+   ],
+   "jp": "CHR賽の目",
+   "en": "",
+   "max": null,
+   "box": "param_player.50",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002D00",
+   "ptr": [
+    688
+   ],
+   "jp": "メモ",
+   "en": "",
+   "max": null,
+   "box": "param_player.52",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002D18",
+   "ptr": [
+    696
+   ],
+   "jp": "テスト",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002D20",
+   "ptr": [
+    700
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002D38",
+   "ptr": [
+    708
+   ],
+   "jp": "他",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002D3C",
+   "ptr": [
+    712
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002D44",
+   "ptr": [
+    716
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002D4C",
+   "ptr": [
+    720
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002D5C",
+   "ptr": [
+    728
+   ],
+   "jp": "成長しない",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002E14",
+   "ptr": [
+    908
+   ],
+   "jp": "葵・トーリ",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002E20",
+   "ptr": [
+    912
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002E38",
+   "ptr": [
+    920
+   ],
+   "jp": "男",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002E3C",
+   "ptr": [
+    924
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002E44",
+   "ptr": [
+    928
+   ],
+   "jp": "総長",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002E4C",
+   "ptr": [
+    932
+   ],
+   "jp": "生徒会長",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002E5C",
+   "ptr": [
+    940
+   ],
+   "jp": "ベーシック型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002F10",
+   "ptr": [
+    1120
+   ],
+   "jp": "ホライゾン・アリアダスト",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002F2C",
+   "ptr": [
+    1124
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002F44",
+   "ptr": [
+    1132
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002F48",
+   "ptr": [
+    1136
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002F50",
+   "ptr": [
+    1140
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002F58",
+   "ptr": [
+    1144
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:002F64",
+   "ptr": [
+    1152
+   ],
+   "jp": "ベーシック型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003018",
+   "ptr": [
+    1332
+   ],
+   "jp": "本多・正純",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003024",
+   "ptr": [
+    1336
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00303C",
+   "ptr": [
+    1344
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003040",
+   "ptr": [
+    1348
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003048",
+   "ptr": [
+    1352
+   ],
+   "jp": "生徒会副会長",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003058",
+   "ptr": [
+    1356
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003064",
+   "ptr": [
+    1364
+   ],
+   "jp": "頭脳型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003110",
+   "ptr": [
+    1544
+   ],
+   "jp": "トゥーサン・ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003128",
+   "ptr": [
+    1548
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003140",
+   "ptr": [
+    1556
+   ],
+   "jp": "男",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003144",
+   "ptr": [
+    1560
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00314C",
+   "ptr": [
+    1564
+   ],
+   "jp": "生徒会書記",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003158",
+   "ptr": [
+    1568
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003164",
+   "ptr": [
+    1576
+   ],
+   "jp": "頭脳型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003210",
+   "ptr": [
+    1756
+   ],
+   "jp": "シロジロ・ベルトーニ",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003228",
+   "ptr": [
+    1760
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003240",
+   "ptr": [
+    1768
+   ],
+   "jp": "男",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003244",
+   "ptr": [
+    1772
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00324C",
+   "ptr": [
+    1776
+   ],
+   "jp": "生徒会会計",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003258",
+   "ptr": [
+    1780
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003264",
+   "ptr": [
+    1788
+   ],
+   "jp": "頭脳型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003310",
+   "ptr": [
+    1968
+   ],
+   "jp": "点蔵・クロスユナイト",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003328",
+   "ptr": [
+    1972
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003340",
+   "ptr": [
+    1980
+   ],
+   "jp": "男",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003344",
+   "ptr": [
+    1984
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00334C",
+   "ptr": [
+    1988
+   ],
+   "jp": "総長連合第一特務",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003360",
+   "ptr": [
+    1992
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00336C",
+   "ptr": [
+    2000
+   ],
+   "jp": "肉体型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003418",
+   "ptr": [
+    2180
+   ],
+   "jp": "キヨナリ・ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003430",
+   "ptr": [
+    2184
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003448",
+   "ptr": [
+    2192
+   ],
+   "jp": "男",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00344C",
+   "ptr": [
+    2196
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003454",
+   "ptr": [
+    2200
+   ],
+   "jp": "総長連合第二特務",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003468",
+   "ptr": [
+    2204
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003474",
+   "ptr": [
+    2212
+   ],
+   "jp": "ベーシック型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003528",
+   "ptr": [
+    2392
+   ],
+   "jp": "マルゴット・ナイト",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00353C",
+   "ptr": [
+    2396
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003554",
+   "ptr": [
+    2404
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003558",
+   "ptr": [
+    2408
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003560",
+   "ptr": [
+    2412
+   ],
+   "jp": "総長連合第三特務",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003574",
+   "ptr": [
+    2416
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003580",
+   "ptr": [
+    2424
+   ],
+   "jp": "頭脳型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00362C",
+   "ptr": [
+    2604
+   ],
+   "jp": "マルガ・ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00363C",
+   "ptr": [
+    2608
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003654",
+   "ptr": [
+    2616
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003658",
+   "ptr": [
+    2620
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003660",
+   "ptr": [
+    2624
+   ],
+   "jp": "総長連合第四特務",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003674",
+   "ptr": [
+    2628
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003680",
+   "ptr": [
+    2636
+   ],
+   "jp": "頭脳型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00372C",
+   "ptr": [
+    2816
+   ],
+   "jp": "ネイト・ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003744",
+   "ptr": [
+    2820
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00375C",
+   "ptr": [
+    2828
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003760",
+   "ptr": [
+    2832
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003768",
+   "ptr": [
+    2836
+   ],
+   "jp": "総長連合第五特務",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00377C",
+   "ptr": [
+    2840
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003788",
+   "ptr": [
+    2848
+   ],
+   "jp": "肉体型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003834",
+   "ptr": [
+    3028
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00383C",
+   "ptr": [
+    3032
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003854",
+   "ptr": [
+    3040
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003858",
+   "ptr": [
+    3044
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003860",
+   "ptr": [
+    3048
+   ],
+   "jp": "総長連合第六特務",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003874",
+   "ptr": [
+    3052
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003880",
+   "ptr": [
+    3060
+   ],
+   "jp": "肉体型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00392C",
+   "ptr": [
+    3240
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003938",
+   "ptr": [
+    3244
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003950",
+   "ptr": [
+    3252
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003954",
+   "ptr": [
+    3256
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00395C",
+   "ptr": [
+    3260
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003964",
+   "ptr": [
+    3264
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003970",
+   "ptr": [
+    3272
+   ],
+   "jp": "肉体型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003A1C",
+   "ptr": [
+    3452
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003A24",
+   "ptr": [
+    3456
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003A3C",
+   "ptr": [
+    3464
+   ],
+   "jp": "男",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003A40",
+   "ptr": [
+    3468
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003A48",
+   "ptr": [
+    3472
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003A50",
+   "ptr": [
+    3476
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003A5C",
+   "ptr": [
+    3484
+   ],
+   "jp": "肉体型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003B08",
+   "ptr": [
+    3664
+   ],
+   "jp": "浅間・智",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003B14",
+   "ptr": [
+    3668
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003B2C",
+   "ptr": [
+    3676
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003B30",
+   "ptr": [
+    3680
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003B38",
+   "ptr": [
+    3684
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003B40",
+   "ptr": [
+    3688
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003B4C",
+   "ptr": [
+    3696
+   ],
+   "jp": "ベーシック型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003C00",
+   "ptr": [
+    3876
+   ],
+   "jp": "本多・二代",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003C0C",
+   "ptr": [
+    3880
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003C24",
+   "ptr": [
+    3888
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003C28",
+   "ptr": [
+    3892
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003C30",
+   "ptr": [
+    3896
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003C38",
+   "ptr": [
+    3900
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003C44",
+   "ptr": [
+    3908
+   ],
+   "jp": "肉体型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003CF0",
+   "ptr": [
+    4084
+   ],
+   "jp": "向井・鈴",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003CFC",
+   "ptr": [
+    4088
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003D14",
+   "ptr": [
+    4096
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003D18",
+   "ptr": [
+    4100
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003D20",
+   "ptr": [
+    4104
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003D28",
+   "ptr": [
+    4108
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003D34",
+   "ptr": [
+    4116
+   ],
+   "jp": "ベーシック型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003DE8",
+   "ptr": [
+    4292
+   ],
+   "jp": "葵・喜美",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003DF4",
+   "ptr": [
+    4296
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003E0C",
+   "ptr": [
+    4304
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003E10",
+   "ptr": [
+    4308
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003E18",
+   "ptr": [
+    4312
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003E20",
+   "ptr": [
+    4316
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003E2C",
+   "ptr": [
+    4324
+   ],
+   "jp": "ベーシック型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003EE0",
+   "ptr": [
+    4500
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003EE8",
+   "ptr": [
+    4504
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003F00",
+   "ptr": [
+    4512
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003F04",
+   "ptr": [
+    4516
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003F0C",
+   "ptr": [
+    4520
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003F14",
+   "ptr": [
+    4524
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003F20",
+   "ptr": [
+    4532
+   ],
+   "jp": "ベーシック型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003FD4",
+   "ptr": [
+    4708
+   ],
+   "jp": "立花・誾",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003FE0",
+   "ptr": [
+    4712
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003FF8",
+   "ptr": [
+    4720
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:003FFC",
+   "ptr": [
+    4724
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004004",
+   "ptr": [
+    4728
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00400C",
+   "ptr": [
+    4732
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004018",
+   "ptr": [
+    4740
+   ],
+   "jp": "ベーシック型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0040CC",
+   "ptr": [
+    4916
+   ],
+   "jp": "立花・宗茂",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0040D8",
+   "ptr": [
+    4920
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0040F0",
+   "ptr": [
+    4928
+   ],
+   "jp": "男",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0040F4",
+   "ptr": [
+    4932
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0040FC",
+   "ptr": [
+    4936
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004104",
+   "ptr": [
+    4940
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004110",
+   "ptr": [
+    4948
+   ],
+   "jp": "肉体型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0041BC",
+   "ptr": [
+    5124
+   ],
+   "jp": "酒井・忠次",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0041D0",
+   "ptr": [
+    5136
+   ],
+   "jp": "男",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0041D4",
+   "ptr": [
+    5140
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0041DC",
+   "ptr": [
+    5144
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0041E4",
+   "ptr": [
+    5148
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0041F4",
+   "ptr": [
+    5156
+   ],
+   "jp": "成長しない",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0042C0",
+   "ptr": [
+    5332
+   ],
+   "jp": "オリオトライ・真喜子(チュートリアル)",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0042F0",
+   "ptr": [
+    5344
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0042F4",
+   "ptr": [
+    5348
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0042FC",
+   "ptr": [
+    5352
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004304",
+   "ptr": [
+    5356
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004310",
+   "ptr": [
+    5364
+   ],
+   "jp": "成長しない",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0043F0",
+   "ptr": [
+    5540
+   ],
+   "jp": "オリオトライ・真喜子",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004410",
+   "ptr": [
+    5552
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004414",
+   "ptr": [
+    5556
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00441C",
+   "ptr": [
+    5560
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004424",
+   "ptr": [
+    5564
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004430",
+   "ptr": [
+    5572
+   ],
+   "jp": "成長しない",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0044F0",
+   "ptr": [
+    5748
+   ],
+   "jp": "三要・光紀",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004504",
+   "ptr": [
+    5760
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004508",
+   "ptr": [
+    5764
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004510",
+   "ptr": [
+    5768
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004518",
+   "ptr": [
+    5772
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004524",
+   "ptr": [
+    5780
+   ],
+   "jp": "成長しない",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0045EC",
+   "ptr": [
+    5956
+   ],
+   "jp": "武蔵",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0045FC",
+   "ptr": [
+    5968
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004600",
+   "ptr": [
+    5972
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004608",
+   "ptr": [
+    5976
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004610",
+   "ptr": [
+    5980
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004620",
+   "ptr": [
+    5988
+   ],
+   "jp": "成長しない",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0046E8",
+   "ptr": [
+    6164
+   ],
+   "jp": "三科・大",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0046FC",
+   "ptr": [
+    6176
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004700",
+   "ptr": [
+    6180
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004708",
+   "ptr": [
+    6184
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004710",
+   "ptr": [
+    6188
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00471C",
+   "ptr": [
+    6196
+   ],
+   "jp": "ベーシック型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0047D8",
+   "ptr": [
+    6372
+   ],
+   "jp": "ヨシナオ",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0047EC",
+   "ptr": [
+    6384
+   ],
+   "jp": "男",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0047F0",
+   "ptr": [
+    6388
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0047F8",
+   "ptr": [
+    6392
+   ],
+   "jp": "武蔵王",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004800",
+   "ptr": [
+    6396
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004810",
+   "ptr": [
+    6404
+   ],
+   "jp": "成長しない",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0048D0",
+   "ptr": [
+    6580
+   ],
+   "jp": "御広敷・銀二",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0048E0",
+   "ptr": [
+    6584
+   ],
+   "jp": "ヘルパーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0048F4",
+   "ptr": [
+    6592
+   ],
+   "jp": "男",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0048F8",
+   "ptr": [
+    6596
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004900",
+   "ptr": [
+    6600
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004908",
+   "ptr": [
+    6604
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004914",
+   "ptr": [
+    6612
+   ],
+   "jp": "ベーシック型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0049C8",
+   "ptr": [
+    6788
+   ],
+   "jp": "ハイディ・オーゲザヴァラー",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0049E4",
+   "ptr": [
+    6792
+   ],
+   "jp": "ヘルパーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0049F8",
+   "ptr": [
+    6800
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0049FC",
+   "ptr": [
+    6804
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004A04",
+   "ptr": [
+    6808
+   ],
+   "jp": "生徒会会計補佐",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004A14",
+   "ptr": [
+    6812
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004A20",
+   "ptr": [
+    6820
+   ],
+   "jp": "頭脳型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004ACC",
+   "ptr": [
+    6996
+   ],
+   "jp": "東",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004AD0",
+   "ptr": [
+    7000
+   ],
+   "jp": "ヘルパーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004AE4",
+   "ptr": [
+    7008
+   ],
+   "jp": "男",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004AE8",
+   "ptr": [
+    7012
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004AF0",
+   "ptr": [
+    7016
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004AF8",
+   "ptr": [
+    7020
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004B04",
+   "ptr": [
+    7028
+   ],
+   "jp": "頭脳型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004BB0",
+   "ptr": [
+    7204
+   ],
+   "jp": "ペルソナ君",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004BBC",
+   "ptr": [
+    7208
+   ],
+   "jp": "ヘルパーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004BD0",
+   "ptr": [
+    7216
+   ],
+   "jp": "男",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004BD4",
+   "ptr": [
+    7220
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004BDC",
+   "ptr": [
+    7224
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004BE4",
+   "ptr": [
+    7228
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004BF0",
+   "ptr": [
+    7236
+   ],
+   "jp": "肉体型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004C9C",
+   "ptr": [
+    7416
+   ],
+   "jp": "ハッサン・フルブシ",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004CB0",
+   "ptr": [
+    7420
+   ],
+   "jp": "ヘルパーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004CC4",
+   "ptr": [
+    7428
+   ],
+   "jp": "男",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004CC8",
+   "ptr": [
+    7432
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004CD0",
+   "ptr": [
+    7436
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004CD8",
+   "ptr": [
+    7440
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004CE4",
+   "ptr": [
+    7448
+   ],
+   "jp": "ベーシック型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004D98",
+   "ptr": [
+    7628
+   ],
+   "jp": "伊藤・健児",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004DA4",
+   "ptr": [
+    7632
+   ],
+   "jp": "ヘルパーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004DB8",
+   "ptr": [
+    7640
+   ],
+   "jp": "男",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004DBC",
+   "ptr": [
+    7644
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004DC4",
+   "ptr": [
+    7648
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004DCC",
+   "ptr": [
+    7652
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004DD8",
+   "ptr": [
+    7660
+   ],
+   "jp": "ベーシック型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004E8C",
+   "ptr": [
+    7840
+   ],
+   "jp": "ネンジ",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004E94",
+   "ptr": [
+    7844
+   ],
+   "jp": "ヘルパーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004EA8",
+   "ptr": [
+    7852
+   ],
+   "jp": "他",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004EAC",
+   "ptr": [
+    7856
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004EB4",
+   "ptr": [
+    7860
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004EBC",
+   "ptr": [
+    7864
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004EC8",
+   "ptr": [
+    7872
+   ],
+   "jp": "頭脳型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004F78",
+   "ptr": [
+    8052
+   ],
+   "jp": "マイ・キャラクター・男子（ベーシック型）",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004FA4",
+   "ptr": [
+    8056
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004FBC",
+   "ptr": [
+    8064
+   ],
+   "jp": "男",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004FC0",
+   "ptr": [
+    8068
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004FC8",
+   "ptr": [
+    8072
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004FD0",
+   "ptr": [
+    8076
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:004FDC",
+   "ptr": [
+    8084
+   ],
+   "jp": "ベーシック型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005084",
+   "ptr": [
+    8256
+   ],
+   "jp": "マイキャラは名前の画数による法則でどのタイプか選ばれる",
+   "en": "",
+   "max": null,
+   "box": "param_player.52",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0050CC",
+   "ptr": [
+    8264
+   ],
+   "jp": "マイ・キャラクター・男子（頭脳型）",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0050F0",
+   "ptr": [
+    8268
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005108",
+   "ptr": [
+    8276
+   ],
+   "jp": "男",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00510C",
+   "ptr": [
+    8280
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005114",
+   "ptr": [
+    8284
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00511C",
+   "ptr": [
+    8288
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005128",
+   "ptr": [
+    8296
+   ],
+   "jp": "頭脳型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0051D8",
+   "ptr": [
+    8476
+   ],
+   "jp": "マイ・キャラクター・男子（肉体型）",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0051FC",
+   "ptr": [
+    8480
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005214",
+   "ptr": [
+    8488
+   ],
+   "jp": "男",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005218",
+   "ptr": [
+    8492
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005220",
+   "ptr": [
+    8496
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005228",
+   "ptr": [
+    8500
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005234",
+   "ptr": [
+    8508
+   ],
+   "jp": "肉体型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0052E4",
+   "ptr": [
+    8688
+   ],
+   "jp": "マイ・キャラクター・女子（ベーシック型）",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005310",
+   "ptr": [
+    8692
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005328",
+   "ptr": [
+    8700
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00532C",
+   "ptr": [
+    8704
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005334",
+   "ptr": [
+    8708
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00533C",
+   "ptr": [
+    8712
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005348",
+   "ptr": [
+    8720
+   ],
+   "jp": "ベーシック型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005400",
+   "ptr": [
+    8900
+   ],
+   "jp": "マイ・キャラクター・女子（頭脳型）",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005424",
+   "ptr": [
+    8904
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00543C",
+   "ptr": [
+    8912
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005440",
+   "ptr": [
+    8916
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005448",
+   "ptr": [
+    8920
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005450",
+   "ptr": [
+    8924
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00545C",
+   "ptr": [
+    8932
+   ],
+   "jp": "頭脳型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00550C",
+   "ptr": [
+    9112
+   ],
+   "jp": "マイ・キャラクター・女子（肉体型）",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005530",
+   "ptr": [
+    9116
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005548",
+   "ptr": [
+    9124
+   ],
+   "jp": "女",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00554C",
+   "ptr": [
+    9128
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_player.5",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005554",
+   "ptr": [
+    9132
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.6",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00555C",
+   "ptr": [
+    9136
+   ],
+   "jp": "無し",
+   "en": "",
+   "max": null,
+   "box": "param_player.7",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005568",
+   "ptr": [
+    9144
+   ],
+   "jp": "肉体型",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005608",
+   "ptr": [
+    9748
+   ],
+   "jp": "パラメータ未確定",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:00561C",
+   "ptr": [
+    9776
+   ],
+   "jp": "成長テーブルが「成長しない」以外はレベルはプログラム側で指定されたレベルまでレベルアップされる。",
+   "en": "",
+   "max": null,
+   "box": "param_player.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005684",
+   "ptr": [
+    9976
+   ],
+   "jp": "成長テーブルが「成長しない」の場合はここで指定されたレベルが適用される。",
+   "en": "",
+   "max": null,
+   "box": "param_player.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0056D0",
+   "ptr": [
+    10148
+   ],
+   "jp": "ヘルパー",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0056DC",
+   "ptr": [
+    10348
+   ],
+   "jp": "プレイヤーキャラ",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:0056F0",
+   "ptr": [
+    10380
+   ],
+   "jp": "成長テーブルが「マイキャラ」の場合は一定の法則に従い「ベーシック型」「肉体型」「頭脳型」のいずれかの成長テーブルが選ばれる。",
+   "en": "",
+   "max": null,
+   "box": "param_player.9",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005770",
+   "ptr": [
+    10552
+   ],
+   "jp": "識別名が空の行はスキップします",
+   "en": "",
+   "max": null,
+   "box": "param_player.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player.csb:005790",
+   "ptr": [
+    10768
+   ],
+   "jp": "性別は主に装備の性別制限のチェックに使用します",
+   "en": "",
+   "max": null,
+   "box": "param_player.4",
+   "status": "review",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_07_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_07_4_01.bin:000304",
+   "ptr": [
+    43
+   ],
+   "jp": "SE198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_4_01.bin:00030C",
+   "ptr": [
+    78
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_4_01.bin:000310",
+   "ptr": [
+    108
+   ],
+   "jp": "BG99_106_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_4_01.bin:00031C",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_4_01.bin:000328",
+   "ptr": [
+    338
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_4_01.bin:000334",
+   "ptr": [
+    353
+   ],
+   "jp": "「──さて任務完了。皆でやっていけば楽ではあるな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_4_01.bin:000368",
+   "ptr": [
+    373
+   ],
+   "jp": "御広敷",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_4_01.bin:000370",
+   "ptr": [
+    388
+   ],
+   "jp": "「広いですけど、平らですし、\n　変な遮蔽物も無いですからね。\n　ローラー作戦で余裕です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_4_01.bin:0003C8",
+   "ptr": [
+    468,
+    598
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_4_01.bin:0003D0",
+   "ptr": [
+    483
+   ],
+   "jp": "「しかし、ここ、元々は岩場っぽいよなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_4_01.bin:000400",
+   "ptr": [
+    563
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_4_01.bin:000408",
+   "ptr": [
+    578
+   ],
+   "jp": "「外から砂を持ち込んだんだろう。\n　それが放置されて、\n　今回俺達の手が入り直しているのだと思う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_4_01.bin:00046C",
+   "ptr": [
+    613
+   ],
+   "jp": "「ああ、建築の際に砂を貰って、\n　上から追加してたのはそういうことか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_4_01.bin:0004B4",
+   "ptr": [
+    693
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_07_4_01.bin:0004BC",
+   "ptr": [
+    708
+   ],
+   "jp": "「でしょうね。\n　──さて、妖物祓いの結界も出来ましたし、\n　そろそろ帰りましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

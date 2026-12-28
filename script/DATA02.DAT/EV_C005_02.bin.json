@@ -1,0 +1,208 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C005_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C005_02.bin:00032C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_02.bin:000330",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_02.bin:00033C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_02.bin:000348",
+   "ptr": [
+    303,
+    393,
+    558,
+    593,
+    663,
+    698
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_02.bin:000354",
+   "ptr": [
+    318
+   ],
+   "jp": "「いかん……。記録確認で見たが、\n　やはりあの幽霊祓いの際、\n　金を使いすぎたな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_02.bin:0003AC",
+   "ptr": [
+    358,
+    448,
+    503,
+    628,
+    753
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_02.bin:0003B8",
+   "ptr": [
+    373
+   ],
+   "jp": "「え？　○べ屋のお金は\n　ビタ一文使ってない筈だけど？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_02.bin:0003F4",
+   "ptr": [
+    408
+   ],
+   "jp": "「いや、あのとき、集まる前用に、\n　食材など買っただろう。\n　……つまりポケットマネーだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_02.bin:000450",
+   "ptr": [
+    463
+   ],
+   "jp": "「ああ、アサマチやマサなんかが\n　いろいろ買ってるの見て」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_02.bin:00048C",
+   "ptr": [
+    518
+   ],
+   "jp": "「“見栄を張らねば！！”って\n　無理したものね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_02.bin:0004C0",
+   "ptr": [
+    573
+   ],
+   "jp": "「梅組の人数分を買った訳だからな。\n　思った以上に細々と使ってる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_02.bin:000504",
+   "ptr": [
+    608
+   ],
+   "jp": "「現物じゃなく、手形払いも多かったから\n　少々手持ちが無い」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_02.bin:000544",
+   "ptr": [
+    643
+   ],
+   "jp": "「それ、暗に、\n　私にポケマネの補充を頼んでる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_02.bin:000578",
+   "ptr": [
+    678
+   ],
+   "jp": "「交渉か！？\n　いくらまでなら出す……！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_02.bin:0005A8",
+   "ptr": [
+    713
+   ],
+   "jp": "「現実的なところから\n　話をしようじゃないか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_02.bin:0005D8",
+   "ptr": [
+    768
+   ],
+   "jp": "「えーと、何だかちょっと\n　ズレて来た気がするけど、\n　まあいいかなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

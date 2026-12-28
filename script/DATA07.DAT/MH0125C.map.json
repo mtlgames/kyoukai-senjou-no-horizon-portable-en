@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0125C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0125C.map:000020",
+   "ptr": [],
+   "jp": "異国祭り・教皇編",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0125C.map:000060",
+   "ptr": [],
+   "jp": "「堺では異国の来訪者が多いため、\\n　定期的に異国祭が行われる。\\n　今回は旧派の祭で、教皇総長の仮想存在と\\n　疑似戦闘を行える出し物があるようだ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

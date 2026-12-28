@@ -1,0 +1,339 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A032_00_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:000320",
+   "ptr": [
+    43
+   ],
+   "jp": "M28",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:000324",
+   "ptr": [
+    58
+   ],
+   "jp": "SE270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:00032C",
+   "ptr": [
+    108
+   ],
+   "jp": "BG17_146",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:000338",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:000344",
+   "ptr": [
+    233
+   ],
+   "jp": "ev17_181",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:000350",
+   "ptr": [
+    268
+   ],
+   "jp": "VC014_000880",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:000360",
+   "ptr": [
+    288,
+    388,
+    488,
+    588,
+    688,
+    738
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:000368",
+   "ptr": [
+    303
+   ],
+   "jp": "「さてと、じゃあ、そろそろ始めましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:000394",
+   "ptr": [
+    318
+   ],
+   "jp": "VC003_001720",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:0003A4",
+   "ptr": [
+    338,
+    438,
+    538,
+    638
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:0003AC",
+   "ptr": [
+    353
+   ],
+   "jp": "「本当にやるのか……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:0003C8",
+   "ptr": [
+    368
+   ],
+   "jp": "VC014_000890",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:0003D8",
+   "ptr": [
+    403
+   ],
+   "jp": "「マウスを持っていないと何かと不便でしょう？\n　いい機会ですから、ここを禊ぎの場として契約してし\n　まいましょう。……ちょっとじっとしてて下さいね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:00046C",
+   "ptr": [
+    418
+   ],
+   "jp": "VC003_001730",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:00047C",
+   "ptr": [
+    453
+   ],
+   "jp": "「安くはならないのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:000498",
+   "ptr": [
+    468
+   ],
+   "jp": "VC014_000900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:0004A8",
+   "ptr": [
+    503
+   ],
+   "jp": "「だったら、天恵契約にしましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:0004CC",
+   "ptr": [
+    518
+   ],
+   "jp": "VC003_001740",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:0004DC",
+   "ptr": [
+    553
+   ],
+   "jp": "「天恵、契約？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:0004F0",
+   "ptr": [
+    568
+   ],
+   "jp": "VC014_000910",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:000500",
+   "ptr": [
+    603
+   ],
+   "jp": "「ええ。マウスがランダムで決定されるんです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:000530",
+   "ptr": [
+    618
+   ],
+   "jp": "VC003_001750",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:000540",
+   "ptr": [
+    653
+   ],
+   "jp": "「そんなので大丈夫なのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:000560",
+   "ptr": [
+    668
+   ],
+   "jp": "VC014_000920",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:000570",
+   "ptr": [
+    703
+   ],
+   "jp": "「大抵は数の多い犬や鼠、狐や鳥が来ますよ。\n　時に値の張るマウスを引くこともありますから、\n　お得です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:0005D8",
+   "ptr": [
+    718
+   ],
+   "jp": "VC014_000930",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_01.bin:0005E8",
+   "ptr": [
+    753
+   ],
+   "jp": "「さあ、どうです？　始めますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

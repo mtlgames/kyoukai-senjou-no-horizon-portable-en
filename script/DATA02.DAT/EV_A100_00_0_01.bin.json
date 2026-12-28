@@ -1,0 +1,285 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A100_00_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:000570",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:000574",
+   "ptr": [
+    73
+   ],
+   "jp": "BG05_323",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:000580",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:00058C",
+   "ptr": [
+    303,
+    393
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:000594",
+   "ptr": [
+    318
+   ],
+   "jp": "「はい、点蔵様、新しいポーチをどうぞ。\n　右のが修理必要でしたよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:0005DC",
+   "ptr": [
+    338
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:0005E4",
+   "ptr": [
+    353
+   ],
+   "jp": "「では、自分の方もメアリ殿に、髪留めの当て布を。\n　──このところで気にして御座ったように\n　見えたので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:000650",
+   "ptr": [
+    408
+   ],
+   "jp": "「まあ、有り難う御座います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:000670",
+   "ptr": [
+    568
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:00067C",
+   "ptr": [
+    583
+   ],
+   "jp": "「あれ？　前にメアリさん、\n　補修用の裁縫セット買ってませんでしたっけ……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:0006CC",
+   "ptr": [
+    663
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:0006D8",
+   "ptr": [
+    678
+   ],
+   "jp": "「いいんじゃない？　それはまた別の時使えばね。\n　うん。──うちで買ってくれるといいなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:000734",
+   "ptr": [
+    818,
+    1333
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:00073C",
+   "ptr": [
+    833
+   ],
+   "jp": "「でもアンタ達、あんな必死になって何を買ったの？\n　まさか、家で死蔵することにはならないわよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:0007A0",
+   "ptr": [
+    873
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:0007A8",
+   "ptr": [
+    888
+   ],
+   "jp": "「だ、大丈夫ですよーう？　な、何とかしますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:0007DC",
+   "ptr": [
+    1048
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:0007E4",
+   "ptr": [
+    1063
+   ],
+   "jp": "「おーい、皆、町を回ったらうち来て騒ごうぜ。\n　一応、クリスマス用の用意してあんだよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:00083C",
+   "ptr": [
+    1143
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:000848",
+   "ptr": [
+    1158
+   ],
+   "jp": "「……そんな用意があるなら、もっと早めに言った方が\n　良かったのでは？　ミトツダイラ様など、\n　パーティの用意でもしてるかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:0008C8",
+   "ptr": [
+    1238
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:0008D8",
+   "ptr": [
+    1253
+   ],
+   "jp": "「い、いえ、してませんのよ！？　大丈夫ですわ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_00_0_01.bin:00090C",
+   "ptr": [
+    1348
+   ],
+   "jp": "「フフ、決まりね。\n　──皆、今夜は賑やかに行くわよー！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

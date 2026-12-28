@@ -1,0 +1,81 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_P008_018_00.bin",
+  "DATA02.DAT/EV_P.pak/EV_P008_018_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_P008_018_00.bin:000198",
+   "ptr": [
+    58
+   ],
+   "jp": "BG00_000_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P008_018_00.bin:0001A4",
+   "ptr": [
+    93
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P008_018_00.bin:0001B0",
+   "ptr": [
+    163
+   ],
+   "jp": "ME014",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P008_018_00.bin:0001B8",
+   "ptr": [
+    323,
+    358
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P008_018_00.bin:0001C4",
+   "ptr": [
+    338
+   ],
+   "jp": "「今回でメアリ様が\n　ミッション出場三十回となりました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P008_018_00.bin:000200",
+   "ptr": [
+    373
+   ],
+   "jp": "「よく頑張っておられると判断出来ます。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

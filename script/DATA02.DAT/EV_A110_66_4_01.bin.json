@@ -1,0 +1,315 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_66_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:000568",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:00056C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:000578",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:000584",
+   "ptr": [
+    368,
+    438,
+    508,
+    543,
+    633,
+    1193,
+    1228
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:000590",
+   "ptr": [
+    383
+   ],
+   "jp": "「……思った以上に、仮想の方、\n　交渉の力みたいなのが足りないな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:0005D4",
+   "ptr": [
+    403,
+    473,
+    598
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:0005E0",
+   "ptr": [
+    418
+   ],
+   "jp": "「金銭パワーが足りないのかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:000600",
+   "ptr": [
+    453
+   ],
+   "jp": "「ああ、金銭パワーがやはり仮想側には無い。\n　そういうことだろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:000644",
+   "ptr": [
+    488
+   ],
+   "jp": "「じゃあ、どうしよう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:000660",
+   "ptr": [
+    523
+   ],
+   "jp": "「金を掛けろと、そう言うしかあるまい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:000688",
+   "ptr": [
+    558
+   ],
+   "jp": "「金は出さんがな……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:0006A4",
+   "ptr": [
+    613
+   ],
+   "jp": "「うん、そうだね！\n　どっかの誰かに期待してようか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:0006DC",
+   "ptr": [
+    648
+   ],
+   "jp": "「Jud.、本人がやっていそうでやらない。\n　これが意外性というものだな……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:00072C",
+   "ptr": [
+    808
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:000734",
+   "ptr": [
+    823
+   ],
+   "jp": "「どーしたものよアレ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:00074C",
+   "ptr": [
+    843
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:000754",
+   "ptr": [
+    858
+   ],
+   "jp": "「いや、まあ、平常運転平常運転。そんな感じ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:000784",
+   "ptr": [
+    1003
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:000794",
+   "ptr": [
+    1018
+   ],
+   "jp": "「ハイ、そんな感じで終了ー。\n　まあちょっと食い足りない感じだろうけど、\n　交渉って難しい部分あるもんねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:000800",
+   "ptr": [
+    1098
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:000808",
+   "ptr": [
+    1113
+   ],
+   "jp": "「特にベルトーニの方は、\n　ブラフだ何だがメインだしなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:000848",
+   "ptr": [
+    1208
+   ],
+   "jp": "「しかし、仮想の方、一回百円などと、\n　ゲーセン感覚にした方がいいだろう、あれは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:00089C",
+   "ptr": [
+    1243
+   ],
+   "jp": "「もう少し、\n　手元に還元される作りにした方が\n　いいと思うのだがな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:0008E4",
+   "ptr": [
+    1323
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_66_4_01.bin:0008EC",
+   "ptr": [
+    1338
+   ],
+   "jp": "「オメエはホントにブレねえなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

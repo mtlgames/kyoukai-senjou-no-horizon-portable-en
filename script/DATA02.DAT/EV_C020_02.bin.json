@@ -1,0 +1,181 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C020_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C020_02.bin:000300",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_02.bin:000304",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_02.bin:000310",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_02.bin:00031C",
+   "ptr": [
+    303,
+    373,
+    478,
+    708
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_02.bin:000324",
+   "ptr": [
+    318
+   ],
+   "jp": "「誾さん、このあたりが、元々、\n　私達が三河に向かって走って行った\n　あたりの場所ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_02.bin:000380",
+   "ptr": [
+    338,
+    408,
+    443,
+    513
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_02.bin:000384",
+   "ptr": [
+    353
+   ],
+   "jp": "「当時の宗茂様は、木の枝を跳びはねていくような、\n　ちょっとテンション上がり気味でしたが、\n　あの頃とは状況が大きく変わったものです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_02.bin:00040C",
+   "ptr": [
+    388
+   ],
+   "jp": "「あれ、跳びはねていかなければ\n　もっと早く現場についていましたかね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_02.bin:000458",
+   "ptr": [
+    423
+   ],
+   "jp": "「枝の反動で速く移動しているという\n　見方もありますから、\n　あれはあれでありではないでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_02.bin:0004BC",
+   "ptr": [
+    458
+   ],
+   "jp": "「あ、でも、下で走っている私が\n　等速に近かったら、宗茂様の速度は\n　本来より落ちているのでは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_02.bin:00051C",
+   "ptr": [
+    493
+   ],
+   "jp": "「帰り、……どこかの森で試して\n　みましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_02.bin:000550",
+   "ptr": [
+    528
+   ],
+   "jp": "「よーい、ドン」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_02.bin:000564",
+   "ptr": [
+    543
+   ],
+   "jp": "SE281",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_02.bin:00056C",
+   "ptr": [
+    723
+   ],
+   "jp": "「誾さん！　速い！　速いですよ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

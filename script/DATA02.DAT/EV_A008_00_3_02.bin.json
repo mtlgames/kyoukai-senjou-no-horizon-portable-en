@@ -1,0 +1,287 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A008_00_3_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:0003F0",
+   "ptr": [
+    78
+   ],
+   "jp": "SE196",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:0003F8",
+   "ptr": [
+    128
+   ],
+   "jp": "BG11_204_BG2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:000408",
+   "ptr": [
+    163
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:000414",
+   "ptr": [
+    353
+   ],
+   "jp": "VC008_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:000424",
+   "ptr": [
+    373,
+    558,
+    793
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:00042C",
+   "ptr": [
+    388
+   ],
+   "jp": "「はは、ガっちゃん、白嬢壊したら――」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:000454",
+   "ptr": [
+    403
+   ],
+   "jp": "VC009_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:000464",
+   "ptr": [
+    423,
+    608,
+    843
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:00046C",
+   "ptr": [
+    438
+   ],
+   "jp": "「黙って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:000478",
+   "ptr": [
+    498
+   ],
+   "jp": "ev10_391_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:000484",
+   "ptr": [
+    538
+   ],
+   "jp": "VC008_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:000494",
+   "ptr": [
+    573
+   ],
+   "jp": "「ガっちゃん、ふるえてる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:0004B4",
+   "ptr": [
+    588
+   ],
+   "jp": "VC009_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:0004C4",
+   "ptr": [
+    623
+   ],
+   "jp": "「マルゴットこそ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:0004D8",
+   "ptr": [
+    638
+   ],
+   "jp": "VC008_000225",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:0004E8",
+   "ptr": [
+    658
+   ],
+   "jp": "ナイトとナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:0004F8",
+   "ptr": [
+    673
+   ],
+   "jp": "「ふふっ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:000504",
+   "ptr": [
+    733
+   ],
+   "jp": "ev10_392_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:000510",
+   "ptr": [
+    773
+   ],
+   "jp": "VC008_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:000520",
+   "ptr": [
+    808
+   ],
+   "jp": "「今くらい、いいよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:000538",
+   "ptr": [
+    823
+   ],
+   "jp": "VC009_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:000548",
+   "ptr": [
+    858
+   ],
+   "jp": "「あとは頼んだわよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_02.bin:000560",
+   "ptr": [
+    918
+   ],
+   "jp": "ev10_392_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

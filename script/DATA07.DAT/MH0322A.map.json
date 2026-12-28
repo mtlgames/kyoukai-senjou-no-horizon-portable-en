@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0322A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0322A.map:000020",
+   "ptr": [],
+   "jp": "借金のカタを返してくれません！",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0322A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけでヤクザと話をつけることに\\n　なりました。\\n　話になるかどうか不安だが、\\n　心配しても仕方ないので\\n　まずは頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MZ0008D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MZ0008D.map:000020",
+   "ptr": [],
+   "jp": "讃岐究極Ｄ\"集まれ妖物水泳部\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MZ0008D.map:000060",
+   "ptr": [],
+   "jp": "「讃岐周辺の海域に妖物が集まっている。\\n　海が暖かくていい感じらしい。\\n　どうにか対処を御願いしたい。\\n　最後はシータイプなので気をつけられたし」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

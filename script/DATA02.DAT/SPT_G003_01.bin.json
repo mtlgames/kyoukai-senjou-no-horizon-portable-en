@@ -1,0 +1,535 @@
+{
+ "sources": [
+  "DATA02.DAT/SPT_G003_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:000F2C",
+   "ptr": [
+    1743,
+    1818,
+    1853,
+    2053,
+    2128,
+    2178,
+    2723,
+    2783,
+    2843,
+    2903,
+    2963,
+    3023,
+    3083,
+    3143,
+    3193,
+    3318,
+    3378,
+    3438,
+    3498,
+    3558,
+    3618,
+    3678,
+    3738,
+    3798,
+    3833
+   ],
+   "jp": "VC003_003070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:000F3C",
+   "ptr": [
+    1758
+   ],
+   "jp": "「お疲れ。\n　ホライゾンはこれから青雷亭で夕食か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:000F74",
+   "ptr": [
+    1773
+   ],
+   "jp": "「え？　何か夕食を作ろうか？\n　あー、葵にやってくれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:000FAC",
+   "ptr": [
+    1833
+   ],
+   "jp": "「お疲れ。\n　ホライゾン、さっきからそこで\n　黒藻の獣が待ってるぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:000FF0",
+   "ptr": [
+    1868
+   ],
+   "jp": "「お疲れ。\n　ホライゾンはこれからどうする？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:001020",
+   "ptr": [
+    1883
+   ],
+   "jp": "「私は書店巡りだが、……ついてくる？\n　じゃあそうしようか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:001060",
+   "ptr": [
+    2068
+   ],
+   "jp": "「お疲れ。\n　二代はこれから訓練か」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:001088",
+   "ptr": [
+    2083
+   ],
+   "jp": "「は？　その前に送っていく？\n　あー、じゃあ頼もうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:0010C0",
+   "ptr": [
+    2143
+   ],
+   "jp": "「お疲れ。\n　二代はこれから食事か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:0010E8",
+   "ptr": [
+    2158
+   ],
+   "jp": "「あ、いやいや、オゴれとか言ってない。\n　貰える物は貰うだけだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:00112C",
+   "ptr": [
+    2193
+   ],
+   "jp": "「お疲れ。\n　二代はこれからどうする？\n　そのまま帰りか。じゃあ途中まで一緒に行くか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:001184",
+   "ptr": [
+    2363
+   ],
+   "jp": "VC003_003080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:001194",
+   "ptr": [
+    2378
+   ],
+   "jp": "「お疲れ。\n　脱ぐな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:0011AC",
+   "ptr": [
+    2423
+   ],
+   "jp": "VC003_003090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:0011BC",
+   "ptr": [
+    2438
+   ],
+   "jp": "「お疲れ。\n　女装はやめろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:0011DC",
+   "ptr": [
+    2483
+   ],
+   "jp": "VC003_003100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:0011EC",
+   "ptr": [
+    2498
+   ],
+   "jp": "「お疲れ。\n　おい、跳ねるな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:00120C",
+   "ptr": [
+    2543
+   ],
+   "jp": "VC003_003110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:00121C",
+   "ptr": [
+    2558
+   ],
+   "jp": "「お疲れ。\n　おい、回るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:00123C",
+   "ptr": [
+    2578
+   ],
+   "jp": "VC003_003120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:00124C",
+   "ptr": [
+    2593
+   ],
+   "jp": "「お疲れ。\n　誰が脱いでいいって言った」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:001278",
+   "ptr": [
+    2738
+   ],
+   "jp": "「お疲れ。\n　これから向井の湯屋でカラオケか。\n　まあ、ちょっと付き合うとするか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:0012CC",
+   "ptr": [
+    2798
+   ],
+   "jp": "「お疲れ。\n　これから皆、青雷亭で夕食にしないか？\n　は？　金はあるよ。珍しくな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:001320",
+   "ptr": [
+    2858
+   ],
+   "jp": "「お疲れ。\n　皆、これから向かいの湯屋でカラオケだ？\n　ああ、ちょっと付き合うとするか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:001378",
+   "ptr": [
+    2918
+   ],
+   "jp": "「お疲れ。\n　これから皆で学食で夕食？\n　あー。付き合う付き合う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:0013BC",
+   "ptr": [
+    2978
+   ],
+   "jp": "「お疲れ。\n　こっちはこれから図書室で検分。\n　皆来るのか？　大丈夫かなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:001408",
+   "ptr": [
+    3038
+   ],
+   "jp": "「お疲れ。\n　こっちはこれからうちで先日の映像。\n　は？　皆で来るのか？　おいおい……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:001460",
+   "ptr": [
+    3098
+   ],
+   "jp": "「お疲れ。\n　これから浅間神社で契約更新だな。\n　……は？　何でお前らまで来る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:0014B4",
+   "ptr": [
+    3158
+   ],
+   "jp": "「お疲れ。\n　これから皆、それぞれ帰りか？\n　珍しいな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:0014F0",
+   "ptr": [
+    3173
+   ],
+   "jp": "「──寂しがりとか言うな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:001510",
+   "ptr": [
+    3208
+   ],
+   "jp": "「お疲れ。\n　これから皆は？　青雷亭で夕食？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:001540",
+   "ptr": [
+    3223
+   ],
+   "jp": "「ああ、だったら行く。\n　店主にここ最近の礼も言いたいし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:00157C",
+   "ptr": [
+    3333
+   ],
+   "jp": "「お疲れ。\n　気をつけて帰れよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:0015A0",
+   "ptr": [
+    3393
+   ],
+   "jp": "「お疲れ。\n　早く帰れよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:0015C0",
+   "ptr": [
+    3453
+   ],
+   "jp": "「お疲れ。\n　は？　青雷亭に行こう？\n　金がなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:0015F8",
+   "ptr": [
+    3513
+   ],
+   "jp": "「お疲れ。\n　早く寝ておけ。頑張ったろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:001624",
+   "ptr": [
+    3573
+   ],
+   "jp": "「お疲れ。\n　私は書店巡りだ。\n　来るのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:001654",
+   "ptr": [
+    3633
+   ],
+   "jp": "「お疲れ。\n　私は豪華に軽食だ。\n　うん、豪華だ。私的に」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:001690",
+   "ptr": [
+    3693
+   ],
+   "jp": "「お疲れ。\n　ああ、お互いに、な」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:0016B4",
+   "ptr": [
+    3753
+   ],
+   "jp": "「お疲れ。\n　遊びもいいけどほどほどにな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:0016E4",
+   "ptr": [
+    3813
+   ],
+   "jp": "「お疲れ。\n　これから青雷亭だ？\n　ああ、まあ、行くけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G003_01.bin:001720",
+   "ptr": [
+    3848
+   ],
+   "jp": "「お疲れ。\n　これから向井の湯屋だ？\n　着替えは……、現場で洗うか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

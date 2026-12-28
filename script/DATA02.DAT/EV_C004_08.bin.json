@@ -1,0 +1,274 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C004_08.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:00046C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:000470",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:00047C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:000488",
+   "ptr": [
+    243,
+    813,
+    848,
+    1073
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:000494",
+   "ptr": [
+    258
+   ],
+   "jp": "「――やはり、文系の生き方は学生にあり。\n　そうは思わないかい皆！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:0004DC",
+   "ptr": [
+    338
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:0004E8",
+   "ptr": [
+    353
+   ],
+   "jp": "「ホライゾンはパン屋の店員ですが\n　学生をやっております。\n　何か異論がおありで？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:00053C",
+   "ptr": [
+    433
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:000544",
+   "ptr": [
+    448
+   ],
+   "jp": "「ネシンバラ、俺などは、今の段階では\n　学生だが、労働関係のバイトが主だ。\n　そのあたりはどうなる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:0005A8",
+   "ptr": [
+    528
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:0005B4",
+   "ptr": [
+    543
+   ],
+   "jp": "「拙僧も、異端審問官志望だが、\n　現状では基本、学生だな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:0005F4",
+   "ptr": [
+    623
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:0005FC",
+   "ptr": [
+    638
+   ],
+   "jp": "「よく考えたら、\n　この世界、学生ってだけだと\n　単なる無職じゃない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:000644",
+   "ptr": [
+    718
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:00064C",
+   "ptr": [
+    733
+   ],
+   "jp": "「無職が同人作家とか……。\n　ああ、私、魔女が基礎で良かったわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:000690",
+   "ptr": [
+    828
+   ],
+   "jp": "「く、くっそ！\n　君達がイレギュラー過ぎるんだよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:0006C8",
+   "ptr": [
+    863
+   ],
+   "jp": "「よく考えたらうちのクラス、\n　常人いないじゃないか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:000704",
+   "ptr": [
+    943
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:000710",
+   "ptr": [
+    958
+   ],
+   "jp": "「あ！　その発言！\n　鈴さんをいじめましたね……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:000748",
+   "ptr": [
+    1038
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:00074C",
+   "ptr": [
+    1053
+   ],
+   "jp": "「え？　え？　何？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_08.bin:000764",
+   "ptr": [
+    1088
+   ],
+   "jp": "「あー、もういいよ僕が悪かったよ！\n　いつもの事すぎる――！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

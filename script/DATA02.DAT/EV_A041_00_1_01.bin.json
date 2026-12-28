@@ -1,0 +1,598 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A041_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:00080C",
+   "ptr": [
+    43
+   ],
+   "jp": "M33",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000810",
+   "ptr": [
+    73
+   ],
+   "jp": "BG22_051",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:00081C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000828",
+   "ptr": [
+    298
+   ],
+   "jp": "VC017_000620",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000838",
+   "ptr": [
+    318,
+    1248,
+    1298,
+    1398
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000840",
+   "ptr": [
+    333
+   ],
+   "jp": "「こぉ――の意気地無しが！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000860",
+   "ptr": [
+    348
+   ],
+   "jp": "SE243",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000868",
+   "ptr": [
+    503
+   ],
+   "jp": "SE225a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000870",
+   "ptr": [
+    568
+   ],
+   "jp": "ev22_059_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:00087C",
+   "ptr": [
+    638
+   ],
+   "jp": "SE269",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000884",
+   "ptr": [
+    693
+   ],
+   "jp": "ev22_060_03",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000890",
+   "ptr": [
+    893
+   ],
+   "jp": "VC009_000540",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:0008A0",
+   "ptr": [
+    913,
+    1048,
+    1098,
+    1348,
+    1448,
+    1628,
+    1728,
+    1848,
+    1948,
+    1998
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:0008A8",
+   "ptr": [
+    928
+   ],
+   "jp": "「な、なによ……っ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:0008C0",
+   "ptr": [
+    988
+   ],
+   "jp": "ev22_068",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:0008CC",
+   "ptr": [
+    1028
+   ],
+   "jp": "VC009_000550",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:0008DC",
+   "ptr": [
+    1063
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:0008E4",
+   "ptr": [
+    1078
+   ],
+   "jp": "VC009_000560",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:0008F4",
+   "ptr": [
+    1113
+   ],
+   "jp": "「――」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000900",
+   "ptr": [
+    1228
+   ],
+   "jp": "VC017_000630",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000910",
+   "ptr": [
+    1263
+   ],
+   "jp": "「いい？　アンタ、さっきこう言ったのよ。\n　自分が死んだらそれは、\n　ナイトがいたせいだ――って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000974",
+   "ptr": [
+    1278
+   ],
+   "jp": "VC017_000640",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000984",
+   "ptr": [
+    1313
+   ],
+   "jp": "「私はボロボロになって死んだけど、\n　それは、貴女のためだから\n　一生憶えておいてね、って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:0009E0",
+   "ptr": [
+    1328
+   ],
+   "jp": "VC009_000570",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:0009F0",
+   "ptr": [
+    1363
+   ],
+   "jp": "「……っ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:0009FC",
+   "ptr": [
+    1378
+   ],
+   "jp": "VC017_000650",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000A0C",
+   "ptr": [
+    1413
+   ],
+   "jp": "「尽くすだけで誰かの隣にいられるなんて、\n　LOVEナメてんのアンタ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000A50",
+   "ptr": [
+    1428
+   ],
+   "jp": "VC009_000580",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000A60",
+   "ptr": [
+    1463
+   ],
+   "jp": "「……マルゴット」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000A74",
+   "ptr": [
+    1538
+   ],
+   "jp": "VC008_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000A84",
+   "ptr": [
+    1558,
+    1678,
+    1798,
+    1898
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000A8C",
+   "ptr": [
+    1573
+   ],
+   "jp": "「何？　ガっちゃん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000AA4",
+   "ptr": [
+    1608
+   ],
+   "jp": "VC009_000590",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000AB4",
+   "ptr": [
+    1643
+   ],
+   "jp": "「私の手伝いは、いる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000AD0",
+   "ptr": [
+    1658
+   ],
+   "jp": "VC008_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000AE0",
+   "ptr": [
+    1693
+   ],
+   "jp": "「今のガっちゃんの手伝いは、\n　ナイちゃん、いらないかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000B1C",
+   "ptr": [
+    1708
+   ],
+   "jp": "VC009_000600",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000B2C",
+   "ptr": [
+    1743
+   ],
+   "jp": "「Jud.、そうね、甘えたら、\n　対等じゃなくなっちゃって終わりだもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000B74",
+   "ptr": [
+    1778
+   ],
+   "jp": "VC008_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000B84",
+   "ptr": [
+    1813
+   ],
+   "jp": "「Jud.、\n　――“双嬢”は、\n　並び合うって意味だもんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000BC0",
+   "ptr": [
+    1828
+   ],
+   "jp": "VC009_000610",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000BD0",
+   "ptr": [
+    1863
+   ],
+   "jp": "「私達は、いつも並びあっているかしら？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000BFC",
+   "ptr": [
+    1878
+   ],
+   "jp": "VC008_000350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000C0C",
+   "ptr": [
+    1913
+   ],
+   "jp": "「そうあろうと言うことで\n　“双嬢”じゃなかったっけ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000C48",
+   "ptr": [
+    1928
+   ],
+   "jp": "VC009_000620",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000C58",
+   "ptr": [
+    1963
+   ],
+   "jp": "「……魔女は己の通り名を信じる。そういうことね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000C8C",
+   "ptr": [
+    1978
+   ],
+   "jp": "VC009_000630",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A041_00_1_01.bin:000C9C",
+   "ptr": [
+    2013
+   ],
+   "jp": "「――馬鹿に殴られて立てないんだけど、\n　助けてくれる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

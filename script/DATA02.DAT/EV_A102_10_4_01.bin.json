@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_10_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_10_4_01.bin:000168",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_10_4_01.bin:00016C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_10_4_01.bin:000178",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_10_4_01.bin:000184",
+   "ptr": [
+    243,
+    298
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_10_4_01.bin:00018C",
+   "ptr": [
+    258
+   ],
+   "jp": "「ふむ。何とか抜けられたで御座るな。\n　……昔に比べてなかなかの密度で御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_10_4_01.bin:0001E0",
+   "ptr": [
+    313
+   ],
+   "jp": "「Jud.、──皆もそう思うで御座るか。\n　では、満足の内に帰るで御座るよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,588 @@
+{
+ "sources": [
+  "DATA03.DAT/top.lt",
+  "DATA03.DAT/layout.pak/top.lt"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/top.lt:000008",
+   "ptr": [],
+   "jp": "上枠",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:000138",
+   "ptr": [],
+   "jp": "上枠|left2",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:000268",
+   "ptr": [],
+   "jp": "上枠|left1",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:000398",
+   "ptr": [],
+   "jp": "上枠|right2",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:0004C8",
+   "ptr": [],
+   "jp": "上枠|right1",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:0005F8",
+   "ptr": [],
+   "jp": "上枠|center",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:000728",
+   "ptr": [],
+   "jp": "上枠|e●",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:000858",
+   "ptr": [],
+   "jp": "上枠|p●",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:000988",
+   "ptr": [],
+   "jp": "上枠|e▼",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:000AB8",
+   "ptr": [],
+   "jp": "上枠|e▼▼",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:000BE8",
+   "ptr": [],
+   "jp": "上枠|p▼",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:000D18",
+   "ptr": [],
+   "jp": "上枠|p▼▼",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:000E48",
+   "ptr": [],
+   "jp": "上枠|TURNwin",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:000F78",
+   "ptr": [],
+   "jp": "上枠|eMP",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:0010A8",
+   "ptr": [],
+   "jp": "上枠|eHP",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:0011D8",
+   "ptr": [],
+   "jp": "上枠|pMP",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:001308",
+   "ptr": [],
+   "jp": "上枠|pHP",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:001438",
+   "ptr": [],
+   "jp": "上枠|wakuC",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:001568",
+   "ptr": [],
+   "jp": "上枠|wakuB",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:001698",
+   "ptr": [],
+   "jp": "上枠|wakuA",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:0017C8",
+   "ptr": [],
+   "jp": "上枠|waku9",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:0018F8",
+   "ptr": [],
+   "jp": "上枠|waku8",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:001A28",
+   "ptr": [],
+   "jp": "上枠|waku7",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:001B58",
+   "ptr": [],
+   "jp": "上枠|waku6",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:001C88",
+   "ptr": [],
+   "jp": "上枠|waku5",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:001DB8",
+   "ptr": [],
+   "jp": "上枠|waku4",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:001EE8",
+   "ptr": [],
+   "jp": "上枠|waku3",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:002018",
+   "ptr": [],
+   "jp": "上枠|waku2",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:002148",
+   "ptr": [],
+   "jp": "上枠|waku1",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:002278",
+   "ptr": [],
+   "jp": "敵NEXT2_turn",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:0023A8",
+   "ptr": [],
+   "jp": "敵NEXT2_face",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:0024D8",
+   "ptr": [],
+   "jp": "敵NEXT2_SML",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:002608",
+   "ptr": [],
+   "jp": "敵NEXT1_turn",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:002738",
+   "ptr": [],
+   "jp": "敵NEXT1_face",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:002868",
+   "ptr": [],
+   "jp": "敵NEXT1_SML",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:002998",
+   "ptr": [],
+   "jp": "敵NOW_turn",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:002AC8",
+   "ptr": [],
+   "jp": "敵NOW_face",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:002BF8",
+   "ptr": [],
+   "jp": "敵NOW_SML",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:002D28",
+   "ptr": [],
+   "jp": "自NEXT2_turn",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:002E58",
+   "ptr": [],
+   "jp": "自NEXT2_face",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:002F88",
+   "ptr": [],
+   "jp": "自NEXT2_SML",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:0030B8",
+   "ptr": [],
+   "jp": "自NEXT1_turn",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:0031E8",
+   "ptr": [],
+   "jp": "自NEXT1_face",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:003318",
+   "ptr": [],
+   "jp": "自NEXT1_SML",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:003448",
+   "ptr": [],
+   "jp": "自NOW_turn",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:003578",
+   "ptr": [],
+   "jp": "自NOW_face",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:0036A8",
+   "ptr": [],
+   "jp": "自NOW_SML",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:0037D8",
+   "ptr": [],
+   "jp": "ターン内容",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:003908",
+   "ptr": [],
+   "jp": "ターン壱",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:003A38",
+   "ptr": [],
+   "jp": "ターン拾",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:003B68",
+   "ptr": [],
+   "jp": "敵MP_bar",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:003C98",
+   "ptr": [],
+   "jp": "敵MP_num",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:003DC8",
+   "ptr": [],
+   "jp": "敵HP_bar",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:003EF8",
+   "ptr": [],
+   "jp": "敵HP_num",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:004028",
+   "ptr": [],
+   "jp": "自MP_num",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:004158",
+   "ptr": [],
+   "jp": "自MP_bar",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:004288",
+   "ptr": [],
+   "jp": "自HP_bar",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/top.lt:0043B8",
+   "ptr": [],
+   "jp": "自HP_num",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

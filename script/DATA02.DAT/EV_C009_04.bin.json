@@ -1,0 +1,247 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C009_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:000398",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:00039C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:0003A8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:0003B4",
+   "ptr": [
+    243,
+    428,
+    538,
+    648,
+    718,
+    788
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:0003BC",
+   "ptr": [
+    258
+   ],
+   "jp": "「ガっちゃ──ん？　まだ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:0003DC",
+   "ptr": [
+    278,
+    373,
+    483,
+    593,
+    683,
+    753,
+    823,
+    858
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:0003E4",
+   "ptr": [
+    293
+   ],
+   "jp": "「あ、ちょっと待って、もうすぐ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:000408",
+   "ptr": [
+    388
+   ],
+   "jp": "「──こんな感じ！　どうかしら？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:00042C",
+   "ptr": [
+    443
+   ],
+   "jp": "「おおう……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:00043C",
+   "ptr": [
+    498
+   ],
+   "jp": "「な、何よ？　おおう、って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:00045C",
+   "ptr": [
+    553
+   ],
+   "jp": "「いや、凄くいい感じ！\n　白もいいけど黒もいいよね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:000494",
+   "ptr": [
+    608
+   ],
+   "jp": "「食べ物か何かじゃないんだから……。でも、\n　好評なようで何よりだわ。黒魔女にスタイル変えた\n　意味が一つ出来たって感じだものね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:000518",
+   "ptr": [
+    663
+   ],
+   "jp": "「ねえねえ、外出ようよ。皆に見せよう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:000540",
+   "ptr": [
+    698
+   ],
+   "jp": "「気が早いわねマルゴット。\n　──ちゃんと着こなせてないか確かめないの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:00058C",
+   "ptr": [
+    733
+   ],
+   "jp": "「だって、迂闊に触れたらパーツはずれて\n　脱げちゃうかもしれないよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:0005D4",
+   "ptr": [
+    768
+   ],
+   "jp": "「とにかく皆に見せたい感じね。\n　──私、あまり乗り気じゃないけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:00061C",
+   "ptr": [
+    803
+   ],
+   "jp": "「じゃ、手、引っ張ってく。それでいいかな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:00064C",
+   "ptr": [
+    838
+   ],
+   "jp": "「手を引っ張って行く、っていうんじゃ嫌よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_04.bin:00067C",
+   "ptr": [
+    873
+   ],
+   "jp": "「──手を繋いでいく、って言ってくれないと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

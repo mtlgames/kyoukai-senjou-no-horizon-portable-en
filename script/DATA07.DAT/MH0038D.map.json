@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0038D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0038D.map:000020",
+   "ptr": [],
+   "jp": "悪い侍がいるって噂なんだがよ…",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0038D.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで悪党退治です。\\n　切捨御免はシャレにならないので頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

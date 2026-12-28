@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0280D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0280D.map:000020",
+   "ptr": [],
+   "jp": "悪戯が過ぎるｺﾎﾞﾙﾄﾞｷﾞｬﾝｸﾞ団",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0280D.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで看過出来ないまでの\\n　イタズラをするコボルド・ギャング団を\\n　とっちめることになりました。\\n　二度と悪さをしないと誓わせるまで頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

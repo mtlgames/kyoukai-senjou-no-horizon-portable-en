@@ -1,0 +1,847 @@
+{
+ "sources": [
+  "DATA03.DAT/chara.lst"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/chara.lst:00000F",
+   "ptr": [],
+   "jp": "【初期メンバー】葵・トーリ",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:00003D",
+   "ptr": [],
+   "jp": "【中途メンバー】ホライゾン・アリアダスト",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:00007A",
+   "ptr": [],
+   "jp": "【初期メンバー】本多・正純",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0000AB",
+   "ptr": [],
+   "jp": "【初期メンバー】トゥーサン・ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0000E7",
+   "ptr": [],
+   "jp": "【初期メンバー】シロジロ・ベルトーニ",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:00011D",
+   "ptr": [],
+   "jp": "【初期メンバー】点蔵・クロスユナイト",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000156",
+   "ptr": [],
+   "jp": "【初期メンバー】キヨナリ・ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:00018D",
+   "ptr": [],
+   "jp": "【初期メンバー】マルゴット・ナイト",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0001C2",
+   "ptr": [],
+   "jp": "【初期メンバー】マルガ・ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0001F9",
+   "ptr": [],
+   "jp": "【初期メンバー】ネイト・ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000231",
+   "ptr": [],
+   "jp": "【初期メンバー】直政",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000257",
+   "ptr": [],
+   "jp": "【初期メンバー】アデーレ",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000282",
+   "ptr": [],
+   "jp": "【初期メンバー】ノリキ",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0002AA",
+   "ptr": [],
+   "jp": "【初期メンバー】浅間・智",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0002D5",
+   "ptr": [],
+   "jp": "【中途メンバー】本多・二代",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000300",
+   "ptr": [],
+   "jp": "【初期メンバー】向井・鈴",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000329",
+   "ptr": [],
+   "jp": "【初期メンバー】葵・喜美",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000352",
+   "ptr": [],
+   "jp": "【中途メンバー】メアリ",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000378",
+   "ptr": [],
+   "jp": "【中途メンバー】立花・誾",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0003A6",
+   "ptr": [],
+   "jp": "【中途メンバー】立花・宗茂",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0003D4",
+   "ptr": [],
+   "jp": "【中途メンバー】マイ・キャラクター・男子（ベーシック型）",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000420",
+   "ptr": [],
+   "jp": "【中途メンバー】マイ・キャラクター・男子（頭脳型）",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000466",
+   "ptr": [],
+   "jp": "【中途メンバー】マイ・キャラクター・男子（肉体型）",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0004AD",
+   "ptr": [],
+   "jp": "【中途メンバー】マイ・キャラクター・女子（ベーシック型）",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0004FA",
+   "ptr": [],
+   "jp": "【中途メンバー】マイ・キャラクター・女子（頭脳型）",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000541",
+   "ptr": [],
+   "jp": "【中途メンバー】マイ・キャラクター・女子（肉体型）",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:00058A",
+   "ptr": [],
+   "jp": "【初期ヘルパー】御広敷・銀二",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0005B8",
+   "ptr": [],
+   "jp": "【初期ヘルパー】ハイディ・オーゲザヴァラー",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0005F4",
+   "ptr": [],
+   "jp": "【初期ヘルパー】東",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:00061A",
+   "ptr": [],
+   "jp": "【初期ヘルパー】ペルソナ君",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000647",
+   "ptr": [],
+   "jp": "【初期ヘルパー】ハッサン・フルブシ",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:00067C",
+   "ptr": [],
+   "jp": "【初期ヘルパー】伊藤・健児",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0006A8",
+   "ptr": [],
+   "jp": "【初期ヘルパー】ネンジ",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0006CC",
+   "ptr": [],
+   "jp": "オリオトライ・真喜子(チュートリアル)。",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000706",
+   "ptr": [],
+   "jp": "テストミッション0000、フロア０番、敵テスト１、ショートレンジ、リーダー",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000760",
+   "ptr": [],
+   "jp": "テストミッション0000、フロア０番、敵テスト２、ミドルレンジ、2番",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0007B3",
+   "ptr": [],
+   "jp": "テストミッション0000、フロア０番、敵テスト３、ロングレンジ、３番",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000805",
+   "ptr": [],
+   "jp": "MT0001_094コボルドアーチャー",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000833",
+   "ptr": [],
+   "jp": "MT0001_101ゴブリンキング",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:00085D",
+   "ptr": [],
+   "jp": "MT0001_267鳥",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:00087B",
+   "ptr": [],
+   "jp": "MH0001_088コボルド",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:00089F",
+   "ptr": [],
+   "jp": "MH0001_094コボルドアーチャー",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0008CD",
+   "ptr": [],
+   "jp": "MH0001_102ゴブリンアーチャー",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0008FB",
+   "ptr": [],
+   "jp": "MH0001_264スライム",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:00091F",
+   "ptr": [],
+   "jp": "MH0001_265アイススライム",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000949",
+   "ptr": [],
+   "jp": "MH0002_053極東の生徒・男",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000973",
+   "ptr": [],
+   "jp": "MH0002_057極東の生徒・女",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:00099D",
+   "ptr": [],
+   "jp": "MH0032_096ゴブリン",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0009C1",
+   "ptr": [],
+   "jp": "MH0032_264スライム",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:0009E5",
+   "ptr": [],
+   "jp": "MH0033_094コボルドアーチャー",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000A13",
+   "ptr": [],
+   "jp": "MH0033_096ゴブリン",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000A37",
+   "ptr": [],
+   "jp": "MH0033_097ゴブリンナイト",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000A61",
+   "ptr": [],
+   "jp": "MH0033_264スライム",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000A85",
+   "ptr": [],
+   "jp": "MH0033_265アイススライム",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000AAF",
+   "ptr": [],
+   "jp": "MH0034_096ゴブリン",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000AD3",
+   "ptr": [],
+   "jp": "MH0034_116馬",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000AF1",
+   "ptr": [],
+   "jp": "MH0034_264スライム",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000B15",
+   "ptr": [],
+   "jp": "MH0034_265アイススライム",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000B3F",
+   "ptr": [],
+   "jp": "MH0035_114蛇",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000B5D",
+   "ptr": [],
+   "jp": "MH0036_112狼",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000B7B",
+   "ptr": [],
+   "jp": "MH0037_053極東の生徒・男",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000BA5",
+   "ptr": [],
+   "jp": "MH0037_057極東の生徒・女",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000BCF",
+   "ptr": [],
+   "jp": "MH0038_053極東の生徒・男",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000BF9",
+   "ptr": [],
+   "jp": "MH0038_088コボルド",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000C1D",
+   "ptr": [],
+   "jp": "MH0038_089コボルドナイト",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000C47",
+   "ptr": [],
+   "jp": "MH0038_264スライム",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000C6B",
+   "ptr": [],
+   "jp": "MH0039_190薪Ｓ",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000C8B",
+   "ptr": [],
+   "jp": "MH0040_053極東の生徒・男",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000CB5",
+   "ptr": [],
+   "jp": "MH0040_088コボルド",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000CD9",
+   "ptr": [],
+   "jp": "MH0040_094コボルドアーチャー",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000D07",
+   "ptr": [],
+   "jp": "MH0040_112狼",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000D25",
+   "ptr": [],
+   "jp": "MH0040_114蛇",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000D43",
+   "ptr": [],
+   "jp": "MH0040_116馬",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000D61",
+   "ptr": [],
+   "jp": "MH0041_110エレメント水",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000D89",
+   "ptr": [],
+   "jp": "MH0041_252三征西班牙戦士団",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000DB5",
+   "ptr": [],
+   "jp": "MH0041_264スライム",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000DD9",
+   "ptr": [],
+   "jp": "MC0001_022オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000E01",
+   "ptr": [],
+   "jp": "MC0002_022オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000E29",
+   "ptr": [],
+   "jp": "MC0003_022オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000E51",
+   "ptr": [],
+   "jp": "MC0004_022オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000E79",
+   "ptr": [],
+   "jp": "MC0005_142品川のヤクザ",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000EA1",
+   "ptr": [],
+   "jp": "MC0007_035正信　★今はまだいないキャラなので仮にトーリ表示",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000EED",
+   "ptr": [],
+   "jp": "MC0008_121職業ゴースト・男",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/chara.lst:000F19",
+   "ptr": [],
+   "jp": "MC0008_122職業ゴースト・女",
+   "en": "",
+   "max": null,
+   "box": "character",
+   "status": "review",
+   "notes": ""
+  }
+ ]
+}

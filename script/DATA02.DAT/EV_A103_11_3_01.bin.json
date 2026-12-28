@@ -1,0 +1,140 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_11_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_11_3_01.bin:00020C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_3_01.bin:000210",
+   "ptr": [
+    73
+   ],
+   "jp": "BG99_108_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_3_01.bin:00021C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_3_01.bin:000228",
+   "ptr": [
+    193
+   ],
+   "jp": "Tf096_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_3_01.bin:000234",
+   "ptr": [
+    238,
+    463
+   ],
+   "jp": "ゴブリン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_3_01.bin:000240",
+   "ptr": [
+    253
+   ],
+   "jp": "「くっそ！\n　また俺達の楽しい生活を壊しやがったでリ──ン！\n　憶えてろでリン！　呪ってやるでリ──ン！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_3_01.bin:0002AC",
+   "ptr": [
+    333
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_3_01.bin:0002B4",
+   "ptr": [
+    348
+   ],
+   "jp": "「……浅間ー、\n　こいつらの呪いの儀式ってどんな感じ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_3_01.bin:0002F0",
+   "ptr": [
+    428
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_3_01.bin:0002F8",
+   "ptr": [
+    443
+   ],
+   "jp": "「え？　形だけで何にもアクセス出来ない\n　可哀想なアレですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_11_3_01.bin:00033C",
+   "ptr": [
+    478
+   ],
+   "jp": "「ゆ、夢まで壊しやがったでリ──ン！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

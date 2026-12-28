@@ -1,0 +1,226 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C013_05.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:000428",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:00042C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:000438",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:000444",
+   "ptr": [
+    243,
+    718,
+    1003
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:00044C",
+   "ptr": [
+    258
+   ],
+   "jp": "「アルマダ海戦の記録確認を見たが、\n　……そのせいか、充実の三球勝負を、\n　ふと思い出してしまうな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:0004B4",
+   "ptr": [
+    338,
+    813
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:0004BC",
+   "ptr": [
+    353
+   ],
+   "jp": "「三球勝負とか、\n　同人誌のネタでしかないわね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:0004F4",
+   "ptr": [
+    433
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:000500",
+   "ptr": [
+    448
+   ],
+   "jp": "「記録確認の中でも、\n　今回も前振りでやられまくったの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:00053C",
+   "ptr": [
+    528
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:00054C",
+   "ptr": [
+    543
+   ],
+   "jp": "「ええと、うちのクラスはどうして\n　容赦ないんですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:000588",
+   "ptr": [
+    623
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:000594",
+   "ptr": [
+    638
+   ],
+   "jp": "「まあ、勝ってこそ、\n　生きてこそ、というものでもあるな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:0005D0",
+   "ptr": [
+    733
+   ],
+   "jp": "「そういうことだ。元々、役職者でもない。\n　気楽に関わっている分もあるからな。\n　ネタになっても戦勝の無礼講だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:000640",
+   "ptr": [
+    828
+   ],
+   "jp": "「じゃ、遠慮なく」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:000654",
+   "ptr": [
+    908
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:00065C",
+   "ptr": [
+    923
+   ],
+   "jp": "「やったねガっちゃん！\n　原作から許可が出たよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_05.bin:000690",
+   "ptr": [
+    1018
+   ],
+   "jp": "「待てい……！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

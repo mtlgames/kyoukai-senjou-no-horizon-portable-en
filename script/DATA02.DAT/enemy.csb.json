@@ -1,0 +1,475 @@
+{
+ "sources": [
+  "DATA02.DAT/enemy.csb"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/enemy.csb:0003E4",
+   "ptr": [
+    56
+   ],
+   "jp": "識別ID",
+   "en": "",
+   "max": null,
+   "box": "enemy.0",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:0003EC",
+   "ptr": [
+    60
+   ],
+   "jp": "識別名",
+   "en": "",
+   "max": null,
+   "box": "enemy.1",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:0003F4",
+   "ptr": [
+    64
+   ],
+   "jp": "表記名",
+   "en": "",
+   "max": null,
+   "box": "enemy.2",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:0003FC",
+   "ptr": [
+    68
+   ],
+   "jp": "キャラクター番号",
+   "en": "",
+   "max": null,
+   "box": "enemy.3",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:000410",
+   "ptr": [
+    76
+   ],
+   "jp": "レベル",
+   "en": "",
+   "max": null,
+   "box": "enemy.5",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:000418",
+   "ptr": [
+    80
+   ],
+   "jp": "経験値",
+   "en": "",
+   "max": null,
+   "box": "enemy.6",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:000428",
+   "ptr": [
+    100
+   ],
+   "jp": "状態",
+   "en": "",
+   "max": null,
+   "box": "enemy.11",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:000434",
+   "ptr": [
+    116
+   ],
+   "jp": "腕力STR",
+   "en": "",
+   "max": null,
+   "box": "enemy.15",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:00043C",
+   "ptr": [
+    120
+   ],
+   "jp": "敏捷AGL",
+   "en": "",
+   "max": null,
+   "box": "enemy.16",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:000444",
+   "ptr": [
+    124
+   ],
+   "jp": "器用DEX",
+   "en": "",
+   "max": null,
+   "box": "enemy.17",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:00044C",
+   "ptr": [
+    128
+   ],
+   "jp": "信心PIT",
+   "en": "",
+   "max": null,
+   "box": "enemy.18",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:000454",
+   "ptr": [
+    132
+   ],
+   "jp": "知力INT",
+   "en": "",
+   "max": null,
+   "box": "enemy.19",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:00045C",
+   "ptr": [
+    136
+   ],
+   "jp": "知識WIS",
+   "en": "",
+   "max": null,
+   "box": "enemy.20",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:000464",
+   "ptr": [
+    140
+   ],
+   "jp": "魅力CHR",
+   "en": "",
+   "max": null,
+   "box": "enemy.21",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:00046C",
+   "ptr": [
+    148
+   ],
+   "jp": "武器",
+   "en": "",
+   "max": null,
+   "box": "enemy.23",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:000474",
+   "ptr": [
+    152
+   ],
+   "jp": "武器ランク",
+   "en": "",
+   "max": null,
+   "box": "enemy.24",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:000480",
+   "ptr": [
+    156
+   ],
+   "jp": "防具",
+   "en": "",
+   "max": null,
+   "box": "enemy.25",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:000488",
+   "ptr": [
+    160
+   ],
+   "jp": "防具ランク",
+   "en": "",
+   "max": null,
+   "box": "enemy.26",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:000494",
+   "ptr": [
+    168
+   ],
+   "jp": "攻HSP",
+   "en": "",
+   "max": null,
+   "box": "enemy.28",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:00049C",
+   "ptr": [
+    172
+   ],
+   "jp": "攻SP",
+   "en": "",
+   "max": null,
+   "box": "enemy.29",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:0004A4",
+   "ptr": [
+    176
+   ],
+   "jp": "攻CO1",
+   "en": "",
+   "max": null,
+   "box": "enemy.30",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:0004AC",
+   "ptr": [
+    180
+   ],
+   "jp": "攻CO2",
+   "en": "",
+   "max": null,
+   "box": "enemy.31",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:0004B4",
+   "ptr": [
+    188
+   ],
+   "jp": "防HSP",
+   "en": "",
+   "max": null,
+   "box": "enemy.33",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:0004BC",
+   "ptr": [
+    192
+   ],
+   "jp": "防SP",
+   "en": "",
+   "max": null,
+   "box": "enemy.34",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:0004C4",
+   "ptr": [
+    196
+   ],
+   "jp": "防CO1",
+   "en": "",
+   "max": null,
+   "box": "enemy.35",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:0004CC",
+   "ptr": [
+    200
+   ],
+   "jp": "防CO2",
+   "en": "",
+   "max": null,
+   "box": "enemy.36",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:0004E8",
+   "ptr": [
+    224
+   ],
+   "jp": "メモ",
+   "en": "",
+   "max": null,
+   "box": "enemy.42",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:0004F4",
+   "ptr": [
+    436
+   ],
+   "jp": "コボルドキング",
+   "en": "",
+   "max": null,
+   "box": "enemy.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:000504",
+   "ptr": [
+    440
+   ],
+   "jp": "コボルドキング",
+   "en": "",
+   "max": null,
+   "box": "enemy.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:00054C",
+   "ptr": [
+    528
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "enemy.24",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:00055C",
+   "ptr": [
+    536
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "enemy.26",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:0005C0",
+   "ptr": [
+    624
+   ],
+   "jp": "コボルド2",
+   "en": "",
+   "max": null,
+   "box": "enemy.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:0005CC",
+   "ptr": [
+    628
+   ],
+   "jp": "コボルド",
+   "en": "",
+   "max": null,
+   "box": "enemy.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:000610",
+   "ptr": [
+    716
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "enemy.24",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:000620",
+   "ptr": [
+    724
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "enemy.26",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:000684",
+   "ptr": [
+    812
+   ],
+   "jp": "コボルド3",
+   "en": "",
+   "max": null,
+   "box": "enemy.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:000690",
+   "ptr": [
+    816
+   ],
+   "jp": "コボルド",
+   "en": "",
+   "max": null,
+   "box": "enemy.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:0006D4",
+   "ptr": [
+    904
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "enemy.24",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/enemy.csb:0006E4",
+   "ptr": [
+    912
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "enemy.26",
+   "status": "review",
+   "notes": ""
+  }
+ ]
+}

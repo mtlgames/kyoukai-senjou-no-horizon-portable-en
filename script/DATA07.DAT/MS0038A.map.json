@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0038A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0038A.map:000020",
+   "ptr": [],
+   "jp": "鈴、アデーレ対英国戦士団",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0038A.map:000060",
+   "ptr": [],
+   "jp": "「鈴とアデーレは、寝所を襲いに来た\\n　英国戦士団から自分達を護るために\\n　機動殻の中に避難した。\\n　とりわけすることはないが、\\n　防御の気は遣っておかねばならない」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

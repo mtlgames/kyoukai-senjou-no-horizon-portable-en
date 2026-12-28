@@ -1,0 +1,411 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C016_08.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:000688",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:00068C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG00_001_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:000698",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:0006A4",
+   "ptr": [
+    303,
+    408,
+    823,
+    1353,
+    1613
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:0006A8",
+   "ptr": [
+    318
+   ],
+   "jp": "「アデーレ、随分強くなった、ね。今日はちょっと、\n　お祝い、あるよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:0006F0",
+   "ptr": [
+    338,
+    373,
+    788
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:0006FC",
+   "ptr": [
+    353
+   ],
+   "jp": "「いやいや、自分の方、\n　あんま大したことしてないんで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:000738",
+   "ptr": [
+    388
+   ],
+   "jp": "「逆に通算で１００レベル倍数越えってことで、\n　いつも御世話になってる鈴さんに逆祝いとか\n　行ってみましょー！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:0007A8",
+   "ptr": [
+    423
+   ],
+   "jp": "「え？　ど、どうする、の？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:0007C8",
+   "ptr": [
+    503
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:0007D0",
+   "ptr": [
+    518
+   ],
+   "jp": "「犬の散歩に付き合わせるのか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:0007F4",
+   "ptr": [
+    598
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:000800",
+   "ptr": [
+    613
+   ],
+   "jp": "「奔獣の中で駄菓子パーティかもしれんぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:00082C",
+   "ptr": [
+    693
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:000838",
+   "ptr": [
+    708
+   ],
+   "jp": "「何か金を使うことが出来るのか……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:000860",
+   "ptr": [
+    803
+   ],
+   "jp": "「な、何か酷いコメントが連打で来ましたよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:000890",
+   "ptr": [
+    838
+   ],
+   "jp": "「だ、大丈、夫。うちで、皆で、賑やかに、しよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:0008C0",
+   "ptr": [
+    938,
+    973
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:0008C8",
+   "ptr": [
+    953
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:0008D8",
+   "ptr": [
+    988
+   ],
+   "jp": "「御風呂で、賑やかに、する……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:0008FC",
+   "ptr": [
+    1068
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:00090C",
+   "ptr": [
+    1083
+   ],
+   "jp": "「文節切らなくていいんですのよ！？　のよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:00093C",
+   "ptr": [
+    1163
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:000944",
+   "ptr": [
+    1178
+   ],
+   "jp": "「でも、鈴さんのところなら広いですし、\n　うちに迷惑掛からないですし、何故かうちと違って\n　皆が節度護るからいいですよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:0009C0",
+   "ptr": [
+    1258
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:0009C8",
+   "ptr": [
+    1273
+   ],
+   "jp": "「……何かビミョーにネガなニュアンス入ってない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:0009FC",
+   "ptr": [
+    1368
+   ],
+   "jp": "「ええと、よく、解らないけど、皆、来る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:000A28",
+   "ptr": [
+    1448
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:000A30",
+   "ptr": [
+    1463
+   ],
+   "jp": "「──Jud.、時間も空いている。私も行こう。\n　二代やメアリ、立花夫妻達にも声を掛けようか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:000A8C",
+   "ptr": [
+    1543,
+    1578
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:000A94",
+   "ptr": [
+    1558
+   ],
+   "jp": "「じゃ、ホライゾンや姉ちゃんとか、\n　他の連中も呼んでおくわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:000AD4",
+   "ptr": [
+    1593
+   ],
+   "jp": "「アデーレの祝いにかこつけて、\n　いつも通りになるかもしんねえけど、\n　鈴さん、それでいいよな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_08.bin:000B38",
+   "ptr": [
+    1628
+   ],
+   "jp": "「ん！　──御願い！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

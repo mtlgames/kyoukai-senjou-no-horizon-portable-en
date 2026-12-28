@@ -1,0 +1,67 @@
+{
+ "sources": [
+  "DATA02.DAT/spt_param_s01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/spt_param_s01.bin:00010C",
+   "ptr": [
+    83
+   ],
+   "jp": "食料の在庫が15％を切りましたわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/spt_param_s01.bin:00012C",
+   "ptr": [
+    128
+   ],
+   "jp": "食料の在庫が残り３割を切りましたわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/spt_param_s01.bin:000150",
+   "ptr": [
+    173
+   ],
+   "jp": "食料の在庫が半分を切りましたわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/spt_param_s01.bin:000170",
+   "ptr": [
+    218
+   ],
+   "jp": "食料はまだまだたくさんわりますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/spt_param_s01.bin:000194",
+   "ptr": [
+    238
+   ],
+   "jp": "食料がいっぱいですわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C020_06.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C020_06.bin:0003C4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_06.bin:0003C8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG16_068_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_06.bin:0003D4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_06.bin:0003E0",
+   "ptr": [
+    243,
+    373,
+    428,
+    708,
+    798
+   ],
+   "jp": "セグンド",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_06.bin:0003EC",
+   "ptr": [
+    258
+   ],
+   "jp": "「おうい、宗茂君……！\n　随分と久しぶりだ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_06.bin:00041C",
+   "ptr": [
+    338,
+    463,
+    613,
+    743,
+    903
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_06.bin:000424",
+   "ptr": [
+    353
+   ],
+   "jp": "「お久しぶりですセグンド総長！\n　今は極東の方で一般学生をやってます。\n　そちらはお変わりありませんか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_06.bin:000490",
+   "ptr": [
+    388
+   ],
+   "jp": "「ああ、君と誾君がいない分は\n　戦争自体を避けることで何とか対処している。\n　フアナ君が有能でね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_06.bin:0004F4",
+   "ptr": [
+    443
+   ],
+   "jp": "「……おっと、一応、今は敵国というか、\n　少なくとも友好国ではないんだね。\n　長話は避けた方がいいのかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_06.bin:000560",
+   "ptr": [
+    478
+   ],
+   "jp": "「いえ、セグンド総長に是非お聞きしたいことが、\n　──フアナ副会長にプレイ要求で\n　快男児とは、一体如何なる事で！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_06.bin:0005D4",
+   "ptr": [
+    558
+   ],
+   "jp": "フアナ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_06.bin:0005DC",
+   "ptr": [
+    573
+   ],
+   "jp": "「ちょ、ちょっと待ちなさい！\n　一体何です今のソレは！？\n　立花・宗茂、どういう事ですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_06.bin:000638",
+   "ptr": [
+    628
+   ],
+   "jp": "「わかりません！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_06.bin:000650",
+   "ptr": [
+    723
+   ],
+   "jp": "「そ、そういう事にしておこう！\n　──って、いや、ええと、あれだ！\n　誾君！　誾君だね多分！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_06.bin:0006B0",
+   "ptr": [
+    758
+   ],
+   "jp": "「その通りです！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_06.bin:0006C4",
+   "ptr": [
+    813
+   ],
+   "jp": "「じゃ、じゃあ、誾君に聞いた方が早いよ！\n　いいね！？　さ、さあフアナ君、この場を\n　離れよう。危険だ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_06.bin:000734",
+   "ptr": [
+    918
+   ],
+   "jp": "「……行ってしまわれましたか。\n　謎が増えた。\n　そのような気がしますね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

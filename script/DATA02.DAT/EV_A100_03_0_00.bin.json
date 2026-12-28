@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A100_03_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A100_03_0_00.bin:000154",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_03_0_00.bin:000158",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_002r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_03_0_00.bin:000164",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_03_0_00.bin:000170",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_03_0_00.bin:000178",
+   "ptr": [
+    258
+   ],
+   "jp": "「──さて皆、年男、女もオッケーを\n　決める迷惑な祭です。ソッコ勝負が肝なので、\n　それで御願いいたしますね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_03_0_00.bin:0001E8",
+   "ptr": [
+    293
+   ],
+   "jp": "「それでは──、スタート！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

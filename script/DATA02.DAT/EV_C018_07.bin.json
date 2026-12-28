@@ -1,0 +1,359 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C018_07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:00070C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000710",
+   "ptr": [
+    58
+   ],
+   "jp": "SE198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000718",
+   "ptr": [
+    108
+   ],
+   "jp": "BG99_002",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000724",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000730",
+   "ptr": [
+    278,
+    428,
+    518,
+    553,
+    623,
+    713,
+    768,
+    1488,
+    1578,
+    1633
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000738",
+   "ptr": [
+    293
+   ],
+   "jp": "「点蔵様、こちら用意出来ました。点蔵様の方は──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:00076C",
+   "ptr": [
+    373,
+    463,
+    588,
+    658,
+    1523,
+    1668,
+    1723
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000774",
+   "ptr": [
+    388
+   ],
+   "jp": "「Jud.。飲み物など買ってきたで御座るよ？\n　メアリ殿はジンジャーティーでよう御座ったか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:0007D0",
+   "ptr": [
+    443
+   ],
+   "jp": "「まあ、私、自分の欲しいものは言ってないのに、\n　よく解りましたね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000818",
+   "ptr": [
+    478
+   ],
+   "jp": "「あ、いや、以前に朝、ドリンク系屋台で頼んで\n　飲んでいたのを見受けたもので。\n　あれはホットで御座ったか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000884",
+   "ptr": [
+    533
+   ],
+   "jp": "「ふふ、ジンジャーは身体を温めるって、\n　忍者の点蔵様なら解ってますよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:0008D4",
+   "ptr": [
+    568
+   ],
+   "jp": "「水に入ったり、汗を掻くと体温が乱れますから、\n　お気遣いを？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000918",
+   "ptr": [
+    603
+   ],
+   "jp": "「──いやいや、それを飲んでいたメアリ殿が\n　嬉しそうだったのを憶えて御座って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:00096C",
+   "ptr": [
+    638
+   ],
+   "jp": "「まあ、だったらこれから、\n　何を頂いても嬉しそうにしないといけませんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:0009B8",
+   "ptr": [
+    673
+   ],
+   "jp": "「ええと、その意味は──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:0009D4",
+   "ptr": [
+    728
+   ],
+   "jp": "「ええ、精霊は、味もですけど、\n　感情にも反応するんです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000A10",
+   "ptr": [
+    783
+   ],
+   "jp": "「点蔵様の厚意は、\n　味とは別で私を嬉しくさせてくれるんですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000A54",
+   "ptr": [
+    1093,
+    1253
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000A5C",
+   "ptr": [
+    1108
+   ],
+   "jp": "「ガ、ガっちゃん！　傷は浅いよ！　しっかりして！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000A90",
+   "ptr": [
+    1198
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000A98",
+   "ptr": [
+    1213
+   ],
+   "jp": "「お、思った以上に凄いの見たわ……。\n　単に海見ようと立ち寄っただけなの、に……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000AEC",
+   "ptr": [
+    1268
+   ],
+   "jp": "「おおう、メディーック！\n　──というかナイちゃん診ればいっかー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000B30",
+   "ptr": [
+    1503
+   ],
+   "jp": "「？　……どうしました点蔵様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000B50",
+   "ptr": [
+    1538
+   ],
+   "jp": "「いや、今、向こうで既視感のあるものが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000B7C",
+   "ptr": [
+    1593
+   ],
+   "jp": "「ふふ、皆、私達の事、気遣って下さってるんですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000BB0",
+   "ptr": [
+    1648
+   ],
+   "jp": "「ジンジャーティーの用意もありますし、\n　楽しく過ごせそうですね。まずは海で、\n　点蔵様に泳ぎを教えていただかないといけません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000C30",
+   "ptr": [
+    1683
+   ],
+   "jp": "「──よう御座る。向こうの端まで泳いで、\n　下を展望してみたいで御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_07.bin:000C7C",
+   "ptr": [
+    1738
+   ],
+   "jp": "「きっと、良い眺望で御座るよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

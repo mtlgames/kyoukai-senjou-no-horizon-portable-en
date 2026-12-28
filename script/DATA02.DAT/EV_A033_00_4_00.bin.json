@@ -1,0 +1,115 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A033_00_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A033_00_4_00.bin:0001AC",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_4_00.bin:0001B0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_170_203_BG1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_4_00.bin:0001C4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_4_00.bin:0001D0",
+   "ptr": [
+    298
+   ],
+   "jp": "VC010_000540",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_4_00.bin:0001E0",
+   "ptr": [
+    318
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_4_00.bin:0001F0",
+   "ptr": [
+    333
+   ],
+   "jp": "「トランプの２、Ｆ・ウオルシンガム！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_4_00.bin:000218",
+   "ptr": [
+    348
+   ],
+   "jp": "VC072_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_4_00.bin:000228",
+   "ptr": [
+    368
+   ],
+   "jp": "ウオルシンガム",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A033_00_4_00.bin:000238",
+   "ptr": [
+    383
+   ],
+   "jp": "「Mode:Counter Attack」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

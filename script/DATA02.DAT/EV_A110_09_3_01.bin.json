@@ -1,0 +1,141 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_09_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_09_3_01.bin:000234",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_09_3_01.bin:000238",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_129",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_09_3_01.bin:000244",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_09_3_01.bin:000250",
+   "ptr": [
+    243,
+    373
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_09_3_01.bin:000258",
+   "ptr": [
+    258
+   ],
+   "jp": "「フフ、ハイ終了。お疲れ様ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_09_3_01.bin:000278",
+   "ptr": [
+    338,
+    503
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_09_3_01.bin:000280",
+   "ptr": [
+    353
+   ],
+   "jp": "「……葵の家の実家は、IZUMOなのか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_09_3_01.bin:0002A8",
+   "ptr": [
+    388
+   ],
+   "jp": "「母さんがね。\n　元の土地からの代々だから、\n　古いと言えば古いのかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_09_3_01.bin:0002F4",
+   "ptr": [
+    468
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_09_3_01.bin:0002FC",
+   "ptr": [
+    483
+   ],
+   "jp": "「武蔵の航路に必ず入るから、\n　年一で確実に挨拶出来るのは有り難いよなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_09_3_01.bin:000348",
+   "ptr": [
+    518
+   ],
+   "jp": "「うちは三河ぶっ飛んだし、空き家で放置だから、\n　そこらへん羨ましい話だなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

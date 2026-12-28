@@ -1,0 +1,247 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C006_08.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:000370",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:000374",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_221",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:000380",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:00038C",
+   "ptr": [
+    243,
+    373,
+    408,
+    568,
+    603,
+    728
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:000394",
+   "ptr": [
+    258
+   ],
+   "jp": "「英国のミッション、\n　これで自分の方で全網羅に御座るな。\n　で、ええと……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:0003E4",
+   "ptr": [
+    338,
+    443,
+    478,
+    513,
+    658,
+    693,
+    783,
+    818
+   ],
+   "jp": "ダッドリー",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:0003F0",
+   "ptr": [
+    353
+   ],
+   "jp": "「む、武蔵第一特務。\n　その情報、こちらでも共有を\n　お願いするわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:000434",
+   "ptr": [
+    388
+   ],
+   "jp": "「確かに、英国内からの依頼ミッションで\n　御座るからなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:000470",
+   "ptr": [
+    423
+   ],
+   "jp": "「手続き関係は生徒会の方に\n　宜しく頼むで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:0004A4",
+   "ptr": [
+    458
+   ],
+   "jp": "「……ほ、本当なら、英国内で全て処理をすべき\n　案件なのだけどね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:0004E8",
+   "ptr": [
+    493
+   ],
+   "jp": "「た、ただ、私達も、規模で言えば小国。\n　次の動きが忙しいの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:000528",
+   "ptr": [
+    528
+   ],
+   "jp": "「こここれから、三十年戦争への関与や、\n　上越露西亜への援護など、\n　いろいろあってねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:000588",
+   "ptr": [
+    583
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:000598",
+   "ptr": [
+    618
+   ],
+   "jp": "「……はて、今、どこからか\n　独り言が聞こえたような」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:0005D0",
+   "ptr": [
+    673
+   ],
+   "jp": "「クク、……いい、いい判断だわ。\n　武蔵第一特務」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:000604",
+   "ptr": [
+    708
+   ],
+   "jp": "「ダブル・ブラッディ・メアリのこと\n　宜しく頼むわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:00063C",
+   "ptr": [
+    743
+   ],
+   "jp": "「……それも独り言で？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:000658",
+   "ptr": [
+    798
+   ],
+   "jp": "「……そこは国家機密に属するわね。\n　では、またいろいろと頼むことも\n　あるかと思うわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_08.bin:0006B0",
+   "ptr": [
+    833
+   ],
+   "jp": "「そのときは、よ、宜しく……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

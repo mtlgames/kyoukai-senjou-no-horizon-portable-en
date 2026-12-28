@@ -1,0 +1,296 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C017_08.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:0005DC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:0005E0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:0005EC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:0005F8",
+   "ptr": [
+    303,
+    373,
+    678,
+    1203
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:000600",
+   "ptr": [
+    318
+   ],
+   "jp": "「──というわけで、\n　楽器が結構出来たから喜美に見て貰えって、\n　お父さんが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:000650",
+   "ptr": [
+    338,
+    408,
+    733,
+    1053,
+    1238,
+    1273,
+    1403,
+    1438
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:000658",
+   "ptr": [
+    353
+   ],
+   "jp": "「フフ、アンタの父さん、ホントにアバウトよねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:00068C",
+   "ptr": [
+    388
+   ],
+   "jp": "「でも、喜美の見立てが一番安全で確かですから。\n　私だと和楽器しか見ること出来ませんし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:0006E8",
+   "ptr": [
+    423
+   ],
+   "jp": "「じゃあ、和楽器の方はアンタ見なさいよ。\n　私はそうじゃない方と、\n　アンタが遅れた分のフォローするから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:000754",
+   "ptr": [
+    693
+   ],
+   "jp": "「──と、これで大体終了ですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:000778",
+   "ptr": [
+    748
+   ],
+   "jp": "「そうね。──と、あら？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:000794",
+   "ptr": [
+    828,
+    863,
+    1088,
+    1368
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:0007A4",
+   "ptr": [
+    843
+   ],
+   "jp": "「……どうしましたの二人とも？　楽器の検分？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:0007D4",
+   "ptr": [
+    878
+   ],
+   "jp": "「丁度いいですわ。先生から、\n　学校の楽器類をちょっと手入れして貰えって、\n　吹奏楽部のを預かって来ましたの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:000844",
+   "ptr": [
+    893
+   ],
+   "jp": "SE279",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:00084C",
+   "ptr": [
+    1068
+   ],
+   "jp": "「……何？　一人で全部持って来たの？\n　そんな寂しかったの！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:000890",
+   "ptr": [
+    1103
+   ],
+   "jp": "「言ってる意味が解りませんけど、\n　銀鎖も大忙しですわ。でも、喜美がいてくれて\n　良かったですわね。即日戻しが出来そうですし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:000910",
+   "ptr": [
+    1218
+   ],
+   "jp": "「──だ、そうですよ、喜美。また手分けしますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:000944",
+   "ptr": [
+    1253
+   ],
+   "jp": "「フフ、せざるを得ないわね。今日は夕方から愚弟と\n　配給チェックに行こうと思ってたから、\n　ちょっと急がないと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:0009B4",
+   "ptr": [
+    1288
+   ],
+   "jp": "「ホラ、浅間、ミトツダイラが疲れてるから禊祓入れて\n　頂戴。あと、喉も渇いたから水ね。御菓子もあると\n　いいわ。──そうしたら三人でやっちゃえる筈」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:000A48",
+   "ptr": [
+    1383
+   ],
+   "jp": "「ええと、でも、帰りにコレを全部運ぶのは──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:000A78",
+   "ptr": [
+    1418
+   ],
+   "jp": "「それなら愚弟をこっちに呼ぶから大丈夫よ。\n　男連中、手の空いてるの連れてきなさい、ってね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_08.bin:000AD8",
+   "ptr": [
+    1453
+   ],
+   "jp": "「そしたら、\n　──私は愚弟頂いちゃうけど、それでいいわね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

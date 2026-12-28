@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MD0011C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MD0011C.map:000020",
+   "ptr": [],
+   "jp": "種子島ダンジョン\"射撃術式\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MD0011C.map:000060",
+   "ptr": [],
+   "jp": "「種子島IZUMOの方から、\\n　術式防御系と射撃系戦士団の装備新作に関する\\n　模擬戦を依頼された。\\n　やはりこれも屋内の突入作戦が前提だ。\\n　彼らの限界値を試して欲しい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

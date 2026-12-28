@@ -1,0 +1,624 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A031_00_2_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000774",
+   "ptr": [
+    43
+   ],
+   "jp": "M10",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000778",
+   "ptr": [
+    73
+   ],
+   "jp": "BG17_091",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000784",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000790",
+   "ptr": [
+    193
+   ],
+   "jp": "Tn018_20a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:00079C",
+   "ptr": [
+    293
+   ],
+   "jp": "VC018_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:0007AC",
+   "ptr": [
+    313,
+    413,
+    533,
+    653,
+    1728,
+    1848
+   ],
+   "jp": "傷有り",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:0007B4",
+   "ptr": [
+    328
+   ],
+   "jp": "「点蔵様は、……真面目な方なのですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:0007DC",
+   "ptr": [
+    343
+   ],
+   "jp": "VC006_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:0007EC",
+   "ptr": [
+    363,
+    483,
+    583,
+    928,
+    1048,
+    1318,
+    1608,
+    1658,
+    1778
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:0007F4",
+   "ptr": [
+    378
+   ],
+   "jp": "「は？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000800",
+   "ptr": [
+    393
+   ],
+   "jp": "VC018_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000810",
+   "ptr": [
+    428
+   ],
+   "jp": "「大変ではありませんか？\n　いろいろな人の言うことを聞いて、動き回って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:00085C",
+   "ptr": [
+    463
+   ],
+   "jp": "VC006_000430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:00086C",
+   "ptr": [
+    498
+   ],
+   "jp": "「Jud.、\n　自分、そういうのが性に合っているので御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:0008A8",
+   "ptr": [
+    513
+   ],
+   "jp": "VC018_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:0008B8",
+   "ptr": [
+    548
+   ],
+   "jp": "「でも。損ではありませんか？\n　自分が望まぬことを為さねばならぬ時も……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000904",
+   "ptr": [
+    563
+   ],
+   "jp": "VC006_000440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000914",
+   "ptr": [
+    598
+   ],
+   "jp": "「忍とは、己の心を秘めて動くものに御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000940",
+   "ptr": [
+    633
+   ],
+   "jp": "VC018_000350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000950",
+   "ptr": [
+    668
+   ],
+   "jp": "「でも、それでも……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000968",
+   "ptr": [
+    788
+   ],
+   "jp": "VC505_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000978",
+   "ptr": [
+    808,
+    878
+   ],
+   "jp": "三本足の烏",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000984",
+   "ptr": [
+    823
+   ],
+   "jp": "「めーーーっ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000998",
+   "ptr": [
+    858
+   ],
+   "jp": "VC505_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:0009A8",
+   "ptr": [
+    893
+   ],
+   "jp": "「“傷有り”様、めー！\n　全く！　何ですかこの男は！\n　馴れ馴れしい――！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:0009F4",
+   "ptr": [
+    908
+   ],
+   "jp": "VC006_000450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000A04",
+   "ptr": [
+    943
+   ],
+   "jp": "「デカい九官鳥に御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000A20",
+   "ptr": [
+    978
+   ],
+   "jp": "VC505_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000A30",
+   "ptr": [
+    998,
+    1098,
+    1268,
+    1488
+   ],
+   "jp": "ミルトン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000A3C",
+   "ptr": [
+    1013
+   ],
+   "jp": "「違うであります！　男ミルトン！\n　これでも立派な烏であります！　烏！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000A88",
+   "ptr": [
+    1028
+   ],
+   "jp": "VC006_000460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000A98",
+   "ptr": [
+    1063
+   ],
+   "jp": "「ほうれ、キューちゃん殿、焼肉に御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000AC4",
+   "ptr": [
+    1078
+   ],
+   "jp": "VC505_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000AD4",
+   "ptr": [
+    1113
+   ],
+   "jp": "「いや、敵の手から焼肉など、ミルトンを甘く見……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000B08",
+   "ptr": [
+    1248
+   ],
+   "jp": "VC505_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000B18",
+   "ptr": [
+    1283
+   ],
+   "jp": "「美味ですな！　どこの肉で！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000B3C",
+   "ptr": [
+    1298
+   ],
+   "jp": "VC006_000470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000B4C",
+   "ptr": [
+    1333
+   ],
+   "jp": "「三河コーチンで御座ろうな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000B6C",
+   "ptr": [
+    1468
+   ],
+   "jp": "VC505_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000B7C",
+   "ptr": [
+    1503
+   ],
+   "jp": "「ぬおおお、それ近親食でありますぞ！\n　でも、美味！　デリシャスコーチン！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000BCC",
+   "ptr": [
+    1588
+   ],
+   "jp": "VC006_000480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000BDC",
+   "ptr": [
+    1623
+   ],
+   "jp": "「聖譜を守り、\n　時代を動かす者たちを助けられたら……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000C18",
+   "ptr": [
+    1638
+   ],
+   "jp": "VC006_000490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000C28",
+   "ptr": [
+    1673
+   ],
+   "jp": "「そして、聖譜を守り、\n　時代を動かす者たちを助けられたら……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000C6C",
+   "ptr": [
+    1708
+   ],
+   "jp": "VC018_000360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000C7C",
+   "ptr": [
+    1743
+   ],
+   "jp": "「え……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000C8C",
+   "ptr": [
+    1758
+   ],
+   "jp": "VC006_000500",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000C9C",
+   "ptr": [
+    1793
+   ],
+   "jp": "「歴史の記述のほんの僅かな数語であっても、\n　関わって御座ったのだと……。\n　そういう誇りが得られれば、自分は十分に御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000D1C",
+   "ptr": [
+    1828
+   ],
+   "jp": "VC018_000370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_2_01.bin:000D2C",
+   "ptr": [
+    1863
+   ],
+   "jp": "「――有り難う御座います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

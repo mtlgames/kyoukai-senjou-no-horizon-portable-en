@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_09_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_09_3_01.bin:0001B0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_09_3_01.bin:0001B4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG26_349_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_09_3_01.bin:0001C0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_09_3_01.bin:0001CC",
+   "ptr": [
+    243,
+    373
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_09_3_01.bin:0001D4",
+   "ptr": [
+    258
+   ],
+   "jp": "「よっしゃ、よくやったぜ皆！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_09_3_01.bin:0001F4",
+   "ptr": [
+    338
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_09_3_01.bin:000200",
+   "ptr": [
+    353
+   ],
+   "jp": "「……トーリ。ノリノリであるなあ、貴様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_09_3_01.bin:00022C",
+   "ptr": [
+    388
+   ],
+   "jp": "「ああ、だって、この騒ぎは武蔵への奉納になるしな。\n　皆も気兼ねなく騒げよ？\n　そうでなくっちゃ祭の意味がねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

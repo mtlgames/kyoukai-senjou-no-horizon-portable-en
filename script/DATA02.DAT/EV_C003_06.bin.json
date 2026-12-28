@@ -1,0 +1,310 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C003_06.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:000624",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:000628",
+   "ptr": [
+    73,
+    1188
+   ],
+   "jp": "BG02_035r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:000634",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:000640",
+   "ptr": [
+    303,
+    503,
+    558,
+    683,
+    1353,
+    1423,
+    1513
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:000648",
+   "ptr": [
+    318
+   ],
+   "jp": "「なあ、ホライゾン、今日の私、ちょっとどうだ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:00067C",
+   "ptr": [
+    358,
+    413,
+    448,
+    593,
+    628,
+    718,
+    1388,
+    1458
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:000688",
+   "ptr": [
+    373,
+    428
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:000698",
+   "ptr": [
+    463
+   ],
+   "jp": "「……す、すみません正純様、\n　もう少しで違いに気づきますので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:0006DC",
+   "ptr": [
+    518
+   ],
+   "jp": "「い、いや、いいんだ。無理を言った……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:000708",
+   "ptr": [
+    573
+   ],
+   "jp": "「とりあえず、学生やって、\n　レベルが５０倍数越えたからな。\n　そこらへんで自分を祝ってみようかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:00076C",
+   "ptr": [
+    608
+   ],
+   "jp": "「交渉役ですと、\n　やはり学生というスタイルになりますからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:0007AC",
+   "ptr": [
+    643
+   ],
+   "jp": "「学生の達人、そういうことですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:0007D0",
+   "ptr": [
+    698
+   ],
+   "jp": "「何だか凄い留年生みたいだなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:0007F8",
+   "ptr": [
+    733
+   ],
+   "jp": "「そうは言っても、極東に留年制はありません。\n　まあ、他国に、そういう感じの人達がおりますが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:000858",
+   "ptr": [
+    853
+   ],
+   "jp": "BG14_269",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:000864",
+   "ptr": [
+    1018
+   ],
+   "jp": "インノケンティウス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:000878",
+   "ptr": [
+    1033
+   ],
+   "jp": "「……何か、誰かが俺の悪い噂してる気がするんだが、\n　違うか？　なあ、おい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:0008C8",
+   "ptr": [
+    1053
+   ],
+   "jp": "ガリレオ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:0008D4",
+   "ptr": [
+    1068
+   ],
+   "jp": "「自覚があるなら直した方がいいぞ、元少年」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:000900",
+   "ptr": [
+    1368
+   ],
+   "jp": "「でもまあ、学生でここまで来られたんだ。\n　もうちょっと上見てみるかなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:000950",
+   "ptr": [
+    1403
+   ],
+   "jp": "「Jud.、先の長い話ですが、\n　先はまだまだありますからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:00098C",
+   "ptr": [
+    1438
+   ],
+   "jp": "「そういうことだ。\n　これからもまた、宜しく頼むぞ、ホライゾン」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:0009D0",
+   "ptr": [
+    1473
+   ],
+   "jp": "「Jud.、──残ぱ、……食事など、お任せを」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_06.bin:0009FC",
+   "ptr": [
+    1528
+   ],
+   "jp": "「お前、今、何を言おうとしたんだ一体……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

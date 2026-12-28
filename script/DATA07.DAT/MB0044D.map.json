@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0044D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0044D.map:000020",
+   "ptr": [],
+   "jp": "英国究極ボス\"本気ようじょ\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0044D.map:000060",
+   "ptr": [],
+   "jp": "「妖精女王が、手合わせを望んでいる。\\n　さあ、誰が行くか」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

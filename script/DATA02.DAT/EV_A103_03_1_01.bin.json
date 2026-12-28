@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_03_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_03_1_01.bin:000154",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_1_01.bin:000158",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_129",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_1_01.bin:000164",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_1_01.bin:000170",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_1_01.bin:000180",
+   "ptr": [
+    258
+   ],
+   "jp": "「はい皆終了ー。怪我がある人は申告してね？\n　──で、今回の火事で商業区画が焼けたから\n　武蔵の経済型フレームを追加したって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_1_01.bin:000200",
+   "ptr": [
+    293
+   ],
+   "jp": "「ちょっとした防火も兼ねて、新フレームの\n　装備もいいわね。\n　余裕があったら試してみてね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

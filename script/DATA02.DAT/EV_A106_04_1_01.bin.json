@@ -1,0 +1,67 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A106_04_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A106_04_1_01.bin:000130",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_1_01.bin:000134",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_054r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_1_01.bin:000140",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_1_01.bin:00014C",
+   "ptr": [
+    243
+   ],
+   "jp": "極東戦士団",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_04_1_01.bin:000158",
+   "ptr": [
+    258
+   ],
+   "jp": "「ううむ……。作戦が悪いのか、装備が悪いのか、\n　なかなか判断がつかないところだ。\n　上手く経験を重ねていくのが一番だろうな、これは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

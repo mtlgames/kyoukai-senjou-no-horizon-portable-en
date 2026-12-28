@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A106_10_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A106_10_3_01.bin:0001C4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_10_3_01.bin:0001C8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_10_3_01.bin:0001D4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_10_3_01.bin:0001E0",
+   "ptr": [
+    243,
+    393
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_10_3_01.bin:0001F0",
+   "ptr": [
+    258
+   ],
+   "jp": "「──ふうん、やっぱり雪は見えなかった、か。\n　逆に植生や地形のマップが出来ていくわねえ……。\n　ああ、谷とかあるんだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_10_3_01.bin:000268",
+   "ptr": [
+    338
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_10_3_01.bin:000274",
+   "ptr": [
+    353
+   ],
+   "jp": "「Jud.、──でも、\n　何となく仕掛けは見えてきました。今度行くときは、\n　雪が見えるんじゃないかと思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_10_3_01.bin:0002E0",
+   "ptr": [
+    408
+   ],
+   "jp": "「へえ。言うわねえ。──じゃあ先生、期待しちゃう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

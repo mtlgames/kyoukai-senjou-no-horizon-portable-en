@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MD0013A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MD0013A.map:000020",
+   "ptr": [],
+   "jp": "IZUMOダンジョン\"鉱山占領\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MD0013A.map:000060",
+   "ptr": [],
+   "jp": "「IZUMO地下の鉱掘場を改造して、\\n　鉱山が占領された際のシミュレートを\\n　行う事になった。\\n　解決役の見本として出場して欲しい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

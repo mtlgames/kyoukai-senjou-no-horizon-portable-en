@@ -1,0 +1,91 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_60_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_60_4_00.bin:000190",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_60_4_00.bin:000194",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_066",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_60_4_00.bin:0001A0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_60_4_00.bin:0001AC",
+   "ptr": [
+    303
+   ],
+   "jp": "ダッドリー",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_60_4_00.bin:0001B8",
+   "ptr": [
+    318
+   ],
+   "jp": "「じゃじゃじゃじゃあ行くわよ？\n　なかなか興味深い戦闘になりそうね……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_60_4_00.bin:000204",
+   "ptr": [
+    338
+   ],
+   "jp": "セシル",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_60_4_00.bin:00020C",
+   "ptr": [
+    353
+   ],
+   "jp": "「たたかってみるのー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

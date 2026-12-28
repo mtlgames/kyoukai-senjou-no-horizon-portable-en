@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0012D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0012D.map:000020",
+   "ptr": [],
+   "jp": "安芸ボス\"古き騎士団\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0012D.map:000060",
+   "ptr": [],
+   "jp": "「安芸の戦士団の内、聖騎士の戦士団が\\n　新規組み替えのための模擬戦を求めている。\\n　私闘にはしないよう、尋常に手合わせを\\n　御願いしたい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

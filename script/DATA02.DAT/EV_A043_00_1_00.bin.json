@@ -1,0 +1,143 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A043_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A043_00_1_00.bin:000244",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_1_00.bin:000248",
+   "ptr": [
+    73
+   ],
+   "jp": "BG24_005",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_1_00.bin:000254",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_1_00.bin:000260",
+   "ptr": [
+    303,
+    373,
+    463
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_1_00.bin:00026C",
+   "ptr": [
+    318
+   ],
+   "jp": "「──よし、ここまで離れればよかろう。\n　フランシス・ベーコン、拙僧、もはや貴様を倒す事に\n　躊躇いはない。いざ、勝負！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_1_00.bin:0002E8",
+   "ptr": [
+    338,
+    428,
+    518
+   ],
+   "jp": "ベーコン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_1_00.bin:0002F4",
+   "ptr": [
+    353
+   ],
+   "jp": "「はは、ボクだって怪獣倒すのには気負いがないよ。\n　それに──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_1_00.bin:000338",
+   "ptr": [
+    388
+   ],
+   "jp": "「それに？　何だ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_1_00.bin:000350",
+   "ptr": [
+    443
+   ],
+   "jp": "「正直、ボクの国璽と真っ正面から\n　殴り合えそうなのって君だけだからね！\n　そういう意味でも相対出来て嬉しいよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_1_00.bin:0003C0",
+   "ptr": [
+    478
+   ],
+   "jp": "「言ってくれる……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_1_00.bin:0003D8",
+   "ptr": [
+    533
+   ],
+   "jp": "「いいじゃない。言ったものを認めるのが国璽の力だよ。\n　さあ、そっちは友人、こっちは女王、\n　お互いのメンツ掛けて勝負しようか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_03_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_03_4_01.bin:0002F0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_4_01.bin:0002F4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_129",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_4_01.bin:000300",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_4_01.bin:00030C",
+   "ptr": [
+    243
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_4_01.bin:00031C",
+   "ptr": [
+    258
+   ],
+   "jp": "「はい皆終了ー。鎮火も早くなったわね。\n　いい感じよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_4_01.bin:000358",
+   "ptr": [
+    338,
+    658,
+    693
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_4_01.bin:000364",
+   "ptr": [
+    353
+   ],
+   "jp": "「有り難う御座います。──早めの対処が頂けることで、\n　二次、三次的な被害や破損を止めることも出来るかと。\n　……しかしこれは、どなたの指示で？　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_4_01.bin:000400",
+   "ptr": [
+    433
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_4_01.bin:000408",
+   "ptr": [
+    448
+   ],
+   "jp": "「そのあたり、皆で、というところで御座るが、\n　浅間殿の尽力が御座るな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_4_01.bin:000454",
+   "ptr": [
+    528,
+    563
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_4_01.bin:00045C",
+   "ptr": [
+    543
+   ],
+   "jp": "「え？　あ、いやその、\n　対処療法は神道の得意とするところじゃないですけど、\n　準備の先手は出来ますからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_4_01.bin:0004C8",
+   "ptr": [
+    578
+   ],
+   "jp": "「何かあったらすぐ動ける態勢は、\n　先生に用意して貰いました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_4_01.bin:000508",
+   "ptr": [
+    673
+   ],
+   "jp": "「成程、武蔵の護り手……、\n　そういうことだと理解しました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_03_4_01.bin:000548",
+   "ptr": [
+    708
+   ],
+   "jp": "「また何かありましたら、\n　宜しくお願いいたします。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

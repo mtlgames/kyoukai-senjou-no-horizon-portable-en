@@ -1,0 +1,241 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A108_58_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:000460",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:000464",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:000470",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:00047C",
+   "ptr": [
+    243,
+    298,
+    428,
+    483,
+    698,
+    888,
+    1058
+   ],
+   "jp": "セグンド",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:000488",
+   "ptr": [
+    258
+   ],
+   "jp": "「成程なあ……。うん。僕には勿体ないけど、\n　でも、使い方も何となく解った気がするよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:0004E0",
+   "ptr": [
+    313
+   ],
+   "jp": "「勿体ないけど、使えるなら使わないとなあ。\n　……うん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:00051C",
+   "ptr": [
+    393
+   ],
+   "jp": "フアナ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:000524",
+   "ptr": [
+    408
+   ],
+   "jp": "「そう言って頂けるようになったのが、\n　アルマダの最大の報酬かも知れませんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:000574",
+   "ptr": [
+    443
+   ],
+   "jp": "「どうだろうな。\n　僕は、もっといろいろを得たというか、\n　取り戻したと思うから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:0005C8",
+   "ptr": [
+    498
+   ],
+   "jp": "「──武蔵の皆、今回もまた、有り難う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:0005F0",
+   "ptr": [
+    643
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:0005F4",
+   "ptr": [
+    658
+   ],
+   "jp": "「……しかし、総長、以外とメカフェチっぽいですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:000628",
+   "ptr": [
+    713
+   ],
+   "jp": "「いやいや、そんなことはないよ！？　ないとも！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:00065C",
+   "ptr": [
+    833
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:000664",
+   "ptr": [
+    848
+   ],
+   "jp": "「総長、では私達は去りますが、\n　私が眠ってた頃の話を聞いてもいいでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:0006B4",
+   "ptr": [
+    903
+   ],
+   "jp": "「……い、いや、誾君が甲斐甲斐しかったよ！\n　うん！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:0006EC",
+   "ptr": [
+    1023
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:0006F4",
+   "ptr": [
+    1038
+   ],
+   "jp": "「──では、今回、どうも有り難う御座いました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_01.bin:000724",
+   "ptr": [
+    1073
+   ],
+   "jp": "「Tes.、\n　英西、両国の一時なりとも支えを、有り難う。\n　──言葉を交わせて幸いだね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

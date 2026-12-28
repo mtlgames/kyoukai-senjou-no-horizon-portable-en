@@ -1,0 +1,299 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C010_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:0004D8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:0004DC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:0004E8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:0004F4",
+   "ptr": [
+    303,
+    468,
+    578,
+    613,
+    723,
+    868,
+    958
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:0004FC",
+   "ptr": [
+    318
+   ],
+   "jp": "「おーいネイト、ちょっと確認して欲しいんだけどよ、\n　この前のミッションで、俺達、一緒に１００回\n　出場したことになるんじゃねえの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:000584",
+   "ptr": [
+    358,
+    413,
+    523,
+    668,
+    778,
+    813,
+    923,
+    1013,
+    1068,
+    1123,
+    1178
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:000594",
+   "ptr": [
+    373
+   ],
+   "jp": "「え？　え、ええと、\n　……ちょ、ちょっと待って下さいませ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:0005D4",
+   "ptr": [
+    428
+   ],
+   "jp": "「……っと、あ、確かにそうですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:0005FC",
+   "ptr": [
+    483
+   ],
+   "jp": "「え？　もう解ったの！？　早えな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:000624",
+   "ptr": [
+    538
+   ],
+   "jp": "「ええ。ま、まあ、──何でしたら“武蔵”に\n　確認を取りましょうか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:00066C",
+   "ptr": [
+    593
+   ],
+   "jp": "「いや、ネイトがそうだってんだったらそうなんだろ。\n　俺もそう思うし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:0006B4",
+   "ptr": [
+    628
+   ],
+   "jp": "「どうする？　何か記念に欲しいものある？\n　それとも何か食うか？　はたまたどっか行くか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:000710",
+   "ptr": [
+    683
+   ],
+   "jp": "「え！？　い、一択ですの！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:000730",
+   "ptr": [
+    738
+   ],
+   "jp": "「いや、俺の予算もあるというか……、\n　また今後もこういう機会あるだろうし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:000780",
+   "ptr": [
+    793
+   ],
+   "jp": "「まあ、確かに……。\n　王の護りとしての騎士ですものね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:0007BC",
+   "ptr": [
+    828
+   ],
+   "jp": "「流石に私の店で、というのはアレなので……、\n　ちょっと決めるまで、\n　軽く浅間神社の方にでも歩きましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:00082C",
+   "ptr": [
+    883
+   ],
+   "jp": "「浅間んとこで、\n　今後の安全祈願とかしていくのもありか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:00086C",
+   "ptr": [
+    938
+   ],
+   "jp": "「安全祈願？　……必勝ではなくて？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:000894",
+   "ptr": [
+    973
+   ],
+   "jp": "「いや、勝ったところでネイトが怪我くらったら\n　駄目だし、ネイトが無事だったらそりゃ勝ってるって\n　ことだし、そんな感じ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:000910",
+   "ptr": [
+    1028
+   ],
+   "jp": "「逆説的ですわね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:000928",
+   "ptr": [
+    1083
+   ],
+   "jp": "「でも、気遣って下さって嬉しいですわ。\n　あと、ええと……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:000968",
+   "ptr": [
+    1138
+   ],
+   "jp": "「さっきの、百回数えるのが早かったの、\n　どうしてか教えてあげますわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_02.bin:0009B0",
+   "ptr": [
+    1193
+   ],
+   "jp": "「──実は、私の方でもカウントしてたからですの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

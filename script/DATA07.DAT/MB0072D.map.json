@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0072D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0072D.map:000020",
+   "ptr": [],
+   "jp": "IZUMO究極ボス\"賢姉大ﾌｨｰﾊﾞｰ\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0072D.map:000060",
+   "ptr": [],
+   "jp": "「ハアイ、それじゃあシミュレータだけど\\n　お祭り騒ぎで御相手行くわよー！」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

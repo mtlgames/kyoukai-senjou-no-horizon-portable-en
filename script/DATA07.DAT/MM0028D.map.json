@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0028D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0028D.map:000020",
+   "ptr": [],
+   "jp": "合流",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0028D.map:000060",
+   "ptr": [],
+   "jp": "「かくして二週間後、英国側から\\n　武蔵の入国許可が下り、武蔵の面々は\\n　合流することが叶った。\\n　ハシャぐ者もいればねぎらう者もおり、\\n　またいつもの日常が始まる一方で、\\n　新しい出逢いともいえる再会が生じる」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

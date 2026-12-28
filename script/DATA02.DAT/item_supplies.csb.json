@@ -1,0 +1,2923 @@
+{
+ "sources": [
+  "DATA02.DAT/item_supplies.csb"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0008B0",
+   "ptr": [
+    424
+   ],
+   "jp": "名称（表示）",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0008C0",
+   "ptr": [
+    428
+   ],
+   "jp": "読み方（非表示）",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0008D4",
+   "ptr": [
+    432
+   ],
+   "jp": "変動対象",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0008E0",
+   "ptr": [
+    436
+   ],
+   "jp": "最小値",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.5",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0008E8",
+   "ptr": [
+    440
+   ],
+   "jp": "最大値",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.6",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0008F0",
+   "ptr": [
+    444
+   ],
+   "jp": "説明文章(32文字×2行)　※改行：\\n",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000914",
+   "ptr": [
+    448
+   ],
+   "jp": "備　　　　考　　　　欄",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000940",
+   "ptr": [
+    460
+   ],
+   "jp": "体力回復薬",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00094C",
+   "ptr": [
+    464
+   ],
+   "jp": "たいりょくかいふくやく０",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000968",
+   "ptr": [
+    468
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000978",
+   "ptr": [
+    480
+   ],
+   "jp": "ミッション中、パーティーＨＰを小回復させる",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0009A4",
+   "ptr": [
+    484
+   ],
+   "jp": "スキル『道具を使う』でミッション・ルート中／戦闘・交渉・採取中に使用出来る。10～19の範囲でパーティーの総HPが回復。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000A2C",
+   "ptr": [
+    496
+   ],
+   "jp": "体力回復薬DX",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000A3C",
+   "ptr": [
+    500
+   ],
+   "jp": "たいりょくかいふくやく１",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000A58",
+   "ptr": [
+    504
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000A68",
+   "ptr": [
+    516
+   ],
+   "jp": "ミッション中、パーティーＨＰを中回復させる",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000A94",
+   "ptr": [
+    520
+   ],
+   "jp": "スキル『道具を使う』でミッション・ルート中／戦闘・交渉・採取中に使用出来る。50～99の範囲でパーティーの総HPが回復。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000B1C",
+   "ptr": [
+    532
+   ],
+   "jp": "体力回復薬スーパー",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000B30",
+   "ptr": [
+    536
+   ],
+   "jp": "たいりょくかいふくやく２",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000B4C",
+   "ptr": [
+    540
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000B5C",
+   "ptr": [
+    552
+   ],
+   "jp": "ミッション中、パーティーＨＰを大回復させる",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000B88",
+   "ptr": [
+    556
+   ],
+   "jp": "スキル『道具を使う』でミッション・ルート中／戦闘・交渉・採取中に使用出来る。300～599の範囲でパーティーの総HPが回復。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000C14",
+   "ptr": [
+    568
+   ],
+   "jp": "体力回復薬グレート",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000C28",
+   "ptr": [
+    572
+   ],
+   "jp": "たいりょくかいふくやく３",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000C44",
+   "ptr": [
+    576
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000C64",
+   "ptr": [
+    588
+   ],
+   "jp": "ミッション中、パーティーＨＰを全回復させる",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000C90",
+   "ptr": [
+    592
+   ],
+   "jp": "スキル『道具を使う』でミッション・ルート中／戦闘・交渉・採取中に使用出来る。パーティーの総HPが確実に全快する。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000D14",
+   "ptr": [
+    604
+   ],
+   "jp": "解毒の薬",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000D20",
+   "ptr": [
+    608
+   ],
+   "jp": "げどくのくすり",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000D30",
+   "ptr": [
+    612
+   ],
+   "jp": "状態・毒",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000D44",
+   "ptr": [
+    624
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・毒が治る",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000D9C",
+   "ptr": [
+    628
+   ],
+   "jp": "スキル『道具を使う』でミッション・ルート中／戦闘・交渉・採取中に使用出来る。毒用。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000E04",
+   "ptr": [
+    640
+   ],
+   "jp": "抗マヒ薬",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000E10",
+   "ptr": [
+    644
+   ],
+   "jp": "こうまひざい",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000E20",
+   "ptr": [
+    648
+   ],
+   "jp": "状態・マヒ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000E34",
+   "ptr": [
+    660
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・マヒ／姿勢制御が治る",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000E98",
+   "ptr": [
+    664
+   ],
+   "jp": "スキル『道具を使う』でミッション・ルート中／戦闘・交渉・採取中に使用出来る。マヒ用。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000F04",
+   "ptr": [
+    676
+   ],
+   "jp": "目覚めの薬",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000F10",
+   "ptr": [
+    680
+   ],
+   "jp": "めざめのくすり",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000F20",
+   "ptr": [
+    684
+   ],
+   "jp": "状態・睡魔",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000F34",
+   "ptr": [
+    696
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・睡魔が治る",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000F8C",
+   "ptr": [
+    700
+   ],
+   "jp": "スキル『道具を使う』でミッション・ルート中／戦闘・交渉・採取中に使用出来る。睡魔用。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:000FF8",
+   "ptr": [
+    712
+   ],
+   "jp": "解石の符",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001004",
+   "ptr": [
+    716
+   ],
+   "jp": "げせきのふ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001010",
+   "ptr": [
+    720
+   ],
+   "jp": "状態・石化",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001024",
+   "ptr": [
+    732
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・石化が治る",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00107C",
+   "ptr": [
+    736
+   ],
+   "jp": "スキル『道具を使う』でミッション・ルート中／戦闘・交渉・採取中に使用出来る。石化用。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0010E8",
+   "ptr": [
+    748
+   ],
+   "jp": "恐れ祓いの符",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0010F8",
+   "ptr": [
+    752
+   ],
+   "jp": "おそればらいのふ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00110C",
+   "ptr": [
+    756
+   ],
+   "jp": "状態・恐怖",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001120",
+   "ptr": [
+    768
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・恐怖が治る",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001178",
+   "ptr": [
+    772
+   ],
+   "jp": "スキル『道具を使う』でミッション・ルート中／戦闘・交渉・採取中に使用出来る。恐怖用。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0011E4",
+   "ptr": [
+    784
+   ],
+   "jp": "精神安定薬",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0011F0",
+   "ptr": [
+    788
+   ],
+   "jp": "せいしんあんていざい",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001208",
+   "ptr": [
+    792
+   ],
+   "jp": "状態・混乱",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00121C",
+   "ptr": [
+    804
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・混乱が治る",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001274",
+   "ptr": [
+    808
+   ],
+   "jp": "スキル『道具を使う』でミッション・ルート中／戦闘・交渉・採取中に使用出来る。混乱用。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0012E0",
+   "ptr": [
+    820
+   ],
+   "jp": "リラックス飴",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0012F0",
+   "ptr": [
+    824
+   ],
+   "jp": "りらっくすあめ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001300",
+   "ptr": [
+    828
+   ],
+   "jp": "状態・威圧",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001314",
+   "ptr": [
+    840
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・威圧が治る",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00136C",
+   "ptr": [
+    844
+   ],
+   "jp": "スキル『道具を使う』でミッション・ルート中／戦闘・交渉・採取中に使用出来る。威圧用。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0013D8",
+   "ptr": [
+    856
+   ],
+   "jp": "カンフル剤",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0013E4",
+   "ptr": [
+    860
+   ],
+   "jp": "かんふるざい",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0013F4",
+   "ptr": [
+    864
+   ],
+   "jp": "状態・脱力",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001408",
+   "ptr": [
+    876
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・脱力が治る",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001460",
+   "ptr": [
+    880
+   ],
+   "jp": "スキル『道具を使う』でミッション・ルート中／戦闘・交渉・採取中に使用出来る。脱力用。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0014CC",
+   "ptr": [
+    892
+   ],
+   "jp": "鎮静剤",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0014D4",
+   "ptr": [
+    896
+   ],
+   "jp": "ちんせいざい",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0014E4",
+   "ptr": [
+    900
+   ],
+   "jp": "状態・挑発",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0014F8",
+   "ptr": [
+    912
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・挑発が治る",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001550",
+   "ptr": [
+    916
+   ],
+   "jp": "スキル『道具を使う』でミッション・ルート中／戦闘・交渉・採取中に使用出来る。挑発用。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0015BC",
+   "ptr": [
+    928
+   ],
+   "jp": "毒薬",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0015C4",
+   "ptr": [
+    932
+   ],
+   "jp": "どくやく",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0015D0",
+   "ptr": [
+    936
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0015E8",
+   "ptr": [
+    948
+   ],
+   "jp": "ミッション中に使うとＨＰが200減少する。\\n売るしかないか…",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001624",
+   "ptr": [
+    952
+   ],
+   "jp": "スキル『道具を使う』でミッション・ルート中／戦闘・交渉・採取中に使用出来る。敵のスキルでのみ獲得出来る。体力消費。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0016AC",
+   "ptr": [
+    964
+   ],
+   "jp": "コボルドのおやつ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0016C0",
+   "ptr": [
+    968
+   ],
+   "jp": "こぼるどのおやつ０",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0016D4",
+   "ptr": [
+    972
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0016E4",
+   "ptr": [
+    984
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが10回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001734",
+   "ptr": [
+    988
+   ],
+   "jp": "スキル『道具を使う』で使用すると、HP:10回復する。消費アイテム。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001788",
+   "ptr": [
+    1000
+   ],
+   "jp": "コボルドのおやつDX",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00179C",
+   "ptr": [
+    1004
+   ],
+   "jp": "こぼるどのおやつ１",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0017B0",
+   "ptr": [
+    1008
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0017C0",
+   "ptr": [
+    1020
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが20回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001810",
+   "ptr": [
+    1024
+   ],
+   "jp": "スキル『道具を使う』で使用すると、HP:20回復する。消費アイテム。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001864",
+   "ptr": [
+    1036
+   ],
+   "jp": "コボルドのおやつＳＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00187C",
+   "ptr": [
+    1040
+   ],
+   "jp": "こぼるどのおやつ２",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001890",
+   "ptr": [
+    1044
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0018A0",
+   "ptr": [
+    1056
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが30回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0018F0",
+   "ptr": [
+    1060
+   ],
+   "jp": "スキル『道具を使う』で使用すると、HP:30回復する。消費アイテム。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001944",
+   "ptr": [
+    1072
+   ],
+   "jp": "コボルドのおやつＧ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001958",
+   "ptr": [
+    1076
+   ],
+   "jp": "こぼるどのおやつ３",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00196C",
+   "ptr": [
+    1080
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00197C",
+   "ptr": [
+    1092
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが40回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0019CC",
+   "ptr": [
+    1096
+   ],
+   "jp": "スキル『道具を使う』で使用すると、HP:40回復する。消費アイテム。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001A20",
+   "ptr": [
+    1108
+   ],
+   "jp": "トレントの実",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001A30",
+   "ptr": [
+    1112
+   ],
+   "jp": "とれんとのみ０",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001A40",
+   "ptr": [
+    1116
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001A50",
+   "ptr": [
+    1128
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが100回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001AB4",
+   "ptr": [
+    1144
+   ],
+   "jp": "トレントの実DX",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001AC4",
+   "ptr": [
+    1148
+   ],
+   "jp": "とれんとのみ１",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001AD4",
+   "ptr": [
+    1152
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001AE4",
+   "ptr": [
+    1164
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが250回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001B48",
+   "ptr": [
+    1180
+   ],
+   "jp": "トレントの実SP",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001B58",
+   "ptr": [
+    1184
+   ],
+   "jp": "とれんとのみ２",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001B68",
+   "ptr": [
+    1188
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001B78",
+   "ptr": [
+    1200
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが500回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001BDC",
+   "ptr": [
+    1216
+   ],
+   "jp": "トレントの実Ｇ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001BEC",
+   "ptr": [
+    1220
+   ],
+   "jp": "とれんとのみ３",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001BFC",
+   "ptr": [
+    1224
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001C14",
+   "ptr": [
+    1236
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが1000回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001C7C",
+   "ptr": [
+    1252
+   ],
+   "jp": "狼の食べ残し",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001C8C",
+   "ptr": [
+    1256
+   ],
+   "jp": "おおかみのたべのこし０",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001CA4",
+   "ptr": [
+    1260
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001CB4",
+   "ptr": [
+    1272
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが20回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001D04",
+   "ptr": [
+    1276
+   ],
+   "jp": "スキル『道具を使う』で使用すると、HP:20回復する。消費アイテム。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001D58",
+   "ptr": [
+    1288
+   ],
+   "jp": "狼の食べ残しDX",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001D68",
+   "ptr": [
+    1292
+   ],
+   "jp": "おおかみのたべのこし１",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001D80",
+   "ptr": [
+    1296
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001D90",
+   "ptr": [
+    1308
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが40回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001DE0",
+   "ptr": [
+    1312
+   ],
+   "jp": "スキル『道具を使う』で使用すると、HP:40回復する。消費アイテム。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001E34",
+   "ptr": [
+    1324
+   ],
+   "jp": "狼の食べ残しSP",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001E44",
+   "ptr": [
+    1328
+   ],
+   "jp": "おおかみのたべのこし２",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001E5C",
+   "ptr": [
+    1332
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001E6C",
+   "ptr": [
+    1344
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが80回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001EBC",
+   "ptr": [
+    1348
+   ],
+   "jp": "スキル『道具を使う』で使用すると、HP:80回復する。消費アイテム。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001F10",
+   "ptr": [
+    1360
+   ],
+   "jp": "狼の食べ残しＧ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001F20",
+   "ptr": [
+    1364
+   ],
+   "jp": "おおかみのたべのこし３",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001F38",
+   "ptr": [
+    1368
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001F48",
+   "ptr": [
+    1380
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが160回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001F98",
+   "ptr": [
+    1384
+   ],
+   "jp": "スキル『道具を使う』で使用すると、HP:160回復する。消費アイテム。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:001FF0",
+   "ptr": [
+    1396
+   ],
+   "jp": "馬のスタミナ源",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002000",
+   "ptr": [
+    1400
+   ],
+   "jp": "うまのすたみなげん０",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002018",
+   "ptr": [
+    1404
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002028",
+   "ptr": [
+    1416
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが50回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00208C",
+   "ptr": [
+    1432
+   ],
+   "jp": "馬のスタミナ源ＤＸ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0020A0",
+   "ptr": [
+    1436
+   ],
+   "jp": "うまのすたみなげん１",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0020B8",
+   "ptr": [
+    1440
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0020C8",
+   "ptr": [
+    1452
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが100回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00212C",
+   "ptr": [
+    1468
+   ],
+   "jp": "馬のスタミナ源スーパー",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002144",
+   "ptr": [
+    1472
+   ],
+   "jp": "うまのすたみなげん２",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00215C",
+   "ptr": [
+    1476
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00216C",
+   "ptr": [
+    1488
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが150回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0021D0",
+   "ptr": [
+    1504
+   ],
+   "jp": "馬のスタミナ源グレート",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0021E8",
+   "ptr": [
+    1508
+   ],
+   "jp": "うまのすたみなげん３",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002200",
+   "ptr": [
+    1512
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002210",
+   "ptr": [
+    1524
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが200回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002274",
+   "ptr": [
+    1540
+   ],
+   "jp": "海苔巻き煎餅",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002284",
+   "ptr": [
+    1544
+   ],
+   "jp": "のりまきせんべい０",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002298",
+   "ptr": [
+    1548
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0022A8",
+   "ptr": [
+    1560
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが20～30の範囲で回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002304",
+   "ptr": [
+    1564
+   ],
+   "jp": "武器・防具等の素材として使用出来る。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002340",
+   "ptr": [
+    1576
+   ],
+   "jp": "失敗作のパン",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002350",
+   "ptr": [
+    1580
+   ],
+   "jp": "しっぱいさくのぱん０",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002368",
+   "ptr": [
+    1584
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002378",
+   "ptr": [
+    1596
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが１～８の範囲で回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0023D4",
+   "ptr": [
+    1600
+   ],
+   "jp": "武器・防具等の素材として使用出来る。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002410",
+   "ptr": [
+    1612
+   ],
+   "jp": "お供物",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002418",
+   "ptr": [
+    1616
+   ],
+   "jp": "おくもつ０",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002424",
+   "ptr": [
+    1620
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002434",
+   "ptr": [
+    1632
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが10～45の範囲で回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002490",
+   "ptr": [
+    1636
+   ],
+   "jp": "消費アイテムの一種。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0024BC",
+   "ptr": [
+    1648
+   ],
+   "jp": "お供物DX",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0024C8",
+   "ptr": [
+    1652
+   ],
+   "jp": "おくもつ１",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0024D4",
+   "ptr": [
+    1656
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0024E4",
+   "ptr": [
+    1668
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが20～90の範囲で回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002540",
+   "ptr": [
+    1672
+   ],
+   "jp": "消費アイテムの一種。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00256C",
+   "ptr": [
+    1684
+   ],
+   "jp": "お供物SP",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002578",
+   "ptr": [
+    1688
+   ],
+   "jp": "おくもつ２",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002584",
+   "ptr": [
+    1692
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002594",
+   "ptr": [
+    1704
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが40～180の範囲で回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0025F0",
+   "ptr": [
+    1708
+   ],
+   "jp": "消費アイテムの一種。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00261C",
+   "ptr": [
+    1720
+   ],
+   "jp": "お供物Ｇ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002628",
+   "ptr": [
+    1724
+   ],
+   "jp": "おくもつ３",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002634",
+   "ptr": [
+    1728
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002644",
+   "ptr": [
+    1740
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが80～360の範囲で回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0026A0",
+   "ptr": [
+    1744
+   ],
+   "jp": "消費アイテムの一種。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0026CC",
+   "ptr": [
+    1756
+   ],
+   "jp": "カレー入り魔法瓶",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0026E0",
+   "ptr": [
+    1760
+   ],
+   "jp": "かれーいりまほうびん０",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0026F8",
+   "ptr": [
+    1764
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002708",
+   "ptr": [
+    1776
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが200～400の範囲で回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002768",
+   "ptr": [
+    1780
+   ],
+   "jp": "消費アイテムの一種。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002794",
+   "ptr": [
+    1792
+   ],
+   "jp": "カレー入り魔法瓶DX",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0027A8",
+   "ptr": [
+    1796
+   ],
+   "jp": "かれーいりまほうびん１",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0027C0",
+   "ptr": [
+    1800
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0027D4",
+   "ptr": [
+    1812
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが200～4000の範囲で回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002834",
+   "ptr": [
+    1816
+   ],
+   "jp": "消費アイテムの一種。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002860",
+   "ptr": [
+    1828
+   ],
+   "jp": "カレー入り魔法瓶SP",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002874",
+   "ptr": [
+    1832
+   ],
+   "jp": "かれーいりまほうびん２",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00288C",
+   "ptr": [
+    1836
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0028A0",
+   "ptr": [
+    1848
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが200～200000の範囲で回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002900",
+   "ptr": [
+    1852
+   ],
+   "jp": "消費アイテムの一種。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00292C",
+   "ptr": [
+    1864
+   ],
+   "jp": "カレー入り魔法瓶Ｇ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002940",
+   "ptr": [
+    1868
+   ],
+   "jp": "かれーいりまほうびん３",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002958",
+   "ptr": [
+    1872
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:00296C",
+   "ptr": [
+    1884
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが200～1000000の範囲で回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0029D0",
+   "ptr": [
+    1888
+   ],
+   "jp": "消費アイテムの一種。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:0029FC",
+   "ptr": [
+    1900
+   ],
+   "jp": "干物",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002A04",
+   "ptr": [
+    1904
+   ],
+   "jp": "ひもの０",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002A10",
+   "ptr": [
+    1908
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002A20",
+   "ptr": [
+    1920
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが30～40の範囲で回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002A7C",
+   "ptr": [
+    1924
+   ],
+   "jp": "消費アイテムの一種。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002AA8",
+   "ptr": [
+    1936
+   ],
+   "jp": "干物DX",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002AB0",
+   "ptr": [
+    1940
+   ],
+   "jp": "ひもの１",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002ABC",
+   "ptr": [
+    1944
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002ACC",
+   "ptr": [
+    1956
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが70～100の範囲で回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002B28",
+   "ptr": [
+    1960
+   ],
+   "jp": "消費アイテムの一種。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002B54",
+   "ptr": [
+    1972
+   ],
+   "jp": "干物SP",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002B5C",
+   "ptr": [
+    1976
+   ],
+   "jp": "ひもの２",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002B68",
+   "ptr": [
+    1980
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002B78",
+   "ptr": [
+    1992
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが180～250の範囲で回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002BD8",
+   "ptr": [
+    1996
+   ],
+   "jp": "消費アイテムの一種。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002C04",
+   "ptr": [
+    2008
+   ],
+   "jp": "干物Ｇ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002C0C",
+   "ptr": [
+    2012
+   ],
+   "jp": "ひもの３",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002C18",
+   "ptr": [
+    2016
+   ],
+   "jp": "ＨＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002C28",
+   "ptr": [
+    2028
+   ],
+   "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが400～500の範囲で回復する消費アイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002C88",
+   "ptr": [
+    2032
+   ],
+   "jp": "消費アイテムの一種。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002CB4",
+   "ptr": [
+    2044
+   ],
+   "jp": "ＭＰ回復薬",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002CC0",
+   "ptr": [
+    2048
+   ],
+   "jp": "えむぴーかいふくやく０",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002CD8",
+   "ptr": [
+    2052
+   ],
+   "jp": "ＭＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002CE8",
+   "ptr": [
+    2064
+   ],
+   "jp": "パーティーＭＰが50回復する",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002D18",
+   "ptr": [
+    2080
+   ],
+   "jp": "流体ドリンク(三等級)",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002D30",
+   "ptr": [
+    2084
+   ],
+   "jp": "りゅうたいドリンク０",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002D48",
+   "ptr": [
+    2088
+   ],
+   "jp": "ＭＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002D58",
+   "ptr": [
+    2100
+   ],
+   "jp": "パーティーＭＰが100回復するアイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002D7C",
+   "ptr": [
+    2104
+   ],
+   "jp": "ＭＰを回復させる貴重なアイテム。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002DB4",
+   "ptr": [
+    2116
+   ],
+   "jp": "流体ドリンク(二等級)",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002DCC",
+   "ptr": [
+    2120
+   ],
+   "jp": "りゅうたいドリンク１",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002DE4",
+   "ptr": [
+    2124
+   ],
+   "jp": "ＭＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002DF4",
+   "ptr": [
+    2136
+   ],
+   "jp": "パーティーＭＰが500回復するアイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002E18",
+   "ptr": [
+    2140
+   ],
+   "jp": "ＭＰを回復させる貴重なアイテム。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002E50",
+   "ptr": [
+    2152
+   ],
+   "jp": "流体ドリンク(一等級)",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002E68",
+   "ptr": [
+    2156
+   ],
+   "jp": "りゅうたいドリンク２",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002E80",
+   "ptr": [
+    2160
+   ],
+   "jp": "ＭＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002E98",
+   "ptr": [
+    2172
+   ],
+   "jp": "パーティーＭＰが1000回復するアイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002EC0",
+   "ptr": [
+    2176
+   ],
+   "jp": "ＭＰを回復させる貴重なアイテム。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002EF8",
+   "ptr": [
+    2188
+   ],
+   "jp": "流体ドリンク(特等級)",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.2",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002F10",
+   "ptr": [
+    2192
+   ],
+   "jp": "りゅうたいドリンク３",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002F28",
+   "ptr": [
+    2196
+   ],
+   "jp": "ＭＰ",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.4",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002F40",
+   "ptr": [
+    2208
+   ],
+   "jp": "パーティーＭＰが10000回復するアイテム",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.7",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/item_supplies.csb:002F68",
+   "ptr": [
+    2212
+   ],
+   "jp": "ＭＰを回復させる貴重なアイテム。",
+   "en": "",
+   "max": null,
+   "box": "item_supplies.8",
+   "status": "review",
+   "notes": ""
+  }
+ ]
+}

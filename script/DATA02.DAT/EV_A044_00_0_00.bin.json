@@ -1,0 +1,797 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A044_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000BB0",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000BB4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG24_042",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000BC0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000BCC",
+   "ptr": [
+    198
+   ],
+   "jp": "ev23_039_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000BD8",
+   "ptr": [
+    218
+   ],
+   "jp": "SE063",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000BE0",
+   "ptr": [
+    268
+   ],
+   "jp": "VC009_000650",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000BF0",
+   "ptr": [
+    288,
+    438,
+    538,
+    588,
+    638,
+    688,
+    938,
+    1468,
+    1538,
+    1628,
+    2093
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000BF8",
+   "ptr": [
+    303
+   ],
+   "jp": "「行くわよ点蔵！\n　私がアンタにかかる重力を防いであげる！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000C38",
+   "ptr": [
+    318
+   ],
+   "jp": "VC083_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000C48",
+   "ptr": [
+    338,
+    1188,
+    2543,
+    2663,
+    2763
+   ],
+   "jp": "ダッドリー",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000C54",
+   "ptr": [
+    353
+   ],
+   "jp": "「翼で荷重を？　ななな何て強引な！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000C7C",
+   "ptr": [
+    368
+   ],
+   "jp": "VC006_001130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000C8C",
+   "ptr": [
+    388,
+    488,
+    1058
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000C94",
+   "ptr": [
+    403
+   ],
+   "jp": "「自分、小等部の時、ナルゼ殿に\n　『何だか犬の臭いがするわね』と言われた時、\n　この女は生涯の敵だと思って御座ったがっ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000D0C",
+   "ptr": [
+    418
+   ],
+   "jp": "VC009_000660",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000D1C",
+   "ptr": [
+    453
+   ],
+   "jp": "「憶えてないわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000D30",
+   "ptr": [
+    468
+   ],
+   "jp": "VC006_001140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000D40",
+   "ptr": [
+    503
+   ],
+   "jp": "「最悪で御座るな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000D58",
+   "ptr": [
+    518
+   ],
+   "jp": "VC009_000670",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000D68",
+   "ptr": [
+    553
+   ],
+   "jp": "（でも点蔵、私だって憶えていることはあるわ）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000D98",
+   "ptr": [
+    568
+   ],
+   "jp": "VC009_000680",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000DA8",
+   "ptr": [
+    603
+   ],
+   "jp": "（アンタ、私のことを警戒してたわよね。\n　なのに皆が集まる時、\n　アンタは私を仲間はずれにしなかった）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000E10",
+   "ptr": [
+    618
+   ],
+   "jp": "VC009_000690",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000E20",
+   "ptr": [
+    653
+   ],
+   "jp": "（それを忘れる私じゃないわ。だから…）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000E48",
+   "ptr": [
+    668
+   ],
+   "jp": "VC009_000700",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000E58",
+   "ptr": [
+    703
+   ],
+   "jp": "「荷重大人の私が、\n　荷重童貞のアンタのパシリをしてあげる！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000E98",
+   "ptr": [
+    918
+   ],
+   "jp": "VC009_000710",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000EA8",
+   "ptr": [
+    953
+   ],
+   "jp": "「点蔵！　彼女、三分ね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000EC4",
+   "ptr": [
+    1038
+   ],
+   "jp": "VC006_001150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000ED4",
+   "ptr": [
+    1073
+   ],
+   "jp": "「Jud.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000EE0",
+   "ptr": [
+    1168
+   ],
+   "jp": "VC083_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000EF0",
+   "ptr": [
+    1203
+   ],
+   "jp": "「く…！　忍者は後ろに任せるわ。\n　こちらは、――うう撃ちなさい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000F38",
+   "ptr": [
+    1218
+   ],
+   "jp": "SE039",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000F40",
+   "ptr": [
+    1448
+   ],
+   "jp": "VC009_000720",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000F50",
+   "ptr": [
+    1483
+   ],
+   "jp": "「あはは！　私達の勝ちね！\n　あいつは、言われた仕事は必ずこなすのよ！\n　忍者だから！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000FA8",
+   "ptr": [
+    1518
+   ],
+   "jp": "VC009_000730",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000FB8",
+   "ptr": [
+    1553
+   ],
+   "jp": "（ああせいせいしたわ。\n　私の役目はコレで終わりか――）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:000FF4",
+   "ptr": [
+    1608
+   ],
+   "jp": "VC009_000740",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:001004",
+   "ptr": [
+    1643
+   ],
+   "jp": "「？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:00100C",
+   "ptr": [
+    1818
+   ],
+   "jp": "ev23_053_02_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:00101C",
+   "ptr": [
+    1853
+   ],
+   "jp": "ev23_053_02_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:00102C",
+   "ptr": [
+    2023
+   ],
+   "jp": "VC017_000660",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:00103C",
+   "ptr": [
+    2043,
+    2143,
+    2593,
+    2713,
+    2813,
+    2863,
+    2933
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:001044",
+   "ptr": [
+    2058
+   ],
+   "jp": "「ハァイ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:001050",
+   "ptr": [
+    2073
+   ],
+   "jp": "VC009_000750",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:001060",
+   "ptr": [
+    2108
+   ],
+   "jp": "「喜美！　どうして？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:001078",
+   "ptr": [
+    2123
+   ],
+   "jp": "VC017_000670",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:001088",
+   "ptr": [
+    2158
+   ],
+   "jp": "「よ・あ・そ・びっ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:0010A0",
+   "ptr": [
+    2523
+   ],
+   "jp": "VC083_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:0010B0",
+   "ptr": [
+    2558
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:0010B8",
+   "ptr": [
+    2573
+   ],
+   "jp": "VC017_000680",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:0010C8",
+   "ptr": [
+    2608
+   ],
+   "jp": "「フフフ、鉄球女に風船女、\n　質問がありそうな顔ね。答えてやってもいいわ、\n　一秒以内よ。･･･一！　ハイ終わりもう答えないわ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:001148",
+   "ptr": [
+    2643
+   ],
+   "jp": "VC083_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:001158",
+   "ptr": [
+    2678
+   ],
+   "jp": "「も、もうちょっと待ちなさい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:00117C",
+   "ptr": [
+    2693
+   ],
+   "jp": "VC017_000690",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:00118C",
+   "ptr": [
+    2728
+   ],
+   "jp": "「フフ、急いじゃダメよ英国人！\n　さ、ソッコでカタにハメてやるわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:0011D0",
+   "ptr": [
+    2743
+   ],
+   "jp": "VC083_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:0011E0",
+   "ptr": [
+    2778
+   ],
+   "jp": "「ああ貴女、よくそんなことが！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:001204",
+   "ptr": [
+    2793
+   ],
+   "jp": "VC017_000700",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:001214",
+   "ptr": [
+    2828
+   ],
+   "jp": "「フフフ、勘違いしないでよ？\n　私、これでも相当に上機嫌なんだから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:00125C",
+   "ptr": [
+    2843
+   ],
+   "jp": "VC017_000710",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:00126C",
+   "ptr": [
+    2878
+   ],
+   "jp": "「何しろ愚弟と、私の未来妹が、拙いながらも\n　自分の夢を確認したわ。いい街ねロンドン。\n　だから、クシャマン程度で済ませてあげる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:0012F0",
+   "ptr": [
+    2913
+   ],
+   "jp": "VC017_000720",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_0_00.bin:001300",
+   "ptr": [
+    2948
+   ],
+   "jp": "「前に進みなさい、マルガ・ナルゼ。\n　アンタのストレス解消するためにもね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_T000_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_T000_02.bin:0001D0",
+   "ptr": [
+    38,
+    73,
+    108,
+    143,
+    178,
+    213,
+    248,
+    283,
+    318,
+    353,
+    388,
+    423
+   ],
+   "jp": "システム",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_02.bin:0001DC",
+   "ptr": [
+    53
+   ],
+   "jp": "●メインコマンド『食堂』について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_02.bin:000200",
+   "ptr": [
+    88
+   ],
+   "jp": "『食堂』は、経験値の溜まったキャラクターに\n食事を与えてレベルアップさせたり、寄付金を払って\n任意のキャラクターに経験値を与える場所です。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_02.bin:00028C",
+   "ptr": [
+    123
+   ],
+   "jp": "●キャラクターのレベル制限について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_02.bin:0002B0",
+   "ptr": [
+    158
+   ],
+   "jp": "キャラクターには下位／上位／最上位のランクがあり、\nランク制限が取り払われていない状態では、\nそれぞれ、レベルが10、30、9999で頭打ちとなります。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_02.bin:000340",
+   "ptr": [
+    193
+   ],
+   "jp": "本ゲームでは、レベル１～10までを下位、\n11～30までを上位、31以上を最上位としています。\nそれぞれのランクに装備出来る制限があります。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_02.bin:0003C4",
+   "ptr": [
+    228
+   ],
+   "jp": "●ランクアップの条件\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_02.bin:0003DC",
+   "ptr": [
+    263
+   ],
+   "jp": "下位ランクから上位ランクに行けるようになる条件：\n１周クリアすると、武蔵ランク、並びに梅組全員が\n上位ランクに行けるようになります。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_02.bin:000460",
+   "ptr": [
+    298
+   ],
+   "jp": "上位ランクから最上位ランクに行けるようになる条件：\n上位ランクになったら、夕方の『教室』で武蔵さんに\n話し掛けてみましょう。ヒントはそこにあります。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_02.bin:0004F4",
+   "ptr": [
+    333
+   ],
+   "jp": "●食堂のメニューについて\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_02.bin:000510",
+   "ptr": [
+    368
+   ],
+   "jp": "レベルアップする際、ステータスが変動します。\n主に上昇しますが、下降してしまう場合もあります。\n下降させたくない方は『フルコース』をご注文下さい。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_02.bin:0005A4",
+   "ptr": [
+    403
+   ],
+   "jp": "●寄付について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_02.bin:0005B4",
+   "ptr": [
+    438
+   ],
+   "jp": "寄付は1Yenにつき、経験値(EXP)1のレートです。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

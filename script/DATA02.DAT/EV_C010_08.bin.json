@@ -1,0 +1,347 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C010_08.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:00060C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:000610",
+   "ptr": [
+    73
+   ],
+   "jp": "BG00_004_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:00061C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:000628",
+   "ptr": [
+    243,
+    393,
+    448,
+    503,
+    883,
+    993,
+    1238,
+    1398,
+    1453,
+    1488
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:000638",
+   "ptr": [
+    258
+   ],
+   "jp": "「──さて、正式版の戦闘用ドレス、\n　ようやく出来ましたわ。皆様、どうですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:00068C",
+   "ptr": [
+    338,
+    788,
+    938,
+    1183,
+    1273,
+    1308,
+    1343
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:000694",
+   "ptr": [
+    353
+   ],
+   "jp": "「おう、すげえ強くなったんだろ？　それ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:0006C0",
+   "ptr": [
+    408
+   ],
+   "jp": "「ふふ、見た目は変わりありませんけどね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:0006EC",
+   "ptr": [
+    463
+   ],
+   "jp": "「ただ、素材から何から、正式版であり、\n　私の方の好みに合わせたアレンジも入ってますの。\n　鈴が大忙しですわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:00075C",
+   "ptr": [
+    518
+   ],
+   "jp": "「これで、\n　戦闘の方に専念出来るようになりましたわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:000798",
+   "ptr": [
+    598
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:0007A4",
+   "ptr": [
+    613
+   ],
+   "jp": "「ミトツダイラ様の、騎士としての本装備、\n　というところですか。──御見事です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:0007F8",
+   "ptr": [
+    693,
+    1088
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:000800",
+   "ptr": [
+    708
+   ],
+   "jp": "「ホライゾン、それ言うなら、素敵です、でいいのよ？\n　狼は毛並み褒められると嬉しい訳だから。\n　──ね？　愚弟」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:000870",
+   "ptr": [
+    803
+   ],
+   "jp": "「ああ、すげえいいと思うよ、俺」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:000894",
+   "ptr": [
+    898
+   ],
+   "jp": "「そ、そうですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:0008AC",
+   "ptr": [
+    953
+   ],
+   "jp": "「うん……。その格好で座ったときとか、\n　太腿と腰のあたりのラインとか、\n　思わず振り返るってーか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:000910",
+   "ptr": [
+    1008
+   ],
+   "jp": "「我が王……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:000920",
+   "ptr": [
+    1103
+   ],
+   "jp": "「フフ、ミトツダイラ？　魅力ある、って言ってるのよ？\n　その上で戦闘で強いとこ見せて、\n　格好いいって言わせてやればいいじゃない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:0009A4",
+   "ptr": [
+    1198
+   ],
+   "jp": "「え？　ああ、ネイトは格好良いよ。\n　だって俺を守ってくれる騎士だもん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:0009F0",
+   "ptr": [
+    1253
+   ],
+   "jp": "「──我が王、持ち上げすぎですわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:000A14",
+   "ptr": [
+    1288
+   ],
+   "jp": "「いいんだよ、その分、俺もしっかりしねえとな、\n　って思えるし。オメエが俺を持ち上げてる訳な？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:000A78",
+   "ptr": [
+    1323
+   ],
+   "jp": "「ともあれここで強化が成った、って訳だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:000AA4",
+   "ptr": [
+    1358
+   ],
+   "jp": "「これからもいろいろあって、メゲるかもしんねえけど、\n　そのときゃ俺がいるから頼──、\n　話を聞くくらいはして下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:000B1C",
+   "ptr": [
+    1413
+   ],
+   "jp": "「……どうしてそう、予防線を張りますの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:000B48",
+   "ptr": [
+    1468
+   ],
+   "jp": "「まあいいですわ。ここから先、全力を尽くしていく\n　準備が出来たと言うことで、改めて、騎士として心を\n　前に向けて行きたいですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_08.bin:000BCC",
+   "ptr": [
+    1503
+   ],
+   "jp": "「──皆様、我が王、\n　これからも宜しくお願いいたしますわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

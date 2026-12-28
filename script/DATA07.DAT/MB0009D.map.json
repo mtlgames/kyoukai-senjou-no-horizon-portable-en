@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0009D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0009D.map:000020",
+   "ptr": [],
+   "jp": "堺究極ボス\"集まれ草原好き\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0009D.map:000060",
+   "ptr": [],
+   "jp": "「堺周辺のステップ地帯に、\\n　最近は大型の妖物が出現するようになった。\\n　早期の退去を御願いしたい。\\n　なお、最後にはミドルエリアのリザードが\\n　控えている」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A031_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:000264",
+   "ptr": [
+    43
+   ],
+   "jp": "M30",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:000268",
+   "ptr": [
+    73
+   ],
+   "jp": "BG16_198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:000274",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:000280",
+   "ptr": [
+    198
+   ],
+   "jp": "ev16_203_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:00028C",
+   "ptr": [
+    233
+   ],
+   "jp": "VC042_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:00029C",
+   "ptr": [
+    253,
+    303,
+    403
+   ],
+   "jp": "○ベ屋",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:0002A4",
+   "ptr": [
+    268
+   ],
+   "jp": "「じゃ、シロ君が時間稼いでいる間に、\n　今回の通商会談の要点をまとめよっか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:0002F4",
+   "ptr": [
+    283
+   ],
+   "jp": "VC042_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:000304",
+   "ptr": [
+    318
+   ],
+   "jp": "「今、武蔵には、\n　三河で仕入れた食肉が二〇〇〇トンあるの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:000344",
+   "ptr": [
+    333
+   ],
+   "jp": "VC014_000870",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:000354",
+   "ptr": [
+    353
+   ],
+   "jp": "あさま",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:00035C",
+   "ptr": [
+    368
+   ],
+   "jp": "「二〇〇〇トン！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:000374",
+   "ptr": [
+    383
+   ],
+   "jp": "VC042_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:000384",
+   "ptr": [
+    418
+   ],
+   "jp": "「そう。ちょうど、英国が一月で消費する量ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:0003B4",
+   "ptr": [
+    433
+   ],
+   "jp": "VC011_000360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:0003C4",
+   "ptr": [
+    453
+   ],
+   "jp": "煙草女",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:0003CC",
+   "ptr": [
+    468
+   ],
+   "jp": "「ちょっと待ちな。\n　三河って、あれからどんだけ経ったと\n　思ってるんだい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:000418",
+   "ptr": [
+    483
+   ],
+   "jp": "VC039_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:000428",
+   "ptr": [
+    503,
+    553
+   ],
+   "jp": "ヨシナオ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:000434",
+   "ptr": [
+    518
+   ],
+   "jp": "「Jud.、術式も含めた冷蔵保存でも、\n　あと二週間ほどが限界だろうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:00047C",
+   "ptr": [
+    533
+   ],
+   "jp": "VC039_000340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A031_00_0_00.bin:00048C",
+   "ptr": [
+    568
+   ],
+   "jp": "「味は別として、期限の迫った肉など、\n　高くは売れまい。\n　さて、この商談、どうまとめるのか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

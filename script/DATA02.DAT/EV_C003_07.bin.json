@@ -1,0 +1,338 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C003_07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:00048C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:000490",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:00049C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:0004A8",
+   "ptr": [
+    303,
+    373,
+    498,
+    623,
+    658,
+    693,
+    728,
+    818,
+    853,
+    888,
+    1048
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:0004B0",
+   "ptr": [
+    318
+   ],
+   "jp": "「正純、……正純は侍になったことについて、\n　何か理由は？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:0004F0",
+   "ptr": [
+    338,
+    428,
+    463,
+    553,
+    588,
+    783,
+    923,
+    978,
+    1013,
+    1103
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:0004F8",
+   "ptr": [
+    353
+   ],
+   "jp": "「理由？　交渉役ではあるけど、戦闘系でも役に立って\n　おきたいとか、有用な技術が得られるならそれに\n　超したことはないとか、そんな感じだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:000584",
+   "ptr": [
+    388
+   ],
+   "jp": "「成程。拙者が見たところ、そのくらいの強さに\n　なれば一線を張ってもよかろうかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:0005D8",
+   "ptr": [
+    443
+   ],
+   "jp": "「へえ、そっか、\n　その程度には役立てるようになってるのか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:00061C",
+   "ptr": [
+    478
+   ],
+   "jp": "「何というか、不思議だなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:00063C",
+   "ptr": [
+    513
+   ],
+   "jp": "「何がで御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:000654",
+   "ptr": [
+    568
+   ],
+   "jp": "「こういうのって、昔は、\n　二代しか出来ない事だと思ってたよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:000694",
+   "ptr": [
+    603
+   ],
+   "jp": "「無論、\n　私が二代には足下にも及んでいないのは確かでさ。\n　つまり、まあ、スタイルの話ではあるけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:0006FC",
+   "ptr": [
+    638
+   ],
+   "jp": "「──正純」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:00070C",
+   "ptr": [
+    673
+   ],
+   "jp": "「……正純は、基本、学生で御座ろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:000734",
+   "ptr": [
+    708
+   ],
+   "jp": "「今の時代、学生は何にでもなれるものと聞く」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:000764",
+   "ptr": [
+    743
+   ],
+   "jp": "「拙者も学生ではあるが、どちらかというと侍寄り、\n　それに比べると、\n　正純は拙者より多くの道を持っているかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:0007D4",
+   "ptr": [
+    798
+   ],
+   "jp": "「そういうものかなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:0007F0",
+   "ptr": [
+    833
+   ],
+   "jp": "「Jud.、\n　侍の道も学生主体の正純にとっては\n　道の一つで御座ろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:000834",
+   "ptr": [
+    868
+   ],
+   "jp": "「いろいろなものを経て、\n　やがてはスーパー学生になったり」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:000874",
+   "ptr": [
+    903
+   ],
+   "jp": "「更にそれを経てメガ侍とかサターン工士とか\n　ドリーム騎士などになっていくのがよかろうと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:0008D0",
+   "ptr": [
+    938
+   ],
+   "jp": "「最後は長持ちしそうだけど\n　細々になりそうだなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:00090C",
+   "ptr": [
+    993
+   ],
+   "jp": "「まあいい、ともあれいろいろな意味で、\n　自分を長く続けていった方が勝ちか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:00095C",
+   "ptr": [
+    1028
+   ],
+   "jp": "「今は二代も近しいし、\n　侍でいろいろ勉強させて貰って、というところだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:0009A8",
+   "ptr": [
+    1063
+   ],
+   "jp": "「勉強好きは昔からで御座るなあ、正純」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_07.bin:0009D0",
+   "ptr": [
+    1118
+   ],
+   "jp": "「ああ、その通りに。\n　──これからも宜しく頼むぞ、二代」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

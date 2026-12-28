@@ -1,0 +1,139 @@
+{
+ "sources": [
+  "DATA03.DAT/message_f.tbl"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/message_f.tbl:00011A",
+   "ptr": [
+    116
+   ],
+   "jp": "攻撃フェーズサイドの行動",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_f.tbl:000135",
+   "ptr": [
+    132
+   ],
+   "jp": "恐怖の影響で、何もしないしか選べない！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_f.tbl:00015E",
+   "ptr": [
+    148
+   ],
+   "jp": "マヒの影響で、何もしないしか選べない！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_f.tbl:000187",
+   "ptr": [
+    164
+   ],
+   "jp": "戦闘不能のため、動けません！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_f.tbl:0001A6",
+   "ptr": [
+    180
+   ],
+   "jp": "石化のため、動けません！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_f.tbl:0001C1",
+   "ptr": [
+    196
+   ],
+   "jp": "姿勢制御・防御の影響で、何もしないしか選べない！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_f.tbl:0001F4",
+   "ptr": [
+    212
+   ],
+   "jp": "混乱の影響で、ランダムで選ばれたスキルしか選べない！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_f.tbl:00022B",
+   "ptr": [
+    228
+   ],
+   "jp": "睡魔の影響で、何もしないしか選べない！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_f.tbl:000254",
+   "ptr": [
+    244
+   ],
+   "jp": "威圧の影響で、何もしないしか選べない！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_f.tbl:00027D",
+   "ptr": [
+    260
+   ],
+   "jp": "脱力の影響で、攻撃力が低下しています！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/message_f.tbl:0002A7",
+   "ptr": [
+    276
+   ],
+   "jp": "挑発の影響で、防御力が低下しています！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

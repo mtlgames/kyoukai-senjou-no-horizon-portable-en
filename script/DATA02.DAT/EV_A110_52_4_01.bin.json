@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_52_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_52_4_01.bin:000210",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_52_4_01.bin:000214",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_52_4_01.bin:000220",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_52_4_01.bin:00022C",
+   "ptr": [
+    303
+   ],
+   "jp": "“浅草”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_52_4_01.bin:000238",
+   "ptr": [
+    318
+   ],
+   "jp": "「──成程、こちらの欠点など把握が出来ました。\n　以後、勉強して出直したいと判断します。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_52_4_01.bin:0002A0",
+   "ptr": [
+    338,
+    373
+   ],
+   "jp": "“青梅”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_52_4_01.bin:0002AC",
+   "ptr": [
+    353
+   ],
+   "jp": "「精度と威力と速度、艦長の個人能力が\n　繰艦の把握の幅を広げますからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_52_4_01.bin:0002F8",
+   "ptr": [
+    388
+   ],
+   "jp": "「今後もまた御相手を宜しくお願いいたします。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_52_4_01.bin:000334",
+   "ptr": [
+    468
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_52_4_01.bin:000344",
+   "ptr": [
+    483
+   ],
+   "jp": "「──ハイ、そんな感じね。じゃあ皆、今日は有り難う。\n　武蔵の運航に関わることだしね。\n　帰って一息入れて頂戴」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

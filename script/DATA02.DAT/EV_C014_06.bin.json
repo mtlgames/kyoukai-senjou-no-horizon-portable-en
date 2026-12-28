@@ -1,0 +1,362 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C014_06.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000618",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:00061C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_022",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000628",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000634",
+   "ptr": [
+    303,
+    468,
+    1003,
+    1148,
+    1183
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:00063C",
+   "ptr": [
+    318
+   ],
+   "jp": "「久しぶりの三河よー！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000658",
+   "ptr": [
+    338,
+    563,
+    598,
+    633,
+    798,
+    853,
+    1058,
+    1113,
+    1238,
+    1443,
+    1498
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000660",
+   "ptr": [
+    353
+   ],
+   "jp": "「何だか、随分と変わっちゃいましたねー……。\n　一年前とはえらい違いです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:0006AC",
+   "ptr": [
+    433,
+    728,
+    763,
+    908,
+    1333,
+    1388
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:0006BC",
+   "ptr": [
+    448
+   ],
+   "jp": "「確かに……。一年前は人払いがあっても、\n　町は自動人形達が保っていて、新名古屋城もあって、\n　というところでしたから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000734",
+   "ptr": [
+    483
+   ],
+   "jp": "「一年前の雅楽祭の時、隠竜とか出現したけど、\n　あれって、三河の地脈炉の影響で生まれた地脈の\n　淀みだったのかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:0007A8",
+   "ptr": [
+    578
+   ],
+   "jp": "「記録を見る限り、そういうことだと思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:0007D8",
+   "ptr": [
+    613
+   ],
+   "jp": "「三河に停泊したときに、そういうのの防護が\n　為されている武蔵を、その防護ごと怪異が\n　浸蝕しようとして、包んだんだろう、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000858",
+   "ptr": [
+    648
+   ],
+   "jp": "「うちの禊祓結界が強すぎて、\n　逆に正体が解らなくなってましたけど、\n　力がありすぎるのもまた難しいものですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:0008C8",
+   "ptr": [
+    743
+   ],
+   "jp": "「あらあら、でも、\n　それによって守られている訳ですから、\n　私達としては有り難いですわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000924",
+   "ptr": [
+    778
+   ],
+   "jp": "「大体、そういうことがあって、\n　あれだけ賑やかな時間が得られたんですもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000974",
+   "ptr": [
+    813
+   ],
+   "jp": "「……確かに、もの凄く賑やかでした」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:00099C",
+   "ptr": [
+    868
+   ],
+   "jp": "「非神刀が出たりデートで振り回されたり隠竜多量に\n　出たり怪異二体とか襲名者とかナイトとナルゼが\n　戦闘しまくりとか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000A18",
+   "ptr": [
+    923
+   ],
+   "jp": "「智！　智！\n　前向きに発想した方がいいですのよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000A50",
+   "ptr": [
+    1018
+   ],
+   "jp": "「そうね。変なことも多かったけど、\n　良かったことも多かったでしょ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000A98",
+   "ptr": [
+    1073
+   ],
+   "jp": "「え？　それは……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000AB0",
+   "ptr": [
+    1128
+   ],
+   "jp": "「ええ、まあ、それは……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000ACC",
+   "ptr": [
+    1163
+   ],
+   "jp": "「だったら良かったわね。──ほら、この三河、\n　一年前は春休みに来てたのよ？\n　その前に三年生の卒業に際した祭があって、ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000B48",
+   "ptr": [
+    1198
+   ],
+   "jp": "「そこで先輩達のバンド活動とか見て、\n　私達の“きみとあさまで”に繋がっていったのよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000BA4",
+   "ptr": [
+    1253
+   ],
+   "jp": "「今は私達が三年。……私達を見て、\n　同じようにしていく子達が、出てくるんでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000BFC",
+   "ptr": [
+    1348
+   ],
+   "jp": "「さあ、どうでしょう？　でも、私達の活動も、\n　折を見て続けていきたいですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000C50",
+   "ptr": [
+    1403
+   ],
+   "jp": "「始めは大騒ぎでしたけど、\n　今後もそうなるといいですわ、と、そんな\n　馬鹿なことを考えたりもしますのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000CBC",
+   "ptr": [
+    1458
+   ],
+   "jp": "「まあ、それはそこそこに、でも……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_06.bin:000CE4",
+   "ptr": [
+    1513
+   ],
+   "jp": "「んー。何かホント、動きたくなっちゃいますね。\n　──機会見て、頑張ろうと、そう思います。ええ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

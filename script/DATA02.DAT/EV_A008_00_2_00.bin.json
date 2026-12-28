@@ -1,0 +1,288 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A008_00_2_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:000454",
+   "ptr": [
+    68
+   ],
+   "jp": "BG11_118",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:000460",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:00046C",
+   "ptr": [
+    173
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:000474",
+   "ptr": [
+    208,
+    908
+   ],
+   "jp": "Tf024_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:000480",
+   "ptr": [
+    323
+   ],
+   "jp": "VC024_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:000490",
+   "ptr": [
+    343,
+    983
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:00049C",
+   "ptr": [
+    358
+   ],
+   "jp": "『浅間様、よろしくお願いいたします。──以上』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:0004CC",
+   "ptr": [
+    438
+   ],
+   "jp": "M28",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:0004D0",
+   "ptr": [
+    453
+   ],
+   "jp": "VC014_000620",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:0004E0",
+   "ptr": [
+    473,
+    763,
+    813
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:0004E8",
+   "ptr": [
+    488
+   ],
+   "jp": "「浅間神社は、\n　武蔵を守るために、その力を使用します」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:000524",
+   "ptr": [
+    553
+   ],
+   "jp": "SE220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:00052C",
+   "ptr": [
+    693
+   ],
+   "jp": "VC503_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:00053C",
+   "ptr": [
+    713,
+    863
+   ],
+   "jp": "ハナミ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:000544",
+   "ptr": [
+    728
+   ],
+   "jp": "「位置関係、禊ぎ終了―」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:000560",
+   "ptr": [
+    743
+   ],
+   "jp": "VC014_000630",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:000570",
+   "ptr": [
+    778
+   ],
+   "jp": "「白砂代座“梅椿”――接続」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:000590",
+   "ptr": [
+    793
+   ],
+   "jp": "VC014_000640",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:0005A0",
+   "ptr": [
+    828
+   ],
+   "jp": "「五百メートルあたり二排気使用。確定して」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:0005CC",
+   "ptr": [
+    843
+   ],
+   "jp": "VC503_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:0005DC",
+   "ptr": [
+    878
+   ],
+   "jp": "「拍手」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:0005E8",
+   "ptr": [
+    963
+   ],
+   "jp": "VC024_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_00.bin:0005F8",
+   "ptr": [
+    998
+   ],
+   "jp": "『浅間様、敵艦より砲撃来ます。──以上』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

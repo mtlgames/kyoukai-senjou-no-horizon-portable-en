@@ -1,0 +1,338 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C014_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000464",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000468",
+   "ptr": [
+    73
+   ],
+   "jp": "BG22_222",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000474",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000480",
+   "ptr": [
+    303,
+    373,
+    408,
+    548,
+    653,
+    723,
+    813,
+    848,
+    993
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000488",
+   "ptr": [
+    318
+   ],
+   "jp": "「──というわけで、弓矢など射撃武器が一〇個単位\n　生産できました。一応、浅間神社の倉庫に収めて\n　禊祓クリーニング中です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000504",
+   "ptr": [
+    338,
+    443,
+    478,
+    513,
+    583,
+    618,
+    688,
+    758,
+    903,
+    938,
+    1028,
+    1063
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000510",
+   "ptr": [
+    353
+   ],
+   "jp": "「Jud.、有り難う御座います。当艦にとって必要\n　なのは遠距離射撃の武器で、それならば学生も多くが\n　使用可能と判断出来ます。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000598",
+   "ptr": [
+    388
+   ],
+   "jp": "「はい。三河での対空防御でも、有用でしたから。\n　私達が使用するのとは別で、\n　防空装備としても貸与出来ると思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000610",
+   "ptr": [
+    423
+   ],
+   "jp": "「──作って売った装備って、\n　分解リサイクルじゃなくて、\n　そんな風に用いられてるんですよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000674",
+   "ptr": [
+    458
+   ],
+   "jp": "「Jud.、そうですね。\n　警護隊や従士隊を始めとした皆様に\n　供出しております」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:0006C4",
+   "ptr": [
+    493
+   ],
+   "jp": "「なので、数はあった方がいい、\n　というのが私どもの判断です。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000710",
+   "ptr": [
+    528
+   ],
+   "jp": "「それに、浅間様としても、\n　射撃武器の充実は嬉しいものかと。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:00075C",
+   "ptr": [
+    563
+   ],
+   "jp": "「あー……、微妙に語弊があるように思いますけど、\n　まあ、得意武器ではありますからね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:0007B8",
+   "ptr": [
+    598
+   ],
+   "jp": "「ともあれ、\n　浅間様には武蔵全艦御世話になっております」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:0007F4",
+   "ptr": [
+    633
+   ],
+   "jp": "「他皆様も、同様かと思いますが、\n　今後も宜しくお願いいたします。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000844",
+   "ptr": [
+    668
+   ],
+   "jp": "「あ、こちらこそ、今後とも宜しくお願いいたします。\n　──トーリ君や喜美達が迷惑掛けてると思いますけど、\n　こっちでフォローしますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:0008CC",
+   "ptr": [
+    703
+   ],
+   "jp": "「あのあたりの方達による多大な負担……、\n　浅間様はよく凌がれますね。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000920",
+   "ptr": [
+    738
+   ],
+   "jp": "「あ、いえいえ、昔からなんで慣れてますから。\n　トーリ君達も“世話になってる”とか、\n　そんな感じじゃないですし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000994",
+   "ptr": [
+    773
+   ],
+   "jp": "「？　──浅間様の一方的な損では？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:0009BC",
+   "ptr": [
+    828
+   ],
+   "jp": "「腹に据えかねることもありますけど、\n　ちゃんと叱られてくれますし、\n　それに、仕事ばかりの生活にならずに済みますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000A34",
+   "ptr": [
+    863
+   ],
+   "jp": "「誰かと個人的な付き合いをすることで、\n　ああ、私はフツーの生活してるんだな、\n　って思う事、ありません？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000AA0",
+   "ptr": [
+    918
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000AB0",
+   "ptr": [
+    953
+   ],
+   "jp": "「……Jud.、確かに。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000AD0",
+   "ptr": [
+    1008
+   ],
+   "jp": "「ですよね？　酒井学長とか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000AF0",
+   "ptr": [
+    1043
+   ],
+   "jp": "「以上、と言いました。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_04.bin:000B14",
+   "ptr": [
+    1078
+   ],
+   "jp": "「ともあれ浅間様の現状はよく理解出来ました。\n　尚更、というわけではありませんが、\n　これからも宜しくお願いいたします。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

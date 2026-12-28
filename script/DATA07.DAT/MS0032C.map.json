@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0032C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0032C.map:000020",
+   "ptr": [],
+   "jp": "ドレイク対ナルゼ",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0032C.map:000060",
+   "ptr": [],
+   "jp": "「ナイトと離ればなれになったナルゼは、英国の\\n　航空戦力の長であるドレイクから、戦闘前に\\n　ある情報を聞く。それはミトツダイラの出自に\\n　関わるものであった。\\n　その話の後、二人は戦闘を開始するが……」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

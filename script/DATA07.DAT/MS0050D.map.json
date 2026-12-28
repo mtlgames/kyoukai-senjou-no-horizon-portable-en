@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0050D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0050D.map:000020",
+   "ptr": [],
+   "jp": "王賜剣",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0050D.map:000060",
+   "ptr": [],
+   "jp": "「告白を終え、英国を去ることに決めた\\n　点蔵達の前に、エリザベスが現れる。\\n　彼女は王賜剣を用い、点蔵達を消しに掛かるが、\\n　点蔵はそれを勝負と見据える」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

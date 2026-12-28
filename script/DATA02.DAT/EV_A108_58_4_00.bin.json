@@ -1,0 +1,154 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A108_58_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_00.bin:0002D4",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_00.bin:0002D8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_00.bin:0002E4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_00.bin:0002F0",
+   "ptr": [
+    243,
+    278,
+    493,
+    663
+   ],
+   "jp": "セグンド",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_00.bin:0002FC",
+   "ptr": [
+    258
+   ],
+   "jp": "「ああ、よく来てくれたね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_00.bin:000318",
+   "ptr": [
+    293
+   ],
+   "jp": "「正直、サン・マルティンは僕には勿体ないんだが、\n　あるなら使いこなしたくてね。\n　──相手をちょっと頼むよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_00.bin:000388",
+   "ptr": [
+    438
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_00.bin:00038C",
+   "ptr": [
+    453
+   ],
+   "jp": "「……総長、相変わらずの卑下っぷりですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_00.bin:0003B8",
+   "ptr": [
+    508
+   ],
+   "jp": "「はは、そう言ってくれる誾君がいなくなったのは、\n　少し寂しいね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_00.bin:0003FC",
+   "ptr": [
+    628
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_00.bin:000404",
+   "ptr": [
+    643
+   ],
+   "jp": "「ははは、──総長、お久しぶりです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_58_4_00.bin:00042C",
+   "ptr": [
+    678
+   ],
+   "jp": "「うん、健在なようだね。──今日は一つ頼むよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

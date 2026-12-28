@@ -1,0 +1,334 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C009_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:0005C0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:0005C4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:0005D0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:0005DC",
+   "ptr": [
+    263,
+    318,
+    468,
+    538,
+    688,
+    818,
+    908,
+    998,
+    1033,
+    1088
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:0005E4",
+   "ptr": [
+    278,
+    1013
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:0005F4",
+   "ptr": [
+    333
+   ],
+   "jp": "「あ──……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:000604",
+   "ptr": [
+    413,
+    503,
+    783,
+    853,
+    943,
+    1143
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:00060C",
+   "ptr": [
+    428
+   ],
+   "jp": "「ど、どしたのガっちゃん？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:00062C",
+   "ptr": [
+    483
+   ],
+   "jp": "「え？\n　ああ、ほら、アルマダ海戦で機鳳落とした戦闘。\n　記録確認の計測類をさっき貰ってきたじゃない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:000694",
+   "ptr": [
+    518
+   ],
+   "jp": "「うんうん、きたよねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:0006B0",
+   "ptr": [
+    553
+   ],
+   "jp": "「それ見てたら、あー、コレ、\n　実際は結構昔の事なのよね、って思って。\n　何だかドっと来ちゃった」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:000714",
+   "ptr": [
+    633
+   ],
+   "jp": "御広敷",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:00071C",
+   "ptr": [
+    648
+   ],
+   "jp": "「何かババアがババアくさいことを言ってますね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:000750",
+   "ptr": [
+    703
+   ],
+   "jp": "「はあ？\n　子供のようにして同人誌に放り込んで欲しいの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:00078C",
+   "ptr": [
+    798
+   ],
+   "jp": "「えーと、ガっちゃんちょっと落ち着こう。\n　──つまりアレだよね？　いろいろ頑張ったのを、\n　ようやく実感したって感じ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:000808",
+   "ptr": [
+    833
+   ],
+   "jp": "「そういうことになるのかしら。\n　ホント、いろいろあったわねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:000850",
+   "ptr": [
+    868
+   ],
+   "jp": "「Jud.、だったらいいんだよ、ガっちゃん。\n　それでいいの。絶対いいの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:000898",
+   "ptr": [
+    923
+   ],
+   "jp": "「そう？　どういう風にいいの？\n　あんだけ回りに迷惑掛けておいて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:0008DC",
+   "ptr": [
+    958
+   ],
+   "jp": "「空回りとかあったかもしれないけど、頑張ってたって\n　ことだから。ようやくそれが今、自分で解ったって\n　ことなんだよ。ドっと疲れが来たっていうのは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:000970",
+   "ptr": [
+    1048
+   ],
+   "jp": "「やだ、泣けてきちゃうじゃない。\n　自分のことだから泣かないけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:0009B4",
+   "ptr": [
+    1103
+   ],
+   "jp": "「……でも、そうやって思い出してみると、\n　喜美のトルネードビンタは、あれ、\n　あそこまですることなかったんじゃないかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:000A30",
+   "ptr": [
+    1158
+   ],
+   "jp": "「いやあ、喜美ちゃんだし……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:000A50",
+   "ptr": [
+    1378
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:000A58",
+   "ptr": [
+    1393
+   ],
+   "jp": "「いい話ね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:000A6C",
+   "ptr": [
+    1413
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_02.bin:000A7C",
+   "ptr": [
+    1428
+   ],
+   "jp": "「な、何だか強引にそうしようとしてませんの！？\n　喜美！　喜美！　こっちの目を見て話なさい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

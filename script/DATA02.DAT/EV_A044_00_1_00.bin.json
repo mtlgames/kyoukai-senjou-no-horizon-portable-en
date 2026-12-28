@@ -1,0 +1,338 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A044_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:000724",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:000728",
+   "ptr": [
+    73
+   ],
+   "jp": "BG24_042",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:000734",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:000740",
+   "ptr": [
+    298
+   ],
+   "jp": "VC082_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:000750",
+   "ptr": [
+    318,
+    733,
+    1668,
+    1718
+   ],
+   "jp": "セシル",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:000758",
+   "ptr": [
+    333
+   ],
+   "jp": "「まけないのー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:00076C",
+   "ptr": [
+    348
+   ],
+   "jp": "SE063",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:000774",
+   "ptr": [
+    428
+   ],
+   "jp": "VC017_000730",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:000784",
+   "ptr": [
+    448,
+    1043,
+    1333,
+    1618,
+    1768
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:00078C",
+   "ptr": [
+    463
+   ],
+   "jp": "「ええ、私は負けない人が好きよ。\n　そして負けない私が最高に素敵！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:0007D4",
+   "ptr": [
+    638
+   ],
+   "jp": "ev24_049_02_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:0007E4",
+   "ptr": [
+    673
+   ],
+   "jp": "ev24_049_02_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:0007F4",
+   "ptr": [
+    713
+   ],
+   "jp": "VC082_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:000804",
+   "ptr": [
+    748
+   ],
+   "jp": "「なんで、つぶれないのー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:000820",
+   "ptr": [
+    763
+   ],
+   "jp": "SE279",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:000828",
+   "ptr": [
+    1023
+   ],
+   "jp": "VC017_000740",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:000838",
+   "ptr": [
+    1058
+   ],
+   "jp": "「フフ、花はね、どんなに厳しいところにいても、\n　潰れないのよ。雪や土砂が上に積もろうとも、\n　春になればまた太陽に向かって咲くの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:0008BC",
+   "ptr": [
+    1313
+   ],
+   "jp": "VC017_000750",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:0008CC",
+   "ptr": [
+    1348
+   ],
+   "jp": "「だからそうして咲く花を、人はこう評するのよ。\n　『咲き誇る』ってね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:000918",
+   "ptr": [
+    1598
+   ],
+   "jp": "VC017_000760",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:000928",
+   "ptr": [
+    1633
+   ],
+   "jp": "「さあ、どうかしら？　アンタ、相当にいい女だから\n　教えてあげる。私の今のステップ、\n　鼓動の響きは誰にだってあるんだって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:0009A4",
+   "ptr": [
+    1648
+   ],
+   "jp": "VC082_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:0009B4",
+   "ptr": [
+    1683
+   ],
+   "jp": "「誰にでも…！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:0009C8",
+   "ptr": [
+    1698
+   ],
+   "jp": "VC082_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:0009D8",
+   "ptr": [
+    1733
+   ],
+   "jp": "（私や、ダッドリーや、妖精女王にも！？）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:000A04",
+   "ptr": [
+    1748
+   ],
+   "jp": "VC017_000770",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_00.bin:000A14",
+   "ptr": [
+    1783
+   ],
+   "jp": "「ええ、そうよ。皆、常に踊ってるのよ。\n　ずっと、一緒にね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

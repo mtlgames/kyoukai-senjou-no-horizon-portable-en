@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_00_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_00_4_01.bin:000168",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_00_4_01.bin:00016C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_054r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_00_4_01.bin:000178",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_00_4_01.bin:000184",
+   "ptr": [
+    243,
+    298
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_00_4_01.bin:000194",
+   "ptr": [
+    258
+   ],
+   "jp": "「よっしお疲れ様！\n　これ、昔に先生もよくやってたのよね。\n　おかげでバトリング系は気合い入っちゃって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_00_4_01.bin:0001FC",
+   "ptr": [
+    313
+   ],
+   "jp": "「ともあれよくやったわ。\n　報償もって皆で遊んで来なさい。楽しくね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

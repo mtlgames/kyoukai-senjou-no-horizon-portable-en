@@ -1,0 +1,202 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A029_00_2_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A029_00_2_00.bin:0003A0",
+   "ptr": [
+    43
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_2_00.bin:0003A4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG15_259",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_2_00.bin:0003B0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_2_00.bin:0003BC",
+   "ptr": [
+    303,
+    718,
+    868
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_2_00.bin:0003C4",
+   "ptr": [
+    318
+   ],
+   "jp": "「さて、そういうわけで、昨夜に灯火信号を\n　送ったところ、武蔵側からも反応が御座った。\n　今回からは、通話を狙ってみるで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_2_00.bin:000444",
+   "ptr": [
+    338,
+    833
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_2_00.bin:00044C",
+   "ptr": [
+    353
+   ],
+   "jp": "「通神……、では御座らぬな？\n　信号による会話に御座るか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_2_00.bin:000488",
+   "ptr": [
+    433
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_2_00.bin:000490",
+   "ptr": [
+    448
+   ],
+   "jp": "「航空関係やってると、\n　そういう通信方法は必修だからね。\n　ミトっつぁんも、総長連合で憶えたっしょ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_2_00.bin:0004F8",
+   "ptr": [
+    528
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_2_00.bin:000508",
+   "ptr": [
+    543
+   ],
+   "jp": "「面倒だから音符化して憶えましたわ。\n　おかげでちょっと変なリズムついてますけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_2_00.bin:00055C",
+   "ptr": [
+    623
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_2_00.bin:000564",
+   "ptr": [
+    638
+   ],
+   "jp": "「総長連合の方はそういうのも憶えるのか……。\n　結構、差があるもんだな、生徒会側と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_2_00.bin:0005BC",
+   "ptr": [
+    733
+   ],
+   "jp": "「まあ、それら基本信号と、自分ら忍者用のものなど、\n　いろいろ試してみるで御座るよ。\n　──では、行くで御座るよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_2_00.bin:000630",
+   "ptr": [
+    848
+   ],
+   "jp": "「ヤアアアアアアッッホオオ──！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A029_00_2_00.bin:000658",
+   "ptr": [
+    883
+   ],
+   "jp": "「違う！　違うで御座るよ二代殿！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

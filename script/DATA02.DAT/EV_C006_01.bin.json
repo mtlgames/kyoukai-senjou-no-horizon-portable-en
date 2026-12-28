@@ -1,0 +1,265 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C006_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:000468",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:00046C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:000478",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:000484",
+   "ptr": [
+    303,
+    393,
+    448,
+    918,
+    1068
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:00048C",
+   "ptr": [
+    318
+   ],
+   "jp": "「学生から忍者に転職。\n　……自分、元々忍者で御座った筈が、\n　微妙な違和感を得るで御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:0004EC",
+   "ptr": [
+    338,
+    1013
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:0004F4",
+   "ptr": [
+    353
+   ],
+   "jp": "「は？　そりゃあオメエが\n　忍者として偽物だったって\n　ことだろYO……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:00053C",
+   "ptr": [
+    408
+   ],
+   "jp": "「……またトーリ殿が\n　そういうクリティカルな事を\n　言い出したで御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:000588",
+   "ptr": [
+    463
+   ],
+   "jp": "「他の皆も、結構そういう\n　クリティカルなの多いから、\n　気をつけた方がいいかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:0005DC",
+   "ptr": [
+    543,
+    578
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:0005E4",
+   "ptr": [
+    558
+   ],
+   "jp": "「まあ、確かに拙者も侍だが、\n　侍の衣装だとまた全然違う格好に\n　なるもので御座るしなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:000640",
+   "ptr": [
+    593
+   ],
+   "jp": "「ただまあ、拙者、あまり侍である事を\n　主張しないため、あまりダメージには\n　ならないものかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:0006A0",
+   "ptr": [
+    673
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:0006B0",
+   "ptr": [
+    688
+   ],
+   "jp": "「私も、騎士を名乗ってますけど、\n　スタイル変更だと聖騎士ですので、\n　変更に違和はありませんわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:000714",
+   "ptr": [
+    768
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:00071C",
+   "ptr": [
+    783
+   ],
+   "jp": "「ちなみにナイちゃんとガっちゃんは\n　魔女服が専用だから衣装替えても\n　違和感ないかなー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:000778",
+   "ptr": [
+    863
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:000780",
+   "ptr": [
+    878
+   ],
+   "jp": "「私も、巫女服だと専用品になるので、\n　やっぱり違和感ないですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:0007C4",
+   "ptr": [
+    933
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:0007D4",
+   "ptr": [
+    1028
+   ],
+   "jp": "「テンゾー。\n　違和感ダメージあるの、\n　オメエだけじゃね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_01.bin:000814",
+   "ptr": [
+    1083
+   ],
+   "jp": "「また！　またそういうこと！\n　すぐに言うで御座るなこの男！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

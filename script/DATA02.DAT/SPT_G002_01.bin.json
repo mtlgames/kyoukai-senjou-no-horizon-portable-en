@@ -1,0 +1,870 @@
+{
+ "sources": [
+  "DATA02.DAT/SPT_G002_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:0017F4",
+   "ptr": [
+    1743,
+    1803,
+    1863,
+    1923,
+    1958,
+    2158,
+    2218,
+    2278,
+    2338,
+    2373,
+    2558,
+    2618,
+    2653,
+    2853,
+    2913,
+    2963,
+    3148,
+    3238,
+    3288,
+    3748,
+    4088,
+    4163,
+    4213,
+    4413,
+    4488,
+    4538,
+    4738,
+    4813,
+    4863,
+    5063,
+    5138,
+    5188,
+    5348,
+    5423,
+    5458,
+    5568,
+    5628,
+    5688,
+    5748,
+    5808,
+    5868,
+    5928,
+    5988,
+    6048,
+    6083
+   ],
+   "jp": "VC002_002210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001804",
+   "ptr": [
+    1758
+   ],
+   "jp": "「撤収です。\n　トーリ様、何処か行って悪さするつもりですね？\n　監視のためにも同道します」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001860",
+   "ptr": [
+    1818
+   ],
+   "jp": "「撤収です。\n　トーリ様、あまり悪い寄り道をせず\n　まっすぐお帰り下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:0018AC",
+   "ptr": [
+    1878
+   ],
+   "jp": "「撤収です。\n　トーリ様が悪さしないよう、\n　皆様、監視をお願いいたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:0018F8",
+   "ptr": [
+    1938
+   ],
+   "jp": "「撤収です。\n　トーリ様、黒藻の獣様をお願いいたします。\n　同じ方向の掃除なのだそうで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001950",
+   "ptr": [
+    1973
+   ],
+   "jp": "「撤収です。\n　トーリ様、青雷亭まで一緒に行きましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:00198C",
+   "ptr": [
+    1988
+   ],
+   "jp": "「ええ、店主様がお呼びです。\n　──逃げても無駄です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:0019C4",
+   "ptr": [
+    2173
+   ],
+   "jp": "「撤収です。\n　喜美様、図書室に行きませんか。\n　本を借りたいのです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001A0C",
+   "ptr": [
+    2233
+   ],
+   "jp": "「撤収です。\n　喜美様、ミトツダイラ様の店に行きませんか。\n　Jud.、皆で騒ぎたいのです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001A64",
+   "ptr": [
+    2293
+   ],
+   "jp": "「撤収です。\n　喜美様、青雷亭に行きませんか。\n　Jud.、今日は非番です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001AAC",
+   "ptr": [
+    2353
+   ],
+   "jp": "「撤収です。\n　喜美様、浅間神社に行きませんか。\n　Jud.、術式符を買っておきたいので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001B04",
+   "ptr": [
+    2388
+   ],
+   "jp": "「撤収です。\n　喜美様、鈴様の湯屋に行きませんか。\n　Jud.、皆と同じ時間を過ごしたいのです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001B60",
+   "ptr": [
+    2573
+   ],
+   "jp": "「撤収です。\n　正純様、図書室に行きませんか。\n　本のことを教えて欲しいのです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001BB0",
+   "ptr": [
+    2633
+   ],
+   "jp": "「撤収です。\n　正純様、青雷亭に来ませんか。\n　店主様が明日の朝食を渡しておきたいと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001C08",
+   "ptr": [
+    2668
+   ],
+   "jp": "「撤収です。\n　正純様、教導院で残業ですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001C38",
+   "ptr": [
+    2683
+   ],
+   "jp": "「お疲れ様です。後で皆様と食事をもって\n　やってきますので。\n　──いえいえ、迷惑とか、そんな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001C98",
+   "ptr": [
+    2868
+   ],
+   "jp": "「撤収です。\n　浅間様、浅間神社で契約関係の話を\n　お聞きしたいです。宜しいですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001CF0",
+   "ptr": [
+    2928
+   ],
+   "jp": "「撤収です。\n　浅間様、青雷亭に来ませんか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001D20",
+   "ptr": [
+    2943
+   ],
+   "jp": "「あ、皆様一緒で、いろいろと新型料理を……、\n　おやおや、いい顔ですな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001D6C",
+   "ptr": [
+    2978
+   ],
+   "jp": "「撤収です。\n　浅間様、ミトツダイラ様の焼き肉屋に行きませんか。\n　Jud.、いろいろと御相談を」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001DCC",
+   "ptr": [
+    3163
+   ],
+   "jp": "「撤収です。\n　ミトツダイラ様、浅間神社に行きませんか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001E08",
+   "ptr": [
+    3178
+   ],
+   "jp": "VC002_002300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001E18",
+   "ptr": [
+    3193
+   ],
+   "jp": "「Jud.、禊祓の泉で一風呂……、\n　一風呂違います。\n　まあ小綺麗にしたいところで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001E6C",
+   "ptr": [
+    3253,
+    3303,
+    3763,
+    4103,
+    4178,
+    4228,
+    4428,
+    4503,
+    4553,
+    4753,
+    4828,
+    4878,
+    5078,
+    5153,
+    5203,
+    5363
+   ],
+   "jp": "「撤収です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001E7C",
+   "ptr": [
+    3268
+   ],
+   "jp": "「ミトツダイラ様、青雷亭に来ませんか。\n　店主様が新しいルートで肉を仕入れようかと。\n　ちょっとそのテイスティングに」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001EF4",
+   "ptr": [
+    3318
+   ],
+   "jp": "「ミトツダイラ様、ミトツダイラ様の店に行けますか？\n　皆様と今日は一息を入れたいもので。\n　ええ、貴重品は先にしまっておいた方がいいかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001F80",
+   "ptr": [
+    3448
+   ],
+   "jp": "VC002_002220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001F90",
+   "ptr": [
+    3463
+   ],
+   "jp": "「撤収です。\n　無理せず帰ろうと思いますが、\n　皆様が騒ぐなら同道します」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001FDC",
+   "ptr": [
+    3508
+   ],
+   "jp": "VC002_002230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:001FEC",
+   "ptr": [
+    3523
+   ],
+   "jp": "「撤収です。\n　皆様今日はどちらへ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002014",
+   "ptr": [
+    3568
+   ],
+   "jp": "VC002_002240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002024",
+   "ptr": [
+    3583
+   ],
+   "jp": "「撤収です。\n　今日は青雷亭で仕事ですが、\n　来られる方は……、結構多いですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002074",
+   "ptr": [
+    3628
+   ],
+   "jp": "VC002_002250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002084",
+   "ptr": [
+    3643
+   ],
+   "jp": "「撤収です。今日は鈴様の湯屋で一息しようと\n　思いますが、来られる方は……、\n　そこの全裸は別にどうでもいいです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:0020F8",
+   "ptr": [
+    3688
+   ],
+   "jp": "VC002_002260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002108",
+   "ptr": [
+    3703
+   ],
+   "jp": "「撤収です。今日は夕食をミトツダイラ様の御店で\n　嗜もうと思いますが、皆様……、\n　あ、やっぱり来られますか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002178",
+   "ptr": [
+    3808
+   ],
+   "jp": "VC002_002270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002188",
+   "ptr": [
+    3823
+   ],
+   "jp": "「撤収です。今日は図書室で本を借りていこうと\n　思いますが、皆様……、\n　ついてこられるのは暇なのですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:0021F4",
+   "ptr": [
+    3868
+   ],
+   "jp": "VC002_002280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002204",
+   "ptr": [
+    3883
+   ],
+   "jp": "「撤収です。\n　今日は学食で夕食を済ませようかと思いますが、\n　皆様、どうしてついてこられますか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002268",
+   "ptr": [
+    3903
+   ],
+   "jp": "VC002_002290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002278",
+   "ptr": [
+    3918
+   ],
+   "jp": "「撤収です。\n　皆様、今日はまっすぐ帰りましょう。\n　まあ、集団下校になるわけですが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:0022D0",
+   "ptr": [
+    4118
+   ],
+   "jp": "「さて、トーリ様、今日は青雷亭で\n　夕食と行きましょう。\n　浅間様やミトツダイラ様、喜美様も一緒、ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:00233C",
+   "ptr": [
+    4193
+   ],
+   "jp": "「さて、トーリ様、今日はミトツダイラ様の店で\n　夕食と行きましょう。\n　浅間様やミトツダイラ様、喜美様も一緒、ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:0023B4",
+   "ptr": [
+    4243
+   ],
+   "jp": "「さて、トーリ様、今日は浅間様のところで\n　一息と行きましょう。\n　浅間様、他皆様、いろいろと宜しくお願いいたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:00242C",
+   "ptr": [
+    4443
+   ],
+   "jp": "「喜美様、お泊まり会のプロデュースを。\n　場所は喜美様の家ということで。\n　いろいろ騒げそうですねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002494",
+   "ptr": [
+    4518
+   ],
+   "jp": "「喜美様、今日はミトツダイラ様の家で\n　お泊まり会だそうで。\n　いろいろ楽しみですねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:0024EC",
+   "ptr": [
+    4568
+   ],
+   "jp": "「喜美様、今日は浅間様のところで\n　お泊まり会だそうで。\n　どうなりますかねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:00253C",
+   "ptr": [
+    4768
+   ],
+   "jp": "「浅間様、今日はお泊まり会で。\n　ええ、喜美様の家です。\n　用意をしていきますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002590",
+   "ptr": [
+    4843
+   ],
+   "jp": "「浅間様、今日はミトツダイラ様の家で\n　お泊まり会だそうで。\n　何を肴に盛り上がりますかねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:0025F0",
+   "ptr": [
+    4893
+   ],
+   "jp": "「浅間様、今日は浅間神社で\n　お泊まり会ですか。\n　禊祓エステなど、充実ですねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002644",
+   "ptr": [
+    5093
+   ],
+   "jp": "「ミトツダイラ様、今日はミトツダイラ様の\n　家でお泊まり会だそうで。\n　いろいろ覚悟した方がいいかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:0026AC",
+   "ptr": [
+    5168
+   ],
+   "jp": "「ミトツダイラ様、今日は喜美様の家で\n　お泊まり会だそうで。\n　カラオケなどもガンガン行きます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:00270C",
+   "ptr": [
+    5218
+   ],
+   "jp": "「ミトツダイラ様、今日は浅間様のところで\n　お泊まり会だそうで。\n　神道の食事は楽しみですねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:00276C",
+   "ptr": [
+    5378
+   ],
+   "jp": "「さて、今日は気分的に、\n　何処かでお泊まり会など行きたい\n　ところですねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:0027C0",
+   "ptr": [
+    5438
+   ],
+   "jp": "「撤収です。\n　……今日は何処かで夜通し騒ぐと？\n　Jud.、まあ、おつきあいいたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002818",
+   "ptr": [
+    5473
+   ],
+   "jp": "「撤収です。\n　……今日は何処かで食事としましょうか。\n　青雷亭も有りですねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002868",
+   "ptr": [
+    5583
+   ],
+   "jp": "「撤収です。\n　早く帰りましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:00288C",
+   "ptr": [
+    5643
+   ],
+   "jp": "「撤収です。\n　早く帰りませんか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:0028B0",
+   "ptr": [
+    5703
+   ],
+   "jp": "「撤収です。\n　長居は無用です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:0028D4",
+   "ptr": [
+    5763
+   ],
+   "jp": "「撤収です。\n　まっすぐ帰って寝るのが最良かと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002908",
+   "ptr": [
+    5823
+   ],
+   "jp": "「撤収です。\n　ホライゾン、青雷亭で仕事です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002938",
+   "ptr": [
+    5883
+   ],
+   "jp": "「撤収です。\n　皆様もこれから仕事ですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002964",
+   "ptr": [
+    5943
+   ],
+   "jp": "「撤収です。\n　ホライゾン、今日は図書室に寄っていこうかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:0029A4",
+   "ptr": [
+    6003
+   ],
+   "jp": "「撤収です。\n　家の片付けをせねば……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:0029D0",
+   "ptr": [
+    6063
+   ],
+   "jp": "「撤収です。\n　夕食に、何を買って帰りましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G002_01.bin:002A04",
+   "ptr": [
+    6098
+   ],
+   "jp": "「撤収です。\n　鈴様の湯屋に行ってから帰りですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0260C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0260C.map:000020",
+   "ptr": [],
+   "jp": "中州に取り残された人を救って！",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0260C.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで中州に取り残された人を\\n　救出に向かうことになりました。\\n　人命救助を頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

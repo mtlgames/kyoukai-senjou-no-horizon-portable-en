@@ -1,0 +1,167 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_72_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_00.bin:0002C8",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_00.bin:0002CC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_00.bin:0002D8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_00.bin:0002E4",
+   "ptr": [
+    243,
+    653
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_00.bin:0002F4",
+   "ptr": [
+    258
+   ],
+   "jp": "「──さて、IZUMOの戦闘シミュレータの方、\n　ミトツダイラがエントリーされたわね。\n　ミトツダイラとしては大丈夫なの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_00.bin:00036C",
+   "ptr": [
+    338,
+    373,
+    523
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_00.bin:00037C",
+   "ptr": [
+    353
+   ],
+   "jp": "「え？　ええ、IZUMOに降りなくても、\n　武蔵側から情報の提供は出来ましたもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_00.bin:0003CC",
+   "ptr": [
+    388
+   ],
+   "jp": "「私が訓練の御相手出来ないときなど、\n　有用して頂ければ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_00.bin:000408",
+   "ptr": [
+    468,
+    558
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_00.bin:000410",
+   "ptr": [
+    483
+   ],
+   "jp": "「ようし！　じゃあネイト、\n　ちょっと出来を見に行こうぜ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_00.bin:000450",
+   "ptr": [
+    538
+   ],
+   "jp": "「え！？　IZUMOにですの！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_00.bin:000470",
+   "ptr": [
+    573
+   ],
+   "jp": "「仕事の一環だからな。\n　とりあえず輸送艦でひとっ飛びしてこうぜ！\n　──お前らも！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_72_4_00.bin:0004C8",
+   "ptr": [
+    668
+   ],
+   "jp": "「はーいオッケー。\n　じゃあそういう流れで行ってみましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

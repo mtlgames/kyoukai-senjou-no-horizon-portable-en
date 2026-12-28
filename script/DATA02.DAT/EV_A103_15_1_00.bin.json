@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_15_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_15_1_00.bin:000154",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_1_00.bin:000158",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_1_00.bin:000164",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_1_00.bin:000170",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_1_00.bin:000180",
+   "ptr": [
+    258
+   ],
+   "jp": "「ハイ、下位ではクリスマス商戦の堺に\n　買い物に行くわよー。人の流れが凄いから、\n　ちゃんと買い出しミスらないようにね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_15_1_00.bin:0001FC",
+   "ptr": [
+    293
+   ],
+   "jp": "「──あ、一応は戦闘みたいに見えるけど、\n　そういう市場の祭だから気をつけてね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

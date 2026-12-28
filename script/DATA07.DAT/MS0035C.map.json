@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0035C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0035C.map:000020",
+   "ptr": [],
+   "jp": "二代対ウオルター",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0035C.map:000060",
+   "ptr": [],
+   "jp": "「二代は、外交役としてオクスフォードに赴いた\\n　鈴の護衛となっていた。\\n　折しも倫敦が騒がしくなる頃、二代もまた\\n　敵の気配を察知し、中庭で相対する。\\n　その相手はトランプの一番、\\n　ウオルターであった」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

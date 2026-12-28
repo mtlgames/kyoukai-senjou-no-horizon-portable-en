@@ -1,0 +1,387 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A009_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:000488",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:00048C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG11_222r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:000498",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:0004A4",
+   "ptr": [
+    298
+   ],
+   "jp": "VC062_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:0004B4",
+   "ptr": [
+    318,
+    608,
+    728,
+    848
+   ],
+   "jp": "ガリレオ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:0004C0",
+   "ptr": [
+    333
+   ],
+   "jp": "「砕いた？　天動説をか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:0004E0",
+   "ptr": [
+    348
+   ],
+   "jp": "VC013_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:0004F0",
+   "ptr": [
+    368,
+    418,
+    468,
+    518,
+    658,
+    778
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:0004F8",
+   "ptr": [
+    383
+   ],
+   "jp": "「ああ。\n　少なくともこの相対においては、砕かれたままだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:000534",
+   "ptr": [
+    398
+   ],
+   "jp": "VC013_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:000544",
+   "ptr": [
+    433
+   ],
+   "jp": "「創作術式“睦月”――完了」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:000564",
+   "ptr": [
+    448
+   ],
+   "jp": "VC013_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:000574",
+   "ptr": [
+    483
+   ],
+   "jp": "「言わなければ解らないようだから言ってやる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:0005A4",
+   "ptr": [
+    498
+   ],
+   "jp": "VC013_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:0005B4",
+   "ptr": [
+    533
+   ],
+   "jp": "「三発殴ってガリレオを倒せ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:0005D4",
+   "ptr": [
+    588
+   ],
+   "jp": "VC062_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:0005E4",
+   "ptr": [
+    623
+   ],
+   "jp": "（『天動説』も『地動説』も砕かれた。\n　だが、これは……、面白い！！）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:00062C",
+   "ptr": [
+    638
+   ],
+   "jp": "VC013_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:00063C",
+   "ptr": [
+    673
+   ],
+   "jp": "「アンタの思う天体は、\n　紙の上の平面的なもののようだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:000678",
+   "ptr": [
+    708
+   ],
+   "jp": "VC062_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:000688",
+   "ptr": [
+    743
+   ],
+   "jp": "「？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:000690",
+   "ptr": [
+    758
+   ],
+   "jp": "VC013_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:0006A0",
+   "ptr": [
+    793
+   ],
+   "jp": "「天体望遠鏡というのは、\n　真上を見ることが出来ないのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:0006E0",
+   "ptr": [
+    828
+   ],
+   "jp": "VC062_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:0006F0",
+   "ptr": [
+    863
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:0006F8",
+   "ptr": [
+    878
+   ],
+   "jp": "SE225a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:000700",
+   "ptr": [
+    943
+   ],
+   "jp": "ev11_275",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:00070C",
+   "ptr": [
+    998
+   ],
+   "jp": "VC007_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:00071C",
+   "ptr": [
+    1018
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:000728",
+   "ptr": [
+    1033
+   ],
+   "jp": "「異端ガリレオ、討ち取ったり！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_1_01.bin:00074C",
+   "ptr": [
+    1048
+   ],
+   "jp": "SE033",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

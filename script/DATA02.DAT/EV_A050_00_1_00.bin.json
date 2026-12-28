@@ -1,0 +1,224 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A050_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:0003FC",
+   "ptr": [
+    43
+   ],
+   "jp": "M28",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:000400",
+   "ptr": [
+    58
+   ],
+   "jp": "SE286",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:000408",
+   "ptr": [
+    108
+   ],
+   "jp": "BG26_357",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:000414",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:000420",
+   "ptr": [
+    233
+   ],
+   "jp": "ev26_345_03",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:00042C",
+   "ptr": [
+    268
+   ],
+   "jp": "VC017_000840",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:00043C",
+   "ptr": [
+    288,
+    938
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:000444",
+   "ptr": [
+    303
+   ],
+   "jp": "「リミット外していくわよ！\n　いい！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:000470",
+   "ptr": [
+    473
+   ],
+   "jp": "ev26_347_01_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:000480",
+   "ptr": [
+    508
+   ],
+   "jp": "ev26_347_01_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:000490",
+   "ptr": [
+    548
+   ],
+   "jp": "VC014_001230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:0004A0",
+   "ptr": [
+    568
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:0004A8",
+   "ptr": [
+    583
+   ],
+   "jp": "「あの喜美、一応この焚き火は奉納なんですけど･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:0004DC",
+   "ptr": [
+    733
+   ],
+   "jp": "VC010_000810",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:0004EC",
+   "ptr": [
+    753
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:0004FC",
+   "ptr": [
+    768
+   ],
+   "jp": "「しかもお祝いの席ですし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:000518",
+   "ptr": [
+    918
+   ],
+   "jp": "VC017_000850",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_00.bin:000528",
+   "ptr": [
+    953
+   ],
+   "jp": "「だからこそよ！\n　はいっ！　どんどんいくわよ――！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

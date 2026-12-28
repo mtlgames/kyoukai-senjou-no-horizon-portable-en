@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0172D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0172D.map:000020",
+   "ptr": [],
+   "jp": "ミトツダイラの回想",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0172D.map:000060",
+   "ptr": [],
+   "jp": "「ミトツダイラはIZUMOでは\\n　基本として自分から下船する事がない。\\n　理由は別として、暇つぶしをどうするか」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

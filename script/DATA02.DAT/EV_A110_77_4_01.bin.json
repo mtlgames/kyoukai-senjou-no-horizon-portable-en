@@ -1,0 +1,289 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_77_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:000518",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:00051C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:000528",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:000534",
+   "ptr": [
+    243,
+    718,
+    868
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:00053C",
+   "ptr": [
+    258
+   ],
+   "jp": "「よーし、よくやった！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:000558",
+   "ptr": [
+    338
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:000568",
+   "ptr": [
+    353
+   ],
+   "jp": "「これで私達は、現状、自分達にも負けない、\n　と、そんな見方もできますわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:0005B8",
+   "ptr": [
+    433,
+    813,
+    903
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:0005C0",
+   "ptr": [
+    448
+   ],
+   "jp": "「勿論、最新の私達はここにいるし、\n　向こうは調整をまだまだ続けるけどね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:00060C",
+   "ptr": [
+    528
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:000614",
+   "ptr": [
+    543
+   ],
+   "jp": "「でも、よくやったのは確かです。\n　──おめでとう御座います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:000654",
+   "ptr": [
+    623,
+    1018,
+    1053
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:000660",
+   "ptr": [
+    638
+   ],
+   "jp": "「Jud.、めでたい話ですね。\n　では、大勝負の打ち上げに、青雷亭に行きましょうか。\n　──ホライゾンが料理を用意しております」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:0006DC",
+   "ptr": [
+    733
+   ],
+   "jp": "「待ったあ──！　それちょっと待ったあ──！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:00070C",
+   "ptr": [
+    828
+   ],
+   "jp": "「フフ、ミトツダイラの店か、浅間神社で一息、\n　というのがいいかしら。\n　──何にせよ、ここからが勝負ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:000778",
+   "ptr": [
+    883
+   ],
+   "jp": "「は？　勝負？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:00078C",
+   "ptr": [
+    918
+   ],
+   "jp": "「うん。\n　──究極ダンジョンのキツいの開くから。これで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:0007C8",
+   "ptr": [
+    1033
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:0007D8",
+   "ptr": [
+    1068
+   ],
+   "jp": "「……すみません、もう一回」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:0007F8",
+   "ptr": [
+    1148
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:000808",
+   "ptr": [
+    1163
+   ],
+   "jp": "「おーい皆ー。IZUMOから新しい、うち専用の\n　究極……、って、何？　皆、その嫌そうな顔。\n　先生いい話持って来たんだけどなー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:000888",
+   "ptr": [
+    1243
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_77_4_01.bin:000890",
+   "ptr": [
+    1258
+   ],
+   "jp": "「チェンジ無理で御座ろうなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

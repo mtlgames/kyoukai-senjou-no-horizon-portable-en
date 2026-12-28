@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0246C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0246C.map:000020",
+   "ptr": [],
+   "jp": "配達依頼-日用品・食材-",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0246C.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけでお遣いです。\\n　指定された日用品や食材、ゲームソフトを買い\\n　別荘まで届けることになりました。\\n　しかし、どう考えても予算オーバー。\\n　値切り交渉の連続を頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

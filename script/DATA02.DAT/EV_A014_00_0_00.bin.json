@@ -1,0 +1,882 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A014_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000ADC",
+   "ptr": [
+    68
+   ],
+   "jp": "BG13_231",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000AE8",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000AF4",
+   "ptr": [
+    188,
+    1278,
+    1573
+   ],
+   "jp": "Tn003_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000B00",
+   "ptr": [
+    288
+   ],
+   "jp": "VC003_001380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000B10",
+   "ptr": [
+    308,
+    428,
+    478,
+    598,
+    718,
+    838,
+    1058,
+    1703,
+    1883,
+    2113,
+    2343,
+    2508,
+    2608
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000B18",
+   "ptr": [
+    323
+   ],
+   "jp": "「…女子の服は、何か心もとないな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000B3C",
+   "ptr": [
+    338
+   ],
+   "jp": "VC010_000410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000B4C",
+   "ptr": [
+    358,
+    528,
+    648,
+    768,
+    908,
+    1813,
+    2558
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000B5C",
+   "ptr": [
+    373
+   ],
+   "jp": "「これから、どうなさいますの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000B80",
+   "ptr": [
+    408
+   ],
+   "jp": "VC003_001390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000B90",
+   "ptr": [
+    443
+   ],
+   "jp": "「え？　ああ、東側航路はどこ行っても敵だしな。\n　ステルス航行でも発見される恐れがある以上、\n　江戸には行けない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000C04",
+   "ptr": [
+    458
+   ],
+   "jp": "VC003_001400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000C14",
+   "ptr": [
+    493
+   ],
+   "jp": "「聖連と抗争中のP.A.ODAを抜けて\n　北に行くのも得策じゃない。\n　残るは、西へ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000C64",
+   "ptr": [
+    508
+   ],
+   "jp": "VC010_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000C74",
+   "ptr": [
+    543
+   ],
+   "jp": "「あの、わたくし、\n　貴女の個人的な今後を問いましたのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000CB4",
+   "ptr": [
+    578
+   ],
+   "jp": "VC003_001410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000CC4",
+   "ptr": [
+    613
+   ],
+   "jp": "「え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000CD0",
+   "ptr": [
+    628
+   ],
+   "jp": "VC010_000430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000CE0",
+   "ptr": [
+    663
+   ],
+   "jp": "「では、わたくしたちの今後の話をしましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000D10",
+   "ptr": [
+    698
+   ],
+   "jp": "VC003_001420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000D20",
+   "ptr": [
+    733
+   ],
+   "jp": "「あはは…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000D30",
+   "ptr": [
+    748
+   ],
+   "jp": "VC010_000440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000D40",
+   "ptr": [
+    783
+   ],
+   "jp": "「で、次に行くところは？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000D5C",
+   "ptr": [
+    818
+   ],
+   "jp": "VC003_001430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000D6C",
+   "ptr": [
+    853
+   ],
+   "jp": "「ああ、行くのは英国だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000D88",
+   "ptr": [
+    888
+   ],
+   "jp": "VC010_000450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000D98",
+   "ptr": [
+    923
+   ],
+   "jp": "「英国ですの…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000DAC",
+   "ptr": [
+    938
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000DB0",
+   "ptr": [
+    998
+   ],
+   "jp": "ev13_246",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000DBC",
+   "ptr": [
+    1038
+   ],
+   "jp": "VC003_001440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000DCC",
+   "ptr": [
+    1073
+   ],
+   "jp": "「何だ何だお前ら、こんなところで…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000DF4",
+   "ptr": [
+    1163
+   ],
+   "jp": "BG05_325",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000E00",
+   "ptr": [
+    1378
+   ],
+   "jp": "VC017_000490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000E10",
+   "ptr": [
+    1398,
+    2458
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000E18",
+   "ptr": [
+    1413
+   ],
+   "jp": "「ンフフ、可愛いキャンバス、今度は化粧よ？\n　覚悟なさい？　あ、母さん、これ貰うわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000E70",
+   "ptr": [
+    1488
+   ],
+   "jp": "VC141_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000E80",
+   "ptr": [
+    1508,
+    1633
+   ],
+   "jp": "店主",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000E88",
+   "ptr": [
+    1523
+   ],
+   "jp": "「アンタ、太るからいつもこういうのは\n　食べないって…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000EC4",
+   "ptr": [
+    1613
+   ],
+   "jp": "VC141_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000ED4",
+   "ptr": [
+    1648
+   ],
+   "jp": "「ああ、正純さん。\n　うちの子のこと、いつも結構高評価で有難うね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000F1C",
+   "ptr": [
+    1683
+   ],
+   "jp": "VC003_001450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000F2C",
+   "ptr": [
+    1718
+   ],
+   "jp": "「う！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000F38",
+   "ptr": [
+    1793
+   ],
+   "jp": "VC010_000460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000F48",
+   "ptr": [
+    1828
+   ],
+   "jp": "「未熟ですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000F5C",
+   "ptr": [
+    1863
+   ],
+   "jp": "VC003_001460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000F6C",
+   "ptr": [
+    1898
+   ],
+   "jp": "「改めて事実を提示されるとヘコむな。\n　で、葵とホライゾンは？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000FB0",
+   "ptr": [
+    2023
+   ],
+   "jp": "VC150_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000FC0",
+   "ptr": [
+    2043
+   ],
+   "jp": "黒藻",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000FC8",
+   "ptr": [
+    2058
+   ],
+   "jp": "「しー　まさずみ　しずかに」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000FE8",
+   "ptr": [
+    2093
+   ],
+   "jp": "VC003_001470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:000FF8",
+   "ptr": [
+    2128
+   ],
+   "jp": "「ん…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:001004",
+   "ptr": [
+    2198
+   ],
+   "jp": "ev13_274",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:001010",
+   "ptr": [
+    2238
+   ],
+   "jp": "VC001_002140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:001020",
+   "ptr": [
+    2258
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:001028",
+   "ptr": [
+    2273,
+    2308
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:001038",
+   "ptr": [
+    2293
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:001044",
+   "ptr": [
+    2323
+   ],
+   "jp": "VC003_001480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:001054",
+   "ptr": [
+    2358
+   ],
+   "jp": "「……全ては明日から、か」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:001070",
+   "ptr": [
+    2373
+   ],
+   "jp": "M42",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:001074",
+   "ptr": [
+    2388
+   ],
+   "jp": "VC014_000800",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:001084",
+   "ptr": [
+    2408
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:00108C",
+   "ptr": [
+    2423
+   ],
+   "jp": "「ええ、まずは明日の朝ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:0010AC",
+   "ptr": [
+    2438
+   ],
+   "jp": "VC017_000500",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:0010BC",
+   "ptr": [
+    2473
+   ],
+   "jp": "「ホライゾンが愚弟に食事を作るって言っていたわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:0010F0",
+   "ptr": [
+    2488
+   ],
+   "jp": "VC003_001490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:001100",
+   "ptr": [
+    2523
+   ],
+   "jp": "「今度は二人で食べるのかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:001120",
+   "ptr": [
+    2538
+   ],
+   "jp": "VC010_000470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:001130",
+   "ptr": [
+    2573
+   ],
+   "jp": "「二人一緒で不味かったらどんな顔するんでしょうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:001164",
+   "ptr": [
+    2588
+   ],
+   "jp": "VC003_001500",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:001174",
+   "ptr": [
+    2623
+   ],
+   "jp": "「明日は、なるべく遅刻しないようにしないとな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A014_00_0_00.bin:0011A4",
+   "ptr": [
+    2698
+   ],
+   "jp": "ev13_276",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

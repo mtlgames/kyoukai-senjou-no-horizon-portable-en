@@ -1,0 +1,103 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A026_00_0_05.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_05.bin:0001A8",
+   "ptr": [
+    68
+   ],
+   "jp": "BG14_128",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_05.bin:0001B4",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_05.bin:0001C0",
+   "ptr": [
+    233
+   ],
+   "jp": "VC153_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_05.bin:0001D0",
+   "ptr": [
+    253
+   ],
+   "jp": "隆包",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_05.bin:0001D8",
+   "ptr": [
+    268
+   ],
+   "jp": "「へえ、やるじゃねえか。\n　でも、後ろに攻撃を通された訳じゃねえんだぜ…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_05.bin:000228",
+   "ptr": [
+    343
+   ],
+   "jp": "VC004_000410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_05.bin:000238",
+   "ptr": [
+    363
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_05.bin:000244",
+   "ptr": [
+    378
+   ],
+   "jp": "「負け惜しみだ…！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

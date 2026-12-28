@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0017D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0017D.map:000020",
+   "ptr": [],
+   "jp": "二代対栄光丸",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0017D.map:000060",
+   "ptr": [],
+   "jp": "「武蔵へと急ぐ輸送艦の横を、武蔵破壊の目的で\\n　教皇総長の栄光丸が抜いていく。\\n　栄光丸を少しでも止めるため、\\n　二代は蜻蛉切での攻撃を狙う」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

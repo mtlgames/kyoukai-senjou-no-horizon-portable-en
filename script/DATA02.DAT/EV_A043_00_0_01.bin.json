@@ -1,0 +1,188 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A043_00_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_01.bin:0002C0",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_01.bin:0002C4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG23_323",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_01.bin:0002D0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_01.bin:0002DC",
+   "ptr": [
+    238
+   ],
+   "jp": "VC012_000540",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_01.bin:0002EC",
+   "ptr": [
+    258,
+    533
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_01.bin:0002F8",
+   "ptr": [
+    273
+   ],
+   "jp": "「よし…何とか凌ぎました！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_01.bin:000318",
+   "ptr": [
+    288
+   ],
+   "jp": "VC039_000440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_01.bin:000328",
+   "ptr": [
+    308
+   ],
+   "jp": "ヨシナオ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_01.bin:000334",
+   "ptr": [
+    323
+   ],
+   "jp": "「ふむ、しっかりやっているようだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_01.bin:00035C",
+   "ptr": [
+    413
+   ],
+   "jp": "BG22_222",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_01.bin:000368",
+   "ptr": [
+    513
+   ],
+   "jp": "VC012_000550",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_01.bin:000378",
+   "ptr": [
+    548
+   ],
+   "jp": "「行ける筈です！\n　ここから先は、艦の動きを固定化しないように！\n　そして、砲撃を！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_01.bin:0003D0",
+   "ptr": [
+    623
+   ],
+   "jp": "VC029_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_01.bin:0003E0",
+   "ptr": [
+    643
+   ],
+   "jp": "“武蔵野”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_0_01.bin:0003EC",
+   "ptr": [
+    658
+   ],
+   "jp": "「砲撃開始します。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

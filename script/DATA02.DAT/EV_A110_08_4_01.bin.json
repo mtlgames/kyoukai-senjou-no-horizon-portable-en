@@ -1,0 +1,178 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_08_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_08_4_01.bin:000318",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_08_4_01.bin:00031C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_054r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_08_4_01.bin:000328",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_08_4_01.bin:000334",
+   "ptr": [
+    243,
+    548
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_08_4_01.bin:00033C",
+   "ptr": [
+    258
+   ],
+   "jp": "「よーし終った！\n　何かもうどいつもこいつもこっちと戦闘したがって\n　やりにくいが、遊んで帰るぞー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_08_4_01.bin:0003A0",
+   "ptr": [
+    398
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_08_4_01.bin:0003AC",
+   "ptr": [
+    413
+   ],
+   "jp": "「ミトツダイラ様？\n　──そうすぐ戻らずとも。\n　何か御用で？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_08_4_01.bin:0003EC",
+   "ptr": [
+    453,
+    678,
+    733
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_08_4_01.bin:0003FC",
+   "ptr": [
+    468
+   ],
+   "jp": "「あ、いえ、私が戻るのは……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_08_4_01.bin:00041C",
+   "ptr": [
+    563
+   ],
+   "jp": "「ま、ちょっと付き合えよ。今は仕事の一環だからよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_08_4_01.bin:000450",
+   "ptr": [
+    643
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_08_4_01.bin:000458",
+   "ptr": [
+    658
+   ],
+   "jp": "「そうですね、ミト、\n　これは模擬戦の仕事の付き合い、\n　そういうことです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_08_4_01.bin:0004A4",
+   "ptr": [
+    693
+   ],
+   "jp": "「……じゃあ、仕事の延長として、付き合いますわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_08_4_01.bin:0004D8",
+   "ptr": [
+    748
+   ],
+   "jp": "「──我が王、仕事として、\n　これからどこに行きますの？\n　不慣れなので教えて下さいな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

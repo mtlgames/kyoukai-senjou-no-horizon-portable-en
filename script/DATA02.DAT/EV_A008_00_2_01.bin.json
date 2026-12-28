@@ -1,0 +1,224 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A008_00_2_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:00023C",
+   "ptr": [
+    43
+   ],
+   "jp": "M28",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:000240",
+   "ptr": [
+    73
+   ],
+   "jp": "BG11_118",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:00024C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:000258",
+   "ptr": [
+    238
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:000260",
+   "ptr": [
+    273
+   ],
+   "jp": "VC004_000310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:000270",
+   "ptr": [
+    293
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:00027C",
+   "ptr": [
+    308
+   ],
+   "jp": "『すごいね、浅間君！　見事だよ！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:0002A0",
+   "ptr": [
+    323
+   ],
+   "jp": "VC014_000650",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:0002B0",
+   "ptr": [
+    343,
+    513
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:0002B8",
+   "ptr": [
+    358
+   ],
+   "jp": "「いえいえ、それほどでも」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:0002D4",
+   "ptr": [
+    373
+   ],
+   "jp": "VC001_001130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:0002E4",
+   "ptr": [
+    393
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:0002EC",
+   "ptr": [
+    408
+   ],
+   "jp": "『そうだよな！　浅間が本気になったら、\n　こんなもんじゃ済まさないぜ！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:000338",
+   "ptr": [
+    423
+   ],
+   "jp": "VC017_000470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:000348",
+   "ptr": [
+    443
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:000350",
+   "ptr": [
+    458
+   ],
+   "jp": "『そうよ愚弟！　トレス・エスパニアの連中、\n　恐れおののくといいわ！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:000398",
+   "ptr": [
+    493
+   ],
+   "jp": "VC014_000660",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_2_01.bin:0003A8",
+   "ptr": [
+    528
+   ],
+   "jp": "「こ、この姉と弟は…！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

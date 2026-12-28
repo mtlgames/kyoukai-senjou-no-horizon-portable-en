@@ -1,0 +1,2808 @@
+{
+ "sources": [
+  "DATA02.DAT/SPT_G013_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006100",
+   "ptr": [
+    2573
+   ],
+   "jp": "VC013_000670",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006110",
+   "ptr": [
+    2588
+   ],
+   "jp": "「新年だな。\n　……睦月の始まりだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006138",
+   "ptr": [
+    2673,
+    2773,
+    2873,
+    2973,
+    3073,
+    3173,
+    3273,
+    3373,
+    3473,
+    3573,
+    3673,
+    3773,
+    3873,
+    3973,
+    4073,
+    4173,
+    4273,
+    4373,
+    4473,
+    4573,
+    4673,
+    4773,
+    4873,
+    4973,
+    5073,
+    5173,
+    5273,
+    5373,
+    5473,
+    5573,
+    5673,
+    5773,
+    5873,
+    5973,
+    6073,
+    6213,
+    6353,
+    6493,
+    6633,
+    6773,
+    6913,
+    7053,
+    7193,
+    7473,
+    7613,
+    7753,
+    7893,
+    8033,
+    8173,
+    8313,
+    8453,
+    8593,
+    8733,
+    8873,
+    8973,
+    9073,
+    9173,
+    9273,
+    9473,
+    9573,
+    9673,
+    9873,
+    9973,
+    10073,
+    10173,
+    10273,
+    10373,
+    10473,
+    10573,
+    10673,
+    10773,
+    10873,
+    10973,
+    11073,
+    11173,
+    11273,
+    11373,
+    11473,
+    11573,
+    11673,
+    11773,
+    11873,
+    12753,
+    12813,
+    12873,
+    12933,
+    12993,
+    13053,
+    13113,
+    13173,
+    13233,
+    14023,
+    14173,
+    14283,
+    14433,
+    14583,
+    14693,
+    14843,
+    14993,
+    15103,
+    15253,
+    15403,
+    15513,
+    15663,
+    15813,
+    15923,
+    16073,
+    16223,
+    16333,
+    16483,
+    16633,
+    16743,
+    16893,
+    17043,
+    17153,
+    17303,
+    17453,
+    17563,
+    17713,
+    17863,
+    17973,
+    18123,
+    18273,
+    18383,
+    18533,
+    18683,
+    18793,
+    18943,
+    19093,
+    19203,
+    19353,
+    19503,
+    19613,
+    19763,
+    19913,
+    20023,
+    20173,
+    20323,
+    20433,
+    20583,
+    20733,
+    20843,
+    20993,
+    21143,
+    21253,
+    21403,
+    21553,
+    21663,
+    21763,
+    21863,
+    21923,
+    22023,
+    22123,
+    22183,
+    22283,
+    22383,
+    22443,
+    22543,
+    22643,
+    22703,
+    22803,
+    22903,
+    22963,
+    23063,
+    23163,
+    23223,
+    23323,
+    23423,
+    23483,
+    23583,
+    23683,
+    23743,
+    23843,
+    23943,
+    24003,
+    24103,
+    24203,
+    24263,
+    24363,
+    24463,
+    24523,
+    24623,
+    24723,
+    24783
+   ],
+   "jp": "VC013_000710",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006148",
+   "ptr": [
+    2688
+   ],
+   "jp": "「よう。\n　……睦月ももう半ばだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006170",
+   "ptr": [
+    2788
+   ],
+   "jp": "「よう。\n　……睦月ももう終わりだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006198",
+   "ptr": [
+    2888
+   ],
+   "jp": "「よう。\n　……如月の始まりだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0061BC",
+   "ptr": [
+    2988
+   ],
+   "jp": "「よう。\n　……如月ももう半ばだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0061E4",
+   "ptr": [
+    3088
+   ],
+   "jp": "「よう。\n　……如月ももう終わりだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00620C",
+   "ptr": [
+    3188
+   ],
+   "jp": "「よう。\n　……弥生の始まりだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006230",
+   "ptr": [
+    3288
+   ],
+   "jp": "「よう。\n　……弥生ももう半ばだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006258",
+   "ptr": [
+    3388
+   ],
+   "jp": "「よう。\n　……弥生ももう終わりだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006280",
+   "ptr": [
+    3488
+   ],
+   "jp": "「よう。\n　……卯月の始まりだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0062A4",
+   "ptr": [
+    3588
+   ],
+   "jp": "「よう。\n　……卯月ももう半ばだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0062CC",
+   "ptr": [
+    3688
+   ],
+   "jp": "「よう。\n　……卯月ももう終わりだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0062F4",
+   "ptr": [
+    3788
+   ],
+   "jp": "「よう。\n　……皐月の始まりだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006318",
+   "ptr": [
+    3888
+   ],
+   "jp": "「よう。\n　……皐月ももう半ばだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006340",
+   "ptr": [
+    3988
+   ],
+   "jp": "「よう。\n　……皐月ももう終わりだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006368",
+   "ptr": [
+    4088
+   ],
+   "jp": "「よう。\n　……水無月の始まりだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00638C",
+   "ptr": [
+    4188
+   ],
+   "jp": "「よう。\n　……水無月ももう半ばだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0063B4",
+   "ptr": [
+    4288
+   ],
+   "jp": "「よう。\n　……水無月ももう終わりだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0063E0",
+   "ptr": [
+    4388
+   ],
+   "jp": "「よう。\n　……文月の始まりだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006404",
+   "ptr": [
+    4488
+   ],
+   "jp": "「よう。\n　……文月ももう半ばだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00642C",
+   "ptr": [
+    4588
+   ],
+   "jp": "「よう。\n　……文月ももう終わりだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006454",
+   "ptr": [
+    4688
+   ],
+   "jp": "「よう。\n　……葉月の始まりだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006478",
+   "ptr": [
+    4788
+   ],
+   "jp": "「よう。\n　……葉月ももう半ばだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0064A0",
+   "ptr": [
+    4888
+   ],
+   "jp": "「よう。\n　……葉月ももう終わりだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0064C8",
+   "ptr": [
+    4988
+   ],
+   "jp": "「よう。\n　……長月の始まりだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0064EC",
+   "ptr": [
+    5088
+   ],
+   "jp": "「よう。\n　……長月ももう半ばだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006514",
+   "ptr": [
+    5188
+   ],
+   "jp": "「よう。\n　……長月ももう終わりだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00653C",
+   "ptr": [
+    5288
+   ],
+   "jp": "「よう。\n　……神無月の始まりだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006560",
+   "ptr": [
+    5388
+   ],
+   "jp": "「よう。\n　……神無月ももう半ばだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006588",
+   "ptr": [
+    5488
+   ],
+   "jp": "「よう。\n　……神無月ももう終わりだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0065B4",
+   "ptr": [
+    5588
+   ],
+   "jp": "「よう。\n　……霜月の始まりだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0065D8",
+   "ptr": [
+    5688
+   ],
+   "jp": "「よう。\n　……霜月ももう半ばだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006600",
+   "ptr": [
+    5788
+   ],
+   "jp": "「よう。\n　……霜月ももう終わりだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006628",
+   "ptr": [
+    5888
+   ],
+   "jp": "「よう。\n　……師走の始まりだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00664C",
+   "ptr": [
+    5988
+   ],
+   "jp": "「よう。\n　……師走ももう半ばだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006674",
+   "ptr": [
+    6088
+   ],
+   "jp": "「よう。\n　……師走ももう終わりだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00669C",
+   "ptr": [
+    6228
+   ],
+   "jp": "「よう。\n　……そろそろクリスマスらしいな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0066CC",
+   "ptr": [
+    6368
+   ],
+   "jp": "「よう。\n　今日は武蔵の舷外にある海水浴場を\n　整備に出なければならん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006714",
+   "ptr": [
+    6508
+   ],
+   "jp": "「よう。\n　……そろそろバレンタインとかで、\n　皆が騒いでいるな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006758",
+   "ptr": [
+    6648
+   ],
+   "jp": "「よう。\n　……そろそろホワイトデーとかで、\n　皆が騒いでいるな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00679C",
+   "ptr": [
+    6788
+   ],
+   "jp": "「よう。\n　……そろそろ新年だ。\n　早いものだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0067D0",
+   "ptr": [
+    6928
+   ],
+   "jp": "「よう。\n　……そろそろ春期学園祭だ。\n　資材運びが多くなりそうだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006818",
+   "ptr": [
+    7068
+   ],
+   "jp": "「よう。\n　……そろそろ学園祭だ。\n　いろいろ用意が増えそうだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006858",
+   "ptr": [
+    7208
+   ],
+   "jp": "「よう。\n　……そろそろ体育祭だ。\n　あれは意外に資材を使う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006898",
+   "ptr": [
+    7333
+   ],
+   "jp": "VC013_000690",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0068A8",
+   "ptr": [
+    7348
+   ],
+   "jp": "「よう。\n　……そろそろ身体測定だ。\n　背が伸びてるかもしれんな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0068F0",
+   "ptr": [
+    7488
+   ],
+   "jp": "「よう。\n　……そろそろ一学期中間テストだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006920",
+   "ptr": [
+    7628
+   ],
+   "jp": "「よう。\n　……そろそろ二学期中間テストだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006950",
+   "ptr": [
+    7768
+   ],
+   "jp": "「よう。\n　……そろそろ一学期末テストだな。\n　皆が慌てているな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006994",
+   "ptr": [
+    7908
+   ],
+   "jp": "「よう。\n　……そろそろ二学期末テストだな。\n　準備は出来てるか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0069D8",
+   "ptr": [
+    8048
+   ],
+   "jp": "「よう。\n　……そろそろ三学期末テストだな。\n　最近、先生が気を遣ってるな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006A24",
+   "ptr": [
+    8188
+   ],
+   "jp": "「よう。\n　……そろそろ夏休みだな。\n　仕事が増えるな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006A5C",
+   "ptr": [
+    8328
+   ],
+   "jp": "「よう。\n　……そろそろ冬休みだな。\n　仕事が増えそうだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006A98",
+   "ptr": [
+    8468
+   ],
+   "jp": "「よう。\n　……そろそろ春休みだな。\n　来期の仕事はもう始まってるが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006AE0",
+   "ptr": [
+    8608
+   ],
+   "jp": "「よう。\n　……そろそろ夏休み終了だ。\n　準備は出来てるか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006B1C",
+   "ptr": [
+    8748
+   ],
+   "jp": "「よう。\n　……そろそろ冬休み終了だ。\n　意外に出費があったな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006B60",
+   "ptr": [
+    8888
+   ],
+   "jp": "「よう。\n　……そろそろ春休み終了だ。\n　まああまり変化は無いが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006BA4",
+   "ptr": [
+    8988
+   ],
+   "jp": "「よう。\n　……今日はクリスマスだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006BCC",
+   "ptr": [
+    9088
+   ],
+   "jp": "「よう。\n　……今日から海水浴可能だそうだ。\n　息抜きに行って来い」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006C10",
+   "ptr": [
+    9188
+   ],
+   "jp": "「よう。\n　……今日はバレンタインだそうだ。\n　皆が朝から賑やかだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006C54",
+   "ptr": [
+    9288
+   ],
+   "jp": "「よう。\n　……今日はホワイトデーだそうだ。\n　皆が朝から賑やかだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006C98",
+   "ptr": [
+    9373
+   ],
+   "jp": "VC013_000680",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006CA8",
+   "ptr": [
+    9388
+   ],
+   "jp": "「よう。\n　明けましておめでとうと言うべきか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006CD8",
+   "ptr": [
+    9488
+   ],
+   "jp": "「よう。\n　今日から春期学園祭だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006D00",
+   "ptr": [
+    9588
+   ],
+   "jp": "「よう。\n　今日から学園祭だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006D24",
+   "ptr": [
+    9688
+   ],
+   "jp": "「よう。\n　今日から体育祭だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006D48",
+   "ptr": [
+    9773
+   ],
+   "jp": "VC013_000700",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006D58",
+   "ptr": [
+    9788
+   ],
+   "jp": "「よう。\n　今日は身体測定だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006D7C",
+   "ptr": [
+    9888
+   ],
+   "jp": "「よう。\n　今日から一学期の中間テストだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006DAC",
+   "ptr": [
+    9988
+   ],
+   "jp": "「よう。\n　今日から二学期の中間テストだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006DDC",
+   "ptr": [
+    10088
+   ],
+   "jp": "「よう。\n　今日から一学期の期末テストだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006E0C",
+   "ptr": [
+    10188
+   ],
+   "jp": "「よう。\n　今日から二学期の期末テストだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006E3C",
+   "ptr": [
+    10288
+   ],
+   "jp": "「よう。\n　今日から三学期の期末テストだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006E6C",
+   "ptr": [
+    10388
+   ],
+   "jp": "「よう。\n　今日から夏休みだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006E8C",
+   "ptr": [
+    10488
+   ],
+   "jp": "「よう。\n　今日から冬休みだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006EAC",
+   "ptr": [
+    10588
+   ],
+   "jp": "「よう。\n　今日から春休みだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006ECC",
+   "ptr": [
+    10688
+   ],
+   "jp": "「よう。\n　今日で夏休み終了だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006EF0",
+   "ptr": [
+    10788
+   ],
+   "jp": "「よう。\n　今日で冬休み終了だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006F14",
+   "ptr": [
+    10888
+   ],
+   "jp": "「よう。\n　今日で春休みも終了だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006F3C",
+   "ptr": [
+    10988
+   ],
+   "jp": "「よう。\n　今日は冬至だ。柚子湯だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006F64",
+   "ptr": [
+    11088
+   ],
+   "jp": "「よう。\n　今日は立春だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006F80",
+   "ptr": [
+    11188
+   ],
+   "jp": "「よう。\n　今日は夏至だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006F9C",
+   "ptr": [
+    11288
+   ],
+   "jp": "「よう。\n　今日は立秋だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006FB8",
+   "ptr": [
+    11388
+   ],
+   "jp": "「よう。\n　今日は七草だ。粥を食え」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:006FE0",
+   "ptr": [
+    11488
+   ],
+   "jp": "「よう。\n　今日は節分だ。豆を食え」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007008",
+   "ptr": [
+    11588
+   ],
+   "jp": "「よう。\n　今日はひな祭りだ。\n　御広敷が危険だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00703C",
+   "ptr": [
+    11688
+   ],
+   "jp": "「よう。\n　今日はこどもの日だ。\n　御広敷が危険だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007074",
+   "ptr": [
+    11788
+   ],
+   "jp": "「よう。\n　今日は海開きだ。\n　弟達が元気でかなわん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0070AC",
+   "ptr": [
+    11888
+   ],
+   "jp": "「よう。\n　今日は星祭りだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0070CC",
+   "ptr": [
+    11973
+   ],
+   "jp": "VC013_000860",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0070DC",
+   "ptr": [
+    11988
+   ],
+   "jp": "「よう。\n　シロジロから聞いたが、\n　食料が無くなってきているそうだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007124",
+   "ptr": [
+    12033
+   ],
+   "jp": "VC013_000870",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007134",
+   "ptr": [
+    12048
+   ],
+   "jp": "「よう。\n　シロジロから聞いたが、\n　食料がかなり無くなってきているそうだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007180",
+   "ptr": [
+    12133
+   ],
+   "jp": "VC013_000880",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007190",
+   "ptr": [
+    12148
+   ],
+   "jp": "「よう。\n　シロジロから聞いたが、\n　水が無くなってきているそうだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0071D4",
+   "ptr": [
+    12193
+   ],
+   "jp": "VC013_000890",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0071E4",
+   "ptr": [
+    12208
+   ],
+   "jp": "「よう。\n　シロジロから聞いたが、\n　水がかなり無くなってきているそうだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007230",
+   "ptr": [
+    12293
+   ],
+   "jp": "VC013_000900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007240",
+   "ptr": [
+    12308
+   ],
+   "jp": "「よう。\n　連絡網で聞いたが、\n　燃料が無くなってきているそうだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007284",
+   "ptr": [
+    12353
+   ],
+   "jp": "VC013_000910",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007294",
+   "ptr": [
+    12368
+   ],
+   "jp": "「よう。\n　連絡網で聞いたが、\n　燃料がかなり無くなってきているそうだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0072DC",
+   "ptr": [
+    12453
+   ],
+   "jp": "VC013_000920",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0072EC",
+   "ptr": [
+    12468
+   ],
+   "jp": "「よう。\n　機関部からの話だと\n　艦の耐久度が落ちてきているそうだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007330",
+   "ptr": [
+    12553
+   ],
+   "jp": "VC013_000930",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007340",
+   "ptr": [
+    12568
+   ],
+   "jp": "「よう。\n　機関部からの話だと\n　艦の耐久度がかなり落ちてきているそうだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00738C",
+   "ptr": [
+    12613
+   ],
+   "jp": "VC013_000940",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00739C",
+   "ptr": [
+    12628
+   ],
+   "jp": "「よう。\n　機関部からの話だと\n　艦の耐久度が危険状態だそうだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0073DC",
+   "ptr": [
+    12768
+   ],
+   "jp": "「よう。\n　特に言う事も無いな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007400",
+   "ptr": [
+    12828
+   ],
+   "jp": "「よう。\n　……二度寝するな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007420",
+   "ptr": [
+    12888
+   ],
+   "jp": "「よう。\n　起きてればいい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007440",
+   "ptr": [
+    12948
+   ],
+   "jp": "「よう。\n　……何度ノックをさせる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007468",
+   "ptr": [
+    13008
+   ],
+   "jp": "「よう。\n　そろそろ時間だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007488",
+   "ptr": [
+    13068
+   ],
+   "jp": "「よう。\n　目は醒めてるな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0074A8",
+   "ptr": [
+    13128
+   ],
+   "jp": "「よう。\n　ようやくだぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0074C4",
+   "ptr": [
+    13188
+   ],
+   "jp": "「よう。\n　……まだ頭は寝てるか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0074E8",
+   "ptr": [
+    13248,
+    18138,
+    18288,
+    18398,
+    19778,
+    19928,
+    20038,
+    20598,
+    20748,
+    20858
+   ],
+   "jp": "「よう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0074F4",
+   "ptr": [
+    13268
+   ],
+   "jp": "VC013_000720",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007504",
+   "ptr": [
+    13283
+   ],
+   "jp": "「ん？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007510",
+   "ptr": [
+    13413,
+    13473,
+    13533,
+    13593,
+    13653
+   ],
+   "jp": "VC013_000730",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007520",
+   "ptr": [
+    13428
+   ],
+   "jp": "「起きろ。\n　いつまで寝てるつもりだお前」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00754C",
+   "ptr": [
+    13488
+   ],
+   "jp": "「起きろ。\n　皆が待ってるぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00756C",
+   "ptr": [
+    13548
+   ],
+   "jp": "「起きろ。\n　メシは持ってきた」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007590",
+   "ptr": [
+    13608
+   ],
+   "jp": "「起きろ。\n　メシ作ってるから来いと\n　言ったのは誰だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0075C8",
+   "ptr": [
+    13668
+   ],
+   "jp": "「起きろ。\n　皆がメシを待ってるぞ馬鹿」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0075F4",
+   "ptr": [
+    13713,
+    13773
+   ],
+   "jp": "VC013_000740",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007604",
+   "ptr": [
+    13728
+   ],
+   "jp": "「おい。\n　起きろと言ったら起きろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00762C",
+   "ptr": [
+    13788
+   ],
+   "jp": "「おい、いつまで寝てる。\n　……これはダミー！\n　本物は何処だ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007670",
+   "ptr": [
+    13833
+   ],
+   "jp": "VC013_000750",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007680",
+   "ptr": [
+    13848
+   ],
+   "jp": "「お前が朝早いのは\n　大体ろくなときじゃないな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0076B4",
+   "ptr": [
+    13868
+   ],
+   "jp": "VC013_000760",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0076C4",
+   "ptr": [
+    13883
+   ],
+   "jp": "「……もう朝遅いぞ。\n　おはようではない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0076F0",
+   "ptr": [
+    14038
+   ],
+   "jp": "「よう。\n　三河の空気は不安があるな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007718",
+   "ptr": [
+    14188
+   ],
+   "jp": "「よう。\n　最近は三河の自動人形をよく見るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007748",
+   "ptr": [
+    14298
+   ],
+   "jp": "「よう。\n　三河の空は雲の流れが速いな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007774",
+   "ptr": [
+    14448
+   ],
+   "jp": "「よう。\n　堺は賑やかでありがたい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00779C",
+   "ptr": [
+    14598
+   ],
+   "jp": "「よう。\n　堺にはあまり降りたことが無いな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0077D0",
+   "ptr": [
+    14708
+   ],
+   "jp": "「よう。\n　今日は堺を見に行くとするかな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007800",
+   "ptr": [
+    14858
+   ],
+   "jp": "「よう。\n　讃岐はいい気候だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007824",
+   "ptr": [
+    15008
+   ],
+   "jp": "「よう。\n　讃岐は海が近いな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007848",
+   "ptr": [
+    15118
+   ],
+   "jp": "「よう。\n　讃岐の食事は口に合うな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007870",
+   "ptr": [
+    15268
+   ],
+   "jp": "「よう。\n　安芸か……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00788C",
+   "ptr": [
+    15418
+   ],
+   "jp": "「よう。\n　見れば見るほど安芸は宗教都市だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0078BC",
+   "ptr": [
+    15528
+   ],
+   "jp": "「よう。\n　安芸の朝は荘厳だな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0078E4",
+   "ptr": [
+    15678
+   ],
+   "jp": "「よう。\n　火薬の匂いがする土地だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00790C",
+   "ptr": [
+    15828
+   ],
+   "jp": "「よう。\n　種子島は波の音が激しいな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007934",
+   "ptr": [
+    15938
+   ],
+   "jp": "「よう。\n　種子島は夜に機械の音がうるさい……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007968",
+   "ptr": [
+    16088
+   ],
+   "jp": "「よう。\n　平戸はよく解らんな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007990",
+   "ptr": [
+    16238
+   ],
+   "jp": "「よう。\n　平戸は海外の品が多くて\n　落ち着きが無いな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0079CC",
+   "ptr": [
+    16348
+   ],
+   "jp": "「よう。\n　平戸は異族が多い土地だな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0079F8",
+   "ptr": [
+    16498
+   ],
+   "jp": "「よう。\n　下関は食が豊かで有り難い」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007A20",
+   "ptr": [
+    16648
+   ],
+   "jp": "「よう。\n　下関は独特の匂いがあるな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007A4C",
+   "ptr": [
+    16758
+   ],
+   "jp": "「よう。\n　下関は曰くのある土地が多い場所だな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007A84",
+   "ptr": [
+    16908
+   ],
+   "jp": "「よう。\n　英国弁はそこそこ解るぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007AAC",
+   "ptr": [
+    17058
+   ],
+   "jp": "「よう。\n　英国は異族が多いな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007AD0",
+   "ptr": [
+    17168
+   ],
+   "jp": "「よう。\n　英国に来てから麦飯が美味い」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007AFC",
+   "ptr": [
+    17318
+   ],
+   "jp": "「よう。\n　IZUMOは仕事が多くて何よりだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007B28",
+   "ptr": [
+    17468
+   ],
+   "jp": "「よう。\n　IZUMOは資材が豊富で有り難い」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007B54",
+   "ptr": [
+    17578
+   ],
+   "jp": "「よう。\n　IZUMOは製品が安くていいな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007B7C",
+   "ptr": [
+    17728
+   ],
+   "jp": "「よう。\n　魔女ばかりの土地だな、ここは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007BA8",
+   "ptr": [
+    17878
+   ],
+   "jp": "「よう。\n　町中で、たまに魔術が暴発してるようだが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007BE4",
+   "ptr": [
+    17988
+   ],
+   "jp": "「よう。\n　触媒の匂いが染みつきそうな土地だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007C18",
+   "ptr": [
+    18548
+   ],
+   "jp": "「よう。\n　今日は鍛錬をしたいところだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007C44",
+   "ptr": [
+    18698
+   ],
+   "jp": "「よう。\n　このスタイル、性に合うな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007C6C",
+   "ptr": [
+    18808
+   ],
+   "jp": "「よう。\n　学生以外だと、このスタイルが気楽だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007CA0",
+   "ptr": [
+    18958
+   ],
+   "jp": "「よう。\n　このスタイルはどうも落ち着かんな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007CD0",
+   "ptr": [
+    19108
+   ],
+   "jp": "「よう。\n　このスタイルに慣れる日は来るのか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007D04",
+   "ptr": [
+    19218
+   ],
+   "jp": "「よう。\n　射撃系は難しいな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007D28",
+   "ptr": [
+    19368
+   ],
+   "jp": "「よう。\n　俺が回復系スタイルとはな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007D54",
+   "ptr": [
+    19518
+   ],
+   "jp": "「よう。\n　俺が“白”とは不思議なもんだ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007D84",
+   "ptr": [
+    19628
+   ],
+   "jp": "「よう。\n　なかなか慣れないスタイルだな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007DB4",
+   "ptr": [
+    20188
+   ],
+   "jp": "「よう。\n　ここのところで錬鉄ばかりしてるぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007DE4",
+   "ptr": [
+    20338
+   ],
+   "jp": "「よう。\n　このスタイル、案の定、金が掛かるな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007E18",
+   "ptr": [
+    20448
+   ],
+   "jp": "「よう。\n　このスタイル、荷物が増えまくるぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007E48",
+   "ptr": [
+    21008
+   ],
+   "jp": "「よう。\n　意外にこのスタイルもいいものだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007E78",
+   "ptr": [
+    21158
+   ],
+   "jp": "「よう。\n　最近、忍者の大変さが身に染みて来てな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007EB0",
+   "ptr": [
+    21268
+   ],
+   "jp": "「よう。\n　点蔵はこのスタイルでよくやっているな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007EE8",
+   "ptr": [
+    21418
+   ],
+   "jp": "「よう。\n　工士のスタイルは仕事と区別がつかんな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007F1C",
+   "ptr": [
+    21568
+   ],
+   "jp": "「よう。\n　工士装備の大半はうちにある気がするな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007F54",
+   "ptr": [
+    21678
+   ],
+   "jp": "「よう。\n　工士の仕事が豊富で有り難い」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007F80",
+   "ptr": [
+    21778
+   ],
+   "jp": "「よう。\n　随分と寒くなったな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007FA4",
+   "ptr": [
+    21878
+   ],
+   "jp": "「よう。\n　空では寒波か」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007FC0",
+   "ptr": [
+    21938
+   ],
+   "jp": "「よう。\n　今夜は冷え込むぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:007FE0",
+   "ptr": [
+    22038
+   ],
+   "jp": "「よう。\n　寒い日が続くな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008000",
+   "ptr": [
+    22138
+   ],
+   "jp": "「よう。\n　これでも今日は暖かい方か」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008028",
+   "ptr": [
+    22198
+   ],
+   "jp": "「よう。\n　雪がちらついたな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008048",
+   "ptr": [
+    22298
+   ],
+   "jp": "「よう。\n　そろそろ春か」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008064",
+   "ptr": [
+    22398
+   ],
+   "jp": "「よう。\n　新築仕事の多い時期になったな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008090",
+   "ptr": [
+    22458
+   ],
+   "jp": "「よう。\n　冷え込みが続くな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0080B0",
+   "ptr": [
+    22558
+   ],
+   "jp": "「よう。\n　いきなり暖かくなったな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0080D8",
+   "ptr": [
+    22658
+   ],
+   "jp": "「よう。\n　窓を開けて良い季節になったな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008104",
+   "ptr": [
+    22718
+   ],
+   "jp": "「よう。\n　……もう冬は過ぎたか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008128",
+   "ptr": [
+    22818
+   ],
+   "jp": "「よう。\n　今日は随分暑いな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008148",
+   "ptr": [
+    22918
+   ],
+   "jp": "「よう。\n　汗をかく季節になったな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008170",
+   "ptr": [
+    22978
+   ],
+   "jp": "「よう。\n　日が高くなったものだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008198",
+   "ptr": [
+    23078
+   ],
+   "jp": "「よう。\n　雨が降りそうだぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0081B8",
+   "ptr": [
+    23178
+   ],
+   "jp": "「よう。\n　下は雨だそうだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0081D8",
+   "ptr": [
+    23238
+   ],
+   "jp": "「よう。\n　武蔵が雨雲の上に出るそうだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008204",
+   "ptr": [
+    23338
+   ],
+   "jp": "「よう。\n　暑くなって来たな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008224",
+   "ptr": [
+    23438
+   ],
+   "jp": "「よう。\n　夜に夏の虫が鳴くようになったな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008254",
+   "ptr": [
+    23498
+   ],
+   "jp": "「よう。\n　夏場の準備をしないとな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008280",
+   "ptr": [
+    23598
+   ],
+   "jp": "「よう。\n　随分と暑いな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00829C",
+   "ptr": [
+    23698
+   ],
+   "jp": "「よう。\n　水が美味い季節になったな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0082C4",
+   "ptr": [
+    23758
+   ],
+   "jp": "「よう。\n　蝉が今年はよく鳴くな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0082E8",
+   "ptr": [
+    23858
+   ],
+   "jp": "「よう。\n　まだ暑い日が続くな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00830C",
+   "ptr": [
+    23958
+   ],
+   "jp": "「よう。\n　段々忙しくなってきたな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008334",
+   "ptr": [
+    24018
+   ],
+   "jp": "「よう。\n　夜に秋の虫が鳴くようになったな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008364",
+   "ptr": [
+    24118
+   ],
+   "jp": "「よう。\n　段々と夜が寒くなってきたな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008390",
+   "ptr": [
+    24218
+   ],
+   "jp": "「よう。\n　冬物の用意、してるか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0083B8",
+   "ptr": [
+    24278
+   ],
+   "jp": "「よう。\n　紅葉が高尾で始まったらしい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0083E4",
+   "ptr": [
+    24378
+   ],
+   "jp": "「よう。\n　流石に冬物の時期か」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008408",
+   "ptr": [
+    24478
+   ],
+   "jp": "「よう。\n　夜が随分と冷え込むな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:00842C",
+   "ptr": [
+    24538
+   ],
+   "jp": "「よう。\n　紅葉の時期になったな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008450",
+   "ptr": [
+    24638
+   ],
+   "jp": "「よう。\n　冬が来た、という感じだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:008478",
+   "ptr": [
+    24738
+   ],
+   "jp": "「よう。\n　最近、弟達が夜更かしでかなわん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G013_00.bin:0084A8",
+   "ptr": [
+    24798
+   ],
+   "jp": "「よう。\n　日が落ちるのが早くなったな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

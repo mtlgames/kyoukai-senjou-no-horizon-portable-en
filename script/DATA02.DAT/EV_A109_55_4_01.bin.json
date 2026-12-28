@@ -1,0 +1,179 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_55_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_55_4_01.bin:000388",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_55_4_01.bin:00038C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_097",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_55_4_01.bin:000398",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_55_4_01.bin:0003A4",
+   "ptr": [
+    243,
+    278,
+    493,
+    603
+   ],
+   "jp": "ハットン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_55_4_01.bin:0003B0",
+   "ptr": [
+    258
+   ],
+   "jp": "「オオウ！　見事な勝負でハットン君、\n　自分に説教必要な結果になった──、デス！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_55_4_01.bin:000404",
+   "ptr": [
+    293
+   ],
+   "jp": "「シャッチョッサン、アナタ、よく出来ました。\n　ホメホメします──デス」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_55_4_01.bin:000450",
+   "ptr": [
+    438,
+    548
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_55_4_01.bin:000458",
+   "ptr": [
+    453
+   ],
+   "jp": "「何だか、褒められても嬉しくないというか、\n　微妙に迷惑な気がするんだが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_55_4_01.bin:0004A4",
+   "ptr": [
+    508
+   ],
+   "jp": "「オオウ、それはアナタの心が狭いから──、デス！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_55_4_01.bin:0004D8",
+   "ptr": [
+    563
+   ],
+   "jp": "「聖職者が言っていいことか──！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_55_4_01.bin:0004FC",
+   "ptr": [
+    618
+   ],
+   "jp": "「ではオウディエンスの皆サン、ハバナイスデース！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_55_4_01.bin:000530",
+   "ptr": [
+    738
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_55_4_01.bin:00053C",
+   "ptr": [
+    843
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_55_4_01.bin:00054C",
+   "ptr": [
+    858
+   ],
+   "jp": "「──で、\n　報酬貰うの忘れて帰って来ちゃったわけだー。\n　大変っちゃ大変よね、あのキャラ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

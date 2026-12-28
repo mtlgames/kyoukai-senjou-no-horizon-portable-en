@@ -1,0 +1,2 @@
+- `references/pipeline.md` §Extract — PSP CP932 duplicate codes can change on Python re-encode. Prefer the dump's FB A7 (誾) and FA 52 (Ⅸ) in the table before testing roundtrips.
+- `references/platform-psp.md` — Loose files can differ from same-named nested PACK members. Compare the bytes before sharing a translation ID.

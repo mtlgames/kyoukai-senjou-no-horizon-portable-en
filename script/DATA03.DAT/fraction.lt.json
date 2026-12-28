@@ -1,0 +1,98 @@
+{
+ "sources": [
+  "DATA03.DAT/fraction.lt",
+  "DATA03.DAT/layout.pak/fraction.lt"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/fraction.lt:000008",
+   "ptr": [],
+   "jp": "下地",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/fraction.lt:000138",
+   "ptr": [],
+   "jp": "下地|オブジェクト2",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/fraction.lt:000268",
+   "ptr": [],
+   "jp": "下地|オブジェクト1",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/fraction.lt:000398",
+   "ptr": [],
+   "jp": "下地|オブジェクト",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/fraction.lt:0004C8",
+   "ptr": [],
+   "jp": "下地|オブジェクト3",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/fraction.lt:0005F8",
+   "ptr": [],
+   "jp": "分子拾",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/fraction.lt:000728",
+   "ptr": [],
+   "jp": "分子壱",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/fraction.lt:000858",
+   "ptr": [],
+   "jp": "分母拾",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/fraction.lt:000988",
+   "ptr": [],
+   "jp": "分母壱",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

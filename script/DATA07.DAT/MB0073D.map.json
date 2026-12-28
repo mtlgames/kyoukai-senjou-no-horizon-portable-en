@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0073D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0073D.map:000020",
+   "ptr": [],
+   "jp": "IZUMO究極ボス\"きみとあさまで\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0073D.map:000060",
+   "ptr": [],
+   "jp": "「仮想模造の戦闘シミュレータに\\n　きみとあさまでがとうとう登場！\\n　理不尽な攻撃が君を待つ！」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

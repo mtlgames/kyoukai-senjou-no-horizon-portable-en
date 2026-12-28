@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0165A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0165A.map:000020",
+   "ptr": [],
+   "jp": "総合バトリング",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0165A.map:000060",
+   "ptr": [],
+   "jp": "「IZUMOでは訓練場が設けられ、様々な条件下で\\n　相対とランクを競い合う合戦が行われている。\\n　その中に参加して、是非腕を競って欲しい。\\n　報償も確かに出るぞ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

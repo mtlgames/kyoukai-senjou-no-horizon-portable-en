@@ -1,0 +1,167 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_03_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_03_4_01.bin:00028C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_4_01.bin:000290",
+   "ptr": [
+    73
+   ],
+   "jp": "BG13_231",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_4_01.bin:00029C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_4_01.bin:0002A8",
+   "ptr": [
+    243,
+    373,
+    408,
+    443,
+    593
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_4_01.bin:0002B8",
+   "ptr": [
+    258
+   ],
+   "jp": "「──ということで、\n　よく食べましたわ。満足ですの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_4_01.bin:0002F0",
+   "ptr": [
+    338
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_4_01.bin:0002FC",
+   "ptr": [
+    353
+   ],
+   "jp": "「第五特務って、結局、食べられればいいのでは……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_4_01.bin:000330",
+   "ptr": [
+    388
+   ],
+   "jp": "「アデーレ、そんなことはありませんのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_4_01.bin:00035C",
+   "ptr": [
+    423
+   ],
+   "jp": "「一人でたくさん食べていても、\n　ストレスを晴らすことが出来るかもしれませんが、\n　楽しさは一人分ですもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_4_01.bin:0003C8",
+   "ptr": [
+    458
+   ],
+   "jp": "「やっぱり皆で楽しくやってると、\n　自分の中のいろいろが尽くされていくのが解って、\n　それが私は好きですの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_4_01.bin:000434",
+   "ptr": [
+    538
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_4_01.bin:000440",
+   "ptr": [
+    553
+   ],
+   "jp": "「一人だと餌付けも出来ませんしねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_03_4_01.bin:000468",
+   "ptr": [
+    608
+   ],
+   "jp": "「そ、それはまた別ですのよ！？　のよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

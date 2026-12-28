@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0048D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0048D.map:000020",
+   "ptr": [],
+   "jp": "双嬢対提督",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0048D.map:000060",
+   "ptr": [],
+   "jp": "「二年前のことだった。\\n　高等部に入ったばかりのナイトとナルゼは、\\n　配送業を始めるに当たって実力者”提督”と\\n　相対した。\\n　これは、その後の彼女達の話……」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

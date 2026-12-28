@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0111A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0111A.map:000020",
+   "ptr": [],
+   "jp": "遺跡を巡る",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0111A.map:000060",
+   "ptr": [],
+   "jp": "「種子島周辺、九州方面には未開の遺跡が多い。\\n　その中には当然、種子島IZUMOが\\n　欲しがるような情報も存在する。\\n　遺跡内部に行き、道を開いて欲しい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

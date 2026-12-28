@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0181D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0181D.map:000020",
+   "ptr": [],
+   "jp": "雲を追え",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0181D.map:000060",
+   "ptr": [],
+   "jp": "「先日に発生していた雲の中に、\\n　妙な流体反応を検知した。\\n　またその雲が発生している。\\n　調査に迎え」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

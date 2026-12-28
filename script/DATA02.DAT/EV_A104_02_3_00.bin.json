@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_02_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_02_3_00.bin:0001B0",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_02_3_00.bin:0001B4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_02_3_00.bin:0001C0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_02_3_00.bin:0001CC",
+   "ptr": [
+    303
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_02_3_00.bin:0001D4",
+   "ptr": [
+    318
+   ],
+   "jp": "「点蔵様、先生が依頼の件を何とかした方が\n　いいのではないかと仰ってました。\n　聞いても宜しいですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_02_3_00.bin:00023C",
+   "ptr": [
+    338,
+    373
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_02_3_00.bin:000244",
+   "ptr": [
+    353
+   ],
+   "jp": "「ああ、ちょっとK.P.A.Italiaの戦士団が\n　観光客に紛れて偵察にきてるので、\n　それに対する陽動で御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_02_3_00.bin:0002B0",
+   "ptr": [
+    388
+   ],
+   "jp": "「ともあれ催促となると、\n　こちらも人員決めて行かねばならんで御座るなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

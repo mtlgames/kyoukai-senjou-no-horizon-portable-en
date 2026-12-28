@@ -1,0 +1,347 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A044_00_2_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:0004D8",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:0004DC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG24_042",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:0004E8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:0004F4",
+   "ptr": [
+    198
+   ],
+   "jp": "ev24_078",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:000500",
+   "ptr": [
+    233
+   ],
+   "jp": "VC009_000800",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:000510",
+   "ptr": [
+    253,
+    948
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:000518",
+   "ptr": [
+    268
+   ],
+   "jp": "「入――――稿――――！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:000538",
+   "ptr": [
+    283
+   ],
+   "jp": "SE039",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:000540",
+   "ptr": [
+    348
+   ],
+   "jp": "ev24_083_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:00054C",
+   "ptr": [
+    403
+   ],
+   "jp": "VC083_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:00055C",
+   "ptr": [
+    423,
+    638,
+    998,
+    1178
+   ],
+   "jp": "ダッドリー",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:000568",
+   "ptr": [
+    438
+   ],
+   "jp": "「く…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:000574",
+   "ptr": [
+    453
+   ],
+   "jp": "SE063",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:00057C",
+   "ptr": [
+    578
+   ],
+   "jp": "ev24_083_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:000588",
+   "ptr": [
+    618
+   ],
+   "jp": "VC083_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:000598",
+   "ptr": [
+    653
+   ],
+   "jp": "「セシル！？　矢を、防いでくれたの！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:0005C4",
+   "ptr": [
+    668
+   ],
+   "jp": "VC082_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:0005D4",
+   "ptr": [
+    688
+   ],
+   "jp": "セシル",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:0005DC",
+   "ptr": [
+    703
+   ],
+   "jp": "「ダッドリー、あぶなかったのー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:000600",
+   "ptr": [
+    928
+   ],
+   "jp": "VC009_000810",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:000610",
+   "ptr": [
+    963
+   ],
+   "jp": "「さ、どうするの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:000628",
+   "ptr": [
+    978
+   ],
+   "jp": "VC083_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:000638",
+   "ptr": [
+    1013
+   ],
+   "jp": "「なすべきことはなしたわ。\n　ノーコンテストというところかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:00067C",
+   "ptr": [
+    1088
+   ],
+   "jp": "VC017_000810",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:00068C",
+   "ptr": [
+    1108
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:000694",
+   "ptr": [
+    1123
+   ],
+   "jp": "「フフフ、それでいいの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:0006B0",
+   "ptr": [
+    1158
+   ],
+   "jp": "VC083_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_2_01.bin:0006C0",
+   "ptr": [
+    1193
+   ],
+   "jp": "「あとの勝負は女王陛下がつけてくださるわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

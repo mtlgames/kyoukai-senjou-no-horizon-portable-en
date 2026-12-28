@@ -1,0 +1,375 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C010_06.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:0005D4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:0005D8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_348_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:0005E4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:0005F0",
+   "ptr": [
+    303,
+    393,
+    573,
+    718,
+    1088
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:0005F8",
+   "ptr": [
+    318
+   ],
+   "jp": "「あ、ミト、こんなところで何してるんです？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:000628",
+   "ptr": [
+    358,
+    448,
+    483,
+    518,
+    628,
+    663,
+    753,
+    808,
+    843,
+    993,
+    1218,
+    1308,
+    1398,
+    1433
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:000638",
+   "ptr": [
+    373
+   ],
+   "jp": "「あら智、\n　……ええ、ちょっと昔の事を思い出してまして」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:000674",
+   "ptr": [
+    408
+   ],
+   "jp": "「先日の縁日で、\n　ここで羊の丸焼きが行われてたことですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:0006B4",
+   "ptr": [
+    463
+   ],
+   "jp": "「──あの時の匂いがまだこのあたり残ってますけど、\n　そうじゃありませんわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:000704",
+   "ptr": [
+    498
+   ],
+   "jp": "「アルマダ海戦が終わった後、こちらの甲板で\n　“きみとあさまで”の\n　ミニライブ行いましたわよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:000768",
+   "ptr": [
+    533
+   ],
+   "jp": "「あの時は準備が無くて有りものの曲で\n　済ませましたけど、今、準備をしっかり\n　行った上だったらどうでしょうね、って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:0007E0",
+   "ptr": [
+    588
+   ],
+   "jp": "「──ミト、\n　それって、昔の事を思い出していたんじゃなくて、\n　未来のことを思ってるんですよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:000840",
+   "ptr": [
+    643
+   ],
+   "jp": "「──え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:000850",
+   "ptr": [
+    678
+   ],
+   "jp": "「……あ、確かに、言われてみるとそうですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:000880",
+   "ptr": [
+    733
+   ],
+   "jp": "「私もこの前のではまだまだ不完全燃焼ですし、\n　良い機会があったら再開したいですよね。\n　“きみとあさまで”」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:0008F0",
+   "ptr": [
+    768
+   ],
+   "jp": "「……Jud.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:000900",
+   "ptr": [
+    823
+   ],
+   "jp": "「そうですわね。\n　あれだけいろいろ大騒ぎの出来る身内の集まりって\n　なかなか無いですもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:00095C",
+   "ptr": [
+    858
+   ],
+   "jp": "「次からは長く続けていくつもりで、\n　しっかりやっていきたいですわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:0009A4",
+   "ptr": [
+    938,
+    1123,
+    1253,
+    1343
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:0009AC",
+   "ptr": [
+    953
+   ],
+   "jp": "「フフ、聞いたわよ？　再開するの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:0009D4",
+   "ptr": [
+    1008
+   ],
+   "jp": "「あら喜美、\n　──当然、再開するなら貴女も道連れですわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:000A14",
+   "ptr": [
+    1103
+   ],
+   "jp": "「道連れって……、まあ、言い出しっぺだった私が\n　言う事じゃ無いですけどね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:000A64",
+   "ptr": [
+    1138
+   ],
+   "jp": "「いいじゃない。やるなら、そのつもりでいるわよ？\n　だって私、聞いてないもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:000AB4",
+   "ptr": [
+    1233
+   ],
+   "jp": "「聞いてないって、……何をですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:000ADC",
+   "ptr": [
+    1268
+   ],
+   "jp": "「そりゃもう、──アンタ達のスキスキソング」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:000B0C",
+   "ptr": [
+    1323
+   ],
+   "jp": "「あ、あれは……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:000B24",
+   "ptr": [
+    1358
+   ],
+   "jp": "「いいじゃない。今度こそは聴いてみたいものね。\n　そういう機会のためなら頑張るわ、私」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:000B7C",
+   "ptr": [
+    1413
+   ],
+   "jp": "「仕方ありませんわね。──いつかきっと。\n　そんな感じでいきたいですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_06.bin:000BC8",
+   "ptr": [
+    1448
+   ],
+   "jp": "「またきっと、賑やかな日々が始まるんですわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

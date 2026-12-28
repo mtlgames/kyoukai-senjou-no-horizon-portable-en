@@ -1,0 +1,2600 @@
+{
+ "sources": [
+  "DATA02.DAT/random_drop_land.csb",
+  "DATA02.DAT/random_drop.pak/random_drop_land.csb"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002C7C",
+   "ptr": [
+    808
+   ],
+   "jp": "名称",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002C84",
+   "ptr": [
+    812
+   ],
+   "jp": "ミッションランク",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002C98",
+   "ptr": [
+    816
+   ],
+   "jp": "アイテムID_01",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.4",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002CA8",
+   "ptr": [
+    820
+   ],
+   "jp": "アイテムID_02",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.5",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002CB8",
+   "ptr": [
+    824
+   ],
+   "jp": "アイテムID_03",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.6",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002CC8",
+   "ptr": [
+    828
+   ],
+   "jp": "アイテムID_04",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.7",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002CD8",
+   "ptr": [
+    832
+   ],
+   "jp": "アイテムID_05",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.8",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002CE8",
+   "ptr": [
+    836
+   ],
+   "jp": "アイテムID_06",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.9",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002CF8",
+   "ptr": [
+    840
+   ],
+   "jp": "アイテムID_07",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.10",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002D08",
+   "ptr": [
+    844
+   ],
+   "jp": "アイテムID_08",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.11",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002D18",
+   "ptr": [
+    848
+   ],
+   "jp": "アイテムID_09",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.12",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002D28",
+   "ptr": [
+    852
+   ],
+   "jp": "アイテムID_10",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.13",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002D38",
+   "ptr": [
+    856
+   ],
+   "jp": "アイテムID_11",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.14",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002D48",
+   "ptr": [
+    860
+   ],
+   "jp": "アイテムID_12",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.15",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002D58",
+   "ptr": [
+    864
+   ],
+   "jp": "アイテムID_13",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.16",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002D68",
+   "ptr": [
+    868
+   ],
+   "jp": "アイテムID_14",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.17",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002D78",
+   "ptr": [
+    872
+   ],
+   "jp": "アイテムID_15",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.18",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002D88",
+   "ptr": [
+    876
+   ],
+   "jp": "アイテムID_16",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.19",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002D98",
+   "ptr": [
+    880
+   ],
+   "jp": "アイテムID_17",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.20",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002DA8",
+   "ptr": [
+    884
+   ],
+   "jp": "アイテムID_18",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.21",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002DB8",
+   "ptr": [
+    888
+   ],
+   "jp": "アイテムID_19",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.22",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002DC8",
+   "ptr": [
+    892
+   ],
+   "jp": "アイテムID_20",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.23",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002DD8",
+   "ptr": [
+    896
+   ],
+   "jp": "アイテムID_21",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.24",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002DE8",
+   "ptr": [
+    900
+   ],
+   "jp": "アイテムID_22",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.25",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002DFC",
+   "ptr": [
+    916
+   ],
+   "jp": "会議場・英国",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002E0C",
+   "ptr": [
+    920
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002E7C",
+   "ptr": [
+    1024
+   ],
+   "jp": "会議場・英国",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002E8C",
+   "ptr": [
+    1028
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002F38",
+   "ptr": [
+    1132
+   ],
+   "jp": "会議場・英国",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002F48",
+   "ptr": [
+    1136
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:002FF4",
+   "ptr": [
+    1240
+   ],
+   "jp": "会議場・極東武蔵",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003008",
+   "ptr": [
+    1244
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003084",
+   "ptr": [
+    1348
+   ],
+   "jp": "会議場・極東武蔵",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003098",
+   "ptr": [
+    1352
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003150",
+   "ptr": [
+    1456
+   ],
+   "jp": "会議場・極東武蔵",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003164",
+   "ptr": [
+    1460
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:00321C",
+   "ptr": [
+    1564
+   ],
+   "jp": "会議場・スペイン",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003230",
+   "ptr": [
+    1568
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0032A0",
+   "ptr": [
+    1672
+   ],
+   "jp": "会議場・スペイン",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0032B4",
+   "ptr": [
+    1676
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003360",
+   "ptr": [
+    1780
+   ],
+   "jp": "会議場・スペイン",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003374",
+   "ptr": [
+    1784
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003420",
+   "ptr": [
+    1888
+   ],
+   "jp": "会議場・イタリア",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003434",
+   "ptr": [
+    1892
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0034A4",
+   "ptr": [
+    1996
+   ],
+   "jp": "会議場・イタリア",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0034B8",
+   "ptr": [
+    2000
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003564",
+   "ptr": [
+    2104
+   ],
+   "jp": "会議場・イタリア",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003578",
+   "ptr": [
+    2108
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003624",
+   "ptr": [
+    2212
+   ],
+   "jp": "会議場・中東",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003634",
+   "ptr": [
+    2216
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0036A4",
+   "ptr": [
+    2320
+   ],
+   "jp": "会議場・中東",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0036B4",
+   "ptr": [
+    2324
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003760",
+   "ptr": [
+    2428
+   ],
+   "jp": "会議場・中東",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003770",
+   "ptr": [
+    2432
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:00381C",
+   "ptr": [
+    2536
+   ],
+   "jp": "会議場・ＥＢ",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:00382C",
+   "ptr": [
+    2540
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:00389C",
+   "ptr": [
+    2644
+   ],
+   "jp": "会議場・ＥＢ",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0038AC",
+   "ptr": [
+    2648
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003958",
+   "ptr": [
+    2752
+   ],
+   "jp": "会議場・ＥＢ",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003968",
+   "ptr": [
+    2756
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003A44",
+   "ptr": [
+    2860
+   ],
+   "jp": "会議場・その他",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003A54",
+   "ptr": [
+    2864
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003AC4",
+   "ptr": [
+    2968
+   ],
+   "jp": "会議場・その他",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003AD4",
+   "ptr": [
+    2972
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003B80",
+   "ptr": [
+    3076
+   ],
+   "jp": "会議場・その他",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003B90",
+   "ptr": [
+    3080
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003C3C",
+   "ptr": [
+    3184
+   ],
+   "jp": "表層部",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003C44",
+   "ptr": [
+    3188
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003CC4",
+   "ptr": [
+    3292
+   ],
+   "jp": "表層部",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003CCC",
+   "ptr": [
+    3296
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003D78",
+   "ptr": [
+    3400
+   ],
+   "jp": "表層部",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003D80",
+   "ptr": [
+    3404
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003E38",
+   "ptr": [
+    3508
+   ],
+   "jp": "横町",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003E40",
+   "ptr": [
+    3512
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003EBC",
+   "ptr": [
+    3616
+   ],
+   "jp": "横町",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003EC4",
+   "ptr": [
+    3620
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003F80",
+   "ptr": [
+    3724
+   ],
+   "jp": "横町",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:003F88",
+   "ptr": [
+    3728
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004044",
+   "ptr": [
+    3832
+   ],
+   "jp": "教室",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:00404C",
+   "ptr": [
+    3836
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0040C4",
+   "ptr": [
+    3940
+   ],
+   "jp": "教室",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0040CC",
+   "ptr": [
+    3944
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004174",
+   "ptr": [
+    4048
+   ],
+   "jp": "教室",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:00417C",
+   "ptr": [
+    4052
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004224",
+   "ptr": [
+    4156
+   ],
+   "jp": "空",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004228",
+   "ptr": [
+    4160
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:00427C",
+   "ptr": [
+    4264
+   ],
+   "jp": "空",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004280",
+   "ptr": [
+    4268
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:00431C",
+   "ptr": [
+    4372
+   ],
+   "jp": "空",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004320",
+   "ptr": [
+    4376
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0043BC",
+   "ptr": [
+    4480
+   ],
+   "jp": "海岸",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0043C4",
+   "ptr": [
+    4484
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004430",
+   "ptr": [
+    4588
+   ],
+   "jp": "海岸",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004438",
+   "ptr": [
+    4592
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0044E0",
+   "ptr": [
+    4696
+   ],
+   "jp": "海岸",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0044E8",
+   "ptr": [
+    4700
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004590",
+   "ptr": [
+    4804
+   ],
+   "jp": "川辺",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004598",
+   "ptr": [
+    4808
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004640",
+   "ptr": [
+    4912
+   ],
+   "jp": "川辺",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004648",
+   "ptr": [
+    4916
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004738",
+   "ptr": [
+    5020
+   ],
+   "jp": "川辺",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004740",
+   "ptr": [
+    5024
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004824",
+   "ptr": [
+    5128
+   ],
+   "jp": "遺跡・茶",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004830",
+   "ptr": [
+    5132
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0048B4",
+   "ptr": [
+    5236
+   ],
+   "jp": "遺跡・茶",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0048C0",
+   "ptr": [
+    5240
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0049A4",
+   "ptr": [
+    5344
+   ],
+   "jp": "遺跡・茶",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0049B0",
+   "ptr": [
+    5348
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004A94",
+   "ptr": [
+    5452
+   ],
+   "jp": "遺跡・青",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004AA0",
+   "ptr": [
+    5456
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004B24",
+   "ptr": [
+    5560
+   ],
+   "jp": "遺跡・青",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004B30",
+   "ptr": [
+    5564
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004C14",
+   "ptr": [
+    5668
+   ],
+   "jp": "遺跡・青",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004C20",
+   "ptr": [
+    5672
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004D04",
+   "ptr": [
+    5776
+   ],
+   "jp": "平原",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004D0C",
+   "ptr": [
+    5780
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004DAC",
+   "ptr": [
+    5884
+   ],
+   "jp": "平原",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004DB4",
+   "ptr": [
+    5888
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004E84",
+   "ptr": [
+    5992
+   ],
+   "jp": "平原",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004E8C",
+   "ptr": [
+    5996
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004F5C",
+   "ptr": [
+    6100
+   ],
+   "jp": "洞窟・青",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004F68",
+   "ptr": [
+    6104
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004FC8",
+   "ptr": [
+    6208
+   ],
+   "jp": "洞窟・青",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:004FD4",
+   "ptr": [
+    6212
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005094",
+   "ptr": [
+    6316
+   ],
+   "jp": "洞窟・青",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0050A0",
+   "ptr": [
+    6320
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:00516C",
+   "ptr": [
+    6424
+   ],
+   "jp": "洞窟・黄",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005178",
+   "ptr": [
+    6428
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0051D8",
+   "ptr": [
+    6532
+   ],
+   "jp": "洞窟・黄",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0051E4",
+   "ptr": [
+    6536
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0052A4",
+   "ptr": [
+    6640
+   ],
+   "jp": "洞窟・黄",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0052B0",
+   "ptr": [
+    6644
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:00537C",
+   "ptr": [
+    6748
+   ],
+   "jp": "町中・武蔵",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005388",
+   "ptr": [
+    6752
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005420",
+   "ptr": [
+    6856
+   ],
+   "jp": "町中・武蔵",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:00542C",
+   "ptr": [
+    6860
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005514",
+   "ptr": [
+    6964
+   ],
+   "jp": "町中・武蔵",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005520",
+   "ptr": [
+    6968
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005618",
+   "ptr": [
+    7072
+   ],
+   "jp": "町中・英国",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005624",
+   "ptr": [
+    7076
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0056A0",
+   "ptr": [
+    7180
+   ],
+   "jp": "町中・英国",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0056AC",
+   "ptr": [
+    7184
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005768",
+   "ptr": [
+    7288
+   ],
+   "jp": "町中・英国",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005774",
+   "ptr": [
+    7292
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005840",
+   "ptr": [
+    7396
+   ],
+   "jp": "町中・英国・異空間",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005854",
+   "ptr": [
+    7400
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0058C0",
+   "ptr": [
+    7504
+   ],
+   "jp": "町中・英国・異空間",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0058D4",
+   "ptr": [
+    7508
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005970",
+   "ptr": [
+    7612
+   ],
+   "jp": "町中・英国・異空間",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005984",
+   "ptr": [
+    7616
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005A20",
+   "ptr": [
+    7720
+   ],
+   "jp": "教会",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005A28",
+   "ptr": [
+    7724
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005AA4",
+   "ptr": [
+    7828
+   ],
+   "jp": "教会",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005AAC",
+   "ptr": [
+    7832
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005B68",
+   "ptr": [
+    7936
+   ],
+   "jp": "教会",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005B70",
+   "ptr": [
+    7940
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005C2C",
+   "ptr": [
+    8044
+   ],
+   "jp": "神社",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005C34",
+   "ptr": [
+    8048
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005C94",
+   "ptr": [
+    8152
+   ],
+   "jp": "神社",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005C9C",
+   "ptr": [
+    8156
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005D2C",
+   "ptr": [
+    8260
+   ],
+   "jp": "神社",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005D34",
+   "ptr": [
+    8264
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005DC4",
+   "ptr": [
+    8368
+   ],
+   "jp": "橋上",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005DCC",
+   "ptr": [
+    8372
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005E38",
+   "ptr": [
+    8476
+   ],
+   "jp": "橋上",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005E40",
+   "ptr": [
+    8480
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005EDC",
+   "ptr": [
+    8584
+   ],
+   "jp": "橋上",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005EE4",
+   "ptr": [
+    8588
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005F80",
+   "ptr": [
+    8692
+   ],
+   "jp": "機関部",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:005F88",
+   "ptr": [
+    8696
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006010",
+   "ptr": [
+    8800
+   ],
+   "jp": "機関部",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006018",
+   "ptr": [
+    8804
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0060DC",
+   "ptr": [
+    8908
+   ],
+   "jp": "機関部",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0060E4",
+   "ptr": [
+    8912
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0061A8",
+   "ptr": [
+    9016
+   ],
+   "jp": "山岳",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0061B0",
+   "ptr": [
+    9020
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006234",
+   "ptr": [
+    9124
+   ],
+   "jp": "山岳",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:00623C",
+   "ptr": [
+    9128
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006314",
+   "ptr": [
+    9232
+   ],
+   "jp": "山岳",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:00631C",
+   "ptr": [
+    9236
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0063F4",
+   "ptr": [
+    9340
+   ],
+   "jp": "森林",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0063FC",
+   "ptr": [
+    9344
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:00645C",
+   "ptr": [
+    9448
+   ],
+   "jp": "森林",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006464",
+   "ptr": [
+    9452
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0064E8",
+   "ptr": [
+    9556
+   ],
+   "jp": "森林",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0064F0",
+   "ptr": [
+    9560
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006574",
+   "ptr": [
+    9664
+   ],
+   "jp": "輸送区",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:00657C",
+   "ptr": [
+    9668
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006600",
+   "ptr": [
+    9772
+   ],
+   "jp": "輸送区",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006608",
+   "ptr": [
+    9776
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0066BC",
+   "ptr": [
+    9880
+   ],
+   "jp": "輸送区",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0066C4",
+   "ptr": [
+    9884
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006778",
+   "ptr": [
+    9988
+   ],
+   "jp": "通路",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006780",
+   "ptr": [
+    9992
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0067E0",
+   "ptr": [
+    10096
+   ],
+   "jp": "通路",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:0067E8",
+   "ptr": [
+    10100
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006878",
+   "ptr": [
+    10204
+   ],
+   "jp": "通路",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006880",
+   "ptr": [
+    10208
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006910",
+   "ptr": [
+    10312
+   ],
+   "jp": "砂漠",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006918",
+   "ptr": [
+    10316
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006984",
+   "ptr": [
+    10420
+   ],
+   "jp": "砂漠",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:00698C",
+   "ptr": [
+    10424
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006A28",
+   "ptr": [
+    10528
+   ],
+   "jp": "砂漠",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006A30",
+   "ptr": [
+    10532
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006ACC",
+   "ptr": [
+    10636
+   ],
+   "jp": "校庭",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006AD4",
+   "ptr": [
+    10640
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006B5C",
+   "ptr": [
+    10744
+   ],
+   "jp": "校庭",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006B64",
+   "ptr": [
+    10748
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006C2C",
+   "ptr": [
+    10852
+   ],
+   "jp": "校庭",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006C34",
+   "ptr": [
+    10856
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006D0C",
+   "ptr": [
+    10960
+   ],
+   "jp": "異空間",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006D14",
+   "ptr": [
+    10964
+   ],
+   "jp": "下位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006D80",
+   "ptr": [
+    11068
+   ],
+   "jp": "異空間",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006D88",
+   "ptr": [
+    11072
+   ],
+   "jp": "上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006E24",
+   "ptr": [
+    11176
+   ],
+   "jp": "異空間",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/random_drop_land.csb:006E2C",
+   "ptr": [
+    11180
+   ],
+   "jp": "最上位",
+   "en": "",
+   "max": null,
+   "box": "random_drop_land.3",
+   "status": "review",
+   "notes": ""
+  }
+ ]
+}

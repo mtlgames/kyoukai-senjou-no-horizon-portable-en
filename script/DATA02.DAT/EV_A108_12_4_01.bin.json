@@ -1,0 +1,119 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A108_12_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A108_12_4_01.bin:000250",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_12_4_01.bin:000254",
+   "ptr": [
+    73
+   ],
+   "jp": "BG13_319",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_12_4_01.bin:000260",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_12_4_01.bin:00026C",
+   "ptr": [
+    263,
+    498,
+    533
+   ],
+   "jp": "機鳳",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_12_4_01.bin:000274",
+   "ptr": [
+    278,
+    513
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_12_4_01.bin:000284",
+   "ptr": [
+    358,
+    393
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_12_4_01.bin:000290",
+   "ptr": [
+    373
+   ],
+   "jp": "「やっぱり無言ですね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_12_4_01.bin:0002AC",
+   "ptr": [
+    408
+   ],
+   "jp": "「じゃ、じゃあ、また」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_12_4_01.bin:0002C4",
+   "ptr": [
+    548
+   ],
+   "jp": "「……ああ緊張した。……シャイなんですけどね、僕」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

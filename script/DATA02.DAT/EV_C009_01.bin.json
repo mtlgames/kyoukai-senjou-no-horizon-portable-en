@@ -1,0 +1,258 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C009_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:0003FC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:000400",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:00040C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:000418",
+   "ptr": [
+    303,
+    373,
+    463,
+    553,
+    623,
+    713
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:000420",
+   "ptr": [
+    318
+   ],
+   "jp": "「ガっちゃーん、ほら、前の記録確認で\n　三河戦やったときの計測いろいろ出たよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:000470",
+   "ptr": [
+    338,
+    408,
+    498,
+    588,
+    678,
+    748,
+    783
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:000478",
+   "ptr": [
+    353
+   ],
+   "jp": "「あ、うん、有り難う。“見下し魔山”には──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:0004A8",
+   "ptr": [
+    388
+   ],
+   "jp": "「Jud.、もう出してるから大丈夫。\n　そこらへんは“武蔵”が自動化してくれたし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:0004F8",
+   "ptr": [
+    423
+   ],
+   "jp": "「有り難い話だわ。\n　こっちはその分、原稿に集中出来る訳だし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:000538",
+   "ptr": [
+    478
+   ],
+   "jp": "「おおう、新作、台割り終えたらいきなり？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:000564",
+   "ptr": [
+    513
+   ],
+   "jp": "「ええ、あの時の浅間の砲撃見てたら、\n　五作くらいはいけるじゃない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:0005AC",
+   "ptr": [
+    568
+   ],
+   "jp": "「じゃあ、次のイベントはそれ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:0005D0",
+   "ptr": [
+    603
+   ],
+   "jp": "「ううん。これは次の三河で出すわ。\n　──今は、今の話」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:00060C",
+   "ptr": [
+    638
+   ],
+   "jp": "「……今の話」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:00061C",
+   "ptr": [
+    693
+   ],
+   "jp": "「Jud.、三河戦があって、しばらく過ぎてから\n　今があって、って話。そういう、リアルタイムの\n　感情を残しておくのも私の好きな作りだもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:0006A4",
+   "ptr": [
+    728
+   ],
+   "jp": "「おおう、語るねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:0006BC",
+   "ptr": [
+    763
+   ],
+   "jp": "「ものを作ってるときは脳がそっち行きやすいのよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:0006F0",
+   "ptr": [
+    798
+   ],
+   "jp": "「大体、浅間の砲撃ネタは、\n　当時にもう描いたのもあるしねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:000730",
+   "ptr": [
+    958
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_01.bin:000738",
+   "ptr": [
+    973
+   ],
+   "jp": "「──な、何かいい話だと思ってたら\n　最後に酷い展開になりましたよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

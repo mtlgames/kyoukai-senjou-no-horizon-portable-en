@@ -1,0 +1,91 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_51_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_51_4_00.bin:000190",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_51_4_00.bin:000194",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_027",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_51_4_00.bin:0001A0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_51_4_00.bin:0001AC",
+   "ptr": [
+    243
+   ],
+   "jp": "ホーキンス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_51_4_00.bin:0001B8",
+   "ptr": [
+    258
+   ],
+   "jp": "「──では皆さん、今日は泳ぎで勝負です！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_51_4_00.bin:0001E4",
+   "ptr": [
+    338
+   ],
+   "jp": "キャベンディッシュ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_51_4_00.bin:0001F8",
+   "ptr": [
+    353
+   ],
+   "jp": "「空ですけどね？　あまり気にしない方針で」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

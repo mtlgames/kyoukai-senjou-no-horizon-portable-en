@@ -1,0 +1,115 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A036_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A036_00_0_00.bin:0001C0",
+   "ptr": [
+    43
+   ],
+   "jp": "M11",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A036_00_0_00.bin:0001C4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG20_069",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A036_00_0_00.bin:0001D0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A036_00_0_00.bin:0001DC",
+   "ptr": [
+    238
+   ],
+   "jp": "VC006_000830",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A036_00_0_00.bin:0001EC",
+   "ptr": [
+    258
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A036_00_0_00.bin:0001F4",
+   "ptr": [
+    273
+   ],
+   "jp": "「傷有り殿！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A036_00_0_00.bin:000204",
+   "ptr": [
+    368
+   ],
+   "jp": "VC071_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A036_00_0_00.bin:000214",
+   "ptr": [
+    388
+   ],
+   "jp": "ウオルター",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A036_00_0_00.bin:000220",
+   "ptr": [
+    403
+   ],
+   "jp": "「………！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

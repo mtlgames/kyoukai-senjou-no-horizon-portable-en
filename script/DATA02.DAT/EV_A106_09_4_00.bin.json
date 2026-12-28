@@ -1,0 +1,79 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A106_09_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A106_09_4_00.bin:00012C",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_09_4_00.bin:000130",
+   "ptr": [
+    73
+   ],
+   "jp": "BG22_329",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_09_4_00.bin:00013C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_09_4_00.bin:000148",
+   "ptr": [
+    193
+   ],
+   "jp": "Tf171_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_09_4_00.bin:000154",
+   "ptr": [
+    238
+   ],
+   "jp": "森の巨人",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_09_4_00.bin:000160",
+   "ptr": [
+    253
+   ],
+   "jp": "「音楽楽しみ──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "sources": [
+  "DATA02.DAT/sample_bg03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample_bg03.bin:0001E0",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_bg03.bin:0001E8",
+   "ptr": [
+    93
+   ],
+   "jp": "bg_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

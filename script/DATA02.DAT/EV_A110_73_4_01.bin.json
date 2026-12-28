@@ -1,0 +1,695 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_73_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:000ED0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:000ED4",
+   "ptr": [
+    138
+   ],
+   "jp": "BG02_035r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:000EE0",
+   "ptr": [
+    173,
+    1553,
+    2788
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:000EEC",
+   "ptr": [
+    368,
+    533,
+    678,
+    1338,
+    2153,
+    3408,
+    3653
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:000EF4",
+   "ptr": [
+    383
+   ],
+   "jp": "「ほら、浅間お疲れ。うち特製のミルフィーユ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:000F24",
+   "ptr": [
+    423,
+    478,
+    568,
+    623,
+    733,
+    1218,
+    1783,
+    1873,
+    2003,
+    2058,
+    2208,
+    2323,
+    2393,
+    2463,
+    2628,
+    2923,
+    2958,
+    3183,
+    3218,
+    3558,
+    3733
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:000F2C",
+   "ptr": [
+    438
+   ],
+   "jp": "「あ、どうも有り難う御座います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:000F50",
+   "ptr": [
+    493
+   ],
+   "jp": "「……結局、試験戦闘の後で\n　データの見直しとかやっちゃいましたね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:000F98",
+   "ptr": [
+    548
+   ],
+   "jp": "「まあ、出来が良くなったと思えばいいんじゃない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:000FCC",
+   "ptr": [
+    583
+   ],
+   "jp": "「いや、浅間神社は武蔵の神道代表なので、\n　正確なデータはそれはそれで\n　機密事項となりますから……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001034",
+   "ptr": [
+    638
+   ],
+   "jp": "「ぶっちゃけ、\n　私のシミュレータは身内の訓練用ってことで、\n　一般開放されません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001088",
+   "ptr": [
+    693
+   ],
+   "jp": "「あらまあ、贅沢ねえ、私達」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:0010A8",
+   "ptr": [
+    748
+   ],
+   "jp": "「全く……、\n　そういう風に捉えられるとどうしようもないと\n　言いますか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:0010F8",
+   "ptr": [
+    863
+   ],
+   "jp": "Tn014_07a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001104",
+   "ptr": [
+    928,
+    3313
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001110",
+   "ptr": [
+    943
+   ],
+   "jp": "「でもこの浅間様の仮想、よく出来てますねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001140",
+   "ptr": [
+    1063,
+    1098,
+    2593
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001150",
+   "ptr": [
+    1078,
+    2018
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001160",
+   "ptr": [
+    1113
+   ],
+   "jp": "「……胸が、ちょっと足りてないような」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001188",
+   "ptr": [
+    1233
+   ],
+   "jp": "「い、いや、足りてますよ！\n　さっき揺らし判定の調整とか、\n　喜美と一緒に頑張ったんですから！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:0011E8",
+   "ptr": [
+    1353
+   ],
+   "jp": "「やっぱり贅沢ね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001200",
+   "ptr": [
+    1433,
+    1688,
+    1818,
+    1928,
+    2358,
+    2428,
+    2498,
+    3503
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001208",
+   "ptr": [
+    1448
+   ],
+   "jp": "「つーか他の料理も持って来たから\n　どんどん食ってくんね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001248",
+   "ptr": [
+    1518,
+    2753
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001254",
+   "ptr": [
+    1703
+   ],
+   "jp": "「んー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001264",
+   "ptr": [
+    1798
+   ],
+   "jp": "「どうしましたトーリ君。私の仮想と勝負して、\n　何か気になることでも？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:0012B0",
+   "ptr": [
+    1833
+   ],
+   "jp": "「あのさ。……何か俺、いつも浅間に\n　叱られたりしてるから、勝っちゃうとマズいというか、\n　何かそんな気がしてさあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001328",
+   "ptr": [
+    1888
+   ],
+   "jp": "「あのですね。トーリ君？\n　あれは何だかんだで偽物です。こっちが本物ですから、\n　そのあたりは気にしなくていいですよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:0013A0",
+   "ptr": [
+    1943
+   ],
+   "jp": "「でも、何にでも魂宿るって言うじゃん？\n　神道だと特にさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:0013DC",
+   "ptr": [
+    2073
+   ],
+   "jp": "「……確かにそうですけどね。\n　ええと、どうしたもんですかね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001420",
+   "ptr": [
+    2168
+   ],
+   "jp": "「だったら偽物との差を作ってやればいいじゃない。\n　──叱るんじゃなくて、褒めてあげれば」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:00147C",
+   "ptr": [
+    2223
+   ],
+   "jp": "「あ、確かに……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001490",
+   "ptr": [
+    2338
+   ],
+   "jp": "「え、ええと、トーリ君？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:0014AC",
+   "ptr": [
+    2373
+   ],
+   "jp": "「あう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:0014B8",
+   "ptr": [
+    2408
+   ],
+   "jp": "「うん、よ、よく頑張りました。\n　頑張りましたねっ？　ねっ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:0014F8",
+   "ptr": [
+    2443
+   ],
+   "jp": "「あ、うんうん、よくやったか、俺」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:00151C",
+   "ptr": [
+    2478
+   ],
+   "jp": "「は、はいはいっ。よーく出来ました。\n　ほら、ステイステイ。よーしよしよし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:00156C",
+   "ptr": [
+    2513
+   ],
+   "jp": "「何か変な方にまで行ってねえか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001590",
+   "ptr": [
+    2608
+   ],
+   "jp": "「我が王相手に何やってんですの……！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:0015BC",
+   "ptr": [
+    2643
+   ],
+   "jp": "「あ、いや、その、──慣れないことを！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:0015E8",
+   "ptr": [
+    2938
+   ],
+   "jp": "「というわけで、私の仮想は、\n　浅間神社の加護とかいろいろな機密に関わるので、\n　一応身内用ということにして貰いました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001660",
+   "ptr": [
+    2973
+   ],
+   "jp": "「私か喜美、トーリ君の許可で\n　訓練に使用して下さいね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:00169C",
+   "ptr": [
+    3053
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:0016A4",
+   "ptr": [
+    3068
+   ],
+   "jp": "「浅間殿はいろいろ大変で御座るなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:0016CC",
+   "ptr": [
+    3148
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:0016D4",
+   "ptr": [
+    3163
+   ],
+   "jp": "「二代も本来なら、\n　そのあたりの機密としていいんだぞ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001710",
+   "ptr": [
+    3198
+   ],
+   "jp": "「まあ、そこらへん、\n　武蔵のあり方とかいろいろあるので、\n　それぞれの意思や話し合いで調整ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001774",
+   "ptr": [
+    3233
+   ],
+   "jp": "「あと──、トーリ君、喜美、ホライゾン？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:0017A0",
+   "ptr": [
+    3328
+   ],
+   "jp": "「逃げも隠れも致しません。──楯は使いますが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:0017D0",
+   "ptr": [
+    3423
+   ],
+   "jp": "「えっ？　や、やだ浅間、そんな大胆な……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001800",
+   "ptr": [
+    3518
+   ],
+   "jp": "「つーかお叱りモード？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:00181C",
+   "ptr": [
+    3573
+   ],
+   "jp": "「叱るというか、説教モードです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001840",
+   "ptr": [
+    3668
+   ],
+   "jp": "「いいじゃない。結構正確な作りだったでしょ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_73_4_01.bin:001870",
+   "ptr": [
+    3748
+   ],
+   "jp": "「正確だから問題あるんですって……！\n　どういうことですか一体！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

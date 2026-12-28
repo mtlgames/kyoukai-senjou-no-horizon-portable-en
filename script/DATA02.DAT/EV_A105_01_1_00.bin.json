@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_01_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_01_1_00.bin:000210",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_1_00.bin:000214",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_1_00.bin:000220",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_1_00.bin:00022C",
+   "ptr": [
+    243
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_1_00.bin:000234",
+   "ptr": [
+    258
+   ],
+   "jp": "「ククク、何あれ、“能舞台”の上に、\n　武神みたいなのが出てるわよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_1_00.bin:00027C",
+   "ptr": [
+    338,
+    373
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_1_00.bin:000284",
+   "ptr": [
+    353
+   ],
+   "jp": "「違います！　淀みです！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_1_00.bin:0002A0",
+   "ptr": [
+    388
+   ],
+   "jp": "「幾つもの神の型が合わさる土地で生じる、\n　形定まらぬ神の形骸！　武装形状から言って、\n　二級非神刀です！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_1_00.bin:00030C",
+   "ptr": [
+    468
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_1_00.bin:00031C",
+   "ptr": [
+    483
+   ],
+   "jp": "「──仕方ありませんわ。\n　行くしかないですわね……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

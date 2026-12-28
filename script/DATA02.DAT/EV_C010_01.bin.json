@@ -1,0 +1,381 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C010_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:00069C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:0006A0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_091_351",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:0006B0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:0006BC",
+   "ptr": [
+    243,
+    803,
+    1528,
+    1598,
+    1633
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:0006C4",
+   "ptr": [
+    258
+   ],
+   "jp": "「おーい、ネイト。\n　ちょっと、ちょっとこっち来いって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000700",
+   "ptr": [
+    338,
+    708,
+    1048,
+    1138,
+    1288,
+    1433,
+    1563
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000710",
+   "ptr": [
+    353
+   ],
+   "jp": "「は？　一体何ですの？　青雷亭って……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:00073C",
+   "ptr": [
+    473
+   ],
+   "jp": "BG02_035r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000748",
+   "ptr": [
+    638,
+    673
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000750",
+   "ptr": [
+    653
+   ],
+   "jp": "「──はい、そういうわけでミト、\n　聖騎士のスタイルになってレベル百単位経過なんて、\n　随分と頑張りましたね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:0007C0",
+   "ptr": [
+    688
+   ],
+   "jp": "「今日はトーリ君主催で、ミトの御祝いです。\n　──いいですよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000804",
+   "ptr": [
+    723
+   ],
+   "jp": "「いいも何も、\n　……我が王、そちらこそ、いいんですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000840",
+   "ptr": [
+    818
+   ],
+   "jp": "「は？　俺の一番の騎士が節目過ぎたんだ。\n　俺が祝わなくてどうするんだよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:00088C",
+   "ptr": [
+    898
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000898",
+   "ptr": [
+    913
+   ],
+   "jp": "「ちなみに料理はトーリ様だけではなく、\n　店主様と浅間様の成果も大きいです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:0008E8",
+   "ptr": [
+    993,
+    1083
+   ],
+   "jp": "ヨシナオ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:0008F4",
+   "ptr": [
+    1008
+   ],
+   "jp": "「──と、失敬。水戸領主かつ武蔵騎士一等の成果を\n　祝うとのことで、少々挨拶に来たものである」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000954",
+   "ptr": [
+    1063
+   ],
+   "jp": "「あ、ヨシナオ教頭……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000970",
+   "ptr": [
+    1098
+   ],
+   "jp": "「うむ。……ミトツダイラ君、周囲の変な影響を\n　受けず、その地位と身分など考慮して今後も\n　生きていってくれ給え。宜しいであるな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:0009F4",
+   "ptr": [
+    1153
+   ],
+   "jp": "「は、はい……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000A08",
+   "ptr": [
+    1233,
+    1323,
+    1378
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000A10",
+   "ptr": [
+    1248
+   ],
+   "jp": "「ククク、遅いと思うわ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000A30",
+   "ptr": [
+    1303
+   ],
+   "jp": "「へ、変なこと言わないで下さいます！？\n　──でも、ホントにいいんですの？\n　こんな席を頂いて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000A90",
+   "ptr": [
+    1338
+   ],
+   "jp": "「フフ、そんなに自分が皆の中に認められてるのが\n　不安なら、こう思えばいいじゃない。\n　皆、自分をネタに騒ぎたいだけなのよね、って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000B14",
+   "ptr": [
+    1393
+   ],
+   "jp": "「それでもまあ、皆が、アンタのことを忌避してない、\n　ってことだけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000B5C",
+   "ptr": [
+    1448
+   ],
+   "jp": "「喜美はそうやっていつも上手く退路を塞ぎますのね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000B90",
+   "ptr": [
+    1543
+   ],
+   "jp": "「んじゃ、ネイトはここな、御誕生席」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000BB8",
+   "ptr": [
+    1578
+   ],
+   "jp": "「上座って言って欲しいんですけど、\n　……でも、ここだと、我が王に対しての定位置に\n　なりませんわ。それでいいんですの？　我が王」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000C3C",
+   "ptr": [
+    1613
+   ],
+   "jp": "「ああ、今日は俺、サーブ役だから。\n　ネイトに食わせて、食うの見て、反応聞く係」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_01.bin:000C90",
+   "ptr": [
+    1648
+   ],
+   "jp": "「オメエの王様は料理好き、ってな。\n　──今から肉焼くからちょっと待ってろよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

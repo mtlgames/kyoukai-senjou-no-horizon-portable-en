@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0200D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0200D.map:000020",
+   "ptr": [],
+   "jp": "迷子の仔猫を探して",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0200D.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで迷子の仔猫を\\n　探すことになりました。\\n　最近、三味線屋にやたらと猫を売りつけにくる\\n　一味の噂もあるので、\\n　怪しい輩には迷わず声を掛けよう。\\n　動物愛護の精神で頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

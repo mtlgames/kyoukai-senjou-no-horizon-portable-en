@@ -1,0 +1,117 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_02_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_02_4_00.bin:0001D4",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_02_4_00.bin:0001D8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG13_319",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_02_4_00.bin:0001E4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_02_4_00.bin:0001F0",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_02_4_00.bin:0001F8",
+   "ptr": [
+    258
+   ],
+   "jp": "「マルゴット！　後ろを御願い！\n　これで今日の分の最後だから、\n　試しの連携で行くわ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_02_4_00.bin:000250",
+   "ptr": [
+    293
+   ],
+   "jp": "「自主訓練だってのに、\n　毎回手を抜かないのは流石だわウルキアガ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_02_4_00.bin:00029C",
+   "ptr": [
+    373,
+    408
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_02_4_00.bin:0002A8",
+   "ptr": [
+    388
+   ],
+   "jp": "「そちらこそ、……このタイミングで射撃か！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_02_4_00.bin:0002D8",
+   "ptr": [
+    423
+   ],
+   "jp": "「……はは！\n　──手の内全部さらして仕上げにするか！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

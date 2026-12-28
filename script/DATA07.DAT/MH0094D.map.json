@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0094D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0094D.map:000020",
+   "ptr": [],
+   "jp": "アルバイト\"安芸の修復\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0094D.map:000060",
+   "ptr": [],
+   "jp": "「浮上都市である安芸は、劣化部分がはげ落ちて\\n　段々と小さくなっていく傾向にある。\\n　その補修作業の手伝いをするが、\\n　高空の作業なので気をつけろ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "sources": [
+  "DATA02.DAT/param_player_exp_table.csb",
+  "DATA02.DAT/param.pak/param_player_exp_table.csb"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:000430",
+   "ptr": [
+    96
+   ],
+   "jp": "種別",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.0",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:000438",
+   "ptr": [
+    100
+   ],
+   "jp": "必要経験基準値・学生",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.1",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:000450",
+   "ptr": [
+    104
+   ],
+   "jp": "必要経験基準値・遊び人",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.2",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:000468",
+   "ptr": [
+    108
+   ],
+   "jp": "必要経験基準値・白魔術師",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.3",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:000484",
+   "ptr": [
+    112
+   ],
+   "jp": "必要経験基準値・黒魔術師",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.4",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:0004A0",
+   "ptr": [
+    116
+   ],
+   "jp": "必要経験基準値・巫女",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.5",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:0004B8",
+   "ptr": [
+    120
+   ],
+   "jp": "必要経験基準値・錬金術士",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.6",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:0004D4",
+   "ptr": [
+    124
+   ],
+   "jp": "必要経験基準値・騎士",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.7",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:0004EC",
+   "ptr": [
+    128
+   ],
+   "jp": "必要経験基準値・格闘士",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.8",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:000504",
+   "ptr": [
+    132
+   ],
+   "jp": "必要経験基準値・侍",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.9",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:000518",
+   "ptr": [
+    136
+   ],
+   "jp": "必要経験基準値・忍者",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.10",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:000530",
+   "ptr": [
+    140
+   ],
+   "jp": "必要経験基準値・工士",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.11",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:000548",
+   "ptr": [
+    148
+   ],
+   "jp": "必要経験倍率・学生",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.13",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:00055C",
+   "ptr": [
+    152
+   ],
+   "jp": "必要経験倍率・遊び人",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.14",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:000574",
+   "ptr": [
+    156
+   ],
+   "jp": "必要経験倍率・白魔術師",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.15",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:00058C",
+   "ptr": [
+    160
+   ],
+   "jp": "必要経験倍率・黒魔術師",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.16",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:0005A4",
+   "ptr": [
+    164
+   ],
+   "jp": "必要経験倍率・巫女",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.17",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:0005B8",
+   "ptr": [
+    168
+   ],
+   "jp": "必要経験倍率・錬金術士",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.18",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:0005D0",
+   "ptr": [
+    172
+   ],
+   "jp": "必要経験倍率・騎士",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.19",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:0005E4",
+   "ptr": [
+    176
+   ],
+   "jp": "必要経験倍率・格闘士",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.20",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:0005FC",
+   "ptr": [
+    180
+   ],
+   "jp": "必要経験倍率・侍",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.21",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:000610",
+   "ptr": [
+    184
+   ],
+   "jp": "必要経験倍率・忍者",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.22",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:000624",
+   "ptr": [
+    188
+   ],
+   "jp": "必要経験倍率・工士",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.23",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:000638",
+   "ptr": [
+    200
+   ],
+   "jp": "メモ",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.26",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:000640",
+   "ptr": [
+    204
+   ],
+   "jp": "成長しない",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:0006A4",
+   "ptr": [
+    312
+   ],
+   "jp": "ベーシック型",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:000730",
+   "ptr": [
+    420
+   ],
+   "jp": "頭脳型",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:0007B4",
+   "ptr": [
+    528
+   ],
+   "jp": "肉体型",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:000834",
+   "ptr": [
+    852
+   ],
+   "jp": "「必要経験基準値」はレベル1からレベル2に上がるのに必要な経験値。",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.26",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:000878",
+   "ptr": [
+    960
+   ],
+   "jp": "「必要経験倍率１」はレベル2～レベル14までの間でレベルアップに必要な経験値の倍率（％）で「必要経験基準値」に乗算して増えていきます。",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.26",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_player_exp_table.csb:0008FC",
+   "ptr": [
+    1068
+   ],
+   "jp": "レベル15以降必要経験値は固定値となります。（固定値になるのがレベル15以降かどうかはまだ未定です。）",
+   "en": "",
+   "max": null,
+   "box": "param_player_exp_table.26",
+   "status": "review",
+   "notes": ""
+  }
+ ]
+}

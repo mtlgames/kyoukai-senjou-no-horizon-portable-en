@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0062D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0062D.map:000020",
+   "ptr": [],
+   "jp": "堺のクリスマス",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0062D.map:000060",
+   "ptr": [],
+   "jp": "「堺は早くからTsirch教譜を認めていた。\\n　クリスマスは賑やかな場である一方、\\n　商人達や学生達が神のためや自分のために\\n　良い贈答品をかき集めてしまう。\\n　その中で頑張るのも良し、だ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

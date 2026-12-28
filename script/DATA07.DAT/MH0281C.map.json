@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0281C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0281C.map:000020",
+   "ptr": [],
+   "jp": "意気のいい野生馬が欲しい",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0281C.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけでムスタングの生け捕りです。\\n　１、２発は蹴られる覚悟で頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

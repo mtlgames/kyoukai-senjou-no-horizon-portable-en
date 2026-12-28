@@ -1,0 +1,768 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A005_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:0009C8",
+   "ptr": [
+    43
+   ],
+   "jp": "M21",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:0009CC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_151",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:0009D8",
+   "ptr": [
+    108,
+    1238
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:0009E4",
+   "ptr": [
+    238
+   ],
+   "jp": "VC043_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:0009F4",
+   "ptr": [
+    258,
+    563,
+    723,
+    843
+   ],
+   "jp": "東",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:0009F8",
+   "ptr": [
+    273
+   ],
+   "jp": "「えーっと…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000A08",
+   "ptr": [
+    333
+   ],
+   "jp": "ev07_016_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000A14",
+   "ptr": [
+    373
+   ],
+   "jp": "VC146_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000A24",
+   "ptr": [
+    393
+   ],
+   "jp": "少女",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000A2C",
+   "ptr": [
+    408
+   ],
+   "jp": "「ん…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000A38",
+   "ptr": [
+    423
+   ],
+   "jp": "VC145_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000A48",
+   "ptr": [
+    443,
+    673,
+    793,
+    893,
+    963,
+    1033
+   ],
+   "jp": "ミリアム",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000A54",
+   "ptr": [
+    458
+   ],
+   "jp": "「いきなりパパになった気分はどう？　東」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000A80",
+   "ptr": [
+    543
+   ],
+   "jp": "VC043_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000A90",
+   "ptr": [
+    578
+   ],
+   "jp": "「ミリアム…あっ、ごめん。ここ、君の場所だったね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000AC4",
+   "ptr": [
+    653
+   ],
+   "jp": "VC145_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000AD4",
+   "ptr": [
+    688
+   ],
+   "jp": "「別にいいわ、それより\n　表を極東の警護隊が見張ってるんだけど\n　どういうことかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000B2C",
+   "ptr": [
+    703
+   ],
+   "jp": "VC043_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000B3C",
+   "ptr": [
+    738
+   ],
+   "jp": "「え、えっと……、なんでかな…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000B60",
+   "ptr": [
+    773
+   ],
+   "jp": "VC145_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000B70",
+   "ptr": [
+    808
+   ],
+   "jp": "「あなた、自分が東宮だなんて\n　ひとっことも言わなかったわよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000BB4",
+   "ptr": [
+    823
+   ],
+   "jp": "VC043_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000BC4",
+   "ptr": [
+    858
+   ],
+   "jp": "「いや、だって、もとだよ！　還俗してるんだよ？\n　いまは平民で庶民だよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000C14",
+   "ptr": [
+    873
+   ],
+   "jp": "VC145_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000C24",
+   "ptr": [
+    908
+   ],
+   "jp": "「ひとはそんなふうに見てくれないわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000C4C",
+   "ptr": [
+    943
+   ],
+   "jp": "VC145_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000C5C",
+   "ptr": [
+    978
+   ],
+   "jp": "「いま外が大騒ぎになっているわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000C80",
+   "ptr": [
+    1013
+   ],
+   "jp": "VC145_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000C90",
+   "ptr": [
+    1048
+   ],
+   "jp": "「聖連の意向に逆らったクラスのみんなが\n　臨時生徒総会を開いて武蔵と極東の今後に対する\n　方針を決めようとしているのよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000D08",
+   "ptr": [
+    1203
+   ],
+   "jp": "BG07_278",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000D14",
+   "ptr": [
+    1368
+   ],
+   "jp": "VC022_000310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000D24",
+   "ptr": [
+    1388,
+    1598,
+    2443
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000D34",
+   "ptr": [
+    1403
+   ],
+   "jp": "「さーて、これで役者もそろったみたいね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000D60",
+   "ptr": [
+    1478
+   ],
+   "jp": "VC003_000480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000D70",
+   "ptr": [
+    1498,
+    1548,
+    2153
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000D78",
+   "ptr": [
+    1513
+   ],
+   "jp": "「武蔵アリアダスト教導院副会長、本多・正純。\n　臨時生徒総会を認めたうえで、\n　全校生徒への提案に来ました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000DE4",
+   "ptr": [
+    1528
+   ],
+   "jp": "VC003_000490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000DF4",
+   "ptr": [
+    1563
+   ],
+   "jp": "「こちら、機関部代表の直政と、\n　騎士階級代表のネイト・ミトツダイラも\n　参考人として来ている」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000E54",
+   "ptr": [
+    1578
+   ],
+   "jp": "VC022_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000E64",
+   "ptr": [
+    1613
+   ],
+   "jp": "「ひとつ質問いい？\n　直政とミトツダイラがそっち側についたのは\n　どうして？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000EB4",
+   "ptr": [
+    1688
+   ],
+   "jp": "VC011_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000EC4",
+   "ptr": [
+    1708,
+    1758
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000ECC",
+   "ptr": [
+    1723
+   ],
+   "jp": "「暫定議会に逆らうとなると\n　聖連との戦争になるかもしれない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000F0C",
+   "ptr": [
+    1738
+   ],
+   "jp": "VC011_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000F1C",
+   "ptr": [
+    1773
+   ],
+   "jp": "「だから聖連に立ち向かえるだけの力があるのかどうか\n　機関部を代表して試してこいって話でね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000F7C",
+   "ptr": [
+    1848
+   ],
+   "jp": "VC010_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000F8C",
+   "ptr": [
+    1868,
+    1918
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000F9C",
+   "ptr": [
+    1883
+   ],
+   "jp": "「同じく。われわれ騎士階級は、\n　武蔵の人々と領地を守る使命がありますの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000FE8",
+   "ptr": [
+    1898
+   ],
+   "jp": "VC010_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:000FF8",
+   "ptr": [
+    1933
+   ],
+   "jp": "「しかし犠牲をともなう選択はなるべく避けたい、\n　その見極めのためにあえてこちらへ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:001050",
+   "ptr": [
+    2008
+   ],
+   "jp": "VC005_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:001060",
+   "ptr": [
+    2028,
+    2203,
+    2253
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:00106C",
+   "ptr": [
+    2043
+   ],
+   "jp": "「もと会計、シロジロ・ベルトーニだ。よく来たな。\n　この臨時生徒総会で武蔵の方向性を決めていいと\n　そのような同意を全生徒からすでに得ている」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:0010FC",
+   "ptr": [
+    2118
+   ],
+   "jp": "M28",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:001100",
+   "ptr": [
+    2133
+   ],
+   "jp": "VC003_000500",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:001110",
+   "ptr": [
+    2168
+   ],
+   "jp": "「議題はわたしの不信任決議を通して\n　教導院側の姿勢を決めることだな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:00115C",
+   "ptr": [
+    2183
+   ],
+   "jp": "VC005_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:00116C",
+   "ptr": [
+    2218
+   ],
+   "jp": "「そうだ。だからそちらは聖連側、\n　こちらは武蔵側ということになる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:0011B4",
+   "ptr": [
+    2233
+   ],
+   "jp": "VC005_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:0011C4",
+   "ptr": [
+    2268
+   ],
+   "jp": "「国家間のトラブルは学生が担当し、一般人の関与は\n　許されない。それがいまの世の中だからな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:001224",
+   "ptr": [
+    2423
+   ],
+   "jp": "VC022_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_0_00.bin:001234",
+   "ptr": [
+    2458
+   ],
+   "jp": "「おたがいの立場もはっきりしたところで、\n　それじゃいよいよ…『相対』といきましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

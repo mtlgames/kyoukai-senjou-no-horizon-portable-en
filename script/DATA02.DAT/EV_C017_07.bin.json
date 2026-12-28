@@ -1,0 +1,416 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C017_07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:0005D4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:0005D8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG07_106_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:0005E4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:0005F0",
+   "ptr": [
+    303,
+    393,
+    483,
+    573,
+    683,
+    793,
+    828,
+    933,
+    968,
+    1038,
+    1073,
+    1183,
+    1238,
+    1328,
+    1363,
+    1398,
+    1433
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:0005F8",
+   "ptr": [
+    318
+   ],
+   "jp": "「愚弟──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000608",
+   "ptr": [
+    338,
+    428,
+    518,
+    628,
+    738,
+    863,
+    898,
+    1003,
+    1128,
+    1293
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000610",
+   "ptr": [
+    353
+   ],
+   "jp": "「おーう、姉ちゃん、仕事終わった？　帰る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000640",
+   "ptr": [
+    408
+   ],
+   "jp": "「終わったわー！　帰るわよ？\n　ほら、愚弟、いつもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000678",
+   "ptr": [
+    443
+   ],
+   "jp": "「おおう、浅間神社下の浅間餅Fカップ！\n　すぐ無くなるんだよな、コレ。じゃあ俺もコレ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:0006D0",
+   "ptr": [
+    498
+   ],
+   "jp": "「あら、中央通りの小豆エクレア！\n　アンタ毎回よく品変えて来るわねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000718",
+   "ptr": [
+    533
+   ],
+   "jp": "「姉ちゃん好き？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:00072C",
+   "ptr": [
+    588
+   ],
+   "jp": "「愚弟好き？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:00073C",
+   "ptr": [
+    643
+   ],
+   "jp": "「うん、俺好き」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000750",
+   "ptr": [
+    698
+   ],
+   "jp": "「じゃあ私も好きだから半分こね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000774",
+   "ptr": [
+    753
+   ],
+   "jp": "「Jud.、──しかし毎度思うけど、\n　この浅間餅、左右にちゃんと分かれるのは\n　有りなんだろうか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:0007D8",
+   "ptr": [
+    808
+   ],
+   "jp": "「うーん、絵的にはアマゾネス化よね。\n　次からはもうちょっと割ってもいいデザインの\n　買おうかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:00083C",
+   "ptr": [
+    843
+   ],
+   "jp": "「あ、でも、これ、毎度浅間に取り寄せて貰うときの\n　リアクションがいいのよねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000894",
+   "ptr": [
+    878
+   ],
+   "jp": "「じゃあしょうがねえ。……で、どーしよ、\n　浅間のところで風呂借りてく？\n　ベルさんとこに寄ってく？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:0008FC",
+   "ptr": [
+    913
+   ],
+   "jp": "「俺、着替えは浅間のとこにあるんだけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000928",
+   "ptr": [
+    948
+   ],
+   "jp": "「そうね。皆、夕方からは空いてるでしょうから、\n　ミトツダイラの店に押しかけてから、\n　鈴のところで一息、ってのもいいわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:0009A4",
+   "ptr": [
+    983
+   ],
+   "jp": "「折角のお祝いだもの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:0009BC",
+   "ptr": [
+    1018
+   ],
+   "jp": "「……結構派手になるなあ。\n　──って、何か祝い、あったっけ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000A00",
+   "ptr": [
+    1053
+   ],
+   "jp": "「フフ、馬鹿ね。私と二人でここの内勤やって、\n　一ヶ月よ？　ちょっとした節目っていうか、\n　一月分の打ち上げ、って感じね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000A7C",
+   "ptr": [
+    1088
+   ],
+   "jp": "「だから今日、愚弟がここでちょっと高めのもの\n　買ってきて“これで御祝い”ってやったら、\n　残念感じちゃってたかも」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000AF0",
+   "ptr": [
+    1143
+   ],
+   "jp": "「はは、そうなったら、俺と姉ちゃんの内輪祝いで、\n　その後で二人でどっか行こうぜ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000B44",
+   "ptr": [
+    1198
+   ],
+   "jp": "「どっか、って、青雷亭とか言わないでよ？\n　──あ、でも、ちょっと商店街見ましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000B9C",
+   "ptr": [
+    1253
+   ],
+   "jp": "「本とか楽曲とか、そこらへんのもので\n　欲しいのあったら買ってあげる。\n　それから皆と合流しましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000C04",
+   "ptr": [
+    1308
+   ],
+   "jp": "「えーと、じゃあ俺の方からは──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000C28",
+   "ptr": [
+    1343
+   ],
+   "jp": "「そうね、ちょっと口紅か何か、見て貰おうかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000C5C",
+   "ptr": [
+    1378
+   ],
+   "jp": "「──でもホント、一ヶ月って早いものだわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000C88",
+   "ptr": [
+    1413
+   ],
+   "jp": "「欧州回りが続くけど、こういうのって、\n　実は凄く大事な時間なんだと思うわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_07.bin:000CD8",
+   "ptr": [
+    1448
+   ],
+   "jp": "「──ほら、愚弟、腕貸して。\n　ちょっと引っ張って行くわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

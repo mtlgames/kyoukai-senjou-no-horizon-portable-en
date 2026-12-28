@@ -1,0 +1,205 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_01_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_01.bin:0002F8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_01.bin:0002FC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG17_146",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_01.bin:000308",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_01.bin:000314",
+   "ptr": [
+    243,
+    278,
+    398,
+    433
+   ],
+   "jp": "浅間の声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_01.bin:000320",
+   "ptr": [
+    258
+   ],
+   "jp": "『──今回の件で雅楽祭の出場バンドが一枠空いたから、\n　出てみないかって……』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_01.bin:000370",
+   "ptr": [
+    293
+   ],
+   "jp": "『バンドなんて、やったこと無いんですけどね……。\n　でも……、三年生の卒業式の後夜祭、\n　音楽祭でトーリ君に言われましたっけ』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_01.bin:0003F0",
+   "ptr": [
+    313
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_01.bin:0003F8",
+   "ptr": [
+    328
+   ],
+   "jp": "「オメエも、こういうバンドとか、やらねえの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_01.bin:000428",
+   "ptr": [
+    413
+   ],
+   "jp": "『…………』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_01.bin:000438",
+   "ptr": [
+    448
+   ],
+   "jp": "『……どうなんでしょう。巫女で、浅間神社の代表で、\n　何だかいろいろ決まってしまってる気が\n　するんですけど……』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_01.bin:0004AC",
+   "ptr": [
+    488
+   ],
+   "jp": "BG13_231",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_01.bin:0004B8",
+   "ptr": [
+    593,
+    628,
+    663,
+    698
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_01.bin:0004C0",
+   "ptr": [
+    608
+   ],
+   "jp": "「うん……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_01.bin:0004D0",
+   "ptr": [
+    643
+   ],
+   "jp": "「……やってみましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_01.bin:0004EC",
+   "ptr": [
+    678
+   ],
+   "jp": "「もし、私が変わっていき、\n　それを正しく定めの内と出来るならば」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_01_4_01.bin:000530",
+   "ptr": [
+    713
+   ],
+   "jp": "「……周囲の、いつもの風景は、いつもと変わらない。\n　でも、\n　いつもと違うものに見えるんでしょうか……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

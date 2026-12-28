@@ -1,0 +1,408 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_70_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000840",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000844",
+   "ptr": [
+    138
+   ],
+   "jp": "BG14_027",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000850",
+   "ptr": [
+    173,
+    723,
+    1438
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:00085C",
+   "ptr": [
+    368,
+    458,
+    493,
+    603,
+    973,
+    1043,
+    1153,
+    1188,
+    1278,
+    1973
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000864",
+   "ptr": [
+    383
+   ],
+   "jp": "「あー……、仮想とは言え、\n　私達に手を掛けるのって、\n　ちょっと気が引けるわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:0008B8",
+   "ptr": [
+    403,
+    548,
+    918,
+    1008,
+    1098,
+    1223
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:0008C0",
+   "ptr": [
+    418
+   ],
+   "jp": "「ガっちゃんの方、\n　回復術とかを向こうに掛けられると、\n　気分的にも違ったりするんだろうけどねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000928",
+   "ptr": [
+    473
+   ],
+   "jp": "「ふふ、でもまあいいわ、\n　一番守るべきは現実の今だものね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000968",
+   "ptr": [
+    508
+   ],
+   "jp": "「──少なくとも昔の私達より今の私達は強いけど、\n　それが改めて解ったのは意味が大きいわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:0009C8",
+   "ptr": [
+    563
+   ],
+   "jp": "「お？　ガっちゃん男前！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:0009E4",
+   "ptr": [
+    618
+   ],
+   "jp": "「Jud.！　魔女ってのは格好いいものだしね。\n　私達の鏡映し見て、そんなことも思ったわ。\n　──私達、偽物でもいけるじゃない、ってね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000A68",
+   "ptr": [
+    688
+   ],
+   "jp": "BG00_001_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000A74",
+   "ptr": [
+    933
+   ],
+   "jp": "「はあい、ガっちゃんお疲れ──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000A98",
+   "ptr": [
+    988
+   ],
+   "jp": "「いや、お疲れはマルゴットの方でしょ。\n　マルゴットが戦闘リーダーやってた訳だし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000AEC",
+   "ptr": [
+    1023
+   ],
+   "jp": "「いやいや、まあ何というか、\n　ガっちゃんの仮想を主体で相手にしていたから、\n　そんな感じ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000B48",
+   "ptr": [
+    1058
+   ],
+   "jp": "「成程ねえ……。あ、でも、私の仮想、どうだった？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000B7C",
+   "ptr": [
+    1113
+   ],
+   "jp": "「結構似てたけど、\n　もうちょっとパンツの作り込みが\n　足りないかなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000BC8",
+   "ptr": [
+    1168
+   ],
+   "jp": "「いつも飛んでるときに見てるものねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000BF4",
+   "ptr": [
+    1203
+   ],
+   "jp": "「でも、どう報告するの？\n　私のパンツ部分の立体とか、\n　……私が描くべきかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000C48",
+   "ptr": [
+    1238
+   ],
+   "jp": "「いやいやそこらへんIZUMO甘やかさない方針で。\n　向こうが手抜かりに気づくまでオフィシャル認証\n　与えないつもりで行こう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000CC4",
+   "ptr": [
+    1293
+   ],
+   "jp": "「厳しいわねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000CDC",
+   "ptr": [
+    1403
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000CE8",
+   "ptr": [
+    1573
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000CF8",
+   "ptr": [
+    1588
+   ],
+   "jp": "「ハイ、それじゃナイトとナルゼの相手、\n　どうだった皆」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000D34",
+   "ptr": [
+    1668
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000D3C",
+   "ptr": [
+    1683
+   ],
+   "jp": "「飛ばれるので、それ用の装備やスキルの準備が\n　面倒で御座るなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000D84",
+   "ptr": [
+    1763
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000D8C",
+   "ptr": [
+    1778
+   ],
+   "jp": "「遠距離系なのに、近接も結構出来るのが厄介だ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000DC0",
+   "ptr": [
+    1858,
+    2028
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000DCC",
+   "ptr": [
+    1873
+   ],
+   "jp": "「蔑むようなナルゼ君の視線、どうにかならない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000E00",
+   "ptr": [
+    1988
+   ],
+   "jp": "「被害妄想が一人いるわね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_70_4_01.bin:000E20",
+   "ptr": [
+    2043
+   ],
+   "jp": "「その目！　その目つきだよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

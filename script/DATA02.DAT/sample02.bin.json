@@ -1,0 +1,79 @@
+{
+ "sources": [
+  "DATA02.DAT/sample02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample02.bin:0000D4",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample02.bin:0000DC",
+   "ptr": [
+    113
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample02.bin:0000E4",
+   "ptr": [
+    128
+   ],
+   "jp": "[s:142]間　聞　門　警　罰　誾\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample02.bin:000104",
+   "ptr": [
+    143
+   ],
+   "jp": "誾さん誾さん誾さん誾さん誾さん誾さん誾さん誾さん誾さん\n誾さん誾さん誾さん誾さん誾さん誾さん誾さん誾さん誾さん\n誾さん誾さん誾さん誾さん誾さん誾さん誾さん誾さん\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample02.bin:0001A4",
+   "ptr": [
+    163
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample02.bin:0001A8",
+   "ptr": [
+    178
+   ],
+   "jp": "……。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

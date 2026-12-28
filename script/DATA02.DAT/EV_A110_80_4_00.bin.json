@@ -1,0 +1,167 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_80_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_00.bin:0002A0",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_00.bin:0002A4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_00.bin:0002B0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_00.bin:0002BC",
+   "ptr": [
+    243,
+    278,
+    428,
+    613
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_00.bin:0002CC",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、\n　そんなわけで実質の最終ダンジョンともいえる\n　戦闘シミュレータが出来たわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_00.bin:000324",
+   "ptr": [
+    293
+   ],
+   "jp": "「各国の代表や究極ボスモンスターを\n　かき集めた究極ダンジョンね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_00.bin:000368",
+   "ptr": [
+    373
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_00.bin:000370",
+   "ptr": [
+    388
+   ],
+   "jp": "「うちの妹もエントリーされている訳ですね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_00.bin:0003A0",
+   "ptr": [
+    443
+   ],
+   "jp": "「ぶっちゃけコレ、身内用で内緒仕様だからね？\n　他国にバレるとマズい内容だし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_00.bin:0003F0",
+   "ptr": [
+    523,
+    558
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_00.bin:0003FC",
+   "ptr": [
+    538
+   ],
+   "jp": "「それでも、\n　武蔵や僕達の強化策のための情報は\n　とっておきたい訳だね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_00.bin:000448",
+   "ptr": [
+    573
+   ],
+   "jp": "「──よし、それじゃ行こうか。\n　実力を詰んだ上で、\n　手筈を尽くせば何とかなるはずだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_00.bin:0004A0",
+   "ptr": [
+    628
+   ],
+   "jp": "「あと、試験戦闘の代価ってわけじゃないけど、\n　IZUMO御蔵出しで、レア率二倍になってるから、\n　喧嘩売る価値はあるわよ？　頑張ってね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

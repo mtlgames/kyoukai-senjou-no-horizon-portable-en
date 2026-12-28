@@ -1,0 +1,258 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C009_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:0003C0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:0003C4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:0003D0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:0003DC",
+   "ptr": [
+    303,
+    393
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:0003EC",
+   "ptr": [
+    318
+   ],
+   "jp": "「あ、ナルゼ、先日の記録確認の計測、出てましたわ？\n　受け取りました？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:000438",
+   "ptr": [
+    358,
+    448,
+    578,
+    613,
+    648,
+    738,
+    828,
+    863,
+    898
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:000440",
+   "ptr": [
+    373
+   ],
+   "jp": "「え？　──って、ああ、\n　安芸の雅楽祭のときのアレね。\n　そっか、そっちにも計測とかいろいろ出るんだっけ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:0004AC",
+   "ptr": [
+    408
+   ],
+   "jp": "「あの時は、皆で大変でしたわね。\n　雅楽祭も含めて、いろいろと多すぎでしたわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:0004FC",
+   "ptr": [
+    463
+   ],
+   "jp": "「何かあると浅間神社か青雷亭って感じで、\n　ホント、いろいろあったわねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:00054C",
+   "ptr": [
+    543,
+    683,
+    773
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:000554",
+   "ptr": [
+    558
+   ],
+   "jp": "「でもナルゼ、\n　あれから何か大きな変化はありました？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:000590",
+   "ptr": [
+    593
+   ],
+   "jp": "「いや、三河での変化以上のものって、\n　基本、無いっしょ。\n　世界が変わっちゃった訳だもんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:0005F0",
+   "ptr": [
+    628
+   ],
+   "jp": "「私達の方では、黒嬢と白嬢の二型とか、\n　そういうのもあったけどね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:000638",
+   "ptr": [
+    663
+   ],
+   "jp": "「──あ、でも、\n　二型が来た変化も、私達全体と考えていいのかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:000680",
+   "ptr": [
+    698
+   ],
+   "jp": "「そうですね。ホントに、昔、\n　竜倒すのに必死になってた頃に比べて、\n　随分と変わりました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:0006DC",
+   "ptr": [
+    753
+   ],
+   "jp": "「……ひょっとして、今までの話って、攻撃力の話？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:000710",
+   "ptr": [
+    788
+   ],
+   "jp": "「そういうことじゃありませんって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:000734",
+   "ptr": [
+    843
+   ],
+   "jp": "「だったらいいわ。\n　──大体、基本は変わってないのよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:000770",
+   "ptr": [
+    878
+   ],
+   "jp": "「上を見ているのは、昔から今も同じよ。\n　当時は身内レベルだったけど、今は極東というか\n　世界レベル。──アンタ達も同じでしょ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C009_03.bin:0007F4",
+   "ptr": [
+    913
+   ],
+   "jp": "「そういうのを自覚したのは、あの頃だったけど、\n　──懐かしいって思ってる内は、\n　まだまだ進歩してないのかもね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

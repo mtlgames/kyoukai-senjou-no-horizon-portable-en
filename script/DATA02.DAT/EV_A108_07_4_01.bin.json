@@ -1,0 +1,278 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A108_07_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:00053C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:000540",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_054r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:00054C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:000558",
+   "ptr": [
+    243,
+    278,
+    788,
+    843,
+    1253
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:000560",
+   "ptr": [
+    258
+   ],
+   "jp": "「あー、一息一息。\n　やっぱりいつも舞台だと一人で踊るの多いから、\n　こういう集団の祭ってのもいいわねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:0005CC",
+   "ptr": [
+    293
+   ],
+   "jp": "「一体感と自分の個性の発揮とか、\n　いろいろ考えるわあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:000608",
+   "ptr": [
+    373
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:000610",
+   "ptr": [
+    388
+   ],
+   "jp": "「拙者の方も、いつもとは違う足捌きの使用など、\n　いろいろあって考えさせられるで御座るなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:000674",
+   "ptr": [
+    468
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:000678",
+   "ptr": [
+    483
+   ],
+   "jp": "「こっちの方は一般人を跳ね飛ばさないかと\n　注意ばかりになりますね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:0006C4",
+   "ptr": [
+    563,
+    598,
+    1198
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:0006D4",
+   "ptr": [
+    578
+   ],
+   "jp": "「でも、こういう踊りの祭って、\n　動きの起点を作るのが一番難しいですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:000720",
+   "ptr": [
+    613
+   ],
+   "jp": "「最初の動きをどうしようかと、迷ってばかりですわ。\n　後は一直線ですけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:00076C",
+   "ptr": [
+    693,
+    1083
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:000774",
+   "ptr": [
+    708
+   ],
+   "jp": "「最初の一歩を踏むと、\n　後は相手任せとかに出来るんですけどねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:0007BC",
+   "ptr": [
+    803
+   ],
+   "jp": "「フフ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:0007CC",
+   "ptr": [
+    858
+   ],
+   "jp": "「実は踊りって、好きな人への接し方そのものなの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:000800",
+   "ptr": [
+    938
+   ],
+   "jp": "三要",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:000808",
+   "ptr": [
+    953
+   ],
+   "jp": "「──は！？　いきなり転びましたよ私！\n　駄目ですか！　そうですか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:000850",
+   "ptr": [
+    1098
+   ],
+   "jp": "「あ！　三要先生、何処へ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:000870",
+   "ptr": [
+    1213
+   ],
+   "jp": "「喜美、……戯言で騒ぎ起こすのやめなさいな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_07_4_01.bin:0008A0",
+   "ptr": [
+    1268
+   ],
+   "jp": "「あらあら、\n　冗談かどうかは人それぞれになると思うけどね。\n　さて、貴女達はどうかしら？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

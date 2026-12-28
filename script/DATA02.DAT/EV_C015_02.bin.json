@@ -1,0 +1,219 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C015_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C015_02.bin:0003D8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_02.bin:0003DC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_02.bin:0003E8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_02.bin:0003F4",
+   "ptr": [
+    303,
+    393,
+    428,
+    708,
+    743,
+    923
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_02.bin:0003FC",
+   "ptr": [
+    318
+   ],
+   "jp": "「ミトツダイラ様、拙者、最近ちょっと竜狩ったり\n　していたので御座るが、ミトツダイラ殿達も先年に\n　安芸あたりでドラゴンスレイヤーしていたとか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_02.bin:00048C",
+   "ptr": [
+    338,
+    558,
+    593
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_02.bin:00049C",
+   "ptr": [
+    353
+   ],
+   "jp": "「そこまでのものでは御座いませんわ。\n　大体は浅間が砲撃で片付けてしまいましたし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_02.bin:0004F0",
+   "ptr": [
+    408,
+    723
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_02.bin:000500",
+   "ptr": [
+    443
+   ],
+   "jp": "「……砲撃で？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_02.bin:000514",
+   "ptr": [
+    523
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_02.bin:00051C",
+   "ptr": [
+    538
+   ],
+   "jp": "「ミトツダイラ、普通、巫女は砲撃しないのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_02.bin:00054C",
+   "ptr": [
+    573
+   ],
+   "jp": "「あ、そう言われて見ると、普通、そうでしたわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_02.bin:000580",
+   "ptr": [
+    608
+   ],
+   "jp": "「ええ、──浅間が、\n　普通じゃない砲撃で片付けてしまいましたの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_02.bin:0005C4",
+   "ptr": [
+    758
+   ],
+   "jp": "「……表現的に破壊力が上がったような」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_02.bin:0005EC",
+   "ptr": [
+    838
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_02.bin:0005F4",
+   "ptr": [
+    853
+   ],
+   "jp": "「ハイ！　混乱する物言いは無し！\n　無しの方向ですよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_02.bin:000630",
+   "ptr": [
+    938
+   ],
+   "jp": "「……自分も精進せねばいかんで御座るなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

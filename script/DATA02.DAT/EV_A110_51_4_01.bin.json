@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_51_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_51_4_01.bin:000210",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_51_4_01.bin:000214",
+   "ptr": [
+    73
+   ],
+   "jp": "BG21_262",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_51_4_01.bin:000220",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_51_4_01.bin:00022C",
+   "ptr": [
+    303
+   ],
+   "jp": "三要",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_51_4_01.bin:000234",
+   "ptr": [
+    318
+   ],
+   "jp": "「──というわけで終了です。\n　試験段階ですけど、交渉の訓練には良さそうですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_51_4_01.bin:000288",
+   "ptr": [
+    338
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_51_4_01.bin:000298",
+   "ptr": [
+    353
+   ],
+   "jp": "「そうねえ。って、\n　しかし酒井学長、さっきコレ、試したんですか？\n　結果は？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_51_4_01.bin:0002E8",
+   "ptr": [
+    433,
+    468
+   ],
+   "jp": "酒井",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_51_4_01.bin:0002F0",
+   "ptr": [
+    448
+   ],
+   "jp": "「どうだろうねえ。\n　向こうの俺、本気じゃないみたいだったし。\n　あまり自慢出来る試験じゃなかったと思うよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_51_4_01.bin:00035C",
+   "ptr": [
+    483
+   ],
+   "jp": "「でもまあ、若い連中にとっては面白いだろ。\n　──頑張りなよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

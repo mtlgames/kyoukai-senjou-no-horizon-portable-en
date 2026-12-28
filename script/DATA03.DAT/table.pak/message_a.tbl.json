@@ -1,0 +1,343 @@
+{
+ "sources": [
+  "DATA03.DAT/table.pak/message_a.tbl"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:0002B2",
+   "ptr": [
+    252
+   ],
+   "jp": "勝利条件：\\n10ターン以内に、敵HPを0にして全滅させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:0002EA",
+   "ptr": [
+    268
+   ],
+   "jp": "勝利条件：\\n15ターン以内に、敵HPを0にして全滅させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:000322",
+   "ptr": [
+    284
+   ],
+   "jp": "勝利条件：\\n20ターン以内に、敵HPを0にして全滅させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:00035A",
+   "ptr": [
+    300
+   ],
+   "jp": "勝利条件：\\n30ターン以内に、敵HPを0にして全滅させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:000392",
+   "ptr": [
+    316
+   ],
+   "jp": "勝利条件：\\n3ターン以内に、敵HPを0にして全滅させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:0003C9",
+   "ptr": [
+    332
+   ],
+   "jp": "勝利条件：\\n5ターン以内に、敵HPを0にして全滅させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:000400",
+   "ptr": [
+    348
+   ],
+   "jp": "勝利条件：\\n10ターン以内に、敵HPを0にして全滅させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:000438",
+   "ptr": [
+    364
+   ],
+   "jp": "勝利条件：\\n5ターン以内に、敵HPを50％以下にしろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:00046C",
+   "ptr": [
+    380
+   ],
+   "jp": "勝利条件：\\n1ターンの間、味方HPを1以上残し、生き残れ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:0004A5",
+   "ptr": [
+    396
+   ],
+   "jp": "勝利条件：\\n3ターンの間、味方HPを1以上残し、生き残れ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:0004DF",
+   "ptr": [
+    412
+   ],
+   "jp": "勝利条件：\\n10ターンの間、味方HPを1以上残し、生き残れ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:00051A",
+   "ptr": [
+    428
+   ],
+   "jp": "勝利条件：\\n10ターンの間、受けるダメージを総HP10％以内に抑えろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:00055E",
+   "ptr": [
+    444
+   ],
+   "jp": "勝利条件：\\nターンオーバー前に、味方HPを0にしろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:000593",
+   "ptr": [
+    460
+   ],
+   "jp": "勝利条件：\\nターンオーバー前に、敵HPを1～5の範囲にしろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:0005CF",
+   "ptr": [
+    476
+   ],
+   "jp": "勝利条件：\\n5ターン以内に敵全滅、又は5ターン終了時にHPを敵より上回れ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:000619",
+   "ptr": [
+    492
+   ],
+   "jp": "勝利条件：\\n敵HPを50％以下にしつつ、味方HPを0にしろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:000652",
+   "ptr": [
+    508
+   ],
+   "jp": "勝利条件：\\n10ターン以内に、敵に攻撃を1回以上命中させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:00068F",
+   "ptr": [
+    524
+   ],
+   "jp": "勝利条件：\\n1ターン以内に、敵に攻撃を1回以上命中させろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:0006CB",
+   "ptr": [
+    540
+   ],
+   "jp": "勝利条件：\\n1ターン以内に、敵の攻撃を1回以上回避しろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:000705",
+   "ptr": [
+    556
+   ],
+   "jp": "勝利条件：\\n射撃攻撃を1回以上、実行しろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:000732",
+   "ptr": [
+    572
+   ],
+   "jp": "勝利条件：\\n物理攻撃・物理防御を１回以上ずつ、実行しろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:00076E",
+   "ptr": [
+    588
+   ],
+   "jp": "勝利条件：\\n術式攻撃・術式防御を１回以上ずつ、実行しろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:0007AA",
+   "ptr": [
+    604
+   ],
+   "jp": "勝利条件：\\n『睦月』を１回以上、実行しろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:0007D8",
+   "ptr": [
+    620
+   ],
+   "jp": "勝利条件：\\n敵全員を状態異常『睡魔』にしろ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:000808",
+   "ptr": [
+    636
+   ],
+   "jp": "勝利条件：\\n10ターンの間、『何もしない』だけで、生き残れ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:000846",
+   "ptr": [
+    652
+   ],
+   "jp": "勝利条件：\\n5ターンの間、攻撃をせず、回避だけで、生き残れ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:000885",
+   "ptr": [
+    668
+   ],
+   "jp": "勝利条件：\\n5ターンの間、防御だけで、生き残れ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/table.pak/message_a.tbl:0008B8",
+   "ptr": [
+    684
+   ],
+   "jp": "勝利条件：\\n10ターンの間、防御だけで、生き残れ！",
+   "en": "",
+   "max": null,
+   "box": "battle",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

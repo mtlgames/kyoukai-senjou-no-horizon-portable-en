@@ -1,0 +1,498 @@
+{
+ "sources": [
+  "DATA03.DAT/effect.tfl",
+  "DATA03.DAT/effect.pak/effect.tfl"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/effect.tfl:000018",
+   "ptr": [],
+   "jp": "打撃系",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:0000A4",
+   "ptr": [],
+   "jp": "斬撃系",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000130",
+   "ptr": [],
+   "jp": "払い系",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:0001BC",
+   "ptr": [],
+   "jp": "打突系",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000248",
+   "ptr": [],
+   "jp": "鞭系",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:0002D4",
+   "ptr": [],
+   "jp": "槌",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000360",
+   "ptr": [],
+   "jp": "斧",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:0003EC",
+   "ptr": [],
+   "jp": "爆発系（小）",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000478",
+   "ptr": [],
+   "jp": "爆発系（大）",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000504",
+   "ptr": [],
+   "jp": "音符系",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000590",
+   "ptr": [],
+   "jp": "弓",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:00061C",
+   "ptr": [],
+   "jp": "銃",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:0006A8",
+   "ptr": [],
+   "jp": "ひっかく系",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000734",
+   "ptr": [],
+   "jp": "かみつく系",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:0007C0",
+   "ptr": [],
+   "jp": "炎系（火）",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:00084C",
+   "ptr": [],
+   "jp": "水系（水）",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:0008D8",
+   "ptr": [],
+   "jp": "氷系（水）",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000964",
+   "ptr": [],
+   "jp": "風系",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:0009F0",
+   "ptr": [],
+   "jp": "地系",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000A7C",
+   "ptr": [],
+   "jp": "重力系",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000B08",
+   "ptr": [],
+   "jp": "霊系",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000B94",
+   "ptr": [],
+   "jp": "雷撃系",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000C20",
+   "ptr": [],
+   "jp": "猛毒ブレス",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000CAC",
+   "ptr": [],
+   "jp": "煙玉",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000D38",
+   "ptr": [],
+   "jp": "睡眠系",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000DC4",
+   "ptr": [],
+   "jp": "誘惑",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000E50",
+   "ptr": [],
+   "jp": "超音波系",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000EDC",
+   "ptr": [],
+   "jp": "咆哮系",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000F68",
+   "ptr": [],
+   "jp": "マヒ",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:000FF4",
+   "ptr": [],
+   "jp": "回復系（ＨＰ回復）",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:001080",
+   "ptr": [],
+   "jp": "回復系（ＭＰ回復）",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:00110C",
+   "ptr": [],
+   "jp": "能力影響ＵＰ系（効果発動）",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:001198",
+   "ptr": [],
+   "jp": "能力影響ＤＯＷＮ系（効果発動）",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:001224",
+   "ptr": [],
+   "jp": "反射（反射のみ、返ったダメージは別エフェクト）",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:0012B0",
+   "ptr": [],
+   "jp": "溜め（モーションとセット）",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:00133C",
+   "ptr": [],
+   "jp": "待ち（溜め色違い）",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:0013C8",
+   "ptr": [],
+   "jp": "全画面ホワイトアウト",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:001454",
+   "ptr": [],
+   "jp": "術式が封印される系（術式封印）",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:0014E0",
+   "ptr": [],
+   "jp": "物理が封印される系（物理封印）",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:00156C",
+   "ptr": [],
+   "jp": "能力影響フィールド全体系（効果発動）",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:0015F8",
+   "ptr": [],
+   "jp": "HSP起動",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:001710",
+   "ptr": [],
+   "jp": "特殊技能機動演出",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:00179C",
+   "ptr": [],
+   "jp": "打撃防御　準備",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:001828",
+   "ptr": [],
+   "jp": "術式防御　準備",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:0018B4",
+   "ptr": [],
+   "jp": "回避　準備",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:001940",
+   "ptr": [],
+   "jp": "術式攻撃",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:0019CC",
+   "ptr": [],
+   "jp": "状態異常回復",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:001A58",
+   "ptr": [],
+   "jp": "術式機動演出",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/effect.tfl:001AE4",
+   "ptr": [],
+   "jp": "汎用防御　準備",
+   "en": "",
+   "max": 63,
+   "box": "effect",
+   "status": "review",
+   "notes": ""
+  }
+ ]
+}

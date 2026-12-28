@@ -1,0 +1,332 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_62_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:0006E4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:0006E8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:0006F4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:000700",
+   "ptr": [
+    308,
+    438,
+    668,
+    1608
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:000708",
+   "ptr": [
+    323
+   ],
+   "jp": "「ふむ、拙者、相手にしてみると\n　意外と面倒で御座るなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:000748",
+   "ptr": [
+    403,
+    1513
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:000750",
+   "ptr": [
+    418
+   ],
+   "jp": "「まあ、そうじゃなくちゃ副長とは言えないだろ。\n　自分に面倒なくらいで丁度いいと思うぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:0007AC",
+   "ptr": [
+    453
+   ],
+   "jp": "「──確かに。ならば仮想の自分にとって、\n　面倒すぎるくらいにまで\n　成長せねばいかんで御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:000810",
+   "ptr": [
+    573,
+    723,
+    778,
+    1008,
+    1133,
+    1203,
+    1703
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:000814",
+   "ptr": [
+    588
+   ],
+   "jp": "「Jud.、……これで何とか、\n　過去の自分に対しての気分も払拭されたかと──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:000864",
+   "ptr": [
+    683
+   ],
+   "jp": "「おお、誾殿！　見事で御座ったな！\n　自分が吹っ飛ぶの、リアルで御座ったぞ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:0008B4",
+   "ptr": [
+    738
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:0008C4",
+   "ptr": [
+    793
+   ],
+   "jp": "「……この女は……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:0008DC",
+   "ptr": [
+    913,
+    1043,
+    1098,
+    1168
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:0008E4",
+   "ptr": [
+    928
+   ],
+   "jp": "「……ふむ。微妙に手応えが足りていないような」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:000914",
+   "ptr": [
+    1023
+   ],
+   "jp": "「……やはり、偽物は偽物と言うところでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:000948",
+   "ptr": [
+    1058
+   ],
+   "jp": "「おそらく、というレベルですが、\n　やはり今の武蔵副長ならば……、と、\n　そんな疑問を思う箇所が幾つかありましたね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:0009BC",
+   "ptr": [
+    1113
+   ],
+   "jp": "「誾さん、ちょっとIZUMO観光を兼ねて、\n　手応えの疑問部分を報告に行きましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:000A10",
+   "ptr": [
+    1148
+   ],
+   "jp": "「……宗茂様は自分に厳しくて他人に甘すぎます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:000A40",
+   "ptr": [
+    1183
+   ],
+   "jp": "「それは誾さんに対してのことですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:000A68",
+   "ptr": [
+    1218
+   ],
+   "jp": "「──そうです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:000A7C",
+   "ptr": [
+    1298
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:000A84",
+   "ptr": [
+    1313
+   ],
+   "jp": "「即答！　即答しましたよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:000AA4",
+   "ptr": [
+    1528
+   ],
+   "jp": "「何とも派手な戦闘だ……。\n　こんなのを毎回やってるのか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:000AE0",
+   "ptr": [
+    1623
+   ],
+   "jp": "「んー、いつもこうだから、\n　あまり派手とか云々は考えぬで御座るなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_62_4_01.bin:000B2C",
+   "ptr": [
+    1718
+   ],
+   "jp": "「……これだからこの女は……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

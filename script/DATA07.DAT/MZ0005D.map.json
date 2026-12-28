@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MZ0005D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MZ0005D.map:000020",
+   "ptr": [],
+   "jp": "堺究極ダンジョン\"交渉祭りだ！\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MZ0005D.map:000060",
+   "ptr": [],
+   "jp": "「堺にて、かつての前線基地が現在は\\n　大歓楽街になっている。\\n　基地の使用を望む声もあり、\\n　居住者退去の依頼がこちらに来ている。\\n　向こうとの交渉に出て欲しい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

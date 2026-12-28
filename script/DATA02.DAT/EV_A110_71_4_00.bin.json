@@ -1,0 +1,141 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_71_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_00.bin:0002C0",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_00.bin:0002C4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_00.bin:0002D0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_00.bin:0002DC",
+   "ptr": [
+    243,
+    278,
+    643
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_00.bin:0002EC",
+   "ptr": [
+    258
+   ],
+   "jp": "「よーし、じゃあ、IZUMOの戦闘シミュレータに\n　ナイトとナルゼがエントリーされたわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_00.bin:000344",
+   "ptr": [
+    293
+   ],
+   "jp": "「──試験戦闘、大丈夫？\n　ええと、組み合わせは──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_00.bin:00037C",
+   "ptr": [
+    433
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_00.bin:000384",
+   "ptr": [
+    448
+   ],
+   "jp": "「はいはーい。ナイちゃんが前に出るから、\n　順番は“ナイちゃん・ガっちゃん・ナイちゃん”\n　って感じ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_00.bin:0003EC",
+   "ptr": [
+    468
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_00.bin:0003F4",
+   "ptr": [
+    483
+   ],
+   "jp": "「マルゴットが前に出るとなると、\n　派手な事になりそうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_71_4_00.bin:000430",
+   "ptr": [
+    658
+   ],
+   "jp": "「Jud.Jud.、じゃあそこらへん気をつけて、\n　こっちもチェックを始めましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

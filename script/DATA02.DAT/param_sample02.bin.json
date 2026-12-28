@@ -1,0 +1,69 @@
+{
+ "sources": [
+  "DATA02.DAT/param_sample02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/param_sample02.bin:00014C",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample02.bin:000154",
+   "ptr": [
+    108
+   ],
+   "jp": "Tn010_00a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample02.bin:000160",
+   "ptr": [
+    153,
+    238,
+    278
+   ],
+   "jp": "ミト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample02.bin:000168",
+   "ptr": [
+    253
+   ],
+   "jp": "私だけですわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample02.bin:000178",
+   "ptr": [
+    293
+   ],
+   "jp": "ちがいますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

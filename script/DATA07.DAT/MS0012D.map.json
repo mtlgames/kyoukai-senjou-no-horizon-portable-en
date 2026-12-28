@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0012D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0012D.map:000020",
+   "ptr": [],
+   "jp": "双嬢対武神",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0012D.map:000060",
+   "ptr": [],
+   "jp": "「浅間の迎撃により、聖連側は制空権の\\n　取り直しで武神が出撃する。\\n　迎撃として出るのは武蔵の魔女達。\\n　双嬢と字名されるナイトとナルゼである」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

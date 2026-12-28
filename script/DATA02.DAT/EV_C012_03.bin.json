@@ -1,0 +1,252 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C012_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:000408",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:00040C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:000418",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:000424",
+   "ptr": [
+    243,
+    373,
+    463,
+    938,
+    973
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:000430",
+   "ptr": [
+    258
+   ],
+   "jp": "「ようし、体育祭も一通り回りましたし、\n　戦果も稼ぎましたよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:000474",
+   "ptr": [
+    338,
+    408
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:00047C",
+   "ptr": [
+    353
+   ],
+   "jp": "「戦果って、オメエ、一体何してたんだ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:0004A8",
+   "ptr": [
+    388
+   ],
+   "jp": "「屋台の試食を全部回ったんですよ！\n　やりきりましたよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:0004E4",
+   "ptr": [
+    423
+   ],
+   "jp": "「──んじゃ皆で\n　アデーレの先導つけて試食巡り行くかー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:000520",
+   "ptr": [
+    478
+   ],
+   "jp": "「え！？　本気ですか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:00053C",
+   "ptr": [
+    558
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:000544",
+   "ptr": [
+    573
+   ],
+   "jp": "「あ、私、洋食デザートもいけますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:00056C",
+   "ptr": [
+    653
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:000578",
+   "ptr": [
+    668
+   ],
+   "jp": "「ホライゾン、雑食ですので大丈夫です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:0005A0",
+   "ptr": [
+    748
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:0005B0",
+   "ptr": [
+    763
+   ],
+   "jp": "「私も、柑橘系がキツくなければ大丈夫ですのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:0005E4",
+   "ptr": [
+    843
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:0005F0",
+   "ptr": [
+    858
+   ],
+   "jp": "「タダなら何でもいいよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:00060C",
+   "ptr": [
+    953
+   ],
+   "jp": "「……最後、何かストレートなの来ましたが、\n　まあいいでしょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_03.bin:000650",
+   "ptr": [
+    988
+   ],
+   "jp": "「じゃあ、時間も時間なので、\n　急いで回りますからついてきて下さいねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

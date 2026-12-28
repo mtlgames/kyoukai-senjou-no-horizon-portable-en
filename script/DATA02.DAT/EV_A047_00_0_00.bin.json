@@ -1,0 +1,794 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A047_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:000F44",
+   "ptr": [
+    43
+   ],
+   "jp": "M12",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:000F48",
+   "ptr": [
+    58,
+    1173
+   ],
+   "jp": "SE286",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:000F50",
+   "ptr": [
+    108
+   ],
+   "jp": "BG24_219",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:000F5C",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:000F68",
+   "ptr": [
+    273
+   ],
+   "jp": "VC064_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:000F78",
+   "ptr": [
+    293,
+    888,
+    1023,
+    1318,
+    1368,
+    1488,
+    1628,
+    2183,
+    2293
+   ],
+   "jp": "セグンド",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:000F84",
+   "ptr": [
+    308
+   ],
+   "jp": "「二十五年前も、僕は…みんなを守れなかった…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:000FB4",
+   "ptr": [
+    323
+   ],
+   "jp": "SE233",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:000FBC",
+   "ptr": [
+    433
+   ],
+   "jp": "ev24_221",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:000FC8",
+   "ptr": [
+    653
+   ],
+   "jp": "ev24_222_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:000FD4",
+   "ptr": [
+    688
+   ],
+   "jp": "ev24_222_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:000FE0",
+   "ptr": [
+    868
+   ],
+   "jp": "VC064_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:000FF0",
+   "ptr": [
+    903
+   ],
+   "jp": "「ごめんよ。\n　レパントから帰ったら火祭に行こうって\n　約束してたのに…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:00103C",
+   "ptr": [
+    963
+   ],
+   "jp": "ev24_223_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001048",
+   "ptr": [
+    1003
+   ],
+   "jp": "VC064_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001058",
+   "ptr": [
+    1038
+   ],
+   "jp": "「もう、辛い思いはこれで終わりだ、フアナ君…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001088",
+   "ptr": [
+    1113
+   ],
+   "jp": "VC065_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001098",
+   "ptr": [
+    1133,
+    1418,
+    1558,
+    1698,
+    1768,
+    2233,
+    2543
+   ],
+   "jp": "フアナ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0010A0",
+   "ptr": [
+    1148
+   ],
+   "jp": "「呼びましたか、総長」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0010B8",
+   "ptr": [
+    1298
+   ],
+   "jp": "VC064_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0010C8",
+   "ptr": [
+    1333
+   ],
+   "jp": "「えっ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0010D4",
+   "ptr": [
+    1348
+   ],
+   "jp": "VC064_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0010E4",
+   "ptr": [
+    1383
+   ],
+   "jp": "「フアナ君！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0010F8",
+   "ptr": [
+    1398
+   ],
+   "jp": "VC065_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001108",
+   "ptr": [
+    1433
+   ],
+   "jp": "「Tes.、サン・マルティンで回収に参りました\n　帰りましょう、三征西班牙に」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001154",
+   "ptr": [
+    1468
+   ],
+   "jp": "VC064_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001164",
+   "ptr": [
+    1503
+   ],
+   "jp": "「僕が戻ったら三征西班牙はひどいことになるよ、\n　…だから僕はいなくなって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0011B4",
+   "ptr": [
+    1538
+   ],
+   "jp": "VC065_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0011C4",
+   "ptr": [
+    1573
+   ],
+   "jp": "「どうしてですか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0011DC",
+   "ptr": [
+    1608
+   ],
+   "jp": "VC064_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0011EC",
+   "ptr": [
+    1643
+   ],
+   "jp": "「フアナ君…！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001200",
+   "ptr": [
+    1678
+   ],
+   "jp": "VC065_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001210",
+   "ptr": [
+    1713
+   ],
+   "jp": "「どうしたら過去よりも今を大事に思っていただけるん\n　です？　私は、私を救ってくれた人のことを、手伝い\n　たいって、そばにいたいって、いつも思ってます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0012A8",
+   "ptr": [
+    1748
+   ],
+   "jp": "VC065_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0012B8",
+   "ptr": [
+    1783
+   ],
+   "jp": "「それなのに、なぜあなたと話をするには過去の私で\n　なければいけないんです？　そして今になって\n　捨てられて、こんな悔しいことってないです！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001348",
+   "ptr": [
+    1798
+   ],
+   "jp": "SE033",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001350",
+   "ptr": [
+    2123
+   ],
+   "jp": "ev24_236_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:00135C",
+   "ptr": [
+    2163
+   ],
+   "jp": "VC064_000310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:00136C",
+   "ptr": [
+    2198
+   ],
+   "jp": "「フ、フアナ君！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001384",
+   "ptr": [
+    2213
+   ],
+   "jp": "VC065_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001394",
+   "ptr": [
+    2248
+   ],
+   "jp": "「総長、私はあなたのこのくらいの助けで\n　救われたんです。だから、お願いです。\n　このくらいでもいいので、続けてください」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001410",
+   "ptr": [
+    2273
+   ],
+   "jp": "VC064_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001420",
+   "ptr": [
+    2308
+   ],
+   "jp": "「フアナ君…、卑怯だ…よ…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001440",
+   "ptr": [
+    2523
+   ],
+   "jp": "VC065_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001450",
+   "ptr": [
+    2558
+   ],
+   "jp": "「行きましょう。\n　アルマダ海戦は、まだ終わっていません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:00148C",
+   "ptr": [
+    2703
+   ],
+   "jp": "M06",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001490",
+   "ptr": [
+    2743,
+    3473
+   ],
+   "jp": "BG22_222",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:00149C",
+   "ptr": [
+    2903
+   ],
+   "jp": "VC004_000690",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0014AC",
+   "ptr": [
+    2923,
+    2973,
+    3653,
+    3848
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0014B8",
+   "ptr": [
+    2938
+   ],
+   "jp": "『じゃあいいかい、サン・マルティンの参戦によって\n　再開されたアルマダ海戦の目標は、\n　三征西班牙の艦隊を撤退させ、勝利を得ること』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:00153C",
+   "ptr": [
+    2953
+   ],
+   "jp": "VC004_000700",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:00154C",
+   "ptr": [
+    2988
+   ],
+   "jp": "『そのためには航空武神団を抑え、敵主力艦隊の砲撃を\n　停止させ、敵揚陸部隊の迎撃が必要だ。そして一番の\n　難関は、敵旗艦、サン・マルティンの撃沈だよ』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0015E4",
+   "ptr": [
+    3108
+   ],
+   "jp": "BG24_370B",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0015F0",
+   "ptr": [
+    3268
+   ],
+   "jp": "VC009_000830",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001600",
+   "ptr": [
+    3288
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001608",
+   "ptr": [
+    3303
+   ],
+   "jp": "「あのステルス艦とは戦わないと駄目なの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001634",
+   "ptr": [
+    3318
+   ],
+   "jp": "VC017_000830",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001644",
+   "ptr": [
+    3338
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:00164C",
+   "ptr": [
+    3353
+   ],
+   "jp": "「フフ、武蔵は英国に着く前、あの艦に破損させられて\n　るじゃない。ここでイワしておかないと、後々他国と\n　交渉するときに面倒になるわよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0016D4",
+   "ptr": [
+    3633
+   ],
+   "jp": "VC004_000710",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:0016E4",
+   "ptr": [
+    3668
+   ],
+   "jp": "『いいかいみんな、敵は主力艦隊による遠方砲撃で\n　攻めてくるはずだ。だから、その前にやっかいな\n　サン・マルティンを潰す！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:001760",
+   "ptr": [
+    3788
+   ],
+   "jp": "BG23_301",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:00176C",
+   "ptr": [
+    3828
+   ],
+   "jp": "VC004_000720",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_0_00.bin:00177C",
+   "ptr": [
+    3863
+   ],
+   "jp": "「さあ、第二次アルマダ海戦の始まりだ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

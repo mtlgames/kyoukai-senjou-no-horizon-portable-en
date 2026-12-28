@@ -1,0 +1,48 @@
+{
+ "sources": [
+  "DATA03.DAT/nameS.lt",
+  "DATA03.DAT/layout.pak/nameS.lt"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/nameS.lt:000008",
+   "ptr": [],
+   "jp": "技NAME",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/nameS.lt:000138",
+   "ptr": [],
+   "jp": "技NAME|オブジェクト1",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/nameS.lt:000268",
+   "ptr": [],
+   "jp": "技NAME|オブジェクト",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/nameS.lt:000398",
+   "ptr": [],
+   "jp": "技NAME__font",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

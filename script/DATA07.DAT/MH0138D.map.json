@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0138D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0138D.map:000020",
+   "ptr": [],
+   "jp": "屋台村の建築",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0138D.map:000060",
+   "ptr": [],
+   "jp": "「三征西班牙名物である屋台村。\\n　その建築補助を頼まれたが、その後で\\n　当然のようにフードファイトが始まるのだ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

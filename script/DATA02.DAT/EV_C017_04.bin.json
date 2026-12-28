@@ -1,0 +1,323 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C017_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:0005AC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:0005B0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:0005BC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:0005C8",
+   "ptr": [
+    303,
+    563,
+    633,
+    668,
+    893,
+    928,
+    963,
+    998,
+    1243,
+    1393
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:0005D0",
+   "ptr": [
+    318
+   ],
+   "jp": "「──さて、久しぶりに楽器出してみたけど、\n　随分と御無沙汰ねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:000614",
+   "ptr": [
+    338,
+    468,
+    763,
+    1093,
+    1338
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:000624",
+   "ptr": [
+    353
+   ],
+   "jp": "「三年になってから、安芸に寄らないので\n　雅楽祭が無くなりましたし、英国でも最後は\n　そのままアルマダになりましたものね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:0006A0",
+   "ptr": [
+    433,
+    598,
+    798,
+    1188
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:0006A8",
+   "ptr": [
+    448
+   ],
+   "jp": "「IZUMOに入る前に軽くライブやりましたけど、\n　あれは急ぎで出したものですしね。当時に使おうと\n　していたこれらとは、やっぱり違います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:000730",
+   "ptr": [
+    483
+   ],
+   "jp": "「また、あんな感じで騒げる機会って、\n　来るんでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:00076C",
+   "ptr": [
+    578
+   ],
+   "jp": "「──来ないなら作れば良いじゃない。\n　祭って、そういうものよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:0007B0",
+   "ptr": [
+    613
+   ],
+   "jp": "「そうですね。\n　神社も巫女も、そういうものだと思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:0007EC",
+   "ptr": [
+    648
+   ],
+   "jp": "「それに、ちょっと唄ってウサ晴らしたいなら、\n　青雷亭に来なさいよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:000834",
+   "ptr": [
+    683
+   ],
+   "jp": "「夜にはそこで弾き語りのバイトしてるんだから。\n　アンタ達来れば賑やかになるわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:000888",
+   "ptr": [
+    778
+   ],
+   "jp": "「悪目立ちは避けたいんですのよ？　だからまあ、\n　鈴の湯屋でカラオケなどやったりしてますけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:0008E8",
+   "ptr": [
+    813
+   ],
+   "jp": "「うちの泉も、防水式のそういうの、\n　入れたくなりますね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:000928",
+   "ptr": [
+    908
+   ],
+   "jp": "「そんなことしたら入り浸りになるわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:000954",
+   "ptr": [
+    943
+   ],
+   "jp": "「ただまあ、最後ちょっと心残りあるけど、\n　あの頃の毎日慌ててたような雰囲気、\n　今は今であるわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:0009B8",
+   "ptr": [
+    978
+   ],
+   "jp": "「国どころか世界を動かすだなんて、\n　なかなか無い話だわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:0009F4",
+   "ptr": [
+    1013
+   ],
+   "jp": "「愚弟やホライゾン、他の連中と一緒に、\n　今は“きみとあさまで”って感じなんでしょうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:000A50",
+   "ptr": [
+    1108
+   ],
+   "jp": "「多分に。──と、調律出来ましたわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:000A7C",
+   "ptr": [
+    1203
+   ],
+   "jp": "「あ、こっちも出来ました。\n　じゃ、あの頃作った曲、久しぶりに行きましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:000ACC",
+   "ptr": [
+    1258
+   ],
+   "jp": "「フフ、良いわね。じゃあ、誰のから？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:000AF4",
+   "ptr": [
+    1353
+   ],
+   "jp": "「当時も一番手は喜美だったでしょうに。\n　リードして下さるんじゃなくて？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_04.bin:000B40",
+   "ptr": [
+    1408
+   ],
+   "jp": "「仕方ないわね。\n　──じゃあ、いきなり最初からトバすわよ？\n　ついてきなさい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

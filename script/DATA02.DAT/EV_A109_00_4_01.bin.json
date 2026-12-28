@@ -1,0 +1,130 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_00_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_01.bin:00020C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_01.bin:000210",
+   "ptr": [
+    73
+   ],
+   "jp": "BG20_161",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_01.bin:00021C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_01.bin:000228",
+   "ptr": [
+    243,
+    393
+   ],
+   "jp": "ダッドリー",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_01.bin:000234",
+   "ptr": [
+    258
+   ],
+   "jp": "「じょじょじょじょ女王陛下！\n　また猫が遊びに来てます！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_01.bin:000270",
+   "ptr": [
+    338,
+    428,
+    463
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_01.bin:00027C",
+   "ptr": [
+    353
+   ],
+   "jp": "「よかろ。こっちに連れてこい。\n　甘えたがりは困りものだな、全く」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_01.bin:0002C0",
+   "ptr": [
+    408
+   ],
+   "jp": "「むむむ武蔵の連中が探しているそうですが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_01.bin:0002F0",
+   "ptr": [
+    443
+   ],
+   "jp": "「いい運動だ。そのくらいで考えておけ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_00_4_01.bin:000318",
+   "ptr": [
+    478
+   ],
+   "jp": "「遊んでやったら飼い主のところに戻せよ？\n　それとなく自然に、完璧を要するのだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0225C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0225C.map:000020",
+   "ptr": [],
+   "jp": "トレントキングとの交渉",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0225C.map:000060",
+   "ptr": [],
+   "jp": "「ひょんな事から、島民とトレント達が\\n　不仲になってしまったらしい。\\n　その仲裁を頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

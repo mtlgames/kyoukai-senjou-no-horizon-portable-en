@@ -1,0 +1,188 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A047_00_6_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_00.bin:000324",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_00.bin:000328",
+   "ptr": [
+    93
+   ],
+   "jp": "ev25_220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_00.bin:000334",
+   "ptr": [
+    113
+   ],
+   "jp": "SE230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_00.bin:00033C",
+   "ptr": [
+    208
+   ],
+   "jp": "VC019_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_00.bin:00034C",
+   "ptr": [
+    228,
+    633
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_00.bin:000350",
+   "ptr": [
+    243
+   ],
+   "jp": "（宗茂様の襲名解除も、これで無しです！）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_00.bin:00037C",
+   "ptr": [
+    313
+   ],
+   "jp": "BG25_232",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_00.bin:000388",
+   "ptr": [
+    348
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_00.bin:000394",
+   "ptr": [
+    403
+   ],
+   "jp": "SE236",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_00.bin:00039C",
+   "ptr": [
+    518
+   ],
+   "jp": "SE231",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_00.bin:0003A4",
+   "ptr": [
+    613
+   ],
+   "jp": "VC019_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_00.bin:0003B4",
+   "ptr": [
+    648
+   ],
+   "jp": "「蜻蛉切の伸縮機構！\n　上から飛び込んでくるつもりですか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_00.bin:0003F4",
+   "ptr": [
+    723
+   ],
+   "jp": "VC015_000700",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_00.bin:000404",
+   "ptr": [
+    743
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_00.bin:00040C",
+   "ptr": [
+    758
+   ],
+   "jp": "「お邪魔するで御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

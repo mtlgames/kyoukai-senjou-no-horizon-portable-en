@@ -1,0 +1,254 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C012_06.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:000424",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:000428",
+   "ptr": [
+    73
+   ],
+   "jp": "BG22_051",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:000434",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:000440",
+   "ptr": [
+    243,
+    373,
+    408,
+    558,
+    593,
+    813,
+    963,
+    998
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:00044C",
+   "ptr": [
+    258
+   ],
+   "jp": "「さーて、\n　今日は内勤の仕事を終えたので海行きますかー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:000488",
+   "ptr": [
+    338
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:000490",
+   "ptr": [
+    353
+   ],
+   "jp": "「もう夕方だが、今から行くのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:0004B4",
+   "ptr": [
+    388
+   ],
+   "jp": "「あ、別に泳ぐわけじゃないですよ。\n　とりあえず行って、あー武蔵の海来たー、\n　っていうのを実感したいだけなんで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:000528",
+   "ptr": [
+    423
+   ],
+   "jp": "「季節の区切りや印象ってのがあるじゃないですか。\n　武蔵の海って、それはそれで結構レアなものなので、\n　地上の海よりも武蔵のを見たいなあ、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:0005B8",
+   "ptr": [
+    503
+   ],
+   "jp": "御広敷",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:0005C0",
+   "ptr": [
+    518
+   ],
+   "jp": "「今だと小生の持ってる海の家が出てますよ。\n　来て頂ければ何か出しましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:000610",
+   "ptr": [
+    573
+   ],
+   "jp": "「おお、有り難いですね。今から行きますかねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:000644",
+   "ptr": [
+    608
+   ],
+   "jp": "「何だかんだで夏も結構過ぎちゃいましたし、\n　無駄にしないように行きたいですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:000698",
+   "ptr": [
+    758
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:0006A0",
+   "ptr": [
+    773
+   ],
+   "jp": "「でもオメエ、\n　……すげえ泳ぐ気満々のカッコなんですけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:0006E0",
+   "ptr": [
+    828
+   ],
+   "jp": "「そ、そうしたの誰ですか！　誰ですか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:00070C",
+   "ptr": [
+    908
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:000714",
+   "ptr": [
+    923
+   ],
+   "jp": "「でも、下の海と違ってナイターやってますし、\n　夕方になってもクラゲ出るわけじゃないので。\n　泳ぐのは充分ありですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:00078C",
+   "ptr": [
+    978
+   ],
+   "jp": "「うーん……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_06.bin:00079C",
+   "ptr": [
+    1013
+   ],
+   "jp": "「誰か今から海行って遊んで御広敷さんの海の家で\n　タカろうって人いますかー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

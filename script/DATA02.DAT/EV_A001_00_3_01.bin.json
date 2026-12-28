@@ -1,0 +1,556 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A001_00_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:0007FC",
+   "ptr": [
+    43
+   ],
+   "jp": "M28",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000800",
+   "ptr": [
+    73
+   ],
+   "jp": "BG04_135",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:00080C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000818",
+   "ptr": [
+    238
+   ],
+   "jp": "VC039_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000828",
+   "ptr": [
+    258,
+    418,
+    558
+   ],
+   "jp": "ヨシナオ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000834",
+   "ptr": [
+    273
+   ],
+   "jp": "「一体何の騒ぎだ！　麻呂の町でこの狼藉、\n　誰だこんなことを始めたのは！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000880",
+   "ptr": [
+    348
+   ],
+   "jp": "VC016_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000890",
+   "ptr": [
+    368,
+    488,
+    683,
+    753,
+    938
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000894",
+   "ptr": [
+    383
+   ],
+   "jp": "「ひぁっ…あ…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:0008A8",
+   "ptr": [
+    398
+   ],
+   "jp": "VC039_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:0008B8",
+   "ptr": [
+    433
+   ],
+   "jp": "「？　言いたいことがあるなら言ってみたまえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:0008E8",
+   "ptr": [
+    468
+   ],
+   "jp": "VC016_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:0008F8",
+   "ptr": [
+    503
+   ],
+   "jp": "「うわあ～～～ん！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000910",
+   "ptr": [
+    538
+   ],
+   "jp": "VC039_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000920",
+   "ptr": [
+    573
+   ],
+   "jp": "「こ、こら君！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000934",
+   "ptr": [
+    588
+   ],
+   "jp": "SE033",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:00093C",
+   "ptr": [
+    663
+   ],
+   "jp": "VC016_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:00094C",
+   "ptr": [
+    698
+   ],
+   "jp": "「･･･････」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:00095C",
+   "ptr": [
+    733
+   ],
+   "jp": "VC016_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:00096C",
+   "ptr": [
+    768
+   ],
+   "jp": "「！？　あ、あっち…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000984",
+   "ptr": [
+    828
+   ],
+   "jp": "ev04_145",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000990",
+   "ptr": [
+    868
+   ],
+   "jp": "VC004_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:0009A0",
+   "ptr": [
+    888
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:0009AC",
+   "ptr": [
+    903
+   ],
+   "jp": "「あのあたりは、\n　聖連の番屋があるはず。事故かな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:0009E4",
+   "ptr": [
+    918
+   ],
+   "jp": "VC016_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:0009F4",
+   "ptr": [
+    953
+   ],
+   "jp": "「！？　ま、待って…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000A0C",
+   "ptr": [
+    1108
+   ],
+   "jp": "VC043_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000A1C",
+   "ptr": [
+    1128,
+    1268,
+    1608
+   ],
+   "jp": "東",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000A20",
+   "ptr": [
+    1143
+   ],
+   "jp": "「余？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000A2C",
+   "ptr": [
+    1178
+   ],
+   "jp": "VC006_000065",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000A3C",
+   "ptr": [
+    1198
+   ],
+   "jp": "一同",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000A44",
+   "ptr": [
+    1213
+   ],
+   "jp": "「余！　後ろ、後ろ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000A5C",
+   "ptr": [
+    1248
+   ],
+   "jp": "VC043_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000A6C",
+   "ptr": [
+    1283
+   ],
+   "jp": "「後ろ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000A78",
+   "ptr": [
+    1588
+   ],
+   "jp": "VC043_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000A88",
+   "ptr": [
+    1623
+   ],
+   "jp": "「女の子…？　す、透けてる…？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000AAC",
+   "ptr": [
+    1683
+   ],
+   "jp": "ev04_157_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000AB8",
+   "ptr": [
+    1723
+   ],
+   "jp": "VC146_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000AC8",
+   "ptr": [
+    1743,
+    1793
+   ],
+   "jp": "少女",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000AD0",
+   "ptr": [
+    1758
+   ],
+   "jp": "「パパ、いないの…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000AE8",
+   "ptr": [
+    1773
+   ],
+   "jp": "VC146_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000AF8",
+   "ptr": [
+    1808
+   ],
+   "jp": "「ママ、見つからないの…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000B14",
+   "ptr": [
+    1963
+   ],
+   "jp": "VC001_000350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000B24",
+   "ptr": [
+    1983
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_3_01.bin:000B2C",
+   "ptr": [
+    1998
+   ],
+   "jp": "「[q:3]で、で、出たあ～～～っ！[q:0]」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

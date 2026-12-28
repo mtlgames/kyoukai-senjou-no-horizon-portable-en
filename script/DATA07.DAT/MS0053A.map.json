@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0053A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0053A.map:000020",
+   "ptr": [],
+   "jp": "ナイト対武神",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0053A.map:000060",
+   "ptr": [],
+   "jp": "「サン・マルティンを一艦撃沈した武蔵は、\\n　包囲をする三征西班牙武神団の排除を行う。\\n　ナイトの出番である」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

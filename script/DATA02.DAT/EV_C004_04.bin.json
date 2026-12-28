@@ -1,0 +1,264 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C004_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:000594",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:000598",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_077",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:0005A4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:0005B0",
+   "ptr": [
+    243,
+    393,
+    503,
+    558,
+    833
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:0005BC",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、そろそろ、英国関係からも\n　頭を切り換えて、執筆活動に\n　専念しないとなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:000614",
+   "ptr": [
+    338,
+    448
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:00061C",
+   "ptr": [
+    353
+   ],
+   "jp": "「あ、ネシンバラ。\n　部活横町に来てるということは、\n　文芸部の活動か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:000668",
+   "ptr": [
+    408
+   ],
+   "jp": "「え？　ああ、そんな感じ。\n　本多君は、やはりそういう活動かい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:0006AC",
+   "ptr": [
+    463
+   ],
+   "jp": "「え？\n　いや、ちょっとまあ、勘違いというか、\n　ちょっと、な」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:0006EC",
+   "ptr": [
+    518
+   ],
+   "jp": "「よく解らない人だね君は。\n　何か陰謀の匂いを感じるが、まあ、いい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:000734",
+   "ptr": [
+    573
+   ],
+   "jp": "「僕はちょっと、こっち、同好会の方に\n　先に顔を出していくから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:000778",
+   "ptr": [
+    668
+   ],
+   "jp": "SE204",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:000780",
+   "ptr": [
+    713
+   ],
+   "jp": "BG99_900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:00078C",
+   "ptr": [
+    848
+   ],
+   "jp": "「おーい、久しぶり──……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:0007AC",
+   "ptr": [
+    928
+   ],
+   "jp": "抱き枕",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:0007B4",
+   "ptr": [
+    943
+   ],
+   "jp": "「はあ、はあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:0007C8",
+   "ptr": [
+    1063
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:0007D4",
+   "ptr": [
+    1273
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:0007DC",
+   "ptr": [
+    1288
+   ],
+   "jp": "「！？　遠くから妙な悲鳴が！\n　ハナミ！　急いで出ますよ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:00081C",
+   "ptr": [
+    1368
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_04.bin:000824",
+   "ptr": [
+    1383
+   ],
+   "jp": "「あれー？　何か待ち合わせに\n　しくじってる気がするけど、\n　ま、いーかー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

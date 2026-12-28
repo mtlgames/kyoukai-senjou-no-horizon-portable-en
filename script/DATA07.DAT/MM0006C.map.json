@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0006C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0006C.map:000020",
+   "ptr": [],
+   "jp": "私がしてほしい事",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0006C.map:000060",
+   "ptr": [],
+   "jp": "「オリオトライが出した作文の授業課題は\\n　”私がして欲しいこと”。それをもって\\n　浅間は暴走するが、一方で鈴は内容を\\n　書ききっていた」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

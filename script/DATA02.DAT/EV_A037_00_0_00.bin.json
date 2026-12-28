@@ -1,0 +1,987 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A037_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000D60",
+   "ptr": [
+    68
+   ],
+   "jp": "BG20_079",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000D6C",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000D78",
+   "ptr": [
+    408
+   ],
+   "jp": "VC042_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000D88",
+   "ptr": [
+    428,
+    698
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000D94",
+   "ptr": [
+    443
+   ],
+   "jp": "「夕刻の宴で、何を決めるっていうの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000DBC",
+   "ptr": [
+    458
+   ],
+   "jp": "VC005_000460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000DCC",
+   "ptr": [
+    478,
+    528,
+    578
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000DD8",
+   "ptr": [
+    493
+   ],
+   "jp": "「この余興で英国は聖連に対し\n　“武蔵確保のための行動はとった”と\n　言い訳できるようになった」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000E38",
+   "ptr": [
+    508
+   ],
+   "jp": "VC005_000470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000E48",
+   "ptr": [
+    543
+   ],
+   "jp": "「武蔵にとっても、\n　個人戦力では英国と同等だと示すことができて、\n　両国にとって価値ある相対戦だった」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000EB0",
+   "ptr": [
+    558
+   ],
+   "jp": "VC005_000480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000EC0",
+   "ptr": [
+    593
+   ],
+   "jp": "「しかし、それでは駄目なんだ、英国は」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000EE8",
+   "ptr": [
+    608
+   ],
+   "jp": "VC079_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000EF8",
+   "ptr": [
+    628
+   ],
+   "jp": "ハワード",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000F04",
+   "ptr": [
+    643
+   ],
+   "jp": "「Tes.、英国と同等の戦力を示した武蔵は、\n　他国にとって脅威となります。それゆえ、英国は\n　武蔵の出港を認めず、保護することにいたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000F90",
+   "ptr": [
+    678
+   ],
+   "jp": "VC042_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000FA0",
+   "ptr": [
+    713
+   ],
+   "jp": "「なにそれ…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000FB0",
+   "ptr": [
+    893
+   ],
+   "jp": "M30",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000FB4",
+   "ptr": [
+    948
+   ],
+   "jp": "BG20_083",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000FC0",
+   "ptr": [
+    1103
+   ],
+   "jp": "VC001_002550",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000FD0",
+   "ptr": [
+    1123,
+    1898,
+    2088
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:000FD8",
+   "ptr": [
+    1138
+   ],
+   "jp": "「姉ちゃん、ネイトそんなに駄目なの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001000",
+   "ptr": [
+    1153
+   ],
+   "jp": "VC017_000560",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001010",
+   "ptr": [
+    1173,
+    1223,
+    1273,
+    1493,
+    2268
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001018",
+   "ptr": [
+    1188
+   ],
+   "jp": "「Jud.、あまりよくないのは確かね。\n　でも、ミトツダイラも、ある意味自分で覚悟できてる\n　ことだから、アンタが変な反応しちゃ駄目よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0010A0",
+   "ptr": [
+    1203
+   ],
+   "jp": "VC017_000570",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0010B0",
+   "ptr": [
+    1238
+   ],
+   "jp": "「いいわね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0010C0",
+   "ptr": [
+    1253
+   ],
+   "jp": "VC017_000580",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0010D0",
+   "ptr": [
+    1288
+   ],
+   "jp": "「それ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0010DC",
+   "ptr": [
+    1303
+   ],
+   "jp": "SE202",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0010E4",
+   "ptr": [
+    1368
+   ],
+   "jp": "ev20_087",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0010F0",
+   "ptr": [
+    1423
+   ],
+   "jp": "VC010_000580",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001100",
+   "ptr": [
+    1443,
+    1543,
+    1948,
+    2038,
+    2158
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001110",
+   "ptr": [
+    1458
+   ],
+   "jp": "「！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:00111C",
+   "ptr": [
+    1473
+   ],
+   "jp": "VC017_000590",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:00112C",
+   "ptr": [
+    1508
+   ],
+   "jp": "「ほら見た？　愚弟！　ミトツダイラったら\n　かわいそうに、あんなにオパーイを削られて、\n　薄い貧乳に！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001198",
+   "ptr": [
+    1523
+   ],
+   "jp": "VC010_000590",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0011A8",
+   "ptr": [
+    1558
+   ],
+   "jp": "「きゃーーーーーっ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0011C4",
+   "ptr": [
+    1658
+   ],
+   "jp": "BG20_105_108",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0011D4",
+   "ptr": [
+    1878
+   ],
+   "jp": "VC001_002560",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0011E4",
+   "ptr": [
+    1913
+   ],
+   "jp": "「ネイト、宴は出られそうか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001204",
+   "ptr": [
+    1928
+   ],
+   "jp": "VC010_000600",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001214",
+   "ptr": [
+    1963
+   ],
+   "jp": "「Ju、Jud.、もひろん、行ひますわ…っ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:00123C",
+   "ptr": [
+    2018
+   ],
+   "jp": "VC010_000610",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:00124C",
+   "ptr": [
+    2053
+   ],
+   "jp": "（この状況はともかく、２人が無事でよかったですわ…）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001284",
+   "ptr": [
+    2068
+   ],
+   "jp": "VC001_002570",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001294",
+   "ptr": [
+    2103
+   ],
+   "jp": "「足にも塗るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0012A8",
+   "ptr": [
+    2138
+   ],
+   "jp": "VC010_000620",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0012B8",
+   "ptr": [
+    2173
+   ],
+   "jp": "「ええっ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0012C8",
+   "ptr": [
+    2248
+   ],
+   "jp": "VC017_000600",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0012D8",
+   "ptr": [
+    2283
+   ],
+   "jp": "「不揃いはダメな女のすることよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0012FC",
+   "ptr": [
+    2378
+   ],
+   "jp": "M12",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001300",
+   "ptr": [
+    2433
+   ],
+   "jp": "BG20_114",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:00130C",
+   "ptr": [
+    2488
+   ],
+   "jp": "ev20_113",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001318",
+   "ptr": [
+    2523
+   ],
+   "jp": "VC064_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001328",
+   "ptr": [
+    2543
+   ],
+   "jp": "セグンド",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001334",
+   "ptr": [
+    2558
+   ],
+   "jp": "「さあ、まだ君達、投了にはまだ早い。\n　頑張れる所はあるよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001374",
+   "ptr": [
+    2713
+   ],
+   "jp": "VC068_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001384",
+   "ptr": [
+    2733,
+    3313
+   ],
+   "jp": "フローレス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001390",
+   "ptr": [
+    2748
+   ],
+   "jp": "「ん…？　あ、本当にいた…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0013B0",
+   "ptr": [
+    2883
+   ],
+   "jp": "VC067_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0013C0",
+   "ptr": [
+    2903,
+    3003
+   ],
+   "jp": "ペデロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0013C8",
+   "ptr": [
+    2918
+   ],
+   "jp": "「先輩、総長はこんな半寿族だらけの町で\n　いつも何しているんですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001410",
+   "ptr": [
+    2933
+   ],
+   "jp": "VC153_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001420",
+   "ptr": [
+    2953,
+    3053,
+    3103,
+    3153,
+    3203,
+    3363
+   ],
+   "jp": "隆包",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001428",
+   "ptr": [
+    2968
+   ],
+   "jp": "「ここでは昔から、大将はメジャーでよ。\n　お前ら、レパントの海戦知ってんだろ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:00147C",
+   "ptr": [
+    2983
+   ],
+   "jp": "VC067_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:00148C",
+   "ptr": [
+    3018
+   ],
+   "jp": "「二十五年前の、\n　極東側における厳島合戦との二重戦争…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0014C8",
+   "ptr": [
+    3033
+   ],
+   "jp": "VC153_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0014D8",
+   "ptr": [
+    3068
+   ],
+   "jp": "「その二重戦争の最前線で盾となり、\n　ガレーのこぎ手として何もできずに死んでいったのが\n　半寿族だった」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001540",
+   "ptr": [
+    3083
+   ],
+   "jp": "VC153_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001550",
+   "ptr": [
+    3118
+   ],
+   "jp": "「半寿族っていうのは、人間とおんなじように\n　老化するから、体の老いに意識が順応せず、\n　年齢不相応の無理が生じる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0015C4",
+   "ptr": [
+    3133
+   ],
+   "jp": "VC153_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0015D4",
+   "ptr": [
+    3168
+   ],
+   "jp": "「ゆえに迫害されて、\n　戦争が起きりゃぁ一番危険なところに出される」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:00161C",
+   "ptr": [
+    3183
+   ],
+   "jp": "VC153_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:00162C",
+   "ptr": [
+    3218
+   ],
+   "jp": "「だがレパントには、多くの半寿族の連中を\n　生還へと導いた無名の現場指揮官がいたんだよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001688",
+   "ptr": [
+    3293
+   ],
+   "jp": "VC068_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:001698",
+   "ptr": [
+    3328
+   ],
+   "jp": "「それは、もしかして…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0016B4",
+   "ptr": [
+    3343
+   ],
+   "jp": "VC153_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_0_00.bin:0016C4",
+   "ptr": [
+    3378
+   ],
+   "jp": "「ここいらにいる連中っていうのは\n　そういうやつらで…\n　大将は今でもこうやって来てるんだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

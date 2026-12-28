@@ -1,0 +1,468 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C010_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000660",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000664",
+   "ptr": [
+    73
+   ],
+   "jp": "BG08_254",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000670",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:00067C",
+   "ptr": [
+    303,
+    373,
+    463,
+    553,
+    663,
+    753,
+    823,
+    913,
+    968,
+    1038,
+    1093,
+    1128,
+    1218,
+    1288,
+    1378,
+    1538,
+    1573
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:00068C",
+   "ptr": [
+    318
+   ],
+   "jp": "「……と、銀鎖の正式版、調子の方も上々ですわね。\n　これでまた、いろいろな現場に出て行くことが\n　可能になると思いますわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000708",
+   "ptr": [
+    338,
+    408,
+    498,
+    608,
+    718,
+    788,
+    858,
+    1003,
+    1163,
+    1253,
+    1323,
+    1413,
+    1448,
+    1483
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000710",
+   "ptr": [
+    353
+   ],
+   "jp": "「あー、正式版って、今までのとどう違うんだ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000740",
+   "ptr": [
+    388
+   ],
+   "jp": "「中に入ってる液体金属の鎖は同じですの。ただ、\n　それの成形補助や、負荷耐久、射出速度などが向上\n　してますの。チューニング後、という感じですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:0007D4",
+   "ptr": [
+    423
+   ],
+   "jp": "「えーと、格好良くなった、ってこと？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:0007FC",
+   "ptr": [
+    478
+   ],
+   "jp": "「──Jud.、そう捉えて頂いて構いませんわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000828",
+   "ptr": [
+    513
+   ],
+   "jp": "「そっか。──じゃあ、これでようやく、\n　ネイトも装備が一式揃った感じか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000874",
+   "ptr": [
+    568
+   ],
+   "jp": "「Jud.、自分として、\n　望む形での騎士の体裁が整った、\n　というところでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:0008C8",
+   "ptr": [
+    623
+   ],
+   "jp": "「長かったけど、頑張ったな。\n　──よし、じゃあ今日は俺が祝ってやろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000914",
+   "ptr": [
+    678
+   ],
+   "jp": "「──え！？　な、何ですのいきなり」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:00093C",
+   "ptr": [
+    733
+   ],
+   "jp": "「いや、大体今日の事解ってたから、\n　青雷亭本舗に用意してあってさ。\n　うちってのが情けないかもしんねえけど──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:0009B0",
+   "ptr": [
+    768
+   ],
+   "jp": "「な、情けないなんて、そんな事ありませんわ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:0009E4",
+   "ptr": [
+    803
+   ],
+   "jp": "「んー、じゃあ、自家製ワインと、\n　うちで仕込んだ肉な。メインそれで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000A2C",
+   "ptr": [
+    838
+   ],
+   "jp": "「い、いいんですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000A44",
+   "ptr": [
+    873
+   ],
+   "jp": "「俺の騎士の一番が、騎士の装備固めたんだろ？\n　祝うって、フツー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000A88",
+   "ptr": [
+    928
+   ],
+   "jp": "「だったら、その……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000AA0",
+   "ptr": [
+    983
+   ],
+   "jp": "「あの、出来れば、\n　窓際の小さいテーブルがいいんですの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000ADC",
+   "ptr": [
+    1018
+   ],
+   "jp": "「結構並べるぜ？　いいのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000AFC",
+   "ptr": [
+    1053
+   ],
+   "jp": "「Jud.、それで、あの、\n　我が王が前に座っていて欲しいんですの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000B40",
+   "ptr": [
+    1108
+   ],
+   "jp": "「ほ、ほら、騎士は王の前に立つものですわよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000B74",
+   "ptr": [
+    1143
+   ],
+   "jp": "「ですから、大きなテーブルだと距離空きすぎですし、\n　前に座って頂かないと、\n　騎士としての体裁というか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000BE4",
+   "ptr": [
+    1178
+   ],
+   "jp": "「んー、じゃあ、コンロ用意して、テーブルで\n　調理してやんよ。あ、焼き肉じゃ無くてな？\n　鍋系は保温器で横に置いておけばいいし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000C64",
+   "ptr": [
+    1233
+   ],
+   "jp": "「──あ、あと、我が王？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000C80",
+   "ptr": [
+    1268
+   ],
+   "jp": "「ん？　何？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000C90",
+   "ptr": [
+    1303
+   ],
+   "jp": "「──出来れば、一緒に頂きましょう？\n　騎士の褒美は王のものでもありますのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000CE4",
+   "ptr": [
+    1338
+   ],
+   "jp": "「んー……、ま、それもそうだな。\n　だけど、いいかネイト」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000D20",
+   "ptr": [
+    1393
+   ],
+   "jp": "「Jud.、何ですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000D38",
+   "ptr": [
+    1428
+   ],
+   "jp": "「これ、最初で最後にするつもりねえかんな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000D68",
+   "ptr": [
+    1463
+   ],
+   "jp": "「──オメエが騎士として節目迎えたら、同じように\n　祝ってやるから、今日のことが終わったら\n　“次はどうしよう”って考えておけよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000DEC",
+   "ptr": [
+    1498
+   ],
+   "jp": "「そしたら王様も張り合い出るからさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000E14",
+   "ptr": [
+    1553
+   ],
+   "jp": "「──Jud.！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C010_10.bin:000E24",
+   "ptr": [
+    1588
+   ],
+   "jp": "「後でも言うと思いますけど、\n　──これからも宜しくお願いしますわ、我が王」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

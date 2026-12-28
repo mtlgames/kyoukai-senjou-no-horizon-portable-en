@@ -1,0 +1,243 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C016_06.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:00047C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:000480",
+   "ptr": [
+    73
+   ],
+   "jp": "BG15_149",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:00048C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:000498",
+   "ptr": [
+    303
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:0004A0",
+   "ptr": [
+    318
+   ],
+   "jp": "「……？　鈴さん、何か上機嫌ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:0004C8",
+   "ptr": [
+    338,
+    468,
+    808,
+    1088
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:0004CC",
+   "ptr": [
+    353
+   ],
+   "jp": "「ん。最近、武蔵、あの、学校、っぽい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:0004F4",
+   "ptr": [
+    433
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:000500",
+   "ptr": [
+    448
+   ],
+   "jp": "「Jud.、武蔵がフレーム変更して格好良く\n　なりましたからね。人々の生活もやや慣れてきて、\n　鈴様にはそれが知覚出来ているのかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:000580",
+   "ptr": [
+    483
+   ],
+   "jp": "「ん。……町が、学校、と、繋がってる、みたい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:0005B0",
+   "ptr": [
+    583,
+    618,
+    863,
+    898
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:0005BC",
+   "ptr": [
+    598,
+    878
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:0005CC",
+   "ptr": [
+    633
+   ],
+   "jp": "「……少々危険な表現かと。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:0005F4",
+   "ptr": [
+    713,
+    993
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:000600",
+   "ptr": [
+    728
+   ],
+   "jp": "「む、“武蔵”さん！\n　ちょっと手加減しませんか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:000638",
+   "ptr": [
+    823
+   ],
+   "jp": "「でも、この艦、結構、好き」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:000658",
+   "ptr": [
+    913
+   ],
+   "jp": "「……感想、承りました。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:00067C",
+   "ptr": [
+    1008
+   ],
+   "jp": "「手の平返した！　返しましたよね！　今」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_06.bin:0006A8",
+   "ptr": [
+    1103
+   ],
+   "jp": "「え、ええと、どう反応したらいいの、かな……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

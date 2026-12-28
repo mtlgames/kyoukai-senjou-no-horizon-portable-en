@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_08_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_08_3_00.bin:0001B0",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_3_00.bin:0001B4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_3_00.bin:0001C0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_3_00.bin:0001CC",
+   "ptr": [
+    243,
+    373
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_3_00.bin:0001DC",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、讃岐から海水浴場の運営依頼がまた来てるわ。\n　いろいろ大変だろうけど、\n　得るものもあるだろうから頑張ってくれる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_3_00.bin:000258",
+   "ptr": [
+    338
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_3_00.bin:000260",
+   "ptr": [
+    353
+   ],
+   "jp": "「妖物の説得つきか……。\n　解りました、経験になるでしょうし、行って来ます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_08_3_00.bin:0002B0",
+   "ptr": [
+    388
+   ],
+   "jp": "「そうそう前向きに頼むわ。\n　じゃあ、行って来なさいな。\n　先生ここで待ってるから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

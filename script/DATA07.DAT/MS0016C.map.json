@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0016C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0016C.map:000020",
+   "ptr": [],
+   "jp": "二代対宗茂",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0016C.map:000060",
+   "ptr": [],
+   "jp": "「西側にで戦闘が進行する一方、\\n　東側では二代と宗茂が相対していた。\\n　両者の決着の時間である」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

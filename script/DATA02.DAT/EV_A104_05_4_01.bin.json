@@ -1,0 +1,230 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_05_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:0003AC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:0003B0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:0003BC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:0003C8",
+   "ptr": [
+    243,
+    373,
+    408,
+    443,
+    608,
+    643
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:0003D8",
+   "ptr": [
+    258
+   ],
+   "jp": "「あ、お疲れ様。どうだった？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:0003F8",
+   "ptr": [
+    338,
+    758
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:000408",
+   "ptr": [
+    353
+   ],
+   "jp": "「ええ、皆、抜けて来ましたけど、\n　……でも一体、どういうことですのコレ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:000454",
+   "ptr": [
+    388
+   ],
+   "jp": "「まあ、簡単に言うと、本土側が大きな戦争抱える\n　ようになって、対岸のこっちには疎開した人達や、\n　予備の戦力が置かれてるわけね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:0004D8",
+   "ptr": [
+    423
+   ],
+   "jp": "「だから、\n　讃岐周辺は思った以上に人口増えちゃって……、\n　ってのがあるわけだけど、」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:000530",
+   "ptr": [
+    458
+   ],
+   "jp": "「鬼型長寿族としてはそれを利用して、\n　いつもの強面イメージをなるべく脱却したいと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:000588",
+   "ptr": [
+    538,
+    573
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:000594",
+   "ptr": [
+    553
+   ],
+   "jp": "「そのために、自分達の得意な戦闘系技術を利用して、\n　民間の訓練場、ってわけだね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:0005E8",
+   "ptr": [
+    588
+   ],
+   "jp": "「……先に訓練施設を作っておけば、\n　戦争に戦力として駆り出される可能性も低くなるし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:000640",
+   "ptr": [
+    623
+   ],
+   "jp": "「讃岐としては、\n　いきなりそんなこと認められないから、\n　私達を使って調査してるわけ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:000698",
+   "ptr": [
+    658
+   ],
+   "jp": "「しばらくしたら、\n　この周辺に各地の学校の宿泊所が\n　出来るんじゃないかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:0006E8",
+   "ptr": [
+    773
+   ],
+   "jp": "「でもあの訓練所、温泉とかありましたし、\n　お土産も売ってましたわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:000730",
+   "ptr": [
+    853
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_05_4_01.bin:00073C",
+   "ptr": [
+    868
+   ],
+   "jp": "「あ！　前に買ったうどん饅頭が美味しかったので\n　リピート買いしてきていいですか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

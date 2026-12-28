@@ -1,0 +1,143 @@
+{
+ "sources": [
+  "DATA02.DAT/sample_taimen03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample_taimen03.bin:00020C",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen03.bin:000214",
+   "ptr": [
+    218,
+    288,
+    398
+   ],
+   "jp": "ミト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen03.bin:00021C",
+   "ptr": [
+    233
+   ],
+   "jp": "対面を開きましたわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen03.bin:000230",
+   "ptr": [
+    253,
+    343,
+    433
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen03.bin:000238",
+   "ptr": [
+    268
+   ],
+   "jp": "装備している防具の種別や属性で自動的に対面が変わります\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen03.bin:000270",
+   "ptr": [
+    303
+   ],
+   "jp": "まだ対面ができていないものを開こうとすると止まりますわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen03.bin:0002A8",
+   "ptr": [
+    358
+   ],
+   "jp": "「代わりに近い対面を開く処理を後で追加する」\nだそうです…\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen03.bin:0002E4",
+   "ptr": [
+    413
+   ],
+   "jp": "後って…\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen03.bin:0002F0",
+   "ptr": [
+    448
+   ],
+   "jp": "いつになるんですかねー\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen03.bin:000308",
+   "ptr": [
+    473
+   ],
+   "jp": "二人",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen03.bin:000310",
+   "ptr": [
+    488
+   ],
+   "jp": "ハハハハハ…[t:1000]ハァ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

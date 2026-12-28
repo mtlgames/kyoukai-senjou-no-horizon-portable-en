@@ -1,0 +1,167 @@
+{
+ "sources": [
+  "DATA02.DAT/sample_taimen02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample_taimen02.bin:0001EC",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen02.bin:0001F4",
+   "ptr": [
+    108
+   ],
+   "jp": "Tn010_00a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen02.bin:000200",
+   "ptr": [
+    163
+   ],
+   "jp": "Tn014_00a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen02.bin:00020C",
+   "ptr": [
+    208,
+    278
+   ],
+   "jp": "ミト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen02.bin:000214",
+   "ptr": [
+    223
+   ],
+   "jp": "対面を開きましたわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen02.bin:000228",
+   "ptr": [
+    243,
+    333,
+    368,
+    443
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen02.bin:000230",
+   "ptr": [
+    258
+   ],
+   "jp": "左対面はデフォルトで反転表示します\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen02.bin:000254",
+   "ptr": [
+    293
+   ],
+   "jp": "目パチは自動的に行いますのね\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen02.bin:000274",
+   "ptr": [
+    348
+   ],
+   "jp": "口パクも自動的に行います\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen02.bin:000290",
+   "ptr": [
+    383
+   ],
+   "jp": "表示されているキャラクターと\nネームバナーの名前に関連付けられた\nキャラクター番号から判断して口パクします\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen02.bin:0002FC",
+   "ptr": [
+    408
+   ],
+   "jp": "二人",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen02.bin:000304",
+   "ptr": [
+    423
+   ],
+   "jp": "ハハハハハ…[t:1000]ハァ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen02.bin:000320",
+   "ptr": [
+    458
+   ],
+   "jp": "といったように二人同時に口パクもできますが\nこのような時は専用のコマンドで強制的に口パクを指定してあげると\n良いかもしれませんね\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

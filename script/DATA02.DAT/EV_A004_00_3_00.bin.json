@@ -1,0 +1,301 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A004_00_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:0004EC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:0004F0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG07_004_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:0004FC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:000508",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:000514",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、男子はこっちで身体測定」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:000538",
+   "ptr": [
+    293
+   ],
+   "jp": "「女子は待機と言ったところだね。\n　そうやって軟禁状態にして、\n　処刑までの時間を潰させようって話だろうけど……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:0005AC",
+   "ptr": [
+    373,
+    533
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:0005B4",
+   "ptr": [
+    388
+   ],
+   "jp": "「よっし、ここは俺に任せて、\n　オメエらは監視を振り切れ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:0005F4",
+   "ptr": [
+    433
+   ],
+   "jp": "SE122",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:0005FC",
+   "ptr": [
+    473
+   ],
+   "jp": "Tn001_20a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:000608",
+   "ptr": [
+    548
+   ],
+   "jp": "「三要先生～！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:00061C",
+   "ptr": [
+    628
+   ],
+   "jp": "三要",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:000624",
+   "ptr": [
+    643
+   ],
+   "jp": "「きゃあああああああ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:00063C",
+   "ptr": [
+    763
+   ],
+   "jp": "BG06_090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:000648",
+   "ptr": [
+    868,
+    998,
+    1068
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:000650",
+   "ptr": [
+    883
+   ],
+   "jp": "「では、ウッキー殿、ノリ殿、トーリ殿と共に、\n　各クラスの解放を行いながら、\n　こちらは警護隊の隊員達を制圧するということで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:0006D0",
+   "ptr": [
+    963,
+    1033,
+    1103
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:0006D8",
+   "ptr": [
+    978
+   ],
+   "jp": "「点蔵」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:0006E4",
+   "ptr": [
+    1013
+   ],
+   "jp": "「何で御座る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:0006F8",
+   "ptr": [
+    1048
+   ],
+   "jp": "「前から思っていたが、たまに出るノリ殿は\n　そろそろ勘弁してくれ。家でそれ知った妹達が\n　“ノリちゃん”とか呼んでくる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:000770",
+   "ptr": [
+    1083
+   ],
+   "jp": "「か、忝い……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:000784",
+   "ptr": [
+    1118
+   ],
+   "jp": "「すまんな。家をまとめねばならん身だ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:0007B0",
+   "ptr": [
+    1198
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_3_00.bin:0007BC",
+   "ptr": [
+    1213
+   ],
+   "jp": "「こんなところで家庭の事情とはアレだが、\n　まあいい、そろそろ集まってくるだろうから、\n　一気に行くぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

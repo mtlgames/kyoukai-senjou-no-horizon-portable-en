@@ -1,0 +1,242 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C013_07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:0004C4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:0004C8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:0004D4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:0004E0",
+   "ptr": [
+    303,
+    373,
+    1013,
+    1158
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:0004E4",
+   "ptr": [
+    318
+   ],
+   "jp": "「あ、あの、じゃ、じゃあ、\n　ちょっと、い、いい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:00051C",
+   "ptr": [
+    338,
+    818,
+    1068
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:000524",
+   "ptr": [
+    353
+   ],
+   "jp": "「ああ、頼む」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:000534",
+   "ptr": [
+    388
+   ],
+   "jp": "「じゃ、え、ええと……、\n　抱き締めっ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:000560",
+   "ptr": [
+    518
+   ],
+   "jp": "SE204",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:000568",
+   "ptr": [
+    688,
+    743,
+    958
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:000574",
+   "ptr": [
+    703
+   ],
+   "jp": "「仕事から戻ったよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:00058C",
+   "ptr": [
+    758
+   ],
+   "jp": "「……え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:00059C",
+   "ptr": [
+    833
+   ],
+   "jp": "「……待て！\n　解ってないかもしれないが、\n　話せば解るはずだ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:0005E0",
+   "ptr": [
+    918
+   ],
+   "jp": "SE205",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:0005E8",
+   "ptr": [
+    973
+   ],
+   "jp": "「皆！　皆！\n　教室内で凄いことになってる！\n　これは売れるよ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:00062C",
+   "ptr": [
+    1028
+   ],
+   "jp": "「ど、どうし、よ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:000640",
+   "ptr": [
+    1083
+   ],
+   "jp": "「どうせすぐに飽きる。\n　または──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:000668",
+   "ptr": [
+    1098
+   ],
+   "jp": "SE290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_07.bin:000670",
+   "ptr": [
+    1173
+   ],
+   "jp": "「あ、番屋。\n　一安心、だ、ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

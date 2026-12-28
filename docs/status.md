@@ -2,7 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract, not started.
+- **Phase:** 5. Engine spike and marker build, not started.
+- **Extraction:** Phase 4 passed on 2026-12-29. `python -X utf8 tools/extract.py check` verified 152,988
+  fields (2,546,971 payload bytes) against the original ISO and pinned plain `work/EBOOT.ELF`.
+  63,977 rows in `script/`, 3,233 JSON documents, zero hex escapes. See `docs/re/text.md` for the
+  formats, aliases and status flags. The full unmasked member scan is in `work/textscan.tsv`.
 - **Identity build:** Phase 3 passed on 2026-12-29. `python -X utf8 tools/build.py --identity` rebuilt DATA01-08
   including nested PACKs and compared the whole ISO byte for byte (508.4 s). `build/horizon-portable_en.iso`
   is still Japanese, SHA-1 `8fd1531be117b55d1873127eaa96dd9019fff2e0`. PPSSPP cold boot reached NEW GAME / LOAD
@@ -12,10 +16,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Done:** repo wired; headless PPSSPP boots the original to the title menu (`tools/routes/boot.txt`). Recon:
   `docs/re/` (PACK, EBOOT, script format, graphics survey). Tools: `tools/pack.py` (unpack all DATA01-08),
   `tools/psb.py` (UI textures), `tools/gim2png.py`. `work/unpacked/`, `work/gim/`, `work/gimset/` are rebuildable.
-- **Next:** Set the phase 4 check in `docs/status.json`. Extract the strings in `docs/re/text.md`, prove
-  decode/encode roundtrips and check coverage against the original dump, including EBOOT and non-script tables.
-- **Scale for phase 6:** 29,822 script strings (15,283 unique, about 504k Japanese characters) plus about 33k
-  characters in EBOOT and the data tables.
+- **Next:** Set the phase 5 width check in `docs/status.json`. Identify the font and measure each group in-game.
+  Build and cold boot markers, including resized PACKs. Preserve lookup keys (especially matching CSVB headers
+  and EBOOT strings), test which table copies load, and split speakers, dialogue and other boxes before batching.
+- **Initial classification:** 34,076 todo, 16,225 review, 10,958 data, 2,718 unreferenced. These are source
+  rows, including repetitions. Visibility, fields selected by code and text drawn as graphics still need QA.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking. Non-blocking:
   - Keyboard input in the windowed emulator (`tools/ppsspp/`) is unverified, because testing it takes over the screen.

@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0060D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0060D.map:000020",
+   "ptr": [],
+   "jp": "IZUMO究極ボス\"とったど──！\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0060D.map:000060",
+   "ptr": [],
+   "jp": "「IZUMOの戦闘シミュレータに\\n　二代がエントリーされた。\\n　試験戦闘としてチェックをして欲しい。\\n　蜻蛉切装備なので注意されたし」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_17_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_17_4_01.bin:000230",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_17_4_01.bin:000234",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_17_4_01.bin:000240",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_17_4_01.bin:00024C",
+   "ptr": [
+    243,
+    408,
+    443,
+    498
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_17_4_01.bin:000254",
+   "ptr": [
+    258
+   ],
+   "jp": "「はい、皆、お疲れ様でした。\n　今回は結構大規模に処理出来たと思います。\n　有り難う御座います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_17_4_01.bin:0002B4",
+   "ptr": [
+    338,
+    373
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_17_4_01.bin:0002C4",
+   "ptr": [
+    353
+   ],
+   "jp": "「確かに。\n　去年に比べて相手の正体も先に見えてましたしね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_17_4_01.bin:000304",
+   "ptr": [
+    388
+   ],
+   "jp": "「上手く対処を考えて、\n　将来的には武蔵に纏わり付かれないように\n　したいですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_17_4_01.bin:000358",
+   "ptr": [
+    423
+   ],
+   "jp": "「そうですね。武蔵の防護システムを、\n　どうにか出来ないか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_17_4_01.bin:00039C",
+   "ptr": [
+    458
+   ],
+   "jp": "「そのあたりの調整は、\n　やっぱり武蔵の補修以後となるんでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_17_4_01.bin:0003E4",
+   "ptr": [
+    513
+   ],
+   "jp": "「ある意味、\n　今の内がそういうことを考えられる\n　猶予期間なのかもしれませんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

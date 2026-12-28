@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0253A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0253A.map:000020",
+   "ptr": [],
+   "jp": "彼女の前でいいカッコしたい",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0253A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで、\\n　やられ役をやることになりました。\\n　制限ターン以内に味方パーティーのＨＰを\\n　０にしないとミッションは失敗となるので、\\n　最弱装備で頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

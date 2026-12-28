@@ -1,0 +1,217 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_65_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_01.bin:000414",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_01.bin:000418",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_129",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_01.bin:000424",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_01.bin:000430",
+   "ptr": [
+    368,
+    458,
+    548,
+    603
+   ],
+   "jp": "大",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_01.bin:000434",
+   "ptr": [
+    383
+   ],
+   "jp": "「おーい、マサ先輩、どんな感じだった？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_01.bin:000460",
+   "ptr": [
+    403,
+    493,
+    658,
+    983
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_01.bin:000468",
+   "ptr": [
+    418
+   ],
+   "jp": "「ああ、\n　当時のあたしとしたら、そんなとこだろうさね。\n　良く出来てると思うさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_01.bin:0004BC",
+   "ptr": [
+    473
+   ],
+   "jp": "「良かったー。戦闘経験ある武神の再現ってなると\n　面倒だから、IZUMOの人達も苦労していたもんね。\n　形になってて幸いってとこかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_01.bin:000540",
+   "ptr": [
+    508
+   ],
+   "jp": "「でもまあ足りない部分は結構あるさ。\n　──これからそこらの見直しするから付き合いな。\n　徹夜作業になるよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_01.bin:0005AC",
+   "ptr": [
+    563
+   ],
+   "jp": "「ま、またそういう強引な取り決め！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_01.bin:0005D4",
+   "ptr": [
+    618
+   ],
+   "jp": "「……ま、いいかな、しっかりやって、\n　いい仕上がり目指そう。うん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_01.bin:00061C",
+   "ptr": [
+    673
+   ],
+   "jp": "「はは、そういうことさ。それが御仕事、ってな。\n　──行くさね？　ほら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_01.bin:000668",
+   "ptr": [
+    793
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_01.bin:000674",
+   "ptr": [
+    808
+   ],
+   "jp": "「武神まで組み込まれるとなると、\n　何だか随分派手になったもんだねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_01.bin:0006C0",
+   "ptr": [
+    888
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_01.bin:0006D0",
+   "ptr": [
+    903
+   ],
+   "jp": "「まあ、自分達を鍛えるため、と、そんな感じだもの。\n　重ねるごとに派手になっていくわ。\n　そういうものよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_65_4_01.bin:00073C",
+   "ptr": [
+    998
+   ],
+   "jp": "「──面倒だけどね。\n　もうちょっと仕事と密接ならいいんだけどなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

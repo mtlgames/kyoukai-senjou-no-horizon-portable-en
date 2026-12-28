@@ -1,0 +1,363 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A046_00_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:00055C",
+   "ptr": [
+    43
+   ],
+   "jp": "M34",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:000560",
+   "ptr": [
+    73
+   ],
+   "jp": "BG24_112_116_119",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:000574",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:000580",
+   "ptr": [
+    298
+   ],
+   "jp": "VC006_001330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:000590",
+   "ptr": [
+    318,
+    418,
+    468,
+    1193,
+    1293
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:000598",
+   "ptr": [
+    333
+   ],
+   "jp": "「[q:3]ごーーーーーうかーーーーーく！！[q:0]」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:0005C8",
+   "ptr": [
+    348
+   ],
+   "jp": "VC018_000850",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:0005D8",
+   "ptr": [
+    368,
+    558,
+    1008,
+    1143,
+    1243
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:0005E0",
+   "ptr": [
+    383
+   ],
+   "jp": "「じゃ、じゃあ、点蔵様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:0005FC",
+   "ptr": [
+    398
+   ],
+   "jp": "VC006_001340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:00060C",
+   "ptr": [
+    433
+   ],
+   "jp": "「Jud.、メアリ殿。自分、メアリ殿のことが…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:00063C",
+   "ptr": [
+    448
+   ],
+   "jp": "VC006_001350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:00064C",
+   "ptr": [
+    483
+   ],
+   "jp": "「すりれる……っ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:000664",
+   "ptr": [
+    538
+   ],
+   "jp": "VC018_000860",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:000674",
+   "ptr": [
+    573
+   ],
+   "jp": "「……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:000680",
+   "ptr": [
+    588
+   ],
+   "jp": "SE238",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:000688",
+   "ptr": [
+    768
+   ],
+   "jp": "ev24_151_02_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:000698",
+   "ptr": [
+    803
+   ],
+   "jp": "ev24_151_02_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:0006A8",
+   "ptr": [
+    988
+   ],
+   "jp": "VC018_000870",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:0006B8",
+   "ptr": [
+    1023
+   ],
+   "jp": "「Jud.、私もです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:0006CC",
+   "ptr": [
+    1083
+   ],
+   "jp": "ev24_160_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:0006D8",
+   "ptr": [
+    1123
+   ],
+   "jp": "VC018_000880",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:0006E8",
+   "ptr": [
+    1158
+   ],
+   "jp": "「私の、負けですね…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:000700",
+   "ptr": [
+    1173
+   ],
+   "jp": "VC006_001360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:000710",
+   "ptr": [
+    1208
+   ],
+   "jp": "「自分の負けでもござるよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:00072C",
+   "ptr": [
+    1223
+   ],
+   "jp": "VC018_000890",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:00073C",
+   "ptr": [
+    1258
+   ],
+   "jp": "「点蔵様、私のことを、傷つけてくださいますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:000770",
+   "ptr": [
+    1273
+   ],
+   "jp": "VC006_001370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_01.bin:000780",
+   "ptr": [
+    1308
+   ],
+   "jp": "「Jud.、その傷を誇りに思っていただけるのならば」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

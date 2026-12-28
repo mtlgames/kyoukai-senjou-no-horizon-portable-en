@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0332A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0332A.map:000020",
+   "ptr": [],
+   "jp": "英国の諜報部員を捕まえろ",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0332A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで武蔵に潜伏している\\n　英国の諜報部員を捕縛することになりました。\\n　梅組の男子に化けているという噂もあるので、\\n　疑わしきはなぎ倒すの精神で頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

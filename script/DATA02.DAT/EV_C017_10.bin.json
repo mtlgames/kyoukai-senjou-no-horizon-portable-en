@@ -1,0 +1,502 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C017_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000748",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:00074C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_035r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000758",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000764",
+   "ptr": [
+    303,
+    408,
+    1123,
+    1193,
+    1228,
+    1298,
+    1368,
+    1473
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000770",
+   "ptr": [
+    318
+   ],
+   "jp": "「──ここのところで内勤、\n　いつもお帰りはここですね、喜美様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:0007B4",
+   "ptr": [
+    338,
+    373,
+    443,
+    608,
+    808,
+    878,
+    1568,
+    1603,
+    1638,
+    1673
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:0007BC",
+   "ptr": [
+    353
+   ],
+   "jp": "「そうね、ここだと呼ばなくても\n　愚弟達が寄ってくるから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:0007F8",
+   "ptr": [
+    388
+   ],
+   "jp": "「また忙しくなったら、帰りの立ち寄りはここ\n　じゃなくて鈴の湯屋や浅間神社あたりになるんだと\n　思うけどね？　ほら、あっちは奥多摩だから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000884",
+   "ptr": [
+    423
+   ],
+   "jp": "「Jud.、憶えておきます。\n　ともあれ喜美様、今日は誰をお待ちで？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:0008C8",
+   "ptr": [
+    458
+   ],
+   "jp": "「んー……、そうねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:0008E4",
+   "ptr": [
+    473,
+    673,
+    908
+   ],
+   "jp": "SE204",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:0008EC",
+   "ptr": [
+    573,
+    643
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:0008FC",
+   "ptr": [
+    588
+   ],
+   "jp": "「──さて、一仕事終了ですわ。ホライゾン、\n　ちょっと濃いめのクリーム乗せたバゲット頂けます？\n　少しお腹が減りましたわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000978",
+   "ptr": [
+    623
+   ],
+   "jp": "「フフ、肉はいいの？　ミトツダイラ。\n　今日は上にいいのが吊してあるわよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:0009C8",
+   "ptr": [
+    658
+   ],
+   "jp": "「ん～。夜にしっかり頂こうと思ってましたけど、\n　ここで夕食にして、スイーツ類を持ち帰って夜食、\n　というのも有りですわねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000A4C",
+   "ptr": [
+    773,
+    843
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000A54",
+   "ptr": [
+    788
+   ],
+   "jp": "「ええと、トーリ君と喜美のお母さん、\n　防火術式の取り替え──、\n　って、喜美、今日は早アガリですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000ABC",
+   "ptr": [
+    823
+   ],
+   "jp": "「ま、そんな感じね。ミトツダイラが\n　軽く食べていくみたいだけど、\n　アンタどうするの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000B18",
+   "ptr": [
+    858
+   ],
+   "jp": "「あ、私もそんなつもりです。喜美もですよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000B48",
+   "ptr": [
+    893
+   ],
+   "jp": "「そうねえ、私は──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000B60",
+   "ptr": [
+    1008,
+    1158,
+    1263,
+    1333,
+    1403,
+    1438,
+    1768,
+    1803
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000B68",
+   "ptr": [
+    1023
+   ],
+   "jp": "「おーい姉ちゃん！　あったあった！\n　姉ちゃんの言ってた黒盤！　買って持って来たから、\n　そこの神肖で見ようぜ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000BDC",
+   "ptr": [
+    1138
+   ],
+   "jp": "「────」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000BEC",
+   "ptr": [
+    1173
+   ],
+   "jp": "「あれ？　どうしたんだよ、ホライゾン」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000C14",
+   "ptr": [
+    1208
+   ],
+   "jp": "「いえ、トーリ様はどうでもいいのですが、\n　……喜美様？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000C50",
+   "ptr": [
+    1243
+   ],
+   "jp": "「喜美様は、ここでトーリ様と待ち合わせを？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000C80",
+   "ptr": [
+    1278
+   ],
+   "jp": "「は？　いや、してねえよ？\n　俺はただ、姉ちゃんここにいるだろうと\n　思って来ただけ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000CD8",
+   "ptr": [
+    1313
+   ],
+   "jp": "「──成程、ではトーリ様、\n　喜美様がいなかったらどうされるつもりで？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000D24",
+   "ptr": [
+    1348
+   ],
+   "jp": "「おいおい、ホライゾンだってここにいるだろ？\n　姉ちゃんだっていない筈ねえって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000D78",
+   "ptr": [
+    1383
+   ],
+   "jp": "「……念のため、確認の連絡を先にするとか、\n　そういう手順は？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000DBC",
+   "ptr": [
+    1418
+   ],
+   "jp": "「は？　それやったらつまらねえじゃん。\n　姉ちゃんの探し物見つけたああああ！\n　って驚きみたいなの、同じように持って欲しいしさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000E3C",
+   "ptr": [
+    1453
+   ],
+   "jp": "「それに、もしここに姉ちゃんいなかったら\n　いなかったで、呼んだり探せばいいじゃん。\n　──いねえわけじゃねえんだし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000EB4",
+   "ptr": [
+    1488
+   ],
+   "jp": "「成程、──喜美様、喜美様の方は、どうなのです？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000EE8",
+   "ptr": [
+    1583
+   ],
+   "jp": "「私は、いるって解ってるから、近くにいないときは、\n　呼ぶか、待ってるわね。\n　近くにいるときも呼んじゃう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000F54",
+   "ptr": [
+    1618
+   ],
+   "jp": "「だって、──応じて貰えるのは贅沢なことだもの。\n　それを味わいたいわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:000FA0",
+   "ptr": [
+    1653
+   ],
+   "jp": "「さて、──今日はもっと来るかしら？　ま、\n　別にそうでなくても、これだけいるしね。愚弟が\n　見つけてくれた黒盤見ながら、夕食にしましょ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:00102C",
+   "ptr": [
+    1688
+   ],
+   "jp": "「あと、──愚弟？　見つけてくれて有り難う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:00105C",
+   "ptr": [
+    1783
+   ],
+   "jp": "「ああ、任せてくれよ姉ちゃん。大体──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C017_10.bin:001088",
+   "ptr": [
+    1818
+   ],
+   "jp": "「──姉ちゃんの方が、見つけるの上手いから、\n　いつも救かってるよ、俺」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

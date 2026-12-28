@@ -1,0 +1,289 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A000_00_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:000360",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:000364",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_195_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:000370",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:00037C",
+   "ptr": [
+    238
+   ],
+   "jp": "VC014_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:00038C",
+   "ptr": [
+    258,
+    448,
+    498,
+    598,
+    648,
+    803
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:000394",
+   "ptr": [
+    273
+   ],
+   "jp": "「行きます。\n　浅間神社経由で神奏術の術式を使用しますよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:0003D4",
+   "ptr": [
+    288
+   ],
+   "jp": "SE220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:0003DC",
+   "ptr": [
+    428
+   ],
+   "jp": "VC014_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:0003EC",
+   "ptr": [
+    463
+   ],
+   "jp": "「浅間の神音借りを代演奉納で用います！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:000418",
+   "ptr": [
+    478
+   ],
+   "jp": "VC014_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:000428",
+   "ptr": [
+    513
+   ],
+   "jp": "「ハナミ、射撃物の停滞と外逸と障害の三種祓いに、\n　照準添付の合計四術式を通神祈願で！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:000484",
+   "ptr": [
+    528
+   ],
+   "jp": "VC503_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:000494",
+   "ptr": [
+    548,
+    698
+   ],
+   "jp": "ハナミ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:00049C",
+   "ptr": [
+    563
+   ],
+   "jp": "「神音術式　四つ　だから　代演　四つ　いける？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:0004D0",
+   "ptr": [
+    578
+   ],
+   "jp": "VC014_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:0004E0",
+   "ptr": [
+    613
+   ],
+   "jp": "「代演として…昼食と夕食に五穀を奉納！\n　その後、二時間の神楽舞いと\n　ハナミとお散歩プラスお話！　合計四代演！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:000554",
+   "ptr": [
+    628
+   ],
+   "jp": "VC014_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:000564",
+   "ptr": [
+    663
+   ],
+   "jp": "「OKだったら加護頂戴」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:00057C",
+   "ptr": [
+    678
+   ],
+   "jp": "VC503_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:00058C",
+   "ptr": [
+    713
+   ],
+   "jp": "「うん、許可出たよ　拍手」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:0005A8",
+   "ptr": [
+    728
+   ],
+   "jp": "SE219",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:0005B0",
+   "ptr": [
+    783
+   ],
+   "jp": "VC014_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_00.bin:0005C0",
+   "ptr": [
+    818
+   ],
+   "jp": "「義眼“木葉”――会いました！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

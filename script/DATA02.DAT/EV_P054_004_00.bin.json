@@ -1,0 +1,68 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_P054_004_00.bin",
+  "DATA02.DAT/EV_P.pak/EV_P054_004_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_P054_004_00.bin:000138",
+   "ptr": [
+    58
+   ],
+   "jp": "BG00_002_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P054_004_00.bin:000144",
+   "ptr": [
+    93
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P054_004_00.bin:000150",
+   "ptr": [
+    163
+   ],
+   "jp": "ME014",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P054_004_00.bin:000158",
+   "ptr": [
+    263
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P054_004_00.bin:000164",
+   "ptr": [
+    278
+   ],
+   "jp": "「最上位・銃火器系統の売却数が５を超えました。\n　武蔵の戦力として使わさせて頂きます。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

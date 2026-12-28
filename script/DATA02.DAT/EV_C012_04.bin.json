@@ -1,0 +1,193 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C012_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C012_04.bin:000374",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_04.bin:000378",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_04.bin:000384",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_04.bin:000390",
+   "ptr": [
+    303,
+    638
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_04.bin:00039C",
+   "ptr": [
+    318
+   ],
+   "jp": "「……アデーレ様、ここのところでよく働いてますね。\n　武蔵のあちこちで見ます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_04.bin:0003EC",
+   "ptr": [
+    338,
+    393,
+    543,
+    673,
+    728
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_04.bin:0003F8",
+   "ptr": [
+    353
+   ],
+   "jp": "「いやあ、何事も経験というか、\n　見事な隙間家具と言いますか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_04.bin:000438",
+   "ptr": [
+    408
+   ],
+   "jp": "「モロに“従士”！\n　って感じの仕事割り振りですねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_04.bin:000470",
+   "ptr": [
+    488,
+    823
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_04.bin:000478",
+   "ptr": [
+    503
+   ],
+   "jp": "「ある意味、定職に就いてないフリーターって\n　感じでもあるから気をつけるといいさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_04.bin:0004D0",
+   "ptr": [
+    558
+   ],
+   "jp": "「まあ、それはそれで、奔獣の整備時間とかが\n　貰えるのでいいんですけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_04.bin:00051C",
+   "ptr": [
+    653
+   ],
+   "jp": "「しかしアデーレ様、武蔵博士という感じになったと\n　思いますが、いろいろな現場にいられるのは、\n　面白いものでは？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_04.bin:000590",
+   "ptr": [
+    688
+   ],
+   "jp": "「あ、そうですね。向き不向きありますけど、\n　いつもだったらやらないような事を体験できたりで、\n　面白かったです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_04.bin:000604",
+   "ptr": [
+    743
+   ],
+   "jp": "「これで、収入に直結したらいいんですけどねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C012_04.bin:000638",
+   "ptr": [
+    838
+   ],
+   "jp": "「転々としてると定着せんしなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

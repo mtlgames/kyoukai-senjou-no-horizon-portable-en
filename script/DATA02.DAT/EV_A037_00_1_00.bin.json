@@ -1,0 +1,141 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A037_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A037_00_1_00.bin:00025C",
+   "ptr": [
+    43
+   ],
+   "jp": "M14",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_1_00.bin:000260",
+   "ptr": [
+    73
+   ],
+   "jp": "BG20_255_258_287",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_1_00.bin:000274",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_1_00.bin:000280",
+   "ptr": [
+    303,
+    413
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_1_00.bin:000288",
+   "ptr": [
+    318
+   ],
+   "jp": "「──というわけで、\n　御食事タイムとなったので御座るが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_1_00.bin:0002C4",
+   "ptr": [
+    358,
+    543
+   ],
+   "jp": "セシル",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_1_00.bin:0002CC",
+   "ptr": [
+    373
+   ],
+   "jp": "「なかなかやるのー！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_1_00.bin:0002E4",
+   "ptr": [
+    428
+   ],
+   "jp": "「誠に見事な食いっぷり、出来るで御座るな！\n　ミトツダイラ殿、共に勝負で御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_1_00.bin:000338",
+   "ptr": [
+    508
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_1_00.bin:000348",
+   "ptr": [
+    523
+   ],
+   "jp": "「ええ！？　私もですの！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A037_00_1_00.bin:000368",
+   "ptr": [
+    558
+   ],
+   "jp": "「かかってくるのー！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

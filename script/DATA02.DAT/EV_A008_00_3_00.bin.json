@@ -1,0 +1,468 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A008_00_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:000774",
+   "ptr": [
+    43
+   ],
+   "jp": "M28",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:000778",
+   "ptr": [
+    73
+   ],
+   "jp": "ev10_232",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:000784",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:000790",
+   "ptr": [
+    178
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:000798",
+   "ptr": [
+    213
+   ],
+   "jp": "Tf024_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0007A4",
+   "ptr": [
+    268
+   ],
+   "jp": "VC024_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0007B4",
+   "ptr": [
+    288,
+    338
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0007C0",
+   "ptr": [
+    303
+   ],
+   "jp": "『武神の射出音を感知致しました。──以上』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0007EC",
+   "ptr": [
+    318
+   ],
+   "jp": "VC024_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0007FC",
+   "ptr": [
+    353
+   ],
+   "jp": "『ナイト様、ナルゼ様、\n　迎撃、よろしくお願い致します。──以上』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:000840",
+   "ptr": [
+    458
+   ],
+   "jp": "ev10_264",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:00084C",
+   "ptr": [
+    578
+   ],
+   "jp": "VC252_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:00085C",
+   "ptr": [
+    598
+   ],
+   "jp": "武神",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:000864",
+   "ptr": [
+    613
+   ],
+   "jp": "「……！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:000874",
+   "ptr": [
+    798
+   ],
+   "jp": "VC009_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:000884",
+   "ptr": [
+    818,
+    1078,
+    1363
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:00088C",
+   "ptr": [
+    833
+   ],
+   "jp": "「来るわよ、マルゴット！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0008A8",
+   "ptr": [
+    888
+   ],
+   "jp": "VC008_000145",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0008B8",
+   "ptr": [
+    908,
+    1848
+   ],
+   "jp": "ナイトとナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0008C8",
+   "ptr": [
+    923
+   ],
+   "jp": "「Verwandlung！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0008DC",
+   "ptr": [
+    938
+   ],
+   "jp": "SE244",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0008E4",
+   "ptr": [
+    1003
+   ],
+   "jp": "ev10_251",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0008F0",
+   "ptr": [
+    1058
+   ],
+   "jp": "VC009_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:000900",
+   "ptr": [
+    1093
+   ],
+   "jp": "「白嬢（ヴァイスフローレン）！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:000924",
+   "ptr": [
+    1153
+   ],
+   "jp": "ev10_252",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:000930",
+   "ptr": [
+    1208
+   ],
+   "jp": "VC008_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:000940",
+   "ptr": [
+    1228,
+    1498
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:000948",
+   "ptr": [
+    1243
+   ],
+   "jp": "「黒嬢（シュヴァルツフローレン）！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:000970",
+   "ptr": [
+    1303
+   ],
+   "jp": "ev10_254",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:00097C",
+   "ptr": [
+    1343
+   ],
+   "jp": "VC009_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:00098C",
+   "ptr": [
+    1378
+   ],
+   "jp": "「来なさい白嬢！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0009A0",
+   "ptr": [
+    1438
+   ],
+   "jp": "ev10_253",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0009AC",
+   "ptr": [
+    1478
+   ],
+   "jp": "VC008_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0009BC",
+   "ptr": [
+    1513
+   ],
+   "jp": "「来てよね黒嬢！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0009D0",
+   "ptr": [
+    1668
+   ],
+   "jp": "SE245",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0009D8",
+   "ptr": [
+    1703
+   ],
+   "jp": "ev10_260_03",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0009E4",
+   "ptr": [
+    1828
+   ],
+   "jp": "VC008_000175",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_00.bin:0009F4",
+   "ptr": [
+    1863
+   ],
+   "jp": "「うん！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

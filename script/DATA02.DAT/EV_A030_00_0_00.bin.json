@@ -1,0 +1,582 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A030_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:0006D4",
+   "ptr": [
+    43
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:0006D8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG15_206",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:0006E4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:0006F0",
+   "ptr": [
+    298
+   ],
+   "jp": "VC003_001590",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000700",
+   "ptr": [
+    318,
+    418
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000708",
+   "ptr": [
+    333
+   ],
+   "jp": "「食材も来たし、今夜は豪勢に祭かな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000730",
+   "ptr": [
+    348
+   ],
+   "jp": "VC010_000490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000740",
+   "ptr": [
+    368
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000750",
+   "ptr": [
+    383
+   ],
+   "jp": "「外交艦には先生も乗ってるんですのよね？\n　だとしたら……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000790",
+   "ptr": [
+    398
+   ],
+   "jp": "VC003_001600",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:0007A0",
+   "ptr": [
+    433
+   ],
+   "jp": "「……焼肉だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:0007B4",
+   "ptr": [
+    588
+   ],
+   "jp": "VC014_000860",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:0007C4",
+   "ptr": [
+    608
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:0007CC",
+   "ptr": [
+    623
+   ],
+   "jp": "「ミト！　正純！　無事でしたか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:0007F4",
+   "ptr": [
+    688
+   ],
+   "jp": "M34",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:0007F8",
+   "ptr": [
+    728
+   ],
+   "jp": "BG16_047_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000804",
+   "ptr": [
+    783
+   ],
+   "jp": "Tn018_20a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000810",
+   "ptr": [
+    823
+   ],
+   "jp": "VC018_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000820",
+   "ptr": [
+    843,
+    953,
+    1093,
+    1143,
+    1283,
+    1468,
+    1638
+   ],
+   "jp": "傷有り",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000828",
+   "ptr": [
+    858
+   ],
+   "jp": "「あ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000838",
+   "ptr": [
+    933
+   ],
+   "jp": "VC018_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000848",
+   "ptr": [
+    968
+   ],
+   "jp": "「どうして……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:00085C",
+   "ptr": [
+    1003
+   ],
+   "jp": "VC006_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:00086C",
+   "ptr": [
+    1023,
+    1213
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000874",
+   "ptr": [
+    1038
+   ],
+   "jp": "「あ、いや、これはで御座るな、向こうにある墓所が\n　どうも地盤とかおかしくなって御座るようなので\n　それを地元の方々に知らせに行こうかと……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000904",
+   "ptr": [
+    1073
+   ],
+   "jp": "VC018_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000914",
+   "ptr": [
+    1108
+   ],
+   "jp": "「どうしてあの時……、私を止めたのだ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000940",
+   "ptr": [
+    1123
+   ],
+   "jp": "VC018_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000950",
+   "ptr": [
+    1158
+   ],
+   "jp": "「貴公ほどの者であるならば、\n　私の術式を理解出来ていたはずだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000994",
+   "ptr": [
+    1193
+   ],
+   "jp": "VC006_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:0009A4",
+   "ptr": [
+    1228
+   ],
+   "jp": "「自分、全く気付いていなかったで御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:0009D0",
+   "ptr": [
+    1263
+   ],
+   "jp": "VC018_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:0009E0",
+   "ptr": [
+    1298
+   ],
+   "jp": "「何故、……損をしようとする？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000A04",
+   "ptr": [
+    1323
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000A0C",
+   "ptr": [
+    1358
+   ],
+   "jp": "VC001_002200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000A1C",
+   "ptr": [
+    1378,
+    1518,
+    1568,
+    1688
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000A24",
+   "ptr": [
+    1393
+   ],
+   "jp": "『おいおいテンゾー！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000A3C",
+   "ptr": [
+    1448
+   ],
+   "jp": "VC018_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000A4C",
+   "ptr": [
+    1483
+   ],
+   "jp": "「！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000A58",
+   "ptr": [
+    1498
+   ],
+   "jp": "VC001_002210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000A68",
+   "ptr": [
+    1533
+   ],
+   "jp": "『その旦那と片付けちまえば、\n　それでいいんじゃねえの？』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000AA4",
+   "ptr": [
+    1548
+   ],
+   "jp": "VC001_002220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000AB4",
+   "ptr": [
+    1583
+   ],
+   "jp": "『旦那、アンタ一体これからどうすんだ？』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000AE0",
+   "ptr": [
+    1618
+   ],
+   "jp": "VC018_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000AF0",
+   "ptr": [
+    1653
+   ],
+   "jp": "「墓所の確認と、\n　補修または移設の決定と作業を行おうと思っている」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000B38",
+   "ptr": [
+    1668
+   ],
+   "jp": "VC001_002230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A030_00_0_00.bin:000B48",
+   "ptr": [
+    1703
+   ],
+   "jp": "『じゃあ話は早え。\n　テンゾー、オメエちょっと旦那手伝ってやれよ』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

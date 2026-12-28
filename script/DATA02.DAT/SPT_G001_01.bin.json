@@ -1,0 +1,795 @@
+{
+ "sources": [
+  "DATA02.DAT/SPT_G001_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:0012B4",
+   "ptr": [
+    1703,
+    1763,
+    1823,
+    1883,
+    1943,
+    2003,
+    2063,
+    2123,
+    2158,
+    4098,
+    4223,
+    4523
+   ],
+   "jp": "VC001_004390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:0012C4",
+   "ptr": [
+    1718
+   ],
+   "jp": "「おーし、お帰りタイム。\n　どっか寄ってく？\n　村山の公園あたりとか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:00130C",
+   "ptr": [
+    1778
+   ],
+   "jp": "「おーし、お帰りタイム。\n　どっか寄ってく？\n　多摩の商店街とか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001350",
+   "ptr": [
+    1838
+   ],
+   "jp": "「おーし、お帰りタイム。\n　どっか寄ってく？\n　品川の産業広場とか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001394",
+   "ptr": [
+    1898
+   ],
+   "jp": "「おーし、お帰りタイム。\n　どっか寄ってく？\n　浅草の屋台村あたりとか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:0013DC",
+   "ptr": [
+    1958
+   ],
+   "jp": "「おーし、お帰りタイム。\n　どっか寄ってく？\n　高尾の蕎麦屋並びとか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001424",
+   "ptr": [
+    2018
+   ],
+   "jp": "「おーし、お帰りタイム。\n　どっか寄ってく？\n　青梅の街道駅とか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001468",
+   "ptr": [
+    2078
+   ],
+   "jp": "「おーし、お帰りタイム。\n　どっか寄ってく？\n　武蔵野の艦橋下とか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:0014AC",
+   "ptr": [
+    2138
+   ],
+   "jp": "「おーし、お帰りタイム。\n　どっか寄ってく？\n　奥多摩の地下街とか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:0014F0",
+   "ptr": [
+    2173
+   ],
+   "jp": "「おーし、お帰りタイム。\n　どっか寄ってく？\n　艦首展望台とか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001530",
+   "ptr": [
+    2343,
+    2418,
+    2468,
+    2668,
+    2743,
+    2793,
+    2993,
+    3083,
+    3133,
+    3348,
+    3423,
+    3473,
+    3673,
+    3748,
+    3798
+   ],
+   "jp": "VC001_004440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001540",
+   "ptr": [
+    2358
+   ],
+   "jp": "「おーし、今日も終わり、と。\n　オメエ、これから青雷亭？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:00157C",
+   "ptr": [
+    2373
+   ],
+   "jp": "「ああ、じゃあ俺もそっちで夕飯にするかな。\n　え？　俺が作ってやるよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:0015C4",
+   "ptr": [
+    2433,
+    2483
+   ],
+   "jp": "「おーし、今日も終わり、と。\n　オメエ、これから帰るの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001600",
+   "ptr": [
+    2448
+   ],
+   "jp": "「じゃあちょっと青雷亭寄れよ。\n　俺が夕飯作ってやっからさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001640",
+   "ptr": [
+    2498
+   ],
+   "jp": "「じゃあちょっと付き合えよ。\n　たまにはブラブラしようぜ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:00167C",
+   "ptr": [
+    2683
+   ],
+   "jp": "「おーし、今日も終わり、と。\n　姉ちゃん。ちょっとゲーム付き合ってよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:0016C4",
+   "ptr": [
+    2698
+   ],
+   "jp": "「二人同時じゃねえと抜けられねえところが\n　あるんだよな。ほら、菓子作ってあるから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:00171C",
+   "ptr": [
+    2758
+   ],
+   "jp": "「おーし、今日も終わり、と。\n　あれ？　姉ちゃん、もう寝るの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001760",
+   "ptr": [
+    2773
+   ],
+   "jp": "「曲とか相談したかったんだけど、\n　ああ、うんうん、そっち行く」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:0017A4",
+   "ptr": [
+    2808
+   ],
+   "jp": "「おーし、今日も終わり、と。\n　あれ？　姉ちゃん、もう寝てるの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:0017E8",
+   "ptr": [
+    2823
+   ],
+   "jp": "「……つうか俺のベッドなんですけど。\n　しょーがないから一緒でいいかー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001834",
+   "ptr": [
+    3008
+   ],
+   "jp": "「おーし、今日も終わり、と。\n　ベルさん、今日は風呂どっち？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001874",
+   "ptr": [
+    3023
+   ],
+   "jp": "VC001_003790",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001884",
+   "ptr": [
+    3038
+   ],
+   "jp": "「あ、いや、ベルさんじゃなくて、\n　どっちが営業してるかって話な？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:0018CC",
+   "ptr": [
+    3098
+   ],
+   "jp": "「おーし、今日も終わり、と。\n　ベルさん、ちょっとうち寄ってかね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001914",
+   "ptr": [
+    3113
+   ],
+   "jp": "「夕飯に来期の新作を試しで作るから。\n　うん、そんな感じ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001950",
+   "ptr": [
+    3148
+   ],
+   "jp": "「おーし、今日も終わり、と。\n　今日、ちょっとベルさんとこ寄っていい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:00199C",
+   "ptr": [
+    3163
+   ],
+   "jp": "VC001_003820",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:0019AC",
+   "ptr": [
+    3178
+   ],
+   "jp": "「え？　ああ、家の方じゃなくて風呂の方。\n　家で夕食？　ああ、いいなら行く行く」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001A00",
+   "ptr": [
+    3363
+   ],
+   "jp": "「おーし、今日も終わり、と。\n　ネイト、暇だったらうちに来いよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001A44",
+   "ptr": [
+    3378
+   ],
+   "jp": "「今日は肉料理だし、母ちゃんも姉ちゃんも\n　会合だからビミョーに不用心でさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001A94",
+   "ptr": [
+    3438
+   ],
+   "jp": "「おーし、今日も終わり、と。\n　ネイト、ちょっとつきあってくんね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001ADC",
+   "ptr": [
+    3453
+   ],
+   "jp": "「いや、六護式仏蘭西の製品買うんだけど、\n　よく解らなくてよ。オメエが頼りってか。\n　あ、うん、夕食作りますんで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001B50",
+   "ptr": [
+    3488
+   ],
+   "jp": "「おーし、今日も終わり、と。\n　え？　何、ネイト、手頃な肉が届いたけど\n　調理どーしりゃいいかって？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001BB8",
+   "ptr": [
+    3503
+   ],
+   "jp": "「任せろよ。俺が一丁やってやっから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001BE0",
+   "ptr": [
+    3688
+   ],
+   "jp": "「おーし、今日も終わり、と。\n　あー、浅間、そっちの風呂借りれる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001C28",
+   "ptr": [
+    3703
+   ],
+   "jp": "「うん、そろそろ術式の点検だし。\n　オメエに見て貰おうかなって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001C6C",
+   "ptr": [
+    3763
+   ],
+   "jp": "「おーし、今日も終わり、と。\n　浅間、ちょっと付き合ってくんね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001CB0",
+   "ptr": [
+    3778
+   ],
+   "jp": "「神道の譜面……、あー、やっぱ、\n　オメエの家の方が詳しいか。\n　倉、開けて貰える？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001D08",
+   "ptr": [
+    3813
+   ],
+   "jp": "「おーし、今日も終わり、と。\n　あれ？　浅間、何寝てんだよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001D48",
+   "ptr": [
+    3828
+   ],
+   "jp": "「疲れてんのかな。そうだよなあ……。\n　じゃあこのままでいいかー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001D90",
+   "ptr": [
+    3958,
+    4048,
+    4463,
+    4738
+   ],
+   "jp": "VC001_004400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001DA0",
+   "ptr": [
+    3973
+   ],
+   "jp": "「おーし、帰るか。\n　あ、で、ええと、今日ちょっと\n　相談したいことあるんだけど、いい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001DFC",
+   "ptr": [
+    3988
+   ],
+   "jp": "VC001_003810",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001E0C",
+   "ptr": [
+    4003
+   ],
+   "jp": "「えーと、場所どこにすっかな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001E30",
+   "ptr": [
+    4063
+   ],
+   "jp": "「おーし、帰るか。\n　で、どーしよ。\n　本舗で残りの、やる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001E70",
+   "ptr": [
+    4078
+   ],
+   "jp": "「ああ、俺はいいけど、どーする？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001E94",
+   "ptr": [
+    4113
+   ],
+   "jp": "「おーし、お帰りタイム。\n　どこか寄って夕飯にする？\n　持ち帰り？　それでうちで？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001EE8",
+   "ptr": [
+    4128
+   ],
+   "jp": "「ああ、うん、OKOK」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001F00",
+   "ptr": [
+    4238
+   ],
+   "jp": "「おーし、お帰りタイム。\n　一緒に帰ろうぜ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001F30",
+   "ptr": [
+    4283,
+    4583,
+    4703
+   ],
+   "jp": "VC001_004420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001F40",
+   "ptr": [
+    4298
+   ],
+   "jp": "「おーし、帰りだー。\n　途中でメシ食ってかね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001F74",
+   "ptr": [
+    4343,
+    4643
+   ],
+   "jp": "VC001_004410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001F84",
+   "ptr": [
+    4358
+   ],
+   "jp": "「おーし、暗くなったな。\n　ちょっと付き合ってくんね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001FC0",
+   "ptr": [
+    4403
+   ],
+   "jp": "VC001_004430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:001FD0",
+   "ptr": [
+    4418
+   ],
+   "jp": "「おーし、今日も終わり。\n　メシ食って帰ろうぜ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:002004",
+   "ptr": [
+    4478
+   ],
+   "jp": "「おーし、帰るか。\n　それとも遊んでいくか。\n　どっちかなー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:002048",
+   "ptr": [
+    4538
+   ],
+   "jp": "「おーし、お帰りタイム。\n　今日は結構することあんなー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:002088",
+   "ptr": [
+    4598
+   ],
+   "jp": "「おーし、帰りだ。\n　新譜買ってくけど、行く？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:0020BC",
+   "ptr": [
+    4658
+   ],
+   "jp": "「おーし、暗くなったな。\n　俺を送っていってくれる人ー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:0020F8",
+   "ptr": [
+    4718
+   ],
+   "jp": "「おーし帰りだー。\n　仕事はもうしたくねえー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G001_01.bin:002128",
+   "ptr": [
+    4753
+   ],
+   "jp": "「おーし、帰るか。\n　途中、どこか寄りたいところある？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

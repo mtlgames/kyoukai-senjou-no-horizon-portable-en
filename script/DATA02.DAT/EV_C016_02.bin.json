@@ -1,0 +1,254 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C016_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:000490",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:000494",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:0004A0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:0004AC",
+   "ptr": [
+    303,
+    503,
+    883
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:0004B0",
+   "ptr": [
+    318
+   ],
+   "jp": "「ええと、浅間さん、\n　大体大丈夫、だと、思う、……よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:0004EC",
+   "ptr": [
+    338,
+    373,
+    598,
+    978,
+    1108
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:0004F4",
+   "ptr": [
+    353
+   ],
+   "jp": "「ああ、どうも有り難う御座います。\n　うちの泉の調子を見て貰うなんて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:00053C",
+   "ptr": [
+    388
+   ],
+   "jp": "「マサがつかまれば良かったんですけどねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:00056C",
+   "ptr": [
+    468
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:00057C",
+   "ptr": [
+    483
+   ],
+   "jp": "「鈴はこれから“鈴の湯”で仕事ですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:0005A8",
+   "ptr": [
+    518
+   ],
+   "jp": "「ん。そっちは夕方から開けないと、ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:0005D0",
+   "ptr": [
+    613
+   ],
+   "jp": "「あー、じゃあ一番を鈴さんに貰って頂こうかと\n　思ったんですが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:000618",
+   "ptr": [
+    693,
+    1073
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:000620",
+   "ptr": [
+    708
+   ],
+   "jp": "「いいじゃない。\n　禊祓の泉と湯屋の湯船は違うんだから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:00065C",
+   "ptr": [
+    788
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:000664",
+   "ptr": [
+    803
+   ],
+   "jp": "「ベルりんも、\n　仕事前に身体綺麗にしてった方がいいよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:0006A4",
+   "ptr": [
+    898
+   ],
+   "jp": "「……ん。そうさせ、て、貰える？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:0006C8",
+   "ptr": [
+    993
+   ],
+   "jp": "「──ええ、こちらこそ御願いします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:0006F0",
+   "ptr": [
+    1088
+   ],
+   "jp": "「そして私はデッサンモード」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_02.bin:000710",
+   "ptr": [
+    1123
+   ],
+   "jp": "「それは御願いしませんからね……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

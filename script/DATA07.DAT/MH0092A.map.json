@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0092A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0092A.map:000020",
+   "ptr": [],
+   "jp": "アルバイト\"武蔵の装飾\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0092A.map:000060",
+   "ptr": [],
+   "jp": "「安芸の工芸工房に、武蔵の装飾を依頼した。\\n　出来上がったのだが、さて取り付けに\\n　足場などを組む必要があるようだ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

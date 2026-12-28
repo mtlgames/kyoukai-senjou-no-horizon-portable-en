@@ -1,0 +1,243 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C015_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:0004B4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:0004B8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG15_149",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:0004C4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:0004D0",
+   "ptr": [
+    303,
+    373,
+    498,
+    533
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:0004DC",
+   "ptr": [
+    318
+   ],
+   "jp": "「二代様、\n　最近は戦闘で見事な結果を出されてますようで。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:000524",
+   "ptr": [
+    338,
+    428,
+    463,
+    618,
+    1108
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:00052C",
+   "ptr": [
+    353
+   ],
+   "jp": "「一発一発の重みが、段々と上がって来たで御座るな。\n　──いずれは、この程度、\n　と思えるようになる日も来るで御座ろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:0005A4",
+   "ptr": [
+    388
+   ],
+   "jp": "「Jud.、それもあってか、昨今、\n　二代様の訓練現場の床が、\n　傷みを激しくしていますようで。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:00060C",
+   "ptr": [
+    443
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:00061C",
+   "ptr": [
+    478
+   ],
+   "jp": "「……形有るものは皆壊れる。\n　昔のえらい人が\n　そう言っていた気がするので御座るが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:000674",
+   "ptr": [
+    513
+   ],
+   "jp": "「壊れる、のと、壊される、のはまた別ですので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:0006A4",
+   "ptr": [
+    548
+   ],
+   "jp": "「一応、表層部上では二代様用に重力制御で裏打ち\n　しようという策も出ておりますが、屋根上などで\n　あまり無茶はしないで頂ければ、と。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:000734",
+   "ptr": [
+    633
+   ],
+   "jp": "「……無茶はしておらぬので御座るが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:00075C",
+   "ptr": [
+    698
+   ],
+   "jp": "SE230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:000764",
+   "ptr": [
+    743
+   ],
+   "jp": "BG14_077",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:000770",
+   "ptr": [
+    953,
+    1143
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:00077C",
+   "ptr": [
+    968
+   ],
+   "jp": "「ぬあああ！　いきなり天井崩れてきましたよ！？\n　な、何ですか副長！　一体！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:0007CC",
+   "ptr": [
+    1123
+   ],
+   "jp": "「落ち着くで御座るアデーレ殿。\n　──形有るもの皆壊される。そういうことで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_01.bin:000820",
+   "ptr": [
+    1158
+   ],
+   "jp": "「番屋──！　下手人が自白を──！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,1058 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A034_00_2_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000B40",
+   "ptr": [
+    43
+   ],
+   "jp": "M32",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000B44",
+   "ptr": [
+    73
+   ],
+   "jp": "BG19_050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000B50",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000B5C",
+   "ptr": [
+    198
+   ],
+   "jp": "ev19_241",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000B68",
+   "ptr": [
+    233
+   ],
+   "jp": "VC001_002370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000B78",
+   "ptr": [
+    253,
+    553,
+    603,
+    703,
+    753,
+    853,
+    953,
+    1073,
+    1123,
+    1263,
+    1613,
+    1723,
+    1908,
+    2008,
+    2188,
+    2308,
+    2408,
+    2668
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000B80",
+   "ptr": [
+    268
+   ],
+   "jp": "「今、哀しいか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000B94",
+   "ptr": [
+    283
+   ],
+   "jp": "VC002_000910",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000BA4",
+   "ptr": [
+    303,
+    653,
+    803,
+    903,
+    1003,
+    1193,
+    1673,
+    1773,
+    1958,
+    2138,
+    2238,
+    2768
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000BB0",
+   "ptr": [
+    318
+   ],
+   "jp": "「哀しくはありませんが…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000BCC",
+   "ptr": [
+    533
+   ],
+   "jp": "VC001_002380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000BDC",
+   "ptr": [
+    568
+   ],
+   "jp": "「じゃあ、哀しくないってのは、幸せなことだよ、\n　ホライゾン」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000C1C",
+   "ptr": [
+    583
+   ],
+   "jp": "VC001_002390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000C2C",
+   "ptr": [
+    618
+   ],
+   "jp": "「オメエは正の感情を持ってるよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000C50",
+   "ptr": [
+    633
+   ],
+   "jp": "VC002_000920",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000C60",
+   "ptr": [
+    668
+   ],
+   "jp": "「なぜです？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000C70",
+   "ptr": [
+    683
+   ],
+   "jp": "VC001_002400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000C80",
+   "ptr": [
+    718
+   ],
+   "jp": "「オメエが、そうやって泣きやむことができたのは、\n　オメエが哀しみに抗っているからさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000CD8",
+   "ptr": [
+    733
+   ],
+   "jp": "VC001_002410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000CE8",
+   "ptr": [
+    768
+   ],
+   "jp": "「オメエの親父もオメエを哀しませるために\n　死んだんじゃねえ。末世を救うために、\n　オメエの感情を集めろってそう言ったのさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000D64",
+   "ptr": [
+    783
+   ],
+   "jp": "VC002_000930",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000D74",
+   "ptr": [
+    818
+   ],
+   "jp": "「ですが、自分のわがままで\n　世界の戦争に加担してもいいのでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000DBC",
+   "ptr": [
+    833
+   ],
+   "jp": "VC001_002420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000DCC",
+   "ptr": [
+    868
+   ],
+   "jp": "「ああ。もし、オメエが大罪武装を集めることで、\n　より多くの人を救えるのなら、\n　そんとき、オメエは俺と一緒に戦争していいんだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000E4C",
+   "ptr": [
+    883
+   ],
+   "jp": "VC002_000940",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000E5C",
+   "ptr": [
+    918
+   ],
+   "jp": "「………。ホライゾンは判断を保留します。\n　トーリ様はどうされるのですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000EA8",
+   "ptr": [
+    933
+   ],
+   "jp": "VC001_002430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000EB8",
+   "ptr": [
+    968
+   ],
+   "jp": "「俺は戦争する。\n　全てが戻ったオメエを、俺は見てみたい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000EF4",
+   "ptr": [
+    983
+   ],
+   "jp": "VC002_000950",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000F04",
+   "ptr": [
+    1018
+   ],
+   "jp": "「ホライゾンがそれを望まないとしてもですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000F34",
+   "ptr": [
+    1053
+   ],
+   "jp": "VC001_002440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000F44",
+   "ptr": [
+    1088
+   ],
+   "jp": "「いいじゃねえか。\n　もし、全部戻ったオメエが俺を嫌ったとしても、\n　そんときはまた始まりに戻るだけさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000FAC",
+   "ptr": [
+    1103
+   ],
+   "jp": "VC001_002450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:000FBC",
+   "ptr": [
+    1138
+   ],
+   "jp": "「これまですげえ楽しかったなって思いながら\n　俺は次の俺をやっていく」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001004",
+   "ptr": [
+    1173
+   ],
+   "jp": "VC002_000960",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001014",
+   "ptr": [
+    1208
+   ],
+   "jp": "「……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001020",
+   "ptr": [
+    1243
+   ],
+   "jp": "VC001_002460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001030",
+   "ptr": [
+    1278
+   ],
+   "jp": "「これは、俺がオメエを殺しちまったときから、\n　いや、出会ったときから決まってたんだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001088",
+   "ptr": [
+    1338
+   ],
+   "jp": "ev19_256_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001094",
+   "ptr": [
+    1393
+   ],
+   "jp": "SE274",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:00109C",
+   "ptr": [
+    1448
+   ],
+   "jp": "ev19_256_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:0010A8",
+   "ptr": [
+    1553
+   ],
+   "jp": "ev19_257",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:0010B4",
+   "ptr": [
+    1593
+   ],
+   "jp": "VC001_002470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:0010C4",
+   "ptr": [
+    1628
+   ],
+   "jp": "「これが俺の、悲しみを祓う最大の方法だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:0010F0",
+   "ptr": [
+    1653
+   ],
+   "jp": "VC002_000970",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001100",
+   "ptr": [
+    1688
+   ],
+   "jp": "「ありがとうございます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:00111C",
+   "ptr": [
+    1703
+   ],
+   "jp": "VC001_002480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:00112C",
+   "ptr": [
+    1738
+   ],
+   "jp": "「え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001138",
+   "ptr": [
+    1753
+   ],
+   "jp": "VC002_000980",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001148",
+   "ptr": [
+    1788
+   ],
+   "jp": "「二度は言いません。自動人形ですので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001170",
+   "ptr": [
+    1848
+   ],
+   "jp": "ev19_260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:00117C",
+   "ptr": [
+    1888
+   ],
+   "jp": "VC001_002490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:00118C",
+   "ptr": [
+    1923
+   ],
+   "jp": "「そ、そうかよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:0011A0",
+   "ptr": [
+    1938
+   ],
+   "jp": "VC002_000990",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:0011B0",
+   "ptr": [
+    1973
+   ],
+   "jp": "「皆様、喜ばれますね。\n　トーリ様の方針が決まりましたので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:0011F0",
+   "ptr": [
+    1988
+   ],
+   "jp": "VC001_002500",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001200",
+   "ptr": [
+    2023
+   ],
+   "jp": "「ああ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:00120C",
+   "ptr": [
+    2118
+   ],
+   "jp": "VC002_001000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:00121C",
+   "ptr": [
+    2153
+   ],
+   "jp": "「では皆様を救いに参りましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001240",
+   "ptr": [
+    2168
+   ],
+   "jp": "VC001_002510",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001250",
+   "ptr": [
+    2203
+   ],
+   "jp": "「え？　どうやって？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001268",
+   "ptr": [
+    2218
+   ],
+   "jp": "VC002_001010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001278",
+   "ptr": [
+    2253
+   ],
+   "jp": "「方法はないのですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001290",
+   "ptr": [
+    2288
+   ],
+   "jp": "VC001_002520",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:0012A0",
+   "ptr": [
+    2323
+   ],
+   "jp": "「お、落ち着けホライゾン！\n　そうだ、浅間と姉ちゃんがいれば楽勝だろ！\n　おーい、姉ちゃーん！　浅間ー！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:00130C",
+   "ptr": [
+    2338
+   ],
+   "jp": "VC017_000550",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:00131C",
+   "ptr": [
+    2358
+   ],
+   "jp": "喜美の声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001328",
+   "ptr": [
+    2373
+   ],
+   "jp": "「呼んだ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001338",
+   "ptr": [
+    2388
+   ],
+   "jp": "VC001_002530",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001348",
+   "ptr": [
+    2423
+   ],
+   "jp": "「姉ちゃん！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:00135C",
+   "ptr": [
+    2438,
+    2513
+   ],
+   "jp": "ev19_268",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001368",
+   "ptr": [
+    2548
+   ],
+   "jp": "VC014_001100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001378",
+   "ptr": [
+    2568
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001380",
+   "ptr": [
+    2583
+   ],
+   "jp": "「トーリ君が呼んでくれたおかげで\n　空間がつなげました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:0013BC",
+   "ptr": [
+    2598
+   ],
+   "jp": "VC003_001890",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:0013CC",
+   "ptr": [
+    2618,
+    2718,
+    2818
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:0013D4",
+   "ptr": [
+    2633
+   ],
+   "jp": "「で、話はちゃんとできたのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:0013F8",
+   "ptr": [
+    2648
+   ],
+   "jp": "VC001_002540",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001408",
+   "ptr": [
+    2683
+   ],
+   "jp": "「余裕余裕！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001418",
+   "ptr": [
+    2698
+   ],
+   "jp": "VC003_001900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001428",
+   "ptr": [
+    2733
+   ],
+   "jp": "「本当か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001438",
+   "ptr": [
+    2748
+   ],
+   "jp": "VC002_001020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001448",
+   "ptr": [
+    2783
+   ],
+   "jp": "「ホライゾンのほうは保留ですが、\n　トーリ様は決めたそうです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001488",
+   "ptr": [
+    2798
+   ],
+   "jp": "VC003_001910",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_2_00.bin:001498",
+   "ptr": [
+    2833
+   ],
+   "jp": "「だったらみんなも報われるな。\n　武蔵が今後行く道を決めたのだから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

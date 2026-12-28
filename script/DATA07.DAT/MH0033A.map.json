@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0033A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0033A.map:000020",
+   "ptr": [],
+   "jp": "ｺﾞﾌﾞﾘﾝﾅｲﾄにおやつを取られた",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0033A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで子どものおやつをぶん取った\\n　ゴブリンナイトに弁償させることになりました。\\n　素直に従うとは思えないので、\\n　まずは力でねじ伏せることを頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

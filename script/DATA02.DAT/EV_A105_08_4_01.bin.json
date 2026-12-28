@@ -1,0 +1,207 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_08_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_08_4_01.bin:000368",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_08_4_01.bin:00036C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG07_021_023",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_08_4_01.bin:00037C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_08_4_01.bin:000388",
+   "ptr": [
+    303,
+    503,
+    593,
+    683,
+    793
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_08_4_01.bin:000390",
+   "ptr": [
+    318
+   ],
+   "jp": "「──ガっちゃん、タイツ半端に千切らないで、\n　ちゃんと脱がそうよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_08_4_01.bin:0003D8",
+   "ptr": [
+    358,
+    413,
+    558,
+    628,
+    738
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_08_4_01.bin:0003E0",
+   "ptr": [
+    373
+   ],
+   "jp": "「マルゴットも、シャツ部分残してるとか、\n　ちょっとマニアック」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_08_4_01.bin:000424",
+   "ptr": [
+    428
+   ],
+   "jp": "「──ふふ、後でテスター権の申請しましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_08_4_01.bin:000454",
+   "ptr": [
+    443
+   ],
+   "jp": "SE289",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_08_4_01.bin:00045C",
+   "ptr": [
+    518
+   ],
+   "jp": "「……え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_08_4_01.bin:00046C",
+   "ptr": [
+    573
+   ],
+   "jp": "「やば……、もう始業！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_08_4_01.bin:000488",
+   "ptr": [
+    608
+   ],
+   "jp": "「え、ええと、身体拭くぐらいはしよう。\n　──ハイ、ガっちゃん、拭いてあげるから立って\n　全部見せてくれるとナイちゃん嬉しいなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_08_4_01.bin:00050C",
+   "ptr": [
+    643
+   ],
+   "jp": "「朝から充実してるわねマルゴット！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_08_4_01.bin:000534",
+   "ptr": [
+    698
+   ],
+   "jp": "「ともあれナイちゃんの箒で行こう！　二人乗り！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_08_4_01.bin:000568",
+   "ptr": [
+    753
+   ],
+   "jp": "「それがいいわね。──行くわよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_08_4_01.bin:00058C",
+   "ptr": [
+    808
+   ],
+   "jp": "「Jud.、──行こうかガっちゃん！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

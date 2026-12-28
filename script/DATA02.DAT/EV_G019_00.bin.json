@@ -1,0 +1,55 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_G019_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_G019_00.bin:0000FC",
+   "ptr": [
+    33
+   ],
+   "jp": "M21",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_G019_00.bin:000100",
+   "ptr": [
+    113
+   ],
+   "jp": "SE210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_G019_00.bin:000108",
+   "ptr": [
+    213
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_G019_00.bin:00010C",
+   "ptr": [
+    228
+   ],
+   "jp": "SPT_G019_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

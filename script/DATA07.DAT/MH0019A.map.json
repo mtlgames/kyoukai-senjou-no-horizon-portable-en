@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0019A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0019A.map:000020",
+   "ptr": [],
+   "jp": "武蔵上の二学期期末テスト",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0019A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで二学期期末テストとなりました。\\n　期間中、勉強を頑張って備えよう」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

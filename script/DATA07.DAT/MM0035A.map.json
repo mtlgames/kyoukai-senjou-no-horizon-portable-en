@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0035A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0035A.map:000020",
+   "ptr": [],
+   "jp": "会議前",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0035A.map:000060",
+   "ptr": [],
+   "jp": "「小競り合いはあったものの、英国と武蔵は\\n　会議を持つことになった。\\n　オクスフォード教導院にて、宴の時間である」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

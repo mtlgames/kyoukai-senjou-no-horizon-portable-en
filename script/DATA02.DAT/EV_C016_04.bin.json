@@ -1,0 +1,386 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C016_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:0006CC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:0006D0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:0006DC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:0006E8",
+   "ptr": [
+    243,
+    373,
+    1133,
+    1643,
+    1678
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:0006F0",
+   "ptr": [
+    258
+   ],
+   "jp": "「ナイト！　ナイト！　ちょっと来て下さい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:000720",
+   "ptr": [
+    338,
+    503,
+    538,
+    718,
+    958,
+    1168,
+    1258,
+    1458,
+    1528
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:000728",
+   "ptr": [
+    353
+   ],
+   "jp": "「ん？　何々？　面白いこと？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:000748",
+   "ptr": [
+    388
+   ],
+   "jp": "「ほら、鈴さんが！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:000760",
+   "ptr": [
+    468,
+    573,
+    608,
+    773,
+    1223,
+    1388,
+    1493
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:000764",
+   "ptr": [
+    483
+   ],
+   "jp": "「ん……。ど、どうかな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:000780",
+   "ptr": [
+    518
+   ],
+   "jp": "「おおう……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:000790",
+   "ptr": [
+    553
+   ],
+   "jp": "「昔、ガっちゃんが着た絵を描いたことがあったよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:0007C4",
+   "ptr": [
+    588
+   ],
+   "jp": "「ん。それ、思い出して」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:0007E0",
+   "ptr": [
+    623
+   ],
+   "jp": "「……どう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:0007F0",
+   "ptr": [
+    733
+   ],
+   "jp": "「おうおう……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:000804",
+   "ptr": [
+    788
+   ],
+   "jp": "「え？　ど、どう……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:000820",
+   "ptr": [
+    973
+   ],
+   "jp": "「おおおおおう……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:000838",
+   "ptr": [
+    1148
+   ],
+   "jp": "「ナイト、後ろ回り込んだりで興奮してないで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:000868",
+   "ptr": [
+    1183
+   ],
+   "jp": "「いやあ、いいじゃん？　似合ってる似合ってる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:000898",
+   "ptr": [
+    1238
+   ],
+   "jp": "「そ、そう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:0008A8",
+   "ptr": [
+    1273
+   ],
+   "jp": "「Jud.、すっごく脱がしたくなってくる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:0008D0",
+   "ptr": [
+    1353,
+    1423
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:0008D8",
+   "ptr": [
+    1368
+   ],
+   "jp": "「引くかもしれないけど、\n　それマルゴットのほめ方としては結構上位だから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:000924",
+   "ptr": [
+    1403
+   ],
+   "jp": "「最上位は？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:000934",
+   "ptr": [
+    1438
+   ],
+   "jp": "「──何も言わずに脱がしてるから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:000958",
+   "ptr": [
+    1473
+   ],
+   "jp": "「んー……、いいなあ……、こうなるのかあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:000988",
+   "ptr": [
+    1508
+   ],
+   "jp": "「ん、あ……、うん、触っても、いい、よ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:0009B4",
+   "ptr": [
+    1543
+   ],
+   "jp": "「んー……、\n　この、何か悪いことしてる感が大事だよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:0009F0",
+   "ptr": [
+    1658
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_04.bin:000A00",
+   "ptr": [
+    1693
+   ],
+   "jp": "「いつの間にかやってることが違ってません？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

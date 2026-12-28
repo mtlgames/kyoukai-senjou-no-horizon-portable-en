@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0041A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0041A.map:000020",
+   "ptr": [],
+   "jp": "戦艦対武蔵勢２",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0041A.map:000060",
+   "ptr": [],
+   "jp": "「火船による攻撃とチャフ、機鳳による爆撃。\\n　それによって自動人形達のバックアップを失い、\\n　破損した武蔵の中で、アデーレは救けを\\n　求める」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A050_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:00039C",
+   "ptr": [
+    43
+   ],
+   "jp": "M10",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:0003A0",
+   "ptr": [
+    58
+   ],
+   "jp": "SE286",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:0003A8",
+   "ptr": [
+    108
+   ],
+   "jp": "BG26_357",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:0003B4",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:0003C0",
+   "ptr": [
+    333
+   ],
+   "jp": "VC017_000860",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:0003D0",
+   "ptr": [
+    353
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:0003D8",
+   "ptr": [
+    368
+   ],
+   "jp": "「この祭り、いつまで続くかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:0003FC",
+   "ptr": [
+    383
+   ],
+   "jp": "VC012_000810",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:00040C",
+   "ptr": [
+    403
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:000418",
+   "ptr": [
+    418
+   ],
+   "jp": "「いつまでだって、嬉しいですよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:00043C",
+   "ptr": [
+    493
+   ],
+   "jp": "VC014_001240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:00044C",
+   "ptr": [
+    513
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:000454",
+   "ptr": [
+    528
+   ],
+   "jp": "「それもまた、困りますけどね…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:000478",
+   "ptr": [
+    603
+   ],
+   "jp": "VC011_000490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:000488",
+   "ptr": [
+    623
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:000490",
+   "ptr": [
+    638
+   ],
+   "jp": "「だけど、今夜くらいは憶えておいていいだろうさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:0004C4",
+   "ptr": [
+    713
+   ],
+   "jp": "VC009_000940",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:0004D4",
+   "ptr": [
+    733
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:0004DC",
+   "ptr": [
+    748
+   ],
+   "jp": "「そうね、その為に、\n　アンタ達、一曲何かやりなさいよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:000518",
+   "ptr": [
+    823
+   ],
+   "jp": "VC010_000820",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:000528",
+   "ptr": [
+    843
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_1_01.bin:000538",
+   "ptr": [
+    858
+   ],
+   "jp": "「じゃあ、また、行きますわよ…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

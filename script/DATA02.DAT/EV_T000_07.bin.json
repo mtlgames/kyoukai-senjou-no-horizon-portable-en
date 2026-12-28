@@ -1,0 +1,44 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_T000_07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_T000_07.bin:000070",
+   "ptr": [
+    38,
+    73
+   ],
+   "jp": "システム",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_07.bin:00007C",
+   "ptr": [
+    53
+   ],
+   "jp": "●メインコマンド『何もしない』について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_07.bin:0000A4",
+   "ptr": [
+    88
+   ],
+   "jp": "『何もしない』は、日中の行動をスキップする\nコマンドです。\n武蔵のＨＰ最大値の５％が復旧します。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

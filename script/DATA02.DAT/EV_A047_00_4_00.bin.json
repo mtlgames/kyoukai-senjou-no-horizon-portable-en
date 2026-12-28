@@ -1,0 +1,225 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A047_00_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:000320",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:000324",
+   "ptr": [
+    73
+   ],
+   "jp": "BG24_355",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:000330",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:00033C",
+   "ptr": [
+    298
+   ],
+   "jp": "VC153_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:00034C",
+   "ptr": [
+    318,
+    588,
+    738
+   ],
+   "jp": "隆包",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:000354",
+   "ptr": [
+    333
+   ],
+   "jp": "「速攻――！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:000368",
+   "ptr": [
+    348
+   ],
+   "jp": "VC005_000490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:000378",
+   "ptr": [
+    368
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:000384",
+   "ptr": [
+    383
+   ],
+   "jp": "「最後の金だ。受け取るがいい！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:0003A8",
+   "ptr": [
+    398
+   ],
+   "jp": "SE282",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:0003B0",
+   "ptr": [
+    463
+   ],
+   "jp": "ev25_297",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:0003BC",
+   "ptr": [
+    518
+   ],
+   "jp": "VC528_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:0003CC",
+   "ptr": [
+    538
+   ],
+   "jp": "部員",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:0003D4",
+   "ptr": [
+    553
+   ],
+   "jp": "「主将……！　先へ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:0003EC",
+   "ptr": [
+    568
+   ],
+   "jp": "VC153_000130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:0003FC",
+   "ptr": [
+    603
+   ],
+   "jp": "「――Tes.！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:00040C",
+   "ptr": [
+    718
+   ],
+   "jp": "VC153_000140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_00.bin:00041C",
+   "ptr": [
+    753
+   ],
+   "jp": "「副長なめるなあ――！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

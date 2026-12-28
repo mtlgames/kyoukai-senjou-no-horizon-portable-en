@@ -1,0 +1,483 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A008_00_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0007BC",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0007C0",
+   "ptr": [
+    73
+   ],
+   "jp": "ev10_278",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0007CC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0007D8",
+   "ptr": [
+    298
+   ],
+   "jp": "VC009_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0007E8",
+   "ptr": [
+    318,
+    388,
+    933,
+    1213,
+    1403,
+    1648
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0007F0",
+   "ptr": [
+    333
+   ],
+   "jp": "「２人でようやく武神一機を相手にできるかどうかって\n　ところね…。さすが、たった数機で\n　武蔵を監視しようとするだけあるわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:00086C",
+   "ptr": [
+    368
+   ],
+   "jp": "VC009_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:00087C",
+   "ptr": [
+    403
+   ],
+   "jp": "「でも、こっちだって武蔵の代表なのよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0008A8",
+   "ptr": [
+    463
+   ],
+   "jp": "ev10_345",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0008B4",
+   "ptr": [
+    503,
+    1093
+   ],
+   "jp": "SE172",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0008BC",
+   "ptr": [
+    653
+   ],
+   "jp": "SE088",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0008C4",
+   "ptr": [
+    793
+   ],
+   "jp": "VC008_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0008D4",
+   "ptr": [
+    813,
+    1598
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0008DC",
+   "ptr": [
+    828
+   ],
+   "jp": "「…くっ、ガっちゃん！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0008F8",
+   "ptr": [
+    913
+   ],
+   "jp": "VC009_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:000908",
+   "ptr": [
+    948
+   ],
+   "jp": "「マルゴット！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:00091C",
+   "ptr": [
+    1043
+   ],
+   "jp": "VC252_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:00092C",
+   "ptr": [
+    1063
+   ],
+   "jp": "武神",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:000934",
+   "ptr": [
+    1078
+   ],
+   "jp": "「……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:000940",
+   "ptr": [
+    1193
+   ],
+   "jp": "VC009_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:000950",
+   "ptr": [
+    1228
+   ],
+   "jp": "「くっ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:00095C",
+   "ptr": [
+    1243
+   ],
+   "jp": "SE032",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:000964",
+   "ptr": [
+    1383
+   ],
+   "jp": "VC009_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:000974",
+   "ptr": [
+    1418
+   ],
+   "jp": "「やられた…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:000988",
+   "ptr": [
+    1538
+   ],
+   "jp": "ev10_344",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:000994",
+   "ptr": [
+    1578
+   ],
+   "jp": "VC008_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0009A4",
+   "ptr": [
+    1613
+   ],
+   "jp": "「……う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0009B0",
+   "ptr": [
+    1628
+   ],
+   "jp": "VC009_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0009C0",
+   "ptr": [
+    1663
+   ],
+   "jp": "「マルゴット！　起きて！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0009DC",
+   "ptr": [
+    1678
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0009E4",
+   "ptr": [
+    1713
+   ],
+   "jp": "VC147_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0009F4",
+   "ptr": [
+    1733
+   ],
+   "jp": "山椿",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:0009FC",
+   "ptr": [
+    1748
+   ],
+   "jp": "『起きなさい！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:000A10",
+   "ptr": [
+    1808
+   ],
+   "jp": "ev10_356",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:000A1C",
+   "ptr": [
+    1848
+   ],
+   "jp": "VC148_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:000A2C",
+   "ptr": [
+    1868,
+    1918
+   ],
+   "jp": "提督",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:000A34",
+   "ptr": [
+    1883
+   ],
+   "jp": "「聞け、魔女たち。この中でおまえら二人に\n　一番先に負けたのがこの俺だったよな。\n　だが、こいつらの中で俺が一番強いんだぜ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:000AB4",
+   "ptr": [
+    1898
+   ],
+   "jp": "VC148_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A008_00_3_01.bin:000AC4",
+   "ptr": [
+    1933
+   ],
+   "jp": "「わかったなら目を覚ませ、\n　“双嬢”（ツヴァイフローレン）！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

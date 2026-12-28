@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A100_16_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_00.bin:000238",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_00.bin:00023C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG17_146",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_00.bin:000248",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_00.bin:000254",
+   "ptr": [
+    303
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_00.bin:000258",
+   "ptr": [
+    318
+   ],
+   "jp": "「じゃ、じゃあ皆、お互いにサイズとか、\n　測って、ね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_00.bin:000294",
+   "ptr": [
+    358,
+    413
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_00.bin:0002A0",
+   "ptr": [
+    373
+   ],
+   "jp": "「負けたあ──！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_00.bin:0002B8",
+   "ptr": [
+    428
+   ],
+   "jp": "「あ、すみません皆さん、\n　先に言っておいて前向きに行くつもりで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_00.bin:0002FC",
+   "ptr": [
+    508
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_00.bin:00030C",
+   "ptr": [
+    523
+   ],
+   "jp": "「何だかよく解りませんけど、\n　サックリ行きましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0144D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0144D.map:000020",
+   "ptr": [],
+   "jp": "三征西班牙のクリスマス",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0144D.map:000060",
+   "ptr": [],
+   "jp": "「三征西班牙のクリスマスはマリアを中心とした\\n　賑やかなものとなる。\\n　女性陣は華やかに踊り、競い合う」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

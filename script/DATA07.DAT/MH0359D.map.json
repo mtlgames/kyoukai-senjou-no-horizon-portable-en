@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0359D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0359D.map:000020",
+   "ptr": [],
+   "jp": "ｱﾙﾊﾞｲﾄ\"IZUMOでお参り送迎\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0359D.map:000060",
+   "ptr": [],
+   "jp": "「IZUMOのお参りは、観光としてメジャーな\\n　ものだ。\\n　だが、階段が難所なので、送迎が必要な人も\\n　いるが、警備施設などもあって大変だ。\\n　そのためのルートを作るアルバイトを頼む」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

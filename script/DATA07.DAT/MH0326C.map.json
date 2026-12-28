@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0326C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0326C.map:000020",
+   "ptr": [],
+   "jp": "南蛮渡来の陶器に凝っててよ",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0326C.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで舶来品を扱う商人との交渉です。\\n　途中、いらない物を売りつけに来る山賊が\\n　現れるかもしれませんが、\\n　キッパリ断りましょう。\\n　とにかく目的を達成することを頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

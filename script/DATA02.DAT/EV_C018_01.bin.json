@@ -1,0 +1,295 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C018_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:000530",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:000534",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:000540",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:00054C",
+   "ptr": [
+    303,
+    408,
+    788,
+    898,
+    1023
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:000554",
+   "ptr": [
+    318
+   ],
+   "jp": "「メアリ殿、英国での記録確認を先日終えたわけで\n　御座るが、今見てもメアリ殿には負担多かったで\n　御座るな。お疲れに御座った」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:0005D4",
+   "ptr": [
+    338,
+    373,
+    753,
+    843,
+    953,
+    988,
+    1078
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:0005DC",
+   "ptr": [
+    353
+   ],
+   "jp": "「いえ、点蔵様の方こそ、\n　私に振り回された形になってましたね。\n　お疲れ様です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:000630",
+   "ptr": [
+    388
+   ],
+   "jp": "「あれ、あのとき、私の方はかなり慌ててまして……。\n　そういうとき、どうしても保守的な方に\n　行ってしまうものですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:0006A8",
+   "ptr": [
+    423
+   ],
+   "jp": "「それはまあ、メアリ殿には大事なものがあったと、\n　そういうことで御座るよ。\n　それはそれで良いことで御座ろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:000718",
+   "ptr": [
+    563,
+    1233
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:000720",
+   "ptr": [
+    578
+   ],
+   "jp": "「さあ、\n　テンゾー選手“自分の方が今は大事で御座るね”\n　みたいな話を始めました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:000774",
+   "ptr": [
+    598,
+    1268
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:00077C",
+   "ptr": [
+    613
+   ],
+   "jp": "「本心が裏から出るわよねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:00079C",
+   "ptr": [
+    768
+   ],
+   "jp": "「……？　点蔵様？　どうかなさいました？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:0007C8",
+   "ptr": [
+    803
+   ],
+   "jp": "「い、いや、今、\n　何か外道共の暗躍が感じられたような……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:000808",
+   "ptr": [
+    858
+   ],
+   "jp": "「？？？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:000814",
+   "ptr": [
+    913
+   ],
+   "jp": "「い、いやまあ、メアリ殿、\n　今日は久しぶりに英国料理などどうで御座る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:000860",
+   "ptr": [
+    968
+   ],
+   "jp": "「Jud.、では、買い物に行きましょう。\n　久しぶりに鱈のフライとリンゴのフリッターですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:0008BC",
+   "ptr": [
+    1003
+   ],
+   "jp": "「憶えてますか？　倫敦で二人で散策したとき」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:0008EC",
+   "ptr": [
+    1038
+   ],
+   "jp": "「ああ、デートに御座るな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:00090C",
+   "ptr": [
+    1093
+   ],
+   "jp": "「……Jud.。\n　鱈のフライ、大きいので、\n　二人で半身一つでいいですよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:000958",
+   "ptr": [
+    1248
+   ],
+   "jp": "「おおおお\n　“あの忍者”のスレッドが超伸びてきたよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_01.bin:000994",
+   "ptr": [
+    1283
+   ],
+   "jp": "「やっぱ表でやるから破壊力高いのよねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

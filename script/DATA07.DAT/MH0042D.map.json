@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0042D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0042D.map:000020",
+   "ptr": [],
+   "jp": "三河修行\"戦闘\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0042D.map:000060",
+   "ptr": [],
+   "jp": "「三河は熱田神宮もあり、\\n　戦闘系技能に優れる者が多い。\\n　物理戦闘の修行場としては充実の場である」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

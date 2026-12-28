@@ -1,0 +1,250 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A001_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:00037C",
+   "ptr": [
+    68
+   ],
+   "jp": "BG01_091_351",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:00038C",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:000398",
+   "ptr": [
+    233
+   ],
+   "jp": "VC011_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:0003A8",
+   "ptr": [
+    253
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:0003B0",
+   "ptr": [
+    268
+   ],
+   "jp": "「ハイ終了、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:0003C4",
+   "ptr": [
+    343
+   ],
+   "jp": "VC004_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:0003D4",
+   "ptr": [
+    363
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:0003E0",
+   "ptr": [
+    378
+   ],
+   "jp": "「あれ、君達もこっちで買い物？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:000404",
+   "ptr": [
+    533
+   ],
+   "jp": "VC141_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:000414",
+   "ptr": [
+    553,
+    733
+   ],
+   "jp": "店主",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:00041C",
+   "ptr": [
+    568
+   ],
+   "jp": "「何だい何だい、今日は朝から教導院の客が多いね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:000450",
+   "ptr": [
+    643
+   ],
+   "jp": "VC042_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:000460",
+   "ptr": [
+    663,
+    783,
+    833
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:00046C",
+   "ptr": [
+    678
+   ],
+   "jp": "「すいません。あの、ひょっとして明日、\n　お騒がせするかもしれませんが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:0004B8",
+   "ptr": [
+    713
+   ],
+   "jp": "VC141_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:0004C8",
+   "ptr": [
+    748
+   ],
+   "jp": "「祭りでもやる気かい？　だったら、P-01sにも\n　頑張ってもらうとしようかね。ははは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:00051C",
+   "ptr": [
+    763
+   ],
+   "jp": "VC042_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:00052C",
+   "ptr": [
+    798
+   ],
+   "jp": "「お祭り…、そうですね。\n　はい、大丈夫だと信じてます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:000568",
+   "ptr": [
+    813
+   ],
+   "jp": "VC042_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A001_00_1_01.bin:000578",
+   "ptr": [
+    848
+   ],
+   "jp": "「楽しいお祭りになることを、皆、祈ってますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

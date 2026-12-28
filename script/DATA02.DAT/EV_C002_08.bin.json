@@ -1,0 +1,234 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C002_08.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:000360",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:000364",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:000370",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:00037C",
+   "ptr": [
+    303,
+    373,
+    443,
+    533,
+    658,
+    748,
+    803
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:000388",
+   "ptr": [
+    318
+   ],
+   "jp": "「そういえば浅間様、記録確認を以前に見ましたが、\n　やはりあのようにガツンとされるのが\n　浅間様の本来の姿で？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:0003F8",
+   "ptr": [
+    338,
+    408,
+    498,
+    588,
+    623,
+    713
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:000400",
+   "ptr": [
+    353
+   ],
+   "jp": "「あー……、安芸のあれはまあ流れと言いますか、\n　怪異相手だったので、\n　巫女は全力出さないといけないわけです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:000470",
+   "ptr": [
+    388
+   ],
+   "jp": "「見ていた感じ、あの頃にはホライゾンも武蔵に\n　乗り込んでいたわけですが、もうちょっといろいろ\n　噛めれば良かったですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:0004EC",
+   "ptr": [
+    423
+   ],
+   "jp": "「ホライゾン、青雷亭にずっといたような\n　感じですからね。でも、そのおかげでトーリ君に\n　見つけて貰えたわけじゃないですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:000568",
+   "ptr": [
+    458
+   ],
+   "jp": "「ぶっちゃけ、浅間様達が話題にしていた筈なので、\n　自然とその流れで辿り着かれたようにも\n　思うのですが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:0005D4",
+   "ptr": [
+    513
+   ],
+   "jp": "「う、うん……、そのあたりはちょっと手加減を」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:000604",
+   "ptr": [
+    548
+   ],
+   "jp": "「とはいえ、当時の皆様の記録が今から補間出来て\n　幸いです。浅間様達のコンビネーションのよさも\n　納得というか、いろいろあったのですねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:000694",
+   "ptr": [
+    603
+   ],
+   "jp": "「いやあ、今の方がいろいろありますって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:0006C0",
+   "ptr": [
+    638
+   ],
+   "jp": "「そこにはホライゾンも深く関わってますから、\n　今は今、で御願いしますね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:000710",
+   "ptr": [
+    673
+   ],
+   "jp": "「Jud.、ホライゾンの方も、通神関係など、\n　浅間様に多くを頼ってますからね。\n　これからも末永く宜しくお願いいたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:000788",
+   "ptr": [
+    728
+   ],
+   "jp": "「え？　え、ええ、はい、末永く……、う、うん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:0007B8",
+   "ptr": [
+    763
+   ],
+   "jp": "「Jud.、ではまた、一緒のミッションの時、\n　お点前など拝見させて下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_08.bin:000804",
+   "ptr": [
+    818
+   ],
+   "jp": "「そういうのを繰り返して、\n　皆様との距離を詰めていきたいものですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

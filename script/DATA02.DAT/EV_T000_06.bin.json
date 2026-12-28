@@ -1,0 +1,122 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_T000_06.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_T000_06.bin:000144",
+   "ptr": [
+    38,
+    73,
+    108,
+    143,
+    178,
+    213,
+    248,
+    283
+   ],
+   "jp": "システム",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_06.bin:000150",
+   "ptr": [
+    53
+   ],
+   "jp": "●メインコマンド『購買』について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_06.bin:000174",
+   "ptr": [
+    88
+   ],
+   "jp": "『購買』は、アイテムを売買する場所です。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_06.bin:0001A0",
+   "ptr": [
+    123
+   ],
+   "jp": "●購入について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_06.bin:0001B0",
+   "ptr": [
+    158
+   ],
+   "jp": "アイテムには、代金だけ支払えば買える物と、\n代金の他に素材を要求される物があります。\n素材はミッションの報酬、ドロップで獲得出来ます。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_06.bin:000238",
+   "ptr": [
+    193
+   ],
+   "jp": "●売却について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_06.bin:000248",
+   "ptr": [
+    228
+   ],
+   "jp": "所持品は購買に売却する事ができます。\n売却額が0Yenのものは重要なアイテムであるため、\n売却できません。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_06.bin:0002B0",
+   "ptr": [
+    263
+   ],
+   "jp": "●武装品が追加されるルールについて\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_06.bin:0002D4",
+   "ptr": [
+    298
+   ],
+   "jp": "武器や防具の中には、特定の武器や防具を生産したり、\n特定のミッションをクリアする事で購買に並ぶ物が\nあります。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

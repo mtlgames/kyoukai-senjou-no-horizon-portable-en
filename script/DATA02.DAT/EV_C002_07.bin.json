@@ -1,0 +1,364 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C002_07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:0004D0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:0004D4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:0004E0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:0004EC",
+   "ptr": [
+    303,
+    373,
+    408,
+    443,
+    548,
+    688,
+    868,
+    958,
+    993,
+    1063
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:0004F8",
+   "ptr": [
+    318
+   ],
+   "jp": "「先生、そんなわけで適当に三河や英国の記録確認を\n　つまんでみたわけですが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:000548",
+   "ptr": [
+    338,
+    478,
+    513,
+    583,
+    618,
+    653,
+    743,
+    778,
+    833,
+    903,
+    1028,
+    1118,
+    1173
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:000558",
+   "ptr": [
+    353
+   ],
+   "jp": "「Jud.、何か気になること、あった？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:000580",
+   "ptr": [
+    388
+   ],
+   "jp": "「どうして皆さんは、怯えなどなく、\n　現場に向かわれていくのでしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:0005CC",
+   "ptr": [
+    423
+   ],
+   "jp": "「トーリ様など、どう考えても貧弱の極みですが、\n　率先して前に出ますし。\n　アレ、あぶなっかしいと思うのですが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:00063C",
+   "ptr": [
+    458
+   ],
+   "jp": "「人間は怯えるものだとホライゾンは知っています。\n　恐怖という言葉や、それをすることによって得られる\n　未来の不安など、あるかと思うのですが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:0006CC",
+   "ptr": [
+    493
+   ],
+   "jp": "「そりゃあ、考え方の差じゃないかなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:0006F4",
+   "ptr": [
+    528
+   ],
+   "jp": "「ホライゾンは、武蔵が無くなったら、\n　行く宛て、ある？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:000730",
+   "ptr": [
+    563
+   ],
+   "jp": "「……ありません。強いて言うと、\n　IZUMOのトーリ様の実家を訪ねようかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:00077C",
+   "ptr": [
+    598
+   ],
+   "jp": "「先生もあそこには世話になったからそーするかなー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:0007B0",
+   "ptr": [
+    633
+   ],
+   "jp": "「でもさ、武蔵の住人って、大体そんな感じ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:0007DC",
+   "ptr": [
+    668
+   ],
+   "jp": "「もう後がない、\n　ってとこまで追い詰まってるわけじゃないけど、\n　──やることやっておかないとな、ってね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:000848",
+   "ptr": [
+    703
+   ],
+   "jp": "「やること……、ですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:000864",
+   "ptr": [
+    758
+   ],
+   "jp": "「Jud.、二度はないんだ。\n　だから楽しくやっていこう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:00089C",
+   "ptr": [
+    793
+   ],
+   "jp": "「常に前に出て全力でやっていこう、ってね。\n　武蔵って、そういう風土があると思うのよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:0008F4",
+   "ptr": [
+    848
+   ],
+   "jp": "「まあ、トーリのアレは、どっちかって言うと\n　親分肌の部分と、俺が前に出ないとなあ、\n　ってやつだろうけどね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:000964",
+   "ptr": [
+    883
+   ],
+   "jp": "「怯えは、無いのですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:000980",
+   "ptr": [
+    918
+   ],
+   "jp": "「怯えたところで、二度はないのは変わらないの。\n　だったら、怯えても無駄じゃない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:0009D8",
+   "ptr": [
+    973
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:0009E8",
+   "ptr": [
+    1008
+   ],
+   "jp": "「……Jud.、その意気になるには情報も感情も\n　足りませんが、憶えておきます。\n　どうも有り難う御座いました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:000A54",
+   "ptr": [
+    1043
+   ],
+   "jp": "「はいはい。\n　珍しくいろいろ考えたけど、たまにはいいわね。\n　何か他、不安は？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:000AA8",
+   "ptr": [
+    1078
+   ],
+   "jp": "「……Jud.、オチがないと不安と言いますか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:000AD8",
+   "ptr": [
+    1133
+   ],
+   "jp": "「それはまた難しい問題ね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C002_07.bin:000AF8",
+   "ptr": [
+    1188
+   ],
+   "jp": "「あ、このままフェードアウトするからね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

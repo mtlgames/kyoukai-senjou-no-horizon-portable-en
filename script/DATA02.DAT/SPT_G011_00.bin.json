@@ -1,0 +1,2757 @@
+{
+ "sources": [
+  "DATA02.DAT/SPT_G011_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:005EA8",
+   "ptr": [
+    2573
+   ],
+   "jp": "VC011_000900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:005EB8",
+   "ptr": [
+    2588
+   ],
+   "jp": "「新年さね。\n　……たまには休むか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:005EE0",
+   "ptr": [
+    2673,
+    2973,
+    3273,
+    3573,
+    3873,
+    4173,
+    4473,
+    4773,
+    5073,
+    5373,
+    5673,
+    5973
+   ],
+   "jp": "VC011_000930",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:005EF0",
+   "ptr": [
+    2688
+   ],
+   "jp": "「もう一月も半ばさね。\n　……ちゃんと仕事してるかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:005F2C",
+   "ptr": [
+    2773,
+    3073,
+    3373,
+    3673,
+    3973,
+    4273,
+    4573,
+    4873,
+    5173,
+    5473,
+    5773,
+    6073
+   ],
+   "jp": "VC011_000940",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:005F3C",
+   "ptr": [
+    2788
+   ],
+   "jp": "「もう一月も終わりさね。\n　……ま、来月と今月も、あまり差は無いけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:005F88",
+   "ptr": [
+    2873,
+    3173,
+    3473,
+    3773,
+    4073,
+    4373,
+    4673,
+    4973,
+    5273,
+    5573,
+    5873
+   ],
+   "jp": "VC011_000920",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:005F98",
+   "ptr": [
+    2888
+   ],
+   "jp": "「今日は二月の始まりさ。\n　……仕事に行くさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:005FCC",
+   "ptr": [
+    2988
+   ],
+   "jp": "「もう二月も半ばさね。\n　……ちゃんと仕事してるかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006008",
+   "ptr": [
+    3088
+   ],
+   "jp": "「もう二月も終わりさね。\n　……ま、来月と今月も、あまり差は無いけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006054",
+   "ptr": [
+    3188
+   ],
+   "jp": "「今日は三月の始まりさ。\n　……仕事に行くさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006088",
+   "ptr": [
+    3288
+   ],
+   "jp": "「もう三月も半ばさね。\n　……ちゃんと仕事してるかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0060C4",
+   "ptr": [
+    3388
+   ],
+   "jp": "「もう三月も終わりさね。\n　……ま、来月と今月も、あまり差は無いけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006110",
+   "ptr": [
+    3488
+   ],
+   "jp": "「今日は四月の始まりさ。\n　……仕事に行くさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006144",
+   "ptr": [
+    3588
+   ],
+   "jp": "「もう四月も半ばさね。\n　……ちゃんと仕事してるかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006180",
+   "ptr": [
+    3688
+   ],
+   "jp": "「もう四月も終わりさね。\n　……ま、来月と今月も、あまり差は無いけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0061CC",
+   "ptr": [
+    3788
+   ],
+   "jp": "「今日は五月の始まりさ。\n　……仕事に行くさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006200",
+   "ptr": [
+    3888
+   ],
+   "jp": "「もう五月も半ばさね。\n　……ちゃんと仕事してるかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:00623C",
+   "ptr": [
+    3988
+   ],
+   "jp": "「もう五月も終わりさね。\n　……ま、来月と今月も、あまり差は無いけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006288",
+   "ptr": [
+    4088
+   ],
+   "jp": "「今日は六月の始まりさ。\n　……仕事に行くさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0062BC",
+   "ptr": [
+    4188
+   ],
+   "jp": "「もう六月も半ばさね。\n　……ちゃんと仕事してるかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0062F8",
+   "ptr": [
+    4288
+   ],
+   "jp": "「もう六月も終わりさね。\n　……ま、来月と今月も、あまり差は無いけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006344",
+   "ptr": [
+    4388
+   ],
+   "jp": "「今日は七月の始まりさ。\n　……仕事に行くさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006378",
+   "ptr": [
+    4488
+   ],
+   "jp": "「もう七月も半ばさね。\n　……ちゃんと仕事してるかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0063B4",
+   "ptr": [
+    4588
+   ],
+   "jp": "「もう七月も終わりさね。\n　……ま、来月と今月も、あまり差は無いけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006400",
+   "ptr": [
+    4688
+   ],
+   "jp": "「今日は八月の始まりさ。\n　……仕事に行くさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006434",
+   "ptr": [
+    4788
+   ],
+   "jp": "「もう八月も半ばさね。\n　……ちゃんと仕事してるかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006470",
+   "ptr": [
+    4888
+   ],
+   "jp": "「もう八月も終わりさね。\n　……ま、来月と今月も、あまり差は無いけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0064BC",
+   "ptr": [
+    4988
+   ],
+   "jp": "「今日は九月の始まりさ。\n　……仕事に行くさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0064F0",
+   "ptr": [
+    5088
+   ],
+   "jp": "「もう九月も半ばさね。\n　……ちゃんと仕事してるかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:00652C",
+   "ptr": [
+    5188
+   ],
+   "jp": "「もう九月も終わりさね。\n　……ま、来月と今月も、あまり差は無いけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006578",
+   "ptr": [
+    5288
+   ],
+   "jp": "「今日は十月の始まりさ。\n　……仕事に行くさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0065AC",
+   "ptr": [
+    5388
+   ],
+   "jp": "「もう十月も半ばさね。\n　……ちゃんと仕事してるかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0065E8",
+   "ptr": [
+    5488
+   ],
+   "jp": "「もう十月も終わりさね。\n　……ま、来月と今月も、あまり差は無いけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006634",
+   "ptr": [
+    5588
+   ],
+   "jp": "「今日は十一月の始まりさ。\n　……仕事に行くさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006668",
+   "ptr": [
+    5688
+   ],
+   "jp": "「もう十一月も半ばさね。\n　……ちゃんと仕事してるかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0066A4",
+   "ptr": [
+    5788
+   ],
+   "jp": "「もう十一月も終わりさね。\n　……ま、来月と今月も、あまり差は無いけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0066F0",
+   "ptr": [
+    5888
+   ],
+   "jp": "「今日は十二月の始まりさ。\n　……仕事に行くさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006724",
+   "ptr": [
+    5988
+   ],
+   "jp": "「もう十二月も半ばさね。\n　……ちゃんと仕事してるかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006760",
+   "ptr": [
+    6088
+   ],
+   "jp": "「もう今年も終わりさね。\n　……ま、来月と今月も、あまり差は無いけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0067AC",
+   "ptr": [
+    6213,
+    6353,
+    6773,
+    6913,
+    7053,
+    7193,
+    7473,
+    7613,
+    7753,
+    7893,
+    8033,
+    8173,
+    8313,
+    8453,
+    8593,
+    8733,
+    8873,
+    8973,
+    9073,
+    9473,
+    9573,
+    9673,
+    9873,
+    9973,
+    10073,
+    10173,
+    10273,
+    10373,
+    10473,
+    10573,
+    10673,
+    10773,
+    10873,
+    10973,
+    11073,
+    11173,
+    11273,
+    11373,
+    11473,
+    11573,
+    11673,
+    11773,
+    11873,
+    12753,
+    12813,
+    12873,
+    12933,
+    12993,
+    13053,
+    13113,
+    13173,
+    13233,
+    13268,
+    13423,
+    13573,
+    13683,
+    13833,
+    13983,
+    14093,
+    14243,
+    14393,
+    14503,
+    14653,
+    14803,
+    14913,
+    15063,
+    15213,
+    15323,
+    15473,
+    15623,
+    15733,
+    15883,
+    16033,
+    16143,
+    16293,
+    16443,
+    16553,
+    16703,
+    16853,
+    16963,
+    17113,
+    17263,
+    17373,
+    17523,
+    17673,
+    17783,
+    17933,
+    18083,
+    18193,
+    18343,
+    18493,
+    18603,
+    18753,
+    18903,
+    19013,
+    19163,
+    19313,
+    19423,
+    19573,
+    19723,
+    19833,
+    19983,
+    20133,
+    20243,
+    20393,
+    20543,
+    20653,
+    21163,
+    21263,
+    21323,
+    21423,
+    21523,
+    21583,
+    21683,
+    21783,
+    21843,
+    21943,
+    22043,
+    22103,
+    22203,
+    22303,
+    22363,
+    22463,
+    22563,
+    22623,
+    22723,
+    22823,
+    22883,
+    22983,
+    23083,
+    23143,
+    23243,
+    23343,
+    23403,
+    23503,
+    23603,
+    23663,
+    23763,
+    23863,
+    23923,
+    24023,
+    24123,
+    24183
+   ],
+   "jp": "VC011_001010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0067BC",
+   "ptr": [
+    6228
+   ],
+   "jp": "「起きてるさね？\n　そろそろクリスマス\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006800",
+   "ptr": [
+    6368
+   ],
+   "jp": "「起きてるさね？\n　そろそろ海水浴。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006840",
+   "ptr": [
+    6493
+   ],
+   "jp": "VC011_000950",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006850",
+   "ptr": [
+    6508
+   ],
+   "jp": "「起きてるさね？\n　そろそろバレンタイン。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006898",
+   "ptr": [
+    6633
+   ],
+   "jp": "VC011_000960",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0068A8",
+   "ptr": [
+    6648
+   ],
+   "jp": "「起きてるさね？\n　そろそろホワイトデー。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0068F0",
+   "ptr": [
+    6788
+   ],
+   "jp": "「起きてるさね？\n　そろそろ新年。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006930",
+   "ptr": [
+    6928
+   ],
+   "jp": "「起きてるさね？\n　そろそろ春期学園祭\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006974",
+   "ptr": [
+    7068
+   ],
+   "jp": "「起きてるさね？\n　そろそろ学園祭。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0069B4",
+   "ptr": [
+    7208
+   ],
+   "jp": "「起きてるさね？\n　そろそろ体育祭。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0069F4",
+   "ptr": [
+    7333
+   ],
+   "jp": "VC011_000990",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006A04",
+   "ptr": [
+    7348
+   ],
+   "jp": "「起きてるさね？\n　そろそろ身体測定。\n　さすがに出なきゃならんか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006A4C",
+   "ptr": [
+    7488
+   ],
+   "jp": "「起きてるさね？\n　そろそろ一学期中間テスト。\n　さすがに出なきゃならんか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006A9C",
+   "ptr": [
+    7628
+   ],
+   "jp": "「起きてるさね？\n　そろそろ二学期中間テスト。\n　さすがに出なきゃならんか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006AEC",
+   "ptr": [
+    7768
+   ],
+   "jp": "「起きてるさね？\n　そろそろ一学期末テスト。\n　さすがに出なきゃならんか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006B3C",
+   "ptr": [
+    7908
+   ],
+   "jp": "「起きてるさね？\n　そろそろ二学期末テスト。\n　さすがに出なきゃならんか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006B8C",
+   "ptr": [
+    8048
+   ],
+   "jp": "「起きてるさね？\n　そろそろ三学期末テスト。\n　さすがに出なきゃならんか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006BDC",
+   "ptr": [
+    8188
+   ],
+   "jp": "「起きてるさね？\n　……そろそろ夏休み。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006C20",
+   "ptr": [
+    8328
+   ],
+   "jp": "「起きてるさね？\n　そろそろ冬休み。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006C60",
+   "ptr": [
+    8468
+   ],
+   "jp": "「起きてるさね？\n　そろそろ春休み。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006CA0",
+   "ptr": [
+    8608
+   ],
+   "jp": "「起きてるさね？\n　そろそろ夏休み終了。\n　結局こっちは仕事だったさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006CEC",
+   "ptr": [
+    8748
+   ],
+   "jp": "「起きてるさね？\n　そろそろ冬休み終了。\n　結局こっちは仕事優先だったさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006D3C",
+   "ptr": [
+    8888
+   ],
+   "jp": "「起きてるさね？\n　そろそろ春休み終了。\n　結局こっちは仕事優先だったさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006D8C",
+   "ptr": [
+    8988
+   ],
+   "jp": "「起きてるさね？\n　今日はクリスマス。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006DD0",
+   "ptr": [
+    9088
+   ],
+   "jp": "「起きてるさね？\n　今日から海水浴可能。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006E14",
+   "ptr": [
+    9173
+   ],
+   "jp": "VC011_000970",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006E24",
+   "ptr": [
+    9188
+   ],
+   "jp": "「起きてるさね？\n　今日はバレンタイン。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006E68",
+   "ptr": [
+    9273
+   ],
+   "jp": "VC011_000980",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006E78",
+   "ptr": [
+    9288
+   ],
+   "jp": "「起きてるさね？\n　今日はホワイトデー。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006EBC",
+   "ptr": [
+    9373
+   ],
+   "jp": "VC011_000910",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006ECC",
+   "ptr": [
+    9388
+   ],
+   "jp": "「起きてるさね？\n　新年だってさ。\n　浅間神社でも行くかねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006F0C",
+   "ptr": [
+    9488
+   ],
+   "jp": "「起きてるさね？\n　今日から春期学園祭。\n　ステージは見に行くとするさねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006F5C",
+   "ptr": [
+    9588
+   ],
+   "jp": "「起きてるさね？\n　今日から学園祭。\n　ステージは見に行くとするさねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006FA8",
+   "ptr": [
+    9688
+   ],
+   "jp": "「起きてるさね？\n　今日から体育祭。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006FE8",
+   "ptr": [
+    9773
+   ],
+   "jp": "VC011_001000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:006FF8",
+   "ptr": [
+    9788
+   ],
+   "jp": "「起きてるさね？\n　今日は身体測定出てから仕事さね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007030",
+   "ptr": [
+    9888
+   ],
+   "jp": "「起きてるさね？\n　今日から一学期の中間テスト。\n　出てから仕事さね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007078",
+   "ptr": [
+    9988
+   ],
+   "jp": "「起きてるさね？\n　今日から二学期の中間テスト。\n　出てから仕事さね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0070C0",
+   "ptr": [
+    10088
+   ],
+   "jp": "「起きてるさね？\n　今日から一学期の期末テスト。\n　出てから仕事さね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007108",
+   "ptr": [
+    10188
+   ],
+   "jp": "「起きてるさね？\n　今日から二学期の期末テスト。\n　出てから仕事さね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007150",
+   "ptr": [
+    10288
+   ],
+   "jp": "「起きてるさね？\n　今日から三学期の期末テスト。\n　出てから仕事さね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007198",
+   "ptr": [
+    10388
+   ],
+   "jp": "「起きてるさね？\n　今日から夏休み。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0071D8",
+   "ptr": [
+    10488
+   ],
+   "jp": "「起きてるさね？\n　今日から冬休み。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007218",
+   "ptr": [
+    10588
+   ],
+   "jp": "「起きてるさね？\n　今日から春休み。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007258",
+   "ptr": [
+    10688
+   ],
+   "jp": "「起きてるさね？\n　今日で夏休み終了。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:00729C",
+   "ptr": [
+    10788
+   ],
+   "jp": "「起きてるさね？\n　今日で冬休み終了。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0072E0",
+   "ptr": [
+    10888
+   ],
+   "jp": "「起きてるさね？\n　今日で春休みも終了。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007324",
+   "ptr": [
+    10988
+   ],
+   "jp": "「起きてるさね？\n　今日は冬至。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007360",
+   "ptr": [
+    11088
+   ],
+   "jp": "「起きてるさね？\n　今日は立春。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:00739C",
+   "ptr": [
+    11188
+   ],
+   "jp": "「起きてるさね？\n　今日は夏至。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0073D8",
+   "ptr": [
+    11288
+   ],
+   "jp": "「起きてるさね？\n　今日は立秋。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007414",
+   "ptr": [
+    11388
+   ],
+   "jp": "「起きてるさね？\n　今日は七草。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007450",
+   "ptr": [
+    11488
+   ],
+   "jp": "「起きてるさね？\n　今日は節分。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:00748C",
+   "ptr": [
+    11588
+   ],
+   "jp": "「起きてるさね？\n　今日はひな祭り。\n　人形出したっけか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0074CC",
+   "ptr": [
+    11688
+   ],
+   "jp": "「起きてるさね？\n　今日はこどもの日。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007510",
+   "ptr": [
+    11788
+   ],
+   "jp": "「起きてるさね？\n　今日は海開き\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:00754C",
+   "ptr": [
+    11888
+   ],
+   "jp": "「起きてるさね？\n　今日は星祭り\n　後でステージ見に行くとするさ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007594",
+   "ptr": [
+    11973,
+    12033,
+    12133,
+    12193,
+    12293,
+    12353,
+    12453,
+    12553,
+    12613
+   ],
+   "jp": "VC011_001070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0075A4",
+   "ptr": [
+    11988
+   ],
+   "jp": "「起きてるさね？\n　食料が無くなってきてるってさ。\n　気をつけな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0075E8",
+   "ptr": [
+    12048
+   ],
+   "jp": "「起きてるさね？\n　食料が大分減ってるってさ。\n　気をつけな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007628",
+   "ptr": [
+    12148
+   ],
+   "jp": "「起きてるさね？\n　水が無くなってきてるってさ。\n　気をつけな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007668",
+   "ptr": [
+    12208
+   ],
+   "jp": "「起きてるさね？\n　水が残り15%を切ってるってさ。\n　気をつけな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0076AC",
+   "ptr": [
+    12308
+   ],
+   "jp": "「起きてるさね？\n　燃料が残り30%切ったさ。\n　気をつけな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0076E8",
+   "ptr": [
+    12368
+   ],
+   "jp": "「起きてるさね？\n　燃料が15%を切ったさ。\n　気をつけな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007724",
+   "ptr": [
+    12468
+   ],
+   "jp": "「起きてるさね？\n　艦の耐久度が50%を割ったさ。\n　気をつけな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007764",
+   "ptr": [
+    12568
+   ],
+   "jp": "「起きてるさね？\n　艦の耐久度が30%を割ったさ。\n　気をつけな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0077A4",
+   "ptr": [
+    12628
+   ],
+   "jp": "「起きてるさね？\n　艦の耐久度が15%を割ったさ。\n　気をつけな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0077E4",
+   "ptr": [
+    12768
+   ],
+   "jp": "「起きてるさね？\n　だったら別にいいさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007810",
+   "ptr": [
+    12828
+   ],
+   "jp": "「起きてるさね？\n　──別に急がなくていいさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007840",
+   "ptr": [
+    12888
+   ],
+   "jp": "「起きてるさね？\n　外で待ってるさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007868",
+   "ptr": [
+    12948
+   ],
+   "jp": "「起きてるさね？\n　──神啓聞く余裕くらいあるだろうさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0078A4",
+   "ptr": [
+    13008
+   ],
+   "jp": "「起きてるさね？\n　今日は仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0078D0",
+   "ptr": [
+    13068
+   ],
+   "jp": "「起きてるさね？\n　皆外で待ってるさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0078F8",
+   "ptr": [
+    13128
+   ],
+   "jp": "「起きてるさね？\n　朝飯あるのかい？　いいねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:00792C",
+   "ptr": [
+    13188
+   ],
+   "jp": "「起きてるさね？\n　朝飯食ったら仕事さね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007958",
+   "ptr": [
+    13248
+   ],
+   "jp": "「起きてるさね？\n　布団あげるくらいはやってやるよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007990",
+   "ptr": [
+    13283
+   ],
+   "jp": "「起きてるさね？\n　何？　修理必要なものがある？\n　仕方ないさねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0079D8",
+   "ptr": [
+    13438
+   ],
+   "jp": "「起きてるさね？\n　三河は陸港がしっかりしてて有り難いさ。\n　仕事進むさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007A28",
+   "ptr": [
+    13588
+   ],
+   "jp": "「起きてるさね？\n　三河は自動人形の手伝いがあっていいさね。\n　仕事に専念出来るさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007A7C",
+   "ptr": [
+    13698
+   ],
+   "jp": "「起きてるさね？\n　三河は金払いよくて有り難いさねえ。\n　仕事がはかどるさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007AC8",
+   "ptr": [
+    13848
+   ],
+   "jp": "「起きてるさね？\n　堺は賑やかでいいさねえ。\n　外で仕事してると音が届いてくるさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007B1C",
+   "ptr": [
+    13998
+   ],
+   "jp": "「起きてるさね？\n　今日は堺に降りるけど、\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007B64",
+   "ptr": [
+    14108
+   ],
+   "jp": "「起きてるさね？\n　堺の倉庫を管理しないといかんのさ。\n　何処行っても仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007BBC",
+   "ptr": [
+    14258
+   ],
+   "jp": "「起きてるさね？\n　讃岐はビミョーに食が合わないというか、\n　武蔵の食堂に籠もるさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007C14",
+   "ptr": [
+    14408
+   ],
+   "jp": "「起きてるさね？\n　讃岐の空気自体は結構好きさね。\n　食がなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007C58",
+   "ptr": [
+    14518
+   ],
+   "jp": "「起きてるさね？\n　讃岐の倉庫を開けるってさ。\n　鉱物資材が結構あるんさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007CA4",
+   "ptr": [
+    14668
+   ],
+   "jp": "「起きてるさね？\n　安芸は仕事がありそうで寄越さない。\n　ビミョーにやりにくい土地さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007D00",
+   "ptr": [
+    14818
+   ],
+   "jp": "「起きてるさね？\n　安芸は旧派の土地だからか、\n　武蔵とはちと距離置いてるさねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007D58",
+   "ptr": [
+    14928
+   ],
+   "jp": "「起きてるさね？\n　安芸は浮上都市だけど、武蔵側には\n　そこらへん触れさせないんさねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007DB4",
+   "ptr": [
+    15078
+   ],
+   "jp": "「起きてるさね？\n　種子島は長銃関係が豊富さ。\n　いずれ武神用とか欲しいんだけどさあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007E10",
+   "ptr": [
+    15228
+   ],
+   "jp": "「起きてるさね？\n　種子島は技術の土地だけど、\n　インドア的でどうもさあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007E60",
+   "ptr": [
+    15338
+   ],
+   "jp": "「起きてるさね？\n　種子島は資源が多くて有り難いさ。\n　極東主体の場所でもあるしね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007EB4",
+   "ptr": [
+    15488
+   ],
+   "jp": "「起きてるさね？\n　平戸は海外名産の集まる文化の土地。\n　文明主体の機関部は仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007F10",
+   "ptr": [
+    15638
+   ],
+   "jp": "「起きてるさね？\n　平戸は食が結構合うの多くてさ。\n　外食増えるの困るんさねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007F64",
+   "ptr": [
+    15748
+   ],
+   "jp": "「起きてるさね？\n　平戸は海外の住民が多い街。\n　清武田のも結構いるさねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007FB4",
+   "ptr": [
+    15898
+   ],
+   "jp": "「起きてるさね？\n　下関は風が強い土地でさ。\n　機関部は仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:007FFC",
+   "ptr": [
+    16048
+   ],
+   "jp": "「起きてるさね？\n　下関の食は海産物主体だし三征西班牙だしで、\n　ビミョーに合わないのが難さねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008064",
+   "ptr": [
+    16158
+   ],
+   "jp": "「起きてるさね？\n　下関は交通の要所だからいろいろ船が通るさね。\n　見てるとケッコー面白いし勉強になるさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0080D0",
+   "ptr": [
+    16308
+   ],
+   "jp": "「起きてるさね？\n　英国の食事は１回目で慣れたさねえ……。\n　慣れるとこれはこれで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008124",
+   "ptr": [
+    16458
+   ],
+   "jp": "「起きてるさね？\n　英国は鉱物系の資源が豊富でいいさね。\n　艦の残骸なんかを土地が食うからなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008188",
+   "ptr": [
+    16568
+   ],
+   "jp": "「起きてるさね？\n　英国中央のコアとか、見てみたいさねえ……。\n　まあ、運が良ければサブコアは覗けるけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0081F4",
+   "ptr": [
+    16718
+   ],
+   "jp": "「起きてるさね？\n　IZUMOは安心出来ていい港さ。\n　何処もこうだといいんだけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008244",
+   "ptr": [
+    16868
+   ],
+   "jp": "「起きてるさね？\n　IZUMOでは服なんかも買わんとな。\n　意外に出費が多い……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008294",
+   "ptr": [
+    16978
+   ],
+   "jp": "「起きてるさね？\n　IZUMOでは工具類も買わんとな。\n　経費で何処まで落ちるかなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0082EC",
+   "ptr": [
+    17128
+   ],
+   "jp": "「起きてるさね？\n　見下し魔山は意外に仕事が多いさ。\n　大規模建築の仕事もあるさねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008348",
+   "ptr": [
+    17278
+   ],
+   "jp": "「起きてるさね？\n　ここは人口が少なめだから、あたし達が\n　手伝える場所は多そうさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0083A0",
+   "ptr": [
+    17388
+   ],
+   "jp": "「起きてるさね？\n　ここの防衛システムとかどうなんてんだろうさね。\n　仕事、見せて貰えないもんかねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008408",
+   "ptr": [
+    17538
+   ],
+   "jp": "「起きてるさね？\n　聖騎士は意外に面白いさ。\n　鎧とか、工業系だしね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008450",
+   "ptr": [
+    17688
+   ],
+   "jp": "「起きてるさね？\n　聖騎士はビミョーに面倒さねえ。\n　服が汚れると威厳保てないし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0084A4",
+   "ptr": [
+    17798
+   ],
+   "jp": "「起きてるさね？\n　聖騎士は鎧の整備とか始めると\n　ケッコーハマるさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0084F0",
+   "ptr": [
+    17948
+   ],
+   "jp": "「起きてるさね？\n　打撃系より組み技の方が楽だけど、\n　まあ慣れってもんさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008540",
+   "ptr": [
+    18098
+   ],
+   "jp": "「起きてるさね？\n　格闘士って言っても、面倒だから\n　朱雀パンチとか優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008590",
+   "ptr": [
+    18208
+   ],
+   "jp": "「起きてるさね？\n　格闘士は地元の道場のバイトと\n　あんま変わらないさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0085DC",
+   "ptr": [
+    18358
+   ],
+   "jp": "「起きてるさね？\n　黒魔術師……、ビミョーにキャラが\n　違う気がするさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008628",
+   "ptr": [
+    18508
+   ],
+   "jp": "「起きてるさね？\n　黒魔術師のこの格好、機械いじって\n　汚れが目立たないのは良好さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008680",
+   "ptr": [
+    18618
+   ],
+   "jp": "「起きてるさね？\n　黒魔術の射撃は、まっすぐ飛ぶのが主体だから\n　解りやすくていいさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0086DC",
+   "ptr": [
+    18768
+   ],
+   "jp": "「起きてるさね？\n　白魔術師とか、罰ゲームみたいな\n　気分さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008720",
+   "ptr": [
+    18918
+   ],
+   "jp": "「起きてるさね？\n　白魔術師はいいんだけどさ、\n　人から感謝されるのがどうもねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008778",
+   "ptr": [
+    19028
+   ],
+   "jp": "「起きてるさね？\n　白魔術師のこの格好、窓や鏡に映った自分見て\n　“遠くに来たさねえ……”と思うさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0087DC",
+   "ptr": [
+    19178
+   ],
+   "jp": "「起きてるさね？\n　巫女のバイトは久しぶりさねえ。\n　いや、バイトじゃないけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:00882C",
+   "ptr": [
+    19328
+   ],
+   "jp": "「起きてるさね？\n　この格好、アサマチみたいに着こなせれば\n　また違うんだろうけどねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008888",
+   "ptr": [
+    19438
+   ],
+   "jp": "「起きてるさね？\n　この格好で浅間神社行くと\n　アサマチの親父が喜ぶんだよなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0088DC",
+   "ptr": [
+    19588
+   ],
+   "jp": "「起きてるさね？\n　練金は非常に勉強になるさね。\n　仕事が忙しいのが残念さ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008928",
+   "ptr": [
+    19738
+   ],
+   "jp": "「起きてるさね？\n　練金は意外にハマるさねえ……。\n　仕事に関係あることばっかやってるけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008984",
+   "ptr": [
+    19848
+   ],
+   "jp": "「起きてるさね？\n　練金で身を立てる道もあるんだろうねえ……。\n　素材や触媒の代価が面倒だけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0089E4",
+   "ptr": [
+    19998
+   ],
+   "jp": "「起きてるさね？\n　……こんな格好させるもんじゃないさ。\n　誰の趣味さね一体」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008A34",
+   "ptr": [
+    20148
+   ],
+   "jp": "「起きてるさね？\n　この格好、慣れなくて困るさねえ。\n　どーしてりゃいいのさ一体」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008A88",
+   "ptr": [
+    20258
+   ],
+   "jp": "「起きてるさね？\n　喜美やアサマチみたいに、気楽に\n　こういう格好出来ればなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008ADC",
+   "ptr": [
+    20408
+   ],
+   "jp": "「起きてるさね？\n　忍者は、ケッコー機関部向きの\n　スキルが多いさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008B24",
+   "ptr": [
+    20558
+   ],
+   "jp": "「起きてるさね？\n　忍者は攻撃系じゃなきゃねえ。\n　そしたら機関部に人員組み込めるんだけどさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008B84",
+   "ptr": [
+    20668
+   ],
+   "jp": "「起きてるさね？\n　忍者は移動力は機関部向きで\n　仕事が進むさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008BC8",
+   "ptr": [
+    20803
+   ],
+   "jp": "VC011_001020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008BD8",
+   "ptr": [
+    20818
+   ],
+   "jp": "「起きてるさね？\n　工士は完全にあたしのホームさねえ。\n　今日はちょっと仕事してから行くさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008C34",
+   "ptr": [
+    20953
+   ],
+   "jp": "VC011_001030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008C44",
+   "ptr": [
+    20968
+   ],
+   "jp": "「起きてるさね？\n　工士の仕事は日払いだからさ。\n　なかなか金が貯まらない……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008C94",
+   "ptr": [
+    21063
+   ],
+   "jp": "VC011_001040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008CA4",
+   "ptr": [
+    21078
+   ],
+   "jp": "「起きてるさね？\n　工士の仕事もあるけれど、ま、今のうちは\n　総長連合の仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008CFC",
+   "ptr": [
+    21178
+   ],
+   "jp": "「起きてるさね？\n　昨夜は機関部で餅が出てさあ。\n　余ってるから迷惑だったり有り難かったりで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008D5C",
+   "ptr": [
+    21278
+   ],
+   "jp": "「起きてるさね？\n　昨夜は三十度こえたさね。\n　──ああ、機関部のこと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008DA4",
+   "ptr": [
+    21338
+   ],
+   "jp": "「起きてるさね？\n　昨夜は寒かったさねえ……。\n　ああ、外の話さ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008DE8",
+   "ptr": [
+    21438
+   ],
+   "jp": "「起きてるさね？\n　昨夜は機関部で豆の撒き合いやってさ。\n　床掃除どーすんだっつーの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008E40",
+   "ptr": [
+    21538
+   ],
+   "jp": "「起きてるさね？\n　格納庫が寒くてかなわんさ。\n　暖房入れても大扉開けば一瞬だもんさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008E98",
+   "ptr": [
+    21598
+   ],
+   "jp": "「起きてるさね？\n　雪が降ってきたってさ。\n　機関部いるとなかなか気づかなくてさあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008EF0",
+   "ptr": [
+    21698
+   ],
+   "jp": "「起きてるさね？\n　そろそろ春さね。\n　でも、こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008F38",
+   "ptr": [
+    21798
+   ],
+   "jp": "「起きてるさね？\n　建築仕事が最近は増えてさ。\n　上担当の連中が忙しそうさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008F84",
+   "ptr": [
+    21858
+   ],
+   "jp": "「起きてるさね？\n　まだまだ冷えるさねえ。\n　機関部内は暑いから切り替えが面倒さ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:008FD8",
+   "ptr": [
+    21958
+   ],
+   "jp": "「起きてるさね？\n　春になったけど、機関部は相変わらずさ。\n　こっちは仕事優先さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:009030",
+   "ptr": [
+    22058
+   ],
+   "jp": "「起きてるさね？\n　最近は住人が外出るようになったから\n　機関部の負担が減ってきたさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:009088",
+   "ptr": [
+    22118
+   ],
+   "jp": "「起きてるさね？\n　まだ機関部の出力をボイラー用に\n　回さないといかん季節さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0090DC",
+   "ptr": [
+    22218
+   ],
+   "jp": "「起きてるさね？\n　この時期は機関部も内温が安定して\n　有り難いさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:009124",
+   "ptr": [
+    22318
+   ],
+   "jp": "「起きてるさね？\n　機関部から外に出ると、春過ぎたって\n　気づく時期になったさねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:00917C",
+   "ptr": [
+    22378
+   ],
+   "jp": "「起きてるさね？\n　そろそろ生活の方でも夏向きの\n　用意をしないといかんさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0091CC",
+   "ptr": [
+    22478
+   ],
+   "jp": "「起きてるさね？\n　この時期、雨が降ると武蔵が重くなって\n　面倒なんさねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:00921C",
+   "ptr": [
+    22578
+   ],
+   "jp": "「起きてるさね？\n　雨の時期はホントに天敵さ。\n　整備が多くて時間を食う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:009268",
+   "ptr": [
+    22638
+   ],
+   "jp": "「起きてるさね？\n　梅雨と台風は、ホント、極東の\n　嫌な処さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0092AC",
+   "ptr": [
+    22738
+   ],
+   "jp": "「起きてるさね？\n　暑くなって来たから、しばらくすると\n　艦内に人が籠もって機関部の負担が増えるんさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:009314",
+   "ptr": [
+    22838
+   ],
+   "jp": "「起きてるさね？\n　夏も機関部は密室だから\n　なかなか厳しいさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:009358",
+   "ptr": [
+    22898
+   ],
+   "jp": "「起きてるさね？\n　今日は機関部で水まき。\n　少しは涼しくなるかねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0093A0",
+   "ptr": [
+    22998
+   ],
+   "jp": "「起きてるさね？\n　今日はスイカ買って行くか……。\n　あ、機関部用さね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0093E8",
+   "ptr": [
+    23098
+   ],
+   "jp": "「起きてるさね？\n　冷房器具はあんまり使用するなよ？\n　機関部の負担になるからさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:00943C",
+   "ptr": [
+    23158
+   ],
+   "jp": "「起きてるさね？\n　祭の時期さね。\n　仕事終わったら寄るかねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:009480",
+   "ptr": [
+    23258
+   ],
+   "jp": "「起きてるさね？\n　そろそろ暑さがひいてくれると有り難い。\n　機関部の負担が随分と減るしね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0094DC",
+   "ptr": [
+    23358
+   ],
+   "jp": "「起きてるさね？\n　秋物をどうするかなあ……。\n　難しい時期さね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:009520",
+   "ptr": [
+    23418
+   ],
+   "jp": "「起きてるさね？\n　機関部から出ると涼しい季節になったさねえ。\n　いい時期さ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:009570",
+   "ptr": [
+    23518
+   ],
+   "jp": "「起きてるさね？\n　寒くなってきたから機関部のボイラーも\n　開放し始めてるよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0095C0",
+   "ptr": [
+    23618
+   ],
+   "jp": "「起きてるさね？\n　そろそろ冬さねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0095EC",
+   "ptr": [
+    23678
+   ],
+   "jp": "「起きてるさね？\n　うちの艦の自然公園、紅葉だとさ。\n　帰りに見にいくかねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:009640",
+   "ptr": [
+    23778
+   ],
+   "jp": "「起きてるさね？\n　ったく、冬物どーしようか。\n　未だに思案中さね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:009684",
+   "ptr": [
+    23878
+   ],
+   "jp": "「起きてるさね？\n　冷えてきたから、今日は機関部と上を結ぶ通路の\n　拡張しなきゃいかんさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0096E0",
+   "ptr": [
+    23938
+   ],
+   "jp": "「起きてるさね？\n　寒くなってきたけど、機関部だと暑いのさコレが。\n　向こうで寝泊まり出来ればねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:009748",
+   "ptr": [
+    24038
+   ],
+   "jp": "「起きてるさね？\n　朝方、雪が見えたさ。\n　冬になってんだねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:009788",
+   "ptr": [
+    24138
+   ],
+   "jp": "「起きてるさね？\n　ここんところで企業帯からの出力要請が多くて\n　かなわんさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G011_00.bin:0097D8",
+   "ptr": [
+    24198
+   ],
+   "jp": "「起きてるさね？\n　そろそろ今年も終わりさ。\n　あっという間さねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

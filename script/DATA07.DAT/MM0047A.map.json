@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0047A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0047A.map:000020",
+   "ptr": [],
+   "jp": "新しい二人",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0047A.map:000060",
+   "ptr": [],
+   "jp": "「アルマダ海戦に勝利するため、先行して出撃を\\n　かけたナイトは敵武神に撃墜される。\\n　しかし、それを救ったのは英国から戻ってきた\\n　ナルゼだった。\\n　さあ、新型双嬢で、武蔵に向かった機鳳を\\n　追撃しろ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

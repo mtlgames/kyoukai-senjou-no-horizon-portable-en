@@ -1,0 +1,377 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_69_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:0006C4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:0006C8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:0006D4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:0006E0",
+   "ptr": [
+    308,
+    343,
+    493,
+    638,
+    708,
+    778,
+    1578
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:0006EC",
+   "ptr": [
+    323
+   ],
+   "jp": "「ようし、やはり偽物よりも本物！\n　僕の方が過去の僕よりも覚醒度が\n　高いのは当たり前だね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:000748",
+   "ptr": [
+    358
+   ],
+   "jp": "「ああ、過去の僕よ、\n　今の僕の礎となってさようなら……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:000784",
+   "ptr": [
+    438,
+    548,
+    583,
+    673,
+    743
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:000790",
+   "ptr": [
+    453
+   ],
+   "jp": "「何言ってるか解りませんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:0007B0",
+   "ptr": [
+    508
+   ],
+   "jp": "「い、いいんだよ！\n　こういうのが格好いいって事なんだから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:0007F0",
+   "ptr": [
+    563
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:000800",
+   "ptr": [
+    598
+   ],
+   "jp": "「……ああ、過去の僕よ、\n　今の僕の礎となってさようなら……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:000840",
+   "ptr": [
+    653
+   ],
+   "jp": "「くああああ！　やめて！　やめて下さい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:00086C",
+   "ptr": [
+    688
+   ],
+   "jp": "「……ローラン？\n　あなたは愛しい人、\n　銀の髪は神の光のように……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:0008B4",
+   "ptr": [
+    723
+   ],
+   "jp": "「ぬうあああ！　それ前作！　前作です！\n　やめて下さい御願いします！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:0008FC",
+   "ptr": [
+    758
+   ],
+   "jp": "「まだまだあります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:000914",
+   "ptr": [
+    793
+   ],
+   "jp": "「葵君！　葵君だな！？　供給源は！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:00093C",
+   "ptr": [
+    913
+   ],
+   "jp": "BG20_161",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:000948",
+   "ptr": [
+    1018
+   ],
+   "jp": "シェイクスピア",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:000958",
+   "ptr": [
+    1033
+   ],
+   "jp": "「ざ・ん・ね・ん・で・し・た。──と、ハイ送神」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:00098C",
+   "ptr": [
+    1153
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:00099C",
+   "ptr": [
+    1168
+   ],
+   "jp": "「さて、どうだった皆、\n　ネシンバラの戦闘シミュレータ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:0009D8",
+   "ptr": [
+    1248
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:0009E4",
+   "ptr": [
+    1263
+   ],
+   "jp": "「はい、──本物みたいに、うわごとが多かったです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:000A18",
+   "ptr": [
+    1363
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:000A20",
+   "ptr": [
+    1378
+   ],
+   "jp": "「Jud.、──馬鹿みたいに、\n　たわ言も多かったわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:000A58",
+   "ptr": [
+    1458
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:000A60",
+   "ptr": [
+    1473
+   ],
+   "jp": "「──シェイクスピアみたいに、特徴的でしたね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:000A90",
+   "ptr": [
+    1593
+   ],
+   "jp": "「うわあああ！　最後が一番ショックだ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:000ABC",
+   "ptr": [
+    1673
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_69_4_01.bin:000AC4",
+   "ptr": [
+    1688
+   ],
+   "jp": "「この御仁は複雑で御座るなー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

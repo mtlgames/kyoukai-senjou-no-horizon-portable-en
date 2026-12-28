@@ -1,0 +1,164 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A012_00_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_01.bin:00026C",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_01.bin:000270",
+   "ptr": [
+    73
+   ],
+   "jp": "BG12_223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_01.bin:00027C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_01.bin:000288",
+   "ptr": [
+    223
+   ],
+   "jp": "ev13_074",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_01.bin:000294",
+   "ptr": [
+    263
+   ],
+   "jp": "VC502_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_01.bin:0002A4",
+   "ptr": [
+    283
+   ],
+   "jp": "栄光丸艦長",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_01.bin:0002B0",
+   "ptr": [
+    298
+   ],
+   "jp": "「重量積んだ輸送艦を抜くぞ！\n　輸送艦が武蔵に姫を降ろすまでに接近し、\n　流体砲を叩き込む！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_01.bin:000310",
+   "ptr": [
+    328
+   ],
+   "jp": "BG13_076_078",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_01.bin:000320",
+   "ptr": [
+    488
+   ],
+   "jp": "VC015_000580",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_01.bin:000330",
+   "ptr": [
+    508,
+    558
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_01.bin:000338",
+   "ptr": [
+    523
+   ],
+   "jp": "「行かせぬで御座るよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_01.bin:000354",
+   "ptr": [
+    538
+   ],
+   "jp": "VC015_000590",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A012_00_0_01.bin:000364",
+   "ptr": [
+    573
+   ],
+   "jp": "「――結べ、蜻蛉切！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

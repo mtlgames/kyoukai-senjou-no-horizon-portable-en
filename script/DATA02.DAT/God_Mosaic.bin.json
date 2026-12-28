@@ -1,0 +1,92 @@
+{
+ "sources": [
+  "DATA02.DAT/God_Mosaic.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/God_Mosaic.bin:0001FC",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/God_Mosaic.bin:000204",
+   "ptr": [
+    93
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/God_Mosaic.bin:000210",
+   "ptr": [
+    268,
+    458
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/God_Mosaic.bin:000218",
+   "ptr": [
+    283
+   ],
+   "jp": "「じゃ、ちょっと俺が本気出すとするか！\n　覚悟しろよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/God_Mosaic.bin:000254",
+   "ptr": [
+    323
+   ],
+   "jp": "Tn001_20b",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/God_Mosaic.bin:000260",
+   "ptr": [
+    378
+   ],
+   "jp": "Tn001_20a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/God_Mosaic.bin:00026C",
+   "ptr": [
+    473
+   ],
+   "jp": "↑　　　　　　　ゴッドモザイク！！　　　↑\n↑修正案１　　　　　　　　　　　　　　　↑修正案２\n　　（×ボタンでメッセージウィンドウ消せます）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

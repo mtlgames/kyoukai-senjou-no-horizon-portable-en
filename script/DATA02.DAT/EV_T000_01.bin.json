@@ -1,0 +1,252 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_T000_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:0002A0",
+   "ptr": [
+    38,
+    73,
+    108,
+    143,
+    178,
+    213,
+    248,
+    283,
+    318,
+    353,
+    388,
+    423,
+    458,
+    493,
+    528,
+    563,
+    598,
+    633
+   ],
+   "jp": "システム",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:0002AC",
+   "ptr": [
+    53
+   ],
+   "jp": "●装備について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:0002BC",
+   "ptr": [
+    88
+   ],
+   "jp": "『所持品』では、\nキャラクター各人の武器・防具・アイテムの所持や、\n武器・防具に『スキル』を当てはめる事が出来ます。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:000330",
+   "ptr": [
+    123
+   ],
+   "jp": "●スキルとは\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:000340",
+   "ptr": [
+    158
+   ],
+   "jp": "『スキル』とは、各キャラクターが所持する様々な\n技能の事で、キャラクター固有のパーソナル・スキルと\nスタイル依存のスタイル・スキルがあります。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:0003D0",
+   "ptr": [
+    193
+   ],
+   "jp": "●スキルを当てはめる方法について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:0003F4",
+   "ptr": [
+    228
+   ],
+   "jp": "武器・防具には、『スロット』と呼ばれるスキルを\n当てはめる枠が存在します。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:000440",
+   "ptr": [
+    263
+   ],
+   "jp": "スロットには、『ＨＳＰ』『ＳＰ』『Ｃｏ』\n『Ｆｒｅｅ』の４種類が存在します。\nこれより、各スロットの説明をします。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:0004B4",
+   "ptr": [
+    298
+   ],
+   "jp": "『ＨＳＰスロット』\nＨＳＰターンでのみ使用可能なスロットです。\nパッシブ系以外のスキルが入れられます。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:00051C",
+   "ptr": [
+    333
+   ],
+   "jp": "『ＳＰスロット』\nＳＰ、ＨＳＰターンでのみ使用可能なスロットです。\nＨＳＰスキルとパッシブ系のスキルは入れられません。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:000594",
+   "ptr": [
+    368
+   ],
+   "jp": "『Ｃｏスロット』\nあらゆるターンで使用可能なスロットですが、ＨＳＰ、\nＳＰスキル、パッシブ系のスキルは入れられません。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:00060C",
+   "ptr": [
+    403
+   ],
+   "jp": "『Ｆｒｅｅスロット』\n一部のＦｒｅｅ対応スキルのみが入れられます。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:000650",
+   "ptr": [
+    438
+   ],
+   "jp": "●必須スキルとは\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:000664",
+   "ptr": [
+    473
+   ],
+   "jp": "ほとんどの武器には、はめる事が義務付けられた\n『必須スキル』と呼ばれる赤いスロットがあります。\n例：『極東槍』に於けるスキル『突く』等。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:0006EC",
+   "ptr": [
+    508
+   ],
+   "jp": "『必須スキル』を獲得しない限り、その武器を\n装備する事は出来ません。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:000734",
+   "ptr": [
+    543
+   ],
+   "jp": "各武器防具に設定されている『必須スキル』は\n所持品画面の詳細(□ボタン)により確認できます。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:000790",
+   "ptr": [
+    578
+   ],
+   "jp": "●倉庫(武蔵)の利用方法について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:0007B0",
+   "ptr": [
+    613
+   ],
+   "jp": "倉庫(武蔵)は、各人が持ちきれなくなったアイテムの\n置き場所としての役割を持ちます。\n但し、ミッションに派遣中は活用出来ません。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_01.bin:000830",
+   "ptr": [
+    648
+   ],
+   "jp": "購買に於いて、倉庫(武蔵)から直接アイテムの売買が\n可能です。\n※武蔵ランクにより、入れられる最大量が変化します。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

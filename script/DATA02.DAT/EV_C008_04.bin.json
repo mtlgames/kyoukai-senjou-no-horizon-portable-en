@@ -1,0 +1,309 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C008_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:0005E4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:0005E8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_264",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:0005F4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:000600",
+   "ptr": [
+    303,
+    373,
+    408,
+    498,
+    1013,
+    1123,
+    1213,
+    1283,
+    1338
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:000604",
+   "ptr": [
+    318
+   ],
+   "jp": "「あ、ガ、ガっちゃん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:00061C",
+   "ptr": [
+    338,
+    443,
+    1068,
+    1178,
+    1248,
+    1373,
+    1428
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:000624",
+   "ptr": [
+    353
+   ],
+   "jp": "「ほいほーい。どーしたのベルりん。\n　奥多摩の方に急いでるけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:000668",
+   "ptr": [
+    388
+   ],
+   "jp": "「う、うん、これから、\n　奥多摩の“鈴の湯”で御仕事、だから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:0006A8",
+   "ptr": [
+    423
+   ],
+   "jp": "「え、ええと、荷物、持ってって貰え、る？\n　お金、払う、から」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:0006E8",
+   "ptr": [
+    458
+   ],
+   "jp": "「んー。じゃあ乗ってっちゃおっか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:00070C",
+   "ptr": [
+    513
+   ],
+   "jp": "「──え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:00071C",
+   "ptr": [
+    528
+   ],
+   "jp": "SE225a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:000724",
+   "ptr": [
+    653
+   ],
+   "jp": "SE196",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:00072C",
+   "ptr": [
+    688
+   ],
+   "jp": "BG13_319",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:000738",
+   "ptr": [
+    1028
+   ],
+   "jp": "「うわ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:000748",
+   "ptr": [
+    1083
+   ],
+   "jp": "「おおう、いい反応。\n　──どっから下入る？\n　横からそのまま縦町行っちゃう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:000798",
+   "ptr": [
+    1138
+   ],
+   "jp": "「え、ええと、──浅間神社！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:0007B8",
+   "ptr": [
+    1193
+   ],
+   "jp": "「浅間の二階でいいかな。じゃ、行くよん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:0007E4",
+   "ptr": [
+    1228
+   ],
+   "jp": "「あ、御願い。\n　──でも、あの、ガっちゃん、\n　いつもこんな、感、じ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:000830",
+   "ptr": [
+    1263
+   ],
+   "jp": "「あ、ベルりん、前の箒からこっち、\n　乗ってなかったっけ。──どう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:000878",
+   "ptr": [
+    1298
+   ],
+   "jp": "「ん……。柔らかい、感、じ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:000898",
+   "ptr": [
+    1353
+   ],
+   "jp": "「……ク、クッションじゃ、ない、よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:0008C0",
+   "ptr": [
+    1388
+   ],
+   "jp": "「りょーかいりょーかい。\n　──あ、御代は御風呂一回でいいから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_04.bin:000904",
+   "ptr": [
+    1443
+   ],
+   "jp": "「──いつもこういう荷物だと嬉しいなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

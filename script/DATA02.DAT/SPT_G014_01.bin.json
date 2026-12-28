@@ -1,0 +1,1853 @@
+{
+ "sources": [
+  "DATA02.DAT/SPT_G014_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0020D8",
+   "ptr": [
+    1743,
+    1818,
+    1923,
+    1998,
+    2048,
+    2263,
+    2353,
+    2428,
+    2518,
+    2568,
+    2768,
+    2858,
+    2933,
+    3023,
+    3088,
+    3288,
+    3363,
+    3438,
+    3513,
+    3578,
+    3793,
+    3883,
+    3958,
+    4033,
+    4098,
+    4273,
+    4333,
+    4393,
+    4468,
+    4558,
+    4618,
+    4693,
+    4783,
+    4833,
+    5018,
+    5078,
+    5138,
+    5213,
+    5263,
+    5478,
+    5538,
+    5613,
+    5688,
+    5753,
+    5953,
+    6208,
+    6258,
+    6473,
+    6728,
+    6778,
+    6993,
+    7248,
+    7298,
+    7458,
+    7518,
+    7578,
+    7653,
+    7718,
+    7843,
+    7903,
+    7963,
+    8023,
+    8083,
+    8143,
+    8203,
+    8263,
+    8323,
+    8358
+   ],
+   "jp": "VC014_002180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0020E8",
+   "ptr": [
+    1758
+   ],
+   "jp": "「お疲れ様でした。\n　あ、ホライゾン、これどうぞ。\n　今日の分の報告書です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002134",
+   "ptr": [
+    1773
+   ],
+   "jp": "「ホライゾンの仕事内容についても\n　書いてありますから日記代わりにでも」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002180",
+   "ptr": [
+    1833
+   ],
+   "jp": "「お疲れ様でした。\n　ホライゾン、少しいいですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0021B8",
+   "ptr": [
+    1848
+   ],
+   "jp": "「ハードポイントパーツからの加護情報に\n　調整を入れたいので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0021F8",
+   "ptr": [
+    1863,
+    3608,
+    5293,
+    5718,
+    7683
+   ],
+   "jp": "VC014_002040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002208",
+   "ptr": [
+    1878
+   ],
+   "jp": "「──あ、はい、大丈夫です。\n　これで元通りです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:00223C",
+   "ptr": [
+    1938
+   ],
+   "jp": "「お疲れ様でした。\n　ホライゾン、夕食はどうします？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002274",
+   "ptr": [
+    1953
+   ],
+   "jp": "「青雷亭ですか？\n　じゃあ私も一緒に行きます。\n　明日の分もちょっと頼みたいので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0022C8",
+   "ptr": [
+    2013
+   ],
+   "jp": "「お疲れ様でした。\n　ホライゾン、眠いですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0022FC",
+   "ptr": [
+    2028
+   ],
+   "jp": "「ちょっと内部の最適化があるのかもしれませんね。\n　休んでいてもいいですよ。ここにいますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:00235C",
+   "ptr": [
+    2063
+   ],
+   "jp": "「お疲れ様でした。\n　ホライゾン、今夜はどうします？\n　明日の予習で徹夜ですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0023B0",
+   "ptr": [
+    2078,
+    2458
+   ],
+   "jp": "VC014_002020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0023C0",
+   "ptr": [
+    2093
+   ],
+   "jp": "「だったら、後で夜食を持っていきますね。\n　青雷亭で何か作っていきますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002410",
+   "ptr": [
+    2278
+   ],
+   "jp": "「お疲れ様でした。\n　あ、鈴さん、飲み物どうぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002444",
+   "ptr": [
+    2293,
+    3053,
+    3543,
+    4063,
+    4498,
+    6288,
+    6808
+   ],
+   "jp": "VC014_002010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002454",
+   "ptr": [
+    2308
+   ],
+   "jp": "「──ええ、鈴さんの湯屋から届けて貰いました。\n　やっぱり、これですよねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0024A4",
+   "ptr": [
+    2368,
+    5768
+   ],
+   "jp": "「お疲れ様でした」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0024B8",
+   "ptr": [
+    2383
+   ],
+   "jp": "「鈴さん、制服に髪が。\n　おおう、長いし綺麗な……。\n　私のじゃないんですねまたコレが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002510",
+   "ptr": [
+    2443
+   ],
+   "jp": "「お疲れ様でした。\n　あ、鈴さん、夕食はどうします？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002548",
+   "ptr": [
+    2473
+   ],
+   "jp": "「だったらうちではどうです？\n　今日、父さんが会合でして」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002584",
+   "ptr": [
+    2533
+   ],
+   "jp": "「お疲れ様でした。\n　鈴さん、これから仕事ですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0025BC",
+   "ptr": [
+    2548
+   ],
+   "jp": "「じゃあ、後でいろいろと湯屋関係の術式を\n　持っていきますから。\n　そろそろ幾つかが入れ替えの時期ですしね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002628",
+   "ptr": [
+    2583
+   ],
+   "jp": "「お疲れ様でした。\n　鈴さん、これからどうします？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002660",
+   "ptr": [
+    2598
+   ],
+   "jp": "「家帰っても一人だったら、\n　うちに来て神啓番組出ませんか？\n　ええ、見るんじゃなくて出るんです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0026C4",
+   "ptr": [
+    2783
+   ],
+   "jp": "「お疲れ様でした。\n　あ、ミト、今夜はどうします？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0026FC",
+   "ptr": [
+    2798,
+    2963,
+    4723
+   ],
+   "jp": "VC014_001970",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:00270C",
+   "ptr": [
+    2813
+   ],
+   "jp": "「え？　大丈夫ですって、皆で押しかけたり\n　しませんって。\n　ええ、後ろの人達は無視して下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:00276C",
+   "ptr": [
+    2873
+   ],
+   "jp": "「お疲れ様でした。\n　ミト、これからちょっと作戦会議、いいですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0027B4",
+   "ptr": [
+    2888
+   ],
+   "jp": "「次のステージでどうするか、という事で。\n　ええ、いろいろと案がありまして……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002808",
+   "ptr": [
+    2948
+   ],
+   "jp": "「お疲れ様でした。\n　あ、ミト、父さんが先日の肉料理で\n　御礼が言いたいって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002858",
+   "ptr": [
+    2978
+   ],
+   "jp": "「──え？　あ、さすがにライブじゃないです。\n　通神文で」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002894",
+   "ptr": [
+    3038
+   ],
+   "jp": "「お疲れ様でした。\n　ミト、ビミョーに疲れてますけど、\n　眠いんだったら寝てても大丈夫ですよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0028F4",
+   "ptr": [
+    3068
+   ],
+   "jp": "「ええ、浅間神社代表がいるわけですから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002920",
+   "ptr": [
+    3103
+   ],
+   "jp": "「お疲れ様でした。\n　ミト、これからミトの御店、行けますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002960",
+   "ptr": [
+    3118
+   ],
+   "jp": "「はい、ちょっと、洋風の料理を\n　体験したいなあ、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002998",
+   "ptr": [
+    3303
+   ],
+   "jp": "「お疲れ様でした。\n　喜美、これからうちに来ますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0029D0",
+   "ptr": [
+    3318
+   ],
+   "jp": "「契約関係の設定変更、やっておきたいので。\n　その後、食事も出来ますよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002A1C",
+   "ptr": [
+    3378
+   ],
+   "jp": "「お疲れ様でした。\n　喜美、あとで皆連れて、艦首側に行きましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002A60",
+   "ptr": [
+    3393
+   ],
+   "jp": "「今日は星の流れがいい日なので。\n　ええ、喜美の舞があれば星も喜びますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002AB0",
+   "ptr": [
+    3453
+   ],
+   "jp": "「お疲れ様でした。\n　喜美、今日はこれからどうします？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002AEC",
+   "ptr": [
+    3468
+   ],
+   "jp": "「図書室でバイトなら、私も行きます。\n　ちょっと裁縫や音楽関係の資料を\n　調べたくて……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002B48",
+   "ptr": [
+    3528
+   ],
+   "jp": "「お疲れ様でした。\n　喜美、さっきから何です？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002B7C",
+   "ptr": [
+    3558
+   ],
+   "jp": "「──ええ、髪の匂いでしたら、\n　泉に入れてる果物や葉のおかげですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002BC4",
+   "ptr": [
+    3593
+   ],
+   "jp": "「お疲れ様でした。\n　ねえ喜美、夕食は青雷亭、行けますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002C04",
+   "ptr": [
+    3623
+   ],
+   "jp": "「あ、多摩のじゃなくて、そっちの。\n　行けますか。──お土産つき？　おおう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002C54",
+   "ptr": [
+    3808
+   ],
+   "jp": "「お疲れ様でした。\n　あ、トーリ君、また服が歪んでます\n　こっち来て下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002CA0",
+   "ptr": [
+    3823
+   ],
+   "jp": "VC014_001990",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002CB0",
+   "ptr": [
+    3838
+   ],
+   "jp": "「はいはいはい、\n　別にすぐ脱ぐとか、関係ないですから。\n　ええ、そーいうものじゃないんで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002D0C",
+   "ptr": [
+    3898
+   ],
+   "jp": "「お疲れ様でした。\n　トーリ君、夕食どうします？\n　携帯食持って出陣？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002D54",
+   "ptr": [
+    3913
+   ],
+   "jp": "「──つまり明日の朝、私が番屋に朝食持って\n　行く必要があるわけですね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002DA0",
+   "ptr": [
+    3973
+   ],
+   "jp": "「お疲れ様でした。\n　──って、トーリ君、寝てますか？\n　あー、もうしょうがないというか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002E00",
+   "ptr": [
+    3988
+   ],
+   "jp": "「さすがに運べませんし、ついていて\n　あげるしかないですね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002E44",
+   "ptr": [
+    4048
+   ],
+   "jp": "「お疲れ様でした。\n　トーリ君、洗濯するものあったら出して下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002E88",
+   "ptr": [
+    4078
+   ],
+   "jp": "「ええ、どうせこれから女装とか全裸で\n　街に出ると思うので。ついでです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002ED4",
+   "ptr": [
+    4113
+   ],
+   "jp": "「お疲れ様でした。\n　トーリ君、明日の用意、出来てますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002F14",
+   "ptr": [
+    4128
+   ],
+   "jp": "VC014_002000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002F24",
+   "ptr": [
+    4143
+   ],
+   "jp": "「いえ、教導院に置きっぱなしじゃなくて。\n　テストもあるんだから……、あー、今度は\n　表示枠のデータ、貸しませんよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002F9C",
+   "ptr": [
+    4288
+   ],
+   "jp": "「お疲れ様でした。\n　今日は一緒に帰りましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:002FD0",
+   "ptr": [
+    4348
+   ],
+   "jp": "「お疲れ様でした。\n　今日は……、え？\n　あ、一緒に？　ええ、帰ります帰ります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003020",
+   "ptr": [
+    4408
+   ],
+   "jp": "「お疲れ様でした。\n　今日は途中まで一緒に帰りですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003058",
+   "ptr": [
+    4423
+   ],
+   "jp": "「私の方、番屋に……、ええ、朝方の騒動の\n　証印出しに行かないと駄目なので。\n　──一緒に来ますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0030C0",
+   "ptr": [
+    4483
+   ],
+   "jp": "「お疲れ様でした。\n　今日は神啓の番組の収録です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0030F4",
+   "ptr": [
+    4513
+   ],
+   "jp": "「ええ、トーリ君も、です。\n　何故にこうなったのか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003130",
+   "ptr": [
+    4573
+   ],
+   "jp": "「お疲れ様でした。\n　今日はうちで皆、夕食ですか？\n　下の屋台街、まだ開いてますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003188",
+   "ptr": [
+    4633
+   ],
+   "jp": "「お疲れ様でした。\n　今日は帰りながらでいいから、ちょっと\n　試作した加護を試して貰えませんか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0031EC",
+   "ptr": [
+    4648
+   ],
+   "jp": "「専用で組んだから詰めるにはその方法しかなくて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003220",
+   "ptr": [
+    4708
+   ],
+   "jp": "「お疲れ様でした。\n　今日はこれから、記録映像を浅間神社で\n　まとめないといけないんですよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003280",
+   "ptr": [
+    4738
+   ],
+   "jp": "「……え？　手伝ってくれるんですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0032A8",
+   "ptr": [
+    4798
+   ],
+   "jp": "「お疲れ様でした。\n　今日はこれから浅間神社を中心とした防犯関係の\n　組み替えなど行う予定です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003308",
+   "ptr": [
+    4813
+   ],
+   "jp": "「皆、下手な外出は避けて下さいね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003330",
+   "ptr": [
+    4848
+   ],
+   "jp": "「お疲れ様でした。\n　途中まで、一緒に帰りませんか？\n　ええ、途中まででも充分です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003384",
+   "ptr": [
+    5033
+   ],
+   "jp": "「お疲れ様でした。\n　ホライゾン、今夜はどうします？\n　付き合いますよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0033D0",
+   "ptr": [
+    5093
+   ],
+   "jp": "「お疲れ様でした。\n　ホライゾン、今日の夕食、うちに来ますか？\n　まだまだ知らない御料理、ありますよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:00343C",
+   "ptr": [
+    5153
+   ],
+   "jp": "「お疲れ様でした。\n　ホライゾンは、これからどうします？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003478",
+   "ptr": [
+    5168
+   ],
+   "jp": "「──うちで禊祓したい？\n　ああ、自動人形用の禊祓コースですね。\n　大丈夫ですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0034CC",
+   "ptr": [
+    5228
+   ],
+   "jp": "「お疲れ様でした。\n　ホライゾン、これから、青雷亭に\n　行きませんか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003514",
+   "ptr": [
+    5243
+   ],
+   "jp": "「調理の方、見せたいものがありますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003540",
+   "ptr": [
+    5278
+   ],
+   "jp": "「お疲れ様でした。\n　ホライゾン、これからどうします？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:00357C",
+   "ptr": [
+    5308
+   ],
+   "jp": "「あ、そう真剣に考えないで。\n　皆で夕食しながら、というのもありですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0035C8",
+   "ptr": [
+    5493
+   ],
+   "jp": "「お疲れ様でした。\n　鈴さん、今夜はそちらに行っていいですか？\n　ちょっと相談したいことがありまして……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003634",
+   "ptr": [
+    5553
+   ],
+   "jp": "「お疲れ様でした。\n　鈴さんの御両親、今日は会合ですよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003670",
+   "ptr": [
+    5568
+   ],
+   "jp": "「夕食、うちに来ますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:00368C",
+   "ptr": [
+    5628
+   ],
+   "jp": "「お疲れ様でした。\n　鈴さん、今日は鈴さんの家の湯屋、\n　お休みでしたよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0036D8",
+   "ptr": [
+    5643
+   ],
+   "jp": "「うちで禊祓していきますか？\n　そのまま夕食もでますけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003714",
+   "ptr": [
+    5703
+   ],
+   "jp": "「お疲れ様でした。\n　鈴さん、これから夕食に青雷亭行きませんか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003758",
+   "ptr": [
+    5733
+   ],
+   "jp": "「あ、家で、というなら、軽く立ち寄りで。\n　今日は新しい御菓子を出してるそうなんで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0037B0",
+   "ptr": [
+    5783
+   ],
+   "jp": "「鈴さん、ちょっと新曲の練習、聴いて貰えます？\n　ビミョーに音の合わせが悪いような箇所が\n　ありまして……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:00381C",
+   "ptr": [
+    5968
+   ],
+   "jp": "「お疲れ様でした。\n　喜美、今夜はそちらに行っていいですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:00385C",
+   "ptr": [
+    5983
+   ],
+   "jp": "「うーん、何か気分的にお泊まり会というか。\n　ちょっといろいろ変化が欲しいというか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0038B4",
+   "ptr": [
+    6028
+   ],
+   "jp": "VC014_002190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0038C4",
+   "ptr": [
+    6043
+   ],
+   "jp": "「あ、喜美、もう寝ましたね？\n　……喜美は寝ると抱き癖でしがみついて\n　くるから、間に毛布を置いて……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:00392C",
+   "ptr": [
+    6058
+   ],
+   "jp": "VC014_002200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:00393C",
+   "ptr": [
+    6073
+   ],
+   "jp": "「大体翌朝、無駄になってますけどね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003964",
+   "ptr": [
+    6118
+   ],
+   "jp": "VC014_002210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003974",
+   "ptr": [
+    6133
+   ],
+   "jp": "「……？　喜美、眠れないんですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:00399C",
+   "ptr": [
+    6148
+   ],
+   "jp": "VC014_002220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0039AC",
+   "ptr": [
+    6163
+   ],
+   "jp": "「大丈夫ですよ。\n　昔みたいなことがあっても、\n　私達でどーにか出来ますから。ええ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003A00",
+   "ptr": [
+    6223
+   ],
+   "jp": "「お疲れ様でした。\n　喜美、これから夕食にうちに来ませんか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003A40",
+   "ptr": [
+    6238
+   ],
+   "jp": "「ちょっといろいろ余っちゃって……。\n　何でしたらお泊まりオッケーですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003A90",
+   "ptr": [
+    6273
+   ],
+   "jp": "「お疲れ様でした。\n　喜美、これから新曲の練習しませんか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003AD0",
+   "ptr": [
+    6303
+   ],
+   "jp": "「ええ、ミトも。\n　倉の方の楽器も見てみたいし、忙しい\n　夜になりそうですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003B20",
+   "ptr": [
+    6488
+   ],
+   "jp": "「お疲れ様でした。\n　ミト、今夜はそちらに行っていいですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003B60",
+   "ptr": [
+    6503
+   ],
+   "jp": "「ちょっと屋敷の加護関係の調整とか。\n　なかなか時間がありませんで……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003BAC",
+   "ptr": [
+    6548
+   ],
+   "jp": "VC014_002230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003BBC",
+   "ptr": [
+    6563
+   ],
+   "jp": "「あ、ミト、もう寝ましたか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003BDC",
+   "ptr": [
+    6578
+   ],
+   "jp": "VC014_002240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003BEC",
+   "ptr": [
+    6593
+   ],
+   "jp": "「……始めは横向き寝なのに、段々と\n　俯せや箱座りになったりするから\n　不思議ですよねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003C4C",
+   "ptr": [
+    6638
+   ],
+   "jp": "VC014_002250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003C5C",
+   "ptr": [
+    6653
+   ],
+   "jp": "「……？　ミト、眠ってますね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003C80",
+   "ptr": [
+    6668
+   ],
+   "jp": "VC014_002260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003C90",
+   "ptr": [
+    6683
+   ],
+   "jp": "「眠るの早いしガチ寝なんですけど、たまに\n　夢見の影響か、クンクンしたり甘噛みしてくるのは\n　どーにかなりませんかねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003D0C",
+   "ptr": [
+    6743
+   ],
+   "jp": "「お疲れ様でした。\n　ミト、これからうちに来ませんか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003D48",
+   "ptr": [
+    6758
+   ],
+   "jp": "「父さんがお肉を量間違って買ってきて……。\n　ええ、なるべく今夜中に」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003D90",
+   "ptr": [
+    6793
+   ],
+   "jp": "「お疲れ様でした。\n　ミト、これから新曲の練習しませんか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003DD0",
+   "ptr": [
+    6823
+   ],
+   "jp": "「ええ、喜美も。\n　ライブラリから旧譜も出してみたいですし、\n　やること大盛りですよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003E28",
+   "ptr": [
+    7008
+   ],
+   "jp": "「お疲れ様でした。\n　トーリ君、今夜はそちらに行っていいですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003E6C",
+   "ptr": [
+    7023
+   ],
+   "jp": "「ちょっと葵家全体の加護関係の調整とか。\n　いろいろある家ですからねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003EBC",
+   "ptr": [
+    7068
+   ],
+   "jp": "VC014_002270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003ECC",
+   "ptr": [
+    7083
+   ],
+   "jp": "「あ、トーリ君、……って何寝てるんですか！\n　ここ、私の部屋ですよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003F14",
+   "ptr": [
+    7098
+   ],
+   "jp": "VC014_002280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003F24",
+   "ptr": [
+    7113
+   ],
+   "jp": "「あー……、マジ寝になってますけど、\n　どーしたものですかコレ。\n　先に言ってくれば良かったのに……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003F8C",
+   "ptr": [
+    7158
+   ],
+   "jp": "VC014_002290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003F9C",
+   "ptr": [
+    7173
+   ],
+   "jp": "「……？　トーリ君、眠ってますか？\n」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003FC4",
+   "ptr": [
+    7188
+   ],
+   "jp": "VC014_002300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:003FD4",
+   "ptr": [
+    7203
+   ],
+   "jp": "「ふふ、眠ってるときはおとなしいから、\n　普通の男の子なんですけどね……。\n　──あまり、無理しちゃ駄目ですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:004048",
+   "ptr": [
+    7263,
+    7313
+   ],
+   "jp": "「お疲れ様でした。\n　トーリ君、これからうちに来ますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:004084",
+   "ptr": [
+    7278
+   ],
+   "jp": "「父さんが、ええ、トーリ君用の巫女服を。\n　私としてはあまり関与したくないですけど、\n　とりあえず更衣室として私の部屋を貸しますので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:00410C",
+   "ptr": [
+    7328
+   ],
+   "jp": "「今日、喜美はミトと工房入ってますし、\n　喜美から頼まれてるので。\n　え、えーと、……明日の朝御飯まで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:004174",
+   "ptr": [
+    7473
+   ],
+   "jp": "「お疲れ様でした。\n　さて、今夜はどうします？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0041A8",
+   "ptr": [
+    7533
+   ],
+   "jp": "「お疲れ様でした。\n　今日の夕食、うちに来ますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0041E0",
+   "ptr": [
+    7593
+   ],
+   "jp": "「お疲れ様でした。\n　今日はどうします？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:00420C",
+   "ptr": [
+    7608
+   ],
+   "jp": "「うち、父さんが会合なので、\n　いて貰えると御夕飯など\n　嬉しいんですが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:00425C",
+   "ptr": [
+    7668
+   ],
+   "jp": "「お疲れ様でした。\n　これから、そちらに行って\n　いいですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:00429C",
+   "ptr": [
+    7698
+   ],
+   "jp": "「あ、ほら、御夕飯とか、\n　契約関係の更新とか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0042D4",
+   "ptr": [
+    7733
+   ],
+   "jp": "「お疲れ様でした。\n　これからどうします？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:004304",
+   "ptr": [
+    7748
+   ],
+   "jp": "「しばらく時間潰しながら決める、\n　というのもありですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:004344",
+   "ptr": [
+    7858
+   ],
+   "jp": "「お疲れ様でした。\n　また明日」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:004368",
+   "ptr": [
+    7918
+   ],
+   "jp": "「お疲れ様でした。\n　明かりのある内に帰った方がいいですよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0043A8",
+   "ptr": [
+    7978
+   ],
+   "jp": "「お疲れ様でした。\n　こちらは各所の点検ですね。\n　急いで回らないと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0043F0",
+   "ptr": [
+    8038
+   ],
+   "jp": "「お疲れ様でした。\n　皆、まっすぐ帰った方がいいですよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:00442C",
+   "ptr": [
+    8098
+   ],
+   "jp": "「お疲れ様でした。\n　こっちは青雷亭に寄って\n　父さんの頼みを叶えて来ないと……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:004480",
+   "ptr": [
+    8158
+   ],
+   "jp": "「お疲れ様でした。\n　皆これから……、うちに来る？\n　何で？　……ああ、まあ、それなら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0044D8",
+   "ptr": [
+    8218
+   ],
+   "jp": "「お疲れ様でした。\n　女性陣、うちの泉が今日は空いてますよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:004518",
+   "ptr": [
+    8278
+   ],
+   "jp": "「お疲れ様でした。\n　地脈の流れもいいようですし、\n　今夜は月が綺麗でしょうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:004568",
+   "ptr": [
+    8338
+   ],
+   "jp": "「お疲れ様でした。\n　後で見回り中に逢ったら宜しくお願いします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G014_01.bin:0045AC",
+   "ptr": [
+    8373
+   ],
+   "jp": "「お疲れ様でした。\n　今日は神啓の番組もありますし、\n　いろいろ楽しみな夜ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

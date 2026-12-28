@@ -1,0 +1,332 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C001_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:000564",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:000568",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:000574",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:000580",
+   "ptr": [
+    303,
+    408,
+    893,
+    1023,
+    1058,
+    1188,
+    1318
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:000588",
+   "ptr": [
+    318
+   ],
+   "jp": "「おーい、浅間。\n　ホライゾンと姉ちゃんとネイト連れてきたから、\n　契約の更新とか頼むわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:0005E4",
+   "ptr": [
+    338,
+    373,
+    463,
+    613,
+    703,
+    1283
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:0005EC",
+   "ptr": [
+    353
+   ],
+   "jp": "「あ、はい。\n　四人とも私担当になっちゃってますからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:000628",
+   "ptr": [
+    388
+   ],
+   "jp": "「──でもトーリ君の方、\n　毎日調整を掛けてはいますけど、\n　あまり変なことしないで下さいね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:000688",
+   "ptr": [
+    423
+   ],
+   "jp": "「……オメエ、\n　俺の夜のお楽しみを変な事呼ばわりとは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:0006C4",
+   "ptr": [
+    478
+   ],
+   "jp": "「そ、そういうことじゃありません……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:0006F0",
+   "ptr": [
+    558,
+    648,
+    1153
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:0006F8",
+   "ptr": [
+    573
+   ],
+   "jp": "「フフ、最近はプラモ作りよねえ。\n　接着剤無しだから私も匂い気にしないし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:000744",
+   "ptr": [
+    628
+   ],
+   "jp": "「……え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:000754",
+   "ptr": [
+    663
+   ],
+   "jp": "「あらあら、浅間、──何だと思ったの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:00077C",
+   "ptr": [
+    718
+   ],
+   "jp": "「い、いや、変なことじゃないですよーう？\n　そういうことじゃないですよーう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:0007CC",
+   "ptr": [
+    858
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:0007DC",
+   "ptr": [
+    873
+   ],
+   "jp": "「ええと、──我が王の方、時間掛かりますの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:00080C",
+   "ptr": [
+    908
+   ],
+   "jp": "「んー……。書類関係とかは浅間任せだから、\n　俺は待ってたり、要望言ったりする係」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:000860",
+   "ptr": [
+    988
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:00086C",
+   "ptr": [
+    1003
+   ],
+   "jp": "「……完全に役立たずですねトーリ様、\n　もうちょっと何とかなりませんか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:0008B8",
+   "ptr": [
+    1038
+   ],
+   "jp": "「そう言われてもなー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:0008D4",
+   "ptr": [
+    1073
+   ],
+   "jp": "「ま、とりあえず欧州方面回って新体制って感じだ。\n　俺の準備の方、頼むわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:000920",
+   "ptr": [
+    1168
+   ],
+   "jp": "「フフ、“俺の”って、随分としっかりしたもんねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:000954",
+   "ptr": [
+    1203
+   ],
+   "jp": "「んー……。\n　あんまし自覚ねえけど、そういうもんなのかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:000994",
+   "ptr": [
+    1298
+   ],
+   "jp": "「まあ、無い分は、こっちでフォローしますから。\n　……じゃあ皆、更新や内容の調整の方、\n　進めましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_01.bin:000A00",
+   "ptr": [
+    1333
+   ],
+   "jp": "「Jud.、無理してくのが無理にならないよう、\n　──ちょっと頼むわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

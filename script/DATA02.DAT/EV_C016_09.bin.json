@@ -1,0 +1,400 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C016_09.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000728",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:00072C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG00_001_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000738",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000744",
+   "ptr": [
+    303,
+    373,
+    1228,
+    1643,
+    1773
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000748",
+   "ptr": [
+    318
+   ],
+   "jp": "「トーリ君と、ホライゾン、通算レベル、\n　１００単位とか、どーとか、で」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000794",
+   "ptr": [
+    338,
+    1738
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:0007A0",
+   "ptr": [
+    353
+   ],
+   "jp": "「おや、もうそんなことになりましたか。\n　鈴様がお祝いして下さいますので？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:0007F0",
+   "ptr": [
+    388
+   ],
+   "jp": "「ん。うち、大丈夫だか、ら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000810",
+   "ptr": [
+    468,
+    1453
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000820",
+   "ptr": [
+    483
+   ],
+   "jp": "「でも、流石に鈴のところでは\n　焼き肉は出来ませんわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:00085C",
+   "ptr": [
+    563
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000868",
+   "ptr": [
+    578
+   ],
+   "jp": "「湯屋か……。出来て肉鍋と言ったところか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000894",
+   "ptr": [
+    658,
+    943,
+    1073
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:00089C",
+   "ptr": [
+    673
+   ],
+   "jp": "「……まさか、湯船でやるつもりで御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:0008CC",
+   "ptr": [
+    753
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:0008D4",
+   "ptr": [
+    768
+   ],
+   "jp": "「そ、その手があったわね……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:0008F8",
+   "ptr": [
+    848
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000900",
+   "ptr": [
+    863
+   ],
+   "jp": "「あの、どういうことなんです？　点蔵様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:00092C",
+   "ptr": [
+    958
+   ],
+   "jp": "「い、いや、\n　湯船に鍋の盆を浮かべて食べるのもまた風情と！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:00096C",
+   "ptr": [
+    1038
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000978",
+   "ptr": [
+    1053
+   ],
+   "jp": "「──あ、\n　また“あの忍者”のスレッドが伸び始めたね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:0009B4",
+   "ptr": [
+    1088
+   ],
+   "jp": "「待ったー！　誰が！\n　誰が情報流してるで御座るか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:0009EC",
+   "ptr": [
+    1243
+   ],
+   "jp": "「え、ええと、どうし、よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000A0C",
+   "ptr": [
+    1263,
+    1548
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000A14",
+   "ptr": [
+    1278
+   ],
+   "jp": "「いや別に他にもいろいろ調理法はあるしさ。\n　ボイラーあるんだから、どうせなら俺が早く入って、\n　竈に何か仕込めばいいし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000A90",
+   "ptr": [
+    1358
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000A98",
+   "ptr": [
+    1373
+   ],
+   "jp": "「愚弟？\n　ミトツダイラがいるから肉忘れちゃ駄目よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000AD0",
+   "ptr": [
+    1468
+   ],
+   "jp": "「き、喜美！\n　我が王とホライゾンの祝いですのよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000B08",
+   "ptr": [
+    1563
+   ],
+   "jp": "「いやいや、俺も食いたいし。だからまあ、ベルさん、\n　ちょっと手伝ってくれっか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000B5C",
+   "ptr": [
+    1658
+   ],
+   "jp": "「……ん。いいよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000B70",
+   "ptr": [
+    1753
+   ],
+   "jp": "「了解しました。\n　ホライゾンも、最近勉強した必殺の料理を一発」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C016_09.bin:000BB4",
+   "ptr": [
+    1788
+   ],
+   "jp": "「お、落ち着こう。おちつこ。ホライゾン……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

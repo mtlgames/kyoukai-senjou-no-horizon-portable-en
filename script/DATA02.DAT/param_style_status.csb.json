@@ -1,0 +1,284 @@
+{
+ "sources": [
+  "DATA02.DAT/param_style_status.csb",
+  "DATA02.DAT/param.pak/param_style_status.csb"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/param_style_status.csb:0002E0",
+   "ptr": [
+    112
+   ],
+   "jp": "職業",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.0",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:00030C",
+   "ptr": [
+    152
+   ],
+   "jp": "総計",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.10",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:000314",
+   "ptr": [
+    160
+   ],
+   "jp": "メモ",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.12",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:00031C",
+   "ptr": [
+    164
+   ],
+   "jp": "学生",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:00034C",
+   "ptr": [
+    212
+   ],
+   "jp": "※各数値は％",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.12",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:00035C",
+   "ptr": [
+    216
+   ],
+   "jp": "遊び人",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:00038C",
+   "ptr": [
+    264
+   ],
+   "jp": "「基礎ステータス」＋「基準値」×170％×この表の各値％＝数値a",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.12",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:0003CC",
+   "ptr": [
+    268
+   ],
+   "jp": "白魔術師",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:000400",
+   "ptr": [
+    316
+   ],
+   "jp": "基準値はHP＆MPが500％。STR～CHRが90％。",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.12",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:000428",
+   "ptr": [
+    320
+   ],
+   "jp": "黒魔術師",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:00045C",
+   "ptr": [
+    372
+   ],
+   "jp": "巫女",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:00048C",
+   "ptr": [
+    420
+   ],
+   "jp": "75％～125％の範囲のランダム値＝数値b",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.12",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:0004B4",
+   "ptr": [
+    424
+   ],
+   "jp": "錬金術士",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:0004E8",
+   "ptr": [
+    476
+   ],
+   "jp": "騎士",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:000518",
+   "ptr": [
+    524
+   ],
+   "jp": "数値a×数値b÷100＝数値c（仕様では小数点以下四捨五入なのだがもしかしたら切り捨てかも？）",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.12",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:000574",
+   "ptr": [
+    528
+   ],
+   "jp": "格闘士",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:0005A4",
+   "ptr": [
+    576
+   ],
+   "jp": "この数値cがステータスに加算される値となる",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.12",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:0005D0",
+   "ptr": [
+    580
+   ],
+   "jp": "侍",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:0005FC",
+   "ptr": [
+    628
+   ],
+   "jp": "数値cが1.0未満の場合は1/2の確率でパラメータが-1される。",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.12",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:000634",
+   "ptr": [
+    632
+   ],
+   "jp": "忍者",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:000664",
+   "ptr": [
+    680
+   ],
+   "jp": "ただし食堂で良い食事をとってレベルアップした場合はパラメータは減らない。",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.12",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:0006B0",
+   "ptr": [
+    684
+   ],
+   "jp": "工士",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_style_status.csb:0006E0",
+   "ptr": [
+    732
+   ],
+   "jp": "仲間になる際のレベルアップ計算ではパラメータは減ることもある状態で計算する。",
+   "en": "",
+   "max": null,
+   "box": "param_style_status.12",
+   "status": "review",
+   "notes": ""
+  }
+ ]
+}

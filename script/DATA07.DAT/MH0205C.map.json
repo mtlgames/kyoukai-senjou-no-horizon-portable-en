@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0205C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0205C.map:000020",
+   "ptr": [],
+   "jp": "美味しい水を汲んできて",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0205C.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで水汲みの仕事です。\\n　おいしい水を依頼人に届けるべく\\n　ひたすら頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

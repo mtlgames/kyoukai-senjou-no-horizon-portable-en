@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0304A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0304A.map:000020",
+   "ptr": [],
+   "jp": "３発なぐって武神を止めろ！",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0304A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで、子どもがあぶないので救出です。\\n　いずれの戦闘も３ターン以内に\\n　暴走した武神を止めることを頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A106_05_3_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A106_05_3_00.bin:000220",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_05_3_00.bin:000224",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_054r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_05_3_00.bin:000230",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_05_3_00.bin:00023C",
+   "ptr": [
+    243
+   ],
+   "jp": "極東戦士団女子",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_05_3_00.bin:00024C",
+   "ptr": [
+    258
+   ],
+   "jp": "「はい、では以前と同じで、\n　私達が立てこもる建物を解放して下さい。\n　こっちは装備など強化してきたので、頑張ります！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_05_3_00.bin:0002C4",
+   "ptr": [
+    388
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_05_3_00.bin:0002D0",
+   "ptr": [
+    403
+   ],
+   "jp": "「……今の、よく考えたら、\n　強化してきてこっちを撃ちまくりたいと、\n　そんなニュアンスですよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_05_3_00.bin:000334",
+   "ptr": [
+    483
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_05_3_00.bin:00033C",
+   "ptr": [
+    498
+   ],
+   "jp": "「あんまりよく考えなくてもよくね？　どう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

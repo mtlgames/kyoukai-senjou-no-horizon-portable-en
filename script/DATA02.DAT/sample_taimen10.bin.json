@@ -1,0 +1,155 @@
+{
+ "sources": [
+  "DATA02.DAT/sample_taimen10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample_taimen10.bin:000208",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen10.bin:000210",
+   "ptr": [
+    108
+   ],
+   "jp": "Tn999_99a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen10.bin:00021C",
+   "ptr": [
+    213,
+    283,
+    393
+   ],
+   "jp": "ミト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen10.bin:000224",
+   "ptr": [
+    228
+   ],
+   "jp": "対面を開きましたわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen10.bin:000238",
+   "ptr": [
+    248,
+    338,
+    428
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen10.bin:000240",
+   "ptr": [
+    263
+   ],
+   "jp": "対面データが存在しない場合は代わりの対面を表示します\n今は強制的にトーリ君の対面に差し替えています\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen10.bin:0002A4",
+   "ptr": [
+    298
+   ],
+   "jp": "キャラが違うので自動口パクも対応しませんのね\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen10.bin:0002D4",
+   "ptr": [
+    353
+   ],
+   "jp": "「将来的には同キャラで近い対面を開く処理を後で実装する」\nだそうです…\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen10.bin:00031C",
+   "ptr": [
+    408
+   ],
+   "jp": "後って…\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen10.bin:000328",
+   "ptr": [
+    443
+   ],
+   "jp": "いつになるんですかねー\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen10.bin:000340",
+   "ptr": [
+    468
+   ],
+   "jp": "二人",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen10.bin:000348",
+   "ptr": [
+    483
+   ],
+   "jp": "ハハハハハ…[t:1000]ハァ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

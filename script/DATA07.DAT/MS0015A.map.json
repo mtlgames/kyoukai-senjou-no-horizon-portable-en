@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0015A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0015A.map:000020",
+   "ptr": [],
+   "jp": "正純対教皇",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0015A.map:000060",
+   "ptr": [],
+   "jp": "「教皇総長を挑発したらアイツ突っ走って\\nきたので身体張って止めよう。\\nつまりHPをゼロにする塩梅で」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

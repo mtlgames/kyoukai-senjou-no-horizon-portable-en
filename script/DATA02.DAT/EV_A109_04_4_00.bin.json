@@ -1,0 +1,91 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_04_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_04_4_00.bin:0001A4",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_04_4_00.bin:0001A8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG23_397",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_04_4_00.bin:0001B4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_04_4_00.bin:0001C0",
+   "ptr": [
+    263
+   ],
+   "jp": "ウオルター",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_04_4_00.bin:0001CC",
+   "ptr": [
+    278
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_04_4_00.bin:0001DC",
+   "ptr": [
+    358
+   ],
+   "jp": "ベーコン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_04_4_00.bin:0001E8",
+   "ptr": [
+    373
+   ],
+   "jp": "「ま、またまた始まり──！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

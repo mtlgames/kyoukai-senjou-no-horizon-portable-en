@@ -1,0 +1,276 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A047_00_6_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:000468",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:00046C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG25_420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:000478",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:000484",
+   "ptr": [
+    318
+   ],
+   "jp": "VC015_000790",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:000494",
+   "ptr": [
+    338,
+    623,
+    1068
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:00049C",
+   "ptr": [
+    353
+   ],
+   "jp": "（宗茂殿は、どうやってこの敵を……？）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:0004C4",
+   "ptr": [
+    388
+   ],
+   "jp": "VC019_000380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:0004D4",
+   "ptr": [
+    408,
+    478,
+    673,
+    723
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:0004D8",
+   "ptr": [
+    423
+   ],
+   "jp": "（いけない……！！）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:0004F0",
+   "ptr": [
+    458
+   ],
+   "jp": "VC019_000390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:000500",
+   "ptr": [
+    493
+   ],
+   "jp": "（このままでは、\n　宗茂様が、この女と並んでしまう――）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:00053C",
+   "ptr": [
+    563
+   ],
+   "jp": "ev25_473",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:000548",
+   "ptr": [
+    603
+   ],
+   "jp": "VC015_000800",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:000558",
+   "ptr": [
+    638
+   ],
+   "jp": "「……っ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:000568",
+   "ptr": [
+    653
+   ],
+   "jp": "VC019_000400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:000578",
+   "ptr": [
+    688
+   ],
+   "jp": "「私の……、私が負けです……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:000598",
+   "ptr": [
+    703
+   ],
+   "jp": "VC019_000410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:0005A8",
+   "ptr": [
+    738
+   ],
+   "jp": "「宗茂様――」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:0005B8",
+   "ptr": [
+    888
+   ],
+   "jp": "SE245",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:0005C0",
+   "ptr": [
+    923
+   ],
+   "jp": "ev25_476_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:0005CC",
+   "ptr": [
+    1048
+   ],
+   "jp": "VC015_000810",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_6_02.bin:0005DC",
+   "ptr": [
+    1083
+   ],
+   "jp": "「敵将、立花・誾！　討ち取ったり！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

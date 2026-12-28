@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0033D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0033D.map:000020",
+   "ptr": [],
+   "jp": "誾対ドレイク",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0033D.map:000060",
+   "ptr": [],
+   "jp": "「ドレイクに敗北したナルゼを救ったのは、\\n　アルマダ海戦の交渉に英国を訪れていた\\n　三征西班牙の誾だった。\\n　彼女は英国のやりかたに矛盾を唱え、\\n　ドレイクとの戦闘に臨む」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_06_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_06_3_01.bin:0001E8",
+   "ptr": [
+    43
+   ],
+   "jp": "SE198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_06_3_01.bin:0001F0",
+   "ptr": [
+    78
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_06_3_01.bin:0001F4",
+   "ptr": [
+    108
+   ],
+   "jp": "BG99_106_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_06_3_01.bin:000200",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_06_3_01.bin:00020C",
+   "ptr": [
+    278,
+    408
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_06_3_01.bin:00021C",
+   "ptr": [
+    293
+   ],
+   "jp": "「おおう、結構出来るもんねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_06_3_01.bin:000240",
+   "ptr": [
+    373
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_06_3_01.bin:00024C",
+   "ptr": [
+    388
+   ],
+   "jp": "「上位ともなると、流石に広い浜になるものだな。\n　このまま上手く作れればいいが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_06_3_01.bin:0002A0",
+   "ptr": [
+    423
+   ],
+   "jp": "「そうねえ、整地や清掃も大変そうだわ。\n　ただ、こなしていけばいいことあるから、\n　頑張ってね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_P017_000_00.bin",
+  "DATA02.DAT/EV_P.pak/EV_P017_000_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_P017_000_00.bin:00015C",
+   "ptr": [
+    58
+   ],
+   "jp": "BG00_000_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P017_000_00.bin:000168",
+   "ptr": [
+    93
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P017_000_00.bin:000174",
+   "ptr": [
+    163
+   ],
+   "jp": "ME014",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P017_000_00.bin:00017C",
+   "ptr": [
+    263,
+    298
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P017_000_00.bin:000188",
+   "ptr": [
+    278
+   ],
+   "jp": "「今回で上位ボスミッションクリア総回数が\n　五十となりました。\n　頑張っておられると判断出来ます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_P017_000_00.bin:0001EC",
+   "ptr": [
+    313
+   ],
+   "jp": "「──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

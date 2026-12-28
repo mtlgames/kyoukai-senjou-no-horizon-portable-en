@@ -1,0 +1,499 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A005_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000584",
+   "ptr": [
+    43
+   ],
+   "jp": "M24",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000588",
+   "ptr": [
+    73
+   ],
+   "jp": "BG07_107",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000594",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:0005A0",
+   "ptr": [
+    298
+   ],
+   "jp": "VC011_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:0005B0",
+   "ptr": [
+    318,
+    468
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:0005B8",
+   "ptr": [
+    333
+   ],
+   "jp": "「シロジロ！　どうして聖連に敵対する道を選ぶのさ、\n　アンタなら極東が支配されようが\n　すぐに商売再開して安泰だろうにさ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000634",
+   "ptr": [
+    348
+   ],
+   "jp": "VC005_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000644",
+   "ptr": [
+    368,
+    418,
+    518,
+    568,
+    618,
+    668,
+    718,
+    768
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000650",
+   "ptr": [
+    383
+   ],
+   "jp": "「理由は簡単だ。少し金の話をしてやろう！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:00067C",
+   "ptr": [
+    398
+   ],
+   "jp": "VC005_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:00068C",
+   "ptr": [
+    433
+   ],
+   "jp": "「現在、多くの国が暫定支配と歴史再現を行うため、\n　多額の費用を極東各地に作らせた金融から\n　借款している」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:0006F8",
+   "ptr": [
+    448
+   ],
+   "jp": "VC011_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000708",
+   "ptr": [
+    483
+   ],
+   "jp": "「その借金がどうしたってんだい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:00072C",
+   "ptr": [
+    498
+   ],
+   "jp": "VC005_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:00073C",
+   "ptr": [
+    533
+   ],
+   "jp": "「いいか、極東各地の銀行には、\n　この国が貿易や輸送によってまっとうに稼いだ金や、\n　居留地の民が税としておさめた金が預けられている」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:0007C4",
+   "ptr": [
+    548
+   ],
+   "jp": "VC005_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:0007D4",
+   "ptr": [
+    583
+   ],
+   "jp": "「だが極東が完全支配された場合\n　それらはすべて奪われ、借金は踏み倒される」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000824",
+   "ptr": [
+    598
+   ],
+   "jp": "VC005_000200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000834",
+   "ptr": [
+    633
+   ],
+   "jp": "「そこで武蔵だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000848",
+   "ptr": [
+    648
+   ],
+   "jp": "VC005_000210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000858",
+   "ptr": [
+    683
+   ],
+   "jp": "「各国の暫定支配を受けていない武蔵には、各居留地の\n　人々から浅間神社に手持ちの金を奉納し、その代演を\n　外燃拝気として預ける流れが生じている…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:0008EC",
+   "ptr": [
+    698
+   ],
+   "jp": "VC005_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:0008FC",
+   "ptr": [
+    733
+   ],
+   "jp": "「つまり、武蔵は極東最大の燃料庫となりつつある！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000930",
+   "ptr": [
+    748
+   ],
+   "jp": "VC005_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000940",
+   "ptr": [
+    783
+   ],
+   "jp": "「いいか、よく聞け、武蔵は戦える！\n　武蔵が飛び続けることで\n　金が集まり続ける限りな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:00099C",
+   "ptr": [
+    903
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:0009A8",
+   "ptr": [
+    1003
+   ],
+   "jp": "VC042_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:0009B8",
+   "ptr": [
+    1023,
+    1183,
+    1253,
+    1303,
+    1353
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:0009C4",
+   "ptr": [
+    1038
+   ],
+   "jp": "「ぶっちゃけシロくんとマサ、\n　当初の目的を見失って暴れてるよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000A08",
+   "ptr": [
+    1113
+   ],
+   "jp": "VC001_000510",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000A18",
+   "ptr": [
+    1133
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000A20",
+   "ptr": [
+    1148
+   ],
+   "jp": "「おいおい、やるなぁ。\n　毎日ニヤニヤしながら金勘定ばっかしてるくせに」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000A6C",
+   "ptr": [
+    1163
+   ],
+   "jp": "VC042_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000A7C",
+   "ptr": [
+    1198
+   ],
+   "jp": "「当然よ。シロ君、お金に超汚いところとか、かなり\n　ステキだけど、他にもいいとこあるんだからね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000AE0",
+   "ptr": [
+    1233
+   ],
+   "jp": "VC042_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000AF0",
+   "ptr": [
+    1268
+   ],
+   "jp": "「いつも仕事の後にリビングにいてくれたり、\n　歩いていると、ときおりこっちがいるか確かめに\n　振り向いてくれたり…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000B64",
+   "ptr": [
+    1283
+   ],
+   "jp": "VC042_000110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000B74",
+   "ptr": [
+    1318
+   ],
+   "jp": "「やなことあると話聞いてくれたり…\n　ほかにもいろいろ私に対して地味に超汚いの」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000BC8",
+   "ptr": [
+    1333
+   ],
+   "jp": "VC042_000120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_1_01.bin:000BD8",
+   "ptr": [
+    1368
+   ],
+   "jp": "「でも、わたしもシロくんに対して超汚いのよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

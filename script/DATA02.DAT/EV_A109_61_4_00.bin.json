@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_61_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_61_4_00.bin:000168",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_61_4_00.bin:00016C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG20_161",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_61_4_00.bin:000178",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_61_4_00.bin:000184",
+   "ptr": [
+    243,
+    298
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_61_4_00.bin:000190",
+   "ptr": [
+    258
+   ],
+   "jp": "「──さて、茶の時間としよう。\n　一息をつきながらの歓談、悪くはあるまい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_61_4_00.bin:0001E0",
+   "ptr": [
+    313
+   ],
+   "jp": "「武蔵も連戦や依頼の仕事が多くて疲れただろう。\n　私の手前、気楽にしていいぞ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

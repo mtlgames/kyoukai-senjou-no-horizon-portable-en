@@ -1,0 +1,204 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_09_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_01.bin:000388",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_01.bin:00038C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_01.bin:000398",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_01.bin:0003A4",
+   "ptr": [
+    303
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_01.bin:0003AC",
+   "ptr": [
+    318
+   ],
+   "jp": "「お？　結構片付いたじゃないさね。\n　後はこっちで廃棄用の輸送艦に乗せていくから、\n　三人とも、他の皆と一緒にあがってくれないさね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_01.bin:000434",
+   "ptr": [
+    338,
+    468,
+    618,
+    843
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_01.bin:00043C",
+   "ptr": [
+    353
+   ],
+   "jp": "「──はい。じゃ、マサ、後は任せますね？\n　喜美もミトも、\n　御夕飯はうちで出すから行きましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_01.bin:0004A0",
+   "ptr": [
+    433,
+    713
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_01.bin:0004A8",
+   "ptr": [
+    448
+   ],
+   "jp": "「──ねえ浅間、今回の劇場艦の整備って、\n　次の雅楽祭用のよね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_01.bin:0004EC",
+   "ptr": [
+    483
+   ],
+   "jp": "「ええ、三年生の卒業祭のは別の艦で行いますからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_01.bin:000520",
+   "ptr": [
+    563,
+    808
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_01.bin:000530",
+   "ptr": [
+    578
+   ],
+   "jp": "「そうなんですの。\n　……そっちのは、智、行きますの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_01.bin:00056C",
+   "ptr": [
+    633
+   ],
+   "jp": "「行くというか、\n　現場の流体経路や淀みの禊祓は\n　うちの管轄なので……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_01.bin:0005B8",
+   "ptr": [
+    728
+   ],
+   "jp": "「でしょうね。\n　だったらそっちも手伝ってあげるわ。\n　愚弟も行くって言ってたし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_01.bin:00060C",
+   "ptr": [
+    823
+   ],
+   "jp": "「我が王もお祭好きですわねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_09_4_01.bin:000630",
+   "ptr": [
+    858
+   ],
+   "jp": "「トーリ君はそういう人ですから。\n　ただ、手伝ってくれるなら有り難いですね。\n　そのときはまた宜しくお願いいたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

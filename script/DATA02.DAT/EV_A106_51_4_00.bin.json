@@ -1,0 +1,166 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A106_51_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_00.bin:000250",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_00.bin:000254",
+   "ptr": [
+    73
+   ],
+   "jp": "BG24_263",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_00.bin:000260",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_00.bin:00026C",
+   "ptr": [
+    243,
+    278,
+    313,
+    348
+   ],
+   "jp": "極東男",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_00.bin:000274",
+   "ptr": [
+    258
+   ],
+   "jp": "「そんなわけで、\n　うちの究極ダンジョンはこちらになります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_00.bin:0002B4",
+   "ptr": [
+    293
+   ],
+   "jp": "「──当社の超広々大倉庫。現在はコボルドに\n　占拠されてえらいことになってますが、\n　面倒なのでお任せします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_00.bin:000324",
+   "ptr": [
+    328
+   ],
+   "jp": "「あと、下で重力関係の研究していたら\n　ヘヴィエリアのヴィーヴルなんてとんでもないのが\n　出てきてしまいまして」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_00.bin:000394",
+   "ptr": [
+    363
+   ],
+   "jp": "「ここらもどうしたものかと……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_00.bin:0003B8",
+   "ptr": [
+    443
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_00.bin:0003C4",
+   "ptr": [
+    458
+   ],
+   "jp": "「投げっぱなしな\n　究極ダンジョンもあったもんですねえ……。\n　とはいえ、とりあえず何とかしましょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_00.bin:00042C",
+   "ptr": [
+    488
+   ],
+   "jp": "Tf088_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_00.bin:000438",
+   "ptr": [
+    533
+   ],
+   "jp": "コボルド",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_00.bin:000444",
+   "ptr": [
+    548
+   ],
+   "jp": "「お？　勝負するだど？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

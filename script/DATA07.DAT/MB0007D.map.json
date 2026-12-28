@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0007D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0007D.map:000020",
+   "ptr": [],
+   "jp": "堺究極ボス\"洋物亡霊祓い\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0007D.map:000060",
+   "ptr": [],
+   "jp": "「堺周辺の地脈の乱れか、\\n　かつての騎士団や魔女達の亡霊が\\n　夜な夜な出現している。\\n　その禊祓を御願いしたい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

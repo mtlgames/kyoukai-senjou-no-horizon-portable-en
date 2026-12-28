@@ -1,0 +1,583 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A043_00_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:0006FC",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000700",
+   "ptr": [
+    73
+   ],
+   "jp": "BG22_336",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:00070C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000718",
+   "ptr": [
+    178
+   ],
+   "jp": "VC003_002290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000728",
+   "ptr": [
+    198
+   ],
+   "jp": "正純の声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000734",
+   "ptr": [
+    213
+   ],
+   "jp": "「うわあああ――っ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:00074C",
+   "ptr": [
+    363
+   ],
+   "jp": "BG23_201",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000758",
+   "ptr": [
+    523
+   ],
+   "jp": "VC003_002300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000768",
+   "ptr": [
+    543,
+    728,
+    863,
+    913,
+    963,
+    1013,
+    1063,
+    1308,
+    1528,
+    1728
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000770",
+   "ptr": [
+    558
+   ],
+   "jp": "「お前か、大法官ハットン！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000790",
+   "ptr": [
+    573
+   ],
+   "jp": "VC073_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:0007A0",
+   "ptr": [
+    593,
+    1678
+   ],
+   "jp": "ハットン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:0007AC",
+   "ptr": [
+    608
+   ],
+   "jp": "「イエース。――早速ですが、死んでもらう、デス！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:0007E0",
+   "ptr": [
+    668
+   ],
+   "jp": "ev23_208",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:0007EC",
+   "ptr": [
+    708
+   ],
+   "jp": "VC003_002310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:0007FC",
+   "ptr": [
+    743
+   ],
+   "jp": "「こんな敗北あってたまるかーっ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000820",
+   "ptr": [
+    758
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000828",
+   "ptr": [
+    793
+   ],
+   "jp": "VC014_001190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000838",
+   "ptr": [
+    813,
+    1478
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000840",
+   "ptr": [
+    828
+   ],
+   "jp": "『正純！　そっちにマウスが地脈間移動で行きました！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000878",
+   "ptr": [
+    843
+   ],
+   "jp": "VC003_002320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000888",
+   "ptr": [
+    878
+   ],
+   "jp": "「私の…マウスが？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:0008A0",
+   "ptr": [
+    893
+   ],
+   "jp": "VC003_002330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:0008B0",
+   "ptr": [
+    928
+   ],
+   "jp": "（…いや、来てない。\n　地脈間移動は、主人とマウスのつながりが弱いと\n　失敗になって、マウスが消えてしまうんだよな）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000924",
+   "ptr": [
+    943
+   ],
+   "jp": "VC003_002340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000934",
+   "ptr": [
+    978
+   ],
+   "jp": "「まさか…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000944",
+   "ptr": [
+    993
+   ],
+   "jp": "VC003_002350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000954",
+   "ptr": [
+    1028
+   ],
+   "jp": "（マウスは消えてしまった？\n　私とのつながりが弱かったから？）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000994",
+   "ptr": [
+    1043
+   ],
+   "jp": "VC003_002360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:0009A4",
+   "ptr": [
+    1078
+   ],
+   "jp": "「やだ…いないの！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:0009BC",
+   "ptr": [
+    1093,
+    1188
+   ],
+   "jp": "ev23_214_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:0009C8",
+   "ptr": [
+    1108
+   ],
+   "jp": "SE220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:0009D0",
+   "ptr": [
+    1238
+   ],
+   "jp": "VC504_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:0009E0",
+   "ptr": [
+    1258
+   ],
+   "jp": "アリクイ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:0009EC",
+   "ptr": [
+    1273
+   ],
+   "jp": "「…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:0009F8",
+   "ptr": [
+    1288
+   ],
+   "jp": "VC003_002370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000A08",
+   "ptr": [
+    1323
+   ],
+   "jp": "「おまえっ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000A18",
+   "ptr": [
+    1338
+   ],
+   "jp": "SE250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000A20",
+   "ptr": [
+    1403
+   ],
+   "jp": "ev23_216_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000A2C",
+   "ptr": [
+    1458
+   ],
+   "jp": "VC014_001200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000A3C",
+   "ptr": [
+    1493
+   ],
+   "jp": "『マウスの主従確認祝いで、\n　攻撃術式ありったけぶち込んでおきました。\n　ハッピーですよね？』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000A9C",
+   "ptr": [
+    1508
+   ],
+   "jp": "VC003_002380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000AAC",
+   "ptr": [
+    1543
+   ],
+   "jp": "「それが巫女の言うことか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000ACC",
+   "ptr": [
+    1658
+   ],
+   "jp": "VC073_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000ADC",
+   "ptr": [
+    1693
+   ],
+   "jp": "「シャッチョッサン、オーチーツーキマーショーウ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000B10",
+   "ptr": [
+    1708
+   ],
+   "jp": "VC003_002390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A043_00_4_00.bin:000B20",
+   "ptr": [
+    1743
+   ],
+   "jp": "「やってしまえー！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

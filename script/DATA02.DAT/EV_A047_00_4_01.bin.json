@@ -1,0 +1,312 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A047_00_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:0003FC",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:000400",
+   "ptr": [
+    73
+   ],
+   "jp": "BG24_355",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:00040C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:000418",
+   "ptr": [
+    198
+   ],
+   "jp": "ev25_336_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:000424",
+   "ptr": [
+    233
+   ],
+   "jp": "SE023",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:00042C",
+   "ptr": [
+    313
+   ],
+   "jp": "VC153_000150",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:00043C",
+   "ptr": [
+    333,
+    573,
+    808,
+    908,
+    958
+   ],
+   "jp": "隆包",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:000444",
+   "ptr": [
+    348
+   ],
+   "jp": "「く……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:000450",
+   "ptr": [
+    363
+   ],
+   "jp": "VC005_000500",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:000460",
+   "ptr": [
+    383
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:00046C",
+   "ptr": [
+    398
+   ],
+   "jp": "「ゲームセットだ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:000484",
+   "ptr": [
+    553
+   ],
+   "jp": "VC153_000160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:000494",
+   "ptr": [
+    588
+   ],
+   "jp": "「まだだ……、\n　まだ、トレス・エスパニアは\n　終わりじゃねえんだぞ……！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:0004E4",
+   "ptr": [
+    603
+   ],
+   "jp": "VC528_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:0004F4",
+   "ptr": [
+    623,
+    858
+   ],
+   "jp": "部員",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:0004FC",
+   "ptr": [
+    638
+   ],
+   "jp": "「――主将！　ここまでです！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:00051C",
+   "ptr": [
+    748
+   ],
+   "jp": "ev25_353",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:000528",
+   "ptr": [
+    788
+   ],
+   "jp": "VC153_000170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:000538",
+   "ptr": [
+    823
+   ],
+   "jp": "「！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:000544",
+   "ptr": [
+    838
+   ],
+   "jp": "VC528_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:000554",
+   "ptr": [
+    873
+   ],
+   "jp": "「……ゲームセットです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:000570",
+   "ptr": [
+    888
+   ],
+   "jp": "VC153_000180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:000580",
+   "ptr": [
+    923
+   ],
+   "jp": "「くそ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:000590",
+   "ptr": [
+    938
+   ],
+   "jp": "VC153_000190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_4_01.bin:0005A0",
+   "ptr": [
+    973
+   ],
+   "jp": "「くそぉ――！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

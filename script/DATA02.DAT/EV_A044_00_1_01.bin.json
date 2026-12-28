@@ -1,0 +1,250 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A044_00_1_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:0003AC",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:0003B0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG24_042",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:0003BC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:0003C8",
+   "ptr": [
+    298
+   ],
+   "jp": "VC082_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:0003D8",
+   "ptr": [
+    318,
+    728
+   ],
+   "jp": "セシル",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:0003E0",
+   "ptr": [
+    333
+   ],
+   "jp": "「あ、おちるの――」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:0003F8",
+   "ptr": [
+    418
+   ],
+   "jp": "VC017_000780",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:000408",
+   "ptr": [
+    438,
+    678,
+    878
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:000410",
+   "ptr": [
+    453
+   ],
+   "jp": "「これはさすがに受け止められないわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:000438",
+   "ptr": [
+    468
+   ],
+   "jp": "SE193",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:000440",
+   "ptr": [
+    548
+   ],
+   "jp": "ev24_088",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:00044C",
+   "ptr": [
+    608
+   ],
+   "jp": "VC531_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:00045C",
+   "ptr": [
+    628
+   ],
+   "jp": "英国戦士団",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:000468",
+   "ptr": [
+    643
+   ],
+   "jp": "「根性―！！！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:00047C",
+   "ptr": [
+    658
+   ],
+   "jp": "VC017_000790",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:00048C",
+   "ptr": [
+    693
+   ],
+   "jp": "「あら…、見事に受け止めるものねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:0004B4",
+   "ptr": [
+    708
+   ],
+   "jp": "VC082_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:0004C4",
+   "ptr": [
+    743
+   ],
+   "jp": "「あ、ありがと……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:0004DC",
+   "ptr": [
+    858
+   ],
+   "jp": "VC017_000800",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A044_00_1_01.bin:0004EC",
+   "ptr": [
+    893
+   ],
+   "jp": "「フフ、いい空気だわ。さて、他はどうなったかしら？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

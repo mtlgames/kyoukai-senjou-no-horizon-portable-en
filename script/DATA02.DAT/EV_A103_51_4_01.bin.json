@@ -1,0 +1,130 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_51_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_51_4_01.bin:0001F8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_51_4_01.bin:0001FC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_51_4_01.bin:000208",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_51_4_01.bin:000214",
+   "ptr": [
+    243,
+    278,
+    408,
+    443
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_51_4_01.bin:000224",
+   "ptr": [
+    258
+   ],
+   "jp": "「ハイ、お疲れ──。\n　向こうも向こうで大変だろうから、\n　やっぱりなるべく同じ条件で相対しないとね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_51_4_01.bin:00028C",
+   "ptr": [
+    293
+   ],
+   "jp": "「ともあれ全体退去の流れは見えてきたから、\n　感謝するって堺の街から来てるわよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_51_4_01.bin:0002E0",
+   "ptr": [
+    373
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_51_4_01.bin:0002E8",
+   "ptr": [
+    388
+   ],
+   "jp": "「だけどまあ、ああいうのって、\n　いずれまた溜まっていくんさねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_51_4_01.bin:000330",
+   "ptr": [
+    423
+   ],
+   "jp": "「それも含めての“流れ”、ってことよ？\n　動かないと変化の道筋もないものね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_51_4_01.bin:000380",
+   "ptr": [
+    458
+   ],
+   "jp": "「──今日は有り難う。\n　皆も折角だから遊んでらっしゃい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

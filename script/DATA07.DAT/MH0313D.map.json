@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0313D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0313D.map:000020",
+   "ptr": [],
+   "jp": "最強強度の瓦を作ってみた",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0313D.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで、またまた瓦割です。\\n　拳系の武装、もしくは素手で頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

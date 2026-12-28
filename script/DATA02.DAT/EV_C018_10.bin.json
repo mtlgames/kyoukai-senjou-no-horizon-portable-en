@@ -1,0 +1,537 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C018_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000908",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:00090C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG18_221",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000918",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000924",
+   "ptr": [
+    303,
+    393,
+    483,
+    538,
+    1133,
+    1203,
+    1398,
+    1468,
+    1538,
+    1643,
+    1678,
+    1788,
+    1843
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:00092C",
+   "ptr": [
+    318
+   ],
+   "jp": "「点蔵様、御買い物の荷物、持ちましょうか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:00095C",
+   "ptr": [
+    338,
+    428,
+    573,
+    628,
+    1168,
+    1238,
+    1273,
+    1308,
+    1343,
+    1433,
+    1503,
+    1573,
+    1608,
+    1733
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000964",
+   "ptr": [
+    353
+   ],
+   "jp": "「いや、まだまだ余裕で御座る。何かあっても、\n　メアリ殿を抱き上げて逃げるくらいは\n　充分可能で御座るよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:0009D0",
+   "ptr": [
+    408
+   ],
+   "jp": "「ふふ、倫敦でそれをやったら、\n　あのときの再来ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000A0C",
+   "ptr": [
+    443
+   ],
+   "jp": "「そうで御座るなあ……。\n　しかし事情とはいえ、\n　また英国に来て一息つけるとは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000A60",
+   "ptr": [
+    498
+   ],
+   "jp": "「おおっぴらに出て行って\n　こんな風に過ごしてますから、\n　ちょっと気恥ずかしいですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000AB8",
+   "ptr": [
+    553
+   ],
+   "jp": "「ただ、いろいろな記録を見たり、\n　……ええ、昔の友人に会ったりもしましたけど、\n　点蔵様から見て、私はどうですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000B30",
+   "ptr": [
+    588
+   ],
+   "jp": "「Jud.、え、ええと……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000B4C",
+   "ptr": [
+    643
+   ],
+   "jp": "「昔以上に、いい器量で御座るよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000B70",
+   "ptr": [
+    863
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000B78",
+   "ptr": [
+    878
+   ],
+   "jp": "「……何を今更照れてるんでしょうね、点蔵君」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000BA8",
+   "ptr": [
+    898
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000BB0",
+   "ptr": [
+    913
+   ],
+   "jp": "「フフ、ヘタレが頑張ってんのよあれでも！\n　そうね、ここは攻め気でいいところ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000C04",
+   "ptr": [
+    1148
+   ],
+   "jp": "「──有り難う御座います。\n　でも、今のは私が武蔵の住人として、ということで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000C54",
+   "ptr": [
+    1183
+   ],
+   "jp": "「あ、ああ！\n　──うちの連中に染まらぬメアリ殿は、\n　素敵で御座るよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000CA0",
+   "ptr": [
+    1218
+   ],
+   "jp": "「？　それは、私が武蔵の住人に\n　なりきれていないという事ですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000CE8",
+   "ptr": [
+    1253
+   ],
+   "jp": "「いや、そういうことでは御座らぬ。説明するのが\n　難しいので御座るが、メアリ殿はメアリ殿のいい\n　ところを保ったまま、武蔵の住人になって御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000D7C",
+   "ptr": [
+    1288
+   ],
+   "jp": "「茶を用意しようとすれば、手伝って貰えるし、\n　食事に行こうとすればいい店を教えて貰える」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000DD8",
+   "ptr": [
+    1323
+   ],
+   "jp": "「馴染もうとして無理をしているわけではなく、\n　自分にとって楽しい事を選べば、\n　誰かがそれに共感して手伝うという──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000E50",
+   "ptr": [
+    1358
+   ],
+   "jp": "「メアリ殿も、誰かにとって、\n　そういうことをして御座ろう？\n　ならばメアリ殿は、自分らの中に御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000EB8",
+   "ptr": [
+    1413
+   ],
+   "jp": "「点蔵様？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000EC8",
+   "ptr": [
+    1448
+   ],
+   "jp": "「何で御座る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000EDC",
+   "ptr": [
+    1483
+   ],
+   "jp": "「私が一番に何かしてあげたいのは点蔵様です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000F0C",
+   "ptr": [
+    1518
+   ],
+   "jp": "「……自分が一番に手伝わねば、\n　というのはメアリ殿に御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000F4C",
+   "ptr": [
+    1553
+   ],
+   "jp": "「……じゃあ、点蔵様を通して、\n　私は武蔵の住人になってたんですね、始めから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000F9C",
+   "ptr": [
+    1588
+   ],
+   "jp": "「今はもう、自分を通さずとも、\n　武蔵の住人で御座ろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:000FD8",
+   "ptr": [
+    1623
+   ],
+   "jp": "「──あ、\n　一番であることは保って戴きたいで御座るが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:001014",
+   "ptr": [
+    1658
+   ],
+   "jp": "「Jud.、それは私も、一緒ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:001038",
+   "ptr": [
+    1693
+   ],
+   "jp": "「御買い物の荷物、私にも半分下さい。\n　両手が埋まってますよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:00107C",
+   "ptr": [
+    1748
+   ],
+   "jp": "「いや、別にこのくらいならば、\n　ほら、手伝いというもので……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:0010C0",
+   "ptr": [
+    1803
+   ],
+   "jp": "「片手ずつ埋めて、片手ずつ空けば、\n　手を握れますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:0010FC",
+   "ptr": [
+    1858
+   ],
+   "jp": "「一緒に武蔵に帰りましょうか。\n　そろそろ時間ですからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:001138",
+   "ptr": [
+    1978
+   ],
+   "jp": "BG20_161",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:001144",
+   "ptr": [
+    2163,
+    2198
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:001150",
+   "ptr": [
+    2178
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:001160",
+   "ptr": [
+    2213
+   ],
+   "jp": "「そろそろあの忍者、どーにかするかー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:00118C",
+   "ptr": [
+    2253
+   ],
+   "jp": "ダッドリー",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C018_10.bin:001198",
+   "ptr": [
+    2268
+   ],
+   "jp": "「じょ、女王陛下！　オチ担当とは不憫な……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

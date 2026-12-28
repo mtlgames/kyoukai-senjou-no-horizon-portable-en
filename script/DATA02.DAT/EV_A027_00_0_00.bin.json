@@ -1,0 +1,326 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A027_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:000528",
+   "ptr": [
+    68
+   ],
+   "jp": "BG14_139",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:000534",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:000540",
+   "ptr": [
+    293
+   ],
+   "jp": "VC002_000800",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:000550",
+   "ptr": [
+    313,
+    1138
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:00055C",
+   "ptr": [
+    328
+   ],
+   "jp": "「ハイ、では皆様、\n　これから正純様が皆様に対して\n　面白いことを言います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:0005A8",
+   "ptr": [
+    363
+   ],
+   "jp": "VC003_001510",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:0005B8",
+   "ptr": [
+    383,
+    453,
+    588,
+    723,
+    1188,
+    1258
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:0005C0",
+   "ptr": [
+    398
+   ],
+   "jp": "「え」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:0005C8",
+   "ptr": [
+    433
+   ],
+   "jp": "VC003_001520",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:0005D8",
+   "ptr": [
+    468
+   ],
+   "jp": "「で、ではその、\n　神代の時代の笑いの神の力を借りよう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:000614",
+   "ptr": [
+    528
+   ],
+   "jp": "ev14_130C",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:000620",
+   "ptr": [
+    568
+   ],
+   "jp": "VC003_001531",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:000630",
+   "ptr": [
+    603
+   ],
+   "jp": "「１６××年、地球は末世の炎に包まれた」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:00065C",
+   "ptr": [
+    663
+   ],
+   "jp": "ev14_132",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:000668",
+   "ptr": [
+    703
+   ],
+   "jp": "VC003_001532",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:000678",
+   "ptr": [
+    738
+   ],
+   "jp": "「――どうも、歌丸です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:000694",
+   "ptr": [
+    758
+   ],
+   "jp": "房栄",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:00069C",
+   "ptr": [
+    773,
+    808
+   ],
+   "jp": "「……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:0006A8",
+   "ptr": [
+    793
+   ],
+   "jp": "隆包",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:0006B0",
+   "ptr": [
+    823
+   ],
+   "jp": "SE261",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:0006B8",
+   "ptr": [
+    1118
+   ],
+   "jp": "VC002_000810",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:0006C8",
+   "ptr": [
+    1153
+   ],
+   "jp": "「正純様、率直に申しまして\n　本題に入られた方が宜しいのでは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:000708",
+   "ptr": [
+    1168
+   ],
+   "jp": "VC003_001540",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:000718",
+   "ptr": [
+    1203
+   ],
+   "jp": "「くっ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:000724",
+   "ptr": [
+    1238
+   ],
+   "jp": "VC003_001550",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A027_00_0_00.bin:000734",
+   "ptr": [
+    1273
+   ],
+   "jp": "「よく聞け皆！\n　この戦闘の継続理由は――」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

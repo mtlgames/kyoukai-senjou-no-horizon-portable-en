@@ -1,0 +1,250 @@
+{
+ "sources": [
+  "DATA02.DAT/sample_taimen06.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:00037C",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:000384",
+   "ptr": [
+    108
+   ],
+   "jp": "Tn002_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:000390",
+   "ptr": [
+    153,
+    188,
+    243,
+    278,
+    338,
+    393,
+    443,
+    478,
+    513,
+    548,
+    583,
+    638,
+    673,
+    728,
+    783,
+    843
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:00039C",
+   "ptr": [
+    168
+   ],
+   "jp": "対面の目パチは基本オートです\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:0003BC",
+   "ptr": [
+    203
+   ],
+   "jp": "オートで目パチさせたくない場合は\n目のパターンを指定してやってください\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:000404",
+   "ptr": [
+    258
+   ],
+   "jp": "ほらこのとおり\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:000414",
+   "ptr": [
+    293
+   ],
+   "jp": "またオートで目パチしたいときは\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:000434",
+   "ptr": [
+    353
+   ],
+   "jp": "このようにしてやればよいのです\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:000454",
+   "ptr": [
+    408
+   ],
+   "jp": "ちなみに\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:000460",
+   "ptr": [
+    458
+   ],
+   "jp": "状態リセットコマンドを使用すると\n目パチ口パクはもちろん\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:00049C",
+   "ptr": [
+    493
+   ],
+   "jp": "表示位置や反転状態、\n表示プライオリティもデフォルトに戻ります\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:0004DC",
+   "ptr": [
+    528
+   ],
+   "jp": "これらの状態は対面をオープンクローズしても継続されます。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:000518",
+   "ptr": [
+    563
+   ],
+   "jp": "状態リセットコマンドは\nクリアコマンド内部でも呼ばれています\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:000558",
+   "ptr": [
+    598
+   ],
+   "jp": "動かしすぎてわけわからなくなったら\nリセットしてやるとよいのではないかと\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:0005A4",
+   "ptr": [
+    653
+   ],
+   "jp": "ちなみに表情も実は継続されるのですが\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:0005CC",
+   "ptr": [
+    688
+   ],
+   "jp": "対面オープンコマンドで\n必ず表情を指定する仕様となっております\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:00060C",
+   "ptr": [
+    743
+   ],
+   "jp": "理由は多々あるのですが\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:000624",
+   "ptr": [
+    798
+   ],
+   "jp": "クロスフェードで切り替えるときに問題があるとかないとか\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/sample_taimen06.bin:00065C",
+   "ptr": [
+    858
+   ],
+   "jp": "まぁそんな感じです\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

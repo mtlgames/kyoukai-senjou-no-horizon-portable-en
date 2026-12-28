@@ -1,0 +1,513 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C015_11.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000A64",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000A68",
+   "ptr": [
+    58
+   ],
+   "jp": "SE198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000A70",
+   "ptr": [
+    108
+   ],
+   "jp": "BG99_002",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000A7C",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000A88",
+   "ptr": [
+    338,
+    2493
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000A90",
+   "ptr": [
+    353
+   ],
+   "jp": "「おーい二代、水着新調したろ？\n　何か葵姉が抱き枕作る企画で写真撮るって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000ADC",
+   "ptr": [
+    373,
+    2528
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000AE4",
+   "ptr": [
+    388
+   ],
+   "jp": "「抱き枕……、あの、\n　巻き藁の代わりになりそうなアレでござるか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000B28",
+   "ptr": [
+    943
+   ],
+   "jp": "ev00_015_00a_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000B38",
+   "ptr": [
+    978
+   ],
+   "jp": "ev00_015_00a_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000B48",
+   "ptr": [
+    1013
+   ],
+   "jp": "ev00_015_00a_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000B58",
+   "ptr": [
+    1053
+   ],
+   "jp": "ev00_015_00b_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000B68",
+   "ptr": [
+    1088
+   ],
+   "jp": "ev00_015_00b_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000B78",
+   "ptr": [
+    1123
+   ],
+   "jp": "ev00_015_00b_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000B88",
+   "ptr": [
+    1163
+   ],
+   "jp": "ev00_015_00c_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000B98",
+   "ptr": [
+    1198
+   ],
+   "jp": "ev00_015_00c_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000BA8",
+   "ptr": [
+    1233
+   ],
+   "jp": "ev00_015_00c_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000BB8",
+   "ptr": [
+    1273
+   ],
+   "jp": "ev00_015_00d_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000BC8",
+   "ptr": [
+    1308
+   ],
+   "jp": "ev00_015_00d_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000BD8",
+   "ptr": [
+    1343
+   ],
+   "jp": "ev00_015_00d_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000BE8",
+   "ptr": [
+    1383
+   ],
+   "jp": "ev00_015_00e_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000BF8",
+   "ptr": [
+    1418
+   ],
+   "jp": "ev00_015_00e_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000C08",
+   "ptr": [
+    1453
+   ],
+   "jp": "ev00_015_00e_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000C18",
+   "ptr": [
+    1493
+   ],
+   "jp": "ev00_015_00f_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000C28",
+   "ptr": [
+    1528
+   ],
+   "jp": "ev00_015_00f_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000C38",
+   "ptr": [
+    1563
+   ],
+   "jp": "ev00_015_00f_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000C48",
+   "ptr": [
+    1603
+   ],
+   "jp": "ev00_015_00j_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000C58",
+   "ptr": [
+    1638
+   ],
+   "jp": "ev00_015_00j_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000C68",
+   "ptr": [
+    1673
+   ],
+   "jp": "ev00_015_00j_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000C78",
+   "ptr": [
+    2203
+   ],
+   "jp": "ev00_015_00a_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000C88",
+   "ptr": [
+    2243
+   ],
+   "jp": "ev00_015_00b_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000C98",
+   "ptr": [
+    2283
+   ],
+   "jp": "ev00_015_00c_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000CA8",
+   "ptr": [
+    2323
+   ],
+   "jp": "ev00_015_00d_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000CB8",
+   "ptr": [
+    2363
+   ],
+   "jp": "ev00_015_00e_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000CC8",
+   "ptr": [
+    2403
+   ],
+   "jp": "ev00_015_00f_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000CD8",
+   "ptr": [
+    2443
+   ],
+   "jp": "ev00_015_00j_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000CE8",
+   "ptr": [
+    2508
+   ],
+   "jp": "「……で、蜻蛉切を構えておくのは何故だ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000D14",
+   "ptr": [
+    2543
+   ],
+   "jp": "「Jud.、拙者の抱き枕を相手に訓練する者も\n　いるかもしれぬのでな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000D58",
+   "ptr": [
+    2563
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000D60",
+   "ptr": [
+    2578
+   ],
+   "jp": "「訓練の意味が二重で違う気がするから怖いわね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000D94",
+   "ptr": [
+    2598
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_11.bin:000D9C",
+   "ptr": [
+    2613
+   ],
+   "jp": "「フフ、そういうところも女侍って感じでいいわよ？\n　並べてみるとカオスになりそうねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

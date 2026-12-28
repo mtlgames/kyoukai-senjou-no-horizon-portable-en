@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_13_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_00.bin:0001B0",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_00.bin:0001B4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_00.bin:0001C0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_00.bin:0001CC",
+   "ptr": [
+    243,
+    373
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_00.bin:0001DC",
+   "ptr": [
+    258
+   ],
+   "jp": "「ハイ、また来たわよ皆！　あの変な雲。\n　今回は狙いをつけて偵察に行ってくれる？　\n　IZUMO側からもバックアップするって！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_00.bin:000258",
+   "ptr": [
+    338
+   ],
+   "jp": "泰造",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_00.bin:000260",
+   "ptr": [
+    353
+   ],
+   "jp": "「──おう、機関部だけどよ。\n　やっぱ、武蔵の流体駆動器が歌い出したわ。\n　あれ、多分そうだぞ！　早く行って来い！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_13_4_00.bin:0002D4",
+   "ptr": [
+    388
+   ],
+   "jp": "「……とまあ、そういうわけで、\n　ちょっと飛んでいける子。宜しく頼むわ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

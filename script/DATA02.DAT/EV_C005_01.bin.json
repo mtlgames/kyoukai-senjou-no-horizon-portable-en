@@ -1,0 +1,182 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C005_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C005_01.bin:000298",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_01.bin:00029C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_01.bin:0002A8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_01.bin:0002B4",
+   "ptr": [
+    303,
+    443,
+    478,
+    568
+   ],
+   "jp": "ハイディ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_01.bin:0002C0",
+   "ptr": [
+    318
+   ],
+   "jp": "「ねえ、シロ君、ここのお仕事、\n　順調に進んでるかな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_01.bin:0002FC",
+   "ptr": [
+    338,
+    373,
+    408,
+    513,
+    603
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_01.bin:000308",
+   "ptr": [
+    353
+   ],
+   "jp": "「それについてはお前の方が\n　解っているだろう、ハイディ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_01.bin:000344",
+   "ptr": [
+    388
+   ],
+   "jp": "「私はどちらかというと現場と、\n　結果を見ての判断で行く主義だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_01.bin:000388",
+   "ptr": [
+    423
+   ],
+   "jp": "「現状、リアルタイムで物事がどう動いているかを\n　見るのは、それらに長い時間触れている\n　お前の方が適任だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_01.bin:0003F4",
+   "ptr": [
+    458
+   ],
+   "jp": "「Jud.、じゃ、ここもそういう\n　役割分担で行けるってことね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_01.bin:000434",
+   "ptr": [
+    493
+   ],
+   "jp": "「武蔵もでっかいお店みたいな\n　ものなのかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_01.bin:000464",
+   "ptr": [
+    528
+   ],
+   "jp": "「何を売るかは馬鹿達の方針次第だ。\n　──と、大体明日の分は見えた。\n　ハイディ、学食に行くぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_01.bin:0004C4",
+   "ptr": [
+    583
+   ],
+   "jp": "「え？　外食！？　いいの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C005_01.bin:0004E4",
+   "ptr": [
+    618
+   ],
+   "jp": "「今日の結果を見ての判断だ。\n　何の問題もない。\n　行くぞ。今なら夜で半額だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

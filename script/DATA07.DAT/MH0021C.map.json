@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0021C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0021C.map:000020",
+   "ptr": [],
+   "jp": "冬休みバイト１・荷物運び",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0021C.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで冬休みとなりました。\\n　バイトで荷物運びを頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

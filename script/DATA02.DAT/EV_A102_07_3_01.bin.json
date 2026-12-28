@@ -1,0 +1,115 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_07_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_07_3_01.bin:0001EC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_3_01.bin:0001F0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG12_176",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_3_01.bin:0001FC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_3_01.bin:000208",
+   "ptr": [
+    243
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_3_01.bin:000214",
+   "ptr": [
+    258
+   ],
+   "jp": "「──ふむ、これで運べるだけは運んだか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_3_01.bin:000240",
+   "ptr": [
+    338
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_3_01.bin:000250",
+   "ptr": [
+    353
+   ],
+   "jp": "「あれ？　まだ後ろに隠してあったと思ったんだけど、\n　全部出しちゃったか。\n　皆、手際よくなったわねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_3_01.bin:0002BC",
+   "ptr": [
+    433
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_07_3_01.bin:0002C8",
+   "ptr": [
+    448
+   ],
+   "jp": "「な、何か無茶苦茶言ってますよ先生！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

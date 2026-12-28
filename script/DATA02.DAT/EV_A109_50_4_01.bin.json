@@ -1,0 +1,93 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_50_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_50_4_01.bin:000188",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_50_4_01.bin:00018C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG20_161",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_50_4_01.bin:000198",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_50_4_01.bin:0001A4",
+   "ptr": [
+    243,
+    278,
+    333
+   ],
+   "jp": "ジョンソン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_50_4_01.bin:0001B0",
+   "ptr": [
+    258
+   ],
+   "jp": "「──Excellent！\n　これはいい新作が出来る、\n　いや、もう出来たとも！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_50_4_01.bin:0001FC",
+   "ptr": [
+    293
+   ],
+   "jp": "「これからすぐに作業に取りかかるので、\n　済まないが謝礼は後とさせて欲しい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_50_4_01.bin:00024C",
+   "ptr": [
+    348
+   ],
+   "jp": "「我が儘で申し訳ない。\n　またいずれ、\n　作業が詰まったときには宜しく頼みたいMate！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C008_07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:0003DC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:0003E0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:0003EC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:0003F8",
+   "ptr": [
+    303,
+    413,
+    503,
+    573,
+    608,
+    643,
+    678,
+    803,
+    858,
+    928
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:000400",
+   "ptr": [
+    318
+   ],
+   "jp": "「よーし、英国の戦闘の見直し、\n　納得いくところまで来たわあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:000440",
+   "ptr": [
+    358,
+    468,
+    538,
+    733,
+    768,
+    893
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:000448",
+   "ptr": [
+    373
+   ],
+   "jp": "「おおう、おめでとう。で、どうする今日は？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:000478",
+   "ptr": [
+    428
+   ],
+   "jp": "「え？　仕事に行くわよ？　マルゴットは？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:0004A4",
+   "ptr": [
+    483
+   ],
+   "jp": "「あ、うんうん、だったら仕事する。\n　──提督に配置してもらおっか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:0004EC",
+   "ptr": [
+    518
+   ],
+   "jp": "「Jud.、場所取られてたら困るけど。\n　──あ、でも、マルゴット」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:000530",
+   "ptr": [
+    553
+   ],
+   "jp": "「ん？　何？　ガっちゃん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:00054C",
+   "ptr": [
+    588
+   ],
+   "jp": "「昔の確認とか、そのたびに気遣わせてたわね。\n　でも大丈夫。もう、次に行ってるから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:0005A4",
+   "ptr": [
+    623
+   ],
+   "jp": "「──マルゴットがよければ、\n　仕事の後で軽く食べに行きましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:0005E8",
+   "ptr": [
+    658
+   ],
+   "jp": "「マルゴットだってあの倫敦と\n　アルマダで戦ってたでしょ？\n　それを忘れてるわけじゃないのよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:000648",
+   "ptr": [
+    693
+   ],
+   "jp": "「でも、それ言ったら、\n　上下出来ちゃいそうだったから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:000684",
+   "ptr": [
+    748
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:000694",
+   "ptr": [
+    783
+   ],
+   "jp": "「ガっちゃん真面目だなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:0006B0",
+   "ptr": [
+    818
+   ],
+   "jp": "「──マルゴットは誠実過ぎるのよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:0006D4",
+   "ptr": [
+    873
+   ],
+   "jp": "「さ、仕事行きましょう。終わるのが楽しみだわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:000704",
+   "ptr": [
+    908
+   ],
+   "jp": "「そんなに楽しみ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_07.bin:00071C",
+   "ptr": [
+    943
+   ],
+   "jp": "「ええ、マルゴットが“あれが食べたい”って\n　言ってくれるのが、すごく楽しみだわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

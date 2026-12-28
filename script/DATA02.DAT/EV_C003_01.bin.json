@@ -1,0 +1,346 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C003_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:0005D0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:0005D4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG15_149",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:0005E0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:0005EC",
+   "ptr": [
+    243,
+    373,
+    443,
+    743,
+    813,
+    848,
+    883,
+    993,
+    1028,
+    1153,
+    1188
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:0005F4",
+   "ptr": [
+    258
+   ],
+   "jp": "「おーい、葵。まだ仕事途中だろ、何処行くんだ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:000628",
+   "ptr": [
+    338,
+    408,
+    778,
+    938,
+    1083,
+    1118
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:000630",
+   "ptr": [
+    353
+   ],
+   "jp": "「あ？　ああ、青雷亭行って昼飯ー。\n　セージュンも来るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:000670",
+   "ptr": [
+    388
+   ],
+   "jp": "「まだ時間があるから、いいと言えばいいが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:0006A0",
+   "ptr": [
+    423
+   ],
+   "jp": "「じゃあ来いよ。俺が何かテキトーに作ってやるし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:0006D4",
+   "ptr": [
+    458
+   ],
+   "jp": "「お前に食わせて貰うのもなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:0006F8",
+   "ptr": [
+    578
+   ],
+   "jp": "BG03_074",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:000704",
+   "ptr": [
+    758
+   ],
+   "jp": "「おい、葵」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:000714",
+   "ptr": [
+    793
+   ],
+   "jp": "「あ？　何だ？\n　……ああ、解った、ええと、向こうの公園にだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:000758",
+   "ptr": [
+    828
+   ],
+   "jp": "「洗面所じゃない……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:000774",
+   "ptr": [
+    863
+   ],
+   "jp": "「えーと、まあ、何だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:00078C",
+   "ptr": [
+    898
+   ],
+   "jp": "「ここで昔、お前にエロゲ渡したなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:0007B8",
+   "ptr": [
+    953
+   ],
+   "jp": "「あー、あったあった！\n　ノ、──オメエの親父とコニタン相手にな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:000800",
+   "ptr": [
+    1008
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:000810",
+   "ptr": [
+    1043
+   ],
+   "jp": "「……あの時の件に関し、\n　いろいろ言いたい事はあるが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:00084C",
+   "ptr": [
+    1098
+   ],
+   "jp": "「ん？　何だよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:000860",
+   "ptr": [
+    1133
+   ],
+   "jp": "「まさかエロゲ通販の罪で叱責とかです、か……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:000890",
+   "ptr": [
+    1168
+   ],
+   "jp": "「それは浅間に任せるとして、まあ、何だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:0008BC",
+   "ptr": [
+    1203
+   ],
+   "jp": "「あれから早いものだな。\n　そう思った。そういうことだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:0008F8",
+   "ptr": [
+    1333
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:000900",
+   "ptr": [
+    1348
+   ],
+   "jp": "「え、ええと、呼ばれた気がするんですが！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:00092C",
+   "ptr": [
+    1428
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C003_01.bin:000934",
+   "ptr": [
+    1443
+   ],
+   "jp": "「──というオチだった、ということね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

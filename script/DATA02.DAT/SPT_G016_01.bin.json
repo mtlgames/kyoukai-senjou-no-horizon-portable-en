@@ -1,0 +1,493 @@
+{
+ "sources": [
+  "DATA02.DAT/SPT_G016_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:000FA4",
+   "ptr": [
+    1703,
+    1763,
+    1823,
+    1883,
+    1943,
+    2003,
+    2063,
+    2123,
+    2158,
+    2343,
+    2418,
+    2468,
+    2668,
+    2728,
+    2763,
+    2963,
+    3023,
+    3073,
+    3438,
+    3498,
+    3558,
+    3618,
+    3678,
+    3738,
+    3798,
+    3858,
+    3918,
+    3953
+   ],
+   "jp": "VC016_001090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:000FB4",
+   "ptr": [
+    1718
+   ],
+   "jp": "「遅くなった、ね……。\n　皆、うちで夕食、する？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:000FE8",
+   "ptr": [
+    1778
+   ],
+   "jp": "「遅くなった、ね……。\n　皆、うちで、遊んで、く？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:001020",
+   "ptr": [
+    1838
+   ],
+   "jp": "「遅くなった、ね……。\n　皆、うちの前の広場、行く？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:001058",
+   "ptr": [
+    1898
+   ],
+   "jp": "「遅くなった、ね……。\n　あ、新作出来たの、仕立て終わって、\n　取り来る人、いる……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:0010B0",
+   "ptr": [
+    1958
+   ],
+   "jp": "「遅くなった、ね……。\n　買い物、付き合って……、くれる人？　いる？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:0010F8",
+   "ptr": [
+    2018
+   ],
+   "jp": "「遅くなった、ね……。\n　皆、帰ろ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:001120",
+   "ptr": [
+    2078
+   ],
+   "jp": "「遅くなった、ね……。\n　うち、カラオケ、新しいの入った、よ？\n　どうす、る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:001170",
+   "ptr": [
+    2138
+   ],
+   "jp": "「遅くなった、ね……。\n　皆、もうちょっと、学校、いる、の？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:0011B0",
+   "ptr": [
+    2173
+   ],
+   "jp": "「遅くなった、ね……。\n　皆、居残り？\n　後で何か、持って、来る、ね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:0011F8",
+   "ptr": [
+    2358,
+    2433,
+    2483
+   ],
+   "jp": "「遅くなった、ね……。\n　トーリ君、どうするの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:00122C",
+   "ptr": [
+    2373
+   ],
+   "jp": "「うち、来る？\n　あ、ど、どっちのでも、いい、よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:001264",
+   "ptr": [
+    2448
+   ],
+   "jp": "「皆、青雷亭？　あ、い、行く。\n　いっぱい、食べる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:00129C",
+   "ptr": [
+    2498
+   ],
+   "jp": "「あ、皆で、カラオケ？\n　じゃ、じゃあ、うち、だよね？　うん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:0012DC",
+   "ptr": [
+    2683
+   ],
+   "jp": "「遅くなった、ね……。\n　喜美ちゃん、うち、寄って、く？\n　新曲、練習……、する？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:001330",
+   "ptr": [
+    2743
+   ],
+   "jp": "「遅くなった、ね……。\n　喜美ちゃん、うち、寄って、く？\n　あ、家の、方。うん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:001380",
+   "ptr": [
+    2778
+   ],
+   "jp": "「遅くなった、ね……。\n　喜美ちゃん、どうする、の？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:0013B8",
+   "ptr": [
+    2793
+   ],
+   "jp": "「え？　そっち、行って、いいの？\n　うん、行く」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:0013EC",
+   "ptr": [
+    2978
+   ],
+   "jp": "「遅くなった、ね……。\n　ホライゾン、うち、寄って、く？\n　うん、自動人形？　問題無い、よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:00144C",
+   "ptr": [
+    3038,
+    3088
+   ],
+   "jp": "「遅くなった、ね……。\n　ホライゾン、うち、寄って、く？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:001488",
+   "ptr": [
+    3053
+   ],
+   "jp": "「うん、カラオケ、あるよ。\n　皆も、呼ぶ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:0014B8",
+   "ptr": [
+    3103
+   ],
+   "jp": "「え？　青雷亭？　うん、行く。\n　ホライゾンと、久しぶり」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:0014F4",
+   "ptr": [
+    3233
+   ],
+   "jp": "VC016_001100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:001504",
+   "ptr": [
+    3248
+   ],
+   "jp": "「遅くなった、ね……。\n　うち、寄って、く？\n　お父さん、お母さん、喜ぶ、の」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:001554",
+   "ptr": [
+    3293
+   ],
+   "jp": "VC016_001110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:001564",
+   "ptr": [
+    3308
+   ],
+   "jp": "「遅くなった、ね……。\n　そっち、寄って、いい？\n　今日、お父さん、お母さん、会合な、の」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:0015C0",
+   "ptr": [
+    3328
+   ],
+   "jp": "VC016_001120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:0015D0",
+   "ptr": [
+    3343
+   ],
+   "jp": "「遅くなった、ね……。\n　うち、寄って、く？\n　裁縫、新作、出来たの。見てくれ、る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:001628",
+   "ptr": [
+    3453
+   ],
+   "jp": "「遅くなった、ね……。\n　帰る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:00164C",
+   "ptr": [
+    3513
+   ],
+   "jp": "「遅くなった、ね……。\n　早く帰、ろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:001674",
+   "ptr": [
+    3573
+   ],
+   "jp": "「遅くなった、ね……。\n　湯屋の仕事、行く、ね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:0016A8",
+   "ptr": [
+    3633
+   ],
+   "jp": "「遅くなった、ね……。\n　湯屋、来る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:0016D4",
+   "ptr": [
+    3693
+   ],
+   "jp": "「遅くなった、ね……。\n　夕食、ど、しよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:001700",
+   "ptr": [
+    3753
+   ],
+   "jp": "「遅くなった、ね……。\n　皆、うち、来る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:001730",
+   "ptr": [
+    3813
+   ],
+   "jp": "「遅くなった、ね……。\n　皆、うちで一息、入れ、る？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:001768",
+   "ptr": [
+    3873
+   ],
+   "jp": "「遅くなった、ね……。\n　帰り道、気をつけない、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:0017A0",
+   "ptr": [
+    3933
+   ],
+   "jp": "「遅くなった、ね……。\n　買い物して、帰る、ね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/SPT_G016_01.bin:0017D4",
+   "ptr": [
+    3968
+   ],
+   "jp": "「遅くなった、ね……。\n　空、晴れてるの、解る、よ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

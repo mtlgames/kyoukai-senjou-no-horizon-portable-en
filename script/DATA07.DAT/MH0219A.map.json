@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0219A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0219A.map:000020",
+   "ptr": [],
+   "jp": "ゴブリンプリーストを黙らせろ",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0219A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで、やたら説法好きの\\n　ゴブリンプリーストとその弟子達に、\\n　己の未熟さを解ってもらうことになりました。\\n　語り合うことを頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

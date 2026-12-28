@@ -1,0 +1,776 @@
+{
+ "sources": [
+  "DATA02.DAT/param_enemy_grow_table.csb",
+  "DATA02.DAT/param.pak/param_enemy_grow_table.csb"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0010D4",
+   "ptr": [
+    344
+   ],
+   "jp": "成長テーブル",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0010E4",
+   "ptr": [
+    348
+   ],
+   "jp": "識別番号",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.1",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0010F0",
+   "ptr": [
+    352
+   ],
+   "jp": "メモ",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.2",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0010F8",
+   "ptr": [
+    360
+   ],
+   "jp": "HP増加％",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.4",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001104",
+   "ptr": [
+    364
+   ],
+   "jp": "MP増加％",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.5",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001110",
+   "ptr": [
+    368
+   ],
+   "jp": "STR増加％",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.6",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:00111C",
+   "ptr": [
+    372
+   ],
+   "jp": "AGL増加％",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.7",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001128",
+   "ptr": [
+    376
+   ],
+   "jp": "DEX増加％",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.8",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001134",
+   "ptr": [
+    380
+   ],
+   "jp": "PIT増加％",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.9",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001140",
+   "ptr": [
+    384
+   ],
+   "jp": "INT増加％",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.10",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:00114C",
+   "ptr": [
+    388
+   ],
+   "jp": "WIS増加％",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.11",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001158",
+   "ptr": [
+    392
+   ],
+   "jp": "CHR増加％",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.12",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001164",
+   "ptr": [
+    396
+   ],
+   "jp": "攻撃回数上昇レベル",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.13",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001178",
+   "ptr": [
+    400
+   ],
+   "jp": "AC修正値上昇レベル",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.14",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:00118C",
+   "ptr": [
+    408
+   ],
+   "jp": "STR上限",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.16",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001194",
+   "ptr": [
+    412
+   ],
+   "jp": "AGL上限",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.17",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:00119C",
+   "ptr": [
+    416
+   ],
+   "jp": "DEX上限",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.18",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0011A4",
+   "ptr": [
+    420
+   ],
+   "jp": "PIT上限",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.19",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0011AC",
+   "ptr": [
+    424
+   ],
+   "jp": "INT上限",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.20",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0011B4",
+   "ptr": [
+    428
+   ],
+   "jp": "WIS上限",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.21",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0011BC",
+   "ptr": [
+    432
+   ],
+   "jp": "CHR上限",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.22",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0011C4",
+   "ptr": [
+    444
+   ],
+   "jp": "メモ",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.25",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0011CC",
+   "ptr": [
+    448
+   ],
+   "jp": "成長しない",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0011DC",
+   "ptr": [
+    456
+   ],
+   "jp": "基準値を固定値にしたい時用",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001240",
+   "ptr": [
+    548
+   ],
+   "jp": "レベルに関係なく固定値にしたい時はこれを成長テーブルに設定すれば良い。増加率は0を設定すれば処理は行われない。STR～CHRの上限最大値は25。",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.25",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0012C8",
+   "ptr": [
+    552
+   ],
+   "jp": "コボルド系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001320",
+   "ptr": [
+    656
+   ],
+   "jp": "ゴブリン系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001378",
+   "ptr": [
+    760
+   ],
+   "jp": "トレント系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0013D0",
+   "ptr": [
+    864
+   ],
+   "jp": "エレメント系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:00142C",
+   "ptr": [
+    968
+   ],
+   "jp": "狼系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001480",
+   "ptr": [
+    1072
+   ],
+   "jp": "蛇系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0014D4",
+   "ptr": [
+    1176
+   ],
+   "jp": "馬系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001528",
+   "ptr": [
+    1280
+   ],
+   "jp": "職業ゴースト系・雑魚",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:00158C",
+   "ptr": [
+    1384
+   ],
+   "jp": "鬼系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0015E0",
+   "ptr": [
+    1488
+   ],
+   "jp": "竜系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001634",
+   "ptr": [
+    1592
+   ],
+   "jp": "魔神系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001688",
+   "ptr": [
+    1696
+   ],
+   "jp": "神非槌系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0016E0",
+   "ptr": [
+    1800
+   ],
+   "jp": "森の巨人系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001738",
+   "ptr": [
+    1904
+   ],
+   "jp": "水竜系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:00178C",
+   "ptr": [
+    2008
+   ],
+   "jp": "大モグラ系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0017E4",
+   "ptr": [
+    2100
+   ],
+   "jp": "神非刀系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:00183C",
+   "ptr": [
+    2192
+   ],
+   "jp": "火災系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001890",
+   "ptr": [
+    2284
+   ],
+   "jp": "薪系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0018E4",
+   "ptr": [
+    2376
+   ],
+   "jp": "水害系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001938",
+   "ptr": [
+    2468
+   ],
+   "jp": "水汲み系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001990",
+   "ptr": [
+    2560
+   ],
+   "jp": "工事系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:0019E4",
+   "ptr": [
+    2652
+   ],
+   "jp": "石材系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001A38",
+   "ptr": [
+    2744
+   ],
+   "jp": "材木系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001A8C",
+   "ptr": [
+    2836
+   ],
+   "jp": "密林系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001AE0",
+   "ptr": [
+    2928
+   ],
+   "jp": "宴会系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001B34",
+   "ptr": [
+    3020
+   ],
+   "jp": "採取系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001B88",
+   "ptr": [
+    3112
+   ],
+   "jp": "機械系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001BDC",
+   "ptr": [
+    3204
+   ],
+   "jp": "スライム系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001C34",
+   "ptr": [
+    3296
+   ],
+   "jp": "鳥系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001C88",
+   "ptr": [
+    3388
+   ],
+   "jp": "木箱系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001CDC",
+   "ptr": [
+    3480
+   ],
+   "jp": "職業ボス系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001D34",
+   "ptr": [
+    3572
+   ],
+   "jp": "ゴーストボス系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001D90",
+   "ptr": [
+    3664
+   ],
+   "jp": "空竜系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001DE4",
+   "ptr": [
+    3756
+   ],
+   "jp": "大竜系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001E38",
+   "ptr": [
+    3848
+   ],
+   "jp": "立ち竜系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001E90",
+   "ptr": [
+    3940
+   ],
+   "jp": "瓦系",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001EE4",
+   "ptr": [
+    4032
+   ],
+   "jp": "人間系・雑魚",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001F40",
+   "ptr": [
+    4124
+   ],
+   "jp": "人間系・指揮官クラス",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_enemy_grow_table.csb:001FA4",
+   "ptr": [
+    4216
+   ],
+   "jp": "人間系・ボス",
+   "en": "",
+   "max": null,
+   "box": "param_enemy_grow_table.0",
+   "status": "review",
+   "notes": ""
+  }
+ ]
+}

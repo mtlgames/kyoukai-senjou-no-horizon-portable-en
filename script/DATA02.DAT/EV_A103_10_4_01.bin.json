@@ -1,0 +1,261 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_10_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:00044C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:000450",
+   "ptr": [
+    73
+   ],
+   "jp": "BG99_108_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:00045C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:000468",
+   "ptr": [
+    243,
+    373,
+    1038
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:000474",
+   "ptr": [
+    258
+   ],
+   "jp": "「──よし、何も無かった！　別の墓を探らねばな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:0004A8",
+   "ptr": [
+    338
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:0004B0",
+   "ptr": [
+    353
+   ],
+   "jp": "「オメエ何でそんな墓荒らしに前向きなんだよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:0004E0",
+   "ptr": [
+    388
+   ],
+   "jp": "「必要経費だけで宝が手に入るのだぞ？　いい副業だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:000514",
+   "ptr": [
+    468
+   ],
+   "jp": "ネンジ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:00051C",
+   "ptr": [
+    483
+   ],
+   "jp": "「しかし、こうも盗掘ばかりではなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:000548",
+   "ptr": [
+    563
+   ],
+   "jp": "イトケン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:000554",
+   "ptr": [
+    578
+   ],
+   "jp": "「いずれ僕達も盗掘者リストに\n　名前が載るかもしれないけどね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:000598",
+   "ptr": [
+    658
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:0005A0",
+   "ptr": [
+    673
+   ],
+   "jp": "「というかそれ駄目だろ！\n　領主に許可とって調査発掘しろよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:0005E0",
+   "ptr": [
+    753
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:0005E8",
+   "ptr": [
+    768
+   ],
+   "jp": "「ええと、それより、\n　やっぱり喜美がさっきから動かないんですけどね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:000634",
+   "ptr": [
+    848
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:00063C",
+   "ptr": [
+    863
+   ],
+   "jp": "「いやあ、流石にキッツイわあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:000660",
+   "ptr": [
+    943
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:000670",
+   "ptr": [
+    958
+   ],
+   "jp": "「何だか、凄い課外授業ですわね、コレ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_10_4_01.bin:000698",
+   "ptr": [
+    1053
+   ],
+   "jp": "「もっと深くを掘るぞ！　何だその顔は、皆」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

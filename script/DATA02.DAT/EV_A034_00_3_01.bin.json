@@ -1,0 +1,519 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A034_00_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000870",
+   "ptr": [
+    43
+   ],
+   "jp": "M30",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000874",
+   "ptr": [
+    73
+   ],
+   "jp": "BG19_281",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000880",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:00088C",
+   "ptr": [
+    318
+   ],
+   "jp": "ev19_281_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000898",
+   "ptr": [
+    338
+   ],
+   "jp": "SE275",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:0008A0",
+   "ptr": [
+    388
+   ],
+   "jp": "VC012_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:0008B0",
+   "ptr": [
+    408,
+    588,
+    1028,
+    1553
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:0008BC",
+   "ptr": [
+    423
+   ],
+   "jp": "「あー、もしかして、\n　強引に開けようとしてますかねー？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:0008F8",
+   "ptr": [
+    518
+   ],
+   "jp": "VC016_000480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000908",
+   "ptr": [
+    538,
+    1078,
+    2098
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:00090C",
+   "ptr": [
+    553
+   ],
+   "jp": "「そう、だ。これ、使える？　外の、様子」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000938",
+   "ptr": [
+    568
+   ],
+   "jp": "VC012_000310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000948",
+   "ptr": [
+    603
+   ],
+   "jp": "「Jud.、いけます。お借りしますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:00096C",
+   "ptr": [
+    618
+   ],
+   "jp": "VC506_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:00097C",
+   "ptr": [
+    638
+   ],
+   "jp": "英国学生Ａの声",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:00098C",
+   "ptr": [
+    653
+   ],
+   "jp": "『ダッドリー様！　あと少し待ってください！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:0009BC",
+   "ptr": [
+    773
+   ],
+   "jp": "BG19_285_288",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:0009CC",
+   "ptr": [
+    873
+   ],
+   "jp": "VC083_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:0009DC",
+   "ptr": [
+    893,
+    1403,
+    1928
+   ],
+   "jp": "ダッドリー",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:0009E8",
+   "ptr": [
+    908
+   ],
+   "jp": "「さすが、われらが女王。この機動殻を\n　盾にすればいいだなんて！　そうすれば\n　操って開けられますから！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000A54",
+   "ptr": [
+    968,
+    1478
+   ],
+   "jp": "ev19_287",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000A60",
+   "ptr": [
+    1008
+   ],
+   "jp": "VC012_000320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000A70",
+   "ptr": [
+    1043
+   ],
+   "jp": "「鈴さん、掴まってください！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000A90",
+   "ptr": [
+    1058
+   ],
+   "jp": "VC016_000490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000AA0",
+   "ptr": [
+    1093
+   ],
+   "jp": "「えっ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000AAC",
+   "ptr": [
+    1248
+   ],
+   "jp": "VC506_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000ABC",
+   "ptr": [
+    1268
+   ],
+   "jp": "英国学生Ａ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000AC8",
+   "ptr": [
+    1283
+   ],
+   "jp": "「ダッドリー様、準備完了しました！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000AF0",
+   "ptr": [
+    1343
+   ],
+   "jp": "ev19_289",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000AFC",
+   "ptr": [
+    1383
+   ],
+   "jp": "VC083_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000B0C",
+   "ptr": [
+    1418
+   ],
+   "jp": "「いいい、いくわよ！　ご開ちょ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000B30",
+   "ptr": [
+    1518
+   ],
+   "jp": "M28",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000B34",
+   "ptr": [
+    1533
+   ],
+   "jp": "VC012_000330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000B44",
+   "ptr": [
+    1568
+   ],
+   "jp": "「いっけぇ～！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000B58",
+   "ptr": [
+    1583
+   ],
+   "jp": "SE050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000B60",
+   "ptr": [
+    1728
+   ],
+   "jp": "SE032",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000B68",
+   "ptr": [
+    1908
+   ],
+   "jp": "VC083_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000B78",
+   "ptr": [
+    1943
+   ],
+   "jp": "「きゃあっ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000B88",
+   "ptr": [
+    1958
+   ],
+   "jp": "SE225a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000B90",
+   "ptr": [
+    2023
+   ],
+   "jp": "ev19_296",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000B9C",
+   "ptr": [
+    2078
+   ],
+   "jp": "VC016_000500",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_3_01.bin:000BAC",
+   "ptr": [
+    2113
+   ],
+   "jp": "「きゃぁ～～～～っっっ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

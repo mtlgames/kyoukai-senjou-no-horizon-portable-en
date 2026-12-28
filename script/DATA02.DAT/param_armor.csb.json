@@ -1,0 +1,9668 @@
+{
+ "sources": [
+  "DATA02.DAT/param_armor.csb",
+  "DATA02.DAT/param.pak/param_armor.csb"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A888",
+   "ptr": [
+    6496
+   ],
+   "jp": "識別名（半角15文字まで）",
+   "en": "",
+   "max": null,
+   "box": "param_armor.0",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A8A4",
+   "ptr": [
+    6500
+   ],
+   "jp": "ベースとなる武器防具ID",
+   "en": "",
+   "max": null,
+   "box": "param_armor.1",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A8BC",
+   "ptr": [
+    6504
+   ],
+   "jp": "メモ",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A8C4",
+   "ptr": [
+    6508
+   ],
+   "jp": "スキルセット0",
+   "en": "",
+   "max": null,
+   "box": "param_armor.3",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A8D4",
+   "ptr": [
+    6512
+   ],
+   "jp": "スキルセット1",
+   "en": "",
+   "max": null,
+   "box": "param_armor.4",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A8E4",
+   "ptr": [
+    6516
+   ],
+   "jp": "スキルセット2",
+   "en": "",
+   "max": null,
+   "box": "param_armor.5",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A8F4",
+   "ptr": [
+    6520
+   ],
+   "jp": "スキルセット3",
+   "en": "",
+   "max": null,
+   "box": "param_armor.6",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A904",
+   "ptr": [
+    6524
+   ],
+   "jp": "スキルセット4",
+   "en": "",
+   "max": null,
+   "box": "param_armor.7",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A914",
+   "ptr": [
+    6528
+   ],
+   "jp": "スキルセット5",
+   "en": "",
+   "max": null,
+   "box": "param_armor.8",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A924",
+   "ptr": [
+    6532
+   ],
+   "jp": "スキルセット6",
+   "en": "",
+   "max": null,
+   "box": "param_armor.9",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A934",
+   "ptr": [
+    6536
+   ],
+   "jp": "スキルセット7",
+   "en": "",
+   "max": null,
+   "box": "param_armor.10",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A944",
+   "ptr": [
+    6540
+   ],
+   "jp": "スキルセット8",
+   "en": "",
+   "max": null,
+   "box": "param_armor.11",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A954",
+   "ptr": [
+    6544
+   ],
+   "jp": "スキルセット9",
+   "en": "",
+   "max": null,
+   "box": "param_armor.12",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A964",
+   "ptr": [
+    6548
+   ],
+   "jp": "スキルセット10",
+   "en": "",
+   "max": null,
+   "box": "param_armor.13",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A974",
+   "ptr": [
+    6552
+   ],
+   "jp": "スキルセット11",
+   "en": "",
+   "max": null,
+   "box": "param_armor.14",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A984",
+   "ptr": [
+    6556
+   ],
+   "jp": "スキルセット12",
+   "en": "",
+   "max": null,
+   "box": "param_armor.15",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A994",
+   "ptr": [
+    6560
+   ],
+   "jp": "スキルセット13",
+   "en": "",
+   "max": null,
+   "box": "param_armor.16",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A9A4",
+   "ptr": [
+    6564
+   ],
+   "jp": "スキルセット14",
+   "en": "",
+   "max": null,
+   "box": "param_armor.17",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A9B4",
+   "ptr": [
+    6568
+   ],
+   "jp": "スキルセット15",
+   "en": "",
+   "max": null,
+   "box": "param_armor.18",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A9C4",
+   "ptr": [
+    6572
+   ],
+   "jp": "スキルセット16",
+   "en": "",
+   "max": null,
+   "box": "param_armor.19",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A9D4",
+   "ptr": [
+    6576
+   ],
+   "jp": "スキルセット17",
+   "en": "",
+   "max": null,
+   "box": "param_armor.20",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A9E4",
+   "ptr": [
+    6580
+   ],
+   "jp": "スキルセット18",
+   "en": "",
+   "max": null,
+   "box": "param_armor.21",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01A9F4",
+   "ptr": [
+    6584
+   ],
+   "jp": "スキルセット19",
+   "en": "",
+   "max": null,
+   "box": "param_armor.22",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AA04",
+   "ptr": [
+    6588
+   ],
+   "jp": "スキルセット20",
+   "en": "",
+   "max": null,
+   "box": "param_armor.23",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AA14",
+   "ptr": [
+    6592
+   ],
+   "jp": "スキルセット21",
+   "en": "",
+   "max": null,
+   "box": "param_armor.24",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AA24",
+   "ptr": [
+    6596
+   ],
+   "jp": "スキルセット22",
+   "en": "",
+   "max": null,
+   "box": "param_armor.25",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AA34",
+   "ptr": [
+    6600
+   ],
+   "jp": "スキルセット23",
+   "en": "",
+   "max": null,
+   "box": "param_armor.26",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AA44",
+   "ptr": [
+    6604
+   ],
+   "jp": "スキルセット24",
+   "en": "",
+   "max": null,
+   "box": "param_armor.27",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AA54",
+   "ptr": [
+    6608
+   ],
+   "jp": "スキルセット25",
+   "en": "",
+   "max": null,
+   "box": "param_armor.28",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AA64",
+   "ptr": [
+    6612
+   ],
+   "jp": "スキルセット26",
+   "en": "",
+   "max": null,
+   "box": "param_armor.29",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AA74",
+   "ptr": [
+    6616
+   ],
+   "jp": "スキルセット27",
+   "en": "",
+   "max": null,
+   "box": "param_armor.30",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AA84",
+   "ptr": [
+    6620
+   ],
+   "jp": "スキルセット28",
+   "en": "",
+   "max": null,
+   "box": "param_armor.31",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AA94",
+   "ptr": [
+    6624
+   ],
+   "jp": "スキルセット29",
+   "en": "",
+   "max": null,
+   "box": "param_armor.32",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AAC4",
+   "ptr": [
+    7096
+   ],
+   "jp": "学生服(男子)",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AAF4",
+   "ptr": [
+    7244
+   ],
+   "jp": "学生服(女子)",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AB24",
+   "ptr": [
+    7540
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AB5C",
+   "ptr": [
+    7688
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AB94",
+   "ptr": [
+    7836
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01ABCC",
+   "ptr": [
+    8132
+   ],
+   "jp": "学生服(男子)",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AC1C",
+   "ptr": [
+    8280
+   ],
+   "jp": "学生服(女子)",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AC6C",
+   "ptr": [
+    8428
+   ],
+   "jp": "二代専用甲冑",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01ACBC",
+   "ptr": [
+    8708
+   ],
+   "jp": "素体・モンスター",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AD00",
+   "ptr": [
+    8840
+   ],
+   "jp": "素体・人",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AD54",
+   "ptr": [
+    8972
+   ],
+   "jp": "学生服(男子)",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01ADAC",
+   "ptr": [
+    9104
+   ],
+   "jp": "学生服(女子)",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AE04",
+   "ptr": [
+    9236
+   ],
+   "jp": "専用服・侍(男性)",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AE58",
+   "ptr": [
+    9368
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AE98",
+   "ptr": [
+    9500
+   ],
+   "jp": "三征西班牙・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AEF4",
+   "ptr": [
+    9632
+   ],
+   "jp": "ゴブリンの皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AF34",
+   "ptr": [
+    9764
+   ],
+   "jp": "狼の毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AF70",
+   "ptr": [
+    9896
+   ],
+   "jp": "水のエレメント用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AFB4",
+   "ptr": [
+    10028
+   ],
+   "jp": "蛇の皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01AFEC",
+   "ptr": [
+    10160
+   ],
+   "jp": "馬の皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B024",
+   "ptr": [
+    10292
+   ],
+   "jp": "ヤクザ用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B070",
+   "ptr": [
+    10424
+   ],
+   "jp": "スライム用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B0AC",
+   "ptr": [
+    10556
+   ],
+   "jp": "鳥用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B0E4",
+   "ptr": [
+    10688
+   ],
+   "jp": "材木",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B114",
+   "ptr": [
+    10952
+   ],
+   "jp": "ランダム用キャラ・学生服(男子)・下位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B17C",
+   "ptr": [
+    11084
+   ],
+   "jp": "ランダム用キャラ・学生服(男子)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B1D4",
+   "ptr": [
+    11216
+   ],
+   "jp": "ランダム用キャラ・学生服(男子)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B22C",
+   "ptr": [
+    11348
+   ],
+   "jp": "ランダム用キャラ・学生服(女子)・下位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B294",
+   "ptr": [
+    11480
+   ],
+   "jp": "ランダム用キャラ・学生服(女子)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B2EC",
+   "ptr": [
+    11612
+   ],
+   "jp": "ランダム用キャラ・学生服(女子)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B344",
+   "ptr": [
+    11876
+   ],
+   "jp": "専用服・侍(女性)・最上位　※炎",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B3AC",
+   "ptr": [
+    12008
+   ],
+   "jp": "専用服・侍(女性)・最上位　※炎",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B414",
+   "ptr": [
+    12140
+   ],
+   "jp": "極東学生服(女子)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B478",
+   "ptr": [
+    12272
+   ],
+   "jp": "英国・学生服・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B4CC",
+   "ptr": [
+    12536
+   ],
+   "jp": "精霊護符・火・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B524",
+   "ptr": [
+    12668
+   ],
+   "jp": "精霊護符・水・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B57C",
+   "ptr": [
+    12800
+   ],
+   "jp": "精霊護符・土・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B5CC",
+   "ptr": [
+    12932
+   ],
+   "jp": "精霊護符・風・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B624",
+   "ptr": [
+    13064
+   ],
+   "jp": "聖術符(カトリック)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B678",
+   "ptr": [
+    13196
+   ],
+   "jp": "聖術符(プロテスタント)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B6D0",
+   "ptr": [
+    13328
+   ],
+   "jp": "機動殻\"奔獣\"・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B708",
+   "ptr": [
+    13460
+   ],
+   "jp": "極東盾・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B750",
+   "ptr": [
+    13592
+   ],
+   "jp": "スモールシールド・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B7A4",
+   "ptr": [
+    13724
+   ],
+   "jp": "ラージシールド・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B7F4",
+   "ptr": [
+    13856
+   ],
+   "jp": "K.P.A.Italia盾・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B844",
+   "ptr": [
+    13988
+   ],
+   "jp": "木の盾・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B88C",
+   "ptr": [
+    14120
+   ],
+   "jp": "バケツヘル・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B8D8",
+   "ptr": [
+    14252
+   ],
+   "jp": "三角巾・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B920",
+   "ptr": [
+    14384
+   ],
+   "jp": "“見下し魔山”の符・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B974",
+   "ptr": [
+    14516
+   ],
+   "jp": "素体・モンスター・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01B9C8",
+   "ptr": [
+    14648
+   ],
+   "jp": "素体・人・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01BA14",
+   "ptr": [
+    14780
+   ],
+   "jp": "素体・その他・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01BA64",
+   "ptr": [
+    14912
+   ],
+   "jp": "素体・動かないもの・何もしないのみ",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01BAA8",
+   "ptr": [
+    15044
+   ],
+   "jp": "極東学生服(男子)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01BB04",
+   "ptr": [
+    15176
+   ],
+   "jp": "極東学生服(女子)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01BB60",
+   "ptr": [
+    15308
+   ],
+   "jp": "極東学生服(男子)・宗茂用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01BBA4",
+   "ptr": [
+    15440
+   ],
+   "jp": "極東学生服(女子)・誾用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01BBE4",
+   "ptr": [
+    15572
+   ],
+   "jp": "専用服・遊び人・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01BC44",
+   "ptr": [
+    15704
+   ],
+   "jp": "専用服・遊び人（喜美用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01BCAC",
+   "ptr": [
+    15836
+   ],
+   "jp": "専用服・白魔術師(男性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01BD14",
+   "ptr": [
+    15968
+   ],
+   "jp": "専用服・白魔術師(女性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01BD7C",
+   "ptr": [
+    16100
+   ],
+   "jp": "白嬢第一段階装備・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01BDE0",
+   "ptr": [
+    16232
+   ],
+   "jp": "専用服・黒魔術師(男性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01BE48",
+   "ptr": [
+    16364
+   ],
+   "jp": "専用服・黒魔術師(女性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01BEB0",
+   "ptr": [
+    16496
+   ],
+   "jp": "黒嬢第一段階装備・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01BF14",
+   "ptr": [
+    16628
+   ],
+   "jp": "専用服・巫女・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01BF74",
+   "ptr": [
+    16760
+   ],
+   "jp": "専用服・巫女(浅間用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01BFB4",
+   "ptr": [
+    16892
+   ],
+   "jp": "専用服・錬金術士(男性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C01C",
+   "ptr": [
+    17024
+   ],
+   "jp": "専用服・錬金術士(女性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C084",
+   "ptr": [
+    17156
+   ],
+   "jp": "専用服・騎士(男性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C0E8",
+   "ptr": [
+    17288
+   ],
+   "jp": "専用服・騎士(女性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C14C",
+   "ptr": [
+    17420
+   ],
+   "jp": "専用服・格闘士(男性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C1B4",
+   "ptr": [
+    17552
+   ],
+   "jp": "専用服・格闘士(女性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C21C",
+   "ptr": [
+    17684
+   ],
+   "jp": "専用服・侍(男性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C280",
+   "ptr": [
+    17816
+   ],
+   "jp": "専用服・侍(女性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C2E4",
+   "ptr": [
+    17948
+   ],
+   "jp": "専用服・忍者(男性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C348",
+   "ptr": [
+    18080
+   ],
+   "jp": "専用服・忍者(女性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C3AC",
+   "ptr": [
+    18212
+   ],
+   "jp": "専用服・工士(男性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C410",
+   "ptr": [
+    18344
+   ],
+   "jp": "専用服・工士(女性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C474",
+   "ptr": [
+    18476
+   ],
+   "jp": "水着(男性用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C4D4",
+   "ptr": [
+    18608
+   ],
+   "jp": "水着(ホライゾン用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C538",
+   "ptr": [
+    18740
+   ],
+   "jp": "水着(正純用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C598",
+   "ptr": [
+    18872
+   ],
+   "jp": "水着(ナイト用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C5F8",
+   "ptr": [
+    19004
+   ],
+   "jp": "水着(ナルゼ用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C658",
+   "ptr": [
+    19136
+   ],
+   "jp": "水着(ミトツダイラ用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C6C0",
+   "ptr": [
+    19268
+   ],
+   "jp": "水着(直政用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C720",
+   "ptr": [
+    19400
+   ],
+   "jp": "水着(アデーレ用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C784",
+   "ptr": [
+    19532
+   ],
+   "jp": "水着(浅間用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C7E4",
+   "ptr": [
+    19664
+   ],
+   "jp": "水着(二代用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C844",
+   "ptr": [
+    19796
+   ],
+   "jp": "水着(鈴用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C8A0",
+   "ptr": [
+    19928
+   ],
+   "jp": "水着(喜美用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C900",
+   "ptr": [
+    20060
+   ],
+   "jp": "水着(メアリ用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C960",
+   "ptr": [
+    20192
+   ],
+   "jp": "水着(誾用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01C9BC",
+   "ptr": [
+    20324
+   ],
+   "jp": "水着(モブ子用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01CA1C",
+   "ptr": [
+    20456
+   ],
+   "jp": "私服・ホライゾン・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01CA78",
+   "ptr": [
+    20588
+   ],
+   "jp": "二代専用甲冑・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01CAD0",
+   "ptr": [
+    20720
+   ],
+   "jp": "私服・誾・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01CB24",
+   "ptr": [
+    20852
+   ],
+   "jp": "私服・宗茂・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01CB78",
+   "ptr": [
+    20984
+   ],
+   "jp": "コボルドの毛皮・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01CBE0",
+   "ptr": [
+    21116
+   ],
+   "jp": "三征西班牙・学生服・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01CC4C",
+   "ptr": [
+    21248
+   ],
+   "jp": "三征西班牙・学生服・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01CCC0",
+   "ptr": [
+    21308
+   ],
+   "jp": "K.P.A.Italia・学生服・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01CD30",
+   "ptr": [
+    21368
+   ],
+   "jp": "英国・学生服・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01CD98",
+   "ptr": [
+    21428
+   ],
+   "jp": "英国・学生服・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01CDD0",
+   "ptr": [
+    21488
+   ],
+   "jp": "英国・学生服・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01CE3C",
+   "ptr": [
+    21548
+   ],
+   "jp": "装甲板・三征西班牙・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01CEA8",
+   "ptr": [
+    21608
+   ],
+   "jp": "装甲板・K.P.A.Italia・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01CF18",
+   "ptr": [
+    21668
+   ],
+   "jp": "ゴブリンの皮・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01CF80",
+   "ptr": [
+    21728
+   ],
+   "jp": "トレントの皮・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01CFE8",
+   "ptr": [
+    21788
+   ],
+   "jp": "狼の毛皮・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D04C",
+   "ptr": [
+    21848
+   ],
+   "jp": "ジョンソンの錬金ベルト・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D0BC",
+   "ptr": [
+    21908
+   ],
+   "jp": "火のエレメント用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D130",
+   "ptr": [
+    21968
+   ],
+   "jp": "水のエレメント用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D19C",
+   "ptr": [
+    22028
+   ],
+   "jp": "風のエレメント用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D208",
+   "ptr": [
+    22088
+   ],
+   "jp": "土のエレメント用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D274",
+   "ptr": [
+    22148
+   ],
+   "jp": "蛇の皮・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D2D4",
+   "ptr": [
+    22208
+   ],
+   "jp": "馬の皮・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D334",
+   "ptr": [
+    22268
+   ],
+   "jp": "ケルピーの皮・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D39C",
+   "ptr": [
+    22328
+   ],
+   "jp": "ペガサスの皮・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D404",
+   "ptr": [
+    22388
+   ],
+   "jp": "ユニコーンの皮・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D46C",
+   "ptr": [
+    22448
+   ],
+   "jp": "ヤクザ用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D4D0",
+   "ptr": [
+    22508
+   ],
+   "jp": "鬼用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D530",
+   "ptr": [
+    22568
+   ],
+   "jp": "鬼女用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D590",
+   "ptr": [
+    22628
+   ],
+   "jp": "竜・陸用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D5FC",
+   "ptr": [
+    22688
+   ],
+   "jp": "竜・海用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D668",
+   "ptr": [
+    22748
+   ],
+   "jp": "竜・空用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D6D4",
+   "ptr": [
+    22808
+   ],
+   "jp": "非神槌用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D738",
+   "ptr": [
+    22868
+   ],
+   "jp": "森の巨人用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D79C",
+   "ptr": [
+    22928
+   ],
+   "jp": "伏竜用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D804",
+   "ptr": [
+    22988
+   ],
+   "jp": "牙守用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D864",
+   "ptr": [
+    23048
+   ],
+   "jp": "非神刀用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D8C8",
+   "ptr": [
+    23108
+   ],
+   "jp": "スライム用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D92C",
+   "ptr": [
+    23168
+   ],
+   "jp": "鳥用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D98C",
+   "ptr": [
+    23228
+   ],
+   "jp": "空竜用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01D9F4",
+   "ptr": [
+    23288
+   ],
+   "jp": "大竜用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DA5C",
+   "ptr": [
+    23348
+   ],
+   "jp": "立ち竜用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DAC8",
+   "ptr": [
+    23408
+   ],
+   "jp": "抱き枕・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DB28",
+   "ptr": [
+    23468
+   ],
+   "jp": "ネンジ用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DB8C",
+   "ptr": [
+    23528
+   ],
+   "jp": "イトケン用・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DBF0",
+   "ptr": [
+    23588
+   ],
+   "jp": "忠勝の鎧・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DC54",
+   "ptr": [
+    23648
+   ],
+   "jp": "魔術帽子・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DCB8",
+   "ptr": [
+    23708
+   ],
+   "jp": "炎・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DCE4",
+   "ptr": [
+    23768
+   ],
+   "jp": "水・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DD10",
+   "ptr": [
+    23828
+   ],
+   "jp": "材木・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DD40",
+   "ptr": [
+    23888
+   ],
+   "jp": "石材・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DD70",
+   "ptr": [
+    23948
+   ],
+   "jp": "土砂・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DDA0",
+   "ptr": [
+    24008
+   ],
+   "jp": "密林・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DDD0",
+   "ptr": [
+    24068
+   ],
+   "jp": "？マーク・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DE04",
+   "ptr": [
+    24128
+   ],
+   "jp": "焼肉・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DE34",
+   "ptr": [
+    24260
+   ],
+   "jp": "ディナー・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DE68",
+   "ptr": [
+    24392
+   ],
+   "jp": "木箱・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DE98",
+   "ptr": [
+    24524
+   ],
+   "jp": "瓦・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DEC4",
+   "ptr": [
+    24656
+   ],
+   "jp": "私服(ネシンバラ専用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DF04",
+   "ptr": [
+    24788
+   ],
+   "jp": "商人服(シロジロ専用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DF44",
+   "ptr": [
+    24920
+   ],
+   "jp": "私服(点蔵専用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DF7C",
+   "ptr": [
+    25052
+   ],
+   "jp": "騎士服(ミトツダイラ専用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DFC0",
+   "ptr": [
+    25184
+   ],
+   "jp": "私服(直政専用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01DFF8",
+   "ptr": [
+    25316
+   ],
+   "jp": "私服(ノリキ専用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E034",
+   "ptr": [
+    25448
+   ],
+   "jp": "ドレス(鈴専用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E06C",
+   "ptr": [
+    25580
+   ],
+   "jp": "私服(メアリ専用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E0C8",
+   "ptr": [
+    25712
+   ],
+   "jp": "フード付き(メアリ専用)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E108",
+   "ptr": [
+    25844
+   ],
+   "jp": "左利き用グラブ・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E158",
+   "ptr": [
+    25976
+   ],
+   "jp": "右利き用グラブ・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E1A8",
+   "ptr": [
+    26108
+   ],
+   "jp": "汎用私服(男性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E1F0",
+   "ptr": [
+    26240
+   ],
+   "jp": "汎用私服(女性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E238",
+   "ptr": [
+    26372
+   ],
+   "jp": "かんざし・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E284",
+   "ptr": [
+    26504
+   ],
+   "jp": "櫛・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E2C8",
+   "ptr": [
+    26636
+   ],
+   "jp": "黒帯・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E310",
+   "ptr": [
+    26768
+   ],
+   "jp": "お守り・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E358",
+   "ptr": [
+    26900
+   ],
+   "jp": "翡翠(ジェード)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E3A8",
+   "ptr": [
+    27032
+   ],
+   "jp": "柘榴石(ガーネット)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E3FC",
+   "ptr": [
+    27164
+   ],
+   "jp": "金剛石(ダイヤモンド)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E454",
+   "ptr": [
+    27296
+   ],
+   "jp": "虎目石(タイガーズアイ)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E4AC",
+   "ptr": [
+    27428
+   ],
+   "jp": "瑠璃(ラピスラズリ)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E500",
+   "ptr": [
+    27560
+   ],
+   "jp": "孔雀石(マラカイト)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E554",
+   "ptr": [
+    27692
+   ],
+   "jp": "紅玉(ルビー)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E5A4",
+   "ptr": [
+    27824
+   ],
+   "jp": "紫水晶(アメジスト)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E5F8",
+   "ptr": [
+    27956
+   ],
+   "jp": "紅水晶(ローズクォーツ)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E650",
+   "ptr": [
+    28088
+   ],
+   "jp": "真珠(パール)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E6A0",
+   "ptr": [
+    28220
+   ],
+   "jp": "精霊護符・火・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E6F4",
+   "ptr": [
+    28352
+   ],
+   "jp": "精霊護符・水・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E748",
+   "ptr": [
+    28508
+   ],
+   "jp": "精霊護符・土・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E794",
+   "ptr": [
+    28664
+   ],
+   "jp": "精霊護符・風・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E7E8",
+   "ptr": [
+    28820
+   ],
+   "jp": "聖術符(カトリック)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E83C",
+   "ptr": [
+    28976
+   ],
+   "jp": "聖術符(プロテスタント)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E894",
+   "ptr": [
+    29132
+   ],
+   "jp": "機動殻\"奔獣\"・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E8E0",
+   "ptr": [
+    29288
+   ],
+   "jp": "極東盾・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E928",
+   "ptr": [
+    29444
+   ],
+   "jp": "スモールシールド・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E978",
+   "ptr": [
+    29600
+   ],
+   "jp": "ラージシールド・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01E9C8",
+   "ptr": [
+    29756
+   ],
+   "jp": "K.P.A.Italia盾・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01EA18",
+   "ptr": [
+    29912
+   ],
+   "jp": "木の盾・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01EA60",
+   "ptr": [
+    30068
+   ],
+   "jp": "バケツヘル・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01EAAC",
+   "ptr": [
+    30224
+   ],
+   "jp": "三角巾・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01EAF4",
+   "ptr": [
+    30380
+   ],
+   "jp": "“見下し魔山”の符・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01EB48",
+   "ptr": [
+    30536
+   ],
+   "jp": "素体・モンスター・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01EBB0",
+   "ptr": [
+    30692
+   ],
+   "jp": "素体・人・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01EC10",
+   "ptr": [
+    30848
+   ],
+   "jp": "素体・その他・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01EC74",
+   "ptr": [
+    31004
+   ],
+   "jp": "素体・動かないもの・何もしないのみ",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01ECB8",
+   "ptr": [
+    31160
+   ],
+   "jp": "極東学生服(男子)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01ED20",
+   "ptr": [
+    31316
+   ],
+   "jp": "極東学生服(女子)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01ED88",
+   "ptr": [
+    31472
+   ],
+   "jp": "専用服・遊び人・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01EDF0",
+   "ptr": [
+    31628
+   ],
+   "jp": "専用服・遊び人（喜美用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01EE60",
+   "ptr": [
+    31784
+   ],
+   "jp": "専用服・白魔術師(男性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01EED0",
+   "ptr": [
+    31940
+   ],
+   "jp": "専用服・白魔術師(女性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01EF40",
+   "ptr": [
+    32096
+   ],
+   "jp": "白嬢第一段階装備・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01EFA8",
+   "ptr": [
+    32252
+   ],
+   "jp": "専用服・黒魔術師(男性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F018",
+   "ptr": [
+    32408
+   ],
+   "jp": "専用服・黒魔術師(女性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F088",
+   "ptr": [
+    32564
+   ],
+   "jp": "黒嬢第一段階装備・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F0F0",
+   "ptr": [
+    32720
+   ],
+   "jp": "専用服・巫女・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F154",
+   "ptr": [
+    32876
+   ],
+   "jp": "専用服・巫女(浅間用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F1C0",
+   "ptr": [
+    33032
+   ],
+   "jp": "専用服・錬金術士(男性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F230",
+   "ptr": [
+    33188
+   ],
+   "jp": "専用服・錬金術士(女性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F2A0",
+   "ptr": [
+    33344
+   ],
+   "jp": "専用服・騎士(男性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F30C",
+   "ptr": [
+    33476
+   ],
+   "jp": "専用服・騎士(女性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F378",
+   "ptr": [
+    33608
+   ],
+   "jp": "専用服・格闘士(男性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F3E4",
+   "ptr": [
+    33740
+   ],
+   "jp": "専用服・格闘士(女性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F450",
+   "ptr": [
+    33872
+   ],
+   "jp": "専用服・侍(男性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F4B8",
+   "ptr": [
+    34004
+   ],
+   "jp": "専用服・侍(女性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F520",
+   "ptr": [
+    34136
+   ],
+   "jp": "専用服・忍者(男性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F58C",
+   "ptr": [
+    34268
+   ],
+   "jp": "専用服・忍者(女性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F5F8",
+   "ptr": [
+    34400
+   ],
+   "jp": "専用服・工士(男性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F664",
+   "ptr": [
+    34532
+   ],
+   "jp": "専用服・工士(女性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F6D0",
+   "ptr": [
+    34664
+   ],
+   "jp": "水着(男性用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F734",
+   "ptr": [
+    34796
+   ],
+   "jp": "水着(ホライゾン用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F7A0",
+   "ptr": [
+    34928
+   ],
+   "jp": "水着(正純用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F804",
+   "ptr": [
+    35060
+   ],
+   "jp": "水着(ナイト用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F86C",
+   "ptr": [
+    35192
+   ],
+   "jp": "水着(ナルゼ用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F8D4",
+   "ptr": [
+    35324
+   ],
+   "jp": "水着(ミトツダイラ用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F940",
+   "ptr": [
+    35456
+   ],
+   "jp": "水着(直政用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01F9A4",
+   "ptr": [
+    35592
+   ],
+   "jp": "水着(アデーレ用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01FA0C",
+   "ptr": [
+    35728
+   ],
+   "jp": "水着(浅間用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01FA70",
+   "ptr": [
+    35864
+   ],
+   "jp": "水着(二代用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01FAD4",
+   "ptr": [
+    36000
+   ],
+   "jp": "水着(鈴用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01FB38",
+   "ptr": [
+    36136
+   ],
+   "jp": "水着(喜美用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01FB9C",
+   "ptr": [
+    36272
+   ],
+   "jp": "水着(メアリ用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01FC04",
+   "ptr": [
+    36408
+   ],
+   "jp": "水着(誾用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01FC68",
+   "ptr": [
+    36544
+   ],
+   "jp": "水着(モブ子用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01FCD0",
+   "ptr": [
+    36680
+   ],
+   "jp": "私服・ホライゾン・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01FD38",
+   "ptr": [
+    36816
+   ],
+   "jp": "二代専用甲冑・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01FD9C",
+   "ptr": [
+    36952
+   ],
+   "jp": "私服・誾・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01FDFC",
+   "ptr": [
+    37088
+   ],
+   "jp": "私服・宗茂・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01FE60",
+   "ptr": [
+    37224
+   ],
+   "jp": "コボルドの毛皮・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01FEC8",
+   "ptr": [
+    37360
+   ],
+   "jp": "三征西班牙・学生服・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01FF34",
+   "ptr": [
+    37496
+   ],
+   "jp": "三征西班牙・学生服・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:01FFA4",
+   "ptr": [
+    37632
+   ],
+   "jp": "K.P.A.Italia・学生服・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020010",
+   "ptr": [
+    37768
+   ],
+   "jp": "英国・学生服・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020074",
+   "ptr": [
+    37904
+   ],
+   "jp": "英国・学生服・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0200E0",
+   "ptr": [
+    38040
+   ],
+   "jp": "装甲板・三征西班牙・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02014C",
+   "ptr": [
+    38176
+   ],
+   "jp": "装甲板・K.P.A.Italia・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0201B8",
+   "ptr": [
+    38312
+   ],
+   "jp": "ゴブリンの皮・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02021C",
+   "ptr": [
+    38448
+   ],
+   "jp": "トレントの皮・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020280",
+   "ptr": [
+    38584
+   ],
+   "jp": "狼の毛皮・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0202E0",
+   "ptr": [
+    38720
+   ],
+   "jp": "ジョンソンの錬金ベルト・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020350",
+   "ptr": [
+    38856
+   ],
+   "jp": "火のエレメント用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0203B8",
+   "ptr": [
+    38992
+   ],
+   "jp": "水のエレメント用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020420",
+   "ptr": [
+    39128
+   ],
+   "jp": "風のエレメント用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020488",
+   "ptr": [
+    39264
+   ],
+   "jp": "土のエレメント用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0204F0",
+   "ptr": [
+    39400
+   ],
+   "jp": "蛇の皮・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020550",
+   "ptr": [
+    39536
+   ],
+   "jp": "馬の皮・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0205B0",
+   "ptr": [
+    39672
+   ],
+   "jp": "ケルピーの皮・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020614",
+   "ptr": [
+    39808
+   ],
+   "jp": "ペガサスの皮・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020678",
+   "ptr": [
+    39944
+   ],
+   "jp": "ユニコーンの皮・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0206E0",
+   "ptr": [
+    40080
+   ],
+   "jp": "ヤクザ用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020740",
+   "ptr": [
+    40216
+   ],
+   "jp": "鬼用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02079C",
+   "ptr": [
+    40352
+   ],
+   "jp": "鬼女用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0207FC",
+   "ptr": [
+    40488
+   ],
+   "jp": "竜・陸用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02085C",
+   "ptr": [
+    40624
+   ],
+   "jp": "竜・海用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0208BC",
+   "ptr": [
+    40760
+   ],
+   "jp": "竜・空用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02091C",
+   "ptr": [
+    40896
+   ],
+   "jp": "非神槌用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02097C",
+   "ptr": [
+    41032
+   ],
+   "jp": "森の巨人用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0209E0",
+   "ptr": [
+    41168
+   ],
+   "jp": "伏竜用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020A40",
+   "ptr": [
+    41304
+   ],
+   "jp": "牙守用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020AA0",
+   "ptr": [
+    41440
+   ],
+   "jp": "非神刀用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020B00",
+   "ptr": [
+    41576
+   ],
+   "jp": "スライム用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020B64",
+   "ptr": [
+    41712
+   ],
+   "jp": "鳥用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020BC0",
+   "ptr": [
+    41848
+   ],
+   "jp": "空竜用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020C20",
+   "ptr": [
+    41984
+   ],
+   "jp": "大竜用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020C80",
+   "ptr": [
+    42120
+   ],
+   "jp": "立ち竜用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020CE0",
+   "ptr": [
+    42256
+   ],
+   "jp": "抱き枕・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020D40",
+   "ptr": [
+    42392
+   ],
+   "jp": "ネンジ用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020DA0",
+   "ptr": [
+    42528
+   ],
+   "jp": "イトケン用・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020E04",
+   "ptr": [
+    42664
+   ],
+   "jp": "忠勝の鎧・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020E64",
+   "ptr": [
+    42800
+   ],
+   "jp": "魔術帽子・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020EC4",
+   "ptr": [
+    42936
+   ],
+   "jp": "炎・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020EF0",
+   "ptr": [
+    43072
+   ],
+   "jp": "水・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020F1C",
+   "ptr": [
+    43208
+   ],
+   "jp": "材木・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020F48",
+   "ptr": [
+    43344
+   ],
+   "jp": "石材・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020F74",
+   "ptr": [
+    43480
+   ],
+   "jp": "土砂・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020FA0",
+   "ptr": [
+    43616
+   ],
+   "jp": "密林・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020FCC",
+   "ptr": [
+    43752
+   ],
+   "jp": "？マーク・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:020FFC",
+   "ptr": [
+    43888
+   ],
+   "jp": "焼肉・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021028",
+   "ptr": [
+    44024
+   ],
+   "jp": "ディナー・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021058",
+   "ptr": [
+    44160
+   ],
+   "jp": "木箱・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021084",
+   "ptr": [
+    44296
+   ],
+   "jp": "瓦・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0210B0",
+   "ptr": [
+    44432
+   ],
+   "jp": "私服(ネシンバラ専用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021104",
+   "ptr": [
+    44568
+   ],
+   "jp": "商人服(シロジロ専用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021158",
+   "ptr": [
+    44704
+   ],
+   "jp": "私服(点蔵専用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0211A8",
+   "ptr": [
+    44840
+   ],
+   "jp": "騎士服(ミトツダイラ専用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021200",
+   "ptr": [
+    44976
+   ],
+   "jp": "私服(直政専用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021250",
+   "ptr": [
+    45112
+   ],
+   "jp": "私服(ノリキ専用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0212A0",
+   "ptr": [
+    45248
+   ],
+   "jp": "ドレス(鈴専用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0212F0",
+   "ptr": [
+    45384
+   ],
+   "jp": "私服(メアリ専用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021340",
+   "ptr": [
+    45520
+   ],
+   "jp": "フード付き(メアリ専用)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021398",
+   "ptr": [
+    45656
+   ],
+   "jp": "左利き用グラブ・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0213E8",
+   "ptr": [
+    45792
+   ],
+   "jp": "右利き用グラブ・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021438",
+   "ptr": [
+    45928
+   ],
+   "jp": "汎用私服(男性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021488",
+   "ptr": [
+    46064
+   ],
+   "jp": "汎用私服(女性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0214D8",
+   "ptr": [
+    46200
+   ],
+   "jp": "かんざし・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021520",
+   "ptr": [
+    46336
+   ],
+   "jp": "櫛・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021564",
+   "ptr": [
+    46468
+   ],
+   "jp": "黒帯・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0215A8",
+   "ptr": [
+    46600
+   ],
+   "jp": "お守り・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0215F0",
+   "ptr": [
+    46732
+   ],
+   "jp": "翡翠(ジェード)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021640",
+   "ptr": [
+    46864
+   ],
+   "jp": "柘榴石(ガーネット)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021694",
+   "ptr": [
+    46996
+   ],
+   "jp": "金剛石(ダイヤモンド)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0216E8",
+   "ptr": [
+    47128
+   ],
+   "jp": "虎目石(タイガーズアイ)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021740",
+   "ptr": [
+    47260
+   ],
+   "jp": "瑠璃(ラピスラズリ)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021794",
+   "ptr": [
+    47392
+   ],
+   "jp": "孔雀石(マラカイト)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0217E8",
+   "ptr": [
+    47524
+   ],
+   "jp": "紅玉(ルビー)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021834",
+   "ptr": [
+    47656
+   ],
+   "jp": "紫水晶(アメジスト)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021888",
+   "ptr": [
+    47788
+   ],
+   "jp": "紅水晶(ローズクォーツ)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0218E0",
+   "ptr": [
+    47920
+   ],
+   "jp": "真珠(パール)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02192C",
+   "ptr": [
+    48052
+   ],
+   "jp": "精霊護符・火・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02197C",
+   "ptr": [
+    48184
+   ],
+   "jp": "精霊護符・水・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0219CC",
+   "ptr": [
+    48316
+   ],
+   "jp": "精霊護符・土・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021A1C",
+   "ptr": [
+    48448
+   ],
+   "jp": "精霊護符・風・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021A6C",
+   "ptr": [
+    48604
+   ],
+   "jp": "聖術符(カトリック)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021AC0",
+   "ptr": [
+    48760
+   ],
+   "jp": "聖術符(プロテスタント)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021B18",
+   "ptr": [
+    48916
+   ],
+   "jp": "機動殻\"奔獣\"・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021B68",
+   "ptr": [
+    49072
+   ],
+   "jp": "極東盾・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021BB0",
+   "ptr": [
+    49228
+   ],
+   "jp": "スモールシールド・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021C04",
+   "ptr": [
+    49384
+   ],
+   "jp": "ラージシールド・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021C54",
+   "ptr": [
+    49540
+   ],
+   "jp": "K.P.A.Italia盾・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021CA4",
+   "ptr": [
+    49696
+   ],
+   "jp": "木の盾・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021CEC",
+   "ptr": [
+    49852
+   ],
+   "jp": "バケツヘル・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021D38",
+   "ptr": [
+    50008
+   ],
+   "jp": "バケツヘル・最上位・SP",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021D88",
+   "ptr": [
+    50164
+   ],
+   "jp": "三角巾・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021DD0",
+   "ptr": [
+    50320
+   ],
+   "jp": "“見下し魔山”の符・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021E24",
+   "ptr": [
+    50476
+   ],
+   "jp": "素体・モンスター・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021E90",
+   "ptr": [
+    50632
+   ],
+   "jp": "素体・人・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021EF4",
+   "ptr": [
+    50788
+   ],
+   "jp": "素体・その他・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021F5C",
+   "ptr": [
+    50944
+   ],
+   "jp": "素体・動かないもの・何もしないのみ",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:021FA0",
+   "ptr": [
+    51100
+   ],
+   "jp": "極東学生服(男子)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02200C",
+   "ptr": [
+    51256
+   ],
+   "jp": "極東学生服(女子)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022078",
+   "ptr": [
+    51412
+   ],
+   "jp": "専用服・遊び人・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0220E0",
+   "ptr": [
+    51568
+   ],
+   "jp": "専用服・遊び人（喜美用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022150",
+   "ptr": [
+    51724
+   ],
+   "jp": "専用服・白魔術師(男性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0221C0",
+   "ptr": [
+    51880
+   ],
+   "jp": "専用服・白魔術師(女性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022230",
+   "ptr": [
+    52036
+   ],
+   "jp": "白嬢第一段階装備・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02229C",
+   "ptr": [
+    52192
+   ],
+   "jp": "専用服・黒魔術師(男性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02230C",
+   "ptr": [
+    52348
+   ],
+   "jp": "専用服・黒魔術師(女性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02237C",
+   "ptr": [
+    52504
+   ],
+   "jp": "黒嬢第一段階装備・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0223E8",
+   "ptr": [
+    52660
+   ],
+   "jp": "専用服・巫女・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022450",
+   "ptr": [
+    52816
+   ],
+   "jp": "専用服・巫女(浅間用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0224C0",
+   "ptr": [
+    52972
+   ],
+   "jp": "専用服・錬金術士(男性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022530",
+   "ptr": [
+    53128
+   ],
+   "jp": "専用服・錬金術士(女性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0225A0",
+   "ptr": [
+    53284
+   ],
+   "jp": "専用服・騎士(男性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02260C",
+   "ptr": [
+    53440
+   ],
+   "jp": "専用服・騎士(女性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022678",
+   "ptr": [
+    53572
+   ],
+   "jp": "専用服・格闘士(男性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0226E8",
+   "ptr": [
+    53704
+   ],
+   "jp": "専用服・格闘士(女性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022758",
+   "ptr": [
+    53836
+   ],
+   "jp": "専用服・侍(男性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0227C4",
+   "ptr": [
+    53968
+   ],
+   "jp": "専用服・侍(女性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022830",
+   "ptr": [
+    54100
+   ],
+   "jp": "専用服・忍者(男性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02289C",
+   "ptr": [
+    54232
+   ],
+   "jp": "専用服・忍者(女性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022908",
+   "ptr": [
+    54364
+   ],
+   "jp": "専用服・工士(男性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022974",
+   "ptr": [
+    54496
+   ],
+   "jp": "専用服・工士(女性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0229E0",
+   "ptr": [
+    54628
+   ],
+   "jp": "水着(男性用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022A48",
+   "ptr": [
+    54760
+   ],
+   "jp": "水着(ホライゾン用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022AB4",
+   "ptr": [
+    54892
+   ],
+   "jp": "水着(正純用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022B1C",
+   "ptr": [
+    55024
+   ],
+   "jp": "水着(ナイト用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022B84",
+   "ptr": [
+    55156
+   ],
+   "jp": "水着(ナルゼ用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022BEC",
+   "ptr": [
+    55288
+   ],
+   "jp": "水着(ミトツダイラ用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022C5C",
+   "ptr": [
+    55420
+   ],
+   "jp": "水着(直政用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022CC4",
+   "ptr": [
+    55552
+   ],
+   "jp": "水着(アデーレ用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022D30",
+   "ptr": [
+    55684
+   ],
+   "jp": "水着(浅間用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022D98",
+   "ptr": [
+    55816
+   ],
+   "jp": "水着(二代用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022E00",
+   "ptr": [
+    55948
+   ],
+   "jp": "水着(鈴用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022E64",
+   "ptr": [
+    56080
+   ],
+   "jp": "水着(喜美用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022ECC",
+   "ptr": [
+    56212
+   ],
+   "jp": "水着(メアリ用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022F34",
+   "ptr": [
+    56344
+   ],
+   "jp": "水着(誾用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:022F98",
+   "ptr": [
+    56476
+   ],
+   "jp": "水着(モブ子用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023000",
+   "ptr": [
+    56608
+   ],
+   "jp": "私服・ホライゾン・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02306C",
+   "ptr": [
+    56740
+   ],
+   "jp": "二代専用甲冑・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0230D4",
+   "ptr": [
+    56872
+   ],
+   "jp": "私服・誾・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023138",
+   "ptr": [
+    57004
+   ],
+   "jp": "私服・宗茂・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02319C",
+   "ptr": [
+    57136
+   ],
+   "jp": "コボルドの毛皮・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023204",
+   "ptr": [
+    57268
+   ],
+   "jp": "三征西班牙・学生服・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023270",
+   "ptr": [
+    57400
+   ],
+   "jp": "K.P.A.Italia・学生服・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0232E0",
+   "ptr": [
+    57532
+   ],
+   "jp": "英国・学生服・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023348",
+   "ptr": [
+    57664
+   ],
+   "jp": "装甲板・三征西班牙・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0233B4",
+   "ptr": [
+    57776
+   ],
+   "jp": "装甲板・K.P.A.Italia・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023424",
+   "ptr": [
+    57888
+   ],
+   "jp": "ゴブリンの皮・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02348C",
+   "ptr": [
+    58000
+   ],
+   "jp": "トレントの皮・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0234F4",
+   "ptr": [
+    58112
+   ],
+   "jp": "狼の毛皮・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023558",
+   "ptr": [
+    58224
+   ],
+   "jp": "ジョンソンの錬金ベルト・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0235C8",
+   "ptr": [
+    58336
+   ],
+   "jp": "火のエレメント用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023634",
+   "ptr": [
+    58448
+   ],
+   "jp": "水のエレメント用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0236A0",
+   "ptr": [
+    58560
+   ],
+   "jp": "風のエレメント用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02370C",
+   "ptr": [
+    58672
+   ],
+   "jp": "土のエレメント用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023778",
+   "ptr": [
+    58784
+   ],
+   "jp": "蛇の皮・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0237D8",
+   "ptr": [
+    58896
+   ],
+   "jp": "馬の皮・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023838",
+   "ptr": [
+    59008
+   ],
+   "jp": "ケルピーの皮・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0238A0",
+   "ptr": [
+    59120
+   ],
+   "jp": "ペガサスの皮・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023908",
+   "ptr": [
+    59232
+   ],
+   "jp": "ユニコーンの皮・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023970",
+   "ptr": [
+    59344
+   ],
+   "jp": "ヤクザ用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0239D4",
+   "ptr": [
+    59456
+   ],
+   "jp": "鬼用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023A34",
+   "ptr": [
+    59568
+   ],
+   "jp": "鬼女用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023A94",
+   "ptr": [
+    59680
+   ],
+   "jp": "竜・陸用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023AF8",
+   "ptr": [
+    59792
+   ],
+   "jp": "竜・海用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023B5C",
+   "ptr": [
+    59904
+   ],
+   "jp": "竜・空用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023BC0",
+   "ptr": [
+    60016
+   ],
+   "jp": "非神槌用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023C24",
+   "ptr": [
+    60128
+   ],
+   "jp": "森の巨人用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023C88",
+   "ptr": [
+    60240
+   ],
+   "jp": "伏竜用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023CE8",
+   "ptr": [
+    60352
+   ],
+   "jp": "牙守用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023D48",
+   "ptr": [
+    60464
+   ],
+   "jp": "非神刀用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023DAC",
+   "ptr": [
+    60576
+   ],
+   "jp": "スライム用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023E10",
+   "ptr": [
+    60688
+   ],
+   "jp": "鳥用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023E70",
+   "ptr": [
+    60800
+   ],
+   "jp": "空竜用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023ED0",
+   "ptr": [
+    60912
+   ],
+   "jp": "大竜用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023F30",
+   "ptr": [
+    61024
+   ],
+   "jp": "立ち竜用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023F94",
+   "ptr": [
+    61136
+   ],
+   "jp": "抱き枕・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:023FF4",
+   "ptr": [
+    61248
+   ],
+   "jp": "ネンジ用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024058",
+   "ptr": [
+    61380
+   ],
+   "jp": "イトケン用・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0240BC",
+   "ptr": [
+    61512
+   ],
+   "jp": "忠勝の鎧・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024120",
+   "ptr": [
+    61644
+   ],
+   "jp": "魔術帽子・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024184",
+   "ptr": [
+    61776
+   ],
+   "jp": "炎・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0241B0",
+   "ptr": [
+    61908
+   ],
+   "jp": "水・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0241DC",
+   "ptr": [
+    62040
+   ],
+   "jp": "材木・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02420C",
+   "ptr": [
+    62172
+   ],
+   "jp": "石材・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02423C",
+   "ptr": [
+    62304
+   ],
+   "jp": "土砂・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02426C",
+   "ptr": [
+    62436
+   ],
+   "jp": "密林・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02429C",
+   "ptr": [
+    62568
+   ],
+   "jp": "？マーク・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0242D0",
+   "ptr": [
+    62700
+   ],
+   "jp": "焼肉・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024300",
+   "ptr": [
+    62832
+   ],
+   "jp": "ディナー・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024334",
+   "ptr": [
+    62964
+   ],
+   "jp": "木箱・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024364",
+   "ptr": [
+    63096
+   ],
+   "jp": "瓦・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024390",
+   "ptr": [
+    63228
+   ],
+   "jp": "私服(ネシンバラ専用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0243E8",
+   "ptr": [
+    63360
+   ],
+   "jp": "商人服(シロジロ専用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024440",
+   "ptr": [
+    63492
+   ],
+   "jp": "私服(点蔵専用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024490",
+   "ptr": [
+    63624
+   ],
+   "jp": "騎士服(ミトツダイラ専用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0244EC",
+   "ptr": [
+    63756
+   ],
+   "jp": "私服(直政専用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02453C",
+   "ptr": [
+    63888
+   ],
+   "jp": "私服(ノリキ専用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024590",
+   "ptr": [
+    64020
+   ],
+   "jp": "ドレス(鈴専用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0245E0",
+   "ptr": [
+    64152
+   ],
+   "jp": "私服(メアリ専用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024634",
+   "ptr": [
+    64284
+   ],
+   "jp": "フード付き(メアリ専用)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02468C",
+   "ptr": [
+    64416
+   ],
+   "jp": "左利き用グラブ・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0246DC",
+   "ptr": [
+    64548
+   ],
+   "jp": "右利き用グラブ・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02472C",
+   "ptr": [
+    64680
+   ],
+   "jp": "汎用私服(男性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02477C",
+   "ptr": [
+    64812
+   ],
+   "jp": "汎用私服(女性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0247CC",
+   "ptr": [
+    64944
+   ],
+   "jp": "かんざし・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024808",
+   "ptr": [
+    65072
+   ],
+   "jp": "WP13_000_0１_03",
+   "en": "",
+   "max": null,
+   "box": "param_armor.1",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024818",
+   "ptr": [
+    65076
+   ],
+   "jp": "かんざし・最上位・ハイディSP",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024888",
+   "ptr": [
+    65208
+   ],
+   "jp": "櫛・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0248CC",
+   "ptr": [
+    65340
+   ],
+   "jp": "黒帯・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024914",
+   "ptr": [
+    65472
+   ],
+   "jp": "お守り・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02495C",
+   "ptr": [
+    65604
+   ],
+   "jp": "翡翠(ジェード)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0249AC",
+   "ptr": [
+    65736
+   ],
+   "jp": "柘榴石(ガーネット)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024A00",
+   "ptr": [
+    65868
+   ],
+   "jp": "金剛石(ダイヤモンド)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024A58",
+   "ptr": [
+    66000
+   ],
+   "jp": "虎目石(タイガーズアイ)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024AB0",
+   "ptr": [
+    66132
+   ],
+   "jp": "瑠璃(ラピスラズリ)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024B04",
+   "ptr": [
+    66264
+   ],
+   "jp": "孔雀石(マラカイト)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024B58",
+   "ptr": [
+    66396
+   ],
+   "jp": "紅玉(ルビー)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024BA8",
+   "ptr": [
+    66528
+   ],
+   "jp": "紫水晶(アメジスト)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024BFC",
+   "ptr": [
+    66660
+   ],
+   "jp": "紅水晶(ローズクォーツ)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024C54",
+   "ptr": [
+    66792
+   ],
+   "jp": "真珠(パール)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024CA4",
+   "ptr": [
+    66924
+   ],
+   "jp": "極東学生服(男子)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024CF8",
+   "ptr": [
+    67056
+   ],
+   "jp": "極東学生服(女子)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024D4C",
+   "ptr": [
+    67188
+   ],
+   "jp": "専用服・遊び人・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024DB4",
+   "ptr": [
+    67320
+   ],
+   "jp": "専用服・白魔術師(男性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024E0C",
+   "ptr": [
+    67452
+   ],
+   "jp": "専用服・白魔術師(女性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024E64",
+   "ptr": [
+    67584
+   ],
+   "jp": "専用服・黒魔術師(男性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024EBC",
+   "ptr": [
+    67716
+   ],
+   "jp": "専用服・黒魔術師(女性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024F14",
+   "ptr": [
+    67848
+   ],
+   "jp": "専用服・巫女・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024F64",
+   "ptr": [
+    67980
+   ],
+   "jp": "専用服・錬金術士(男性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:024FBC",
+   "ptr": [
+    68112
+   ],
+   "jp": "専用服・錬金術士(女性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025014",
+   "ptr": [
+    68244
+   ],
+   "jp": "専用服・騎士(男性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025078",
+   "ptr": [
+    68376
+   ],
+   "jp": "専用服・騎士(女性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0250CC",
+   "ptr": [
+    68508
+   ],
+   "jp": "専用服・格闘士(男性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025124",
+   "ptr": [
+    68640
+   ],
+   "jp": "専用服・格闘士(女性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02517C",
+   "ptr": [
+    68772
+   ],
+   "jp": "専用服・侍(男性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0251D0",
+   "ptr": [
+    68904
+   ],
+   "jp": "専用服・侍(女性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025224",
+   "ptr": [
+    69036
+   ],
+   "jp": "専用服・忍者(男性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025280",
+   "ptr": [
+    69168
+   ],
+   "jp": "専用服・忍者(女性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0252DC",
+   "ptr": [
+    69300
+   ],
+   "jp": "専用服・工士(男性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025330",
+   "ptr": [
+    69432
+   ],
+   "jp": "専用服・工士(女性)・最上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025384",
+   "ptr": [
+    69564
+   ],
+   "jp": "極東学生服(男子)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0253D4",
+   "ptr": [
+    69696
+   ],
+   "jp": "極東学生服(女子)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025424",
+   "ptr": [
+    69828
+   ],
+   "jp": "専用服・遊び人・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025484",
+   "ptr": [
+    69960
+   ],
+   "jp": "専用服・白魔術師(男性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0254DC",
+   "ptr": [
+    70092
+   ],
+   "jp": "専用服・白魔術師(女性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025534",
+   "ptr": [
+    70224
+   ],
+   "jp": "専用服・黒魔術師(男性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02558C",
+   "ptr": [
+    70356
+   ],
+   "jp": "専用服・黒魔術師(女性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0255E4",
+   "ptr": [
+    70488
+   ],
+   "jp": "専用服・巫女・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025630",
+   "ptr": [
+    70620
+   ],
+   "jp": "専用服・錬金術士(男性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025688",
+   "ptr": [
+    70752
+   ],
+   "jp": "専用服・錬金術士(女性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0256E0",
+   "ptr": [
+    70884
+   ],
+   "jp": "専用服・騎士(男性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025744",
+   "ptr": [
+    71016
+   ],
+   "jp": "専用服・騎士(女性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025798",
+   "ptr": [
+    71148
+   ],
+   "jp": "専用服・格闘士(男性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0257EC",
+   "ptr": [
+    71280
+   ],
+   "jp": "専用服・格闘士(女性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025840",
+   "ptr": [
+    71412
+   ],
+   "jp": "専用服・侍(男性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025890",
+   "ptr": [
+    71544
+   ],
+   "jp": "専用服・侍(女性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0258E0",
+   "ptr": [
+    71676
+   ],
+   "jp": "専用服・忍者(男性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02593C",
+   "ptr": [
+    71808
+   ],
+   "jp": "専用服・忍者(女性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025998",
+   "ptr": [
+    71940
+   ],
+   "jp": "専用服・工士(男性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0259EC",
+   "ptr": [
+    72072
+   ],
+   "jp": "専用服・工士(女性)・上位",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025A40",
+   "ptr": [
+    72204
+   ],
+   "jp": "極東学生服(男子)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025A94",
+   "ptr": [
+    72336
+   ],
+   "jp": "極東学生服(女子)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025AE8",
+   "ptr": [
+    72468
+   ],
+   "jp": "専用服・遊び人・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025B38",
+   "ptr": [
+    72600
+   ],
+   "jp": "専用服・白魔術師(男性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025B90",
+   "ptr": [
+    72732
+   ],
+   "jp": "専用服・白魔術師(女性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025BE8",
+   "ptr": [
+    72864
+   ],
+   "jp": "専用服・黒魔術師(男性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025C40",
+   "ptr": [
+    72996
+   ],
+   "jp": "専用服・黒魔術師(女性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025C98",
+   "ptr": [
+    73128
+   ],
+   "jp": "専用服・巫女・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025CE8",
+   "ptr": [
+    73260
+   ],
+   "jp": "専用服・錬金術士(男性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025D40",
+   "ptr": [
+    73392
+   ],
+   "jp": "専用服・錬金術士(女性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025D98",
+   "ptr": [
+    73524
+   ],
+   "jp": "専用服・騎士(男性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025DFC",
+   "ptr": [
+    73656
+   ],
+   "jp": "専用服・騎士(女性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025E50",
+   "ptr": [
+    73788
+   ],
+   "jp": "専用服・格闘士(男性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025EA8",
+   "ptr": [
+    73920
+   ],
+   "jp": "専用服・格闘士(女性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025F00",
+   "ptr": [
+    74052
+   ],
+   "jp": "専用服・侍(男性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025F54",
+   "ptr": [
+    74184
+   ],
+   "jp": "専用服・侍(女性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:025FA8",
+   "ptr": [
+    74316
+   ],
+   "jp": "専用服・忍者(男性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026004",
+   "ptr": [
+    74448
+   ],
+   "jp": "専用服・忍者(女性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026060",
+   "ptr": [
+    74580
+   ],
+   "jp": "専用服・工士(男性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0260B4",
+   "ptr": [
+    74712
+   ],
+   "jp": "専用服・工士(女性)・ベース",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026108",
+   "ptr": [
+    74844
+   ],
+   "jp": "火型モンスター防具・最上位・黒帯・火",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026168",
+   "ptr": [
+    74976
+   ],
+   "jp": "水型モンスター防具・最上位・黒帯・水",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0261C8",
+   "ptr": [
+    75108
+   ],
+   "jp": "土型モンスター防具・最上位・黒帯・地",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026228",
+   "ptr": [
+    75240
+   ],
+   "jp": "風型モンスター防具・最上位・黒帯・風",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026288",
+   "ptr": [
+    75372
+   ],
+   "jp": "重力型モンスター防具・最上位・黒帯・重力",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0262EC",
+   "ptr": [
+    75504
+   ],
+   "jp": "突撃型モンスター防具・最上位・黒帯・並",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026354",
+   "ptr": [
+    75636
+   ],
+   "jp": "重厚型モンスター防具・最上位・黒帯・並",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0263BC",
+   "ptr": [
+    75768
+   ],
+   "jp": "気楽型モンスター防具・最上位・黒帯・並",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026424",
+   "ptr": [
+    75900
+   ],
+   "jp": "超汎用モンスター防具・最上位・黒帯・並",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026484",
+   "ptr": [
+    76032
+   ],
+   "jp": "霊型モンスター防具・最上位・黒帯・霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0264E4",
+   "ptr": [
+    76164
+   ],
+   "jp": "火型モンスター防具・上位・黒帯・火",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026540",
+   "ptr": [
+    76296
+   ],
+   "jp": "水型モンスター防具・上位・黒帯・水",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02659C",
+   "ptr": [
+    76428
+   ],
+   "jp": "土型モンスター防具・上位・黒帯・地",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0265F8",
+   "ptr": [
+    76560
+   ],
+   "jp": "風型モンスター防具・上位・黒帯・風",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026654",
+   "ptr": [
+    76692
+   ],
+   "jp": "重力型モンスター防具・上位・黒帯・重力",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0266B4",
+   "ptr": [
+    76824
+   ],
+   "jp": "突撃型モンスター防具・上位・黒帯・並",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02671C",
+   "ptr": [
+    76956
+   ],
+   "jp": "重厚型モンスター防具・上位・黒帯・並",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026784",
+   "ptr": [
+    77088
+   ],
+   "jp": "気楽型モンスター防具・上位・黒帯・並",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0267EC",
+   "ptr": [
+    77220
+   ],
+   "jp": "超汎用モンスター防具・上位・黒帯・並",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02684C",
+   "ptr": [
+    77352
+   ],
+   "jp": "霊型モンスター防具・上位・黒帯・霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0268A8",
+   "ptr": [
+    77484
+   ],
+   "jp": "火型モンスター防具・ベース・黒帯・火",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026908",
+   "ptr": [
+    77616
+   ],
+   "jp": "水型モンスター防具・ベース・黒帯・水",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026968",
+   "ptr": [
+    77748
+   ],
+   "jp": "土型モンスター防具・ベース・黒帯・地",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0269C8",
+   "ptr": [
+    77880
+   ],
+   "jp": "風型モンスター防具・ベース・黒帯・風",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026A28",
+   "ptr": [
+    78012
+   ],
+   "jp": "重力型モンスター防具・ベース・黒帯・重力",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026A8C",
+   "ptr": [
+    78144
+   ],
+   "jp": "突撃型モンスター防具・ベース・黒帯・並",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026AF4",
+   "ptr": [
+    78276
+   ],
+   "jp": "重厚型モンスター防具・ベース・黒帯・並",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026B5C",
+   "ptr": [
+    78408
+   ],
+   "jp": "気楽型モンスター防具・ベース・黒帯・並",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026BC4",
+   "ptr": [
+    78540
+   ],
+   "jp": "超汎用モンスター防具・ベース・黒帯・並",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026C24",
+   "ptr": [
+    78672
+   ],
+   "jp": "霊型モンスター防具・ベース・黒帯・霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026C84",
+   "ptr": [
+    78804
+   ],
+   "jp": "交渉戦用モンスター防具・最上位・黒帯・並",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026CE8",
+   "ptr": [
+    78936
+   ],
+   "jp": "交渉戦用モンスター防具・最上位・黒帯・懐柔",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026D4C",
+   "ptr": [
+    79068
+   ],
+   "jp": "交渉戦用モンスター防具・最上位・黒帯・恫喝",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026DB0",
+   "ptr": [
+    79200
+   ],
+   "jp": "交渉戦用モンスター防具・最上位・黒帯・説得",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026E14",
+   "ptr": [
+    79332
+   ],
+   "jp": "交渉戦用モンスター防具・上位・黒帯・並",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026E74",
+   "ptr": [
+    79464
+   ],
+   "jp": "交渉戦用モンスター防具・上位・黒帯・懐柔",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026ED8",
+   "ptr": [
+    79596
+   ],
+   "jp": "交渉戦用モンスター防具・上位・黒帯・恫喝",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026F3C",
+   "ptr": [
+    79728
+   ],
+   "jp": "交渉戦用モンスター防具・上位・黒帯・説得",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:026FA0",
+   "ptr": [
+    79860
+   ],
+   "jp": "交渉戦用モンスター防具・ベース・黒帯・並",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027004",
+   "ptr": [
+    79992
+   ],
+   "jp": "交渉戦用モンスター防具・ベース・黒帯・懐柔",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027068",
+   "ptr": [
+    80124
+   ],
+   "jp": "交渉戦用モンスター防具・ベース・黒帯・恫喝",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0270CC",
+   "ptr": [
+    80256
+   ],
+   "jp": "交渉戦用モンスター防具・ベース・黒帯・説得",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027130",
+   "ptr": [
+    80388
+   ],
+   "jp": "極東学生服(男子)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027190",
+   "ptr": [
+    80520
+   ],
+   "jp": "極東学生服(女子)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0271F0",
+   "ptr": [
+    80652
+   ],
+   "jp": "専用服・遊び人・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027260",
+   "ptr": [
+    80784
+   ],
+   "jp": "専用服・白魔術師(男性)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0272C8",
+   "ptr": [
+    80916
+   ],
+   "jp": "専用服・白魔術師(女性)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027330",
+   "ptr": [
+    81048
+   ],
+   "jp": "専用服・黒魔術師(男性)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027398",
+   "ptr": [
+    81180
+   ],
+   "jp": "専用服・黒魔術師(女性)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027400",
+   "ptr": [
+    81312
+   ],
+   "jp": "専用服・巫女・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02745C",
+   "ptr": [
+    81444
+   ],
+   "jp": "専用服・錬金術士(男性)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0274C4",
+   "ptr": [
+    81576
+   ],
+   "jp": "専用服・錬金術士(女性)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02752C",
+   "ptr": [
+    81708
+   ],
+   "jp": "専用服・騎士(男性)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027590",
+   "ptr": [
+    81840
+   ],
+   "jp": "専用服・騎士(女性)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0275F4",
+   "ptr": [
+    81972
+   ],
+   "jp": "専用服・格闘士(男性)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027658",
+   "ptr": [
+    82104
+   ],
+   "jp": "専用服・格闘士(女性)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0276BC",
+   "ptr": [
+    82236
+   ],
+   "jp": "専用服・侍(男性)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02771C",
+   "ptr": [
+    82368
+   ],
+   "jp": "専用服・侍(女性)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02777C",
+   "ptr": [
+    82500
+   ],
+   "jp": "専用服・忍者(男性)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0277E0",
+   "ptr": [
+    82632
+   ],
+   "jp": "専用服・忍者(女性)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027844",
+   "ptr": [
+    82764
+   ],
+   "jp": "専用服・工士(男性)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0278A8",
+   "ptr": [
+    82896
+   ],
+   "jp": "専用服・工士(女性)・最上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02790C",
+   "ptr": [
+    83028
+   ],
+   "jp": "極東学生服(男子)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02796C",
+   "ptr": [
+    83160
+   ],
+   "jp": "極東学生服(女子)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0279CC",
+   "ptr": [
+    83292
+   ],
+   "jp": "専用服・遊び人・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027A30",
+   "ptr": [
+    83424
+   ],
+   "jp": "専用服・白魔術師(男性)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027A94",
+   "ptr": [
+    83556
+   ],
+   "jp": "専用服・白魔術師(女性)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027AF8",
+   "ptr": [
+    83688
+   ],
+   "jp": "専用服・黒魔術師(男性)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027B5C",
+   "ptr": [
+    83820
+   ],
+   "jp": "専用服・黒魔術師(女性)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027BC0",
+   "ptr": [
+    83952
+   ],
+   "jp": "専用服・巫女・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027C1C",
+   "ptr": [
+    84084
+   ],
+   "jp": "専用服・錬金術士(男性)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027C88",
+   "ptr": [
+    84216
+   ],
+   "jp": "専用服・錬金術士(女性)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027CF4",
+   "ptr": [
+    84348
+   ],
+   "jp": "専用服・騎士(男性)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027D54",
+   "ptr": [
+    84480
+   ],
+   "jp": "専用服・騎士(女性)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027DB4",
+   "ptr": [
+    84612
+   ],
+   "jp": "専用服・格闘士(男性)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027E18",
+   "ptr": [
+    84744
+   ],
+   "jp": "専用服・格闘士(女性)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027E7C",
+   "ptr": [
+    84876
+   ],
+   "jp": "専用服・侍(男性)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027EDC",
+   "ptr": [
+    85008
+   ],
+   "jp": "専用服・侍(女性)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027F3C",
+   "ptr": [
+    85140
+   ],
+   "jp": "専用服・忍者(男性)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027F9C",
+   "ptr": [
+    85272
+   ],
+   "jp": "専用服・忍者(女性)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:027FFC",
+   "ptr": [
+    85404
+   ],
+   "jp": "専用服・工士(男性)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02805C",
+   "ptr": [
+    85536
+   ],
+   "jp": "専用服・工士(女性)・上位　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0280BC",
+   "ptr": [
+    85668
+   ],
+   "jp": "極東学生服(男子)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02811C",
+   "ptr": [
+    85800
+   ],
+   "jp": "極東学生服(女子)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02817C",
+   "ptr": [
+    85932
+   ],
+   "jp": "専用服・遊び人・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0281DC",
+   "ptr": [
+    86064
+   ],
+   "jp": "専用服・白魔術師(男性)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028244",
+   "ptr": [
+    86196
+   ],
+   "jp": "専用服・白魔術師(女性)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0282AC",
+   "ptr": [
+    86328
+   ],
+   "jp": "専用服・黒魔術師(男性)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028314",
+   "ptr": [
+    86460
+   ],
+   "jp": "専用服・黒魔術師(女性)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02837C",
+   "ptr": [
+    86592
+   ],
+   "jp": "専用服・巫女・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0283D8",
+   "ptr": [
+    86724
+   ],
+   "jp": "専用服・錬金術士(男性)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028450",
+   "ptr": [
+    86856
+   ],
+   "jp": "専用服・錬金術士(女性)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0284C8",
+   "ptr": [
+    86988
+   ],
+   "jp": "専用服・騎士(男性)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02852C",
+   "ptr": [
+    87120
+   ],
+   "jp": "専用服・騎士(女性)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028590",
+   "ptr": [
+    87252
+   ],
+   "jp": "専用服・格闘士(男性)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0285F4",
+   "ptr": [
+    87384
+   ],
+   "jp": "専用服・格闘士(女性)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028658",
+   "ptr": [
+    87516
+   ],
+   "jp": "専用服・侍(男性)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0286B8",
+   "ptr": [
+    87648
+   ],
+   "jp": "専用服・侍(女性)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028718",
+   "ptr": [
+    87780
+   ],
+   "jp": "専用服・忍者(男性)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02877C",
+   "ptr": [
+    87912
+   ],
+   "jp": "専用服・忍者(女性)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0287E0",
+   "ptr": [
+    88044
+   ],
+   "jp": "専用服・工士(男性)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028844",
+   "ptr": [
+    88176
+   ],
+   "jp": "専用服・工士(女性)・ベース　※霊",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0288A8",
+   "ptr": [
+    88440
+   ],
+   "jp": "紅玉(ルビー)",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028910",
+   "ptr": [
+    88572
+   ],
+   "jp": "金剛石(ダイヤモンド)",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028988",
+   "ptr": [
+    88704
+   ],
+   "jp": "立ち竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0289FC",
+   "ptr": [
+    88836
+   ],
+   "jp": "立ち竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028A70",
+   "ptr": [
+    88968
+   ],
+   "jp": "立ち竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028AE4",
+   "ptr": [
+    89100
+   ],
+   "jp": "紫水晶(アメジスト)",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028B60",
+   "ptr": [
+    89232
+   ],
+   "jp": "柘榴石(ガーネット)",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028BDC",
+   "ptr": [
+    89364
+   ],
+   "jp": "立ち竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028C50",
+   "ptr": [
+    89496
+   ],
+   "jp": "立ち竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028CC4",
+   "ptr": [
+    89628
+   ],
+   "jp": "立ち竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028D38",
+   "ptr": [
+    89760
+   ],
+   "jp": "大竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028DA8",
+   "ptr": [
+    89892
+   ],
+   "jp": "大竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028E18",
+   "ptr": [
+    90024
+   ],
+   "jp": "大竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028E88",
+   "ptr": [
+    90156
+   ],
+   "jp": "空竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028EF8",
+   "ptr": [
+    90288
+   ],
+   "jp": "空竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028F68",
+   "ptr": [
+    90420
+   ],
+   "jp": "空竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:028FD8",
+   "ptr": [
+    90552
+   ],
+   "jp": "立ち竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02904C",
+   "ptr": [
+    90684
+   ],
+   "jp": "立ち竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0290C0",
+   "ptr": [
+    90816
+   ],
+   "jp": "立ち竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029134",
+   "ptr": [
+    90948
+   ],
+   "jp": "紫水晶(アメジスト)",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0291B0",
+   "ptr": [
+    91080
+   ],
+   "jp": "紫水晶(アメジスト)",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02922C",
+   "ptr": [
+    91212
+   ],
+   "jp": "紅玉(ルビー)",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0292A4",
+   "ptr": [
+    91344
+   ],
+   "jp": "大竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029314",
+   "ptr": [
+    91476
+   ],
+   "jp": "大竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029384",
+   "ptr": [
+    91608
+   ],
+   "jp": "大竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0293F4",
+   "ptr": [
+    91740
+   ],
+   "jp": "立ち竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029468",
+   "ptr": [
+    91872
+   ],
+   "jp": "立ち竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0294DC",
+   "ptr": [
+    92004
+   ],
+   "jp": "立ち竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029550",
+   "ptr": [
+    92136
+   ],
+   "jp": "大竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0295C0",
+   "ptr": [
+    92268
+   ],
+   "jp": "大竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029630",
+   "ptr": [
+    92400
+   ],
+   "jp": "大竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0296A0",
+   "ptr": [
+    92532
+   ],
+   "jp": "大竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029710",
+   "ptr": [
+    92664
+   ],
+   "jp": "大竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029780",
+   "ptr": [
+    92796
+   ],
+   "jp": "大竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0297F0",
+   "ptr": [
+    92928
+   ],
+   "jp": "大竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029860",
+   "ptr": [
+    93060
+   ],
+   "jp": "大竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0298D0",
+   "ptr": [
+    93192
+   ],
+   "jp": "大竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029940",
+   "ptr": [
+    93324
+   ],
+   "jp": "三角巾",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:0299B0",
+   "ptr": [
+    93456
+   ],
+   "jp": "K.P.A.Italia・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029A30",
+   "ptr": [
+    93588
+   ],
+   "jp": "ジョンソンの錬金ベルト",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029AB0",
+   "ptr": [
+    93720
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029B20",
+   "ptr": [
+    93852
+   ],
+   "jp": "忠勝の鎧",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029B8C",
+   "ptr": [
+    93984
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029BEC",
+   "ptr": [
+    94116
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029C64",
+   "ptr": [
+    94248
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029CD4",
+   "ptr": [
+    94380
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029D34",
+   "ptr": [
+    94512
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029DB4",
+   "ptr": [
+    94644
+   ],
+   "jp": "竜・空用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029DE0",
+   "ptr": [
+    94776
+   ],
+   "jp": "竜・陸用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029E0C",
+   "ptr": [
+    94908
+   ],
+   "jp": "竜・海用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029E38",
+   "ptr": [
+    95040
+   ],
+   "jp": "立ち竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029E64",
+   "ptr": [
+    95172
+   ],
+   "jp": "K.P.A.Italia・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029E9C",
+   "ptr": [
+    95304
+   ],
+   "jp": "装甲板・三征西班牙",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029ED0",
+   "ptr": [
+    95436
+   ],
+   "jp": "K.P.A.Italia・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029F38",
+   "ptr": [
+    95568
+   ],
+   "jp": "K.P.A.Italia・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029F70",
+   "ptr": [
+    95700
+   ],
+   "jp": "K.P.A.Italia・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:029FD0",
+   "ptr": [
+    95832
+   ],
+   "jp": "K.P.A.Italia・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A030",
+   "ptr": [
+    95964
+   ],
+   "jp": "立ち竜用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A05C",
+   "ptr": [
+    96096
+   ],
+   "jp": "装甲板・三征西班牙",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A0B8",
+   "ptr": [
+    96228
+   ],
+   "jp": "装甲板・三征西班牙",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A11C",
+   "ptr": [
+    96360
+   ],
+   "jp": "竜・空用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A148",
+   "ptr": [
+    96492
+   ],
+   "jp": "装甲板・三征西班牙",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A1AC",
+   "ptr": [
+    96756
+   ],
+   "jp": "三征西班牙・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A210",
+   "ptr": [
+    96888
+   ],
+   "jp": "三征西班牙・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A274",
+   "ptr": [
+    97020
+   ],
+   "jp": "三征西班牙・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A2D8",
+   "ptr": [
+    97152
+   ],
+   "jp": "装甲板・三征西班牙",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A32C",
+   "ptr": [
+    97284
+   ],
+   "jp": "装甲板・三征西班牙",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A380",
+   "ptr": [
+    97416
+   ],
+   "jp": "ジョンソンの錬金ベルト",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A3D8",
+   "ptr": [
+    97680
+   ],
+   "jp": "焼肉",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A400",
+   "ptr": [
+    97812
+   ],
+   "jp": "ジョンソンの錬金ベルト",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A470",
+   "ptr": [
+    97944
+   ],
+   "jp": "ジョンソンの錬金ベルト",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A4D8",
+   "ptr": [
+    98076
+   ],
+   "jp": "ジョンソンの錬金ベルト",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A538",
+   "ptr": [
+    98208
+   ],
+   "jp": "ジョンソンの錬金ベルト",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A588",
+   "ptr": [
+    98340
+   ],
+   "jp": "焼肉",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A5E8",
+   "ptr": [
+    98472
+   ],
+   "jp": "ジョンソンの錬金ベルト",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A648",
+   "ptr": [
+    98604
+   ],
+   "jp": "ジョンソンの錬金ベルト",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A6A8",
+   "ptr": [
+    98736
+   ],
+   "jp": "ジョンソンの錬金ベルト",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A6F8",
+   "ptr": [
+    98868
+   ],
+   "jp": "ジョンソンの錬金ベルト",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A760",
+   "ptr": [
+    99000
+   ],
+   "jp": "焼肉",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A7B0",
+   "ptr": [
+    99132
+   ],
+   "jp": "ジョンソンの錬金ベルト",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A800",
+   "ptr": [
+    99264
+   ],
+   "jp": "ジョンソンの錬金ベルト",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A858",
+   "ptr": [
+    99396
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A8B0",
+   "ptr": [
+    99528
+   ],
+   "jp": "ネンジ用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A904",
+   "ptr": [
+    99660
+   ],
+   "jp": "ジョンソンの錬金ベルト",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A95C",
+   "ptr": [
+    99792
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A9A4",
+   "ptr": [
+    99924
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02A9F4",
+   "ptr": [
+    100056
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02AA44",
+   "ptr": [
+    100188
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02AA9C",
+   "ptr": [
+    100320
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02AAF4",
+   "ptr": [
+    100452
+   ],
+   "jp": "ジョンソンの錬金ベルト",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02AB4C",
+   "ptr": [
+    100716
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02ABAC",
+   "ptr": [
+    100848
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02AC14",
+   "ptr": [
+    100980
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02AC6C",
+   "ptr": [
+    101112
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02ACC4",
+   "ptr": [
+    101244
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02AD2C",
+   "ptr": [
+    101376
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02AD7C",
+   "ptr": [
+    101508
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02ADE4",
+   "ptr": [
+    101640
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02AE4C",
+   "ptr": [
+    101772
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02AEAC",
+   "ptr": [
+    101904
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02AF0C",
+   "ptr": [
+    102036
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02AF6C",
+   "ptr": [
+    102168
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02AFCC",
+   "ptr": [
+    102300
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B02C",
+   "ptr": [
+    102432
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B09C",
+   "ptr": [
+    102564
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B0FC",
+   "ptr": [
+    102696
+   ],
+   "jp": "三征西班牙・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B168",
+   "ptr": [
+    103092
+   ],
+   "jp": "三角巾",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B1C0",
+   "ptr": [
+    103224
+   ],
+   "jp": "K.P.A.Italia・学生服※きみとあさまで、喜美用",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B230",
+   "ptr": [
+    103356
+   ],
+   "jp": "三角巾※2回目　喜美",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B294",
+   "ptr": [
+    103488
+   ],
+   "jp": "三角巾※3回目　喜美",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B300",
+   "ptr": [
+    103620
+   ],
+   "jp": "三角巾",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B348",
+   "ptr": [
+    103752
+   ],
+   "jp": "三角巾",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B3B8",
+   "ptr": [
+    104016
+   ],
+   "jp": "装甲板・三征西班牙",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B434",
+   "ptr": [
+    104676
+   ],
+   "jp": "装甲板・三征西班牙",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B488",
+   "ptr": [
+    104808
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B4D0",
+   "ptr": [
+    105072
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B530",
+   "ptr": [
+    105336
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B588",
+   "ptr": [
+    105600
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B5E8",
+   "ptr": [
+    105688
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B648",
+   "ptr": [
+    105776
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B6A0",
+   "ptr": [
+    105864
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B700",
+   "ptr": [
+    106040
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B760",
+   "ptr": [
+    106128
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B7C0",
+   "ptr": [
+    106216
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B820",
+   "ptr": [
+    106304
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B890",
+   "ptr": [
+    106480
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B8F0",
+   "ptr": [
+    106656
+   ],
+   "jp": "コボルドの毛皮",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B960",
+   "ptr": [
+    106744
+   ],
+   "jp": "機動殻\"奔獣\"",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02B9C0",
+   "ptr": [
+    106920
+   ],
+   "jp": "三征西班牙・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02BA24",
+   "ptr": [
+    107068
+   ],
+   "jp": "三征西班牙・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02BA90",
+   "ptr": [
+    107128
+   ],
+   "jp": "素体",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02BAF0",
+   "ptr": [
+    107188
+   ],
+   "jp": "三征西班牙・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02BB64",
+   "ptr": [
+    107308
+   ],
+   "jp": "三征西班牙・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02BBD0",
+   "ptr": [
+    107368
+   ],
+   "jp": "三征西班牙・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02BC44",
+   "ptr": [
+    107428
+   ],
+   "jp": "三征西班牙・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02BCB8",
+   "ptr": [
+    107488
+   ],
+   "jp": "三征西班牙・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02BD1C",
+   "ptr": [
+    107728
+   ],
+   "jp": "三征西班牙・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02BD70",
+   "ptr": [
+    107848
+   ],
+   "jp": "三征西班牙・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02BDC4",
+   "ptr": [
+    107968
+   ],
+   "jp": "三征西班牙・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02BE28",
+   "ptr": [
+    108088
+   ],
+   "jp": "三征西班牙・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02BE8C",
+   "ptr": [
+    108148
+   ],
+   "jp": "K.P.A.Italia・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02BEF4",
+   "ptr": [
+    108268
+   ],
+   "jp": "K.P.A.Italia・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02BF74",
+   "ptr": [
+    108388
+   ],
+   "jp": "K.P.A.Italia・学生服",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02BFE4",
+   "ptr": [
+    108508
+   ],
+   "jp": "K.P.A.Italia・学生服※交渉",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02C050",
+   "ptr": [
+    108568
+   ],
+   "jp": "K.P.A.Italia・学生服※2回目",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_armor.csb:02C0C4",
+   "ptr": [
+    108628
+   ],
+   "jp": "K.P.A.Italia・学生服※3回目",
+   "en": "",
+   "max": null,
+   "box": "param_armor.2",
+   "status": "review",
+   "notes": ""
+  }
+ ]
+}

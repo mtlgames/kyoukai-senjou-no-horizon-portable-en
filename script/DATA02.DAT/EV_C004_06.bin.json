@@ -1,0 +1,351 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C004_06.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:0007DC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:0007E0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:0007EC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:0007F8",
+   "ptr": [
+    243,
+    278,
+    953,
+    988,
+    1538,
+    1803,
+    1953
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:000804",
+   "ptr": [
+    258
+   ],
+   "jp": "「フフ、文系の僕がこのところの\n　ボス戦で好成績……！\n　これはアレだね、覚醒だね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:00085C",
+   "ptr": [
+    293
+   ],
+   "jp": "「僕が今まで無意識に封じてきた血脈が、\n　遂にこのところのミッションでソロクリアを\n　重ねることによって、覚醒したと言うわけだ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:0008E0",
+   "ptr": [
+    323
+   ],
+   "jp": "Tf243_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:0008EC",
+   "ptr": [
+    368
+   ],
+   "jp": "子供",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:0008F4",
+   "ptr": [
+    383
+   ],
+   "jp": "「……ねえ、ママ、\n　あの人……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:000918",
+   "ptr": [
+    493
+   ],
+   "jp": "Tf244_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:000924",
+   "ptr": [
+    678
+   ],
+   "jp": "母親",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:00092C",
+   "ptr": [
+    693
+   ],
+   "jp": "「しっ、指さしちゃ駄目。\n　巻き込まれますからね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:000964",
+   "ptr": [
+    968
+   ],
+   "jp": "「フフ、つまり今日から僕は\n　覚醒ネシンバラ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:00099C",
+   "ptr": [
+    1003
+   ],
+   "jp": "「明日から世界は覚醒後の意思に\n　満ちるというわけだ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:0009DC",
+   "ptr": [
+    1018
+   ],
+   "jp": "SE290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:0009E4",
+   "ptr": [
+    1128
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:0009F0",
+   "ptr": [
+    1233,
+    1633
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:0009F8",
+   "ptr": [
+    1248
+   ],
+   "jp": "「──さて、そういうわけで\n　覚醒覚醒連呼して危なかったネシンバラ君は、\n　とうとう番屋のお世話になりました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:000A68",
+   "ptr": [
+    1328,
+    1728
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:000A70",
+   "ptr": [
+    1343
+   ],
+   "jp": "「まあ、仕方ないといえば\n　仕方ないか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:000AA0",
+   "ptr": [
+    1438
+   ],
+   "jp": "SE194",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:000AA8",
+   "ptr": [
+    1553
+   ],
+   "jp": "「ま、待った！\n　僕が覚醒して何が悪い！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:000AD8",
+   "ptr": [
+    1648
+   ],
+   "jp": "「ネシンバラ君、今の世界は不安定なんですから、\n　そうポンポン覚醒されては世界が\n　おかしくなっていまいます。落ち着きましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:000B58",
+   "ptr": [
+    1743
+   ],
+   "jp": "「つまり、これが本当の\n　覚醒罪というやつだな……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:000B90",
+   "ptr": [
+    1818
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:000BA0",
+   "ptr": [
+    1898
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:000BA8",
+   "ptr": [
+    1913
+   ],
+   "jp": "「はいお開きー！\n　今日はここでお開きでえ──す！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C004_06.bin:000BE0",
+   "ptr": [
+    1968
+   ],
+   "jp": "「あ、くっそ！\n　葵君のソレ、本来は僕が\n　言うべきネタだぞ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

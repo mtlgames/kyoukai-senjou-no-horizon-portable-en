@@ -1,0 +1,213 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A026_00_0_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_03.bin:0003C0",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_03.bin:0003C4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_027",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_03.bin:0003D0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_03.bin:0003DC",
+   "ptr": [
+    238
+   ],
+   "jp": "VC008_000250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_03.bin:0003EC",
+   "ptr": [
+    258,
+    408,
+    643
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_03.bin:0003F4",
+   "ptr": [
+    273
+   ],
+   "jp": "「これで決着、行くよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_03.bin:000410",
+   "ptr": [
+    288
+   ],
+   "jp": "SE172",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_03.bin:000418",
+   "ptr": [
+    388
+   ],
+   "jp": "VC008_000260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_03.bin:000428",
+   "ptr": [
+    423
+   ],
+   "jp": "「え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_03.bin:000434",
+   "ptr": [
+    493
+   ],
+   "jp": "ev14_038A",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_03.bin:000440",
+   "ptr": [
+    583
+   ],
+   "jp": "ev14_038B",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_03.bin:00044C",
+   "ptr": [
+    623
+   ],
+   "jp": "VC008_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_03.bin:00045C",
+   "ptr": [
+    658
+   ],
+   "jp": "「生徒会書記、ベラスケス？\n　総長連合副長、弘中・隆包！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_03.bin:000498",
+   "ptr": [
+    718
+   ],
+   "jp": "BG13_300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_03.bin:0004A4",
+   "ptr": [
+    878
+   ],
+   "jp": "VC004_000400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_03.bin:0004B4",
+   "ptr": [
+    898
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_03.bin:0004C0",
+   "ptr": [
+    913
+   ],
+   "jp": "「まさか、自国の聖譜顕装を領域ギリギリまで\n　持ち込んできたのか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

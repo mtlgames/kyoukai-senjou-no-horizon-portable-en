@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A100_11_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A100_11_0_00.bin:0001B0",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_11_0_00.bin:0001B4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_035r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_11_0_00.bin:0001C0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_11_0_00.bin:0001CC",
+   "ptr": [
+    243,
+    373
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_11_0_00.bin:0001D4",
+   "ptr": [
+    258
+   ],
+   "jp": "「つーわけで皆でここに集まって勉強会な訳だけどよ。\n　ちょっと馬鹿多くねえ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_11_0_00.bin:000224",
+   "ptr": [
+    338
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_11_0_00.bin:00022C",
+   "ptr": [
+    353
+   ],
+   "jp": "「今、目の前にいる御仁の事で御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_11_0_00.bin:000258",
+   "ptr": [
+    388
+   ],
+   "jp": "「そうきたか──。つーか、とりあえず、\n　ちゃんと解ってない連中には優しく教えてやれな？\n　いいな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

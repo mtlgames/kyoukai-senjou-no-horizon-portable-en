@@ -1,0 +1,128 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_16_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_16_4_00.bin:000210",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_16_4_00.bin:000214",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_054r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_16_4_00.bin:000220",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_16_4_00.bin:00022C",
+   "ptr": [
+    243,
+    373
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_16_4_00.bin:000238",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、じゃあこれから各自なるべくグループ組んで\n　活動してくれ。必要なら物資補給だね。\n　ただ、堺名物の交渉屋台には注意が肝要だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_16_4_00.bin:0002BC",
+   "ptr": [
+    338
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_16_4_00.bin:0002C4",
+   "ptr": [
+    353
+   ],
+   "jp": "「今までとは違い、今回は先生がついて御座らぬ。\n　──向こうも手加減抜きで来るで御座ろう。ただ、\n　……それさえ抜ければ、祭でフィーバーに御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_16_4_00.bin:000358",
+   "ptr": [
+    388
+   ],
+   "jp": "「そういうことさ。\n　じゃあ皆、頑張って楽しんでくれ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_16_4_00.bin:000394",
+   "ptr": [
+    468
+   ],
+   "jp": "屋台男",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_16_4_00.bin:00039C",
+   "ptr": [
+    483
+   ],
+   "jp": "「いらっしゃいませええええ──！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

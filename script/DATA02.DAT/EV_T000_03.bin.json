@@ -1,0 +1,265 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_T000_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:0002C4",
+   "ptr": [
+    38,
+    73,
+    108,
+    143,
+    178,
+    213,
+    248,
+    283,
+    318,
+    353,
+    388,
+    423,
+    458,
+    493,
+    528,
+    563,
+    598,
+    633,
+    668
+   ],
+   "jp": "システム",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:0002D0",
+   "ptr": [
+    53
+   ],
+   "jp": "●メインコマンド『教室』について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:0002F4",
+   "ptr": [
+    88
+   ],
+   "jp": "『教室』は、夕方限定のキャラクターイベント発生と、\n上位ランクから追加されるスタイルチェンジ(転職)を\nする場所です。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:000368",
+   "ptr": [
+    123
+   ],
+   "jp": "●キャラクターイベントとは\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:000384",
+   "ptr": [
+    158
+   ],
+   "jp": "各キャラクターには10個のキャラクターイベントと\n１個の水着イベントがあります。前者は１個見るたびに\n信頼度が＋１され、朝晩の挨拶に影響を与えます。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:000418",
+   "ptr": [
+    193
+   ],
+   "jp": "各イベントの起動条件は予め表示されているので、\n見たい方は、それを参照して下さい。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:00046C",
+   "ptr": [
+    228
+   ],
+   "jp": "●キャラクターイベントのマークについて\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:000494",
+   "ptr": [
+    263
+   ],
+   "jp": "キャラクターイベント欄には、『！』『？』のマークが\n黒と赤の色分けで表示されています。\nそれぞれの意味をこれより解説します。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:000510",
+   "ptr": [
+    298
+   ],
+   "jp": "『！』\n起動条件を満たしているイベントとなります。\n選択すれば、そのイベントを見る事が出来ます。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:000570",
+   "ptr": [
+    333
+   ],
+   "jp": "『？』\n起動条件を満たしていないイベントとなります。\n残念ながらそのイベントを見る事は出来ません。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:0005D4",
+   "ptr": [
+    368
+   ],
+   "jp": "色について\n『黒』は、既に一度発生させた事があるイベントです。\n『赤』は、まだ発生させた事の無いイベントです。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:000644",
+   "ptr": [
+    403
+   ],
+   "jp": "●スタイルチェンジ（転職）について\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:000668",
+   "ptr": [
+    438
+   ],
+   "jp": "上位ランク以上の資格を持ったキャラクターは、\nレベル10に到達する事で現在のスタイル(職業)を\n替える事が出来ます。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:0006D8",
+   "ptr": [
+    473
+   ],
+   "jp": "●スタイルチェンジのメリット\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:0006F8",
+   "ptr": [
+    508
+   ],
+   "jp": "スタイルチェンジを行うと、スタイル（職業）別の\n『スキル』と呼ばれる技能コマンドを取得出来ます。\n例：巫女なら『結界』など。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:000774",
+   "ptr": [
+    543
+   ],
+   "jp": "●スタイルチェンジのデメリット\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:000794",
+   "ptr": [
+    578
+   ],
+   "jp": "スタイルチェンジを行うと必ずレベル１に戻ります。\nこの際、溜めた経験値量も全て０になります。\nまた、一定のルールでステータス数値が下がります。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:000824",
+   "ptr": [
+    613
+   ],
+   "jp": "●スタイルスキルの引き継ぎについて\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:000848",
+   "ptr": [
+    648
+   ],
+   "jp": "スタイルチェンジの際、どの『スタイルスキル』を\n次のスタイルに持ち越すかの選択を行います。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_T000_03.bin:0008A4",
+   "ptr": [
+    683
+   ],
+   "jp": "引き継ぐ為のコストは、そのキャラクターが蓄積した\n総レベル数から、ルールに基づいて計算されます。\n弱い物はコストが低く、強い物は高いと思って下さい。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

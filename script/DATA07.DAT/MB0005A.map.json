@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0005A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0005A.map:000020",
+   "ptr": [],
+   "jp": "堺ボス\"古木のお話\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0005A.map:000060",
+   "ptr": [],
+   "jp": "「堺周辺に、古木の人がやってきている。\\n　供物を捧げて加護を頂きたい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

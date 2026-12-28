@@ -1,0 +1,152 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A047_00_5_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_01.bin:0001B0",
+   "ptr": [
+    43
+   ],
+   "jp": "M23",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_01.bin:0001B4",
+   "ptr": [
+    73
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_01.bin:0001C0",
+   "ptr": [
+    163
+   ],
+   "jp": "ev25_402",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_01.bin:0001CC",
+   "ptr": [
+    183
+   ],
+   "jp": "SE196",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_01.bin:0001D4",
+   "ptr": [
+    233
+   ],
+   "jp": "VC066_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_01.bin:0001E4",
+   "ptr": [
+    253,
+    353
+   ],
+   "jp": "房栄",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_01.bin:0001EC",
+   "ptr": [
+    268
+   ],
+   "jp": "「くっ…！\n　四聖……？　まさか……、\n　朱雀が彼女を守りに出たとでもいうの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_01.bin:00023C",
+   "ptr": [
+    283
+   ],
+   "jp": "VC011_000480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_01.bin:00024C",
+   "ptr": [
+    303
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_01.bin:000254",
+   "ptr": [
+    318
+   ],
+   "jp": "「落ちろ…！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_01.bin:000264",
+   "ptr": [
+    333
+   ],
+   "jp": "VC066_000240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A047_00_5_01.bin:000274",
+   "ptr": [
+    368
+   ],
+   "jp": "「あああっ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

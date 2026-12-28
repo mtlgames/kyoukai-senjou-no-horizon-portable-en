@@ -1,0 +1,306 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C014_08.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:000558",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:00055C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:000568",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:000574",
+   "ptr": [
+    303,
+    413,
+    598,
+    633,
+    918,
+    1068,
+    1218,
+    1253,
+    1308
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:00057C",
+   "ptr": [
+    318
+   ],
+   "jp": "「──さて、梅椿も完成しましたし、\n　これで私の方は巫女として最終形の基礎が\n　出来たことになりますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:0005E4",
+   "ptr": [
+    358,
+    823,
+    1163
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:0005EC",
+   "ptr": [
+    373
+   ],
+   "jp": "「ええと、これでもう、\n　戦艦だろうが何だろうが一発？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:000628",
+   "ptr": [
+    428
+   ],
+   "jp": "「えー……、もの凄く語弊がありますけど、\n　武蔵を守る役は以前よりも上手に出来ますよ？\n　あと、トーリ君達の補助役も、ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:0006A8",
+   "ptr": [
+    508,
+    543
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:0006B0",
+   "ptr": [
+    523
+   ],
+   "jp": "「つーかアサマチの場合、\n　補助役どころか主力じゃないさね……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:0006F4",
+   "ptr": [
+    558
+   ],
+   "jp": "「──でも、正式版の梅椿、持ってみた感じ、どうさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:000728",
+   "ptr": [
+    613
+   ],
+   "jp": "「そうですね。白砂の方で私の手の大きさなどに\n　会わせて調整をして貰ってるから、\n　無調整の今でも充分に手に収まってます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:0007A4",
+   "ptr": [
+    648
+   ],
+   "jp": "「これが昔からあればなあ、\n　って、ちょっと思いますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:0007E0",
+   "ptr": [
+    728
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:0007E8",
+   "ptr": [
+    743
+   ],
+   "jp": "「それが昔からあったら、\n　敵共なんか一瞬だったって訳ね……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:00082C",
+   "ptr": [
+    838
+   ],
+   "jp": "「そうだよな姉ちゃん！　かかって来いよオラア！\n　って感じだぜ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:000870",
+   "ptr": [
+    933
+   ],
+   "jp": "「この二人は……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:000888",
+   "ptr": [
+    1013
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:000898",
+   "ptr": [
+    1028
+   ],
+   "jp": "「──ですけど智、私達としては、心強くなった、\n　と、そう考えていいんですのね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:0008EC",
+   "ptr": [
+    1083
+   ],
+   "jp": "「そうですね。──お待たせしました、\n　という感じですが、浅間の巫女として、\n　躊躇いなく皆と現場に出ることが出来ます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:000964",
+   "ptr": [
+    1178
+   ],
+   "jp": "「有り難え。……オメエ本当に、\n　ちゃんと一緒に来てくれるよなー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:0009A8",
+   "ptr": [
+    1233
+   ],
+   "jp": "「……というか、トーリ君の無茶の収拾出来るのは、\n　私くらいしかいないじゃないですか。あと、\n　昼の御弁当とか。喜美やホライゾンの分も含めて」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:000A38",
+   "ptr": [
+    1268
+   ],
+   "jp": "「放っておくと危なっかしいですしね。\n　まあ、そのあたり含めて……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C014_08.bin:000A80",
+   "ptr": [
+    1323
+   ],
+   "jp": "「これからもまた、宜しくお願いしますね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

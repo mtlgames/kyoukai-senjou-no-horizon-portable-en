@@ -1,0 +1,80 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_03_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_00.bin:000154",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_00.bin:000158",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_027",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_00.bin:000164",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_00.bin:000170",
+   "ptr": [
+    243,
+    278
+   ],
+   "jp": "キャベンディッシュ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_00.bin:000184",
+   "ptr": [
+    258
+   ],
+   "jp": "「そういうわけで、\n　部長は店の予約に今から行ってますけど、」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_03_4_00.bin:0001C4",
+   "ptr": [
+    293
+   ],
+   "jp": "「こっちはこっちで準備していますので、\n　そろそろ練習開始としましょう。\n　宜しくお願いいたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

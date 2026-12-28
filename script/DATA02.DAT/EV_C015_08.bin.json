@@ -1,0 +1,334 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C015_08.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:000540",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:000544",
+   "ptr": [
+    73
+   ],
+   "jp": "BG16_068_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:000550",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:00055C",
+   "ptr": [
+    243,
+    693,
+    728,
+    763,
+    913,
+    983,
+    1018,
+    1143,
+    1213,
+    1248
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:000564",
+   "ptr": [
+    258
+   ],
+   "jp": "「──おや、あれは隆包殿達」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:000584",
+   "ptr": [
+    448,
+    518
+   ],
+   "jp": "隆包",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:00058C",
+   "ptr": [
+    463
+   ],
+   "jp": "「だから今日の相手はな。先手先手で潰す。\n　牽制重ねてな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:0005CC",
+   "ptr": [
+    483
+   ],
+   "jp": "ペデロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:0005D4",
+   "ptr": [
+    498
+   ],
+   "jp": "「Tes.、脚で掻き回してくる筈ですからね。\n　ある程度走らせてから停める、とした方が、\n　後半の疲れも導けるでしょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:000648",
+   "ptr": [
+    533
+   ],
+   "jp": "「そうだ。だからこっちも前半はなるべくバント絡めて、\n　内野を走らせる。中盤以降からはこっちの流れに\n　なるように、な。だから──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:0006CC",
+   "ptr": [
+    708
+   ],
+   "jp": "「成程……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:0006DC",
+   "ptr": [
+    743
+   ],
+   "jp": "「教導院間抗争が無いならば、\n　部活動などの時間で御座るか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:000720",
+   "ptr": [
+    778
+   ],
+   "jp": "「隆包殿の場合、\n　野球自体が戦闘や戦術の訓練で御座ろうし、\n　見事なシフト……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:000774",
+   "ptr": [
+    858,
+    948,
+    1073,
+    1108,
+    1178,
+    1283
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:000778",
+   "ptr": [
+    873
+   ],
+   "jp": "「──どうしたのです武蔵副長」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:000798",
+   "ptr": [
+    928
+   ],
+   "jp": "「あ、いや、自分と戦った者達の日常というものも、\n　また興味深いで御座るな、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:0007EC",
+   "ptr": [
+    963
+   ],
+   "jp": "「そういう生活もあったのだ、\n　などと思っているのですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:00082C",
+   "ptr": [
+    998
+   ],
+   "jp": "「いや、自分と戦った隆包殿が、\n　野球に向かうのを観ていると\n　自分も盛り上がるで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:000888",
+   "ptr": [
+    1033
+   ],
+   "jp": "「自分、\n　そういう選手達と刃を交えたので御座るなあ、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:0008C4",
+   "ptr": [
+    1088
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:0008D4",
+   "ptr": [
+    1123
+   ],
+   "jp": "「……相対は、スポーツ選手にサイン貰うのとは\n　違うんですからね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:00091C",
+   "ptr": [
+    1158
+   ],
+   "jp": "「知り合いになれた、と思うのは間違いで御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:000950",
+   "ptr": [
+    1193
+   ],
+   "jp": "「……いえ、それは間違いではありませんが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:00097C",
+   "ptr": [
+    1228
+   ],
+   "jp": "「では嬉しい事に御座るな。自分、\n　野球はよく解らぬで御座るが、隆包殿達が\n　活躍しているのを観れば誇りに思うで御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:0009F8",
+   "ptr": [
+    1263
+   ],
+   "jp": "「スポーツ瓦版などに、結果など出て御座ろうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C015_08.bin:000A28",
+   "ptr": [
+    1298
+   ],
+   "jp": "「……まだ試合もしてないのに載る訳が無いでしょう。\n　明日です！　明日の朝刊！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

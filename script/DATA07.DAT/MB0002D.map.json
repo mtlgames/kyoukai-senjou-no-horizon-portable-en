@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0002D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0002D.map:000020",
+   "ptr": [],
+   "jp": "三河究極ボス\"東国無双\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0002D.map:000060",
+   "ptr": [],
+   "jp": "「三河の整調の大詰めとして、強力な”型”を\\n　起動することが出来るようになった。\\n　相手は前回の連戦に、\\n　鹿角と忠勝のコンビである」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

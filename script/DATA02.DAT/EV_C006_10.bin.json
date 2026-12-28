@@ -1,0 +1,366 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C006_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:000558",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:00055C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG26_401",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:000568",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:000574",
+   "ptr": [
+    243,
+    428,
+    463,
+    498,
+    588,
+    678,
+    713,
+    858,
+    948,
+    1018,
+    1163,
+    1198,
+    1253,
+    1308
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:00057C",
+   "ptr": [
+    258
+   ],
+   "jp": "「点蔵様、大丈夫ですか？\n　随分と大きな音がしてますが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:0005B8",
+   "ptr": [
+    338,
+    393,
+    533,
+    623,
+    748,
+    783,
+    913,
+    983,
+    1053,
+    1088
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:0005C0",
+   "ptr": [
+    353
+   ],
+   "jp": "「構造材を外して御座るからなあ……。\n　近所のいない時間、昼休み中しか\n　作業できぬのが難で御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:000628",
+   "ptr": [
+    408
+   ],
+   "jp": "「ただ、これで、内部が少しは\n　広くなるで御座るよ。\n　いろいろと、物が置けるで御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:000684",
+   "ptr": [
+    443
+   ],
+   "jp": "「このところで装備品なども\n　増えましたからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:0006B8",
+   "ptr": [
+    478
+   ],
+   "jp": "「それに、思い出の品もちらほらと\n　出来てきましたから……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:0006F8",
+   "ptr": [
+    513
+   ],
+   "jp": "「不思議ですね。英国にいた頃は、こんな生活を\n　していいのだと、そんなことすら\n　思いもしませんでした」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:000760",
+   "ptr": [
+    548
+   ],
+   "jp": "「今は、どうで御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:00077C",
+   "ptr": [
+    603
+   ],
+   "jp": "「……英国の大罪武装は、\n　“強欲”でしたよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:0007B0",
+   "ptr": [
+    638
+   ],
+   "jp": "「あの“強欲”も、武蔵に来たので\n　御座ったな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:0007E8",
+   "ptr": [
+    693
+   ],
+   "jp": "「私も、もっともっと、多くを望もうと、\n　そんな風に思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:000828",
+   "ptr": [
+    728
+   ],
+   "jp": "「他人から奪う事は無しに、ただ、私に\n　与えられるものや、手に取れるものを\n　得ていこうと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:000884",
+   "ptr": [
+    763
+   ],
+   "jp": "「その手助けが出来れば、\n　自分、幸いで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:0008B8",
+   "ptr": [
+    798
+   ],
+   "jp": "「自分の傍らで咲くと、そう言った\n　花のこと、忘れるものでは御座らぬ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:000900",
+   "ptr": [
+    873,
+    1178
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:000910",
+   "ptr": [
+    928
+   ],
+   "jp": "「……おっと、今のは独り言。\n　花の前でのみ、言うことで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:000954",
+   "ptr": [
+    963
+   ],
+   "jp": "「ふふ……。\n　だったら、強欲の花はしっかり咲き続けないと\n　だめですね。でも……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:0009A8",
+   "ptr": [
+    998
+   ],
+   "jp": "「でも？　何で御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:0009C4",
+   "ptr": [
+    1033
+   ],
+   "jp": "「部屋が広くなったからといって、\n　ちゃんと見て頂けなくなるようでは\n　困りますよ？　花は拗ねたら枯れてしまいます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:000A38",
+   "ptr": [
+    1068
+   ],
+   "jp": "「大丈夫で御座る。\n　いずれ、その……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:000A64",
+   "ptr": [
+    1103
+   ],
+   "jp": "「自分の寝床を、移動しようと、\n　ス、スペースが確保出来たらで御座るが、\n　そのようにも思って御座ってな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:000AD0",
+   "ptr": [
+    1213
+   ],
+   "jp": "「今以上に、傍らに来てくださるのですね。\n　だったら、宜しく御願いいたします。\n　あと……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:000B2C",
+   "ptr": [
+    1268
+   ],
+   "jp": "「花だって、手伝いますよ？\n　私の根を張る場所の作りなんですから、\n　もっと私に仕事を振ってください」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_10.bin:000B94",
+   "ptr": [
+    1323
+   ],
+   "jp": "「──何しろ、ここが、\n　私達の今と未来と、思い出が集まっていく\n　場所になるのですから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

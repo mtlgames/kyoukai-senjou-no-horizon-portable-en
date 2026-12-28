@@ -1,0 +1,329 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_R016_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:0005F0",
+   "ptr": [
+    43
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:0005F4",
+   "ptr": [
+    73,
+    1163
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:000600",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:00060C",
+   "ptr": [
+    243
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:000618",
+   "ptr": [
+    258
+   ],
+   "jp": "「皆様、聖連から、究極ダンジョンを二つ目をクリアした\n　皆様に対し、評価の祝辞が来ています。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:000680",
+   "ptr": [
+    363
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:000688",
+   "ptr": [
+    398
+   ],
+   "jp": "BG20_161",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:000694",
+   "ptr": [
+    578,
+    613,
+    648,
+    738,
+    773,
+    863,
+    973,
+    1028
+   ],
+   "jp": "ジョンソン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:0006A0",
+   "ptr": [
+    593
+   ],
+   "jp": "「──Tes.、武蔵のMate諸君」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:0006C0",
+   "ptr": [
+    628
+   ],
+   "jp": "「究極ダンジョンという、\n　センスのない名前のダンジョンだが、\n　二つ目までもクリアしたそうじゃないか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:000728",
+   "ptr": [
+    663
+   ],
+   "jp": "「目標まであと一つ。\n　頑張っていって欲しいものだね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:000760",
+   "ptr": [
+    703,
+    828,
+    898
+   ],
+   "jp": "セシル",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:000768",
+   "ptr": [
+    718
+   ],
+   "jp": "「ありがとうなのー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:000780",
+   "ptr": [
+    753
+   ],
+   "jp": "「本来なら、私達が出向くべきとことでもあるのだろう。\n　だが、アルマダ以後、既に欧州は極東側の流れも含み、\n　対羽柴、対M.H.R.R.の流れを持ちつつある」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:000818",
+   "ptr": [
+    788
+   ],
+   "jp": "「そのために君達の力を借り、\n　次の時代の流れへの準備をしている訳だ。君達も、\n　これに乗り遅れないようにはして欲しいものだね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:000898",
+   "ptr": [
+    843
+   ],
+   "jp": "「がんばるのー。あとジョンソン？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:0008BC",
+   "ptr": [
+    878
+   ],
+   "jp": "「何かねセシル？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:0008D0",
+   "ptr": [
+    913
+   ],
+   "jp": "「きゅーきょくダンジョン、\n　なづけたのはじょおうなのー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:00090C",
+   "ptr": [
+    988
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:00091C",
+   "ptr": [
+    1043
+   ],
+   "jp": "「素敵なネーミングだね！\n　最初の“究”がQ！　という感じで！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:00095C",
+   "ptr": [
+    1328
+   ],
+   "jp": "イトケン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:000968",
+   "ptr": [
+    1343
+   ],
+   "jp": "「向こうも大変だね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:000984",
+   "ptr": [
+    1363
+   ],
+   "jp": "ネンジ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:00098C",
+   "ptr": [
+    1378
+   ],
+   "jp": "「Jud.、何処も苦労は尽きぬものだ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:0009B4",
+   "ptr": [
+    1458
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R016_00.bin:0009BC",
+   "ptr": [
+    1473
+   ],
+   "jp": "「ともあれ、あと一つだ。クリアを急ぎたいものだな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

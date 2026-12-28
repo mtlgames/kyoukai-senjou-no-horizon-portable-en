@@ -1,0 +1,576 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C006_11.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000D70",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000D74",
+   "ptr": [
+    73
+   ],
+   "jp": "BG99_002",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000D80",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000D8C",
+   "ptr": [
+    703
+   ],
+   "jp": "ev00_006_00a_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000D9C",
+   "ptr": [
+    738
+   ],
+   "jp": "ev00_006_00a_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000DAC",
+   "ptr": [
+    773
+   ],
+   "jp": "ev00_006_00a_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000DBC",
+   "ptr": [
+    813
+   ],
+   "jp": "ev00_006_00b_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000DCC",
+   "ptr": [
+    848
+   ],
+   "jp": "ev00_006_00b_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000DDC",
+   "ptr": [
+    883
+   ],
+   "jp": "ev00_006_00b_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000DEC",
+   "ptr": [
+    923
+   ],
+   "jp": "ev00_006_00c_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000DFC",
+   "ptr": [
+    958
+   ],
+   "jp": "ev00_006_00c_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000E0C",
+   "ptr": [
+    993
+   ],
+   "jp": "ev00_006_00c_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000E1C",
+   "ptr": [
+    1033
+   ],
+   "jp": "ev00_006_00d_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000E2C",
+   "ptr": [
+    1068
+   ],
+   "jp": "ev00_006_00d_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000E3C",
+   "ptr": [
+    1103
+   ],
+   "jp": "ev00_006_00d_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000E4C",
+   "ptr": [
+    1143
+   ],
+   "jp": "ev00_006_00e_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000E5C",
+   "ptr": [
+    1178
+   ],
+   "jp": "ev00_006_00e_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000E6C",
+   "ptr": [
+    1213
+   ],
+   "jp": "ev00_006_00e_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000E7C",
+   "ptr": [
+    1253
+   ],
+   "jp": "ev00_006_00f_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000E8C",
+   "ptr": [
+    1288
+   ],
+   "jp": "ev00_006_00f_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000E9C",
+   "ptr": [
+    1323
+   ],
+   "jp": "ev00_006_00f_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000EAC",
+   "ptr": [
+    1363
+   ],
+   "jp": "ev00_006_00j_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000EBC",
+   "ptr": [
+    1398
+   ],
+   "jp": "ev00_006_00j_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000ECC",
+   "ptr": [
+    1433
+   ],
+   "jp": "ev00_006_00j_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000EDC",
+   "ptr": [
+    1958
+   ],
+   "jp": "ev00_006_00a_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000EEC",
+   "ptr": [
+    1998
+   ],
+   "jp": "ev00_006_00b_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000EFC",
+   "ptr": [
+    2038
+   ],
+   "jp": "ev00_006_00c_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000F0C",
+   "ptr": [
+    2078
+   ],
+   "jp": "ev00_006_00d_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000F1C",
+   "ptr": [
+    2118
+   ],
+   "jp": "ev00_006_00e_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000F2C",
+   "ptr": [
+    2158
+   ],
+   "jp": "ev00_006_00f_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000F3C",
+   "ptr": [
+    2198
+   ],
+   "jp": "ev00_006_00j_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000F4C",
+   "ptr": [
+    2248,
+    2833,
+    2923
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000F54",
+   "ptr": [
+    2263
+   ],
+   "jp": "「ハイ、テンゾー君、抱き枕の撮影終了でえす」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000F84",
+   "ptr": [
+    2278
+   ],
+   "jp": "SE198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000F8C",
+   "ptr": [
+    2798,
+    2868,
+    3208,
+    3358
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000F94",
+   "ptr": [
+    2813
+   ],
+   "jp": "「待ったあー！　何で御座るかそのぞんざいな展開！\n　もっと台詞を！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:000FDC",
+   "ptr": [
+    2848
+   ],
+   "jp": "「やだよオメエ。リアクションしにくいんだよ。\n　大体、属性カラー何処にあったんだよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:001034",
+   "ptr": [
+    2883
+   ],
+   "jp": "「じ、実は砂の色のRGBが微妙に……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:00105C",
+   "ptr": [
+    2938
+   ],
+   "jp": "「保護色じゃねえんだからオメエ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:001084",
+   "ptr": [
+    3018
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:00108C",
+   "ptr": [
+    3033
+   ],
+   "jp": "「というか、どうやって染めるのよ周囲の砂」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:0010B8",
+   "ptr": [
+    3113
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:0010C0",
+   "ptr": [
+    3128
+   ],
+   "jp": "「ほら、汁が出るんだよ汁が。テンゾー汁」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:0010EC",
+   "ptr": [
+    3223
+   ],
+   "jp": "「冗談なのに相変わらず\n　手加減一切無しの厳しさで御座るな！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:00112C",
+   "ptr": [
+    3303
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:001134",
+   "ptr": [
+    3318
+   ],
+   "jp": "「変な砂山に蜻蛉切刺すように\n　言われて来たので御座るが、\n　現場はこちらで御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C006_11.bin:00118C",
+   "ptr": [
+    3373
+   ],
+   "jp": "「更に厳しいの来たあ──！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

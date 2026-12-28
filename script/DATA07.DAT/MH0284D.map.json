@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0284D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0284D.map:000020",
+   "ptr": [],
+   "jp": "エロゲの何が悪い",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0284D.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで弁護です。\\n　男のロマンを女衆に伝えるのは至難の業だが\\n　頑張るしかないだろう」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

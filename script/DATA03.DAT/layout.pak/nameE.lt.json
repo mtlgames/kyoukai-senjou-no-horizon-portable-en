@@ -1,0 +1,107 @@
+{
+ "sources": [
+  "DATA03.DAT/layout.pak/nameE.lt"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/layout.pak/nameE.lt:000008",
+   "ptr": [],
+   "jp": "敵NAME",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/layout.pak/nameE.lt:000138",
+   "ptr": [],
+   "jp": "敵NAME|オブジェクト1",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/layout.pak/nameE.lt:000268",
+   "ptr": [],
+   "jp": "敵NAME|オブジェクト",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/layout.pak/nameE.lt:000398",
+   "ptr": [],
+   "jp": "敵NAME_font",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/layout.pak/nameE.lt:0004C8",
+   "ptr": [],
+   "jp": "敵STYLE",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/layout.pak/nameE.lt:0005F8",
+   "ptr": [],
+   "jp": "敵STYLE|オブジェクト",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/layout.pak/nameE.lt:000728",
+   "ptr": [],
+   "jp": "敵STYLE|オブジェクト1",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/layout.pak/nameE.lt:000858",
+   "ptr": [],
+   "jp": "敵STYLE|オブジェクト2",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/layout.pak/nameE.lt:000988",
+   "ptr": [],
+   "jp": "敵STYLE_font",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/layout.pak/nameE.lt:000AB8",
+   "ptr": [],
+   "jp": "敵ATKDEF",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

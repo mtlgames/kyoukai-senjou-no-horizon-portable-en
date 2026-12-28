@@ -1,0 +1,230 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C011_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:0003B8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:0003BC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_264",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:0003C8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:0003D4",
+   "ptr": [
+    303
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:0003DC",
+   "ptr": [
+    318
+   ],
+   "jp": "「マサ、武蔵野でこのところ仕事してるけど、\n　調子はどう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:00041C",
+   "ptr": [
+    338,
+    583,
+    638,
+    673,
+    893
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:000424",
+   "ptr": [
+    353
+   ],
+   "jp": "「調子も何も、いつも通りさね。やることやって、\n　機関部寄って、道場寄って、飯風呂寝る。\n　そんな感じさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:000490",
+   "ptr": [
+    433,
+    838
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:000498",
+   "ptr": [
+    448
+   ],
+   "jp": "「何よアンタ、……ウンコしないの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:0004C0",
+   "ptr": [
+    528,
+    708,
+    743
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:0004CC",
+   "ptr": [
+    543
+   ],
+   "jp": "「その理屈だと歯も磨かないことになりますねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:0004FC",
+   "ptr": [
+    598
+   ],
+   "jp": "「こいつらは……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:000510",
+   "ptr": [
+    653
+   ],
+   "jp": "「だがまあ、武蔵野の雰囲気は、結構悪くないさ。\n　学生が多いから気楽だし、\n　艦橋や暫定庁舎もあるせいか治安もいいさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:000588",
+   "ptr": [
+    688
+   ],
+   "jp": "「高尾や青梅に比べると少々雑味に欠けるが、\n　まあそれもそれ、さね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:0005D0",
+   "ptr": [
+    723
+   ],
+   "jp": "「成程、現状の仕事にいい感じに満足、\n　というわけですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:00060C",
+   "ptr": [
+    758
+   ],
+   "jp": "「……で、ウンコはしないのですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:000630",
+   "ptr": [
+    853
+   ],
+   "jp": "「歯も磨きなさいよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_01.bin:000648",
+   "ptr": [
+    908
+   ],
+   "jp": "「こいつらは……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

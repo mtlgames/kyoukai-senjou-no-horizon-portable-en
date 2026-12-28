@@ -1,0 +1,277 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A009_00_3_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:000460",
+   "ptr": [
+    68
+   ],
+   "jp": "BG11_323r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:00046C",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:000478",
+   "ptr": [
+    293
+   ],
+   "jp": "VC020_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:000488",
+   "ptr": [
+    313,
+    513,
+    613
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:000490",
+   "ptr": [
+    328
+   ],
+   "jp": "「……っ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:00049C",
+   "ptr": [
+    343
+   ],
+   "jp": "VC015_000530",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:0004AC",
+   "ptr": [
+    363,
+    413,
+    463,
+    563,
+    1058
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:0004B4",
+   "ptr": [
+    378
+   ],
+   "jp": "「拙者を倒した後、とどめを刺さなかったで御座るな。\n　それを返そう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:0004FC",
+   "ptr": [
+    393
+   ],
+   "jp": "VC015_000540",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:00050C",
+   "ptr": [
+    428
+   ],
+   "jp": "「貴殿の名、速度の部分を司るガルシア公の名を、\n　父は割断しておったのではなかろうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:000564",
+   "ptr": [
+    443
+   ],
+   "jp": "VC015_000550",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:000574",
+   "ptr": [
+    478
+   ],
+   "jp": "「今の勝負が拙者の勝ちに見えるなら、\n　それは父がすでに勝敗を決していたために御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:0005CC",
+   "ptr": [
+    493
+   ],
+   "jp": "VC020_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:0005DC",
+   "ptr": [
+    528
+   ],
+   "jp": "「……私の敗北を、先人に捧げて下さるのですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:00060C",
+   "ptr": [
+    543
+   ],
+   "jp": "VC015_000560",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:00061C",
+   "ptr": [
+    578
+   ],
+   "jp": "「貴殿は、未熟者に負けるような人間ではあるまい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:000650",
+   "ptr": [
+    593
+   ],
+   "jp": "VC020_000310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:000660",
+   "ptr": [
+    628
+   ],
+   "jp": "「……かたじけない」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:000678",
+   "ptr": [
+    878
+   ],
+   "jp": "SE137",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:000680",
+   "ptr": [
+    913
+   ],
+   "jp": "ev12_083",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:00068C",
+   "ptr": [
+    1038
+   ],
+   "jp": "VC015_000570",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A009_00_3_02.bin:00069C",
+   "ptr": [
+    1073
+   ],
+   "jp": "「敵将、立花・宗茂……！　討ち取ったり……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

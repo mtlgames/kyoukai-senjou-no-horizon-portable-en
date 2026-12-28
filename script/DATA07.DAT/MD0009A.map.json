@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MD0009A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MD0009A.map:000020",
+   "ptr": [],
+   "jp": "讃岐ダンジョン\"廃村に行こう！\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MD0009A.map:000060",
+   "ptr": [],
+   "jp": "「讃岐の山奥の廃村で鬼型長寿族が\\n　訓練場を作った。\\n　交流をしようにも讃岐側は立場が難しいので、\\n　代わりに出て欲しい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

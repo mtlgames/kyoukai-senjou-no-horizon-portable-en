@@ -1,0 +1,4315 @@
+{
+ "sources": [
+  "DATA02.DAT/taimen_default_form.csb"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001C0C",
+   "ptr": [
+    2884
+   ],
+   "jp": "服番号",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.1",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001C14",
+   "ptr": [
+    2888
+   ],
+   "jp": "キャラクター名称",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001C30",
+   "ptr": [
+    2900
+   ],
+   "jp": "葵・トーリ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001C44",
+   "ptr": [
+    2912
+   ],
+   "jp": "ホライゾン・アリアダスト",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001C68",
+   "ptr": [
+    2924
+   ],
+   "jp": "本多・正純",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001C7C",
+   "ptr": [
+    2936
+   ],
+   "jp": "トゥーサン・ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001C9C",
+   "ptr": [
+    2948
+   ],
+   "jp": "シロジロ・ベルトーニ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001CBC",
+   "ptr": [
+    2960
+   ],
+   "jp": "点蔵・クロスユナイト",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001CDC",
+   "ptr": [
+    2972
+   ],
+   "jp": "キヨナリ・ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001CFC",
+   "ptr": [
+    2984
+   ],
+   "jp": "マルゴット・ナイト",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001D18",
+   "ptr": [
+    2996
+   ],
+   "jp": "マルガ・ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001D30",
+   "ptr": [
+    3008
+   ],
+   "jp": "ネイト・ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001D50",
+   "ptr": [
+    3020
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001D60",
+   "ptr": [
+    3032
+   ],
+   "jp": "アデーレ・バルフェット",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001D80",
+   "ptr": [
+    3044
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001D90",
+   "ptr": [
+    3056
+   ],
+   "jp": "浅間・智",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001DA4",
+   "ptr": [
+    3068
+   ],
+   "jp": "本多・二代",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001DB8",
+   "ptr": [
+    3080
+   ],
+   "jp": "向井・鈴",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001DCC",
+   "ptr": [
+    3092
+   ],
+   "jp": "葵・喜美",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001DE0",
+   "ptr": [
+    3104
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001DF0",
+   "ptr": [
+    3116
+   ],
+   "jp": "立花・誾",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001E04",
+   "ptr": [
+    3128
+   ],
+   "jp": "立花・宗茂",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001E18",
+   "ptr": [
+    3140
+   ],
+   "jp": "酒井・忠次",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001E2C",
+   "ptr": [
+    3152
+   ],
+   "jp": "オリオトライ・真喜子",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001E4C",
+   "ptr": [
+    3164
+   ],
+   "jp": "三要・光紀",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001E60",
+   "ptr": [
+    3176
+   ],
+   "jp": "武蔵",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001E70",
+   "ptr": [
+    3188
+   ],
+   "jp": "浅草",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001E80",
+   "ptr": [
+    3200
+   ],
+   "jp": "品川",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001E90",
+   "ptr": [
+    3212
+   ],
+   "jp": "多摩",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001EA0",
+   "ptr": [
+    3224
+   ],
+   "jp": "村山",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001EB0",
+   "ptr": [
+    3236
+   ],
+   "jp": "武蔵野",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001EC0",
+   "ptr": [
+    3248
+   ],
+   "jp": "奥多摩",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001ED0",
+   "ptr": [
+    3260
+   ],
+   "jp": "高尾",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001EE0",
+   "ptr": [
+    3272
+   ],
+   "jp": "青梅",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001EF0",
+   "ptr": [
+    3284
+   ],
+   "jp": "泰造",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001F00",
+   "ptr": [
+    3296
+   ],
+   "jp": "三科・大",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001F14",
+   "ptr": [
+    3308
+   ],
+   "jp": "本多・正信",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001F28",
+   "ptr": [
+    3320
+   ],
+   "jp": "本多・正信・お化けver.",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001F48",
+   "ptr": [
+    3332
+   ],
+   "jp": "小西",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001F58",
+   "ptr": [
+    3344
+   ],
+   "jp": "小西・お化けver.",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001F74",
+   "ptr": [
+    3356
+   ],
+   "jp": "ヨシナオ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001F88",
+   "ptr": [
+    3368
+   ],
+   "jp": "ヨシナオ妻",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001F9C",
+   "ptr": [
+    3380
+   ],
+   "jp": "御広敷・銀二",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001FB4",
+   "ptr": [
+    3392
+   ],
+   "jp": "ハイディ・オーゲザヴァラー",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001FD8",
+   "ptr": [
+    3404
+   ],
+   "jp": "東",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001FE4",
+   "ptr": [
+    3416
+   ],
+   "jp": "ペルソナ君",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:001FF8",
+   "ptr": [
+    3428
+   ],
+   "jp": "ハッサン・フルブシ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002014",
+   "ptr": [
+    3440
+   ],
+   "jp": "伊藤・健児",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002028",
+   "ptr": [
+    3452
+   ],
+   "jp": "ネンジ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002038",
+   "ptr": [
+    3464
+   ],
+   "jp": "旧生徒会総長(鳥居・元忠)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00205C",
+   "ptr": [
+    3476
+   ],
+   "jp": "旧生徒会副会長(大久保・忠世)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002084",
+   "ptr": [
+    3488
+   ],
+   "jp": "旧生徒会副長(大須賀・康高)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0020A8",
+   "ptr": [
+    3500
+   ],
+   "jp": "旧生徒会書記",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0020C0",
+   "ptr": [
+    3512
+   ],
+   "jp": "旧生徒会特務(渡辺・守綱)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0020E4",
+   "ptr": [
+    3524
+   ],
+   "jp": "学生極東男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0020F8",
+   "ptr": [
+    3536
+   ],
+   "jp": "学生イタリア男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002110",
+   "ptr": [
+    3548
+   ],
+   "jp": "学生西班牙男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002128",
+   "ptr": [
+    3560
+   ],
+   "jp": "学生英国男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00213C",
+   "ptr": [
+    3572
+   ],
+   "jp": "学生極東女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002150",
+   "ptr": [
+    3584
+   ],
+   "jp": "学生イタリア女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002168",
+   "ptr": [
+    3596
+   ],
+   "jp": "学生西班牙女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002180",
+   "ptr": [
+    3608
+   ],
+   "jp": "学生英国女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002194",
+   "ptr": [
+    3620
+   ],
+   "jp": "インノケンティウス",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0021B0",
+   "ptr": [
+    3632
+   ],
+   "jp": "ガリレオ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0021C4",
+   "ptr": [
+    3644
+   ],
+   "jp": "小隊長",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0021D4",
+   "ptr": [
+    3656
+   ],
+   "jp": "フェリペ・セグンド",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0021F0",
+   "ptr": [
+    3668
+   ],
+   "jp": "フアナ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002200",
+   "ptr": [
+    3680
+   ],
+   "jp": "江良・房栄",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002214",
+   "ptr": [
+    3692
+   ],
+   "jp": "バルデス兄",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002228",
+   "ptr": [
+    3704
+   ],
+   "jp": "バルデス妹",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00223C",
+   "ptr": [
+    3716
+   ],
+   "jp": "ディエゴ・ベラスケス",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00225C",
+   "ptr": [
+    3728
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002270",
+   "ptr": [
+    3740
+   ],
+   "jp": "トランプ１(ウオルター・ローリー)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00229C",
+   "ptr": [
+    3752
+   ],
+   "jp": "トランプ２(F・ウオルシンガム)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0022C4",
+   "ptr": [
+    3764
+   ],
+   "jp": "トランプ３(クリストファー・ハットン)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0022F4",
+   "ptr": [
+    3776
+   ],
+   "jp": "トランプ４(グレイス・オマリ)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00231C",
+   "ptr": [
+    3788
+   ],
+   "jp": "トランプ５－１(フランシス・ドレイク)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00234C",
+   "ptr": [
+    3800
+   ],
+   "jp": "トランプ５－２(ジョン・ホーキンス)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002378",
+   "ptr": [
+    3812
+   ],
+   "jp": "トランプ５－３(トマス・キャベンディッシュ)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0023AC",
+   "ptr": [
+    3824
+   ],
+   "jp": "トランプ６(トマス・シェイクスピア)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0023D8",
+   "ptr": [
+    3836
+   ],
+   "jp": "トランプ７(チャールズ・ハワード)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002404",
+   "ptr": [
+    3848
+   ],
+   "jp": "トランプ８(ニコラス・ベーコン)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00242C",
+   "ptr": [
+    3860
+   ],
+   "jp": "トランプ９(ベン・ジョンソン)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002454",
+   "ptr": [
+    3872
+   ],
+   "jp": "トランプ１０－１(ウイリアム・セシル)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002484",
+   "ptr": [
+    3884
+   ],
+   "jp": "トランプ１０－２(ロバート・ダッドリー)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0024B4",
+   "ptr": [
+    3896
+   ],
+   "jp": "一般人男若",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0024C8",
+   "ptr": [
+    3908
+   ],
+   "jp": "一般人女若",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0024DC",
+   "ptr": [
+    3920
+   ],
+   "jp": "一般人男老",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0024F0",
+   "ptr": [
+    3932
+   ],
+   "jp": "一般人女老",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002504",
+   "ptr": [
+    3944
+   ],
+   "jp": "コボルド",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002518",
+   "ptr": [
+    3956
+   ],
+   "jp": "コボルド＋レイヤー１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002538",
+   "ptr": [
+    3968
+   ],
+   "jp": "コボルド＋レイヤー２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002558",
+   "ptr": [
+    3980
+   ],
+   "jp": "コボルド＋レイヤー３",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002578",
+   "ptr": [
+    3992
+   ],
+   "jp": "コボルド＋レイヤー４",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002598",
+   "ptr": [
+    4004
+   ],
+   "jp": "コボルド＋レイヤー５",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0025B8",
+   "ptr": [
+    4016
+   ],
+   "jp": "コボルド＋レイヤー６",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0025D8",
+   "ptr": [
+    4028
+   ],
+   "jp": "コボルド予備",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0025F0",
+   "ptr": [
+    4040
+   ],
+   "jp": "ゴブリン",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002604",
+   "ptr": [
+    4052
+   ],
+   "jp": "ゴブリン＋レイヤー１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002624",
+   "ptr": [
+    4064
+   ],
+   "jp": "ゴブリン＋レイヤー２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002644",
+   "ptr": [
+    4076
+   ],
+   "jp": "ゴブリン＋レイヤー３",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002664",
+   "ptr": [
+    4088
+   ],
+   "jp": "ゴブリン＋レイヤー４",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002684",
+   "ptr": [
+    4100
+   ],
+   "jp": "ゴブリン＋レイヤー５",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0026A4",
+   "ptr": [
+    4112
+   ],
+   "jp": "ゴブリン＋レイヤー６",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0026C4",
+   "ptr": [
+    4124
+   ],
+   "jp": "ゴブリン予備",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0026DC",
+   "ptr": [
+    4136
+   ],
+   "jp": "ツリーカインド",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0026F4",
+   "ptr": [
+    4148
+   ],
+   "jp": "ツリーカインド＋レイヤー１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002718",
+   "ptr": [
+    4160
+   ],
+   "jp": "ツリーカインド＋レイヤー２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00273C",
+   "ptr": [
+    4172
+   ],
+   "jp": "ツリーカインド予備",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002758",
+   "ptr": [
+    4184
+   ],
+   "jp": "エレメント火",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002770",
+   "ptr": [
+    4196
+   ],
+   "jp": "エレメント土",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002788",
+   "ptr": [
+    4208
+   ],
+   "jp": "エレメント水",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0027A0",
+   "ptr": [
+    4220
+   ],
+   "jp": "エレメント風",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0027B8",
+   "ptr": [
+    4232
+   ],
+   "jp": "狼",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0027C4",
+   "ptr": [
+    4244
+   ],
+   "jp": "狼＋レイヤー",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0027DC",
+   "ptr": [
+    4256
+   ],
+   "jp": "蛇",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0027E8",
+   "ptr": [
+    4268
+   ],
+   "jp": "蛇＋レイヤー",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002800",
+   "ptr": [
+    4280
+   ],
+   "jp": "馬",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00280C",
+   "ptr": [
+    4292
+   ],
+   "jp": "馬＋レイヤー１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002824",
+   "ptr": [
+    4304
+   ],
+   "jp": "馬＋レイヤー２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00283C",
+   "ptr": [
+    4316
+   ],
+   "jp": "馬＋レイヤー３",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002854",
+   "ptr": [
+    4328
+   ],
+   "jp": "馬予備",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002864",
+   "ptr": [
+    4340
+   ],
+   "jp": "職業ゴースト系（職業汎用色違い）男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002890",
+   "ptr": [
+    4352
+   ],
+   "jp": "職業ゴースト系（職業汎用色違い）女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0028BC",
+   "ptr": [
+    4364
+   ],
+   "jp": "職業ゴースト系（職業汎用色違い）３",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0028E8",
+   "ptr": [
+    4376
+   ],
+   "jp": "職業ゴースト系（職業汎用色違い）４",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002914",
+   "ptr": [
+    4388
+   ],
+   "jp": "職業ゴースト系（職業汎用色違い）５",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002940",
+   "ptr": [
+    4400
+   ],
+   "jp": "職業ゴースト系（職業汎用色違い）６",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00296C",
+   "ptr": [
+    4412
+   ],
+   "jp": "職業ゴースト系（職業汎用色違い）７",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002998",
+   "ptr": [
+    4424
+   ],
+   "jp": "職業ゴースト系（職業汎用色違い）８",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0029C4",
+   "ptr": [
+    4436
+   ],
+   "jp": "鬼男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0029D4",
+   "ptr": [
+    4448
+   ],
+   "jp": "鬼女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0029E4",
+   "ptr": [
+    4460
+   ],
+   "jp": "竜１(陸・ノーマル)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002A00",
+   "ptr": [
+    4472
+   ],
+   "jp": "竜１＋川上レイヤー１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002A20",
+   "ptr": [
+    4484
+   ],
+   "jp": "竜１＋川上レイヤー２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002A40",
+   "ptr": [
+    4496
+   ],
+   "jp": "竜１＋川上レイヤー３",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002A60",
+   "ptr": [
+    4508
+   ],
+   "jp": "竜１＋荒武レイヤー１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002A80",
+   "ptr": [
+    4520
+   ],
+   "jp": "竜１＋荒武レイヤー２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002AA0",
+   "ptr": [
+    4532
+   ],
+   "jp": "竜１＋荒武レイヤー３",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002AC0",
+   "ptr": [
+    4544
+   ],
+   "jp": "竜２(海・ノーマル)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002ADC",
+   "ptr": [
+    4556
+   ],
+   "jp": "竜２＋川上レイヤー１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002AFC",
+   "ptr": [
+    4568
+   ],
+   "jp": "竜２＋川上レイヤー２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002B1C",
+   "ptr": [
+    4580
+   ],
+   "jp": "青雷亭・店主",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002B34",
+   "ptr": [
+    4592
+   ],
+   "jp": "品川のヤクザ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002B4C",
+   "ptr": [
+    4604
+   ],
+   "jp": "魔神族",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002B5C",
+   "ptr": [
+    4616
+   ],
+   "jp": "魔神族・予備２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002B74",
+   "ptr": [
+    4628
+   ],
+   "jp": "ミリアム・ポークウ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002B90",
+   "ptr": [
+    4640
+   ],
+   "jp": "幽霊の少女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002BA4",
+   "ptr": [
+    4652
+   ],
+   "jp": "山椿",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002BB4",
+   "ptr": [
+    4664
+   ],
+   "jp": "提督",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002BC4",
+   "ptr": [
+    4676
+   ],
+   "jp": "松平・元信",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002BD8",
+   "ptr": [
+    4688
+   ],
+   "jp": "黒藻",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002BE8",
+   "ptr": [
+    4700
+   ],
+   "jp": "本多・忠勝",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002BFC",
+   "ptr": [
+    4712
+   ],
+   "jp": "鹿角",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002C0C",
+   "ptr": [
+    4724
+   ],
+   "jp": "弘中・隆包",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002C20",
+   "ptr": [
+    4736
+   ],
+   "jp": "マイ・キャラクター・男子",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002C44",
+   "ptr": [
+    4748
+   ],
+   "jp": "マイ・キャラクター・女子",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002C68",
+   "ptr": [
+    4760
+   ],
+   "jp": "竜２＋川上レイヤー３",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002C88",
+   "ptr": [
+    4772
+   ],
+   "jp": "竜２＋荒武レイヤー１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002CA8",
+   "ptr": [
+    4784
+   ],
+   "jp": "竜２＋荒武レイヤー２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002CC8",
+   "ptr": [
+    4796
+   ],
+   "jp": "竜２＋荒武レイヤー３",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002CE8",
+   "ptr": [
+    4808
+   ],
+   "jp": "竜３(空・ノーマル)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002D04",
+   "ptr": [
+    4820
+   ],
+   "jp": "竜３＋川上レイヤー１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002D24",
+   "ptr": [
+    4832
+   ],
+   "jp": "竜３＋川上レイヤー２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002D44",
+   "ptr": [
+    4844
+   ],
+   "jp": "竜３＋川上レイヤー３",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002D64",
+   "ptr": [
+    4856
+   ],
+   "jp": "竜３＋荒武レイヤー１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002D84",
+   "ptr": [
+    4868
+   ],
+   "jp": "竜３＋荒武レイヤー２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002DA4",
+   "ptr": [
+    4880
+   ],
+   "jp": "竜３＋荒武レイヤー３",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002DC4",
+   "ptr": [
+    4892
+   ],
+   "jp": "非神槌",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002DD4",
+   "ptr": [
+    4904
+   ],
+   "jp": "非神槌・亜種１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002DEC",
+   "ptr": [
+    4916
+   ],
+   "jp": "非神槌・亜種２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002E04",
+   "ptr": [
+    4928
+   ],
+   "jp": "非神槌・亜種３",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002E1C",
+   "ptr": [
+    4940
+   ],
+   "jp": "森の巨人",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002E30",
+   "ptr": [
+    4952
+   ],
+   "jp": "森の巨人・亜種１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002E4C",
+   "ptr": [
+    4964
+   ],
+   "jp": "森の巨人・亜種２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002E68",
+   "ptr": [
+    4976
+   ],
+   "jp": "森の巨人・亜種３",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002E84",
+   "ptr": [
+    4988
+   ],
+   "jp": "水竜",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002E94",
+   "ptr": [
+    5000
+   ],
+   "jp": "水竜・亜種１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002EAC",
+   "ptr": [
+    5012
+   ],
+   "jp": "水竜・亜種２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002EC4",
+   "ptr": [
+    5024
+   ],
+   "jp": "水竜・亜種３",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002EDC",
+   "ptr": [
+    5036
+   ],
+   "jp": "大モグラ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002EF0",
+   "ptr": [
+    5048
+   ],
+   "jp": "大モグラ・亜種１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002F0C",
+   "ptr": [
+    5060
+   ],
+   "jp": "大モグラ・亜種２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002F28",
+   "ptr": [
+    5072
+   ],
+   "jp": "大モグラ・亜種３",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002F44",
+   "ptr": [
+    5084
+   ],
+   "jp": "非神刀",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002F54",
+   "ptr": [
+    5096
+   ],
+   "jp": "非神刀・亜種１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002F6C",
+   "ptr": [
+    5108
+   ],
+   "jp": "非神刀・亜種２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002F84",
+   "ptr": [
+    5120
+   ],
+   "jp": "非神刀・亜種３",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002F9C",
+   "ptr": [
+    5132
+   ],
+   "jp": "火災Ｓ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002FAC",
+   "ptr": [
+    5144
+   ],
+   "jp": "火災Ｍ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002FBC",
+   "ptr": [
+    5156
+   ],
+   "jp": "火災Ｌ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002FCC",
+   "ptr": [
+    5168
+   ],
+   "jp": "薪Ｓ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002FDC",
+   "ptr": [
+    5180
+   ],
+   "jp": "薪Ｍ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002FEC",
+   "ptr": [
+    5192
+   ],
+   "jp": "薪Ｌ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:002FFC",
+   "ptr": [
+    5204
+   ],
+   "jp": "水害Ｓ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00300C",
+   "ptr": [
+    5216
+   ],
+   "jp": "水害Ｍ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00301C",
+   "ptr": [
+    5228
+   ],
+   "jp": "水害Ｌ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00302C",
+   "ptr": [
+    5240
+   ],
+   "jp": "水汲みＳ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003040",
+   "ptr": [
+    5252
+   ],
+   "jp": "水汲みＭ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003054",
+   "ptr": [
+    5264
+   ],
+   "jp": "水汲みＬ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003068",
+   "ptr": [
+    5276
+   ],
+   "jp": "工事Ｓ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003078",
+   "ptr": [
+    5288
+   ],
+   "jp": "工事Ｍ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003088",
+   "ptr": [
+    5300
+   ],
+   "jp": "工事Ｌ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003098",
+   "ptr": [
+    5312
+   ],
+   "jp": "石材Ｓ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0030A8",
+   "ptr": [
+    5324
+   ],
+   "jp": "石材Ｍ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0030B8",
+   "ptr": [
+    5336
+   ],
+   "jp": "石材Ｌ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0030C8",
+   "ptr": [
+    5348
+   ],
+   "jp": "材木Ｓ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0030D8",
+   "ptr": [
+    5360
+   ],
+   "jp": "材木Ｍ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0030E8",
+   "ptr": [
+    5372
+   ],
+   "jp": "材木Ｌ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0030F8",
+   "ptr": [
+    5384
+   ],
+   "jp": "密林Ｓ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003108",
+   "ptr": [
+    5396
+   ],
+   "jp": "密林Ｍ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003118",
+   "ptr": [
+    5408
+   ],
+   "jp": "密林Ｌ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003128",
+   "ptr": [
+    5420
+   ],
+   "jp": "宴会",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003138",
+   "ptr": [
+    5432
+   ],
+   "jp": "焼き肉",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003148",
+   "ptr": [
+    5444
+   ],
+   "jp": "宴会・予備",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00315C",
+   "ptr": [
+    5456
+   ],
+   "jp": "スイッチ(旧派)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003174",
+   "ptr": [
+    5468
+   ],
+   "jp": "スイッチ(鳥居)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00318C",
+   "ptr": [
+    5480
+   ],
+   "jp": "異常重力通路",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0031A4",
+   "ptr": [
+    5492
+   ],
+   "jp": "ガス通路",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0031B8",
+   "ptr": [
+    5504
+   ],
+   "jp": "霧通路",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0031C8",
+   "ptr": [
+    5516
+   ],
+   "jp": "電撃通路",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0031DC",
+   "ptr": [
+    5528
+   ],
+   "jp": "汎用罠通路1",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0031F0",
+   "ptr": [
+    5540
+   ],
+   "jp": "汎用罠通路2",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003204",
+   "ptr": [
+    5552
+   ],
+   "jp": "回復の泉(HP)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00321C",
+   "ptr": [
+    5564
+   ],
+   "jp": "回復の泉(MP)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003234",
+   "ptr": [
+    5576
+   ],
+   "jp": "回復の泉(HP&MP)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00324C",
+   "ptr": [
+    5588
+   ],
+   "jp": "扉",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003258",
+   "ptr": [
+    5600
+   ],
+   "jp": "茂み",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003268",
+   "ptr": [
+    5612
+   ],
+   "jp": "宝箱・下位",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00327C",
+   "ptr": [
+    5624
+   ],
+   "jp": "宝箱・中位",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003290",
+   "ptr": [
+    5636
+   ],
+   "jp": "宝箱・上位",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0032A4",
+   "ptr": [
+    5648
+   ],
+   "jp": "宝箱・最上位",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0032BC",
+   "ptr": [
+    5660
+   ],
+   "jp": "宝箱・開き・下位",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0032D8",
+   "ptr": [
+    5672
+   ],
+   "jp": "宝箱・開き・中位",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0032F4",
+   "ptr": [
+    5684
+   ],
+   "jp": "宝箱・開き・上位",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003310",
+   "ptr": [
+    5696
+   ],
+   "jp": "宝箱・開き・最上位",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00332C",
+   "ptr": [
+    5708
+   ],
+   "jp": "力場の障壁(空・神術系)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00334C",
+   "ptr": [
+    5720
+   ],
+   "jp": "力場の障壁(空・魔術系)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00336C",
+   "ptr": [
+    5732
+   ],
+   "jp": "力場の障壁(町中・神術系)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003390",
+   "ptr": [
+    5744
+   ],
+   "jp": "力場の障壁(町中・魔術系)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0033B4",
+   "ptr": [
+    5756
+   ],
+   "jp": "力場の障壁(森・神術系)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0033D4",
+   "ptr": [
+    5768
+   ],
+   "jp": "力場の障壁(森・魔術系)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0033F4",
+   "ptr": [
+    5780
+   ],
+   "jp": "力場の障壁(通路・神術系)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003418",
+   "ptr": [
+    5792
+   ],
+   "jp": "力場の障壁(通路・魔術系)",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00343C",
+   "ptr": [
+    5804
+   ],
+   "jp": "汎用外国人・子ども",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003458",
+   "ptr": [
+    5816
+   ],
+   "jp": "汎用外国人・女性",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003474",
+   "ptr": [
+    5828
+   ],
+   "jp": "汎用外国人・男性",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003490",
+   "ptr": [
+    5840
+   ],
+   "jp": "汎用外国人・中年男性",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0034B0",
+   "ptr": [
+    5852
+   ],
+   "jp": "梅組全員",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0034C4",
+   "ptr": [
+    5864
+   ],
+   "jp": "ウォルシンガム・本体",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0034E4",
+   "ptr": [
+    5876
+   ],
+   "jp": "前田・利家",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0034F8",
+   "ptr": [
+    5888
+   ],
+   "jp": "ネンジの飛び散りver.",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003518",
+   "ptr": [
+    5900
+   ],
+   "jp": "K.P.A.Italia戦士団",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003534",
+   "ptr": [
+    5912
+   ],
+   "jp": "三征西班牙戦士団",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003550",
+   "ptr": [
+    5924
+   ],
+   "jp": "英国戦士団",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003564",
+   "ptr": [
+    5936
+   ],
+   "jp": "地黒の人たち・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003580",
+   "ptr": [
+    5948
+   ],
+   "jp": "地黒の人たち・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00359C",
+   "ptr": [
+    5960
+   ],
+   "jp": "機鳳",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0035AC",
+   "ptr": [
+    5972
+   ],
+   "jp": "三征西班牙・高速船",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0035C8",
+   "ptr": [
+    5984
+   ],
+   "jp": "三征西班牙・高速船x3",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0035E8",
+   "ptr": [
+    5996
+   ],
+   "jp": "三征西班牙・戦艦",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003604",
+   "ptr": [
+    6008
+   ],
+   "jp": "セグンド小艦隊旗艦",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003620",
+   "ptr": [
+    6020
+   ],
+   "jp": "セグンド小艦隊部下鑑",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003640",
+   "ptr": [
+    6032
+   ],
+   "jp": "アルマダ艦隊",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003658",
+   "ptr": [
+    6044
+   ],
+   "jp": "栄光丸",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003668",
+   "ptr": [
+    6056
+   ],
+   "jp": "スライム",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00367C",
+   "ptr": [
+    6068
+   ],
+   "jp": "アイス・スライム",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003698",
+   "ptr": [
+    6080
+   ],
+   "jp": "野犬（狼の色替え）",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0036B4",
+   "ptr": [
+    6092
+   ],
+   "jp": "鳥",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0036C0",
+   "ptr": [
+    6104
+   ],
+   "jp": "ハシボソイレブン",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0036DC",
+   "ptr": [
+    6116
+   ],
+   "jp": "ハシブトイレブン",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0036F8",
+   "ptr": [
+    6128
+   ],
+   "jp": "木箱",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003708",
+   "ptr": [
+    6140
+   ],
+   "jp": "鳥予備",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003718",
+   "ptr": [
+    6152
+   ],
+   "jp": "蛇予備１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00372C",
+   "ptr": [
+    6164
+   ],
+   "jp": "蛇予備２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003740",
+   "ptr": [
+    6176
+   ],
+   "jp": "職業ボス・学生・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00375C",
+   "ptr": [
+    6188
+   ],
+   "jp": "職業ボス・学生・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003778",
+   "ptr": [
+    6200
+   ],
+   "jp": "職業ボス・遊び人",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003794",
+   "ptr": [
+    6212
+   ],
+   "jp": "職業ボス・白魔術師・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0037B4",
+   "ptr": [
+    6224
+   ],
+   "jp": "職業ボス・白魔術師・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0037D4",
+   "ptr": [
+    6236
+   ],
+   "jp": "職業ボス・黒魔術師・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0037F4",
+   "ptr": [
+    6248
+   ],
+   "jp": "職業ボス・黒魔術師・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003814",
+   "ptr": [
+    6260
+   ],
+   "jp": "職業ボス・巫女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00382C",
+   "ptr": [
+    6272
+   ],
+   "jp": "職業ボス・錬金術士・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00384C",
+   "ptr": [
+    6284
+   ],
+   "jp": "職業ボス・錬金術士・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00386C",
+   "ptr": [
+    6296
+   ],
+   "jp": "職業ボス・騎士・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003888",
+   "ptr": [
+    6308
+   ],
+   "jp": "職業ボス・騎士・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0038A4",
+   "ptr": [
+    6320
+   ],
+   "jp": "職業ボス・格闘士・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0038C4",
+   "ptr": [
+    6332
+   ],
+   "jp": "職業ボス・格闘士・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0038E4",
+   "ptr": [
+    6344
+   ],
+   "jp": "職業ボス・侍・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003900",
+   "ptr": [
+    6356
+   ],
+   "jp": "職業ボス・侍・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00391C",
+   "ptr": [
+    6368
+   ],
+   "jp": "職業ボス・忍者・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003938",
+   "ptr": [
+    6380
+   ],
+   "jp": "職業ボス・忍者・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003954",
+   "ptr": [
+    6392
+   ],
+   "jp": "職業ボス・工士・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003970",
+   "ptr": [
+    6404
+   ],
+   "jp": "職業ボス・工士・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:00398C",
+   "ptr": [
+    6416
+   ],
+   "jp": "山賊ボス・学生・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0039A8",
+   "ptr": [
+    6428
+   ],
+   "jp": "山賊ボス・学生・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0039C4",
+   "ptr": [
+    6440
+   ],
+   "jp": "山賊ボス・遊び人",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0039E0",
+   "ptr": [
+    6452
+   ],
+   "jp": "山賊ボス・白魔術師・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003A00",
+   "ptr": [
+    6464
+   ],
+   "jp": "山賊ボス・白魔術師・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003A20",
+   "ptr": [
+    6476
+   ],
+   "jp": "山賊ボス・黒魔術師・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003A40",
+   "ptr": [
+    6488
+   ],
+   "jp": "山賊ボス・黒魔術師・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003A60",
+   "ptr": [
+    6500
+   ],
+   "jp": "山賊ボス・巫女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003A78",
+   "ptr": [
+    6512
+   ],
+   "jp": "山賊ボス・錬金術士・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003A98",
+   "ptr": [
+    6524
+   ],
+   "jp": "山賊ボス・錬金術士・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003AB8",
+   "ptr": [
+    6536
+   ],
+   "jp": "山賊ボス・騎士・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003AD4",
+   "ptr": [
+    6548
+   ],
+   "jp": "山賊ボス・騎士・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003AF0",
+   "ptr": [
+    6560
+   ],
+   "jp": "山賊ボス・格闘士・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003B10",
+   "ptr": [
+    6572
+   ],
+   "jp": "山賊ボス・格闘士・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003B30",
+   "ptr": [
+    6584
+   ],
+   "jp": "山賊ボス・侍・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003B4C",
+   "ptr": [
+    6596
+   ],
+   "jp": "山賊ボス・侍・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003B68",
+   "ptr": [
+    6608
+   ],
+   "jp": "山賊ボス・忍者・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003B84",
+   "ptr": [
+    6620
+   ],
+   "jp": "山賊ボス・忍者・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003BA0",
+   "ptr": [
+    6632
+   ],
+   "jp": "山賊ボス・工士・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003BBC",
+   "ptr": [
+    6644
+   ],
+   "jp": "山賊ボス・工士・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003BD8",
+   "ptr": [
+    6656
+   ],
+   "jp": "ゴーストボス・学生・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003BF8",
+   "ptr": [
+    6668
+   ],
+   "jp": "ゴーストボス・学生・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003C18",
+   "ptr": [
+    6680
+   ],
+   "jp": "ゴーストボス・遊び人",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003C38",
+   "ptr": [
+    6692
+   ],
+   "jp": "ゴーストボス・白魔術師・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003C5C",
+   "ptr": [
+    6704
+   ],
+   "jp": "ゴーストボス・白魔術師・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003C80",
+   "ptr": [
+    6716
+   ],
+   "jp": "ゴーストボス・黒魔術師・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003CA4",
+   "ptr": [
+    6728
+   ],
+   "jp": "ゴーストボス・黒魔術師・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003CC8",
+   "ptr": [
+    6740
+   ],
+   "jp": "ゴーストボス・巫女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003CE4",
+   "ptr": [
+    6752
+   ],
+   "jp": "ゴーストボス・錬金術士・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003D08",
+   "ptr": [
+    6764
+   ],
+   "jp": "ゴーストボス・錬金術士・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003D2C",
+   "ptr": [
+    6776
+   ],
+   "jp": "ゴーストボス・騎士・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003D4C",
+   "ptr": [
+    6788
+   ],
+   "jp": "ゴーストボス・騎士・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003D6C",
+   "ptr": [
+    6800
+   ],
+   "jp": "ゴーストボス・格闘士・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003D90",
+   "ptr": [
+    6812
+   ],
+   "jp": "ゴーストボス・格闘士・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003DB4",
+   "ptr": [
+    6824
+   ],
+   "jp": "ゴーストボス・侍・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003DD4",
+   "ptr": [
+    6836
+   ],
+   "jp": "ゴーストボス・侍・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003DF4",
+   "ptr": [
+    6848
+   ],
+   "jp": "ゴーストボス・忍者・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003E14",
+   "ptr": [
+    6860
+   ],
+   "jp": "ゴーストボス・忍者・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003E34",
+   "ptr": [
+    6872
+   ],
+   "jp": "ゴーストボス・工士・男",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003E54",
+   "ptr": [
+    6884
+   ],
+   "jp": "ゴーストボス・工士・女",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003E74",
+   "ptr": [
+    6896
+   ],
+   "jp": "空竜",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003E84",
+   "ptr": [
+    6908
+   ],
+   "jp": "空竜・亜種１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003E9C",
+   "ptr": [
+    6920
+   ],
+   "jp": "空竜・亜種２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003EB4",
+   "ptr": [
+    6932
+   ],
+   "jp": "大竜",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003EC4",
+   "ptr": [
+    6944
+   ],
+   "jp": "大竜・亜種１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003EDC",
+   "ptr": [
+    6956
+   ],
+   "jp": "大竜・亜種２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003EF4",
+   "ptr": [
+    6968
+   ],
+   "jp": "立ち竜",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003F04",
+   "ptr": [
+    6980
+   ],
+   "jp": "立ち竜・亜種１",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003F1C",
+   "ptr": [
+    6992
+   ],
+   "jp": "立ち竜・亜種２",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003F34",
+   "ptr": [
+    7004
+   ],
+   "jp": "※SD専用・地摺朱雀",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003F50",
+   "ptr": [
+    7016
+   ],
+   "jp": "※SD専用・道征き白虎",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003F70",
+   "ptr": [
+    7028
+   ],
+   "jp": "※SD専用・サン・マルティン",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003F94",
+   "ptr": [
+    7040
+   ],
+   "jp": "※SD専用・作業用重武神",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003FB4",
+   "ptr": [
+    7052
+   ],
+   "jp": "※SD専用・自動人形",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003FD0",
+   "ptr": [
+    7064
+   ],
+   "jp": "※SD専用・武蔵警護艦",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:003FF0",
+   "ptr": [
+    7076
+   ],
+   "jp": "※SD専用・エル・アゾゥル",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:004014",
+   "ptr": [
+    7088
+   ],
+   "jp": "極東戦士団",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:004028",
+   "ptr": [
+    7100
+   ],
+   "jp": "※SD専用・茂み",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:004040",
+   "ptr": [
+    7112
+   ],
+   "jp": "※SD専用・瓦礫",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:004058",
+   "ptr": [
+    7124
+   ],
+   "jp": "※SD専用・瓦",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:004070",
+   "ptr": [
+    7136
+   ],
+   "jp": "※SD専用・積み重なった瓦",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:004094",
+   "ptr": [
+    7148
+   ],
+   "jp": "※SD専用・更に積み重なった瓦",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0040BC",
+   "ptr": [
+    7160
+   ],
+   "jp": "ウズィ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_default_form.csb:0040CC",
+   "ptr": [
+    7172
+   ],
+   "jp": "エリマキ",
+   "en": "",
+   "max": null,
+   "box": "taimen_default_form.2",
+   "status": "review",
+   "notes": ""
+  }
+ ]
+}

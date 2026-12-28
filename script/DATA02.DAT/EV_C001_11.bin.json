@@ -1,0 +1,720 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C001_11.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000BC0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000BC4",
+   "ptr": [
+    58
+   ],
+   "jp": "SE198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000BCC",
+   "ptr": [
+    108
+   ],
+   "jp": "BG99_002",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000BD8",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000BE4",
+   "ptr": [
+    338,
+    2703
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000BEC",
+   "ptr": [
+    353
+   ],
+   "jp": "「さあ愚弟！　水着を新調したって言うから、\n　抱き枕用に撮影よ！　ちょっとそこに寝て\n　ポージング取りなさいな？　ハイ、ソッコ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000C70",
+   "ptr": [
+    908
+   ],
+   "jp": "ev00_001_00a_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000C80",
+   "ptr": [
+    943
+   ],
+   "jp": "ev00_001_00a_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000C90",
+   "ptr": [
+    978
+   ],
+   "jp": "ev00_001_00a_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000CA0",
+   "ptr": [
+    1018
+   ],
+   "jp": "ev00_001_00b_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000CB0",
+   "ptr": [
+    1053
+   ],
+   "jp": "ev00_001_00b_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000CC0",
+   "ptr": [
+    1088
+   ],
+   "jp": "ev00_001_00b_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000CD0",
+   "ptr": [
+    1128
+   ],
+   "jp": "ev00_001_00c_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000CE0",
+   "ptr": [
+    1163
+   ],
+   "jp": "ev00_001_00c_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000CF0",
+   "ptr": [
+    1198
+   ],
+   "jp": "ev00_001_00c_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000D00",
+   "ptr": [
+    1238
+   ],
+   "jp": "ev00_001_00d_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000D10",
+   "ptr": [
+    1273
+   ],
+   "jp": "ev00_001_00d_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000D20",
+   "ptr": [
+    1308
+   ],
+   "jp": "ev00_001_00d_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000D30",
+   "ptr": [
+    1348
+   ],
+   "jp": "ev00_001_00e_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000D40",
+   "ptr": [
+    1383
+   ],
+   "jp": "ev00_001_00e_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000D50",
+   "ptr": [
+    1418
+   ],
+   "jp": "ev00_001_00e_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000D60",
+   "ptr": [
+    1458
+   ],
+   "jp": "ev00_001_00f_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000D70",
+   "ptr": [
+    1493
+   ],
+   "jp": "ev00_001_00f_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000D80",
+   "ptr": [
+    1528
+   ],
+   "jp": "ev00_001_00f_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000D90",
+   "ptr": [
+    1568
+   ],
+   "jp": "ev00_001_00j_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000DA0",
+   "ptr": [
+    1603
+   ],
+   "jp": "ev00_001_00j_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000DB0",
+   "ptr": [
+    1638
+   ],
+   "jp": "ev00_001_00j_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000DC0",
+   "ptr": [
+    2168
+   ],
+   "jp": "ev00_001_00a_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000DD0",
+   "ptr": [
+    2208
+   ],
+   "jp": "ev00_001_00b_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000DE0",
+   "ptr": [
+    2248
+   ],
+   "jp": "ev00_001_00c_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000DF0",
+   "ptr": [
+    2288
+   ],
+   "jp": "ev00_001_00d_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000E00",
+   "ptr": [
+    2328
+   ],
+   "jp": "ev00_001_00e_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000E10",
+   "ptr": [
+    2368
+   ],
+   "jp": "ev00_001_00f_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000E20",
+   "ptr": [
+    2408
+   ],
+   "jp": "ev00_001_00j_0",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000E30",
+   "ptr": [
+    2458,
+    2528,
+    2668,
+    2948
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000E38",
+   "ptr": [
+    2473
+   ],
+   "jp": "「こ、こんな感じ？　それともこっちか？\n　あ、コカーンに、こうか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000E80",
+   "ptr": [
+    2493,
+    2913
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000E8C",
+   "ptr": [
+    2508
+   ],
+   "jp": "「──どう処理したらいいか、\n　皆様の意見を求めたいと判断します」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000ED0",
+   "ptr": [
+    2543
+   ],
+   "jp": "「早え！　早えよホライゾン！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000EF0",
+   "ptr": [
+    2563
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000EF8",
+   "ptr": [
+    2578
+   ],
+   "jp": "「まあ、ここは一つ、下のタオルで包んで\n　砂に埋めるのはどうで御座ろうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000F44",
+   "ptr": [
+    2598
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000F50",
+   "ptr": [
+    2613
+   ],
+   "jp": "「首から上を出してると\n　奇声発生装置になると思うんですよ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000F94",
+   "ptr": [
+    2633
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000F9C",
+   "ptr": [
+    2648
+   ],
+   "jp": "「あ、じゃあ首を下にして埋めるか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:000FC0",
+   "ptr": [
+    2683
+   ],
+   "jp": "「“あ”じゃねえよ！　どこのホラーだよ！\n　大体、手が使えねえと、\n　何も飲み食い出来ねえだろ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:001024",
+   "ptr": [
+    2718
+   ],
+   "jp": "「フフ、言えばやってくれそうなのがいるじゃない？\n　ねえ浅間、ミトツダイラ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:001074",
+   "ptr": [
+    2738
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:00107C",
+   "ptr": [
+    2753
+   ],
+   "jp": "「え！？　わ、私、今日は箸使わないと\n　駄目なものばかりですから難しいですよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:0010D0",
+   "ptr": [
+    2773
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:0010E0",
+   "ptr": [
+    2788
+   ],
+   "jp": "「……それ、否定ですの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:0010FC",
+   "ptr": [
+    2808
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:001108",
+   "ptr": [
+    2823
+   ],
+   "jp": "「ともあれ何処が属性カラー？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:001128",
+   "ptr": [
+    2843
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:001130",
+   "ptr": [
+    2858
+   ],
+   "jp": "「下のタオルだろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:001148",
+   "ptr": [
+    2878
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:00114C",
+   "ptr": [
+    2893
+   ],
+   "jp": "「包んで埋めたら、解らなく、なる、よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:001178",
+   "ptr": [
+    2928
+   ],
+   "jp": "「Jud.、──じゃあ素で埋めましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C001_11.bin:0011A0",
+   "ptr": [
+    2963
+   ],
+   "jp": "「ブレねえな！　──流石だぜホライゾン！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_06_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_00.bin:0002FC",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_00.bin:000300",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_00.bin:00030C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_00.bin:000318",
+   "ptr": [
+    303,
+    488
+   ],
+   "jp": "提督",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_00.bin:000320",
+   "ptr": [
+    318
+   ],
+   "jp": "「よーし“双嬢”ども。\n　今回は俺の訓練シュミレータも完全調整、\n　昔の状態を再現出来てる筈だぜ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_00.bin:000384",
+   "ptr": [
+    358,
+    608
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_00.bin:00038C",
+   "ptr": [
+    373
+   ],
+   "jp": "「……昔の“提督”って、強かったかしら？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_00.bin:0003B8",
+   "ptr": [
+    453,
+    703
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_00.bin:0003C0",
+   "ptr": [
+    468
+   ],
+   "jp": "「ガっちゃん、ちょっと厳しすぎだよ。\n　もうちょっと濁そうよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_00.bin:000404",
+   "ptr": [
+    503
+   ],
+   "jp": "「──同じだよ馬鹿野郎！\n　ともあれ二年前の俺だと思って、\n　手を抜くなよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_00.bin:000454",
+   "ptr": [
+    623
+   ],
+   "jp": "「抜く訳ないじゃない。\n　──シミュレータをシュミレータとか\n　言ってるような大人。完敗させてあげるわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_06_4_00.bin:0004BC",
+   "ptr": [
+    718
+   ],
+   "jp": "「そうだね。折角だもん、──付き合うよ“提督”！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A108_56_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_00.bin:0002C0",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_00.bin:0002C4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_00.bin:0002D0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_00.bin:0002DC",
+   "ptr": [
+    243,
+    278,
+    438,
+    643
+   ],
+   "jp": "ベラスケス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_00.bin:0002E8",
+   "ptr": [
+    258
+   ],
+   "jp": "「ああ、来てくれたのか。すまねえな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_00.bin:000310",
+   "ptr": [
+    293
+   ],
+   "jp": "「まあ何だ、アルマダで不完全燃焼ってやつでよ？\n　ちょっとまあ、今更ながらに気分の取り返しを\n　してえんだ。付き合ってくれるか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_00.bin:000394",
+   "ptr": [
+    453
+   ],
+   "jp": "「……お？　誾ちゃん、相手してくれるかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_00.bin:0003C4",
+   "ptr": [
+    473
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_00.bin:0003C8",
+   "ptr": [
+    488
+   ],
+   "jp": "「Jud.、アルマダの再現……、\n　となると私は不適合ですが、頑張ります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_00.bin:000410",
+   "ptr": [
+    608
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_00.bin:000418",
+   "ptr": [
+    623
+   ],
+   "jp": "「ははは、──お元気そうで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A108_56_4_00.bin:000438",
+   "ptr": [
+    658
+   ],
+   "jp": "「おお、宗茂か。一丁相手してくれろ？　いいな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

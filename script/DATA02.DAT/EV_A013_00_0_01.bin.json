@@ -1,0 +1,402 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A013_00_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:0004B8",
+   "ptr": [
+    68
+   ],
+   "jp": "ev13_169",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:0004C4",
+   "ptr": [
+    103
+   ],
+   "jp": "SE033",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:0004CC",
+   "ptr": [
+    268
+   ],
+   "jp": "ev13_173",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:0004D8",
+   "ptr": [
+    308
+   ],
+   "jp": "VC002_000750",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:0004E8",
+   "ptr": [
+    328,
+    563,
+    713,
+    948
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:0004F4",
+   "ptr": [
+    343
+   ],
+   "jp": "「どうして……感情とは、\n　こんなに、こんなに辛いものなのですか……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:000540",
+   "ptr": [
+    358
+   ],
+   "jp": "VC001_002060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:000550",
+   "ptr": [
+    378,
+    513,
+    613,
+    663,
+    763,
+    898,
+    1098,
+    1148
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:000558",
+   "ptr": [
+    393,
+    728
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:000568",
+   "ptr": [
+    453
+   ],
+   "jp": "ev13_174",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:000574",
+   "ptr": [
+    493
+   ],
+   "jp": "VC001_002070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:000584",
+   "ptr": [
+    528
+   ],
+   "jp": "「泣けよ、ホライゾン。\n　俺がここにいるから。辛い感情を吐き出せよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:0005CC",
+   "ptr": [
+    543
+   ],
+   "jp": "VC002_000760",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:0005DC",
+   "ptr": [
+    578
+   ],
+   "jp": "「どうして？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:0005EC",
+   "ptr": [
+    593
+   ],
+   "jp": "VC001_002080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:0005FC",
+   "ptr": [
+    628
+   ],
+   "jp": "「そりゃ簡単だ。全てを取り戻した後には、\n　もはや嬉しいことをたくさん得ることしか\n　残ってねえんだから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:000668",
+   "ptr": [
+    643
+   ],
+   "jp": "VC001_002090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:000678",
+   "ptr": [
+    678
+   ],
+   "jp": "「だったら、まだ取り戻していない今は、\n　辛いのを楽しんでいこうぜ、俺と二人で」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:0006CC",
+   "ptr": [
+    693
+   ],
+   "jp": "VC002_000770",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:0006DC",
+   "ptr": [
+    743
+   ],
+   "jp": "VC001_002100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:0006EC",
+   "ptr": [
+    778
+   ],
+   "jp": "「もう、俺は泣くことが出来ねえ。\n　だから俺の代わりに泣いて、叫んでくれ、\n　そして――」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:000748",
+   "ptr": [
+    838
+   ],
+   "jp": "ev13_177-02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:000754",
+   "ptr": [
+    878
+   ],
+   "jp": "VC001_002110",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:000764",
+   "ptr": [
+    913
+   ],
+   "jp": "「哀しみの味がするよ、ホライゾン」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:000788",
+   "ptr": [
+    928
+   ],
+   "jp": "VC002_000780",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:000798",
+   "ptr": [
+    963
+   ],
+   "jp": "「では――ここにいる私に、\n　他の味も、教えていただけますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:0007DC",
+   "ptr": [
+    978
+   ],
+   "jp": "M34",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:0007E0",
+   "ptr": [
+    1038
+   ],
+   "jp": "ev13_184",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:0007EC",
+   "ptr": [
+    1078
+   ],
+   "jp": "VC001_002120",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:0007FC",
+   "ptr": [
+    1113
+   ],
+   "jp": "「教えてやるよ、取り戻しに行くよ、お前の感情を。\n　そしてお前の全てに繋がる大罪を、\n　俺とお前の、境界線上に揃えに行こう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:000878",
+   "ptr": [
+    1128
+   ],
+   "jp": "VC001_002130",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A013_00_0_01.bin:000888",
+   "ptr": [
+    1163
+   ],
+   "jp": "「そうしたら、いつか…いつかきっと、\n　全ての感情を従えて、\n　俺と一緒に笑ってくれ、ホライゾン」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

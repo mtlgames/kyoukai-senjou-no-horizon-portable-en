@@ -1,0 +1,302 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A004_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:0003F4",
+   "ptr": [
+    43
+   ],
+   "jp": "M23",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:0003F8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_155r_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:000404",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:000410",
+   "ptr": [
+    298
+   ],
+   "jp": "VC019_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:000420",
+   "ptr": [
+    318,
+    418,
+    678,
+    953
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:000424",
+   "ptr": [
+    333
+   ],
+   "jp": "「極東、三河圏新名古屋城教導院所属特務予備役、\n　本多・忠勝様から、\n　同所属三年、本多・二代様へのあずかりものです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:00049C",
+   "ptr": [
+    348
+   ],
+   "jp": "VC015_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:0004AC",
+   "ptr": [
+    368,
+    468,
+    538,
+    608,
+    748
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:0004B4",
+   "ptr": [
+    383
+   ],
+   "jp": "「……父は、如何様に？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:0004D0",
+   "ptr": [
+    398
+   ],
+   "jp": "VC019_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:0004E0",
+   "ptr": [
+    433
+   ],
+   "jp": "「多くのことを教えていただきました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:000508",
+   "ptr": [
+    448
+   ],
+   "jp": "VC015_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:000518",
+   "ptr": [
+    483
+   ],
+   "jp": "「左様で御座るか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:00052C",
+   "ptr": [
+    518
+   ],
+   "jp": "VC015_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:00053C",
+   "ptr": [
+    553
+   ],
+   "jp": "（このままでは、極東の民は聖連に身を委ね、流され、\n　与えられる結果を受け入れるだけの存在に\n　なってしまうで御座ろう）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:0005B4",
+   "ptr": [
+    588
+   ],
+   "jp": "VC015_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:0005C4",
+   "ptr": [
+    623
+   ],
+   "jp": "（しかし、ここで拙者が動けば……）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:0005E8",
+   "ptr": [
+    658
+   ],
+   "jp": "VC019_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:0005F8",
+   "ptr": [
+    693
+   ],
+   "jp": "「……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:000604",
+   "ptr": [
+    728
+   ],
+   "jp": "VC015_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:000614",
+   "ptr": [
+    763
+   ],
+   "jp": "（極東には、\n　まだ力と武器を手に取る余地があると示す、\n　そのためにも！）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:000660",
+   "ptr": [
+    778
+   ],
+   "jp": "SE232",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:000668",
+   "ptr": [
+    933
+   ],
+   "jp": "VC019_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A004_00_1_00.bin:000678",
+   "ptr": [
+    968
+   ],
+   "jp": "「！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

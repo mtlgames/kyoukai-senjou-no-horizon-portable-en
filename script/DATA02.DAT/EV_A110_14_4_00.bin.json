@@ -1,0 +1,117 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_14_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_00.bin:0001D4",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_00.bin:0001D8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_00.bin:0001E4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_00.bin:0001F0",
+   "ptr": [
+    243,
+    278,
+    408
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_00.bin:000200",
+   "ptr": [
+    258
+   ],
+   "jp": "「ハイ、依頼を見たわね皆！\n　“見下し魔山”！\n　武蔵が気になってるんだと思うわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_00.bin:000254",
+   "ptr": [
+    293
+   ],
+   "jp": "「IZUMO側からも通神試みてるから、\n　今の内にアプローチ御願いするわね！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_00.bin:0002A0",
+   "ptr": [
+    373
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_00.bin:0002AC",
+   "ptr": [
+    388
+   ],
+   "jp": "「──場合によっては寄港地が追加です。\n　仕事が増えますが、武蔵としてはいい事になるかと。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_14_4_00.bin:000314",
+   "ptr": [
+    423
+   ],
+   "jp": "「……とまあ、そういうわけで、\n　ちょっと飛んでいける子。\n　行って来なさい！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

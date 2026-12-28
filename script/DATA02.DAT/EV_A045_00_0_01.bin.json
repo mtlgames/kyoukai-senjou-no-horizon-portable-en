@@ -1,0 +1,92 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A045_00_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_01.bin:000180",
+   "ptr": [
+    68
+   ],
+   "jp": "BG22_228",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_01.bin:00018C",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_01.bin:000198",
+   "ptr": [
+    233
+   ],
+   "jp": "VC064_000220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_01.bin:0001A8",
+   "ptr": [
+    253,
+    323
+   ],
+   "jp": "セグンド",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_01.bin:0001B4",
+   "ptr": [
+    268
+   ],
+   "jp": "「歴史は、変わらず、か」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_01.bin:0001D0",
+   "ptr": [
+    303
+   ],
+   "jp": "VC064_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A045_00_0_01.bin:0001E0",
+   "ptr": [
+    338
+   ],
+   "jp": "「皆、ありがとう。\n　これにてアルマダの海戦を終結する」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

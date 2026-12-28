@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0045A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0045A.map:000020",
+   "ptr": [],
+   "jp": "三河現状確認",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0045A.map:000060",
+   "ptr": [],
+   "jp": "「三河争乱から月日が経ち、三河周辺は大きく\\n　変わった。\\n　その変化を確認するために、ある日、\\n　雄志による探検隊が組まれたのである」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

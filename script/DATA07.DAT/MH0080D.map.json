@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0080D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0080D.map:000020",
+   "ptr": [],
+   "jp": "神術バトリング",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0080D.map:000060",
+   "ptr": [],
+   "jp": "「安芸はTsirhc旧派や神道の各派が\\n　集う場所である。\\n　日々、彼らが腕試しをする場所としての\\n　\"訓練場\"があり、そこでは術式を使う者達が\\n　自分の所属組織や派を背負って\\n　ランクを競い合っている。報酬も出るぞ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

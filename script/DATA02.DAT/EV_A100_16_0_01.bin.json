@@ -1,0 +1,248 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A100_16_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:0004F0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:0004F4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG17_146",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:000500",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:00050C",
+   "ptr": [
+    243,
+    1168
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:000510",
+   "ptr": [
+    258
+   ],
+   "jp": "「ん、じゃ、私の方で、大体は仕立てる、ね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:00053C",
+   "ptr": [
+    338
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:000544",
+   "ptr": [
+    353
+   ],
+   "jp": "「流石ねえ……。イベント用の衣装も頼もうかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:000578",
+   "ptr": [
+    433
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:000580",
+   "ptr": [
+    448
+   ],
+   "jp": "「うん、有り有り、有りだと思う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:0005A4",
+   "ptr": [
+    528
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:0005AC",
+   "ptr": [
+    543
+   ],
+   "jp": "「ともあれまあ、これで水着の生産可能か。\n　男連中は向こうで同じ事やってんのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:000600",
+   "ptr": [
+    783
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:000608",
+   "ptr": [
+    798
+   ],
+   "jp": "「ば、馬鹿野郎！　尻を触るときはもっと優しくだ！\n　キツいんだよオメエの測り方！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:00065C",
+   "ptr": [
+    818
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:000664",
+   "ptr": [
+    833
+   ],
+   "jp": "「な、何を言うで御座るか！　男を測る屈辱、\n　次に味わうのはトーリ殿で御座るぞ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:0006B8",
+   "ptr": [
+    913
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:0006C0",
+   "ptr": [
+    928
+   ],
+   "jp": "「見苦しいから黙ってていい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:0006E0",
+   "ptr": [
+    1183
+   ],
+   "jp": "「ええと、あの、皆、元気か、な」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:000704",
+   "ptr": [
+    1203
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_16_0_01.bin:00070C",
+   "ptr": [
+    1218
+   ],
+   "jp": "「フフ、でも、出来上がりが楽しみね。\n　──ようやく武蔵に夏が来るんだわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

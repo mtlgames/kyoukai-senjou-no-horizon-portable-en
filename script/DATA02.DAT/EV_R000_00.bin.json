@@ -1,0 +1,1132 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_R000_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:00110C",
+   "ptr": [
+    43
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001110",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:00111C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001128",
+   "ptr": [
+    303,
+    408,
+    778,
+    848,
+    918,
+    988,
+    1128,
+    1268,
+    1338,
+    1673,
+    3783
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001130",
+   "ptr": [
+    318
+   ],
+   "jp": "「……さて、IZUMOについて一息と言った\n　ところだが、“武蔵”、補修を始める前に相談が\n　あるとは、どういうことだ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0011A8",
+   "ptr": [
+    338,
+    373,
+    1863,
+    1993,
+    2028,
+    2158,
+    2193,
+    2228,
+    2263,
+    2428,
+    2463,
+    2498,
+    2628,
+    2663,
+    2698,
+    2733,
+    2768,
+    3208,
+    3278,
+    3313,
+    3348,
+    3478,
+    3513,
+    3548,
+    3583,
+    3618,
+    3653,
+    3688,
+    4163,
+    4198,
+    4233,
+    4268,
+    4303
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0011B4",
+   "ptr": [
+    353
+   ],
+   "jp": "「Jud.、三河、英国、諸処の歴史再現など、\n　お疲れ様でしたと判断出来ます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001200",
+   "ptr": [
+    388
+   ],
+   "jp": "「──本艦はこれよりIZUMOにて補修といきたい\n　ところでしたが、ある場所より、本艦および\n　正純様達へ重要な依頼が来ております。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:00128C",
+   "ptr": [
+    423
+   ],
+   "jp": "「重要……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:00129C",
+   "ptr": [
+    528
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0012A4",
+   "ptr": [
+    563
+   ],
+   "jp": "BG99_003",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0012B0",
+   "ptr": [
+    743,
+    813,
+    883,
+    953,
+    1023,
+    1058,
+    1093,
+    1163,
+    1198,
+    1233,
+    1303
+   ],
+   "jp": "ガリレオ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0012BC",
+   "ptr": [
+    758
+   ],
+   "jp": "「Tes.、──よいかね？　武蔵の諸君」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0012E4",
+   "ptr": [
+    793
+   ],
+   "jp": "「──ガリレオ？\n　K.P.A.Italia副長が、\n　どういうことだ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001324",
+   "ptr": [
+    828
+   ],
+   "jp": "「三河での敗北と、適任への引き継ぎから、\n　副長ではなくなったよ武蔵副会長。\n　──少々、依頼したいことがある」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001394",
+   "ptr": [
+    863
+   ],
+   "jp": "「依頼？　それは何だ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0013B0",
+   "ptr": [
+    898
+   ],
+   "jp": "「──武蔵に、欧州中心航路の安全を確保して欲しい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0013E4",
+   "ptr": [
+    933
+   ],
+   "jp": "「……傭兵として、\n　K.P.A.Italiaが武蔵を雇うのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:00141C",
+   "ptr": [
+    968
+   ],
+   "jp": "「依頼主は、聖連所属のTsirhc系諸国と\n　いうべきか。……六護式仏蘭西と、\n　M.H.R.R.以外ではあるがな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001484",
+   "ptr": [
+    1003
+   ],
+   "jp": "「その二大国が除外されているのは、\n　聖連を代表出来る国家として、武蔵へのスタンスを\n　まだ示していないからか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0014F8",
+   "ptr": [
+    1038
+   ],
+   "jp": "「そう、先に君達と相対したり、そのような国の\n　麾下にある小国家の特権だ。君達への立場を明確に\n　出来、交渉も行えるのはね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001574",
+   "ptr": [
+    1073
+   ],
+   "jp": "「依頼を改めて言おう。私達を手伝って欲しい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0015A4",
+   "ptr": [
+    1108
+   ],
+   "jp": "「聖連Tsirhc系諸国は、次の大規模な戦事に\n　向けて準備中だ。欧州全体が次の動きに忙しくてな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001604",
+   "ptr": [
+    1143
+   ],
+   "jp": "「……しかし、アルマダも英国も終えた武蔵は、\n　欧州戦線の外様だぞ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:00164C",
+   "ptr": [
+    1178
+   ],
+   "jp": "「だからこそ、だ。私達が戦争で忙しい間、\n　欧州航路の安全確保を行って欲しい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:00169C",
+   "ptr": [
+    1213
+   ],
+   "jp": "「怪異、危険な場所の制圧、などなど、\n　──各国が戦争準備の今、多国間航路などに\n　触れるのは政治的な問題がつきまとう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001714",
+   "ptr": [
+    1248
+   ],
+   "jp": "「だから私達としては外様の君達を使いたい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001740",
+   "ptr": [
+    1283
+   ],
+   "jp": "「英国で傭兵稼業を了承したら、いきなりそれか。\n　──代価は？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001784",
+   "ptr": [
+    1318
+   ],
+   "jp": "「各国を回り、貿易や自分達の強化が出来る事もだが、\n　──“補修”が終わるまで、聖連Tsirhc系\n　各国は武蔵の安全を保証しよう。それでどうかね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001814",
+   "ptr": [
+    1353
+   ],
+   "jp": "「六護式仏蘭西とM.H.R.R.を\n　除いた各国だろう？\n　──悪くはない条件だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001860",
+   "ptr": [
+    1473
+   ],
+   "jp": "BG02_035r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:00186C",
+   "ptr": [
+    1638,
+    2123,
+    3243,
+    4068
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001874",
+   "ptr": [
+    1653
+   ],
+   "jp": "「で？　欧州航路の安全確保って、\n　どういう事なんだよセージュン。\n　要点頼むぜ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0018C8",
+   "ptr": [
+    1688
+   ],
+   "jp": "「Jud.、とりあえず各国の信頼を得ていく\n　意味もあって、欧州航路の安全確保は段階的に\n　行っていく」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:00192C",
+   "ptr": [
+    1768
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001934",
+   "ptr": [
+    1783
+   ],
+   "jp": "「段階的って、試験でもするの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001958",
+   "ptr": [
+    1878
+   ],
+   "jp": "「Jud.、武蔵の国際的評価と、皆様個人の個人の\n　評価が、それぞれ下位、上位、最上位と\n　あることが規定されました。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0019D4",
+   "ptr": [
+    1958
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0019DC",
+   "ptr": [
+    1973
+   ],
+   "jp": "「武蔵の国際的評価？\n　武蔵がどれだけ強いか、って事？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001A18",
+   "ptr": [
+    2008
+   ],
+   "jp": "「Jud.、武蔵は現状、国際的な戦力基準として、\n　アルマダ海戦終了までを下位、以後、\n　現状では上位とランクされました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001A90",
+   "ptr": [
+    2043
+   ],
+   "jp": "「以後、聖連側から指定された条件を満たすことで、\n　国際的評価が上がります。それによって、皆様の\n　レベル上限も解除されるとのことです。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001B24",
+   "ptr": [
+    2138
+   ],
+   "jp": "「えーと、つまり？　俺達の成長上限は、\n　武蔵の国際評価が決めるわけだな？\n　じゃあ、俺達の個人評価はどうなんの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001B98",
+   "ptr": [
+    2173
+   ],
+   "jp": "「Jud.、皆様の個人評価はレベルで決まります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001BC8",
+   "ptr": [
+    2208
+   ],
+   "jp": "「戦力的に見て、１～１０レベルまでは下位、\n　１１～３０までは上位、３１以上が最上位です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001C24",
+   "ptr": [
+    2243
+   ],
+   "jp": "「但し、武蔵の評価以上の“位”には\n　レベルを上げることが出来ません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001C6C",
+   "ptr": [
+    2278
+   ],
+   "jp": "「国として、武蔵のランクが最上位にならなければ、\n　皆様は最上位レベルである３１以上になることが\n　出来ません。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001CE8",
+   "ptr": [
+    2358,
+    2393
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001CF0",
+   "ptr": [
+    2373
+   ],
+   "jp": "「じゃあ、まずは上位の今、レベル１１になって、\n　上位になることが第一だな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001D40",
+   "ptr": [
+    2408
+   ],
+   "jp": "「──しかし、俺達のランクが上がって、\n　良いことはあるのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001D84",
+   "ptr": [
+    2443
+   ],
+   "jp": "「Jud.、個人評価が上位になられますと、\n　レベル１０以降、\n　スタイルチェンジが出来るようになります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001DEC",
+   "ptr": [
+    2478
+   ],
+   "jp": "「また、レベルアップの必要EXPが１０％減です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001E1C",
+   "ptr": [
+    2513
+   ],
+   "jp": "「そして、最大レベルが３０になり、\n　上位クラスの武装を使用出来るようになります。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001E7C",
+   "ptr": [
+    2593
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001E84",
+   "ptr": [
+    2608
+   ],
+   "jp": "「つまり、強くなれる、というわけで御座るな？\n　──では、武蔵の国際評価については？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001EDC",
+   "ptr": [
+    2643
+   ],
+   "jp": "「Jud.、──上位の現状、各拠点の自由移動が\n　可能になり、下位ミッションが開きました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001F34",
+   "ptr": [
+    2678
+   ],
+   "jp": "「今まで通過してきたミッションも\n　再チャレンジ可能ですが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001F74",
+   "ptr": [
+    2713
+   ],
+   "jp": "「基本、記録確認を利用したシミュレータとなります。\n　お気をつけ下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:001FC0",
+   "ptr": [
+    2748
+   ],
+   "jp": "「また、武蔵のフレーム換装や、\n　一部使用出来なかった場所の使用許可などが\n　出ています」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:00201C",
+   "ptr": [
+    2783
+   ],
+   "jp": "「そして、浅間様達を始め、神道勢力から、\n　対人の禊ぎ許可も出ています。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:002070",
+   "ptr": [
+    2863
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:002078",
+   "ptr": [
+    2878
+   ],
+   "jp": "「それって、浅間が人射っていいってこと？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0020A4",
+   "ptr": [
+    3018
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0020B0",
+   "ptr": [
+    3033
+   ],
+   "jp": "「ええっ……。大丈夫なんですか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0020D4",
+   "ptr": [
+    3053,
+    3443
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0020DC",
+   "ptr": [
+    3068
+   ],
+   "jp": "「何ですかその反応……！\n　──って、これ、IZUMO側から許可が\n　出たということですよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:002138",
+   "ptr": [
+    3223
+   ],
+   "jp": "「Jud.、IZUMOとしても武蔵の補修中に攻撃や\n　政治的軋轢を受けたくないとのことで、\n　そのような条件を含みで了承しました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0021B4",
+   "ptr": [
+    3258
+   ],
+   "jp": "「成程、一気に自由になった訳だ。\n　じゃあ、ここから武蔵の評価を最上位に\n　上げるにはどうしたらいい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:00221C",
+   "ptr": [
+    3293
+   ],
+   "jp": "「武蔵の国際評価を上位から最上位にするには、\n　条件が二つあります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:002264",
+   "ptr": [
+    3328
+   ],
+   "jp": "「１：皆様の総合レベルが２５０以上であること。\n　２：上位ダンジョンを４個クリアしている」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0022C0",
+   "ptr": [
+    3363
+   ],
+   "jp": "「ということです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0022D4",
+   "ptr": [
+    3458
+   ],
+   "jp": "「要するに、私達の強化と、\n　国際評価に見合ったダンジョン制圧、\n　ということですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:00232C",
+   "ptr": [
+    3493
+   ],
+   "jp": "「Jud.、各地のダンジョンは\n　怪異の巣窟であったり、訓練場であったり、\n　不穏分子の基地になっているそうで」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:002398",
+   "ptr": [
+    3528
+   ],
+   "jp": "「各国、それらに気を払っている余裕が無いそうです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0023CC",
+   "ptr": [
+    3563
+   ],
+   "jp": "「誰のレベルを上げるか、\n　どのような武器防具を作るか、\n　どのダンジョンをクリアするかは自由」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:00242C",
+   "ptr": [
+    3598
+   ],
+   "jp": "「向こうも連名で依頼なので、\n　優先は決めないそうです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:002468",
+   "ptr": [
+    3633
+   ],
+   "jp": "「それらの条件を満たした後で、\n　夕方に私を呼びつけて下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0024A8",
+   "ptr": [
+    3668
+   ],
+   "jp": "「それで武蔵の国際評価申請を行い、\n　ランクを上げることが出来ます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0024F0",
+   "ptr": [
+    3703
+   ],
+   "jp": "「条件を満たしていない場合、私を呼びつけると、\n　現状どれだけ条件を満たしているかをお教えします。\n　御有用下さいませ。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:002574",
+   "ptr": [
+    3798
+   ],
+   "jp": "「まあ、そういうことだ。\n　武蔵の安全保障として、これを受けようと思う」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0025C0",
+   "ptr": [
+    3878
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0025CC",
+   "ptr": [
+    3893
+   ],
+   "jp": "「どうせなら、この隙に自分達の強化を\n　してしまいたいね。その方向で、\n　ちょっとまとめていけばいいんじゃないか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:002640",
+   "ptr": [
+    3973
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:00264C",
+   "ptr": [
+    3988
+   ],
+   "jp": "「成程。──ではトーリ様、\n　利点も大盛りなようなのですが、\n　どういたします？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0026A0",
+   "ptr": [
+    4083
+   ],
+   "jp": "「安全無しでIZUMOで補修すんのと、今まで回って\n　来られなかったとこで騒ぎながら改修していけるを\n　比べたら、楽しい方優先だろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:002720",
+   "ptr": [
+    4178
+   ],
+   "jp": "「では決まりですね。──私どもの方では、\n　今までの戦闘ミッションなどを\n　記録化しておりますので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:002784",
+   "ptr": [
+    4213
+   ],
+   "jp": "「それらのアッパーバージョンを\n　訓練として使用出来るようにしておきます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0027D0",
+   "ptr": [
+    4248
+   ],
+   "jp": "「また、ここで新規に仲間に入られます方々に、\n　ランクアッパーの石玉を預けております。\n　所持品欄で御確認ください」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:002844",
+   "ptr": [
+    4283
+   ],
+   "jp": "「これを装備品に練金で装着しますと、\n　武装のランクを上げる事が可能です。\n　合計二十個上手く御利用下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_R000_00.bin:0028B0",
+   "ptr": [
+    4318
+   ],
+   "jp": "「これからの良い航海を、宜しくお願いいたします。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

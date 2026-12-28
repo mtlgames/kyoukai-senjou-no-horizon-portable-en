@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0016D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0016D.map:000020",
+   "ptr": [],
+   "jp": "安芸究極ボス\"教皇総長だなあ\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0016D.map:000060",
+   "ptr": [],
+   "jp": "「教皇総長が手合わせを申し込んできた。\\n　祭の余興とのことだが、今まで倒してきた\\n　戦士団の御礼参りだろう。\\n　覚悟して臨んで欲しい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

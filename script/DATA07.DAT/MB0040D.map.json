@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0040D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0040D.map:000020",
+   "ptr": [],
+   "jp": "英国究極ボス\"トリックスター\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0040D.map:000060",
+   "ptr": [],
+   "jp": "「ベーコンが倫敦戦の反省から訓練の相手を\\n　探している。\\n　遊び気分に引き込まれないようにして欲しい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

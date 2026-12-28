@@ -1,0 +1,480 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_80_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:00076C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000770",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:00077C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000788",
+   "ptr": [
+    243,
+    278,
+    728,
+    1518,
+    1648
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000790",
+   "ptr": [
+    258
+   ],
+   "jp": "「ハイ、皆さん、長い戦闘の後ですから、\n　順番に泉に入って禊祓して下さい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:0007DC",
+   "ptr": [
+    293
+   ],
+   "jp": "「IZUMOの施設はクリーンですけど、\n　穢れはやっぱり禊祓が一番ですからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000828",
+   "ptr": [
+    373
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000838",
+   "ptr": [
+    388
+   ],
+   "jp": "「はいはい、皆お疲れー。\n　──でもこれで、随分と他国相手のデータが\n　蓄積されたことになるわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:00089C",
+   "ptr": [
+    468,
+    598,
+    633,
+    858,
+    893,
+    928,
+    963,
+    998,
+    1128,
+    1163,
+    1198
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:0008A8",
+   "ptr": [
+    483
+   ],
+   "jp": "「──Jud.、ぶっちゃけ、この一連の戦闘で、\n　各国及び妖物関係の大規模な戦闘、対戦術情報が\n　頂けました。有り難う御座います。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000930",
+   "ptr": [
+    563,
+    1743
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000940",
+   "ptr": [
+    578
+   ],
+   "jp": "「それって、つまり、\n　私達仕様の情報と言うことになりますわよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000988",
+   "ptr": [
+    613
+   ],
+   "jp": "「Jud.、今後の戦闘、特に他国相手の戦闘において、\n　私どもはこの情報をベースに皆様の補佐をすることが\n　可能となります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000A00",
+   "ptr": [
+    648
+   ],
+   "jp": "「無論、この情報は武蔵に置いていくことは\n　危険ですので、基本、IZUMOに蓄積することに\n　なりますが。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000A70",
+   "ptr": [
+    743
+   ],
+   "jp": "「確かに……。\n　武蔵にその情報を置いていても運用するには\n　重すぎますからね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000AC0",
+   "ptr": [
+    823
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000AC8",
+   "ptr": [
+    838
+   ],
+   "jp": "「じゃあ、今後は必要な部分を\n　IZUMOから引き抜いて適時使用する感じ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000B10",
+   "ptr": [
+    873
+   ],
+   "jp": "「そういうことになるかと。\n　ゆえに、IZUMOで補修を本格的に行う際は、\n　少々気をつけねばなりません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000B78",
+   "ptr": [
+    908
+   ],
+   "jp": "「──当艦は各国から本来狙われている状態にあり、\n　特に六護式仏蘭西とM.H.R.R.は、」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000BD0",
+   "ptr": [
+    943
+   ],
+   "jp": "「今回の武蔵による国内の問題収拾を\n　依頼してきていません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000C10",
+   "ptr": [
+    978
+   ],
+   "jp": "「つまり、いずれ、IZUMOで当艦を補修する際、\n　六護式仏蘭西とM.H.R.R.がIZUMOごと\n　当艦を包囲、もしくは補足する、」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000C84",
+   "ptr": [
+    1013
+   ],
+   "jp": "「という事態が発生する可能性があります。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000CBC",
+   "ptr": [
+    1093
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000CC4",
+   "ptr": [
+    1108
+   ],
+   "jp": "「それが一体、何の注意を必要とするので御座る？\n　戦闘があるのは解るので御座るが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000D18",
+   "ptr": [
+    1143
+   ],
+   "jp": "「当艦が戦闘行為に巻き込まれるのならば\n　構いません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000D50",
+   "ptr": [
+    1178
+   ],
+   "jp": "「しかし、IZUMO側に手が及んだ場合、\n　IZUMO側に置かれたこれらのデータが\n　見つかる可能性が高くなり、」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000DB8",
+   "ptr": [
+    1213
+   ],
+   "jp": "「つまり教皇総長が怒ります。──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000DE0",
+   "ptr": [
+    1293,
+    1328
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000DE8",
+   "ptr": [
+    1308
+   ],
+   "jp": "「……解りやすいな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000E00",
+   "ptr": [
+    1343
+   ],
+   "jp": "「まあ、その場合、武蔵は急ぎIZUMOを離れる、\n　という選択肢しか無いな。──Jud.、\n　記憶に留めておこう。あとすることは──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000E80",
+   "ptr": [
+    1423,
+    1838
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000E88",
+   "ptr": [
+    1438
+   ],
+   "jp": "「とりあえずはデカい山抜けてやったんだ。\n　騒ごうぜ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000EC4",
+   "ptr": [
+    1533
+   ],
+   "jp": "「ま、またうちを使う気ですか！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000EE8",
+   "ptr": [
+    1613
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000EF4",
+   "ptr": [
+    1628
+   ],
+   "jp": "「他で騒いで宜しいので？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000F10",
+   "ptr": [
+    1663
+   ],
+   "jp": "「い、いや、その……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000F28",
+   "ptr": [
+    1758
+   ],
+   "jp": "「──決まりですわね。\n　ここに皆で持ち寄って、\n　ちょっと祝いの打ち上げと参りましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_80_4_01.bin:000F84",
+   "ptr": [
+    1853
+   ],
+   "jp": "「Jud.、じゃあ準備だ準備！\n　気の向いたヤツから再集合な！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

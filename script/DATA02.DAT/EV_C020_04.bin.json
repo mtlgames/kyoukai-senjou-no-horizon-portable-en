@@ -1,0 +1,206 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C020_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C020_04.bin:0003F0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_04.bin:0003F4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG26_357",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_04.bin:000400",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_04.bin:00040C",
+   "ptr": [
+    303,
+    443,
+    878,
+    913
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_04.bin:000414",
+   "ptr": [
+    318
+   ],
+   "jp": "「誾さん、向こうで祭りのようなものを\n　やっているようですね。\n　大きな火が見えますよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_04.bin:00046C",
+   "ptr": [
+    338,
+    373,
+    408,
+    478,
+    948
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_04.bin:000470",
+   "ptr": [
+    353
+   ],
+   "jp": "「そうですね。\n　……かつて、ああいう火を前にして、\n　宗茂様の事を想った事がありました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_04.bin:0004CC",
+   "ptr": [
+    388
+   ],
+   "jp": "「アルマダ海戦の終わった後、\n　武蔵に拾われる形となった私は」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_04.bin:00050C",
+   "ptr": [
+    423
+   ],
+   "jp": "「武蔵の連中が浮かれて騒いでいるのを横に、\n　廃材を焼却の火にくべる仕事を\n　淡々と続けていたのでした」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_04.bin:000574",
+   "ptr": [
+    458
+   ],
+   "jp": "「そこに自分がやってきた訳ですね。\n　あのとき、誾さんが一人でいてくれたので\n　すぐに発見出来たようなものです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_04.bin:0005E4",
+   "ptr": [
+    493
+   ],
+   "jp": "「……たまの一人も、見つけて\n　貰えるなら、悪くはないものですね。\n　ああいう火祭の場で……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_04.bin:000644",
+   "ptr": [
+    653
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_04.bin:00064C",
+   "ptr": [
+    668
+   ],
+   "jp": "「──おい！　そこの二人！\n　祭りの会場で水と油を勘違いした\n　馬鹿が出て大火事だ！　消火を手伝え！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_04.bin:0006B4",
+   "ptr": [
+    893
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_04.bin:0006C4",
+   "ptr": [
+    928
+   ],
+   "jp": "「……大家が火事だそうなので、\n　店子は行きましょうか、誾さん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C020_04.bin:000708",
+   "ptr": [
+    963
+   ],
+   "jp": "「武蔵に来てから、いろいろな\n　ペースが崩されまくっている気が\n　するのですが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

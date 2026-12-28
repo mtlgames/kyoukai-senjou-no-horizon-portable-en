@@ -1,0 +1,273 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C008_09.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:000418",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:00041C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:000428",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:000434",
+   "ptr": [
+    303,
+    393,
+    463,
+    628,
+    683,
+    793,
+    883,
+    953,
+    988
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:00043C",
+   "ptr": [
+    318
+   ],
+   "jp": "「マルゴット！\n　私達の撃墜数がまた十プラスになったわ！\n　後で軽く祝いましょう！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:000490",
+   "ptr": [
+    338,
+    428,
+    518,
+    573,
+    738,
+    848,
+    918
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:000498",
+   "ptr": [
+    353
+   ],
+   "jp": "「何だかあっという間だねえ。\n　──どのくらい強くなったのかな、ナイちゃん達」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:0004E8",
+   "ptr": [
+    408
+   ],
+   "jp": "「ええと、レベルで換算すると……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:00050C",
+   "ptr": [
+    443
+   ],
+   "jp": "「あ、いや、そういう厳密じゃなくて、感覚として」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:000540",
+   "ptr": [
+    478
+   ],
+   "jp": "「感覚？\n　だったら、マルゴットはどんな感じかしら？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:000578",
+   "ptr": [
+    533
+   ],
+   "jp": "「んー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:000588",
+   "ptr": [
+    588
+   ],
+   "jp": "「ズギャアアアアン、って？　そんな感じ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:0005B4",
+   "ptr": [
+    643
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:0005C4",
+   "ptr": [
+    698
+   ],
+   "jp": "「……ぷ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:0005D0",
+   "ptr": [
+    753
+   ],
+   "jp": "「おおう、ウケがとれた」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:0005EC",
+   "ptr": [
+    808
+   ],
+   "jp": "「あ、うん、言った後で“そんな感じ？”って\n　フォローしたのが可愛かったわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:00063C",
+   "ptr": [
+    863
+   ],
+   "jp": "「何かビミョーなツボだね……。\n　でもまあ、喜美ちゃんみたいに“ドチョオオオ！”\n　とかそういうのじゃないから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:0006AC",
+   "ptr": [
+    898
+   ],
+   "jp": "「そんなだったら困るわ。でも、\n　撃墜数を“見下し魔山”に報告したら賞与出るわよ。\n　それを見越して、今夜は豪勢に行きましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:00072C",
+   "ptr": [
+    933
+   ],
+   "jp": "「んー、デザート出るところ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:00074C",
+   "ptr": [
+    968
+   ],
+   "jp": "「ミトツダイラのところか\n　馬鹿のところかしらねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C008_09.bin:000788",
+   "ptr": [
+    1003
+   ],
+   "jp": "「まあいいわ。マルゴットのリクエスト、\n　叶うところに行きましょう！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

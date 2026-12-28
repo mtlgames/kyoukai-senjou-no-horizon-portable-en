@@ -1,0 +1,117 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_04_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_04_3_01.bin:0001D4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_04_3_01.bin:0001D8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_04_3_01.bin:0001E4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_04_3_01.bin:0001F0",
+   "ptr": [
+    303,
+    408
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_04_3_01.bin:0001F8",
+   "ptr": [
+    318
+   ],
+   "jp": "「提督が毎度毎度我が儘で困るわ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_04_3_01.bin:000220",
+   "ptr": [
+    338,
+    373
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_04_3_01.bin:000228",
+   "ptr": [
+    353
+   ],
+   "jp": "「Jud.Jud.、でも、\n　御陰でしっかりいい場所貰えたもんね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_04_3_01.bin:000264",
+   "ptr": [
+    388
+   ],
+   "jp": "「結構テキトーなものだけど、\n　あってくれるとちょっと嬉しいかな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_04_3_01.bin:0002A8",
+   "ptr": [
+    423
+   ],
+   "jp": "「ふふ、じゃあちょっと、\n　帰りは軽食屋で一息入れていきましょう？\n　喉が渇いたわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

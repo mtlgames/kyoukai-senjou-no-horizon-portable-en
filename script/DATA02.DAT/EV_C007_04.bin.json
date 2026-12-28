@@ -1,0 +1,213 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C007_04.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C007_04.bin:00038C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_04.bin:000390",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_04.bin:00039C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_04.bin:0003A8",
+   "ptr": [
+    243,
+    658
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_04.bin:0003B4",
+   "ptr": [
+    258
+   ],
+   "jp": "「おい、貴様ら、またちょっと困った事になった」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_04.bin:0003E4",
+   "ptr": [
+    338
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_04.bin:0003F0",
+   "ptr": [
+    353
+   ],
+   "jp": "「何だいまた。\n　先日のフランシス・ベーコンとの相対から、\n　また理不尽なことを言われたりしたのかい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_04.bin:000458",
+   "ptr": [
+    433,
+    848
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_04.bin:000460",
+   "ptr": [
+    448
+   ],
+   "jp": "「オメエの家族、キビシーからなあ。\n　どうせまた“精霊相手に引き分けとは何事だ”とか\n　言われたんだろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_04.bin:0004CC",
+   "ptr": [
+    528
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_04.bin:0004D4",
+   "ptr": [
+    543
+   ],
+   "jp": "「ただまあ、引き分けならば“家業を継がせぬ”とは、\n　ならなかったと思うが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_04.bin:000524",
+   "ptr": [
+    623
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_04.bin:00052C",
+   "ptr": [
+    638
+   ],
+   "jp": "「そうなったらそうなったで、\n　次は勝てとか言われたんだろうけどな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_04.bin:000574",
+   "ptr": [
+    673
+   ],
+   "jp": "「……貴様ら、\n　拙僧の台詞を完全に奪ってどうする気だ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_04.bin:0005B0",
+   "ptr": [
+    753
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_04.bin:0005B8",
+   "ptr": [
+    768
+   ],
+   "jp": "「本気でその通りで御座ったか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C007_04.bin:0005DC",
+   "ptr": [
+    863
+   ],
+   "jp": "「もうこうなったら先読みして行動していかね？\n　そうすべきじゃね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

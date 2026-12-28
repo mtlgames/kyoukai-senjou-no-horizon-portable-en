@@ -1,0 +1,317 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C019_03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:000708",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:00070C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:000718",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:000724",
+   "ptr": [
+    303,
+    873
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:00072C",
+   "ptr": [
+    318
+   ],
+   "jp": "「さて、誾殿、今日も出場で一仕事したし、\n　帰りに茶でも一杯頂いていかぬで御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:000784",
+   "ptr": [
+    338,
+    673,
+    708,
+    778,
+    928,
+    963,
+    1468
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:000788",
+   "ptr": [
+    353
+   ],
+   "jp": "「怪しい極東語を聞いた気がしますが、\n　まあいいでしょう。……どちらへ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:0007D4",
+   "ptr": [
+    473
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:0007E0",
+   "ptr": [
+    638,
+    743,
+    1143,
+    1738
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:0007E8",
+   "ptr": [
+    653
+   ],
+   "jp": "「──というわけで、\n　今日の茶道部はチーズフォンデュです。\n　さあ、どうぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:000838",
+   "ptr": [
+    688
+   ],
+   "jp": "「……どう見てもとろけるチーズが茶器に一杯」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:000868",
+   "ptr": [
+    723
+   ],
+   "jp": "「……これを、一気に？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:000884",
+   "ptr": [
+    758
+   ],
+   "jp": "「いえ、安心して下さい。\n　茶道のルールでは、三度までなら大丈夫です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:0008CC",
+   "ptr": [
+    793
+   ],
+   "jp": "「いや、どうみてもこの質量は……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:0008F0",
+   "ptr": [
+    888
+   ],
+   "jp": "「おや、誾殿、無理で御座るか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:000910",
+   "ptr": [
+    943
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:000920",
+   "ptr": [
+    978
+   ],
+   "jp": "「……行きます！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:000934",
+   "ptr": [
+    1158
+   ],
+   "jp": "「あ、底の方に野菜入ってますから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:000958",
+   "ptr": [
+    1273
+   ],
+   "jp": "BG05_323",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:000964",
+   "ptr": [
+    1433
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:00096C",
+   "ptr": [
+    1448
+   ],
+   "jp": "「ははは、それで吹いてしまったわけですね。\n　誾さん、意地を張りすぎです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:0009B8",
+   "ptr": [
+    1483
+   ],
+   "jp": "「い、いえ、もう少しだったんです！\n　あと一息と思ったら、底にブロッコリーがあって！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:000A10",
+   "ptr": [
+    1703
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:000A20",
+   "ptr": [
+    1718
+   ],
+   "jp": "「智、一体何をしましたの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_03.bin:000A40",
+   "ptr": [
+    1753
+   ],
+   "jp": "「ええ、いい思い出が、\n　出来たんじゃないでしょうか……。\n　やはり茶の湯の心ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

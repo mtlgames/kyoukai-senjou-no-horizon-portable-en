@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0026D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0026D.map:000020",
+   "ptr": [],
+   "jp": "下関究極ボス\"四死球\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0026D.map:000060",
+   "ptr": [],
+   "jp": "「三征西班牙のバルデス兄妹が\\n　試合前の仕上がりを確認したいと\\n　相対を求めている。\\n　覚悟を決めて出場をして欲しい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

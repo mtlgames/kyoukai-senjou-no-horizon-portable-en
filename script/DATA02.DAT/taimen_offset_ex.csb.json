@@ -1,0 +1,79 @@
+{
+ "sources": [
+  "DATA02.DAT/taimen_offset_ex.csb"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/taimen_offset_ex.csb:0001A8",
+   "ptr": [
+    152
+   ],
+   "jp": "キャラ名",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset_ex.0",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset_ex.csb:0001B4",
+   "ptr": [
+    156
+   ],
+   "jp": "ファィル名",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset_ex.1",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset_ex.csb:0001C0",
+   "ptr": [
+    160
+   ],
+   "jp": "Tn Xオフセット",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset_ex.2",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset_ex.csb:0001D0",
+   "ptr": [
+    164
+   ],
+   "jp": "Tn Yオフセット",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset_ex.3",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset_ex.csb:0001E0",
+   "ptr": [
+    168
+   ],
+   "jp": "アデーレ機動殻",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset_ex.0",
+   "status": "review",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/taimen_offset_ex.csb:000340",
+   "ptr": [
+    392
+   ],
+   "jp": "偽メアリ",
+   "en": "",
+   "max": null,
+   "box": "taimen_offset_ex.0",
+   "status": "review",
+   "notes": ""
+  }
+ ]
+}

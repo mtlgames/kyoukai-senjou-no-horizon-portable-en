@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MS0002C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MS0002C.map:000020",
+   "ptr": [],
+   "jp": "対警護隊",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MS0002C.map:000060",
+   "ptr": [],
+   "jp": "「聖連監視化となった教導院では、武蔵の方針を\\n　決める臨時生徒総会を開くことをトーリ達が\\n　決定した。\\n　だが、そのためには、聖連の側についている\\n　警護隊と相対する必要があった」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

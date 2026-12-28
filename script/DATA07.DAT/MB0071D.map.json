@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0071D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0071D.map:000020",
+   "ptr": [],
+   "jp": "IZUMO究極ボス\"カースト一位\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0071D.map:000060",
+   "ptr": [],
+   "jp": "「喜美！　喜美ですよね\\n　このタイトルつけたの！？\\n　あっ、アデーレ、何ですかその顔。\\n　落ち着いてシミュレータしましょうね？」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,483 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A050_00_2_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0006BC",
+   "ptr": [
+    43
+   ],
+   "jp": "M41",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0006C0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG26_413",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0006CC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0006D8",
+   "ptr": [
+    298
+   ],
+   "jp": "VC002_001440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0006E8",
+   "ptr": [
+    318,
+    418,
+    518,
+    568,
+    1003
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0006F4",
+   "ptr": [
+    333
+   ],
+   "jp": "「ここから先、口先だけではなく、\n　哀しみを世界から消したいなら、ホライゾンが\n　最大の哀しみを理解できねばならないのですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:000774",
+   "ptr": [
+    348
+   ],
+   "jp": "VC001_002970",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:000784",
+   "ptr": [
+    368,
+    468,
+    733,
+    868,
+    1533
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:00078C",
+   "ptr": [
+    383
+   ],
+   "jp": "「必ず最後には笑えよ、ホライゾン？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0007B4",
+   "ptr": [
+    398
+   ],
+   "jp": "VC002_001450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0007C4",
+   "ptr": [
+    433
+   ],
+   "jp": "「ならばその時…、\n　トーリ様は泣いて下さいますか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0007FC",
+   "ptr": [
+    448
+   ],
+   "jp": "VC001_002980",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:00080C",
+   "ptr": [
+    483
+   ],
+   "jp": "「俺は昔、ホライゾンによく泣かされたからなー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:00083C",
+   "ptr": [
+    498
+   ],
+   "jp": "VC002_001460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:00084C",
+   "ptr": [
+    533
+   ],
+   "jp": "「平行線ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:000860",
+   "ptr": [
+    548
+   ],
+   "jp": "VC002_001470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:000870",
+   "ptr": [
+    583
+   ],
+   "jp": "「戻りましょう。\n　ホライゾンはまた眠くなっております」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0008AC",
+   "ptr": [
+    598
+   ],
+   "jp": "SE190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0008B4",
+   "ptr": [
+    713
+   ],
+   "jp": "VC001_002990",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0008C4",
+   "ptr": [
+    748
+   ],
+   "jp": "「ああ…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0008D0",
+   "ptr": [
+    808
+   ],
+   "jp": "ev26_423_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0008DC",
+   "ptr": [
+    848
+   ],
+   "jp": "VC001_003000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0008EC",
+   "ptr": [
+    883
+   ],
+   "jp": "「ホライゾン」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0008FC",
+   "ptr": [
+    943
+   ],
+   "jp": "ev26_424_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:000908",
+   "ptr": [
+    983
+   ],
+   "jp": "VC002_001480",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:000918",
+   "ptr": [
+    1018
+   ],
+   "jp": "「皆さんが幸いであればいいと眠る前に願うのは、\n　――強欲でしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:000960",
+   "ptr": [
+    1048
+   ],
+   "jp": "BG26_357",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:00096C",
+   "ptr": [
+    1158
+   ],
+   "jp": "M10",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:000970",
+   "ptr": [
+    1173
+   ],
+   "jp": "SE286",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:000978",
+   "ptr": [
+    1368
+   ],
+   "jp": "VC008_000490",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:000988",
+   "ptr": [
+    1388
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:000990",
+   "ptr": [
+    1403
+   ],
+   "jp": "「あ、ソーチョー、ホライゾン遅いよー！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0009BC",
+   "ptr": [
+    1418
+   ],
+   "jp": "SE122",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0009C4",
+   "ptr": [
+    1458
+   ],
+   "jp": "Tn001_20a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0009D0",
+   "ptr": [
+    1513
+   ],
+   "jp": "VC001_003010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:0009E0",
+   "ptr": [
+    1548
+   ],
+   "jp": "「じゃ、ちょっと俺が本気出すとするか！\n　覚悟しろよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:000A1C",
+   "ptr": [
+    1623
+   ],
+   "jp": "VC014_001250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:000A2C",
+   "ptr": [
+    1643
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A050_00_2_00.bin:000A34",
+   "ptr": [
+    1658
+   ],
+   "jp": "「ちょ、ちょっと待って下さい！\n　何脱いでるんですか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

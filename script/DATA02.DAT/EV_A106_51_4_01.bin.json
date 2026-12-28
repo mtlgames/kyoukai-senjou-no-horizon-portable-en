@@ -1,0 +1,237 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A106_51_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:00035C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:000360",
+   "ptr": [
+    73
+   ],
+   "jp": "BG24_263",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:00036C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:000378",
+   "ptr": [
+    193
+   ],
+   "jp": "Tf093_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:000384",
+   "ptr": [
+    248
+   ],
+   "jp": "Tf339_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:000390",
+   "ptr": [
+    293,
+    608
+   ],
+   "jp": "コボルドキング",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:0003A0",
+   "ptr": [
+    308
+   ],
+   "jp": "「これから、どこにいけばいいでキン……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:0003CC",
+   "ptr": [
+    348
+   ],
+   "jp": "ヘヴィエリアヴィーヴル",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:0003E4",
+   "ptr": [
+    363
+   ],
+   "jp": "「……？　……？？？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:0003FC",
+   "ptr": [
+    443
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:000404",
+   "ptr": [
+    458
+   ],
+   "jp": "「いや、お主ら、\n　地脈に入ってもどうせまた出てくるで御座ろうし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:000448",
+   "ptr": [
+    538,
+    573
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:000450",
+   "ptr": [
+    553
+   ],
+   "jp": "「ふふ、ちょっと休憩して頂く、\n　というのでどうでしょう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:000490",
+   "ptr": [
+    588
+   ],
+   "jp": "「主人のいない倉庫でずっと荷物をあちこちに\n　運んでいるだけでは、大変だったでしょう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:0004EC",
+   "ptr": [
+    623
+   ],
+   "jp": "「そうでキン……。定休日とかほしいでキン……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:00051C",
+   "ptr": [
+    763
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:000524",
+   "ptr": [
+    778
+   ],
+   "jp": "「そしてコボルドとヴィーヴル達は\n　ひとまずの休息についたのであった……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:000570",
+   "ptr": [
+    798
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A106_51_4_01.bin:000578",
+   "ptr": [
+    813
+   ],
+   "jp": "「でもこれ、根本的な解決になってないよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

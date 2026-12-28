@@ -1,0 +1,130 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_11_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_11_3_01.bin:00020C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_3_01.bin:000210",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_3_01.bin:00021C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_3_01.bin:000228",
+   "ptr": [
+    243,
+    428
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_3_01.bin:000230",
+   "ptr": [
+    258
+   ],
+   "jp": "「──はい、皆、お疲れ様でした。\n　基本、どんな感じでした？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_3_01.bin:000270",
+   "ptr": [
+    338,
+    373,
+    463
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_3_01.bin:000280",
+   "ptr": [
+    353
+   ],
+   "jp": "「Jud.、多くは流体系の異常や、\n　精霊が遊びに出てる感じでしたわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_3_01.bin:0002C8",
+   "ptr": [
+    388
+   ],
+   "jp": "「昔のように大きな怪異というわけではないので、\n　こちらとしても安心でしたわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_3_01.bin:000318",
+   "ptr": [
+    443
+   ],
+   "jp": "「昔はいろいろありましたからねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_11_3_01.bin:000340",
+   "ptr": [
+    478
+   ],
+   "jp": "「まあ、それあっての今、というものですもの。\n　あれはあれで大事なことですわ。\n　──他、何かすることはありませんの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

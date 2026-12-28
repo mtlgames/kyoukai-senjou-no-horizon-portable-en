@@ -1,0 +1,181 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_04_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_04_4_01.bin:000300",
+   "ptr": [
+    43
+   ],
+   "jp": "SE198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_4_01.bin:000308",
+   "ptr": [
+    78
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_4_01.bin:00030C",
+   "ptr": [
+    108
+   ],
+   "jp": "BG99_002",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_4_01.bin:000318",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_4_01.bin:000324",
+   "ptr": [
+    358,
+    453,
+    543,
+    633,
+    688
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_4_01.bin:00032C",
+   "ptr": [
+    373
+   ],
+   "jp": "「うーむ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_4_01.bin:00033C",
+   "ptr": [
+    393,
+    488,
+    578
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_4_01.bin:000344",
+   "ptr": [
+    408
+   ],
+   "jp": "「やっぱ、勝ってしまうのは変か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_4_01.bin:000368",
+   "ptr": [
+    468
+   ],
+   "jp": "「Jud.、そのあたり、\n　納得の落としどころはどうしたものかと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_4_01.bin:0003A8",
+   "ptr": [
+    503
+   ],
+   "jp": "「だけどなあ、二代。\n　──お前のところの屋敷があったの、\n　もっと向こうだぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_4_01.bin:0003F8",
+   "ptr": [
+    558
+   ],
+   "jp": "「……何と！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_4_01.bin:00040C",
+   "ptr": [
+    593
+   ],
+   "jp": "「残念だが沈んでるだろう、多分。\n　だからまあ、忠勝公達の強さが本調子じゃないのも、\n　そういうことじゃないだろうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_4_01.bin:000484",
+   "ptr": [
+    648
+   ],
+   "jp": "「はは、成程……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_04_4_01.bin:00049C",
+   "ptr": [
+    703
+   ],
+   "jp": "「少し考えねばなるまいが、──だがまあ、\n　吹っ切る頃合いなのかもしれんで御座るな。\n　正純、例を言うで御座るぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

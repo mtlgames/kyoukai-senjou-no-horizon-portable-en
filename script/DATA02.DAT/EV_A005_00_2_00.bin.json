@@ -1,0 +1,218 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A005_00_2_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_00.bin:000400",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_00.bin:000404",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_058",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_00.bin:000410",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_00.bin:00041C",
+   "ptr": [
+    303,
+    373,
+    463,
+    573
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_00.bin:000420",
+   "ptr": [
+    318
+   ],
+   "jp": "「あれ？　直政、さん、……記録、確認？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_00.bin:00044C",
+   "ptr": [
+    338,
+    428,
+    518,
+    908,
+    963
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_00.bin:000454",
+   "ptr": [
+    353
+   ],
+   "jp": "「ああ、三河のときの、な。癪だが、\n　シロジロに負けたときのデータは、朱雀にとって\n　貴重なものさ。だからその検分してるんだが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_00.bin:0004D8",
+   "ptr": [
+    388
+   ],
+   "jp": "「何？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_00.bin:0004E4",
+   "ptr": [
+    443
+   ],
+   "jp": "「見直してると、段々腹立って来るさねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_00.bin:000510",
+   "ptr": [
+    478
+   ],
+   "jp": "「お、おちつ、こ？　う、うん、おちついて、ね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_00.bin:000544",
+   "ptr": [
+    533
+   ],
+   "jp": "「うん、解った、クールに仕切り直したるさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_00.bin:000570",
+   "ptr": [
+    588
+   ],
+   "jp": "「え？　ええ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_00.bin:000584",
+   "ptr": [
+    708
+   ],
+   "jp": "BG07_278",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_00.bin:000590",
+   "ptr": [
+    873
+   ],
+   "jp": "シロジロ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_00.bin:00059C",
+   "ptr": [
+    888
+   ],
+   "jp": "「対等に見えるか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_00.bin:0005B4",
+   "ptr": [
+    923
+   ],
+   "jp": "「そうだね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_2_00.bin:0005C4",
+   "ptr": [
+    978
+   ],
+   "jp": "「──だったら勝負をしようじゃないか！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

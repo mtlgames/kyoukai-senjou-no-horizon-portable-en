@@ -1,0 +1,1072 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A046_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000CA0",
+   "ptr": [
+    43
+   ],
+   "jp": "M34",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000CA4",
+   "ptr": [
+    73,
+    1258
+   ],
+   "jp": "BG24_112_116_119",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000CB8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000CC4",
+   "ptr": [
+    298
+   ],
+   "jp": "VC006_001160",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000CD4",
+   "ptr": [
+    318,
+    438,
+    558,
+    778,
+    898,
+    1438,
+    1538,
+    1638,
+    1738,
+    1788,
+    1888,
+    2078,
+    2298,
+    2368,
+    2468,
+    2588,
+    3173
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000CDC",
+   "ptr": [
+    333
+   ],
+   "jp": "「メアリ殿！\n　自分、メアリ殿のことが、すいれっ……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000D18",
+   "ptr": [
+    368
+   ],
+   "jp": "VC018_000690",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000D28",
+   "ptr": [
+    388,
+    508,
+    678,
+    728,
+    848,
+    1488,
+    1588,
+    1688,
+    1838,
+    1938,
+    2008,
+    2178,
+    2418,
+    2538,
+    2658,
+    3123
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000D30",
+   "ptr": [
+    403
+   ],
+   "jp": "「すいれ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000D40",
+   "ptr": [
+    418
+   ],
+   "jp": "VC006_001170",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000D50",
+   "ptr": [
+    453
+   ],
+   "jp": "「す、睡蓮のように美しいと思うて御座った！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000D80",
+   "ptr": [
+    488
+   ],
+   "jp": "VC018_000700",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000D90",
+   "ptr": [
+    523
+   ],
+   "jp": "「まあ…色でいうと、赤と白のどちらです？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000DBC",
+   "ptr": [
+    538
+   ],
+   "jp": "VC006_001180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000DCC",
+   "ptr": [
+    573
+   ],
+   "jp": "「し、白で！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000DDC",
+   "ptr": [
+    588
+   ],
+   "jp": "VC013_000230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000DEC",
+   "ptr": [
+    608
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000DF4",
+   "ptr": [
+    623
+   ],
+   "jp": "『ワインかよ』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000E04",
+   "ptr": [
+    658
+   ],
+   "jp": "VC018_000710",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000E14",
+   "ptr": [
+    693
+   ],
+   "jp": "「いけません。\n　今までこの処刑のために多くの人が力を尽くして、\n　死んだ人も、私が殺した人もたくさんいます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000E84",
+   "ptr": [
+    708
+   ],
+   "jp": "VC018_000720",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000E94",
+   "ptr": [
+    743
+   ],
+   "jp": "「だから私は、犠牲になる責任があるんです！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000EC4",
+   "ptr": [
+    758
+   ],
+   "jp": "VC006_001190",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000ED4",
+   "ptr": [
+    793
+   ],
+   "jp": "「ないで御座る！　極東の民は\n　理不尽な死の運命に抱かれた者を\n　救いたいと思うで御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000F30",
+   "ptr": [
+    828
+   ],
+   "jp": "VC018_000730",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000F40",
+   "ptr": [
+    863
+   ],
+   "jp": "「……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000F4C",
+   "ptr": [
+    878
+   ],
+   "jp": "VC006_001200",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000F5C",
+   "ptr": [
+    913
+   ],
+   "jp": "「そして、自分、そんな者に対し、\n　死が救いだなどと綺麗事をいうほど、\n　前ばかりを見ている訳では御座らぬ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000FCC",
+   "ptr": [
+    1033
+   ],
+   "jp": "BG24_102",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000FD8",
+   "ptr": [
+    1133
+   ],
+   "jp": "VC070_000370",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000FE8",
+   "ptr": [
+    1153
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:000FF4",
+   "ptr": [
+    1168
+   ],
+   "jp": "「甘いな。これが今の世のあり方だ！\n　我々は歴史再現をすることによって\n　戦争や歴史すら交渉カードに変えたのだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001064",
+   "ptr": [
+    1418
+   ],
+   "jp": "VC006_001210",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001074",
+   "ptr": [
+    1453
+   ],
+   "jp": "「ならば自分たちはこの世界を征服して、\n　そのあり方を変えるで御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:0010C0",
+   "ptr": [
+    1468
+   ],
+   "jp": "VC018_000740",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:0010D0",
+   "ptr": [
+    1503
+   ],
+   "jp": "「でも、私、こんなに傷だらけですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:0010F8",
+   "ptr": [
+    1518
+   ],
+   "jp": "VC006_001220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001108",
+   "ptr": [
+    1553,
+    1653
+   ],
+   "jp": "「かまわぬ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001118",
+   "ptr": [
+    1568
+   ],
+   "jp": "VC018_000750",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001128",
+   "ptr": [
+    1603
+   ],
+   "jp": "「歴史再現で、幾度も結婚と離婚を繰り返している、\n　不埒ものですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001170",
+   "ptr": [
+    1618
+   ],
+   "jp": "VC006_001230",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001180",
+   "ptr": [
+    1668
+   ],
+   "jp": "VC018_000760",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001190",
+   "ptr": [
+    1703
+   ],
+   "jp": "「英国全土が敵に回るかもしれないんですよ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:0011C0",
+   "ptr": [
+    1718
+   ],
+   "jp": "VC006_001240",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:0011D0",
+   "ptr": [
+    1753
+   ],
+   "jp": "「かまわぬ！\n　すでに全世界を敵に回した御仁もおられる！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:00120C",
+   "ptr": [
+    1768
+   ],
+   "jp": "VC006_001250",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:00121C",
+   "ptr": [
+    1803
+   ],
+   "jp": "「貴女のために誰が死のうと、\n　貴女が死ぬ義務はのう御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:00125C",
+   "ptr": [
+    1818
+   ],
+   "jp": "VC018_000770",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:00126C",
+   "ptr": [
+    1853
+   ],
+   "jp": "「ですけど…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:00127C",
+   "ptr": [
+    1868
+   ],
+   "jp": "VC006_001260",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:00128C",
+   "ptr": [
+    1903
+   ],
+   "jp": "「くどい！　貴女が嫌だと抵抗しても、\n　自分が必ず貴女を奪っていくで御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:0012DC",
+   "ptr": [
+    1918
+   ],
+   "jp": "VC018_000780",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:0012EC",
+   "ptr": [
+    1953
+   ],
+   "jp": "「でも、それじゃあ………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001308",
+   "ptr": [
+    1988
+   ],
+   "jp": "VC018_000790",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001318",
+   "ptr": [
+    2023
+   ],
+   "jp": "「なんでこの前チューしてくれなかったんですか！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:00134C",
+   "ptr": [
+    2058
+   ],
+   "jp": "VC006_001270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:00135C",
+   "ptr": [
+    2093
+   ],
+   "jp": "「え？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001368",
+   "ptr": [
+    2108
+   ],
+   "jp": "VC001_002845",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001378",
+   "ptr": [
+    2128
+   ],
+   "jp": "約全員",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001380",
+   "ptr": [
+    2143
+   ],
+   "jp": "『ここで終わりか…』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001398",
+   "ptr": [
+    2158
+   ],
+   "jp": "VC018_000800",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:0013A8",
+   "ptr": [
+    2193
+   ],
+   "jp": "「あの時チューしてくれなかったから、\n　私、フラれたんだと思って…\n　それなのに…今になってこんなこと…！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001418",
+   "ptr": [
+    2208
+   ],
+   "jp": "VC001_002850",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001428",
+   "ptr": [
+    2228
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001430",
+   "ptr": [
+    2243
+   ],
+   "jp": "『点蔵、\n　嘘でもいいからチューしなかった理由を言え！』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:00146C",
+   "ptr": [
+    2278
+   ],
+   "jp": "VC006_001280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:00147C",
+   "ptr": [
+    2313
+   ],
+   "jp": "「Ju…、Jud.！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001490",
+   "ptr": [
+    2348
+   ],
+   "jp": "VC006_001290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:0014A0",
+   "ptr": [
+    2383
+   ],
+   "jp": "「メアリ殿、極東において口吸いは、\n　結婚の約束にござるよ…！\n　だからうかつにはできんで御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001504",
+   "ptr": [
+    2398
+   ],
+   "jp": "VC018_000810",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001514",
+   "ptr": [
+    2433
+   ],
+   "jp": "「で、でも、それだと、私とは\n　結婚したくなかったってことじゃないですか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001564",
+   "ptr": [
+    2448
+   ],
+   "jp": "VC006_001300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001574",
+   "ptr": [
+    2483
+   ],
+   "jp": "「あの時はまだ、メアリ殿が自分との結婚に\n　適格かわかってなかったので御座るよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:0015C8",
+   "ptr": [
+    2518
+   ],
+   "jp": "VC018_000820",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:0015D8",
+   "ptr": [
+    2553
+   ],
+   "jp": "「適格？　試験か何かですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:0015F8",
+   "ptr": [
+    2568
+   ],
+   "jp": "VC006_001310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001608",
+   "ptr": [
+    2603
+   ],
+   "jp": "「Jud.、簡単なことに御座る。\n　まず、大きく息を吸って…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001644",
+   "ptr": [
+    2638
+   ],
+   "jp": "VC018_000830",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001654",
+   "ptr": [
+    2673
+   ],
+   "jp": "「？？？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001660",
+   "ptr": [
+    2688
+   ],
+   "jp": "SE251",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001668",
+   "ptr": [
+    2868
+   ],
+   "jp": "ev24_143_01_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001678",
+   "ptr": [
+    2903
+   ],
+   "jp": "ev24_143_01_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001688",
+   "ptr": [
+    3103
+   ],
+   "jp": "VC018_000840",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:001698",
+   "ptr": [
+    3138
+   ],
+   "jp": "「へっ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:0016A8",
+   "ptr": [
+    3153
+   ],
+   "jp": "VC006_001320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A046_00_0_00.bin:0016B8",
+   "ptr": [
+    3188
+   ],
+   "jp": "「試験にござる」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A000_00_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:0002C4",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:0002C8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_195_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:0002D4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:0002E0",
+   "ptr": [
+    238
+   ],
+   "jp": "VC014_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:0002F0",
+   "ptr": [
+    258
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:0002F8",
+   "ptr": [
+    273
+   ],
+   "jp": "「食後のアイスが……！　どうして…？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:000320",
+   "ptr": [
+    348
+   ],
+   "jp": "VC004_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:000330",
+   "ptr": [
+    368,
+    438,
+    488,
+    538
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:00033C",
+   "ptr": [
+    383
+   ],
+   "jp": "「髪だ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:000348",
+   "ptr": [
+    418
+   ],
+   "jp": "VC004_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:000358",
+   "ptr": [
+    453
+   ],
+   "jp": "「自分で切った髪を、矢の軌道上にバラ撒く」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:000384",
+   "ptr": [
+    468
+   ],
+   "jp": "VC004_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:000394",
+   "ptr": [
+    503
+   ],
+   "jp": "「それがチャフとなって、\n　先生に当たったと判断して術の力を失った」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:0003DC",
+   "ptr": [
+    518
+   ],
+   "jp": "VC004_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:0003EC",
+   "ptr": [
+    553
+   ],
+   "jp": "「でも、二年の時は髪切らせることもできなかったよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:000420",
+   "ptr": [
+    628
+   ],
+   "jp": "VC012_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:000430",
+   "ptr": [
+    648
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_3_01.bin:00043C",
+   "ptr": [
+    663
+   ],
+   "jp": "「あー、でも、ちょっと、あの！\n　先生が距離空けますよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

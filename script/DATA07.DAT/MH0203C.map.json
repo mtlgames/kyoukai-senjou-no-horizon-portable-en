@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0203C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0203C.map:000020",
+   "ptr": [],
+   "jp": "受取手のない手紙を届けて",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0203C.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで受取手のない手紙を\\n　届けることになりました。\\n　町の人に情報を聞きまくる事を頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

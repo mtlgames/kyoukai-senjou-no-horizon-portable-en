@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MD0003A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MD0003A.map:000020",
+   "ptr": [],
+   "jp": "三河修行ダンジョン\"ｽﾀﾝﾀﾞｰﾄﾞ\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MD0003A.map:000060",
+   "ptr": [],
+   "jp": "「三河には警護隊修行用のダンジョンがあった。\\n　ここはスタンダードな対妖物訓練用。\\n　修行として利用しよう」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

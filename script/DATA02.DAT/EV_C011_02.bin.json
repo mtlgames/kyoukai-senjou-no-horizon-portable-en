@@ -1,0 +1,265 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C011_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:000504",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:000508",
+   "ptr": [
+    73
+   ],
+   "jp": "BG03_269",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:000514",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:000520",
+   "ptr": [
+    303,
+    393,
+    463
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:000528",
+   "ptr": [
+    318
+   ],
+   "jp": "「アサマチー、\n　結局、さっきの幽霊祓いはどうなったさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:000564",
+   "ptr": [
+    338,
+    428,
+    518
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:00056C",
+   "ptr": [
+    353
+   ],
+   "jp": "「そうですね。反応は消えているので、\n　多分、消し去ったと思います。でも……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:0005BC",
+   "ptr": [
+    408
+   ],
+   "jp": "「でも？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:0005C8",
+   "ptr": [
+    443
+   ],
+   "jp": "「さっきの。\n　前にも似たのを追った事がありましたよね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:000604",
+   "ptr": [
+    478
+   ],
+   "jp": "「ああ、……あった気がするさね。\n　定期的に湧くのかねえ、あれは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:000648",
+   "ptr": [
+    533
+   ],
+   "jp": "「どうでしょう……。\n　でも、気をつけた方が良さそうですね。ええ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:00068C",
+   "ptr": [
+    653
+   ],
+   "jp": "BG13_246",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:000698",
+   "ptr": [
+    873
+   ],
+   "jp": "コニタン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:0006A4",
+   "ptr": [
+    888
+   ],
+   "jp": "「……危なかったですなノブタン！\n　もう少しで消し炭でしたぞ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:0006E8",
+   "ptr": [
+    908,
+    943,
+    1223
+   ],
+   "jp": "ノブタン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:0006F4",
+   "ptr": [
+    923
+   ],
+   "jp": "「Jud.、\n　だが、こういうスリルを味わうのもまた大人の嗜み！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:000734",
+   "ptr": [
+    958
+   ],
+   "jp": "「今後も刺激が足りなくなったら、\n　是非とも仲間に加えてもらわねば……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:000780",
+   "ptr": [
+    973
+   ],
+   "jp": "SE288",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:000788",
+   "ptr": [
+    1188
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:000794",
+   "ptr": [
+    1203
+   ],
+   "jp": "「番屋ー！　番屋あ──！　何か変なのがいまーす！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C011_02.bin:0007C8",
+   "ptr": [
+    1238
+   ],
+   "jp": "「く……！　急ぐぞコニタン！\n　まだ戦いは続いている！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

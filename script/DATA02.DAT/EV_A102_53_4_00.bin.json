@@ -1,0 +1,141 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_53_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_53_4_00.bin:000234",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_53_4_00.bin:000238",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_53_4_00.bin:000244",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_53_4_00.bin:000250",
+   "ptr": [
+    243
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_53_4_00.bin:000260",
+   "ptr": [
+    258
+   ],
+   "jp": "「じゃあ三河にて、\n　地脈の中にある幾つかの淀みを抽出、\n　整調して貰うわよ。浅間、説明御願い」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_53_4_00.bin:0002C0",
+   "ptr": [
+    338,
+    373,
+    503
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_53_4_00.bin:0002C8",
+   "ptr": [
+    353
+   ],
+   "jp": "「──はい。簡単に言うと、三河崩壊の際、\n　事件の起点になった人達の“型”が\n　地脈の栓のようになっているんです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_53_4_00.bin:00033C",
+   "ptr": [
+    388
+   ],
+   "jp": "「だからその“型”を解放しなければ、\n　三河の整調は完全に果たされません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_53_4_00.bin:000388",
+   "ptr": [
+    468
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_53_4_00.bin:000390",
+   "ptr": [
+    483
+   ],
+   "jp": "「それって、元信公達の事？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_53_4_00.bin:0003B0",
+   "ptr": [
+    518
+   ],
+   "jp": "「そうですね。相当な実力者の“型”。\n　それとの連戦になります。\n　出場される方は全力で御願いいたします」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

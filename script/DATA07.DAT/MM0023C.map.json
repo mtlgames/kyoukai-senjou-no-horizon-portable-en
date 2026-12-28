@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0023C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0023C.map:000020",
+   "ptr": [],
+   "jp": "英国到着２",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0023C.map:000060",
+   "ptr": [],
+   "jp": "「英国は極東最大の浮上都市である。\\n　友好国であるため、\\n　武蔵の受け入れ態勢は整っている」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

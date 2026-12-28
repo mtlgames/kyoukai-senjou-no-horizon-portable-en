@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0242D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0242D.map:000020",
+   "ptr": [],
+   "jp": "スパイスが欲しい",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0242D.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけでスパイス探しです。\\n　五感をフルに研ぎ澄まして頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

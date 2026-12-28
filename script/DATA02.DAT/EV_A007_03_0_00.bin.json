@@ -1,0 +1,180 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A007_03_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_00.bin:000438",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_00.bin:00043C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_058",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_00.bin:000448",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_00.bin:000454",
+   "ptr": [
+    303,
+    428
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_00.bin:00045C",
+   "ptr": [
+    318
+   ],
+   "jp": "「あれ？　二代、三河の記録確認か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_00.bin:000484",
+   "ptr": [
+    338,
+    373,
+    463,
+    498,
+    1018
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_00.bin:00048C",
+   "ptr": [
+    353
+   ],
+   "jp": "「Jud.、\n　喜美殿に指南頂いたときのもので御座るな」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_00.bin:0004C4",
+   "ptr": [
+    388
+   ],
+   "jp": "「──今の拙者なら対応出来るかとも\n　思ったので御座るが、なかなか厳しい」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_00.bin:000510",
+   "ptr": [
+    443
+   ],
+   "jp": "「あれはまあ、なあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_00.bin:00052C",
+   "ptr": [
+    478
+   ],
+   "jp": "「ただ、クリアを狙っていると、\n　段々通ってきた部分も御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_00.bin:00056C",
+   "ptr": [
+    513
+   ],
+   "jp": "「つまりは集中しているということなので御座ろうな。\n　──今一度、挑戦して来るで御座るよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_00.bin:0005C8",
+   "ptr": [
+    633
+   ],
+   "jp": "BG07_278",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_00.bin:0005D4",
+   "ptr": [
+    873
+   ],
+   "jp": "SE220",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A007_03_0_00.bin:0005DC",
+   "ptr": [
+    1033
+   ],
+   "jp": "「──というわけで記録確認上で御座るが、\n　喜美殿、今一度御指南御願いするで御座る！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

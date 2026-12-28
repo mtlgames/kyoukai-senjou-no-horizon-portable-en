@@ -1,0 +1,272 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A103_53_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:0004D8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:0004DC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG99_121_02",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:0004E8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:0004F4",
+   "ptr": [
+    243,
+    608
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:0004FC",
+   "ptr": [
+    258
+   ],
+   "jp": "「フフ、勝ってみれば何てこと無いわね。\n　いい風が吹いているわ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:000540",
+   "ptr": [
+    398
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:000548",
+   "ptr": [
+    413
+   ],
+   "jp": "「……メアリ殿、喜美殿に言ったアレ、\n　精霊というのは」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:000584",
+   "ptr": [
+    433
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:00058C",
+   "ptr": [
+    448
+   ],
+   "jp": "「すみません、ちょっと嘘をつきました。\n　砂漠の亡霊は個性薄めになるので、\n　精霊的ではあるんですけどね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:0005F8",
+   "ptr": [
+    623
+   ],
+   "jp": "「ほら、アンタ達、何してんの？　月が綺麗よ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:000628",
+   "ptr": [
+    703
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:000634",
+   "ptr": [
+    718
+   ],
+   "jp": "「……砂漠にて月を眺めるというのも、\n　現状ならではのことなのだろうなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:000680",
+   "ptr": [
+    798
+   ],
+   "jp": "御広敷",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:000688",
+   "ptr": [
+    813
+   ],
+   "jp": "「確かに、武蔵の上からだと、\n　こう見上げるというのはなかなか無いですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:0006D4",
+   "ptr": [
+    893
+   ],
+   "jp": "イトケン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:0006E0",
+   "ptr": [
+    908
+   ],
+   "jp": "「いい夜だね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:0006F4",
+   "ptr": [
+    988
+   ],
+   "jp": "ハッサン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:000700",
+   "ptr": [
+    1003
+   ],
+   "jp": "「カレーですネー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:000714",
+   "ptr": [
+    1083
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:00071C",
+   "ptr": [
+    1098
+   ],
+   "jp": "「今のは、\n　カレーと華麗を掛けたということであってな……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:00075C",
+   "ptr": [
+    1178
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A103_53_4_01.bin:000768",
+   "ptr": [
+    1193
+   ],
+   "jp": "「ハイ、次のミッション行きましょうか──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

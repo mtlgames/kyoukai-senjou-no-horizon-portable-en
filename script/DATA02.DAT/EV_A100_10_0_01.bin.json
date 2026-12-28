@@ -1,0 +1,274 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A100_10_0_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:0004D0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:0004D4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG07_004_r",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:0004E0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:0004EC",
+   "ptr": [
+    303
+   ],
+   "jp": "直政",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:0004F4",
+   "ptr": [
+    318
+   ],
+   "jp": "「ま、一つ解ったのは、\n　下位カーストは今年も不動ってことさね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:000538",
+   "ptr": [
+    338
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:000540",
+   "ptr": [
+    353
+   ],
+   "jp": "「……とはいえ正純のは襲名の事情によるもので\n　御座るしなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:000580",
+   "ptr": [
+    433,
+    563,
+    943
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:00058C",
+   "ptr": [
+    448
+   ],
+   "jp": "「な、何ですか！？　何で自分の方を見るんですか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:0005C0",
+   "ptr": [
+    528
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:0005C8",
+   "ptr": [
+    543
+   ],
+   "jp": "「というか、\n　貧のよさを教えるんじゃなかったのかな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:000604",
+   "ptr": [
+    578
+   ],
+   "jp": "「い、いいじゃないですか貧しくたって！\n　どうだっていいじゃないですか！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:000650",
+   "ptr": [
+    658
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:000658",
+   "ptr": [
+    673
+   ],
+   "jp": "「志が一気に低くなったわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:000678",
+   "ptr": [
+    753
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:000680",
+   "ptr": [
+    768
+   ],
+   "jp": "「んー、まあ私、自分の現状は普通のものとして\n　受け止めてるからカースト最下位でもいいぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:0006DC",
+   "ptr": [
+    908
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:0006E8",
+   "ptr": [
+    923
+   ],
+   "jp": "「よかったですね、アデーレ様」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:000708",
+   "ptr": [
+    958
+   ],
+   "jp": "「よくないというか、完全に負けてますよ自分！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:000738",
+   "ptr": [
+    1138,
+    1173
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:000748",
+   "ptr": [
+    1153
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A100_10_0_01.bin:000758",
+   "ptr": [
+    1188
+   ],
+   "jp": "「こっちに話題がこないのも、\n　それはそれで寂しいですわね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

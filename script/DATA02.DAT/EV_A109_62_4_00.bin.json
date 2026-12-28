@@ -1,0 +1,92 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_62_4_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_00.bin:000200",
+   "ptr": [
+    43
+   ],
+   "jp": "M18",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_00.bin:000204",
+   "ptr": [
+    73
+   ],
+   "jp": "BG20_161",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_00.bin:000210",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_00.bin:00021C",
+   "ptr": [
+    243,
+    453
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_00.bin:000228",
+   "ptr": [
+    258
+   ],
+   "jp": "「さて、そろそろ戦争などの気風もある時期だ。\n　ちょっと身体を動かしておきたいが、\n　他国相手だと国際問題になっていかん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_00.bin:0002A4",
+   "ptr": [
+    348
+   ],
+   "jp": "BG99_123_10",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_00.bin:0002B0",
+   "ptr": [
+    468
+   ],
+   "jp": "「──というわけで、ちょっと武蔵勢、\n　貴様らだったら気兼ねなく行けるから、相手をしろ。\n　ただでとは言わん。──命は保障しよう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

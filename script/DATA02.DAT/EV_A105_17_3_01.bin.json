@@ -1,0 +1,104 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A105_17_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A105_17_3_01.bin:0001C4",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_17_3_01.bin:0001C8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_17_3_01.bin:0001D4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_17_3_01.bin:0001E0",
+   "ptr": [
+    243,
+    393
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_17_3_01.bin:0001E8",
+   "ptr": [
+    258
+   ],
+   "jp": "「皆、お疲れ様でした。\n　禊祓の用意が泉の方にしてありますので、\n　一息どうぞ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_17_3_01.bin:000238",
+   "ptr": [
+    338
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_17_3_01.bin:000244",
+   "ptr": [
+    353
+   ],
+   "jp": "「あ、どうもです。\n　しかし、去年から続きで、\n　やっぱりこの淀みはついて来ますねー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A105_17_3_01.bin:0002A0",
+   "ptr": [
+    408
+   ],
+   "jp": "「大体の対処は出来るようになってますけどね。\n　皆には御手数掛けて心苦しいです……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

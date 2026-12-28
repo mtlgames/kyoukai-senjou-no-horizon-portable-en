@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0256D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0256D.map:000020",
+   "ptr": [],
+   "jp": "いい檜が手に入らんかのう",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0256D.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで檜探しです。\\n　ドロップで規定の枚数を獲得するまで\\n　採取を頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

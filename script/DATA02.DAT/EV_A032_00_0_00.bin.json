@@ -1,0 +1,1206 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A032_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000DF4",
+   "ptr": [
+    43
+   ],
+   "jp": "M34",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000DF8",
+   "ptr": [
+    73
+   ],
+   "jp": "BG17_091",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000E04",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000E10",
+   "ptr": [
+    238
+   ],
+   "jp": "VC003_001680",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000E20",
+   "ptr": [
+    258,
+    368,
+    1623,
+    1708
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000E28",
+   "ptr": [
+    273
+   ],
+   "jp": "「いいか。祭りの初日の宴の後、英国との会議があり、\n　そこで武蔵の今後を決めることになる。\n　それまでに――」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000E98",
+   "ptr": [
+    348
+   ],
+   "jp": "VC003_001690",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000EA8",
+   "ptr": [
+    383
+   ],
+   "jp": "「葵、示す方向性を決めておいてくれ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000ED0",
+   "ptr": [
+    398
+   ],
+   "jp": "VC001_002290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000EE0",
+   "ptr": [
+    418,
+    528,
+    678,
+    898,
+    948,
+    1088,
+    1208,
+    1343
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000EE8",
+   "ptr": [
+    433
+   ],
+   "jp": "「じゃあ。デートしようぜ、ホライゾン」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000F10",
+   "ptr": [
+    508
+   ],
+   "jp": "VC001_002300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000F20",
+   "ptr": [
+    543
+   ],
+   "jp": "「ホライゾンさ、感情とか興味ねえって思ってね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000F54",
+   "ptr": [
+    558
+   ],
+   "jp": "VC002_000840",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000F64",
+   "ptr": [
+    578,
+    628,
+    748,
+    798,
+    848,
+    1018,
+    1138
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000F70",
+   "ptr": [
+    593
+   ],
+   "jp": "「率直に申しまして――、不要を感じています」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000FA0",
+   "ptr": [
+    608
+   ],
+   "jp": "VC002_000850",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000FB0",
+   "ptr": [
+    643
+   ],
+   "jp": "「感情奪還の理由付けにホライゾンが必要なのですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000FE4",
+   "ptr": [
+    658
+   ],
+   "jp": "VC001_002310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:000FF4",
+   "ptr": [
+    693
+   ],
+   "jp": "「そんなことねえって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:00100C",
+   "ptr": [
+    728
+   ],
+   "jp": "VC002_000860",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:00101C",
+   "ptr": [
+    763
+   ],
+   "jp": "「ならば、おやめください。\n　ホライゾンのせいで、皆様が争ったり、\n　傷ついたりしてしまいます……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001080",
+   "ptr": [
+    778
+   ],
+   "jp": "VC002_000870",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001090",
+   "ptr": [
+    813
+   ],
+   "jp": "「別に、\n　ホライゾンなどいらないではありませんか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0010CC",
+   "ptr": [
+    828
+   ],
+   "jp": "VC002_000880",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0010DC",
+   "ptr": [
+    863
+   ],
+   "jp": "「ホライゾンは――、いらないのは、いらないです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001110",
+   "ptr": [
+    878
+   ],
+   "jp": "VC001_002320",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001120",
+   "ptr": [
+    913
+   ],
+   "jp": "「デートしよう、ホライゾン」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001140",
+   "ptr": [
+    928
+   ],
+   "jp": "VC001_002330",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001150",
+   "ptr": [
+    963
+   ],
+   "jp": "「そして、感情に興味が向いたら、\n　俺と一緒に大罪武装を取り戻そうぜ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001198",
+   "ptr": [
+    998
+   ],
+   "jp": "VC002_000890",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0011A8",
+   "ptr": [
+    1033
+   ],
+   "jp": "「危険な発想です。\n　感情が欲しくなったら、\n　世界大戦を行えと言うのですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0011F8",
+   "ptr": [
+    1068
+   ],
+   "jp": "VC001_002340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001208",
+   "ptr": [
+    1103
+   ],
+   "jp": "「おいおい、世界征服は俺の担当だぜ。\n　――オメエは、平行線で、別のことを考えろよ。\n　そのためにもまず、デートしようぜ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001284",
+   "ptr": [
+    1118
+   ],
+   "jp": "VC002_000900",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001294",
+   "ptr": [
+    1153
+   ],
+   "jp": "「人形を外へ持ち出すおつもりですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0012BC",
+   "ptr": [
+    1188
+   ],
+   "jp": "VC001_002350",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0012CC",
+   "ptr": [
+    1223
+   ],
+   "jp": "「違うさ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0012D8",
+   "ptr": [
+    1283
+   ],
+   "jp": "ev17_140",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0012E4",
+   "ptr": [
+    1323
+   ],
+   "jp": "VC001_002360",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0012F4",
+   "ptr": [
+    1358
+   ],
+   "jp": "「手を取って、外に連れていくんだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001318",
+   "ptr": [
+    1603
+   ],
+   "jp": "VC003_001700",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001328",
+   "ptr": [
+    1638
+   ],
+   "jp": "「Jud.、\n　逢い引きで武蔵の動静を決めるのもどうかと\n　おもうが……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001370",
+   "ptr": [
+    1653
+   ],
+   "jp": "SE083",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001378",
+   "ptr": [
+    1688
+   ],
+   "jp": "VC003_001710",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001388",
+   "ptr": [
+    1723
+   ],
+   "jp": "「以上で、――この会議、終了しよう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0013B0",
+   "ptr": [
+    1848
+   ],
+   "jp": "M41",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0013B4",
+   "ptr": [
+    1863
+   ],
+   "jp": "SE270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0013BC",
+   "ptr": [
+    1923
+   ],
+   "jp": "BG17_146",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0013C8",
+   "ptr": [
+    1963,
+    2028
+   ],
+   "jp": "ev17_148",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0013D4",
+   "ptr": [
+    2063
+   ],
+   "jp": "VC006_000510",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0013E4",
+   "ptr": [
+    2083,
+    2183,
+    2233,
+    2333,
+    2433,
+    2533,
+    3093,
+    3143,
+    3243,
+    3463
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0013EC",
+   "ptr": [
+    2098
+   ],
+   "jp": "「こういうシチュエーションは、自分、どうも……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001420",
+   "ptr": [
+    2113
+   ],
+   "jp": "VC018_000380",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001430",
+   "ptr": [
+    2133,
+    2283,
+    2383,
+    2483,
+    2668,
+    2763,
+    2963,
+    3193,
+    3293,
+    3513
+   ],
+   "jp": "傷有り",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001438",
+   "ptr": [
+    2148
+   ],
+   "jp": "「――傷ばかりのこの身、\n　見ても面白いものじゃありませんよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001478",
+   "ptr": [
+    2163
+   ],
+   "jp": "VC006_000520",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001488",
+   "ptr": [
+    2198
+   ],
+   "jp": "「そんなことは無いで御座るよ。\n　……その傷、お見受けする限り、身体の前面にしか\n　御座らん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0014E8",
+   "ptr": [
+    2213
+   ],
+   "jp": "VC006_000530",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0014F8",
+   "ptr": [
+    2248
+   ],
+   "jp": "「おそらく、“傷有り”殿は\n　相手と真っ正面から相対してきたので御座ろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001544",
+   "ptr": [
+    2263
+   ],
+   "jp": "VC018_000390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001554",
+   "ptr": [
+    2298
+   ],
+   "jp": "「これは……、\n　私が望んで自分に付けたようなものなのです。\n　死んでもいいと思って」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0015AC",
+   "ptr": [
+    2313
+   ],
+   "jp": "VC006_000540",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0015BC",
+   "ptr": [
+    2348
+   ],
+   "jp": "「ならば、御自身が満足されるまで、\n　そうされるが良いかと。……しかし、自分には、\n　もう十分に見え申す。何故なら……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001634",
+   "ptr": [
+    2363
+   ],
+   "jp": "VC018_000400",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001644",
+   "ptr": [
+    2398
+   ],
+   "jp": "「……何故なら？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001658",
+   "ptr": [
+    2413
+   ],
+   "jp": "VC006_000550",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001668",
+   "ptr": [
+    2448
+   ],
+   "jp": "「貴女が誇り高い御仁であることは、\n　すでに自明に御座る。\n　これ以上、新しい傷は不要で御座ろう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0016CC",
+   "ptr": [
+    2463
+   ],
+   "jp": "VC018_000410",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0016DC",
+   "ptr": [
+    2498
+   ],
+   "jp": "「……っ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0016E8",
+   "ptr": [
+    2513
+   ],
+   "jp": "VC006_000560",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0016F8",
+   "ptr": [
+    2548
+   ],
+   "jp": "「あ、あの、“傷有り”殿？\n　自分、何か悪いことを……？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001734",
+   "ptr": [
+    2608
+   ],
+   "jp": "ev17_157",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001740",
+   "ptr": [
+    2648
+   ],
+   "jp": "VC018_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001750",
+   "ptr": [
+    2683
+   ],
+   "jp": "（あら？　これは……輸送艦の外壁材？）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001778",
+   "ptr": [
+    2743
+   ],
+   "jp": "VC018_000430",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001788",
+   "ptr": [
+    2778
+   ],
+   "jp": "（対術式の加工、それも反発式の……）\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0017B0",
+   "ptr": [
+    2793
+   ],
+   "jp": "SE226",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0017B8",
+   "ptr": [
+    2858
+   ],
+   "jp": "ev17_165",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0017C4",
+   "ptr": [
+    2943
+   ],
+   "jp": "VC018_000440",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0017D4",
+   "ptr": [
+    2978
+   ],
+   "jp": "「点蔵様……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0017E4",
+   "ptr": [
+    3073
+   ],
+   "jp": "VC006_000570",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0017F4",
+   "ptr": [
+    3108
+   ],
+   "jp": "「！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0017FC",
+   "ptr": [
+    3123
+   ],
+   "jp": "VC006_000580",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:00180C",
+   "ptr": [
+    3158
+   ],
+   "jp": "「[q:3]ななななななな[q:0]」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:00182C",
+   "ptr": [
+    3173
+   ],
+   "jp": "VC018_000450",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:00183C",
+   "ptr": [
+    3208
+   ],
+   "jp": "「この傷は、あの時の……。\n　治療しても宜しいでしょうか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:00187C",
+   "ptr": [
+    3223
+   ],
+   "jp": "VC006_000590",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:00188C",
+   "ptr": [
+    3258
+   ],
+   "jp": "「……お、お願い出来るで御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0018B4",
+   "ptr": [
+    3273
+   ],
+   "jp": "VC018_000460",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0018C4",
+   "ptr": [
+    3308
+   ],
+   "jp": "「――Jud.」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0018D4",
+   "ptr": [
+    3323
+   ],
+   "jp": "SE271",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0018DC",
+   "ptr": [
+    3388
+   ],
+   "jp": "ev17_167_3",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0018E8",
+   "ptr": [
+    3443
+   ],
+   "jp": "VC006_000600",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:0018F8",
+   "ptr": [
+    3478
+   ],
+   "jp": "「……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001904",
+   "ptr": [
+    3493
+   ],
+   "jp": "VC018_000470",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A032_00_0_00.bin:001914",
+   "ptr": [
+    3528
+   ],
+   "jp": "「振り向かないで下さいね。\n　――術が逸れてしまいますので」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

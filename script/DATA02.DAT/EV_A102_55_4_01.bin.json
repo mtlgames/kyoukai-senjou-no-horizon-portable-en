@@ -1,0 +1,263 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A102_55_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:000570",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:000574",
+   "ptr": [
+    73,
+    1223
+   ],
+   "jp": "BG03_129",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:000580",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:00058C",
+   "ptr": [
+    243,
+    1333
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:00059C",
+   "ptr": [
+    258
+   ],
+   "jp": "「──お？\n　ちゃんと祓うのは出来たようね？\n　浅間、どう？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:0005DC",
+   "ptr": [
+    338
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:0005E4",
+   "ptr": [
+    353
+   ],
+   "jp": "「はい。反応はなくなってますね。昔にも追い払った\n　ことありますから、どちらかというと実害性は\n　低いけど消えにくいタイプだと思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:00066C",
+   "ptr": [
+    433
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:000674",
+   "ptr": [
+    448
+   ],
+   "jp": "「厄介なタイプで御座るなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:000698",
+   "ptr": [
+    528
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:0006A8",
+   "ptr": [
+    543
+   ],
+   "jp": "「以前、正純の御父様と、\n　小西様が介入してきたこともありましたわねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:0006F8",
+   "ptr": [
+    623
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:000700",
+   "ptr": [
+    638
+   ],
+   "jp": "「となると、父達も気づいているんだろうか……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:000730",
+   "ptr": [
+    818
+   ],
+   "jp": "BG08_064",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:00073C",
+   "ptr": [
+    983,
+    1053
+   ],
+   "jp": "ノブタン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:000748",
+   "ptr": [
+    998
+   ],
+   "jp": "「ふう、\n　気づかれるかというスリルがたまらんなコニタン！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:000788",
+   "ptr": [
+    1018,
+    1088
+   ],
+   "jp": "コニタン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:000794",
+   "ptr": [
+    1033
+   ],
+   "jp": "「ええ、そうですなノブタン！\n　脱出経路を先に作っておいて正解でした！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:0007E0",
+   "ptr": [
+    1068
+   ],
+   "jp": "「ふふふ、コニタン、まだ脱出経路はあるから、\n　いっぱい試せるぞ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:000828",
+   "ptr": [
+    1103
+   ],
+   "jp": "「ううむ。現役を離れていますが、\n　たまにはこういう運動もいいものですな……！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A102_55_4_01.bin:00087C",
+   "ptr": [
+    1348
+   ],
+   "jp": "「じゃ、とりあえず今回は\n　あれを追い払えたと言うことで終了ね。\n　また出現したら呼ぶから、皆宜しくー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A026_00_0_02.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:00034C",
+   "ptr": [
+    43
+   ],
+   "jp": "M16",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:000350",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_128",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:00035C",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:000368",
+   "ptr": [
+    238
+   ],
+   "jp": "VC066_000080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:000378",
+   "ptr": [
+    258
+   ],
+   "jp": "房栄",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:000380",
+   "ptr": [
+    273
+   ],
+   "jp": "「やるわね！　あとは野球部に任せて…。\n　私も出ますね、と」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:0003C0",
+   "ptr": [
+    348
+   ],
+   "jp": "VC153_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:0003D0",
+   "ptr": [
+    368
+   ],
+   "jp": "隆包",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:0003D8",
+   "ptr": [
+    383
+   ],
+   "jp": "「房栄！\n　武蔵が動くぞ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:0003F8",
+   "ptr": [
+    503
+   ],
+   "jp": "BG13_300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:000404",
+   "ptr": [
+    663
+   ],
+   "jp": "VC024_000090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:000414",
+   "ptr": [
+    683,
+    733
+   ],
+   "jp": "“武蔵”",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:000420",
+   "ptr": [
+    698
+   ],
+   "jp": "「これよりネシンバラ様の意向により、本艦は三分後に\n　重力航行に移行し、当空域を離脱します」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:000480",
+   "ptr": [
+    713
+   ],
+   "jp": "VC024_000100",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:000490",
+   "ptr": [
+    748
+   ],
+   "jp": "「ゆえに…それまで武蔵側の皆さまは\n　戦場を凌がれるよう、お願い申し上げます。\n　──以上」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:0004EC",
+   "ptr": [
+    763
+   ],
+   "jp": "VC004_000390",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:0004FC",
+   "ptr": [
+    783
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A026_00_0_02.bin:000508",
+   "ptr": [
+    798
+   ],
+   "jp": "「あともう少しだ！\n　頑張ってくれ皆！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

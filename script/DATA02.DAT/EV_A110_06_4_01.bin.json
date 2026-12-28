@@ -1,0 +1,248 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_06_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:000454",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:000458",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:000464",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:000470",
+   "ptr": [
+    243,
+    1023
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:000480",
+   "ptr": [
+    258
+   ],
+   "jp": "「お？　戻って来た来た。もうこれで罠マスター！\n　……って訳にもいかないだろうけど、\n　相当なものよねえ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:0004EC",
+   "ptr": [
+    338
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:0004F4",
+   "ptr": [
+    353
+   ],
+   "jp": "「どうせなら、\n　これに対抗して宝ばっかのダンジョン欲しくね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:000538",
+   "ptr": [
+    433
+   ],
+   "jp": "二代",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:000540",
+   "ptr": [
+    448
+   ],
+   "jp": "「食事ばかりのダンジョンというのもなかなか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:000570",
+   "ptr": [
+    528
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:000580",
+   "ptr": [
+    543
+   ],
+   "jp": "「焼き肉！？　焼き肉ダンジョンがありますの！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:0005B4",
+   "ptr": [
+    623
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:0005BC",
+   "ptr": [
+    638
+   ],
+   "jp": "「ないわー。\n　でも同人誌ばっかのダンジョンがあってもいいわ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:000600",
+   "ptr": [
+    718
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:000608",
+   "ptr": [
+    733
+   ],
+   "jp": "「それ普通にイベントじゃないかな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:000630",
+   "ptr": [
+    813
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:000638",
+   "ptr": [
+    828
+   ],
+   "jp": "「だったら古本ばかりのダンジョンが\n　あってもいい筈だ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:000674",
+   "ptr": [
+    908
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:000680",
+   "ptr": [
+    923
+   ],
+   "jp": "「……何故に新品じゃなくて古本なのですが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_06_4_01.bin:0006AC",
+   "ptr": [
+    1038
+   ],
+   "jp": "「はいはい、まあそんな感じで、\n　専門ダンジョンってのも結構ありよねえ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

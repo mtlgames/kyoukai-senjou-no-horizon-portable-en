@@ -1,0 +1,225 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A104_03_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:0003F4",
+   "ptr": [
+    43
+   ],
+   "jp": "SE198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:0003FC",
+   "ptr": [
+    78
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:000400",
+   "ptr": [
+    108
+   ],
+   "jp": "BG99_106_00",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:00040C",
+   "ptr": [
+    143
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:000418",
+   "ptr": [
+    228
+   ],
+   "jp": "Tf117_17a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:000424",
+   "ptr": [
+    273
+   ],
+   "jp": "ケルピー",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:000430",
+   "ptr": [
+    288
+   ],
+   "jp": "「見事に押し切られたでピ──……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:000454",
+   "ptr": [
+    368,
+    553
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:00045C",
+   "ptr": [
+    383
+   ],
+   "jp": "「……毎度思うので御座るが、\n　ピー語尾はまさかケルピーだからで御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:0004AC",
+   "ptr": [
+    463,
+    518
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:0004B4",
+   "ptr": [
+    478
+   ],
+   "jp": "「あら、点蔵様、伝統ですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:0004D4",
+   "ptr": [
+    533
+   ],
+   "jp": "「点蔵様だと、ゾー語尾ですね。\n　あ、でも、御座る語尾がもうありましたね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:000520",
+   "ptr": [
+    568
+   ],
+   "jp": "「いやいや、気にせずに大丈夫で御座るゾ──」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:000550",
+   "ptr": [
+    688
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:00055C",
+   "ptr": [
+    893
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:000564",
+   "ptr": [
+    908
+   ],
+   "jp": "「どうしよ、あの二人、置いていく？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:00058C",
+   "ptr": [
+    928
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A104_03_3_01.bin:000594",
+   "ptr": [
+    943
+   ],
+   "jp": "「置いていっても幸せ全開変わらないと思うよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

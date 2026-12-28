@@ -1,0 +1,533 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A000_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:00080C",
+   "ptr": [
+    58
+   ],
+   "jp": "BG01_026",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000818",
+   "ptr": [
+    93
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000824",
+   "ptr": [
+    163
+   ],
+   "jp": "　\n　　　　　　　　　午前８時４０分\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:00084C",
+   "ptr": [
+    178
+   ],
+   "jp": "M20",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000850",
+   "ptr": [
+    218,
+    1623
+   ],
+   "jp": "BG01_027A",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:00085C",
+   "ptr": [
+    318
+   ],
+   "jp": "VC022_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:00086C",
+   "ptr": [
+    338,
+    473,
+    523,
+    1078,
+    1743,
+    1863,
+    1913
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:00087C",
+   "ptr": [
+    353
+   ],
+   "jp": "「三年梅組集合～～！\n　これより体育の授業を始めまーす！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:0008B8",
+   "ptr": [
+    413
+   ],
+   "jp": "ev01_027B",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:0008C4",
+   "ptr": [
+    453
+   ],
+   "jp": "VC022_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:0008D4",
+   "ptr": [
+    488
+   ],
+   "jp": "「先生これから、品川の先にあるヤクザの\n　事務所まで、ちょっとヤクザ殴りに全速力で\n　走って行くから、全員ついてくるように」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000950",
+   "ptr": [
+    503
+   ],
+   "jp": "VC022_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000960",
+   "ptr": [
+    538
+   ],
+   "jp": "「休んでるの、誰かいる？　ミリアム・ポークウと、\n　東は来てないとして･･･」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:0009AC",
+   "ptr": [
+    598
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:0009B8",
+   "ptr": [
+    818
+   ],
+   "jp": "VC008_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:0009C8",
+   "ptr": [
+    838,
+    1488
+   ],
+   "jp": "ナイト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:0009D0",
+   "ptr": [
+    853
+   ],
+   "jp": "「ナイちゃんが見る限り、\n　セージュンとソーチョーがいないかなあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000A14",
+   "ptr": [
+    868
+   ],
+   "jp": "VC009_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000A24",
+   "ptr": [
+    888
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000A2C",
+   "ptr": [
+    903
+   ],
+   "jp": "「正純は小等部で講師のバイトで、\n　午後から酒井学長を送りに行くから、\n　今日は自由出席のはず」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000A8C",
+   "ptr": [
+    1058
+   ],
+   "jp": "VC022_000040",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000A9C",
+   "ptr": [
+    1093
+   ],
+   "jp": "「んじゃ、トーリについて知ってる人いない？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000ACC",
+   "ptr": [
+    1168
+   ],
+   "jp": "VC017_000010",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000ADC",
+   "ptr": [
+    1188,
+    1258,
+    1378
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000AE4",
+   "ptr": [
+    1203
+   ],
+   "jp": "「フフ、皆、うちの愚弟のトーリのことが\n　そんなに聞きたい？　聞きたいわよね？\n　だって武蔵の総長兼生徒会長の動向だものね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000B60",
+   "ptr": [
+    1238
+   ],
+   "jp": "VC017_000020",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000B70",
+   "ptr": [
+    1273
+   ],
+   "jp": "「フフ…でも教えないわ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000B8C",
+   "ptr": [
+    1288
+   ],
+   "jp": "VC004_000015",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000B9C",
+   "ptr": [
+    1308
+   ],
+   "jp": "一同",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000BA4",
+   "ptr": [
+    1323
+   ],
+   "jp": "「ええっ！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000BB4",
+   "ptr": [
+    1358
+   ],
+   "jp": "VC017_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000BC4",
+   "ptr": [
+    1393
+   ],
+   "jp": "「だって今朝八時過ぎにこのベルフローレ・葵が\n　起きたら、もういなかったから！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000C18",
+   "ptr": [
+    1468
+   ],
+   "jp": "VC008_000030",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000C28",
+   "ptr": [
+    1503
+   ],
+   "jp": "「あのー、喜美ちゃん？　また芸名変えたの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000C58",
+   "ptr": [
+    1723
+   ],
+   "jp": "VC022_000050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000C68",
+   "ptr": [
+    1758
+   ],
+   "jp": "「じゃ、トーリは無断遅刻かな…。\n　ま、聖連の暫定支配下にある極東・武蔵の総長は\n　このくらいじゃなきゃね…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000CD8",
+   "ptr": [
+    1773
+   ],
+   "jp": "SE223",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000CE0",
+   "ptr": [
+    1808
+   ],
+   "jp": "M06",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000CE4",
+   "ptr": [
+    1843
+   ],
+   "jp": "VC022_000060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000CF4",
+   "ptr": [
+    1878
+   ],
+   "jp": "「さあ、ちょっと死んだ気でついてきなさい。\n　ルールは簡単。事務所にたどり着くまでに、先生に\n　攻撃を当てることができたら、出席点を五点プラス」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000D84",
+   "ptr": [
+    1893
+   ],
+   "jp": "VC022_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000D94",
+   "ptr": [
+    1928
+   ],
+   "jp": "「――んじゃ、授業開始よ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A000_00_0_00.bin:000DB4",
+   "ptr": [
+    1943
+   ],
+   "jp": "SE215",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

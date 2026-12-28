@@ -1,0 +1,247 @@
+{
+ "sources": [
+  "DATA02.DAT/param_sample03.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/param_sample03.bin:00043C",
+   "ptr": [
+    58
+   ],
+   "jp": "bg_000",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:000444",
+   "ptr": [
+    108
+   ],
+   "jp": "Tn010_00a",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:000450",
+   "ptr": [
+    153
+   ],
+   "jp": "ミト",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:000458",
+   "ptr": [
+    168
+   ],
+   "jp": "現在の鈴さんの服装は……。\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:000474",
+   "ptr": [
+    743
+   ],
+   "jp": "学生ですわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:000480",
+   "ptr": [
+    763
+   ],
+   "jp": "遊び人ですわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:000490",
+   "ptr": [
+    783
+   ],
+   "jp": "白魔術師ですわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:0004A0",
+   "ptr": [
+    803
+   ],
+   "jp": "黒魔術師ですわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:0004B0",
+   "ptr": [
+    823
+   ],
+   "jp": "巫女ですわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:0004BC",
+   "ptr": [
+    843
+   ],
+   "jp": "錬金術士ですわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:0004CC",
+   "ptr": [
+    863
+   ],
+   "jp": "騎士ですわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:0004D8",
+   "ptr": [
+    883
+   ],
+   "jp": "格闘士ですわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:0004E8",
+   "ptr": [
+    903
+   ],
+   "jp": "侍ですわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:0004F4",
+   "ptr": [
+    923
+   ],
+   "jp": "忍者ですわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:000500",
+   "ptr": [
+    943
+   ],
+   "jp": "工士ですわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:00050C",
+   "ptr": [
+    963
+   ],
+   "jp": "私服ですわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:000518",
+   "ptr": [
+    983
+   ],
+   "jp": "水着ですわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:000524",
+   "ptr": [
+    1003
+   ],
+   "jp": "例外1ですわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:000534",
+   "ptr": [
+    1023
+   ],
+   "jp": "例外2ですわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/param_sample03.bin:000544",
+   "ptr": [
+    1043
+   ],
+   "jp": "わかりませんわ\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

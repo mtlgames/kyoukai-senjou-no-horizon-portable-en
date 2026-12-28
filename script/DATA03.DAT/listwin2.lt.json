@@ -1,0 +1,437 @@
+{
+ "sources": [
+  "DATA03.DAT/listwin2.lt"
+ ],
+ "strings": [
+  {
+   "id": "DATA03.DAT/listwin2.lt:000008",
+   "ptr": [],
+   "jp": "エフェクト用",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:000138",
+   "ptr": [],
+   "jp": "エフェクト用|オブジェクト7",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:000268",
+   "ptr": [],
+   "jp": "エフェクト用|オブジェクト1",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:000398",
+   "ptr": [],
+   "jp": "エフェクト用|オブジェクト",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:0004C8",
+   "ptr": [],
+   "jp": "エフェクト用|オブジェクト8",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:0005F8",
+   "ptr": [],
+   "jp": "エフェクト用|オブジェクト6",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:000728",
+   "ptr": [],
+   "jp": "エフェクト用|オブジェクト5",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:000858",
+   "ptr": [],
+   "jp": "エフェクト用|オブジェクト4",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:000988",
+   "ptr": [],
+   "jp": "エフェクト用|オブジェクト3",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:000AB8",
+   "ptr": [],
+   "jp": "エフェクト用|オブジェクト2",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:000BE8",
+   "ptr": [],
+   "jp": "エフェクト用|■3",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:000D18",
+   "ptr": [],
+   "jp": "エフェクト用|■2",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:000E48",
+   "ptr": [],
+   "jp": "エフェクト用|■1",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:000F78",
+   "ptr": [],
+   "jp": "エフェクト用|turn",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:0010A8",
+   "ptr": [],
+   "jp": "エフェクト用|rank",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:0011D8",
+   "ptr": [],
+   "jp": "エフェクト用|effect",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:001308",
+   "ptr": [],
+   "jp": "エフェクト用|▼",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:001438",
+   "ptr": [],
+   "jp": "エフェクト用|▲",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:001568",
+   "ptr": [],
+   "jp": "SKILL用",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:001698",
+   "ptr": [],
+   "jp": "SKILL用|オブジェクト2",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:0017C8",
+   "ptr": [],
+   "jp": "SKILL用|オブジェクト1",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:0018F8",
+   "ptr": [],
+   "jp": "SKILL用|オブジェクト",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:001A28",
+   "ptr": [],
+   "jp": "SKILL用|オブジェクト8",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:001B58",
+   "ptr": [],
+   "jp": "SKILL用|オブジェクト7",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:001C88",
+   "ptr": [],
+   "jp": "SKILL用|オブジェクト6",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:001DB8",
+   "ptr": [],
+   "jp": "SKILL用|オブジェクト5",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:001EE8",
+   "ptr": [],
+   "jp": "SKILL用|オブジェクト4",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:002018",
+   "ptr": [],
+   "jp": "SKILL用|オブジェクト3",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:002148",
+   "ptr": [],
+   "jp": "SKILL用|■3",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:002278",
+   "ptr": [],
+   "jp": "SKILL用|■2",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:0023A8",
+   "ptr": [],
+   "jp": "SKILL用|■1",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:0024D8",
+   "ptr": [],
+   "jp": "SKILL用|mp",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:002608",
+   "ptr": [],
+   "jp": "SKILL用|rank",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:002738",
+   "ptr": [],
+   "jp": "SKILL用|skill",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:002868",
+   "ptr": [],
+   "jp": "SKILL用|▼",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:002998",
+   "ptr": [],
+   "jp": "SKILL用|▲",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:002AC8",
+   "ptr": [],
+   "jp": "スクロールバー",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:0036A8",
+   "ptr": [],
+   "jp": "リーダーアイコン",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:0037D8",
+   "ptr": [],
+   "jp": "リーダーアイコン|オブジェクト",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:003908",
+   "ptr": [],
+   "jp": "名前",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:003A38",
+   "ptr": [],
+   "jp": "状態異常表示",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:003B68",
+   "ptr": [],
+   "jp": "スタイル",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA03.DAT/listwin2.lt:003DC8",
+   "ptr": [],
+   "jp": "顔アイコン",
+   "en": "",
+   "max": 127,
+   "box": "layer",
+   "status": "data",
+   "notes": ""
+  }
+ ]
+}

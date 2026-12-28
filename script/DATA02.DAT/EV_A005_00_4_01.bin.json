@@ -1,0 +1,130 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A005_00_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A005_00_4_01.bin:000234",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_4_01.bin:000238",
+   "ptr": [
+    73
+   ],
+   "jp": "BG02_058",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_4_01.bin:000244",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_4_01.bin:000250",
+   "ptr": [
+    303,
+    503
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_4_01.bin:000260",
+   "ptr": [
+    318
+   ],
+   "jp": "「──と、そんなところでしょうか。\n　昔にこれが言えてれば、と思うのですけどね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_4_01.bin:0002B4",
+   "ptr": [
+    358,
+    393,
+    468
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_4_01.bin:0002BC",
+   "ptr": [
+    373
+   ],
+   "jp": "「それは言いっこ無しですよ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_4_01.bin:0002DC",
+   "ptr": [
+    408
+   ],
+   "jp": "「大体、ミトがそういう割り切り出来ないというのを、\n　トーリ君も解っていた訳ですし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_4_01.bin:000334",
+   "ptr": [
+    483
+   ],
+   "jp": "「……擬音系で相手しなくて良かったですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A005_00_4_01.bin:000360",
+   "ptr": [
+    518
+   ],
+   "jp": "「そ、そっちの判断もありましたわよね！？\n　……我が王、ナイス判断ですわ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

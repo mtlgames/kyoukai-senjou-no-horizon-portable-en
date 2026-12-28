@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0288A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0288A.map:000020",
+   "ptr": [],
+   "jp": "先生、課題が多すぎます",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0288A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで三要先生との交渉です。\\n　課題が減れば自分達にもメリットが\\n　あるかもしれないので頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

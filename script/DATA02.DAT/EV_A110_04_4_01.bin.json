@@ -1,0 +1,178 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_04_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_04_4_01.bin:0002DC",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_04_4_01.bin:0002E0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG01_024",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_04_4_01.bin:0002EC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_04_4_01.bin:0002F8",
+   "ptr": [
+    243,
+    373,
+    523,
+    673
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_04_4_01.bin:000300",
+   "ptr": [
+    258
+   ],
+   "jp": "「──はい、皆さん、\n　御茶と、今回は御菓子もあります。\n　お疲れ様でした」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_04_4_01.bin:00034C",
+   "ptr": [
+    338
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_04_4_01.bin:000354",
+   "ptr": [
+    353
+   ],
+   "jp": "「フフ、でも浅間、いつもアンタ、\n　こういうことやってるの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_04_4_01.bin:000394",
+   "ptr": [
+    388
+   ],
+   "jp": "「いつも、って訳じゃないですけどね。\n　ただ、時候の折には、先々の禊祓もありますので、\n　私が出ることもあります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_04_4_01.bin:000408",
+   "ptr": [
+    468
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_04_4_01.bin:00040C",
+   "ptr": [
+    483
+   ],
+   "jp": "「大変、だ、ね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_04_4_01.bin:000424",
+   "ptr": [
+    538
+   ],
+   "jp": "「まあ、いつものことですから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_04_4_01.bin:000444",
+   "ptr": [
+    618
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_04_4_01.bin:00044C",
+   "ptr": [
+    633
+   ],
+   "jp": "「んー、何だったらそこら、俺達で手伝うか？\n　浅間が茶と菓子用意してくれるし」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_04_4_01.bin:00049C",
+   "ptr": [
+    688
+   ],
+   "jp": "「──い、いや、\n　皆がうちの代表に出るのは何となく危険です！\n　危険！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

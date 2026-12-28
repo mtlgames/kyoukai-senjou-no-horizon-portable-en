@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0233D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0233D.map:000020",
+   "ptr": [],
+   "jp": "反抗的な火ｴﾚﾒﾝﾄに愛の鞭を",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0233D.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで反抗期を迎えた\\n　ファイアーエレメントにちょっとしたお灸です。\\n　大やけどに気をつけて頑張れ」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

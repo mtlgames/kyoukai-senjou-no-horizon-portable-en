@@ -1,0 +1,232 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A109_62_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:000414",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:000418",
+   "ptr": [
+    73
+   ],
+   "jp": "BG20_161",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:000424",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:000430",
+   "ptr": [
+    243,
+    278,
+    493,
+    718,
+    808,
+    948,
+    983
+   ],
+   "jp": "エリザベス",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:00043C",
+   "ptr": [
+    258
+   ],
+   "jp": "「──ま、こんなところか。\n　こちらもしっかりしなければ、\n　今後の世の中は難しそうだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:000494",
+   "ptr": [
+    293
+   ],
+   "jp": "「勉強になったぞ、武蔵。\n　また、気分が向いたら手合わせを願おう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:0004D8",
+   "ptr": [
+    438,
+    548
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:0004E0",
+   "ptr": [
+    453
+   ],
+   "jp": "「で、ええと、そろそろ帰っていいで御座るか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:000510",
+   "ptr": [
+    508
+   ],
+   "jp": "「は？　誰が帰っていいって言った？\n　ちょっと貴様、そこで飛び跳ねてみろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:00055C",
+   "ptr": [
+    563
+   ],
+   "jp": "「な、何か変な方に芸風が行ってるで御座るよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:00058C",
+   "ptr": [
+    683,
+    773,
+    863
+   ],
+   "jp": "メアリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:000594",
+   "ptr": [
+    698
+   ],
+   "jp": "「……じゃあ、私はこれで帰りますね？　エリザベス」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:0005C8",
+   "ptr": [
+    733
+   ],
+   "jp": "「……“花園”は見て行かないのか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:0005F0",
+   "ptr": [
+    788
+   ],
+   "jp": "「入るときに剣で頭をパァンってやるでしょう？\n　あれ、父さんの真似で」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:000638",
+   "ptr": [
+    823
+   ],
+   "jp": "「正純から聞いたな？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:000650",
+   "ptr": [
+    878
+   ],
+   "jp": "「Jud.、──お互い元気で、頑張りましょうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:000680",
+   "ptr": [
+    963
+   ],
+   "jp": "「私はもとよりそのつもりだから──、と……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A109_62_4_01.bin:0006B0",
+   "ptr": [
+    998
+   ],
+   "jp": "「去って行く背を感じさせぬのはいつも通りだな、\n　──姉さん」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

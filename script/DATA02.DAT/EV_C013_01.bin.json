@@ -1,0 +1,165 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C013_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C013_01.bin:0002A8",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_01.bin:0002AC",
+   "ptr": [
+    73
+   ],
+   "jp": "BG05_323",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_01.bin:0002B8",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_01.bin:0002C4",
+   "ptr": [
+    243,
+    393,
+    618
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_01.bin:0002CC",
+   "ptr": [
+    258
+   ],
+   "jp": "「記録確認を見たが、……全くもって、\n　俺は防御が出来ない性格だな。\n　流石に今回は迷惑を掛けた」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_01.bin:000330",
+   "ptr": [
+    338
+   ],
+   "jp": "ネシンバラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_01.bin:00033C",
+   "ptr": [
+    353
+   ],
+   "jp": "「じゃあ、次にああいうのと当たったときは、\n　攻守交えて行くのかい？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_01.bin:000384",
+   "ptr": [
+    408
+   ],
+   "jp": "「いや、性格は直せん。\n　正面から何度もぶつかるまでのこと」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_01.bin:0003C4",
+   "ptr": [
+    488
+   ],
+   "jp": "ナルゼ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_01.bin:0003CC",
+   "ptr": [
+    503
+   ],
+   "jp": "「……誰か、この男に\n　何か言ってやった方がいいんじゃないかしら」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_01.bin:000410",
+   "ptr": [
+    583
+   ],
+   "jp": "ウルキアガ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_01.bin:00041C",
+   "ptr": [
+    598
+   ],
+   "jp": "「まあ三回目には上手くいくからいいのだろう。\n　そのくらいでノリキも構えておけ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C013_01.bin:000470",
+   "ptr": [
+    633
+   ],
+   "jp": "「すまんな。ともあれ、いずれ機会があったら\n　確実に恨み……、じゃない、再戦は果たす。\n　そのつもりだ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

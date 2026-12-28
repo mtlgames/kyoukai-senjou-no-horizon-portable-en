@@ -1,0 +1,321 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C019_10.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:00049C",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:0004A0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG14_378",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:0004AC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:0004B8",
+   "ptr": [
+    303,
+    373,
+    443,
+    478,
+    548,
+    618,
+    688,
+    778,
+    813
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:0004BC",
+   "ptr": [
+    318
+   ],
+   "jp": "「宗茂様、今日もいろいろとお疲れ様でした。\n　奥多摩にて配給を貰って帰りましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:000510",
+   "ptr": [
+    338,
+    408,
+    513,
+    583,
+    653,
+    743,
+    848
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:000518",
+   "ptr": [
+    353
+   ],
+   "jp": "「Jud.、──何だか久しぶりですね、\n　こうして二人で帰るというのも」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:000560",
+   "ptr": [
+    388
+   ],
+   "jp": "「別に、いつも帰りは同じにしてるじゃないですか。\n　何をいきなり」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:0005A4",
+   "ptr": [
+    423
+   ],
+   "jp": "「いえ、単に帰宅はいつも一緒ですが、こうして、\n　帰りに買い物したり配給貰いに行ったりというのは、\n　久しぶりですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:00061C",
+   "ptr": [
+    458
+   ],
+   "jp": "「このところ忙しかったり、\n　いろいろありましたから……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:000658",
+   "ptr": [
+    493
+   ],
+   "jp": "「武蔵に来てから、山行ったり海行ったり、\n　あ、三征西班牙で房栄部長やフローレス様と\n　遭いました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:0006BC",
+   "ptr": [
+    528
+   ],
+   "jp": "「随分といろいろあったものですね。これからもまた、\n　いろいろあるのだと思いますが」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:000714",
+   "ptr": [
+    563
+   ],
+   "jp": "「西国無双への道は遠いですが、\n　一つだけ言えることがあります」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:000758",
+   "ptr": [
+    598
+   ],
+   "jp": "「それは？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:000768",
+   "ptr": [
+    633
+   ],
+   "jp": "「これからもまた、いろいろあって、\n　時折殺気だったりしますが、一息ついたら\n　こうして帰りを一緒にすると言うことです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:0007E0",
+   "ptr": [
+    668
+   ],
+   "jp": "「……誾さん、手を繋ぎましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:000804",
+   "ptr": [
+    703
+   ],
+   "jp": "「重いですよ？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:000818",
+   "ptr": [
+    758
+   ],
+   "jp": "「大丈夫です。花のようなものですから」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:000840",
+   "ptr": [
+    793
+   ],
+   "jp": "「また、どうして宗茂様はそういうことを……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:000870",
+   "ptr": [
+    828
+   ],
+   "jp": "「まあいいでしょう。行きましょう宗茂様。\n　配給所が閉まってしまいます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:0008BC",
+   "ptr": [
+    863
+   ],
+   "jp": "「Jud.、急がなくて済む内に、行きましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:0008E8",
+   "ptr": [
+    1083
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:0008F0",
+   "ptr": [
+    1098
+   ],
+   "jp": "「……泣ける話ですね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:000908",
+   "ptr": [
+    1118
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_10.bin:000918",
+   "ptr": [
+    1133
+   ],
+   "jp": "「というかいつまで見てますの私達！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

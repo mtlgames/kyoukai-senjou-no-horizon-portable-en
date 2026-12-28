@@ -1,0 +1,668 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_76_4_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:000ED0",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:000ED4",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_029",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:000EE0",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:000EEC",
+   "ptr": [
+    308,
+    3013
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:000EF4",
+   "ptr": [
+    323
+   ],
+   "jp": "「思った以上にトーリ君が吹っ飛びましたね……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:000F24",
+   "ptr": [
+    448,
+    3048,
+    3103
+   ],
+   "jp": "ミトツダイラ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:000F34",
+   "ptr": [
+    463
+   ],
+   "jp": "「何だか、我が王がかなり吹っ飛んだ気が……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:000F64",
+   "ptr": [
+    588
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:000F6C",
+   "ptr": [
+    603
+   ],
+   "jp": "「フフ、愚弟ったらくねくねしながら吹っ飛んでって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:000FA0",
+   "ptr": [
+    788,
+    878,
+    948,
+    1158,
+    1348,
+    1438,
+    1758,
+    1898,
+    2028,
+    2408,
+    2518,
+    2803,
+    3258,
+    3678
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:000FAC",
+   "ptr": [
+    803
+   ],
+   "jp": "「Jud.、──充実の結果でしたとも」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:000FD0",
+   "ptr": [
+    843,
+    913,
+    1123,
+    1313,
+    1403,
+    1493,
+    1668,
+    1723,
+    1863,
+    2173,
+    2373,
+    2463,
+    2573,
+    2748,
+    2858,
+    3293,
+    3583,
+    3733
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:000FD8",
+   "ptr": [
+    858
+   ],
+   "jp": "「オメエ、偽物の俺に全く手加減しなくね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:001004",
+   "ptr": [
+    893
+   ],
+   "jp": "「いつも本物相手にどれだけ手加減してないかが\n　解っていただけましたか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:001050",
+   "ptr": [
+    928
+   ],
+   "jp": "「いつものあれ、\n　あんまり偽物相手と変わってなかった\n　気がすんだけど」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:00109C",
+   "ptr": [
+    963
+   ],
+   "jp": "「偽物にはこうです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:0010B4",
+   "ptr": [
+    998,
+    1188,
+    1543,
+    2623
+   ],
+   "jp": "SE021",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:0010BC",
+   "ptr": [
+    1138
+   ],
+   "jp": "「いてえ！　な、何！？　骨に響く！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:0010E4",
+   "ptr": [
+    1173
+   ],
+   "jp": "「本物にはこうです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:0010FC",
+   "ptr": [
+    1328
+   ],
+   "jp": "「いてててて！　な、何だ！？　肉に響く！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:00112C",
+   "ptr": [
+    1363
+   ],
+   "jp": "「どうですか、この使い分け」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:00114C",
+   "ptr": [
+    1418
+   ],
+   "jp": "「あの、基本ダメージは？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:001168",
+   "ptr": [
+    1453
+   ],
+   "jp": "「──同じです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:00117C",
+   "ptr": [
+    1508
+   ],
+   "jp": "「だったらどっちも変わらねえよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:0011A0",
+   "ptr": [
+    1683
+   ],
+   "jp": "「ああんっ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:0011B0",
+   "ptr": [
+    1738
+   ],
+   "jp": "「あっ、ホライゾン、今のハートに来る一撃は……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:0011E4",
+   "ptr": [
+    1773
+   ],
+   "jp": "「Jud.、心臓打ちの一発です。\n　そのとき一瞬鼓動が止まる……！\n　如何でしょうか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:001238",
+   "ptr": [
+    1878
+   ],
+   "jp": "「み・ご・と……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:00124C",
+   "ptr": [
+    1913
+   ],
+   "jp": "「──さあ、次は誰ですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:001268",
+   "ptr": [
+    1993,
+    3393
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:001278",
+   "ptr": [
+    2008
+   ],
+   "jp": "「はいはい、それじゃ授業の続きするわよー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:0012A4",
+   "ptr": [
+    2043
+   ],
+   "jp": "「Jud.、ほら、トーリ様、立ちなさい。\n　平凡な日常が続きます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:0012E4",
+   "ptr": [
+    2188
+   ],
+   "jp": "「いや、何てーか、これが平凡だと、\n　非常時でも対処出来そうな気がするなあ、俺……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:00133C",
+   "ptr": [
+    2388
+   ],
+   "jp": "「……俺、\n　あんなに芸のないやられ方だったかなー……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:001378",
+   "ptr": [
+    2423
+   ],
+   "jp": "「トーリ様、\n　そんなに自分の実力のなさを嘆かなくても」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:0013B4",
+   "ptr": [
+    2478
+   ],
+   "jp": "「待て！　認めてないでちょっとは否定しろよ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:0013E4",
+   "ptr": [
+    2533
+   ],
+   "jp": "「──否定していいんですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:001404",
+   "ptr": [
+    2588
+   ],
+   "jp": "「あ、オメエ、俺の実力を否定する気だな？　その目」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:001438",
+   "ptr": [
+    2763
+   ],
+   "jp": "「いてええええ！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:001450",
+   "ptr": [
+    2818
+   ],
+   "jp": "「全く、どうしてそう人を疑うのですか。\n　用意したネタが使えなくなったではありませんか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:0014AC",
+   "ptr": [
+    2873
+   ],
+   "jp": "「ソレって、俺の言った通りだったって事だよな！？\n　そうだよな！？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:0014F4",
+   "ptr": [
+    3028
+   ],
+   "jp": "「またあの二人は一方的な食い殺され状態で……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:001524",
+   "ptr": [
+    3063
+   ],
+   "jp": "「──でも、これが、\n　私達や我が王が獲得した確かなものですわ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:001568",
+   "ptr": [
+    3118
+   ],
+   "jp": "「遠巻きにしたり、仲に入ったり、そんな日常が\n　平凡に感じられたとき、私達の為したことはちゃんと\n　消化されたことになるんでしょうね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:0015F0",
+   "ptr": [
+    3273
+   ],
+   "jp": "「ではトーリ様、ここに空の皿が二枚あります。\n　──ここから始めましょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:00163C",
+   "ptr": [
+    3308
+   ],
+   "jp": "「何だかよく解らねえけど、\n　……何処まで行くかなあ、コレ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:001680",
+   "ptr": [
+    3408
+   ],
+   "jp": "「はいはい、そういうわけで大罪武装相手って\n　言う貴重な経験だけど、どうだった？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:0016D4",
+   "ptr": [
+    3488
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:0016DC",
+   "ptr": [
+    3503
+   ],
+   "jp": "「大罪武装相手と言うより、\n　一国の総長をぶちのめせる方が貴重な経験な気が\n　するで御座る」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:001738",
+   "ptr": [
+    3598
+   ],
+   "jp": "「ああ、\n　俺もよく考えたら俺をぶちのめせるレアな機会だ！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:001778",
+   "ptr": [
+    3693
+   ],
+   "jp": "「どうですかトーリ様、いい経験だったでしょう」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_76_4_01.bin:0017A8",
+   "ptr": [
+    3748
+   ],
+   "jp": "「……あんまりやらなくても良かったんじゃね？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

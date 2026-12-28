@@ -1,0 +1,141 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A110_05_3_01.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A110_05_3_01.bin:000248",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_05_3_01.bin:00024C",
+   "ptr": [
+    73
+   ],
+   "jp": "BG06_111",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_05_3_01.bin:000258",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_05_3_01.bin:000264",
+   "ptr": [
+    243,
+    278,
+    523
+   ],
+   "jp": "オリオトライ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_05_3_01.bin:000274",
+   "ptr": [
+    258
+   ],
+   "jp": "「はい、よくやったわね。\n　IZUMO側からも感謝の通神文が来てるわ。\n　これで自分達の部隊がどう動くべきか解ったって」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_05_3_01.bin:0002E8",
+   "ptr": [
+    293
+   ],
+   "jp": "「──でも、中で何やってんの？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_05_3_01.bin:00030C",
+   "ptr": [
+    373
+   ],
+   "jp": "ノリキ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_05_3_01.bin:000314",
+   "ptr": [
+    388
+   ],
+   "jp": "「Jud.、立てこもった作業員達が、\n　思い思いに本社に対する鬱憤を」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_05_3_01.bin:000358",
+   "ptr": [
+    468
+   ],
+   "jp": "点蔵",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_05_3_01.bin:000360",
+   "ptr": [
+    483
+   ],
+   "jp": "「ネタだか本気だか解らないのが\n　アレで御座ってなあ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A110_05_3_01.bin:00039C",
+   "ptr": [
+    538
+   ],
+   "jp": "「ああ、ストレス解消現場になってるわけだ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0099C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0099C.map:000020",
+   "ptr": [],
+   "jp": "安芸でクリスマス",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0099C.map:000060",
+   "ptr": [],
+   "jp": "「安芸のクリスマスは星祭りを合わせた\\n　賑やかなものである。\\n　ガリレオが星の運行について、\\n　星祭の舞を重ねて特別授業を開くという」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

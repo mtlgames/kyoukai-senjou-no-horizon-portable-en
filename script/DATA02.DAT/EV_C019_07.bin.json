@@ -1,0 +1,336 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_C019_07.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:000694",
+   "ptr": [
+    43
+   ],
+   "jp": "M13",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:000698",
+   "ptr": [
+    73
+   ],
+   "jp": "BG09_001",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:0006A4",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:0006B0",
+   "ptr": [
+    303,
+    718,
+    788,
+    898,
+    988,
+    1058
+   ],
+   "jp": "宗茂",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:0006B8",
+   "ptr": [
+    318
+   ],
+   "jp": "「誾さん！　山に行きましょう！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:0006DC",
+   "ptr": [
+    338,
+    663,
+    753,
+    823,
+    953,
+    1023,
+    1093,
+    1128
+   ],
+   "jp": "誾",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:0006E0",
+   "ptr": [
+    353
+   ],
+   "jp": "「──駄目です。前に行きました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:000704",
+   "ptr": [
+    453
+   ],
+   "jp": "SE198",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:00070C",
+   "ptr": [
+    503
+   ],
+   "jp": "BG99_002",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:000718",
+   "ptr": [
+    678
+   ],
+   "jp": "「──そういうわけで海にやってきました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:000744",
+   "ptr": [
+    733
+   ],
+   "jp": "「展開早い！　早いですよ誾さん！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:000768",
+   "ptr": [
+    768
+   ],
+   "jp": "「武家の女ですので問題ありません。\n　今回は前回の反省を踏まえ、防水装備です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:0007B8",
+   "ptr": [
+    803
+   ],
+   "jp": "「え？　誾さん、水着は？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:0007D4",
+   "ptr": [
+    838
+   ],
+   "jp": "「──防水装備です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:0007EC",
+   "ptr": [
+    913,
+    968,
+    1398,
+    1453
+   ],
+   "jp": "「…………」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:0007FC",
+   "ptr": [
+    1003
+   ],
+   "jp": "「……防水なんですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:000814",
+   "ptr": [
+    1038
+   ],
+   "jp": "「……防水なのです」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:00082C",
+   "ptr": [
+    1073
+   ],
+   "jp": "「……ひょっとすると私もですか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:000850",
+   "ptr": [
+    1108
+   ],
+   "jp": "「……ええ、昨夜そのように加工しました」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:00087C",
+   "ptr": [
+    1143
+   ],
+   "jp": "「では参りましょう。\n　古式泳法は学んでおりますので大丈夫です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:0008C0",
+   "ptr": [
+    1383,
+    1473
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:0008C8",
+   "ptr": [
+    1438,
+    1508
+   ],
+   "jp": "喜美",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:0008D0",
+   "ptr": [
+    1488
+   ],
+   "jp": "「……そろそろ義腕の重みで沈んで\n　ヤバい頃ですかねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:00090C",
+   "ptr": [
+    1523
+   ],
+   "jp": "「……番屋呼んだ方がいいかしら？\n　それとも救助する？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:000948",
+   "ptr": [
+    1603
+   ],
+   "jp": "アデーレ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_C019_07.bin:000954",
+   "ptr": [
+    1618
+   ],
+   "jp": "「あー、事件に発展すると面倒なので\n　ちょっと行って来ますねー」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

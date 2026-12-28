@@ -1,0 +1,326 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A034_00_1_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:000464",
+   "ptr": [
+    68
+   ],
+   "jp": "ev19_182",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:000470",
+   "ptr": [
+    103
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:00047C",
+   "ptr": [
+    193
+   ],
+   "jp": "ev19_180",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:000488",
+   "ptr": [
+    213
+   ],
+   "jp": "SE226",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:000490",
+   "ptr": [
+    263
+   ],
+   "jp": "VC003_001850",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:0004A0",
+   "ptr": [
+    283,
+    603,
+    743,
+    1013
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:0004A8",
+   "ptr": [
+    298
+   ],
+   "jp": "「何だこのクッションは！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:0004C4",
+   "ptr": [
+    513
+   ],
+   "jp": "VC014_001050",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:0004D4",
+   "ptr": [
+    533,
+    673,
+    793,
+    963,
+    1063
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:0004DC",
+   "ptr": [
+    548
+   ],
+   "jp": "「ああ、よかったです、正純」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:0004FC",
+   "ptr": [
+    583
+   ],
+   "jp": "VC003_001860",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:00050C",
+   "ptr": [
+    618
+   ],
+   "jp": "「浅間！　大丈夫か？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:000524",
+   "ptr": [
+    653
+   ],
+   "jp": "VC014_001060",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:000534",
+   "ptr": [
+    688
+   ],
+   "jp": "「あ、はい、救い出すとき、\n　前に立ってしまったみたいで…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:000574",
+   "ptr": [
+    723
+   ],
+   "jp": "VC003_001870",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:000584",
+   "ptr": [
+    758
+   ],
+   "jp": "「ここは…？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:000594",
+   "ptr": [
+    773
+   ],
+   "jp": "VC014_001070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:0005A4",
+   "ptr": [
+    808
+   ],
+   "jp": "「私が作った結界です」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:0005BC",
+   "ptr": [
+    823
+   ],
+   "jp": "SE065",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:0005C4",
+   "ptr": [
+    888
+   ],
+   "jp": "ev19_185",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:0005D0",
+   "ptr": [
+    943
+   ],
+   "jp": "VC014_001080",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:0005E0",
+   "ptr": [
+    978
+   ],
+   "jp": "「それより、すぐに処置しますね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:000604",
+   "ptr": [
+    993
+   ],
+   "jp": "VC003_001880",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:000614",
+   "ptr": [
+    1028
+   ],
+   "jp": "「あっ…、申し訳ない。私のせいだ…」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:00063C",
+   "ptr": [
+    1043
+   ],
+   "jp": "VC014_001090",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A034_00_1_00.bin:00064C",
+   "ptr": [
+    1078
+   ],
+   "jp": "「でも、怪我をしたことでマウスが救助信号を出し、\n　おかげで正純の位置がわかりました。あとでちゃんと\n　治療して、かわいがってあげてくださいね」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

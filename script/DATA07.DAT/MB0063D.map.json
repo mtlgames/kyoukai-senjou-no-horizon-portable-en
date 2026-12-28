@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MB0063D.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MB0063D.map:000020",
+   "ptr": [],
+   "jp": "IZUMO究極ボス\"地摺朱雀\"",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MB0063D.map:000060",
+   "ptr": [],
+   "jp": "「地摺朱雀の補修が終了した。\\n　補修用のデータがシミュレータに使えるので\\n　IZUMOに登録しておいた。\\n　出来の確認をして欲しい」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

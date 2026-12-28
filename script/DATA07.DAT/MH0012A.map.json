@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MH0012A.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MH0012A.map:000020",
+   "ptr": [],
+   "jp": "武蔵上の体育祭１",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MH0012A.map:000060",
+   "ptr": [],
+   "jp": "「そんなわけで体育祭となりました。\\n　うちの無差別棒倒しは手を出していいので\\n　男子は相手を狩るのを頑張れ。\\n　あ、EXP増量の短期勝負です」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

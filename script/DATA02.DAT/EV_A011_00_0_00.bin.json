@@ -1,0 +1,531 @@
+{
+ "sources": [
+  "DATA02.DAT/EV_A011_00_0_00.bin"
+ ],
+ "strings": [
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:00089C",
+   "ptr": [
+    43
+   ],
+   "jp": "M34",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:0008A0",
+   "ptr": [
+    73
+   ],
+   "jp": "BG12_168",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:0008AC",
+   "ptr": [
+    108
+   ],
+   "jp": "BGframe_01",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:0008B8",
+   "ptr": [
+    298
+   ],
+   "jp": "VC002_000270",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:0008C8",
+   "ptr": [
+    318,
+    418,
+    1298,
+    1768,
+    1838
+   ],
+   "jp": "ホライゾン",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:0008D4",
+   "ptr": [
+    333
+   ],
+   "jp": "「お帰り下さい。\n　ホライゾンは己の存在によって、\n　極東が損なわれるのを避けたいと思います」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000934",
+   "ptr": [
+    348
+   ],
+   "jp": "VC001_001570",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000944",
+   "ptr": [
+    368,
+    573,
+    1718,
+    2143
+   ],
+   "jp": "トーリ",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:00094C",
+   "ptr": [
+    383
+   ],
+   "jp": "「俺が、オマエを失うのが嫌だって、そう言ってもか」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000980",
+   "ptr": [
+    398
+   ],
+   "jp": "VC002_000280",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000990",
+   "ptr": [
+    433
+   ],
+   "jp": "「どうして嫌なのですか？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:0009AC",
+   "ptr": [
+    493
+   ],
+   "jp": "ev12_161",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:0009B8",
+   "ptr": [
+    553
+   ],
+   "jp": "VC001_001580",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:0009C8",
+   "ptr": [
+    588
+   ],
+   "jp": "「……そんなん、\n　俺がオマエのこと、好きだからに決まってんだろ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000A0C",
+   "ptr": [
+    758
+   ],
+   "jp": "ev12_162_1",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000A18",
+   "ptr": [
+    793
+   ],
+   "jp": "ev12_162_2",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000A24",
+   "ptr": [
+    978
+   ],
+   "jp": "VC008_000245",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000A34",
+   "ptr": [
+    998
+   ],
+   "jp": "女性陣",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000A3C",
+   "ptr": [
+    1013
+   ],
+   "jp": "「わあ」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000A48",
+   "ptr": [
+    1278
+   ],
+   "jp": "VC002_000290",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000A58",
+   "ptr": [
+    1313
+   ],
+   "jp": "「Jud.、\n　誠に残念ですが、自動人形であるホライゾンには\n　感情がないので、今の言葉が理解できません」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000AC0",
+   "ptr": [
+    1373
+   ],
+   "jp": "ev12_166",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000ACC",
+   "ptr": [
+    1413
+   ],
+   "jp": "VC016_000420",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000ADC",
+   "ptr": [
+    1433
+   ],
+   "jp": "鈴",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000AE0",
+   "ptr": [
+    1448,
+    1733
+   ],
+   "jp": "「あ……」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000AEC",
+   "ptr": [
+    1463
+   ],
+   "jp": "SE251",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000AF4",
+   "ptr": [
+    1498
+   ],
+   "jp": "VC014_000770",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000B04",
+   "ptr": [
+    1518
+   ],
+   "jp": "浅間",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000B0C",
+   "ptr": [
+    1533
+   ],
+   "jp": "「わああ、鈴さん、\n　ほ、ほら、キレイなクッションですよー？」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000B4C",
+   "ptr": [
+    1548
+   ],
+   "jp": "VC041_000070",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000B5C",
+   "ptr": [
+    1568
+   ],
+   "jp": "御広敷",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000B64",
+   "ptr": [
+    1583
+   ],
+   "jp": "「この期に及んでフラれた！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000B84",
+   "ptr": [
+    1698
+   ],
+   "jp": "VC001_001590",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000B94",
+   "ptr": [
+    1748
+   ],
+   "jp": "VC002_000300",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000BA4",
+   "ptr": [
+    1783
+   ],
+   "jp": "「ホライゾンと貴方は、平行線だと判断できます」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000BD4",
+   "ptr": [
+    1818
+   ],
+   "jp": "VC002_000310",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000BE4",
+   "ptr": [
+    1853
+   ],
+   "jp": "「平行線ですね。\n　だから、ホライゾンは言います。\n　……お帰りください」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000C30",
+   "ptr": [
+    1973
+   ],
+   "jp": "BG12_176",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000C3C",
+   "ptr": [
+    2073
+   ],
+   "jp": "VC003_001340",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000C4C",
+   "ptr": [
+    2093
+   ],
+   "jp": "正純",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000C54",
+   "ptr": [
+    2108
+   ],
+   "jp": "「葵！　諦めるな！！」\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000C6C",
+   "ptr": [
+    2123
+   ],
+   "jp": "VC001_001600",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "data",
+   "notes": ""
+  },
+  {
+   "id": "DATA02.DAT/EV_A011_00_0_00.bin:000C7C",
+   "ptr": [
+    2158
+   ],
+   "jp": "『安心しろセージュン。\n　俺も解った。対論の潰し合いってやつだよな、これ』\n",
+   "en": "",
+   "max": null,
+   "box": "script",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

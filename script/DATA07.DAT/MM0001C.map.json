@@ -1,0 +1,27 @@
+{
+ "sources": [
+  "DATA07.DAT/MM0001C.map"
+ ],
+ "strings": [
+  {
+   "id": "DATA07.DAT/MM0001C.map:000020",
+   "ptr": [],
+   "jp": "オープニング",
+   "en": "",
+   "max": 63,
+   "box": "map-title",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "DATA07.DAT/MM0001C.map:000060",
+   "ptr": [],
+   "jp": "「全ての始まりとして、\\n　体育の授業という名の模擬戦。\\n　その前準備として始まる、\\n　担任オリオトライによる\\n　この世界の現状について。\\n　自分達が何故戦う訓練をするのか。\\n　何のために戦うか。\\n　その根本となる世界を知る」",
+   "en": "",
+   "max": 511,
+   "box": "map-briefing",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}
