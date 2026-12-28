@@ -1,0 +1,11 @@
+# Cold boot, Start skips the logos and the opening movie, Cross on "Press Any Button": ends on the title menu
+# (NEW GAME / LOAD). The smoke run fails on a flat last frame.
+900 -
+6 start
+300 -
+6 start
+300 -
+6 start
+600 -
+6 cross
+300 -
