@@ -4,6 +4,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator: not started. Phase 7 passed 2026-12-29 (check green, smoke boot passed; the party
   menu overflow is fixed, `tools/debug/drawsites.py` finds the draw call of any screen's text).
+- **Phase 7 rework 2026-12-29** after a failed harness review (5 Important, 1 minor, all fixed): `%s` widths come from
+  their real value sets (`tltext.ARGS`), stored rows are checked as stored, squeezed strings must be ASCII, the skill
+  info panel is two rows and squeezed (new site, seen in PPSSPP, as was the `[Low]` heading), and `tools/check.py` now
+  builds a temporary ISO and runs `disccheck.py --fresh` (every byte accounted; Japanese left pinned in
+  `docs/jp-kept.tsv`; refresh with `tools/jpcheck.py ISO PLAIN_ELF --write`, then give new rows a reason).
+- **For phase 8:** skill-use / skill-value cells are centred by the caller, so the squeeze patch misses them
+  ("Combat, Gatheri" clipped; `docs/re/textdraw.md`). About 900 battle lines now break for the widest actor name, so
+  check how they read with short names. `1CXB` reward label call site unidentified. The `%s` value classes of titles,
+  dates and the achievement log are assumptions.
 - **Phase 6 passed again 2026-12-29** after a second failed harness review; its five Important findings are settled.
   `tools/batches.py check` now also fails on a batch without a report, on an unruled Critical or Important finding
   (`tools/review.py gate`; rulings in `docs/review-rulings.tsv`), on one Japanese name with two English wordings in the

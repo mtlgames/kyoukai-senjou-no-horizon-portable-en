@@ -1,0 +1,898 @@
+#where	box or string	count	sha1	reason
+EBOOT.ELF	--- 戦闘終了 ---\n	1	57b4b786f9	debug log message
+EBOOT.ELF	1中	1	d6213dfa1e	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	1前	1	93434d42fc	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	1後	1	b3de39c6b9	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	2中	1	fca9f79b43	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	2前	1	b46977be9e	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	2後	1	8089e00096	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	3中	1	5b76fbcfa3	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	3前	1	476de7a95b	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	3後	1	818934f652	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	AC修正値上昇レベル	1	17f7b26c3c	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	AC修正値基準値	1	f9cf2f5107	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	AGL上限	1	114bdc9b51	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	AGL基準値	1	e66a2c5cfb	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	AGL基準値・最大	1	15dea66c99	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	AGL基準値・最小	1	7ffc67efea	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	AGL増加％	1	b56468fad1	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	AGL賽の目	1	a2bca31a68	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	CHR上限	1	5d4c0926d1	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	CHR基準値	1	777b8fc3a5	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	CHR基準値・最大	1	876f06ea35	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	CHR基準値・最小	1	606231c205	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	CHR増加％	1	81324ac62c	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	CHR賽の目	1	e2b69005f3	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	DEX上限	1	7ad12a946c	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	DEX基準値	1	e1b9080cfc	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	DEX基準値・最大	1	48c8d3f1da	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	DEX基準値・最小	1	80b7cf48b5	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	DEX増加％	1	2b372145de	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	DEX賽の目	1	c45edd8648	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	HP上限	1	6142b8fe17	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	HP基準値	1	32cfe6319b	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	HP基準値・最大	1	edd8ac8cca	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	HP基準値・最小	1	a18cf1a704	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	HP増加％	1	61e9f265fb	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	INT上限	1	de6705f08e	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	INT基準値	1	6d5e0f23af	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	INT基準値・最大	1	b64acf7012	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	INT基準値・最小	1	4ca7c949de	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	INT増加％	1	45232baf30	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	INT賽の目	1	df0a4a449b	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	ITEM用	1	9fd308164c	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	MP上限	1	e8e8de7340	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	MP基準値	1	d3c64559d4	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	MP基準値・最大	1	be1c796081	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	MP基準値・最小	1	ab4ae93f4b	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	MP増加％	1	187a99ff95	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	PIT上限	1	d6590cbd36	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	PIT基準値	1	a78b93ded8	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	PIT基準値・最大	1	6d93fc9f51	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	PIT基準値・最小	1	333319d294	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	PIT増加％	1	d12c9bc012	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	PIT賽の目	1	971891d4bb	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	SKILL用	1	32b94c29a8	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	STR上限	1	7a99d7593d	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	STR基準値	1	c8f9a1f893	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	STR基準値・最大	1	647574b12e	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	STR基準値・最小	1	7d6b1f1ec2	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	STR増加％	1	26166cd43a	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	STR賽の目	1	2e9ee76c6a	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	Tn Xオフセット	1	b9dd887d4c	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	Tn Yオフセット	1	70f6e85bf2	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	Tu Xオフセット	1	a2f1415c83	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	Tu Yオフセット	1	670a2ca186	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	WIS上限	1	9f45b5a92c	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	WIS基準値	1	f2f33ab30f	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	WIS基準値・最大	1	1c24eb61d2	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	WIS基準値・最小	1	a4e62661e0	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	WIS増加％	1	9d9fa39924	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	WIS賽の目	1	83a0b570ef	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	listwin描画	1	a9253f2043	layout/sprite element name, matched against resource files
+EBOOT.ELF	listwin配置	1	79ec7b4619	layout/sprite element name, matched against resource files
+EBOOT.ELF	listwin配置1	1	30d545a68a	layout/sprite element name, matched against resource files
+EBOOT.ELF	listwin配置2	1	b0ddcceb3b	layout/sprite element name, matched against resource files
+EBOOT.ELF	listwin配置3	1	45cf9e6651	layout/sprite element name, matched against resource files
+EBOOT.ELF	その他	1	7c2281ce71	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	アイテムID_01	1	025377faa4	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_02	1	f744771bfd	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_03	1	b478070aaf	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_04	1	4233459564	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_05	1	2fcc40b588	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_06	1	9d1e77f252	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_07	1	c660666119	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_08	1	14cb8f5b07	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_09	1	3ccd8901a1	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_10	1	aa520af54a	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_11	1	1c576ef6b2	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_12	1	30efa9ee21	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_13	1	77fa6ecf4c	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_14	1	ba68f623eb	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_15	1	1c401cbf61	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_16	1	cbd1deea83	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_17	1	fc6e5c94ad	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_18	1	ed49a1d2a2	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_19	1	386707b874	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_20	1	2a6547331f	layout/sprite element name, matched against resource files
+EBOOT.ELF	アイテムID_21	1	e1bb61af95	layout/sprite element name, matched against resource files
+EBOOT.ELF	エフェクト用	1	cb35a722d8	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	カテゴリー	1	dd3cca7f34	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	カテゴリー詳細	1	e5a615a76b	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	キャラクター番号	1	9b6b2f0bbc	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	キャラ番号	1	c9747a51ac	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	サイズ	1	cd33611222	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	スキル0	1	89ed2a26ec	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル1	1	e9ee8fe141	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル10	1	874dc0419e	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル11	1	e7109289e3	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル12	1	29268a85cd	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル13	1	87ab943e5d	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル14	1	583073e720	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル15	1	d42a6259cc	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル16	1	5972a2fea8	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル17	1	ea9e756786	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル18	1	e67b7f3659	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル19	1	18db369a63	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル2	1	38768d2ab9	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル20	1	d91af95ab8	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル21	1	3715ba2972	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル22	1	694c9f04cd	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル23	1	b53b2951e5	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル24	1	f2246d6921	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル25	1	2745149031	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル26	1	90a8c73022	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル27	1	40229ee42a	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル28	1	3e9e44e711	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル29	1	6a3545fe59	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル3	1	671aa3097a	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル30	1	dccf74910f	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル31	1	4363ca9549	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル32	1	f462b6fd57	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル33	1	a83a5db14c	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル34	1	5489013060	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル35	1	68b0c90f4f	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル36	1	5e6c82ed0d	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル37	1	3d4a80123a	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル38	1	8270e3f385	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル39	1	91fff7d76d	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル4	1	aa23d1f55b	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル40	1	d4e2a1c48b	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル41	1	c0ec188d01	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル42	1	50064c548e	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル43	1	41fc683e4f	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル44	1	d0e96b0814	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル45	1	5753f14c58	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル46	1	959c2d97e1	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル47	1	62f6f59777	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル48	1	2e574cd79f	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル49	1	b38ab754bb	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル5	1	67c63882bb	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル50	1	fc30b0775a	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル51	1	082d0adf62	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル52	1	e20d7770f7	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル53	1	c710693f78	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル54	1	baf95c05c4	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル55	1	8aee1217ca	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル56	1	235202209d	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル57	1	6b7d820dd0	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル58	1	f539cce8f2	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル59	1	80e8e425a9	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル6	1	43c9572af7	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル60	1	867eaccb22	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル61	1	38657124e3	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル62	1	68c7b25612	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル63	1	cb0b2bc86b	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル64	1	4adc8b226c	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル65	1	ded96741a5	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル66	1	8cfa4b9a47	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル67	1	7d0343e82f	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル68	1	201e3cf05e	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル69	1	69ee2ccfe3	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル7	1	d4475a72de	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル70	1	483eea198b	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル71	1	80f00b9e03	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル72	1	52ed924faf	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル73	1	1e0ac7a159	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル74	1	f4b7062b90	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル75	1	82a2310ec1	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル76	1	93c70dd6d5	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル77	1	7d001e694e	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル78	1	e336c7c3fa	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル79	1	deabbb0786	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル8	1	74501c84ce	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル80	1	b63ab315ee	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル81	1	2427a693c1	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル82	1	32c760ca1a	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル83	1	dcb0351d8b	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル84	1	72c171e132	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル85	1	b07c8cdbf2	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル86	1	df607bb835	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル87	1	1fe1293d35	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル88	1	546177e274	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル89	1	0b0645ee6b	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル9	1	0bd326335d	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル90	1	a3577717e3	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル91	1	3d7cf2e886	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル92	1	f2abb5dd2d	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル93	1	3d0216717b	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル94	1	1f9121b33a	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル95	1	2a2c960ccf	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル96	1	cf40d28a4a	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル97	1	00f2a921ad	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル98	1	efd544d1af	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル99	1	8d74d1178f	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット0	1	be13d04ba3	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット1	1	3905fa78fd	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット10	1	ef5545eff9	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット11	1	9d7e59cfbe	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット12	1	0e466edc0a	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット13	1	9b54ac1364	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット14	1	a19d9e6086	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット15	1	a5704ba690	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット16	1	998b9ffc2c	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット17	1	1d95dbf9ad	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット18	1	7f60cf1319	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット19	1	1ef73440dd	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット2	1	be6b533277	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット20	1	c59c0a9fb5	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット21	1	141e5e438e	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット22	1	60eb17c060	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット23	1	80ef805b24	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット24	1	a8a8ce071a	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット25	1	54db9587a4	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット26	1	76caaec9bf	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット27	1	d13deecb72	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット28	1	94a9b43b4a	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット29	1	54a5f7657d	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット3	1	05f8f2a22c	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット4	1	90d9237d56	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット5	1	2949b7ca01	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット6	1	2466c2731c	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット7	1	391e9392bd	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット8	1	658b03902a	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキルセット9	1	0a61b5c0b3	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル名	1	ed19e903d5	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル種類	1	1866315ce5	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル１	1	61038ac869	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル１０	1	4276a579e2	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル２	1	b97e546096	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル３	1	c3465f1e10	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル４	1	8c344e2d99	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル５	1	bbc5f29df8	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル６	1	8c450e1de8	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル７	1	303a75c4eb	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル８	1	489724cad3	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スキル９	1	5decc005be	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	スクロールバー	2	607ceec6fe	layout/sprite element name, matched against resource files
+EBOOT.ELF	スタイル	1	ccc33c6323	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	ターン内容	1	753a635bce	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	ターン拾	1	914c659b09	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	ドロップさせる敵・地形・拠点	1	5a105572e0	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	ファィル名	1	0fd0b3669d	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	プレイヤーキャラ	1	5d3f0c7f14	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	プレート下地	1	7aa606aaf1	layout/sprite element name, matched against resource files
+EBOOT.ELF	ヘルパーキャラ	1	8b4b8f5336	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	ベーシック型	1	12d9c68637	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	ベースとなる武器防具ID	1	50f8f7fb11	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	ホルダー	1	d624403fc4	layout/sprite element name, matched against resource files
+EBOOT.ELF	ミッションランク	1	ed3277d40e	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	ランク	3	fc9445d1c9	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	リーダーアイコン	1	285b5c78e5	layout/sprite element name, matched against resource files
+EBOOT.ELF	レア度	1	df1a1e98ca	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	レベル	1	001bb77928	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	三征西班牙	1	519b7cf7f3	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	上位	1	310b2e0a05	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	下位	1	432bfef9b7	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	下地_選択不可	1	b9ea82e3e2	layout/sprite element name, matched against resource files
+EBOOT.ELF	下地_選択不可ハイライト	1	5a07a71c1a	layout/sprite element name, matched against resource files
+EBOOT.ELF	下地_選択可	1	9abfbcbc1f	layout/sprite element name, matched against resource files
+EBOOT.ELF	下地_選択可ハイライト	1	510ad00fad	layout/sprite element name, matched against resource files
+EBOOT.ELF	下地_選択可選択済み	1	4b85048732	layout/sprite element name, matched against resource files
+EBOOT.ELF	中	1	0869071c92	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	中位	1	784d9ab71a	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	他	1	e31b569a0f	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	侍	1	24b9e7269b	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	価格	1	23577d6abd	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補１	1	23d317c912	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補１０	1	3d72e26555	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補１１	1	d5fccac916	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補１２	1	ba0c731b17	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補１３	1	dee8b93ae7	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補１４	1	91ca4ffb3d	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補１５	1	821ff8a4bd	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補１６	1	4c6256d81c	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補１７	1	20b49c75c0	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補１８	1	aa766d595b	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補１９	1	60e9674500	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補２	1	fee1815966	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補２０	1	debaf5a346	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補２１	1	185e10abf5	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補３	1	b71300a5c6	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補４	1	b9936c797a	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補５	1	7e61767cbb	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補６	1	99cb8ed069	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補７	1	fc06c7606f	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補８	1	72e53acad6	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	出現候補９	1	7d580b434c	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	分子壱	1	fd28bf0a07	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	分子拾	1	e0146432bc	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	分母壱	1	2876e3f154	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	分母拾	1	a827172b62	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	名前	1	d54d12f95c	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	名称（表示）	1	4903a04768	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	売却不可	1	695d9a728a	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	売却価格	1	00ee13acc2	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	大	1	0889c34972	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	女	1	26bc84961c	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	学生	1	b76783d38c	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	小	1	922517cc73	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	工士	1	bb098e3db4	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	巫女	1	553005bb26	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	強制終了命令受信\n	1	3d02d198e4	debug log message
+EBOOT.ELF	役職１	1	c0839a3f03	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	役職２	1	f8757daaab	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験倍率・侍	1	9e0992872b	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験倍率・学生	1	6ed5ae80a5	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験倍率・工士	1	cdcd09a0bb	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験倍率・巫女	1	f93c88d9c3	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験倍率・忍者	1	6971fda63e	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験倍率・格闘士	1	465ff3505c	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験倍率・白魔術師	1	bb5653cb1d	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験倍率・遊び人	1	e72f87629c	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験倍率・錬金術士	1	a976044cb8	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験倍率・騎士	1	26f95b7676	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験倍率・黒魔術師	1	cd1df7eeb9	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験基準値・侍	1	10893bb9e1	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験基準値・学生	1	1bdd864d62	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験基準値・工士	1	7850f6822b	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験基準値・巫女	1	690e39e1df	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験基準値・忍者	1	7e69022b79	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験基準値・格闘士	1	715e819b15	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験基準値・白魔術師	1	b970518ab6	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験基準値・遊び人	1	71855c1bca	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験基準値・錬金術士	1	438d07e7dd	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験基準値・騎士	1	e82b615347	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	必要経験基準値・黒魔術師	1	e291033bb2	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	忍者	1	c00bcea479	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	性別	1	736c0a2480	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	成長しない	1	7fecff10f7	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	成長テーブル	1	a39bb173e3	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	所属エンブレム	1	dd2f85a77b	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	技NAME__font	1	cd48ea817f	layout/sprite element name, matched against resource files
+EBOOT.ELF	攻撃回数上昇レベル	1	fb1b55721c	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	攻撃回数上昇基準値	1	574db37d92	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	敵	1	b0af5773fc	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	敵ACTIVE1	1	7a2f8a3d9d	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	敵ATKDEF	1	b12e6b69ec	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	敵EMBLEM	1	a0373edeae	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	敵HP_bar	1	50d9137b62	layout/sprite element name, matched against resource files
+EBOOT.ELF	敵HP_num	1	29dd7c2f9e	layout/sprite element name, matched against resource files
+EBOOT.ELF	敵MP_bar	1	f9ac52fe2d	layout/sprite element name, matched against resource files
+EBOOT.ELF	敵MP_num	1	ffa1dfa774	layout/sprite element name, matched against resource files
+EBOOT.ELF	敵NAME_font	1	0c64b6bb77	layout/sprite element name, matched against resource files
+EBOOT.ELF	敵NEXT1_SML	1	b1e0335fa5	layout/sprite element name, matched against resource files
+EBOOT.ELF	敵NEXT1_face	1	b91b4cc4ac	layout/sprite element name, matched against resource files
+EBOOT.ELF	敵NEXT1_turn	1	9d1a24a189	layout/sprite element name, matched against resource files
+EBOOT.ELF	敵NEXT2_SML	1	1271d59b0b	layout/sprite element name, matched against resource files
+EBOOT.ELF	敵NEXT2_face	1	44cf6a68c3	layout/sprite element name, matched against resource files
+EBOOT.ELF	敵NEXT2_turn	1	d15aba67ad	layout/sprite element name, matched against resource files
+EBOOT.ELF	敵NOW_SML	1	4f8e2ea876	layout/sprite element name, matched against resource files
+EBOOT.ELF	敵NOW_face	1	b27f699753	layout/sprite element name, matched against resource files
+EBOOT.ELF	敵NOW_turn	1	12f0125345	layout/sprite element name, matched against resource files
+EBOOT.ELF	敵STYLE_font	1	d0f9701efe	layout/sprite element name, matched against resource files
+EBOOT.ELF	敵キャラ	1	208ebc6377	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	文字	1	f4d3dab8e0	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	最上位	1	5df2bf5653	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	服番号	1	f67826c55e	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	枠	1	61bf2700ce	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	格闘士	1	cfb9daca0e	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	極東武蔵	1	0df4500dd7	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	汎用	1	c61e86783e	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	無し	1	583066c0e6	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	状態異常表示	1	8996e26850	layout/sprite element name, matched against resource files
+EBOOT.ELF	男	1	51625d909c	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	白魔術師	1	bb62b36e74	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	種別	1	f24d326bee	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	箱	1	bf90ebfdc9	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	経験値基準値	1	697db7d2b1	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	経験値成長テーブル	1	6fd5a0731e	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	職業	1	af620971a1	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	肉体型	1	0e6f65f6bf	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	自ACTIVE1	1	46356e0f88	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	自ATKDEF	1	6ac108a618	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	自EMBLEM	1	ec811bcd25	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	自HP_bar	1	7e2d802b6a	layout/sprite element name, matched against resource files
+EBOOT.ELF	自HP_num	1	a51ad052d2	layout/sprite element name, matched against resource files
+EBOOT.ELF	自MP_bar	1	00b120a169	layout/sprite element name, matched against resource files
+EBOOT.ELF	自MP_num	1	2b2697a065	layout/sprite element name, matched against resource files
+EBOOT.ELF	自NAME_font	1	5ab59ef455	layout/sprite element name, matched against resource files
+EBOOT.ELF	自NEXT1_SML	1	7740bd89c1	layout/sprite element name, matched against resource files
+EBOOT.ELF	自NEXT1_face	1	a210f3d5ac	layout/sprite element name, matched against resource files
+EBOOT.ELF	自NEXT1_turn	1	6fb72e09e0	layout/sprite element name, matched against resource files
+EBOOT.ELF	自NEXT2_SML	1	ba7f00cd18	layout/sprite element name, matched against resource files
+EBOOT.ELF	自NEXT2_face	1	44670c5af0	layout/sprite element name, matched against resource files
+EBOOT.ELF	自NEXT2_turn	1	bcd788fed3	layout/sprite element name, matched against resource files
+EBOOT.ELF	自NOW_SML	1	5ea4060a32	layout/sprite element name, matched against resource files
+EBOOT.ELF	自NOW_face	1	73e2fc0564	layout/sprite element name, matched against resource files
+EBOOT.ELF	自NOW_turn	1	734f369873	layout/sprite element name, matched against resource files
+EBOOT.ELF	自STYLE_font	1	4e058c1cc9	layout/sprite element name, matched against resource files
+EBOOT.ELF	艦	1	9ce39150cd	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	英国	1	ec90e84c8f	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	表示名（全角15文字まで）	1	980882d90b	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	説明用文面	1	31e91c9a4b	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	識別番号	1	5d19147a4b	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	販売カテゴリー	1	d73f5a5bf8	CSVB column or parameter name the executable looks records up by
+EBOOT.ELF	遊び人	1	a3dcadd464	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	錬金術士	1	883877925b	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	非売品	1	b6a4785b36	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	頭脳型	1	8d880b73be	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	顔アイコン	1	c0aa584011	layout/sprite element name, matched against resource files
+EBOOT.ELF	騎士	1	8a1416ba3f	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	黒魔術師	1	d51ba9b3d7	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
+EBOOT.ELF	ｴｮ\n	1	723a9eb81d	binary table bytes that decode as half-width kana, not text
+EBOOT.ELF	ｴﾂYou cannot take any more missions today.\nCome back tomorrow.	1	e385b85e79	translated English after two bytes of a neighbouring table
+EBOOT.ELF	ｼｬ\n	1	4ae0416b9d	binary table bytes that decode as half-width kana, not text
+EBOOT.ELF	ﾀｲ\n	1	b240052425	binary table bytes that decode as half-width kana, not text
+EBOOT.ELF	ﾀﾛ\n	1	0d2fb55d73	binary table bytes that decode as half-width kana, not text
+EBOOT.ELF	ﾄｯ\n	1	56a8a14d6a	binary table bytes that decode as half-width kana, not text
+EBOOT.ELF	ﾌｳ\n	1	67060c886a	binary table bytes that decode as half-width kana, not text
+EBOOT.ELF	ﾔｷ\n	1	f2146d3746	binary table bytes that decode as half-width kana, not text
+EBOOT.ELF	ﾔﾂ	1	f2ba59ad1a	binary table bytes that decode as half-width kana, not text
+EBOOT.ELF	ﾘﾇｶ･｡ｲﾃﾔ	1	697bd9d96b	binary table bytes that decode as half-width kana, not text
+data	animation-comment	71511	bb51b79280	animation authoring comments
+data	character	84	9510113eae	chara.lst member labels, not drawn (not in marker.catalogue)
+data	comment	29	2571dfdc5f	// comments in text tables
+data	effect	98	48cdada7ad	effect names in .tfl files, resource keys
+data	enemy.0	1	32197f8748	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.1	4	57910559be	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.11	1	12d81a7d6b	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.15	1	8cb3750b16	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.16	1	797872e6e6	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.17	1	df9076a3db	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.18	1	426bd1bd65	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.19	1	bd7b60b998	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.2	1	2e4c65201d	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.20	1	ea098b49a7	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.21	1	531069937f	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.23	1	34a4650ab8	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.24	4	aeda6156ec	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.25	1	8d7e2f530d	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.26	4	975cf0b998	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.28	1	264452b7b2	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.29	1	a3183d8b23	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.3	1	80dd9e13a8	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.30	1	65daefbadf	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.31	1	89988de7ee	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.33	1	9bf73992dd	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.34	1	4487a0da74	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.35	1	ee173dcc36	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.36	1	62d00cd2e6	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.42	1	3bc0089b7d	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.5	1	da61e503bb	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	enemy.6	1	46ad64b59f	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item.10	4	f1e2bc494a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item.11	1	8cae32a81e	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item.12	347	343f0f8ffa	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item.13	1	748fe4dd3a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item.14	364	d000797304	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item.18	367	822f35565b	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item.3	1	1061d3416e	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item.4	377	51760da4af	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item.5	1	eb5ea3fae0	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item.6	380	b2d2e50bcf	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item.7	380	023d5b74d9	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item.8	12	deffa6f071	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item.9	355	54de459e18	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item_supplies.2	1	617aac8cd0	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item_supplies.3	50	d0e1339abc	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item_supplies.4	10	28bc3c577a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item_supplies.5	1	7252d726fe	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item_supplies.6	1	63e29f9728	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item_supplies.7	1	aedcf655b2	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	item_supplies.8	41	342be2f2c3	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	layer	637	b7f3f337a3	layout element names in .lt files, resource keys
+data	param_armor.0	2	888135b332	header/parameter-name cells used for lookup, never drawn
+data	param_armor.1	2	c9435d0adf	header/parameter-name cells used for lookup, never drawn
+data	param_armor.10	2	2c3305a28d	header/parameter-name cells used for lookup, never drawn
+data	param_armor.11	2	7d2013e2ed	header/parameter-name cells used for lookup, never drawn
+data	param_armor.12	2	e35d20d3ee	header/parameter-name cells used for lookup, never drawn
+data	param_armor.13	2	96d462ee94	header/parameter-name cells used for lookup, never drawn
+data	param_armor.14	2	eee991dca4	header/parameter-name cells used for lookup, never drawn
+data	param_armor.15	2	8410c4d3e1	header/parameter-name cells used for lookup, never drawn
+data	param_armor.16	2	84f7932115	header/parameter-name cells used for lookup, never drawn
+data	param_armor.17	2	0e48ad0918	header/parameter-name cells used for lookup, never drawn
+data	param_armor.18	2	7bcc0bb33a	header/parameter-name cells used for lookup, never drawn
+data	param_armor.19	2	6107011112	header/parameter-name cells used for lookup, never drawn
+data	param_armor.2	2	3adc98f60c	header/parameter-name cells used for lookup, never drawn
+data	param_armor.20	2	3fa4edd04e	header/parameter-name cells used for lookup, never drawn
+data	param_armor.21	2	d379d3024a	header/parameter-name cells used for lookup, never drawn
+data	param_armor.22	2	207b5bbef7	header/parameter-name cells used for lookup, never drawn
+data	param_armor.23	2	0caf2dac45	header/parameter-name cells used for lookup, never drawn
+data	param_armor.24	2	042d586661	header/parameter-name cells used for lookup, never drawn
+data	param_armor.25	2	abc6434cbe	header/parameter-name cells used for lookup, never drawn
+data	param_armor.26	2	986a1fc7d1	header/parameter-name cells used for lookup, never drawn
+data	param_armor.27	2	c23cae5f18	header/parameter-name cells used for lookup, never drawn
+data	param_armor.28	2	c70659a3c8	header/parameter-name cells used for lookup, never drawn
+data	param_armor.29	2	1867c26408	header/parameter-name cells used for lookup, never drawn
+data	param_armor.3	2	884f1f1074	header/parameter-name cells used for lookup, never drawn
+data	param_armor.30	2	bbe8694a84	header/parameter-name cells used for lookup, never drawn
+data	param_armor.31	2	bcd868f9a2	header/parameter-name cells used for lookup, never drawn
+data	param_armor.32	2	fea46b27f0	header/parameter-name cells used for lookup, never drawn
+data	param_armor.4	2	59cd2ac7a3	header/parameter-name cells used for lookup, never drawn
+data	param_armor.5	2	0c41f1ca17	header/parameter-name cells used for lookup, never drawn
+data	param_armor.6	2	c4aa89d249	header/parameter-name cells used for lookup, never drawn
+data	param_armor.7	2	44e833583a	header/parameter-name cells used for lookup, never drawn
+data	param_armor.8	2	bbe30c5f06	header/parameter-name cells used for lookup, never drawn
+data	param_armor.9	2	6405bbbad9	header/parameter-name cells used for lookup, never drawn
+data	param_arms.0	2	9044123d79	header/parameter-name cells used for lookup, never drawn
+data	param_arms.1	2	6efd7c0f59	header/parameter-name cells used for lookup, never drawn
+data	param_arms.10	2	45b242f9b3	header/parameter-name cells used for lookup, never drawn
+data	param_arms.11	2	f4ccbe5e1c	header/parameter-name cells used for lookup, never drawn
+data	param_arms.12	2	9add762dcc	header/parameter-name cells used for lookup, never drawn
+data	param_arms.13	2	360c67d85a	header/parameter-name cells used for lookup, never drawn
+data	param_arms.14	2	0299dc8ba6	header/parameter-name cells used for lookup, never drawn
+data	param_arms.15	2	4e077abe51	header/parameter-name cells used for lookup, never drawn
+data	param_arms.16	2	08ca401ff0	header/parameter-name cells used for lookup, never drawn
+data	param_arms.17	2	232cdda284	header/parameter-name cells used for lookup, never drawn
+data	param_arms.18	2	3d32f5af66	header/parameter-name cells used for lookup, never drawn
+data	param_arms.19	2	9d97627480	header/parameter-name cells used for lookup, never drawn
+data	param_arms.2	2	8190532d55	header/parameter-name cells used for lookup, never drawn
+data	param_arms.20	2	027e34de95	header/parameter-name cells used for lookup, never drawn
+data	param_arms.21	2	c909193752	header/parameter-name cells used for lookup, never drawn
+data	param_arms.22	2	8f3019b739	header/parameter-name cells used for lookup, never drawn
+data	param_arms.23	2	eb28f85e6a	header/parameter-name cells used for lookup, never drawn
+data	param_arms.24	2	b0773dc3e7	header/parameter-name cells used for lookup, never drawn
+data	param_arms.25	2	0da9623913	header/parameter-name cells used for lookup, never drawn
+data	param_arms.26	2	91a0030e96	header/parameter-name cells used for lookup, never drawn
+data	param_arms.27	2	367870b1c4	header/parameter-name cells used for lookup, never drawn
+data	param_arms.28	2	a984dbb48f	header/parameter-name cells used for lookup, never drawn
+data	param_arms.29	2	16378bcb71	header/parameter-name cells used for lookup, never drawn
+data	param_arms.3	2	2caefed5de	header/parameter-name cells used for lookup, never drawn
+data	param_arms.30	2	5e70119043	header/parameter-name cells used for lookup, never drawn
+data	param_arms.31	2	e2c6c86809	header/parameter-name cells used for lookup, never drawn
+data	param_arms.32	2	b466deaae3	header/parameter-name cells used for lookup, never drawn
+data	param_arms.4	2	10db97110a	header/parameter-name cells used for lookup, never drawn
+data	param_arms.5	2	26b83674ba	header/parameter-name cells used for lookup, never drawn
+data	param_arms.6	2	8393ed11d5	header/parameter-name cells used for lookup, never drawn
+data	param_arms.7	2	ffc0e8ac2e	header/parameter-name cells used for lookup, never drawn
+data	param_arms.8	2	ad9d2f27ec	header/parameter-name cells used for lookup, never drawn
+data	param_arms.9	2	b8e2c000b9	header/parameter-name cells used for lookup, never drawn
+data	param_enemy.0	2	4b5f3ab2b6	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.1	2054	519bc95a5e	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.10	2	cb51ff48bf	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.11	2	7b483fe798	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.12	2	e11ef0f889	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.13	2	2605e67172	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.14	2	d7863b2726	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.15	2	60eebf7077	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.16	2	889581af95	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.17	2	ec98fafb02	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.18	2	4c3ccedf04	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.19	2	76b39be6c7	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.2	2	49e4097d8a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.29	2	d61bec603f	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.3	2	7c7bd16c24	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.4	2054	3c46446e62	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.5	2012	d7aa557340	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.6	2054	8570d3f3b0	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.8	2	2865386536	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy.9	2	c9b5ea60fe	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.0	82	969160af15	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.1	2	e7048819a0	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.10	2	c250af3fbb	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.11	2	476ba190f1	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.12	2	21d0c78ba7	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.13	2	313da65102	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.14	2	7dd0d11541	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.16	2	39a274f0ee	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.17	2	6346793971	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.18	2	07abcda91b	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.19	2	7b12c2660b	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.2	4	c94ecd1224	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.20	2	e8ef096009	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.21	2	f9b6c885ce	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.22	2	5d5cd5b5e6	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.25	4	81f176e241	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.4	2	345823a412	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.5	2	9e3560f80c	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.6	2	6761cf8b3d	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.7	2	8d87998604	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.8	2	5235c03fdf	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_enemy_grow_table.9	2	3927e19633	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.0	2	325691c43a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.1	2	6ad8fa9592	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.10	2	81dccec316	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.11	2	e32fdba5ec	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.12	2	a9ef398722	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.13	2	5dded9dcad	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.14	2	e5564126f7	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.15	2	7c24d39d9b	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.17	2	ae7f9d3d93	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.18	2	adfd387cda	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.19	2	f18652c103	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.2	70	b0e3a0ea6f	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.20	2	315dd579dd	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.22	2	a6956ad175	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.23	2	024e893c9f	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.24	2	019f84c371	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.25	2	e0dc746eee	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.27	2	c158b30fb1	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.28	2	4699366b74	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.29	2	e49283614b	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.3	2	1c9886c945	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.30	2	e17310fcf0	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.32	2	2d4caeff27	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.33	2	7d29852498	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.34	2	f69428ae21	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.35	2	4afd543cd3	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.37	2	71850af65b	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.38	2	788c9c439e	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.39	2	7c73fb883b	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.4	86	f23d3bd675	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.40	2	22b8916bca	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.42	2	3238837c4d	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.43	2	f8d26fe769	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.44	2	ab0a3f4672	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.45	2	37c7f8368b	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.47	2	5915cace8a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.48	2	dded0cde41	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.49	2	496f3bb898	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.5	84	0ac4252539	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.50	2	c3f3f07e65	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.52	4	f1a3d9d8db	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.6	84	f960d7320d	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.7	84	f6429fe9b9	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.8	6	8174b1b533	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player.9	86	1c1102f991	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.0	10	489f5f40a4	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.1	2	47783c1f0c	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.10	2	d97fa9c327	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.11	2	2b5f33a5e8	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.13	2	62cf70ea27	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.14	2	475e413169	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.15	2	81fdaa912b	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.16	2	147d894318	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.17	2	c1e454617d	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.18	2	d486a95e6d	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.19	2	f857c5a1b3	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.2	2	62b728fa24	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.20	2	eb106e4201	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.21	2	46754352be	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.22	2	4e4511c47f	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.23	2	452bb41097	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.26	8	843015d3e7	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.3	2	164242563c	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.4	2	75d9a09eb1	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.5	2	1055dc1810	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.6	2	330eb028de	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.7	2	070209ff13	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.8	2	773f244b40	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_player_exp_table.9	2	2008b19b9d	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_style_status.0	24	269af0d605	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_style_status.10	2	d733240dab	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	param_style_status.12	20	99ef4140a1	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.10	2	0e537bd795	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.11	2	ccd0f67c35	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.12	2	0f5e3ff46a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.13	2	60d6c3df70	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.14	2	26eb3efcf8	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.15	2	93e179ce53	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.16	2	c0903ba902	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.17	2	c23a33c193	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.18	2	f0baa1d01b	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.19	2	22bd70d9bd	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.2	2042	ac6505e802	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.20	2	cfa1f67175	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.21	2	503a557e66	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.22	2	8374af00af	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.23	2	cebf92a639	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.24	2	2ecc2e4aba	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.25	2	6649d03745	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.3	2042	5abfa69d21	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.4	2	de01e313ee	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.5	2	25cfc36e1a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.6	2	64665f564c	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.7	2	8f2181be8e	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.8	2	5fcf503840	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_enemy.9	2	075e97a0be	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.10	2	ff3822bf9b	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.11	2	3a8e3b4f4f	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.12	2	795866ca32	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.13	2	199b858913	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.14	2	240fb7a7f8	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.15	2	f6148b9ded	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.16	2	7ee13fbf6c	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.17	2	056668cc48	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.18	2	cf094cdff8	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.19	2	508dc11b78	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.2	194	4c58c14cb5	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.20	2	b00d29a7b7	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.21	2	7a372d9300	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.22	2	a11f66bbd0	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.23	2	a42e52a24a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.24	2	9fbedb9672	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.25	2	3d71cb879e	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.3	194	f1bc6d2cf9	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.4	2	a65b864f96	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.5	2	9a7d5a8cb9	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.6	2	6d9f555af3	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.7	2	23be2059a8	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.8	2	e687e2dd6b	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_land.9	2	e436f08bab	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.10	2	d00097dd4f	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.11	2	fb09ce1bbe	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.12	2	e215a889a0	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.13	2	b9b8d90e82	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.14	2	ca360edfcb	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.15	2	72575fc148	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.16	2	dfa2f424b9	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.17	2	d3173c83c8	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.18	2	c4830de565	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.19	2	494d1586bb	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.2	50	bce3456038	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.20	2	0ec53bf698	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.21	2	102182d36d	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.22	2	e2ca17cb3d	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.23	2	95b5766e25	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.24	2	c31be6dc2d	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.25	2	f222bffc19	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.3	56	ad9561c091	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.4	2	1f802487f1	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.5	2	2a87b619aa	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.6	2	cae3fabcc7	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.7	2	1688bd6e9c	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.8	2	e5b77d58fb	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_drop_place.9	2	15d8327833	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.1	2	9520d622f2	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.10	2	9995d9fd60	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.11	2	defa2b949e	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.12	2	6367e3ffd0	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.13	2	797c2b58e3	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.14	2	e377e046e8	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.15	2	aa35979747	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.16	2	8ec14e1eba	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.17	2	6a4f6b6a65	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.18	2	3620228798	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.19	2	b0414588d5	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.2	2	226c043d45	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.20	2	52b803ef06	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.21	2	fe85232ac9	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.22	2	5001ba3807	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.23	2	6b7b8481c1	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.24	2	2294027b24	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.25	2	848a3f3a78	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.26	2	56c5eba07c	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.27	2	81882c6dd0	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.28	2	8786120b12	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.3	1596	b06892a228	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.4	526	eb4e51f6e2	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.5	1574	38d4069384	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.6	1442	022f7d4a5c	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.7	2	3469f83f93	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.8	2	e5ffab5384	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_enemy.9	2	dc41b383ff	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.1	2	5d39ba64cc	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.10	2	1f4a05a425	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.11	2	3ede02cc8a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.12	2	81dc00ec06	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.13	2	b3da5abecc	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.14	2	e06708b341	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.15	2	58db7eefe2	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.16	2	5f13334356	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.17	2	13c2dafacb	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.18	2	82a2626a71	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.19	2	1abd3833e0	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.2	2	37dbf366d0	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.20	2	3fffb14301	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.21	2	0405a68e95	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.22	2	16d44ba162	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.23	2	6497da922a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.24	2	95ef3a1bd8	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.25	2	0de286db6a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.26	2	ffc8a59123	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.27	2	48dc8a1eac	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.28	2	19d198e067	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.3	122	0ba0123c35	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.4	30	263ae0efbb	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.5	122	643906dd49	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.6	122	20375d33f8	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.7	2	8ff37e8924	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.8	2	470b83dfd8	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	random_trap.9	2	f9a51684be	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	script	25	1097fc92c5	[モブ夫]/[モブ子] are name codes the engine replaces; ループカウンター is a script variable
+data	skill	2718	42c3f5338a	orphan strings in skill.dat: no pointer reaches them
+data	skill_chara_init.0	1	6cabb26a44	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.1	33	d736ad7ab8	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.10	1	a35609faf0	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.100	1	ba02fd2e3c	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.101	1	e06d3d38d1	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.102	1	640be216f9	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.11	1	f678a82619	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.12	1	784bcacf91	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.13	1	bf74017a35	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.14	1	a2460440f8	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.15	1	bdb1175c1a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.16	1	85da7a66ed	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.17	1	f4645087cd	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.18	1	263b1aaedc	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.19	1	3f0238f67a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.20	1	8433357b4c	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.21	1	ca0e3939ba	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.22	1	346f1b4440	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.23	1	47d48bd52e	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.24	1	c40d5f7ae6	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.25	1	56d00b924d	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.26	1	162efab6b1	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.27	1	31996a5c60	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.28	1	4e32e43a7e	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.29	1	874bac45bf	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.3	1	ee73c094e5	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.30	1	699f8d7865	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.31	1	d02490cd6c	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.32	1	85303424c3	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.33	1	3bd992e2e0	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.34	1	3cef520726	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.35	1	73cb8f304e	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.36	1	1527dc8fa4	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.37	1	c3be4b0e4e	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.38	1	19c23e703a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.39	1	1bf4795d65	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.4	1	5003223e5e	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.40	1	89b540d659	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.41	1	4092adac5e	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.42	1	9eda620721	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.43	1	e6ccbe304b	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.44	1	69432554bb	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.45	1	cae565ba75	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.46	1	23e1649099	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.47	1	6faaa2f591	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.48	1	b3d04fcda6	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.49	1	8174bdebb4	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.5	1	09aa083e16	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.50	1	2fedbfcad6	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.51	1	a96f72847a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.52	1	3c0118d2fd	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.53	1	0b58e63b46	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.54	1	44506370ec	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.55	1	8e0c0139d7	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.56	1	7d75a01dce	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.57	1	d1af08e4ed	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.58	1	fe78e2ddc3	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.59	1	e348e26ea3	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.6	1	4b91247604	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.60	1	9cd3e3c429	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.61	1	23803b1037	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.62	1	2b5c9050d7	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.63	1	5fc62827c4	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.64	1	f72a77cddf	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.65	1	625089f001	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.66	1	f72d3dad75	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.67	1	d9d6814e1e	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.68	1	5b76bad8dc	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.69	1	84a26e321a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.7	1	9476e95deb	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.70	1	77118fba54	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.71	1	346a4b5250	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.72	1	0c84868753	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.73	1	e5a710c64d	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.74	1	14da9f7233	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.75	1	e809fc27df	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.76	1	d179144fd5	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.77	1	4569233319	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.78	1	7378cb8204	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.79	1	46ee95aaf4	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.8	1	72721cb069	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.80	1	3eea475d64	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.81	1	5a6bce389a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.82	1	ac059dc723	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.83	1	6c3ef6c21f	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.84	1	410b5d35d7	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.85	1	09d82d6815	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.86	1	1dadef4bda	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.87	1	8ca19c17b3	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.88	1	1f105c1298	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.89	1	058373c52e	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.9	1	e4226bdf67	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.90	1	f8b40d68e4	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.91	1	0cf0dd7c39	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.92	1	4d9b740661	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.93	1	12d3e6a05b	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.94	1	5e08f56a0a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.95	1	c8eb21785a	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.96	1	26943c6c6d	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.97	1	5c00777234	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.98	1	66537d0eaf	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	skill_chara_init.99	1	ba288c78a5	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	taimen_default_form.1	1	abf77fd639	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	taimen_default_form.2	358	0d2c8f44f1	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	taimen_offset.0	102	fdbde38e31	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	taimen_offset.1	1	0e9ba63771	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	taimen_offset.2	1	0ba8120a04	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	taimen_offset.3	1	323f790db8	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	taimen_offset.4	1	5a1f53ae89	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	taimen_offset.5	1	27e442e5c5	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	taimen_offset_ex.0	3	c7b128df5d	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	taimen_offset_ex.1	1	9449547709	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	taimen_offset_ex.2	1	1dd944d07e	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)
+data	taimen_offset_ex.3	1	0f954334e8	table column the game does not draw: not in textformats.DISPLAY or marker.catalogue (seen only via marker routes)

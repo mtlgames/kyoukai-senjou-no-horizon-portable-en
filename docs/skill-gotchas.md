@@ -5,3 +5,5 @@
 - `references/pipeline.md` §Width gate — A proportional renderer can center a menu by full character count, pushing the first Latin letters off the left edge before the ink fills the button.
 - `references/graphics.md` §Survey — A solid white GIM can hold masks for hundreds of Japanese labels in the low bits of its indices. Inspect nonuniform index buffers with a grayscale ramp before excluding the texture.
 - `references/graphics.md` §Edit and re-import — A check that reads the generator TSV but not the committed sheet PNGs passes stale art; render in memory and compare pixels.
+- `references/platform-psp.md` — A string swapped in at a draw call shows gaps: only glyphs preloaded with the screen's own text draw, so overflow tests must reuse the original string's characters.
+- `references/pipeline.md` §Width gate — A width lint that grants extra lines because the Japanese line is long passes text the panel cannot hold; test the row count with injected strings.

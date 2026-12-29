@@ -52,7 +52,9 @@ PUNCT = {"「": '"', "」": '"', "『": "'", "』": "'", "…": "...", "・・�
 
 
 def needs_english(e):
-    return bool(WORDS.search(CODE.sub("", e["jp"]))) and not e["en"]
+    # A format with a %s argument and no words (%s【%s】) still needs ASCII, or the engine draws it unsqueezed.
+    return not e["en"] and (bool(WORDS.search(CODE.sub("", e["jp"])))
+                            or "%s" in e["jp"] and not e["jp"].isascii() and tltext.squeezable(e))
 
 
 def punctuation(jp):
@@ -294,6 +296,7 @@ def check_all(entries, terms):
             bad.append(f"{k}: copies of one line differ: {sorted(e['stored'])[:3]}")
         elif e["en"]:
             bad += [f"{k}: {p}: {e['en']!r}" for p in problems(e, e["en"], terms)]
+            bad += [f"{k}: as stored: {p}" for p in tltext.stored_problems(e)]
     path = SCRIPT / "keep_jp.txt"
     rows = [line.split(None, 1) for line in path.read_text(encoding="utf-8").splitlines()] if path.exists() else []
     keep = {r[0] for r in rows if r and not r[0].startswith("#")}

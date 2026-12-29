@@ -14,6 +14,8 @@ PY = [sys.executable, "-X", "utf8"]
 def steps():
     yield "dump", PY + ["tools/check_rom.py"]
     yield "lint", PY + ["tools/batches.py", "lint"]
+    # A temporary image from the current inputs: every byte accounted, and the Japanese left in it (docs/jp-kept.tsv).
+    yield "disc", PY + ["tools/disccheck.py", "--fresh"]
     for test in sorted((ROOT / "tests").glob("test_*.py")):
         yield test.name, PY + ["-m", "pytest", "-q", "-p", "no:cacheprovider", str(test)]
 

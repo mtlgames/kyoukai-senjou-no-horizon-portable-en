@@ -33,6 +33,15 @@ client	240
 reward	410
 condition	690
 briefing	560
+# The whole combined line with the widest client and reward (%s filled in): 0.53.
+mission-summary	740
+# Skill descriptions in the info panel (docs/boxes.tsv `detail`, 408 px a row, two rows): 0.55.
+skill-info	740
+# Labels that hold an item name (%s×%d). Call site not identified; "Reward: " and the widest weapon (440 px) is 0.39 of a
+# 170 px cell, under the engine's 0.42 floor: check in phase 8.
+label-name	440
+# The member line of the party screen (0x13e688, 440 px): 0.55.
+party-line	800
 # The council footer under the crew assignment: three lines, 456 px, at 0.55.
 slot-help	830
 ship-type	261

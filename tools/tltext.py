@@ -118,35 +118,103 @@ def squeezed():
     return {b: int(px) for b, px in (r.split('\t') for r in rows if r and r[0] != '#')}
 
 
-def pixels(line, script=False):
-    """A drawn line's width. Codes in event scripts vanish, printf arguments get a long value."""
-    line = CODE.sub(lambda m: EXPAND.get(m[0], '') if m[0][0] == '%' else '' if script else m[0], line)
+# What each %s is filled with, by the Japanese around it (first match): value classes in argument order.
+ARGS = [(jp, classes.split()) for jp, classes in (
+    (r'^%s【%s】$', 'gear rank'), (r'^【%s】$', 'rank'),
+    (r'^素材[ＡＢ]?\n・%s|^・%s$', 'item'),
+    (r'^%sの%sを(この玉で)?(強化|分解)', 'member gear'), (r'^武蔵（倉庫）の%s', 'gear'),
+    (r'^%sを(合成しました|破棄しますか)|^%sを(%d個)?(購入|売却)します', 'goods'),
+    (r'^%sは%sを%d個', 'member item'),   # counted pick-ups: items, not weapons
+    (r'^報酬：%s|^%s×%d$|^【%s】を\n獲得', 'goods'),
+    (r'^%sを%sから%sへ', 'member style style'), (r'^%s→%s\n換装', 'frame frame'),
+    (r'^%s ： %s ： %s ： レベル', 'position member style'), (r'^%s ： なし', 'position'),
+    (r'^%s　報酬：%s\n%s\n%s$', 'client reward condition briefing'),
+    (r'^武蔵さん : %s : .*%d倍数に達した%s', 'other other'),
+    (r'称号を捨てる|の座に甘んじ', 'other'),
+    # A battle or log line about one actor, who may be an enemy.
+    (r'^"?%sの「|^%sは何もしない$|^%sの先攻|^%sは自爆|^モブキャラクター\n「%s」', 'fighter'),
+    (r'^%s(を担当者|達$|様に|です|限定|以外|は|の)|^スタイルスキル引き継ぎ希望者：%s|デフォルトネーム： %s'
+     r'|^寄付者：%s|^ターンオーバーにより%s', 'member'))]
+# class: (box, script files whose English in that box can be the value)
+VALUES = {
+    'member': ('name', 'param_player'), 'fighter': ('name', 'param_player param_enemy enemy'),
+    'gear': ('inventory', 'weapon param_armor param_arms'), 'item': ('inventory', 'item item_supplies'),
+    'goods': ('inventory', 'weapon param_armor param_arms item item_supplies'),
+    'rank': ('rank', ''), 'style': ('style', ''), 'frame': ('frame', ''), 'position': ('position', ''),
+    'client': ('client', ''), 'reward': ('reward', ''), 'condition': ('condition', ''), 'briefing': ('briefing', ''),
+}
+
+
+@lru_cache
+def widest(cls):
+    """The widest English that can fill a %s of this class; the long default name for dates and suffixes."""
+    if cls not in VALUES:
+        return EXPAND['%s']
+    box, names = VALUES[cls]
+    found = [line for e in load()[0].values()
+             if box in e['boxes'] and e['en'] and '%s' not in e['en']
+             and (not names or e['file'].rsplit('/', 1)[-1].split('.')[0] in names.split())
+             for line in e['en'].split(BR)]
+    return max(found, key=pixels)
+
+
+def args(e):
+    """One sample per %s of the entry, in order: None without a %s. A new %s line needs a rule in ARGS."""
+    n = e['jp'].count('%s')
+    if not n:
+        return []
+    jp = e['jp'].replace(BR, '\n')
+    for pattern, classes in ARGS:
+        if re.search(pattern, jp):
+            return [widest(c) for c in (classes * n if len(classes) == 1 else classes)][:n]
+    raise ValueError(f"{e['id']}: no value set for the %s in {jp!r} (tltext.ARGS)")
+
+
+def pixels(line, script=False, values=None):
+    """A drawn line's width. Codes in event scripts vanish, printf arguments get a long value (%s: the next of
+    `values`, an iterator shared by all lines of one entry)."""
+    def fill(m):
+        if m[0] == '%s' and values is not None:
+            return next(values, EXPAND['%s'])
+        return EXPAND.get(m[0], '') if m[0][0] == '%' else '' if script else m[0]
+    line = CODE.sub(fill, line)
     advance = tables()[1]
     return sum(advance.get(c, 7 if '\uff61' <= c <= '\uff9f' else 14) for c in line)
+
+
+def boxes_of(e):
+    """The entry's boxes under their docs/squeeze.tsv names: skill.dat's `detail` is the one measured panel, the
+    executable lines filed under `detail` are drawn elsewhere and are not squeezed."""
+    skill = e.get('file', '').endswith('/skill.dat.json')
+    name = '%s' in e['jp']   # an item name in a label (%s×%d): wider than any fixed label
+    return ['skill-info' if skill and b == 'detail' else 'label-name' if name and b == 'label' else b
+            for b in e['boxes']]
 
 
 def limits(e):
     """(px, lines, centred cells) over all windows. Text no wider or longer than the Japanese original also passes."""
     if e['jp'] == GAME:
         return 480, 1, 0
-    boxes = [(squeezed()[b], tables()[0][b][1], 0) if b in squeezed() else tables()[0][b] for b in e['boxes']]
+    boxes = [(squeezed()[s], tables()[0][b][1], 0) if s in squeezed() else tables()[0][b]
+             for b, s in zip(e['boxes'], boxes_of(e))]
     px, count = min(b[0] for b in boxes), min(b[1] for b in boxes)
     cells = min((b[2] for b in boxes if b[2]), default=0)
-    lines = [x for x in e['jp'].split(BR)]
-    wide = [pixels(x, not e['literal']) for x in lines]
+    lines = e['jp'].split(BR)
     if count == 1 and len(lines) == 1:
-        px = max(px, wide[0])
-    # A Japanese line a little over the budget still sits on one row in the game; a quarter over is a second row.
-    count = max(count, len(lines), sum(max(1, math.ceil(w / px - .25)) for w in wide))
+        px = max(px, pixels(lines[0], not e['literal']))
+    # The measured rows, or as many as the original stores; a long Japanese line grants no more. The skill panel was
+    # tested: a third row lands on its border, even where the original stores one.
+    if 'skill-info' not in boxes_of(e):
+        count = max(count, len(lines))
     if cells:
         cells = max(cells, max(len(x) for x in lines))
     return px, count, cells
 
 
-def wrap(text, px, script=False):
+def wrap(text, px, script=False, values=None):
     """Fewest lines, then the most even ones. A word wider than the box stays on its own line for check to report."""
     words = text.split(' ')
-    width = [pixels(w, script) for w in words]
+    width = [pixels(w, script, values) for w in words]
     space = tables()[1][' ']
     best = [(0, 0, 0)] + [None] * len(words)  # (lines, raggedness, start of last line)
     for end in range(1, len(words) + 1):
@@ -172,9 +240,9 @@ def wrap(text, px, script=False):
 def lines(e, en):
     """The English as the window shows it: each hard-broken part wrapped if the window has room for lines."""
     px, count, _ = limits(e)
-    out = []
+    out, values = [], iter(args(e))
     for part in en.split(BR):
-        out += wrap(part, px, not e['literal']) if count > 1 else [part]
+        out += wrap(part, px, not e['literal'], values) if count > 1 else [part]
     return out
 
 
@@ -185,8 +253,15 @@ def store(e, en):
     tail = re.search('[\u3000\n]*$', raw)[0] if len(head) < len(raw) else ''
     if 'narration' not in e['boxes'] and '\n' not in head:
         head = re.sub('\u3000', '  ', head) if e['box'] != 'quantity' else head
+    if squeezable(e):  # one full-width byte, blank included, and the engine draws the string unscaled
+        head, tail = head.replace('\u3000', ''), tail.replace('\u3000', '')
     text = head + '\n'.join(lines(e, en)) + tail
     return text.replace('\n', BR) if e['literal'] else text
+
+
+def squeezable(e):
+    """Drawn by a call the engine patch squeezes (docs/squeeze.tsv lists the speaker plate only for its limit)."""
+    return any(b in squeezed() and b != 'speaker' for b in boxes_of(e))
 
 
 def width_problems(e, en):
@@ -195,12 +270,31 @@ def width_problems(e, en):
     out = []
     if len(drawn) > count:
         out.append(f'{len(drawn)} lines, box has {count}')
-    if worst := [x for x in drawn if pixels(x, not e['literal']) > px]:
-        out.append(f'{pixels(worst[0], not e["literal"])} px, box has {px}: {worst[0]!r}')
+    values = iter(args(e))
+    wide = [(pixels(x, not e['literal'], values), x) for x in drawn]
+    if worst := [(w, x) for w, x in wide if w > px]:
+        out.append(f'{worst[0][0]} px, box has {px}: {worst[0][1]!r}')
+    if squeezable(e) and not CODE.sub('', store(e, en)).replace('\n', '').isascii():
+        out.append('full-width character: the engine would not squeeze this string')
     if cells and any(len(x) > cells for x in drawn):
         out.append(f'{max(map(len, drawn))} letters, centred box has {cells}')
     if e['max'] is not None and (n := len(store(e, en).encode('cp932', 'replace'))) > e['max']:
         out.append(f'{n} bytes, fixed slot has {e["max"]}')
+    return out
+
+
+def stored_problems(e):
+    """The breaks as they are in script/, which a fresh wrap (width_problems) would not show."""
+    px, count, _ = limits(e)
+    out = []
+    for stored in sorted(e['stored']):
+        drawn = stored.replace(BR, '\n').strip('\u3000\n ').split('\n')
+        values = iter(args(e))
+        wide = max(pixels(x.strip('\u3000'), not e['literal'], values) for x in drawn)
+        if len(drawn) > count or wide > px:
+            out.append(f'{len(drawn)} lines up to {wide} px, box has {count} of {px}: {stored!r}')
+        if squeezable(e) and not CODE.sub('', stored).replace(BR, '').replace('\n', '').isascii():
+            out.append(f'full-width character stops the squeeze: {stored!r}')
     return out
 
 

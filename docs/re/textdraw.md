@@ -45,7 +45,8 @@ the marker image. "site" = draw call identified, squeeze not seen there. "guess"
 
 | box | SITES limit | size | draw key | evidence |
 |---|---|---|---|---|
-| mission (title bar, list) | 202 | 14 / 12 | `0x1645a0`, `0x165120` | site. **Titles: natural max at 0.55 = 367 (title bar), 428 (list)** |
+| mission (title bar, list) | 212 (measured budget in boxes.tsv: 202; free room 215 / 218) | 14 / 12 | `0x1645a0`, `0x165120` | English (label). **Titles: natural max at 0.55 = 385 (title bar, size 14), 450 (list, size 12)** |
+| skill description, info panel: two rows, **no auto-wrap**, a third row lands on the border (tested with injected strings) | 408 | 14 | `0x20dfc`, x 24 | SITE_DETAIL |
 | mission-summary (client, reward, condition: one string) | 390 | 14 | `0x164be8` | marker |
 | mission-label | 40 | 14 | `0x1649d8` | English |
 | mission-status | 132 | 12 | `0x164e1c` | site |
@@ -85,4 +86,10 @@ the marker image. "site" = draw call identified, squeeze not seen there. "guess"
 | battle unit names, battle message box | not patched | | `0x1d788c`, `0x1db8b0` | - |
 | speaker, narration, dialogue | not patched | | dialogue classes | unchanged |
 | rank, reward/client alone, location, map-intro, briefing, notice | no site found | | | box only |
-| footer, description, detail, condition | multi-line, fit already | | | box only |
+| footer, description, condition | multi-line, fit already | | | box only |
+
+The card limit is picked from the open tab; the skill tab itself has not been seen squeezed in game (phase 8).
+
+**Open (phase 8):** the skill-use and skill-value cells are centred by the caller, so their x moves with the text
+and the `x 154 / 290 / 406` keys above never match: "Combat, Gathering" is drawn at x 121 and clipped to "Combat,
+Gatheri" (skill info panel, English build, 2026-12-29).

@@ -16198,7 +16198,7 @@
     47836
    ],
    "jp": "特殊技能。STR[自]「+1」。AGL[自]「+1」。DEX[自]「+1」。PIT[自]「+1」。INT[自]「+1」。WIS[自]「+1」。CHR[自]「+1」。",
-   "en": "Special Skill. STR (Self): +1. AGL (Self): +1. DEX\\n(Self): +1. PIT (Self): +1. INT (Self): +1. WIS\\n(Self): +1. CHR (Self): +1.",
+   "en": "Special Skill. STR (Self): +1. AGL (Self): +1. DEX (Self): +1. PIT (Self): +1. INT (Self): +1.\\nWIS (Self): +1. CHR (Self): +1.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -16379,7 +16379,7 @@
     48024
    ],
    "jp": "STR[相]「-1」(敵LV399以下)。AGL[相]「-1」(敵LV399以下)。DEX[相]「-1」(敵LV399以下)。PIT[相]「-1」(敵LV399以下)。INT[相]「-1」(敵LV399以下)。WIS[相]「-1」(敵LV399以下)。CHR[相]「-1」(敵LV399以下)。",
-   "en": "Foe LV 1-399 only: STR (Foe): -1. AGL (Foe):\\n-1. DEX (Foe): -1. PIT (Foe): -1. INT (Foe): -1.\\nWIS (Foe): -1. CHR (Foe): -1.",
+   "en": "Foe LV 1-399 only: STR (Foe): -1. AGL (Foe): -1. DEX (Foe): -1. PIT (Foe): -1. INT\\n(Foe): -1. WIS (Foe): -1. CHR (Foe): -1.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -16785,7 +16785,7 @@
     48388
    ],
    "jp": "特殊技能。状態異常回復毒[自]「100%」。状態異常回復恐怖[自]「100%」。状態異常回復マヒ[自]「100%」。状態異常回復石化[自]「100%」。状態異常回復姿勢制御・攻撃[自]「100%」。状態異常回復姿勢制御・防御[自]「100%」。状態異常回復混乱[自]「100%」。状態異常回復睡魔[自]「100%」。状態異常回復威圧[自]「100%」。状態異常回復脱力[自]「100%」。状態異常回復挑発[自]「100%」。",
-   "en": "Special Skill. Cure (Self): 100% each for Poison,\\nFear, Paralysis, Petrification, Stance (Attack),\\nStance (Defense), Confusion, Sleep, Pressure,\\nWeakness, Provocation.",
+   "en": "Special Skill. Cure (Self): 100% each for Poison, Fear, Paralysis, Petrification, Stance\\n(Attack), Stance (Defense), Confusion, Sleep, Pressure, Weakness, Provocation.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -21863,7 +21863,7 @@
     53908
    ],
    "jp": "特殊技能。HP[自]「+30%」。STR[自]「+4」。AGL[自]「+4」。DEX[自]「+4」。PIT[自]「+4」。INT[自]「+4」。WIS[自]「+4」。CHR[自]「+4」。",
-   "en": "Special Skill. HP (Self): +30%. STR (Self): +4.\\nAGL (Self): +4. DEX (Self): +4. PIT (Self): +4.\\nINT (Self): +4. WIS (Self): +4. CHR (Self): +4.",
+   "en": "Special Skill. HP (Self): +30%. STR (Self): +4. AGL (Self): +4. DEX (Self): +4. PIT (Self):\\n+4. INT (Self): +4. WIS (Self): +4. CHR (Self): +4.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -21939,7 +21939,7 @@
     54092
    ],
    "jp": "特殊技能。HP[自]「+30%」。STR[自]「+6」。AGL[自]「+6」。DEX[自]「+6」。PIT[自]「+6」。INT[自]「+6」。WIS[自]「+6」。CHR[自]「+6」。",
-   "en": "Special Skill. HP (Self): +30%. STR (Self): +6.\\nAGL (Self): +6. DEX (Self): +6. PIT (Self): +6.\\nINT (Self): +6. WIS (Self): +6. CHR (Self): +6.",
+   "en": "Special Skill. HP (Self): +30%. STR (Self): +6. AGL (Self): +6. DEX (Self): +6. PIT (Self):\\n+6. INT (Self): +6. WIS (Self): +6. CHR (Self): +6.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -21987,7 +21987,7 @@
     54276
    ],
    "jp": "特殊技能。HP[自]「+30%」。STR[自]「+7」。AGL[自]「+7」。DEX[自]「+7」。PIT[自]「+7」。INT[自]「+7」。WIS[自]「+7」。CHR[自]「+7」。",
-   "en": "Special Skill. HP (Self): +30%. STR (Self): +7.\\nAGL (Self): +7. DEX (Self): +7. PIT (Self): +7.\\nINT (Self): +7. WIS (Self): +7. CHR (Self): +7.",
+   "en": "Special Skill. HP (Self): +30%. STR (Self): +7. AGL (Self): +7. DEX (Self): +7. PIT (Self):\\n+7. INT (Self): +7. WIS (Self): +7. CHR (Self): +7.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27735,7 +27735,7 @@
     70652
    ],
    "jp": "特殊技能。STR[自]「+屈強下位」(パーティーHP=25％未満)。DEX[自]「+屈強下位」(パーティーHP=25％未満)。INT[自]「+屈強下位」(パーティーHP=25％未満)。",
-   "en": "Special Skill. STR (Self): +Sturdy I (Party HP\\n<25%). DEX (Self): +Sturdy I (Party HP <25%).\\nINT (Self): +Sturdy I (Party HP <25%).",
+   "en": "Special Skill. STR (Self): +Sturdy I (Party HP <25%). DEX (Self): +Sturdy I (Party HP\\n<25%). INT (Self): +Sturdy I (Party HP <25%).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27747,7 +27747,7 @@
     70656
    ],
    "jp": "STR[自]「+屈強下位」(パーティーHP=25％未満)。DEX[自]「+屈強下位」(パーティーHP=25％未満)。INT[自]「+屈強下位」(パーティーHP=25％未満)。",
-   "en": "STR (Self): +Sturdy I (Party HP <25%). DEX\\n(Self): +Sturdy I (Party HP <25%). INT (Self):\\n+Sturdy I (Party HP <25%).",
+   "en": "STR (Self): +Sturdy I (Party HP <25%). DEX (Self): +Sturdy I (Party HP <25%). INT\\n(Self): +Sturdy I (Party HP <25%).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27801,7 +27801,7 @@
     70836
    ],
    "jp": "特殊技能。STR[自]「+屈強上位」(パーティーHP=25％未満)。DEX[自]「+屈強上位」(パーティーHP=25％未満)。INT[自]「+屈強上位」(パーティーHP=25％未満)。",
-   "en": "Special Skill. STR (Self): +Sturdy III (Party HP\\n<25%). DEX (Self): +Sturdy III (Party HP <25%).\\nINT (Self): +Sturdy III (Party HP <25%).",
+   "en": "Special Skill. STR (Self): +Sturdy III (Party HP <25%). DEX (Self): +Sturdy III (Party HP\\n<25%). INT (Self): +Sturdy III (Party HP <25%).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27813,7 +27813,7 @@
     70840
    ],
    "jp": "STR[自]「+屈強上位」(パーティーHP=25％未満)。DEX[自]「+屈強上位」(パーティーHP=25％未満)。INT[自]「+屈強上位」(パーティーHP=25％未満)。",
-   "en": "STR (Self): +Sturdy III (Party HP <25%). DEX\\n(Self): +Sturdy III (Party HP <25%). INT (Self):\\n+Sturdy III (Party HP <25%).",
+   "en": "STR (Self): +Sturdy III (Party HP <25%). DEX (Self): +Sturdy III (Party HP <25%). INT\\n(Self): +Sturdy III (Party HP <25%).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27837,7 +27837,7 @@
     71020
    ],
    "jp": "特殊技能。STR[自]「+屈強最上位」(パーティーHP=25％未満)。DEX[自]「+屈強最上位」(パーティーHP=25％未満)。INT[自]「+屈強最上位」(パーティーHP=25％未満)。",
-   "en": "Special Skill. STR (Self): +Sturdy IV (Party HP\\n<25%). DEX (Self): +Sturdy IV (Party HP <25%).\\nINT (Self): +Sturdy IV (Party HP <25%).",
+   "en": "Special Skill. STR (Self): +Sturdy IV (Party HP <25%). DEX (Self): +Sturdy IV (Party HP\\n<25%). INT (Self): +Sturdy IV (Party HP <25%).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27849,7 +27849,7 @@
     71024
    ],
    "jp": "STR[自]「+屈強最上位」(パーティーHP=25％未満)。DEX[自]「+屈強最上位」(パーティーHP=25％未満)。INT[自]「+屈強最上位」(パーティーHP=25％未満)。",
-   "en": "STR (Self): +Sturdy IV (Party HP <25%). DEX\\n(Self): +Sturdy IV (Party HP <25%). INT (Self):\\n+Sturdy IV (Party HP <25%).",
+   "en": "STR (Self): +Sturdy IV (Party HP <25%). DEX (Self): +Sturdy IV (Party HP <25%). INT\\n(Self): +Sturdy IV (Party HP <25%).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34518,7 +34518,7 @@
     75804
    ],
    "jp": "３つ先までのフロアの罠情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "Shows trap information up to 3 floors ahead.\\nHigher versions replace it. If others in the party\\nhave this type of skill, the highest takes priority.",
+   "en": "Shows trap information up to 3 floors ahead. Higher versions replace it. If others in the\\nparty have this type of skill, the highest takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34584,7 +34584,7 @@
     75988
    ],
    "jp": "９つ先までのフロアの罠情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "Shows trap information up to 9 floors ahead.\\nHigher versions replace it. If others in the party\\nhave this type of skill, the highest takes priority.",
+   "en": "Shows trap information up to 9 floors ahead. Higher versions replace it. If others in the\\nparty have this type of skill, the highest takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34620,7 +34620,7 @@
     76172
    ],
    "jp": "12個先までのフロアの罠情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "Shows trap information up to 12 floors ahead.\\nHigher versions replace it. If others in the party\\nhave this type of skill, the highest takes priority.",
+   "en": "Shows trap information up to 12 floors ahead. Higher versions replace it. If others in the\\nparty have this type of skill, the highest takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34930,7 +34930,7 @@
     76356
    ],
    "jp": "３つ先までのフロアのモンスター情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "Shows monster information up to 3 floors ahead.\\nHigher versions replace it. If others in the party\\nhave this type of skill, the highest takes priority.",
+   "en": "Shows monster information up to 3 floors ahead. Higher versions replace it. If others in\\nthe party have this type of skill, the highest takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34996,7 +34996,7 @@
     76540
    ],
    "jp": "９つ先までのフロアのモンスター情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "Shows monster information up to 9 floors ahead.\\nHigher versions replace it. If others in the party\\nhave this type of skill, the highest takes priority.",
+   "en": "Shows monster information up to 9 floors ahead. Higher versions replace it. If others in\\nthe party have this type of skill, the highest takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -35032,7 +35032,7 @@
     76724
    ],
    "jp": "12個先までのフロアのモンスター情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "Shows monster info up to 12 floors ahead.\\nHigher versions replace it. If others in the party\\nhave this type of skill, the highest takes priority.",
+   "en": "Shows monster info up to 12 floors ahead. Higher versions replace it. If others in the\\nparty have this type of skill, the highest takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37204,7 +37204,7 @@
     80772
    ],
    "jp": "総長の役職に就ける。このスキルを持った者がPリーダーになってミッションに出た場合、その間、パーティーの\nHP/MPが10％増しとなる。途中でPリーダーになった場合は無効。\n※高LV.時に複数の総長が出来てしまいますが、これは仕様と割り切ります。",
-   "en": "Lets you be Chancellor. Party HP/MP +10% on\\nmissions the holder starts as party leader, not if\\nmade leader partway. *At high LV. you may have\\nseveral Chancellors. We call that a feature.",
+   "en": "Lets you be Chancellor: party HP/MP +10% on missions begun as leader, not if made\\nleader partway. *At high LV you may get several Chancellors. That is a feature.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37305,7 +37305,7 @@
     81140
    ],
    "jp": "副長の役職に就ける。このスキルを持った者がPリーダーになってミッションに出た場合、その間、パーティーの\nHPが10%増しとなる。『総長』と異なりMPは増えず、HPに特化している。途中でPリーダーになった場合は無効。",
-   "en": "Gives you the post of Vice Chancellor. Party\\nHP +10% on missions the holder starts as party\\nleader. Unlike 'Chancellor', it raises only HP, not\\nMP. No effect if made leader partway.",
+   "en": "Gives the post of Vice Chancellor: party HP (not MP) +10% on missions begun as party\\nleader. No effect if made leader partway.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37406,7 +37406,7 @@
     81508
    ],
    "jp": "副会長の役職に就ける。このスキルを持った者がPリーダーになってミッションに出た場合、その間、パーティーの\nMPが10％増しとなる。『副長』とは逆にHPは増えず、MPに特化している。途中でPリーダーになった場合は無効。",
-   "en": "Gives you the post of Vice President. Party MP\\n+10% on missions the holder starts as party\\nleader. Unlike 'Vice Chancellor', it raises only\\nMP, not HP. No effect if made leader partway.",
+   "en": "Gives the post of Vice President: party MP +10% on missions begun as leader (Vice\\nChancellor raises HP). No effect if made leader partway.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37507,7 +37507,7 @@
     81876
    ],
    "jp": "書記の役職に就ける。このスキルを持った者がPリーダーになってミッションに出た場合、その間、パーティーが稼いだ経験値が10%増しとなる。途中でPリーダーになった場合もその間だけ有効。",
-   "en": "Grants the post of Secretary. Party EXP +10%\\nwhile you lead, even if you become party leader\\npartway through a mission.",
+   "en": "Grants the post of Secretary. Party EXP +10% while you lead, even if you become party\\nleader partway through a mission.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37597,7 +37597,7 @@
     82244
    ],
    "jp": "会計の役職に就ける。このスキルを持った者がPリーダーになってミッションに出た場合、その間、パーティーが稼いだ宝箱の金が10％増しとなる。途中でPリーダーになった場合もその間だけ有効。",
-   "en": "Grants the post of Treasurer. Gain 10% more\\nmoney from chests while party leader, even if\\nyou take over mid-mission.",
+   "en": "Grants the post of Treasurer. Gain 10% more money from chests while party leader,\\neven if you take over mid-mission.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40201,7 +40201,7 @@
     86660
    ],
    "jp": "拠点に於ける武蔵の停泊日数を１日増やせる。他ランクと重ね持ち有効。港に入った時点の情報のみ有効。\nリミットは＋14日で、『リーダー』のみ有効。",
-   "en": "Extends the Musashi's stay at a base by 1 day.\\nStacks with other ranks. Fixed on entering port.\\nLimit: +14 days. Only for the 'leader'.",
+   "en": "Extends the Musashi's stay at a base by 1 day. Stacks with other ranks. Fixed on\\nentering port. Limit: +14 days. Only for the 'leader'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40267,7 +40267,7 @@
     86844
    ],
    "jp": "拠点に於ける武蔵の停泊日数を４日増やせる。他ランクと重ね持ち有効。港に入った時点の情報のみ有効。\nリミットは＋14日で、『リーダー』のみ有効。",
-   "en": "Extends the Musashi's stay at a base by 4 days.\\nStacks with other ranks. Fixed on entering port.\\nLimit: +14 days. Only for the 'leader'.",
+   "en": "Extends the Musashi's stay at a base by 4 days. Stacks with other ranks. Fixed on\\nentering port. Limit: +14 days. Only for the 'leader'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40303,7 +40303,7 @@
     87028
    ],
    "jp": "拠点に於ける武蔵の停泊日数を７日増やせる。他ランクと重ね持ち有効。港に入った時点の情報のみ有効。\nリミットは＋14日で、『リーダー』のみ有効。",
-   "en": "Extends the Musashi's stay at a base by 7 days.\\nStacks with other ranks. Fixed on entering port.\\nLimit: +14 days. Only for the 'leader'.",
+   "en": "Extends the Musashi's stay at a base by 7 days. Stacks with other ranks. Fixed on\\nentering port. Limit: +14 days. Only for the 'leader'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -41101,7 +41101,7 @@
     88868
    ],
    "jp": "獲得者のいるパーティーが、各ランク(下位～最上位)に合わせた陸上での採取ミッションが可能になる。獲得したスキルよりもランクが下のものはミッション可能。このスキルの場合、ランクUPと同時に自動的にスキルが差し替わる。つまり、『陸質採取・中位』と『陸質採取・上位』を同時に持つ事は無い。",
-   "en": "Lets a party with the holder take gathering\\nmissions on land to match each rank (Low to\\nTop). Lower ranks are open too. Ranking up\\nreplaces the skill, so you never hold 'Land\\nGathering II' and 'Land Gathering III' at once.",
+   "en": "Holder's party can take land gathering missions of each rank (Low to Top) up to this\\nskill's. Replaced on rank up: 'Land Gathering II' and 'III' never coexist.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -41499,7 +41499,7 @@
     90524
    ],
    "jp": "獲得者のいるパーティーが、各ランク(下位～最上位)に合わせた空中での戦闘ミッションが可能になる。\n獲得したスキルよりもランクが下のものはミッション可能。\nこのスキルの場合、ランクUPと同時に自動的にスキルが差し替わる。\nつまり、『空質戦闘・中位』と『空質戦闘・上位』を同時に持つ事は無い。",
-   "en": "Lets a party with the holder take combat\\nmissions in the air of each rank (Low to Top), up\\nto your skill's rank. Replaced automatically on\\nrank up, so you never hold 'Air Combat II' and\\n'Air Combat III' at once.",
+   "en": "Holder's party can take air combat missions of each rank (Low to Top) up to this skill's.\\nReplaced on rank up: 'Air Combat II' and 'III' never coexist.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -41611,7 +41611,7 @@
     92180
    ],
    "jp": "獲得者のいるパーティーが、各ランク(下位～最上位)に合わせた空中での採取ミッションが可能になる。\n獲得したスキルよりもランクが下のものはミッション可能。\nこのスキルの場合、ランクUPと同時に自動的にスキルが差し替わる。\nつまり、『空質採取・中位』と『空質採取・上位』を同時に持つ事は無い。",
-   "en": "Lets a party with the holder take gathering\\nmissions in the air of each rank (Low to Top), up\\nto your skill's rank. Replaced automatically on\\nrank up, so you never hold 'Air Gathering II' and\\n'Air Gathering III' at once.",
+   "en": "Holder's party can take air gathering missions of each rank (Low to Top) up to this\\nskill's. Replaced on rank up: 'Air Gathering II' and 'III' never coexist.",
    "max": null,
    "box": "skill",
    "status": "todo",

@@ -33,6 +33,27 @@ def test_literal_breaks_and_leading_blanks():
     assert tltext.store(e, '8:00 AM') == '\u3000\n\u3000\u30008:00 AM\n'
 
 
+def test_arguments_are_measured_from_their_own_values():
+    e = entry('武蔵（倉庫）の%sを強化しますか？', ('notice',), True)
+    assert any('lines' in p for p in tltext.width_problems(e, 'Enhance the %s in Musashi (Warehouse)?'))
+    assert tltext.width_problems(e, 'Upgrade %s\\nin Musashi (Warehouse)?') == []
+    assert tltext.pixels(tltext.widest('gear')) >= tltext.pixels('Long-Range Morningstar Cannon')
+
+
+def test_squeezed_strings_stay_ascii_and_the_longest_heading_fits():
+    e = entry('%s【%s】', ('equipment-heading',), True)
+    assert batches.needs_english(dict(e, en=''))
+    assert any('full-width' in p for p in tltext.width_problems(e, '%s【%s】'))
+    assert tltext.width_problems(e, '%s [%s]') == []
+    assert tltext.store(entry('題\u3000', ('inventory',), True), 'Title') == 'Title'
+
+
+def test_stored_rows_are_counted_whatever_the_japanese_length():
+    e = dict(entry('特' * 70, ('detail',), True), file='DATA02.DAT/skill.dat.json')
+    e['stored'] = {'one\\ntwo\\nthree'}
+    assert tltext.stored_problems(e)
+
+
 def test_limits():
     long = '"' + 'word ' * 40 + 'end"'
     assert any('lines, box has 3' in p for p in tltext.width_problems(entry('「あ」'), long))

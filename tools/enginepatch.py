@@ -30,6 +30,7 @@ SITES = {
     (0x079dd8, 244): (80, ''),        # item-action
     (0x02a678, 189): (228, ''),       # equipment-heading
     (0x02a678, 155): (40, ''),        # weapon-type
+    (0x020dfc, 24): (408, ''),        # detail: skill description, two rows, no wrap (tltext.boxes_of)
     (0x020dfc, 113): (216, ''),       # skill: detail heading
     (0x020dfc, 154): (96, ''),        # skill-use
     (0x020dfc, 290): (58, ''),        # skill-value

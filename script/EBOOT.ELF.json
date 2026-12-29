@@ -3513,7 +3513,7 @@
     ]
    ],
    "jp": "%s【%s】",
-   "en": "",
+   "en": "%s [%s]",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -3528,7 +3528,7 @@
     ]
    ],
    "jp": "【%s】",
-   "en": "",
+   "en": "[%s]",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -6011,7 +6011,7 @@
     ]
    ],
    "jp": "・%s",
-   "en": "",
+   "en": "- %s",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -6191,7 +6191,7 @@
     ]
    ],
    "jp": "%sの%sを強化しますか？",
-   "en": "Enhance %s's %s?",
+   "en": "Enhance %s's\n%s?",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -6206,7 +6206,7 @@
     ]
    ],
    "jp": "武蔵（倉庫）の%sを強化しますか？",
-   "en": "Enhance the %s in Musashi (Warehouse)?",
+   "en": "Upgrade %s\nin Musashi (Warehouse)?",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -6236,7 +6236,7 @@
     ]
    ],
    "jp": "%sの%sをこの玉で強化しますか？",
-   "en": "Enhance %s's %s with this orb?",
+   "en": "Use the orb on %s's\n%s?",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -6251,7 +6251,7 @@
     ]
    ],
    "jp": "武蔵（倉庫）の%sをこの玉で強化しますか？",
-   "en": "Enhance the %s in Musashi\n(Warehouse) with this orb?",
+   "en": "Use orb on %s\nin Musashi (Warehouse)?",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -6266,7 +6266,7 @@
     ]
    ],
    "jp": "%sの%sを強化しました。",
-   "en": "%s's %s was enhanced.",
+   "en": "Enhanced %s's\n%s.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -6281,7 +6281,7 @@
     ]
    ],
    "jp": "武蔵（倉庫）の%sを強化しました。",
-   "en": "The %s in Musashi\n(Warehouse) was enhanced.",
+   "en": "The %s in\nMusashi (Warehouse) was enhanced.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -6311,7 +6311,7 @@
     ]
    ],
    "jp": "%sを合成しました。",
-   "en": "%s was synthesized.",
+   "en": "%s\nwas synthesized.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -6326,7 +6326,7 @@
     ]
    ],
    "jp": "%sの%sを分解しますか？",
-   "en": "Disassemble %s's %s?",
+   "en": "Disassemble %s's\n%s?",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -6341,7 +6341,7 @@
     ]
    ],
    "jp": "武蔵（倉庫）の%sを分解しますか？",
-   "en": "Disassemble the %s in\nMusashi (Warehouse)?",
+   "en": "Break up %s\nin Musashi (Warehouse)?",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -6356,7 +6356,7 @@
     ]
    ],
    "jp": "%sの%sを分解しました。",
-   "en": "%s's %s was disassembled.",
+   "en": "Disassembled %s's\n%s.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -6371,7 +6371,7 @@
     ]
    ],
    "jp": "武蔵（倉庫）の%sを分解しました。",
-   "en": "The %s in Musashi (Warehouse)\nwas disassembled.",
+   "en": "The %s in\nMusashi (Warehouse) was disassembled.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -10535,7 +10535,7 @@
     ]
    ],
    "jp": "%sを%sから%sへ\nスタイルチェンジさせますか？ ※経験値が0になります。",
-   "en": "Change %s's Style from %s\nto %s? (EXP will become 0.)",
+   "en": "Restyle %s\nfrom %s to %s? (EXP to 0.)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -10754,7 +10754,7 @@
     ]
    ],
    "jp": "スタイルスキル引き継ぎ希望者：%s\nこのキャラクターのスキル引き継ぎを完了しますか？",
-   "en": "Style Skill carry-over for: %s\nFinish carrying over this character's skills?",
+   "en": "Skill carry-over: %s\nFinish carrying over this character's skills?",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -12539,7 +12539,7 @@
     ]
    ],
    "jp": "寄付者：%s　金額：%lldYen\n上記の金額を寄付しますがよろしいですか？",
-   "en": "Donor: %s Amount: %lldYen\nDonate the amount above?",
+   "en": "Donor: %s Amount:\n%lldYen Donate the amount above?",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -17740,7 +17740,7 @@
     ]
    ],
    "jp": "・%s",
-   "en": "",
+   "en": "- %s",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18025,7 +18025,7 @@
     ]
    ],
    "jp": "%sは敵と遭遇。戦闘に突入した！",
-   "en": "%s ran into foes. The battle began!",
+   "en": "%s ran into foes.\nThe battle began!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18070,7 +18070,7 @@
     ]
    ],
    "jp": "%sは目的の狼を%d匹狩った！（目標達成！）",
-   "en": "%s hunted %d of the target\nwolves! (Goal reached!)",
+   "en": "%s hunted %d of the\ntarget wolves! (Goal reached!)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18085,7 +18085,7 @@
     ]
    ],
    "jp": "%sは目的の狼を%d匹狩った！（目標達成済みです）",
-   "en": "%s hunted %d of the target wolves!\n(Goal already reached)",
+   "en": "%s hunted %d of the\ntarget wolves! (Goal already reached)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18100,7 +18100,7 @@
     ]
    ],
    "jp": "%sは目的の狼を%d匹狩った！（残り%d匹）",
-   "en": "%s hunted %d of the target\nwolves! (%d to go)",
+   "en": "%s hunted %d of the\ntarget wolves! (%d to go)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18175,7 +18175,7 @@
     ]
    ],
    "jp": "%sはHPとMPを回復した。",
-   "en": "%s recovered HP and MP.",
+   "en": "%s\nrecovered HP and MP.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18295,7 +18295,7 @@
     ]
    ],
    "jp": "%sのHPとMPが増加した！",
-   "en": "%s's HP and MP increased!",
+   "en": "%s's HP\nand MP increased!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18535,7 +18535,7 @@
     ]
    ],
    "jp": "%sは%sを%d個手に入れた！（目標達成！）",
-   "en": "%s got %s\nx%d! (Goal reached!)",
+   "en": "%s got (goal!)\n%s x%d",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18550,7 +18550,7 @@
     ]
    ],
    "jp": "%sは%sを%d個手に入れた！（目標達成済みです）",
-   "en": "%s got %s x%d! (Goal\nalready reached)",
+   "en": "%s got (already met)\n%s x%d",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18565,7 +18565,7 @@
     ]
    ],
    "jp": "%sは%sを%d個手に入れた！（残り%d個）",
-   "en": "%s got %s x%d! (%d to go)",
+   "en": "%s got\n%s x%d! (%d to go)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18580,7 +18580,7 @@
     ]
    ],
    "jp": "%sは%sを%d個手に入れた！",
-   "en": "%s got %s x%d!",
+   "en": "%s got\n%s x%d!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18595,7 +18595,7 @@
     ]
    ],
    "jp": "%sは『迷子の仔猫』を無事保護した！",
-   "en": "%s safely rescued the 'Lost Kitten'!",
+   "en": "%s safely rescued\nthe 'Lost Kitten'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18610,7 +18610,7 @@
     ]
    ],
    "jp": "%sは『究極のスパイス』を獲得した！",
-   "en": "%s got the 'Ultimate Spice'!",
+   "en": "%s got the\n'Ultimate Spice'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18640,7 +18640,7 @@
     ]
    ],
    "jp": "%sは『極上のスパイス』を獲得した！",
-   "en": "%s got the 'Superb Spice'!",
+   "en": "%s got\nthe 'Superb Spice'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18670,7 +18670,7 @@
     ]
    ],
    "jp": "%sは『家出中の父親』の説得に成功した！",
-   "en": "%s persuaded the 'Runaway Father'!",
+   "en": "%s persuaded the\n'Runaway Father'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18685,7 +18685,7 @@
     ]
    ],
    "jp": "%sは『家出中の忍犬』を捕獲した！",
-   "en": "%s caught the 'Runaway Ninja Dog'!",
+   "en": "%s caught the\n'Runaway Ninja Dog'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18700,7 +18700,7 @@
     ]
    ],
    "jp": "%sは『地底湖の花』を獲得した！",
-   "en": "%s got the 'Underground Lake Flower'!",
+   "en": "%s got the\n'Underground Lake Flower'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18715,7 +18715,7 @@
     ]
    ],
    "jp": "%sは『長寿の秘薬の素』を獲得した！",
-   "en": "%s got the 'Longevity Elixir Base'!",
+   "en": "%s got the\n'Longevity Elixir Base'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18730,7 +18730,7 @@
     ]
    ],
    "jp": "%sは『麻酔草』を依頼人に手渡した！",
-   "en": "%s handed the 'Anesthetic Herb'\nto the client!",
+   "en": "%s handed the\n'Anesthetic Herb' to the client!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18760,7 +18760,7 @@
     ]
    ],
    "jp": "%sは任務を達成した！",
-   "en": "%s completed the mission!",
+   "en": "%s\ncompleted the mission!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18775,7 +18775,7 @@
     ]
    ],
    "jp": "%sはスイッチを無視し、先を急いだ。",
-   "en": "%s ignored the switch and hurried on.",
+   "en": "%s ignored the\nswitch and hurried on.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18814,7 +18814,7 @@
     ]
    ],
    "jp": "%sは扉を無視し、先を急いだ。",
-   "en": "%s ignored the door and hurried on.",
+   "en": "%s ignored the\ndoor and hurried on.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19095,7 +19095,7 @@
     ]
    ],
    "jp": "%sのMPが%lld回復した！",
-   "en": "%s recovered %lld MP!",
+   "en": "%s\nrecovered %lld MP!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19110,7 +19110,7 @@
     ]
    ],
    "jp": "%sのHPが%lld回復した！",
-   "en": "%s recovered %lld HP!",
+   "en": "%s\nrecovered %lld HP!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19125,7 +19125,7 @@
     ]
    ],
    "jp": "%sは罠・異常重力通路を突破した！",
-   "en": "%s got through the trap: Abnormal\nGravity Passage!",
+   "en": "%s got through the trap:\nAbnormal Gravity Passage!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19140,7 +19140,7 @@
     ]
    ],
    "jp": "%sは罠・異常重力通路を突破出来ない！",
-   "en": "%s cannot get through the trap:\nAbnormal Gravity Passage!",
+   "en": "%s cannot get through\nthe trap: Abnormal Gravity Passage!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19155,7 +19155,7 @@
     ]
    ],
    "jp": "%sは罠・術式禁止区域に突入した！",
-   "en": "%s entered the trap: No-Spell Zone!",
+   "en": "%s entered the\ntrap: No-Spell Zone!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19249,7 +19249,7 @@
     ]
    ],
    "jp": "%sはマヒから回復した！",
-   "en": "%s recovered from paralysis!",
+   "en": "%s\nrecovered from paralysis!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19324,7 +19324,7 @@
     ]
    ],
    "jp": "%sは罠・黒い霧区域に突入した！",
-   "en": "%s entered the trap: Black Fog Zone!",
+   "en": "%s entered the\ntrap: Black Fog Zone!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19528,7 +19528,7 @@
     ]
    ],
    "jp": "%sは扉を開け、前進した！",
-   "en": "%s opened the door and advanced!",
+   "en": "%s opened the\ndoor and advanced!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19562,7 +19562,7 @@
     ]
    ],
    "jp": "%sは扉を開けた！　……が%dルーム後退した！",
-   "en": "%s opened the door! ...But\nfell back %d rooms!",
+   "en": "%s opened the door!\n...But fell back %d rooms!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24294,7 +24294,7 @@
     ]
    ],
    "jp": "報酬：%s×%d（既に取得済みです）",
-   "en": "Reward: %s x%d (already obtained)",
+   "en": "Reward: %s\nx%d (already obtained)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24339,7 +24339,7 @@
     ]
    ],
    "jp": "%s×%d",
-   "en": "",
+   "en": "%s x%d",
    "max": null,
    "box": "executable",
    "status": "todo",
