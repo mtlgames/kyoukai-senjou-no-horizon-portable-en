@@ -84,10 +84,10 @@ the marker image. "site" = draw call identified, squeeze not seen there. "guess"
 | frame list | 136 | 12 | `0xb0aac`, x 24; name under it 164, `0x17ad0`, x 40 | seen |
 | cafeteria: command, name | 112, 80 | 14, 12 | `0xbf26c`, x 30, x 62 | seen |
 | alchemy room: command, recipe, gear, alchemist | 112, 188, 146, 80 | 14, 12 | `0x60ed4`, x 30, 51, 70, 71 | seen |
-| alchemy room: orb popup heading, abilities; recipe heading | 134, 102; 210 | 12 | `0x65100`, `0x65ba8`; `0x17ad0`, x 48 | seen |
+| alchemy room: orb popup heading (centred), abilities; recipe heading | 80, 102; 210 | 12 | `0x65100`, `0x65ba8`; `0x17ad0`, x 48 | seen |
 | inventory (shop, selling) | 150 | 12 | `0xedeec`, x 56 | seen |
 | prompt at the top right (alchemist, donation) | 164 | 14 | `0x17ad0`, x 308 | seen |
-| frame name over the crew assignment | 150 | 14 | `0x17ad0`, x 10 | SITE_CREW |
+| frame name over the crew assignment | 142 | 14 | `0x17ad0`, x 10 | SITE_CREW |
 | ship-type | 144 | 10 | `0x17ad0`, x 304 | site |
 | frame (and the name above it) | 136 | 12 | `0x17ad0`, x 314 | site |
 | label, material, quantity | 170 | 14 | `0xeb91c` | guess (limit) |

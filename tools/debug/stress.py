@@ -135,7 +135,7 @@ def strong(g):
         g.write(at + 0x48, struct.pack('<2I', 9999, 999))
         g.write(at + 0xa8, struct.pack('<4I', 9999, 9999, 999, 999))
         for stats in 0x58, 0xb8:
-            g.write(at + stats, struct.pack('<7I', *[250] * 7))
+            g.write(at + stats, struct.pack('<7I', *[99] * 7))        # the status page has room for two digits
 
 
 def fill(g,money=99999999, amount=99, idents=None):

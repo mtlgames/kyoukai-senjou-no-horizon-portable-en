@@ -533,7 +533,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 本日の収支報告 | Today's Finances | |  | |
 | 本日の活動 | Today's Activities | |  | |
 | 食堂 | Cafeteria | | also spaced 食　堂 | |
-| 生徒会室 | Student Council Room | |  | |
+| 生徒会室 | Student Council Room | Council Room | the hub's button has no room for the full name | |
 | パーティー編成 | Party Formation | | パーティー = party | |
 | アイテム合成 | Item Synthesis | |  | |
 | フレーム換装 | Frame Change | | フレーム変更 is the same action | |
@@ -570,13 +570,13 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | …SP / …スーパー | ... Super | | consumable tier 3; one word for both spellings | |
 | …不可 | ... Immunity | | マヒ不可 = Paralysis Immunity, 全二次属性不可 = Secondary Attribute Immunity | |
 | …系術式 | ... Spell | | Fire, Water, Wind, Earth, Gravity, Ghost, Lightning, Explosion, Roar, Sleep, Conciliation, Intimidation, Persuasion | |
-| …マスター | ... Master | | achievement titles: Horizon Master, Mikawa Master (High); ｽｷﾙｺﾚｸﾀｰ･ = Skill Collector: | |
+| …マスター | ... Master | | achievement titles: Horizon Master; places with a rank: Mikawa Ace (High), no room for Master; ｽｷﾙｺﾚｸﾀｰ･ = Skill Collector: | |
 | …の心 | Heart of ... | | character skills: Heart of Toori | |
 | 武蔵上の… | ... aboard the Musashi | | school-year missions | |
 | …してみた / …ってみた | Tried ... | | joke basic skills: Tried Swinging It, Tried Aiming, Tried Using It | |
 | …魂 | ... Soul | | class drop: Samurai Soul | |
 | …Ｇ / …グレート | ... Great | | consumable tier 4; one word for both spellings | |
-| …の宝 | ... Treasure | | top drop of each monster or class; Shrine Maiden Treasure is 22 letters, over | |
+| …の宝 | ... Prize | | top drop of each monster or class; Shrine Maiden Treasure would not fit | Treasure |
 | …攻精進 / …防精進 | ... Attack Training / ... Defense Training | | 物 Physical, 術 Spell, 交 Negotiation; Negotiation Defense Training (High) is 35 letters, over 216 px | |
 | 私服・… / 私服(…専用) | ...'s Casuals | | both spellings; 汎用私服 = Plain Casuals | |
 | (旧代) / (新代) | (Old) / (New) | | Testamenta Arma of the Old and New Testament | |
@@ -584,7 +584,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | のゴミを拾い尽くそう | Pick Up All the ... Trash! | | 森 Forest, 川辺 Riverside, 海 Sea, 山 Mountain, 横町 Alley | |
 | 三等級 / 二等級 / 一等級 / 特等級 | Grade 3 / Grade 2 / Grade 1 / Prime | | material grade, as a prefix: Grade 3 Ether Fuel, Prime Ether Fuel | |
 | …捜索 | Search for ... | |  | |
-| 精霊護符・… | ... Spirit Amulet | | Fire, Water, Earth, Wind | |
+| 精霊護符・… | Spirit Charm (...) | | Fire, Water, Earth, Wind; rank before the bracket: Spirit Charm II (Fire) | Spirit Amulet |
 | に頼みたい仕事 | A Job for ... | | ３人の = Three: A Job for Three Samurai | |
 | …の身だしなみ | ... Attire | | Style Change item; Shrine Maiden Attire is 20 letters, one over | |
 | …DX / …ＤＸ | ... Deluxe | | consumable tier 2 | |

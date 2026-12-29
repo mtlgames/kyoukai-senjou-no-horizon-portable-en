@@ -36,6 +36,7 @@ SITES = {
     (0x01d09c, 48): (104, ''),        # name: shop crew tab
     (0x0b0aac, 374): (62, ''),       # label: crew assignment bonus
     (0x079dd8, 45): (176, ''),        # item list; the skill tab gets CARD
+    (0x079dd8, 46): (90, ''),         # skills to set on a weapon, up to the turn column
     (0x079dd8, 244): (80, ''),        # item-action
     (0x02a678, 189): (228, ''),       # equipment-heading
     (0x02a678, CELL + 1): (40, 'b'),  # weapon-type
@@ -51,7 +52,7 @@ SITES = {
     (0x020dfc, CELL + 8): (58, 'b'),
     (0x017ad0, 4): (170, ''),         # prompt
     (0x017ad0, 12): (456, ''),        # slot-help: council footer
-    (0x017ad0, 10): (150, ''),        # frame name over the crew assignment
+    (0x017ad0, 10): (142, ''),        # frame name over the crew assignment
     (0x017ad0, 304): (144, ''),       # ship-type
     (0x017ad0, 314): (136, ''),       # frame, and the name above it
     (0x017ad0, 40): (164, ''),        # frame under the frame list
@@ -66,7 +67,7 @@ SITES = {
     (0x060ed4, 70): (146, ''),        # inventory: gear to enhance, up to the spec; orbs are cut to a word that fits
     (0x060ed4, 71): (80, ''),         # name: alchemists
     # direct calls
-    (0x065100, None): (134, ''),      # label: heading of the orb popup
+    (0x065100, None): (80, 'm'),      # label: heading of the orb popup, centred in Japanese (x 344 to 424)
     (0x065ba8, None): (102, ''),      # label: abilities of the orb
     (0x05e4e8, None): (170, ''),      # prompt
     (0x16dfe8, None): (170, ''),      # prompt: system
@@ -96,7 +97,7 @@ SITES = {
     (0x081834, None): (112, ''),      # personal
     (0x0841e8, None): (140, ''),      # profile name plate
     (0x084434, None): (48, ''),       # style
-    (0x084684, None): (48, ''),
+    (0x084684, None): (42, ''),       # its type: x 379 is where three Japanese characters look centred
     (0x0e5ee0, None): (72, 'c'),      # option
     (0x0e5fd4, None): (72, 'c'),
     (0x0e60c8, None): (72, 'c'),
@@ -121,7 +122,8 @@ SITES = {
     (0x11add0, None): (448, ''),      # log: one row per entry
     (0x11e7ac, None): (70, ''),       # label: Current Floor, up to the number
     (0x11e810, None): (156, ''),      # party: mission panel
-    (0x1d788c, None): (132, 'b'),     # name on the battle plates, up to the ATK badge: centred on x 69 and 411
+    (0x08d3f4, None): (38, 'm'),      # weapon type above the skill slots: x is always 146, the Japanese pads with a blank
+    (0x1d788c, None): (132, 'b'),    # name on the battle plates, up to the ATK badge: centred on x 69 and 411
     (0x1d2d9c, None): (122, ''),      # name on the battle's status panel
     (0x1db484, None): (48, 'b'),     # style beside the portrait in battle, centred on x 452 (names: inlinetext.STYLES)
     (0x1d2924, None): (36, 'b'),      # style on the battle's status panel

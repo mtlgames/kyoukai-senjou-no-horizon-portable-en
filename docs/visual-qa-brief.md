@@ -51,7 +51,17 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - a sentence carried over to the next page with a dash, dots or a comma at the break: the Japanese is paged and voiced there;
 - letters that jump up and down in a shout ("G-HOOOST!"): the game shakes shouted text in Japanese too;
 - a speaker "asama" in lower case (her chat handle, あさま in kana), the blank name plate of `EV_A048` p045 (blank in
-  Japanese), a name drawn out in a shout ("Ceciiil!"), "Felipe II" and "Temperance (New)" where the speaker shortens it;
+  Japanese), a name drawn out in a shout ("Ceciiil!"), "Felipe II" and "Temperance (New)" where the speaker shortens it,
+  "Bell-san" (Tori's name for Suzu), "Heaven Area Vouivre" (a pun in Japanese), "Collbrande" and "Caliburn" without "Ex.",
+  and the short forms the Japanese uses too: "Kimi-Asa", "Norio" (Noriki), "Muneo" (Muneshige), "the Lorenzo", "Byakko",
+  "Suzu's bathhouse";
+- "Council Room" in menus and tutorials: the glossary's short form. The hub's date reads "4 mo." (month only, as in Japanese);
+- a list that offers Details: the detail views are toured on other sheets, so never report one as "not toured";
+- the empty line beside the weapon's picture on the skill swap screen (kind, attack, HC): empty in Japanese too;
+- the empty bright card slot under the cursor: it pulses;
+- a tab, card or panel still sliding in, cut at the screen's edge;
+- Suzu's halting speech, which breaks words with commas ("adjust, ments");
+- a caption such as "Mikawa" or "8:40 AM" on the second row of its window, centred: the original leaves the first row blank;
 - the test state: hundreds of every item, high levels, many identical rows, crew members with an odd class.
 
 ## Verdicts

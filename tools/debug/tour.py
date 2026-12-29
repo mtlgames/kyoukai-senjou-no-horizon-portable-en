@@ -1,7 +1,8 @@
 """Scene tour of a build: play event scripts page by page, shoot every page, log every script string that ran.
 
   python -X utf8 tools/debug/tour.py [NAME..] [--rom ISO] [--out DIR] [--jobs 4]
-  python -X utf8 tools/debug/tour.py --missing [--out DIR]      English script lines no scene showed (id, text)
+  python -X utf8 tools/debug/tour.py --branches [NAME..]        replay scenes with unseen strings, every case of theirs
+  python -X utf8 tools/debug/tour.py --missing [--out DIR]     English script lines no scene showed (id, text)
   python -X utf8 tools/debug/tour.py --sheets [--out DIR]       text-box sheets for the QA gate: DIR/<name>/sheet_<n>.png
 
 NAME is a script (EV_A050_00_0_00); without one, every event script with English text. DIR/<name>/pNNN.png are the frames
@@ -95,10 +96,29 @@ def scripts():
     return [n for n in names if rows(n)]
 
 
+def every_case(code):
+    """The script with every `if` true and every case followed by the next one, so one run shows all the variants.
+    Compiled: 0b X (jump unless true), 0a BODY, 0a X, X: 0a NEXT, BODY: ..., 0a END, NEXT: ..."""
+    out = bytearray(code)
+
+    def op(at):
+        return (code[at], struct.unpack_from('<I', code, at + 1)[0]) if 32 <= at <= len(code) - 5 else (None, 0)
+
+    for at in range(32, len(code) - 4, 5):
+        x = op(at)[1]
+        if op(at)[0] == 0x0b and op(at + 5) == (0x0a, x + 5) and op(at + 10) == (0x0a, x) and op(x)[0] == 0x0a:
+            after = op(x)[1]
+            struct.pack_into('<I', out, at + 1, at + 5)
+            if op(after - 5)[0] == 0x0a and op(after - 5)[1] > after:
+                struct.pack_into('<I', out, after - 4, after)
+    return bytes(out)
+
+
 class Scene:
     """Script NAME, started in the running emulator G."""
-    def __init__(self, g, name):
-        self.g, self.rows, self.at, self.new = g, rows(name), None, []
+    def __init__(self, g, name, branches=False):
+        self.branches = branches
+        self.g,self.rows, self.at, self.new = g, rows(name), None, []
         self.header = warp.script_code(name)[1][8:16]     # code start and size: unchanged by the build
         g.swap(name)
         g.hook(FETCH, self.fetch)
@@ -110,6 +130,9 @@ class Scene:
             return
         self.at = script
         self.code = g.mem(script, 32 + struct.unpack('<I', self.header[4:])[0])
+        if self.branches:
+            self.code = every_case(self.code)
+            g.write(script, self.code)
         self.of = {}
         for r in self.rows:
             for p in r['ptr']:
@@ -142,7 +165,7 @@ class Scene:
             still = still + 1 if now == last else 0
             if still >= 2 and spent > 30 and self.ink:            # the box can stand empty while a character moves in
                 return
-            if last and not still and not pressed and spent < size - 40:
+            if self.press and last and not still and not pressed and spent < size - 40:
                 self.g.run(4, ['circle'])
                 pressed = True
                 assert len(self.new) == count, 'a press meant to complete a line skipped it'
@@ -183,20 +206,29 @@ class Scene:
         return shown
 
 
+def unseen(out, name):
+    log = out / name / 'shown.txt'
+    shown = {l.split('\t')[-1] for l in log.read_text(encoding='utf8').splitlines()} if log.exists() else set()
+    return [r for r in rows(name) if r['id'] not in shown]
+
+
 def missing(out):
     n = 0
     for name in scripts():
-        log = out / name / 'shown.txt'
-        shown = {l.split('\t')[-1] for l in log.read_text(encoding='utf8').splitlines()} if log.exists() else set()
-        for r in rows(name):
-            if r['id'] not in shown:
-                n += 1
-                print(r['id'], json.dumps(r['en'], ensure_ascii=False), sep='\t')
+        for r in unseen(out, name):
+            n += 1
+            print(r['id'], json.dumps(r['en'], ensure_ascii=False), sep='\t')
     print(n, 'English script strings not shown', file=sys.stderr)
     return 1 if n else 0
 
 
-def sheets(out, per=16):
+def black(path):
+    """A page of text on a black screen: it has no message window, its text runs over the whole frame."""
+    with Image.open(path) as im:
+        return sum(im.convert('L').histogram()[:8]) > 0.6 * im.width * im.height
+
+
+def sheets(out, rom, per=16):
     """DIR/<name>/sheet_<n>.png: text boxes at double size, 2 x 8 to a sheet; a page without new text is a whole frame.
     Also what qa_gate.py scopes a re-tour by: build/strings.tsv (every string's number), build/text.tsv (its English)
     and DIR/../cover/<name>/log.txt (the numbers a scene showed)."""
@@ -211,13 +243,14 @@ def sheets(out, per=16):
     count = 0
     for name in scripts():
         log = out / name / 'shown.txt'
-        if not log.exists():
-            continue
+        if not log.exists() or log.stat().st_mtime < rom.stat().st_mtime:
+            continue                                      # qa_gate.py takes a rewritten sheet for one of the newest build
         shown = [l.split('\t') for l in log.read_text(encoding='utf8').splitlines()]
         cover = out.parent / 'cover' / name
         cover.mkdir(parents=True, exist_ok=True)
         (cover / 'log.txt').write_text(''.join(f'TEXT {number[i]:x}\n' for _, i in shown), encoding='utf8')
-        pages, boxed = sorted((out / name).glob('p*.png')), {p for p, _ in shown}
+        pages = sorted((out / name).glob('p*.png'))
+        boxed = {p for p, _ in shown if not black(out / name / f'{p}.png')}
         for old in (out / name).glob('sheet_*.png'):
             old.unlink()
         for i in range(0, len(pages), per):
@@ -244,18 +277,20 @@ def main():
     ap.add_argument('--rom', type=Path, default=OUTPUT)
     ap.add_argument('--out', type=Path, default=ROOT / 'work/qa/tour')
     ap.add_argument('--jobs', type=int, default=4)
+    ap.add_argument('--branches', action='store_true')
     ap.add_argument('--missing', action='store_true')
     ap.add_argument('--sheets', action='store_true')
     args = ap.parse_args()
     if args.missing:
         return missing(args.out)
     if args.sheets:
-        return sheets(args.out)
+        return sheets(args.out, args.rom)
     args.out.mkdir(parents=True, exist_ok=True)
     todo, bad = queue.Queue(), []
     for name in args.names or scripts():
         log = args.out / name / 'shown.txt'
-        if not log.exists() or log.stat().st_mtime < args.rom.stat().st_mtime:
+        old = not log.exists() or log.stat().st_mtime < args.rom.stat().st_mtime
+        if (unseen(args.out, name) if args.branches else old):
             todo.put((name, 1))
     print(todo.qsize(), 'scenes to play', flush=True)
     if todo.empty():
@@ -276,16 +311,17 @@ def main():
                         old.unlink()
                 g = g or Worker(args.rom, args.out / f'_worker{n}')
                 g.out = str(folder)
-                played = Scene(g, name)
+                played = Scene(g, name, args.branches)
+                played.press = bool(tries)                # some scenes go on by themselves: the second try only waits
                 shown = played.play(folder)
                 (folder / '_probe.png').unlink(missing_ok=True)
                 (folder / 'shown.txt').write_text(''.join(f'{p}\t{i}\n' for p, i in shown), encoding='utf8')
                 print(name, len(list(folder.glob('p*.png'))), 'pages', len({i for _, i in shown}), 'of',
                       len(played.rows), 'strings', flush=True)
             except Exception as e:                        # a dead or confused emulator: replace it, retry once
-                if g:
+                if g and not isinstance(e, AssertionError):
                     g.close()
-                g = None
+                    g = None
                 if tries:
                     todo.put((name, tries - 1))
                 else:

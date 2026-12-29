@@ -272,9 +272,12 @@ def store(e, en):
     head = re.match('[\u3000\n]*', raw)[0]
     tail = re.search('[\u3000\n]*$', raw)[0] if len(head) < len(raw) else ''
     if 'narration' in e['boxes'] and head.endswith('\u3000' * 2):   # a caption: centred on x 240, text starts at x 50
-        head = head.rstrip('\u3000') + '\u3000' * round((190 - pixels(en) / 2) / 14)
+        wide, rest = divmod(190 - pixels(en) / 2, 14)
+        head = head.rstrip('\u3000') + '\u3000' * int(wide) + ' ' * round(rest / 5)
     elif 'narration' not in e['boxes'] and '\n' not in head:
         head = re.sub('\u3000', '  ', head) if e['box'] != 'quantity' else head
+    if re.fullmatch('\u3000[^\u3000\n]', raw):  # one character padded to the width of two: the engine patch centres these
+        head = ''
     if squeezable(e):  # one full-width byte, blank included, and the engine draws the string unscaled
         head, tail = head.replace('\u3000', ''), tail.replace('\u3000', '')
     text = head + '\n'.join(lines(e, en)) + tail
