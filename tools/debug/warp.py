@@ -62,13 +62,14 @@ def play(route, out, rom=ISO, on_load=None, **kw):
             arg = swap['name']
             g.write(SCRATCH + 0x3f00, arg.encode() + b'\0')
             g.set_reg('a2', SCRATCH + 0x3f00)
-        elif swap['done'] and not swap['loaded'] and on_load:
+        elif swap['done'] and not swap['loaded']:
             swap['loaded'] = True
-            on_load(g, swap['name'])
+            if on_load: on_load(g, swap['name'])
         log.append(fmt.replace('%s', arg))
 
     g.hook(SPRINTF, sprintf)
-    g.boot_to_menu()
+    if 'state' not in kw:        # a state must be one taken on the title menu
+        g.boot_to_menu()
     steps = route.split()
     while steps:
         c = steps.pop(0)

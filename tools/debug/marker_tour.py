@@ -79,7 +79,10 @@ if __name__ == '__main__':
     ap.add_argument('names', nargs='*')
     ap.add_argument('--route', help='override one named route')
     ap.add_argument('--jobs', type=int, default=3)
+    ap.add_argument('--out', help='output folder under work/qa instead of marker')
     args = ap.parse_args()
+    if args.out:
+        BASE = ROOT / 'work/qa' / args.out
     names = args.names or list(ROUTES)
     if args.route and len(names) != 1:
         ap.error('provide one name for --route')

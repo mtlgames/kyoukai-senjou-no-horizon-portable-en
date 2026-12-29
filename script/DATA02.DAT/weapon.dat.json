@@ -1189,7 +1189,7 @@
     46972
    ],
    "jp": "『ライトナックル』の後継モデルで、攻撃力の上昇が図られている。\\n間合いを伸ばした影響からか、ＨＣは若干落ちてしまった。",
-   "en": "Successor to the 'Light Knuckles', designed\\nfor higher Attack. Perhaps because of its longer\\nreach, HC has dropped slightly.",
+   "en": "Successor to the 'Light Knuckles'. Higher Attack,\\nbut its longer reach cost it a little HC.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -4459,7 +4459,7 @@
     90652
    ],
    "jp": "重量を増す事で攻撃力を、素材『ペガサスの宝』の使用で攻撃回数を\\n上昇させた使い勝手の良い剣。",
-   "en": "A handy sword. Extra weight boosts Attack,\\nwhile the use of 'Pegasus Prize' increases\\nattack count.",
+   "en": "A handy sword. Extra weight boosts Attack, and\\n'Pegasus Prize' boosts attack count.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -4541,7 +4541,7 @@
     94012
    ],
    "jp": "破壊力重視で作成されたオリオトライ・真喜子専用の剣。\\n手練れの戦士でも満足に扱えない為、レプリカの製作は見送られた。",
-   "en": "A sword for Makiko Oriotorai alone, built for\\ndestructive power. Even skilled warriors cannot\\nhandle it, so plans for a replica were dropped.",
+   "en": "Makiko Oriotorai's own sword, built for power.\\nToo hard for even experts, so no replica exists.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -7259,7 +7259,7 @@
     211724
    ],
    "jp": "『重力刀』のレプリカ。ＨＣ、状態異常付与はオリジナルに劣るが、\\n他はオリジナルと同等。その破壊力と中距離攻撃は魅力である。",
-   "en": "Replica 'Gravity Blade'. Lower HC and weaker\\nailments, but otherwise the original's equal. Great\\npower and medium range are its appeal.",
+   "en": "Replica 'Gravity Blade'. Weaker HC and ailments,\\nthe rest equal. Great power, medium range.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -7545,7 +7545,7 @@
     225052
    ],
    "jp": "対霊を強化した『シデ木刀・対霊型』の究極型。専用スキルが無くても\\nゴースト系の敵に物理ダメージを与えられるのは大きい。",
-   "en": "The ultimate 'Shide Bokuto (Anti-Ghost)'. A great\\nhelp: it deals physical damage to ghost-type\\nenemies even without a special skill.",
+   "en": "The ultimate 'Shide Bokuto (Anti-Ghost)'.\\nPhysically hurts ghost types with no special skill.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -7627,7 +7627,7 @@
     228412
    ],
    "jp": "対魔神族、対怪異に大ダメージを与えられる『シデ木刀』の発展型。\\n戦う相手次第では頼れる存在と言えるだろう。",
-   "en": "An evolved 'Shide Bokuto' that deals heavy\\ndamage to demons and aberrations. Against the\\nright opponent, it is a weapon you can rely on.",
+   "en": "Evolved 'Shide Bokuto'. Heavy damage to demons\\nand aberrations. Reliable against the right foe.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -8283,7 +8283,7 @@
     255292
    ],
    "jp": "『羽刀・三式』の長所である最大攻撃回数を極限まで伸ばした強化型。\\nここまで来ると、ただの意地としか思えない…。",
-   "en": "An enhanced 'Feather Blade (3)' that pushes its\\nstrong point, maximum attack count, to the limit.\\nAt this point it can only be sheer stubbornness...",
+   "en": "'Feather Blade (3)' with its attack count pushed\\nto the limit. Sheer stubbornness, surely...",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -8693,7 +8693,7 @@
     272092
    ],
    "jp": "使い易さを追求するというコンセプトに基づき設計された弓。\\n攻撃回数、攻撃力の振り幅が狭く、安定したダメージが期待出来る。",
-   "en": "A bow designed around the concept of ease of\\nuse. Attack count and Attack have a narrow\\nspread, so you can expect steady damage.",
+   "en": "A bow designed for ease of use. Attack count and\\nAttack vary little, so expect steady damage.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -10404,7 +10404,7 @@
     342652
    ],
    "jp": "何事にも(重力にさえ)囚われない海賊魂をモットーに設計された銃。\\n全てのスロットがフリーなのが魅力。",
-   "en": "A gun designed on the motto of a pirate spirit\\nbound by nothing (not even gravity). Its appeal:\\nevery slot is free.",
+   "en": "A gun with a pirate spirit bound by nothing (not\\neven gravity). Its appeal: every slot is free.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -11142,7 +11142,7 @@
     372892
    ],
    "jp": "火縄大砲の設計コンセプトを継承し、長所である火力を上げた銃砲。\\n最大攻撃回数が極度に少ないドラスティックな設計。",
-   "en": "Inherits the Fuse Cannon concept and raises its\\nstrong point, firepower. A drastic design with an\\nextremely low maximum attack count.",
+   "en": "Fuse Cannon concept, more firepower. A drastic\\ndesign with a tiny maximum attack count.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -12290,7 +12290,7 @@
     426652
    ],
    "jp": "リーズナブルな価格と『鞭の未来』をテーマに製作された武器。\\n将来への拡張性がネックとなり、ＨＣ向上以外は『鞭』と差が無い。",
-   "en": "Made for a reasonable price and 'the future of the\\nwhip'. Room to expand was the bottleneck: apart\\nfrom better HC, it is no different from the 'Whip'.",
+   "en": "Fairly priced, themed on 'the future of the whip'.\\nBut only its HC beats the 'Whip'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -12700,7 +12700,7 @@
     443452
    ],
    "jp": "ミトツダイラ専用の鎖系武器で、そのカテゴリー中では最強クラス。\\n遠距離攻撃が可能な点も魅力。固有武器ゆえ売却は不可能。",
-   "en": "For Mitotsudaira alone. Among the strongest\\nchains, with the added benefit of long-range\\nattacks. Cannot be sold.",
+   "en": "For Mitotsudaira alone. Among the strongest\\nchains, with long-range attacks. Cannot be sold.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -13028,7 +13028,7 @@
     456892
    ],
    "jp": "攻撃回数を抑える代わりに一撃の重さに重点を置いた鎖系武器。\\n銃の『狙いを定める』という概念も汲んでいる為、ＨＣもそれなり。",
-   "en": "A chain-type weapon that trades attack count for\\nheavy single blows. It also borrows the gun's idea\\nof 'taking aim', so its HC is decent.",
+   "en": "Trades attack count for heavy blows. Borrows\\nthe gun's idea of 'taking aim', so HC is decent.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -13110,7 +13110,7 @@
     460252
    ],
    "jp": "所持していると防御力が＋１される、攻防一体の鎖系武器。\\n攻撃回数は『銀鎖』に劣るが攻撃力では勝る鎖系最強武器のひとつ。",
-   "en": "Simply owning it raises Defense by 1.\\nFewer attacks than 'Silver Chains', but higher\\nAttack. One of the strongest chains.",
+   "en": "Owning it gives Defense +1. Fewer attacks than\\n'Silver Chains', more Attack. A top chain.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -19372,7 +19372,7 @@
     725692
    ],
    "jp": "刃の面積を拡げる事で威力を増強しようと設計された槍。\\n重量が増し威力が高まったが『薙ぎ払う』が必須となってしまった。",
-   "en": "A spear designed with a wider blade for more\\npower. The added weight made it stronger, but\\n'Sweep' is now required.",
+   "en": "A spear with a wider blade for more power. The\\nadded weight helps, but 'Sweep' is now required.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -20110,7 +20110,7 @@
     755932
    ],
    "jp": "Ｆ・ウオルシンガムの所有する『千本薔薇十字』のレプリカモデル。\\nスキルスロット数以外はオリジナルと同等で、最強クラスの槍。",
-   "en": "Replica of the 'Thousand Rose Cross' owned by\\nF. Walsingham. Equal to the original except in skill\\nslots: a spear of the strongest class.",
+   "en": "Replica of F. Walsingham's 'Thousand Rose\\nCross'. Equal but for slots. A top spear.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -22007,7 +22007,7 @@
     839932
    ],
    "jp": "攻撃回数の少なさ、攻撃力の高さ等、『ハチェット』以上に\\n斧系の特徴が際立っている。格闘士にも装備可能という特徴もある。",
-   "en": "Few attacks, high Attack: even more of a typical\\naxe than the 'Hatchet'. Another feature is that\\nBrawlers can equip it too.",
+   "en": "Few attacks, high Attack: even more of a typical\\naxe than the 'Hatchet'. Brawlers can equip it too.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -22417,7 +22417,7 @@
     856732
    ],
    "jp": "楽に木を伐採したいという要望から誕生した斧。電気を動力源にする\\n事で振りかぶる動作が省略され、攻撃回数の振り幅が小さくなった。",
-   "en": "An axe born from the wish to fell trees with ease.\\nRunning on electricity, it needs no wind-up, so its\\nattack count has little spread.",
+   "en": "An axe made to fell trees with ease. Electric, so\\nno wind-up and a steady attack count.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -22756,7 +22756,7 @@
     870172
    ],
    "jp": "所持するとドロップのレア度が5％補正される武器。\\n状態異常『マヒ』『威圧』を併せ持つ為、戦闘・交渉・採取と万能。",
-   "en": "Holding it adjusts drop rarity by 5%. With the\\nstatus ailments 'Paralysis' and 'Pressure', it suits\\ncombat, negotiation and gathering alike.",
+   "en": "Holding it adjusts drop rarity by 5%. Has both\\n'Paralysis' and 'Pressure', so it suits any mission.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -31267,7 +31267,7 @@
     1313692
    ],
    "jp": "アルカラ・デ・エナレス野球部御用達の投擲系武器。攻撃回数は\\n少なめだが、威力はそれなりにある。投擲系中では最もＨＣが高い。",
-   "en": "Throwing weapon of the Alcala de Henares\\nBaseball Club. Rather few attacks, but decent\\npower. The best HC of all throwing weapons.",
+   "en": "Used by the Alcala de Henares Baseball Club. Few\\nattacks, decent power, best HC of its type.",
    "max": null,
    "box": "weapon",
    "status": "todo",

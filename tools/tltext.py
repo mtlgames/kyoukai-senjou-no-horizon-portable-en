@@ -5,6 +5,7 @@ pinned by tools/extract.py check, so keys don't move). `refs` lists every (file,
 """
 import hashlib
 import json
+import math
 import os
 import re
 import time
@@ -135,7 +136,8 @@ def limits(e):
     wide = [pixels(x, not e['literal']) for x in lines]
     if count == 1 and len(lines) == 1:
         px = max(px, wide[0])
-    count = max(count, len(lines), sum(-(-w // px) or 1 for w in wide))
+    # A Japanese line a little over the budget still sits on one row in the game; a quarter over is a second row.
+    count = max(count, len(lines), sum(max(1, math.ceil(w / px - .25)) for w in wide))
     if cells:
         cells = max(cells, max(len(x) for x in lines))
     return px, count, cells

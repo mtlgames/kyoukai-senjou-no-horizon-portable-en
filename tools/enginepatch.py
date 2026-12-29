@@ -7,9 +7,7 @@ Notes and the list of call sites: docs/re/textdraw.md.
     python -X utf8 tools/enginepatch.py     assemble the patch and print its parts
 """
 import struct
-from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
 BASE = 0xC0
 DRAW = 0x18ec68          # draw(obj, str, float pos[2], colour, float spacing[2], float size[2])
 COUNT = 0x1a6ddc         # int count(str): characters, used only as `left = centre - count * size / 2`
@@ -313,7 +311,7 @@ cont:
     sw $s0, 0x11c($sp)
 """
 
-# Returns round(width at size 14 / 14), so the 14 callers keep their `count * size / 2` arithmetic.
+# Returns round(width / full-width cell), so the 14 callers keep their `count * size / 2` arithmetic.
 # Japanese strings count as before. Rounding leaves the centre at most size / 4 pixels off.
 COUNTER = """
     beqz $a0, done
@@ -341,15 +339,15 @@ char:
     sltiu $t3, $t3, 0x3c        # Shift-JIS lead byte
     addu $a0, $a0, $t3
     b char
-    addiu $v0, $v0, 14
+    addiu $v0, $v0, 76         # one full-width character
 latin:
     addu $t3, $t1, $t3
     lbu $t3, 0($t3)
     b char
     addu $v0, $v0, $t3
 round:
-    addiu $v0, $v0, 7
-    ori $t2, $zero, 14
+    addiu $v0, $v0, 38
+    ori $t2, $zero, 76
     divu $zero, $v0, $t2
     mflo $v0
 done:
@@ -359,11 +357,14 @@ done:
 
 
 def widths():
-    """ASCII 0x20..0x7e advances at size 14, from docs/widths.tsv. A space draws as half a cell."""
-    rows = (ROOT / 'docs/widths.tsv').read_text(encoding='ascii').splitlines()
-    table = {a[0]: int(a[1:]) for a in rows if a}
-    table[' '] = 7
-    return bytes(table[chr(c)] for c in range(0x20, 0x7f))
+    """ASCII 0x20..0x7e advances in quarter pixels of the font's 19 px cell (jpn0.pgf; a space is half a cell).
+
+    docs/widths.tsv rounds every letter up, which put centred text about 6 px left."""
+    return bytes((
+        38, 26, 43, 52, 44, 60, 54, 35, 27, 27, 44, 54, 26, 44, 26, 39, 56, 56, 56, 56, 56, 56, 56, 56, 56, 56,
+        26, 26, 54, 54, 54, 43, 60, 63, 56, 60, 64, 55, 55, 63, 60, 24, 53, 59, 53, 72, 65, 67, 56, 67, 59, 55,
+        56, 59, 60, 71, 63, 59, 56, 27, 43, 27, 39, 42, 36, 47, 50, 52, 48, 50, 35, 48, 47, 17, 25, 49, 22, 72,
+        48, 52, 49, 48, 32, 48, 36, 45, 49, 67, 49, 49, 46, 27, 27, 27, 49))
 
 
 def patches():

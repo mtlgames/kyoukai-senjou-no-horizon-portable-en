@@ -689,7 +689,7 @@
     3112
    ],
    "jp": "物理ATKスキル。1戦闘中1回限定。倍効果の\\n重撃と威力は超でかいが、回避の場合外れる。術式防御時、効果増大",
-   "en": "Physical ATK skill. Once per battle. Twice as\\nstrong as Hard Hit. Fails against Evasion.\\nStronger against Spell Defense.",
+   "en": "Physical ATK, once per battle. Twice Hard Hit.\\nMisses if evaded. Strong on Spell Defense.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -8903,7 +8903,7 @@
     28688
    ],
    "jp": "一斉系・術式ATKスキル。1戦闘中1回限定。INT、WISを上げ\\n攻撃が発動されるが、味方全員が姿勢制御・防御が発症する",
-   "en": "Simultaneous-Type Spell ATK skill. Once per\\nbattle. Raises INT and WIS to attack. All allies\\nsuffer Stance Control (Defense).",
+   "en": "Simultaneous-Type Spell ATK, once a battle.\\nINT, WIS up. All allies: Stance Control (Defense).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -8915,7 +8915,7 @@
     28700
    ],
    "jp": "術式攻撃。一斉系。INT[自]「+3」。WIS[自]「+3」。状態異常付与姿勢制御・防御[自全]。抵抗値姿勢制御・防御[自全]「=0」。",
-   "en": "Spell Attack. Simultaneous-Type. INT (Self):\\n+3. WIS (Self): +3. Inflict Stance (Defense) (All\\nAllies). Stance (Defense) Resist (All Allies): =0.",
+   "en": "Spell Attack. Simultaneous-Type. INT/WIS\\n(Self): +3. Stance (Defense) and Resist =0 (All).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -9235,7 +9235,7 @@
     29252
    ],
    "jp": "術式攻撃。攻撃力最大値[相]「=50%」。攻撃回数最大値[相]「=50%」。状態異常付与脱力[相](交渉)。抵抗値脱力[相]「-100%」(交渉)。",
-   "en": "Spell Attack. Max Attack (Foe): =50%. Max\\nAttack Count (Foe): =50%. Inflict Weakness\\n(Foe), Resist: -100% (Negotiation).",
+   "en": "Spell Attack. Max Attack, Max Attack Count\\n(Foe): =50%. Weakness (Foe) (Negotiation).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -12549,7 +12549,7 @@
     39544
    ],
    "jp": "物理DEFスキル。物理攻撃による被ダメージ量をかなり軽減するが\\n術式攻撃は、それに比べて多めの被ダメージ量となる",
-   "en": "Physical DEF skill. Greatly reduces damage\\ntaken from Physical Attacks, but damage from\\nSpell Attacks is higher by comparison.",
+   "en": "Physical DEF skill. Greatly cuts Physical Attack\\ndamage, but takes more from Spell Attacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -12669,7 +12669,7 @@
     40096
    ],
    "jp": "術式DEFスキル。術式攻撃による被ダメージ量をかなり軽減するが\\n物理攻撃は、それに比べて多めの被ダメージ量となる",
-   "en": "Spell DEF skill. Greatly reduces damage taken\\nfrom Spell Attacks, but damage from Physical\\nAttacks is higher by comparison.",
+   "en": "Spell DEF skill. Greatly cuts Spell Attack\\ndamage, but takes more from Physical Attacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -12789,7 +12789,7 @@
     40648
    ],
    "jp": "汎用DEFスキル。物理、術式攻撃による被ダメージ量を軽減するが\\nどちらも、中間分の被ダメージ量となる",
-   "en": "All-Purpose DEF skill. Reduces damage taken\\nfrom both Physical and Spell Attacks, but only\\nby a middling amount for each.",
+   "en": "All-Purpose DEF skill. Cuts Physical and Spell\\nAttack damage by a middling amount.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -16210,7 +16210,7 @@
     47840
    ],
    "jp": "STR[自]「+1」。AGL[自]「+1」。DEX[自]「+1」。PIT[自]「+1」。INT[自]「+1」。WIS[自]「+1」。CHR[自]「+1」。",
-   "en": "STR (Self): +1. AGL (Self): +1. DEX (Self):\\n+1. PIT (Self): +1. INT (Self): +1. WIS (Self):\\n+1. CHR (Self): +1.",
+   "en": "STR, AGL, DEX, PIT, INT, WIS,\\nCHR (Self): +1 each.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -16367,7 +16367,7 @@
     48020
    ],
    "jp": "特殊技能。STR[相]「-1」(敵LV399以下)。AGL[相]「-1」(敵LV399以下)。DEX[相]「-1」(敵LV399以下)。PIT[相]「-1」(敵LV399以下)。INT[相]「-1」(敵LV399以下)。WIS[相]「-1」(敵LV399以下)。CHR[相]「-1」(敵LV399以下)。",
-   "en": "Special Skill. STR (Foe): -1 (Foe LV 1-399). AGL\\n(Foe): -1 (Foe LV 1-399). DEX (Foe): -1 (Foe\\nLV 1-399). PIT (Foe): -1 (Foe LV 1-399). INT\\n(Foe): -1 (Foe LV 1-399). WIS (Foe): -1 (Foe LV\\n1-399). CHR (Foe): -1 (Foe LV 1-399).",
+   "en": "Special Skill. STR, AGL, DEX, PIT, INT, WIS, CHR\\n(Foe): -1 each (Foe LV 1-399).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -18169,7 +18169,7 @@
     51136
    ],
    "jp": "黒魔術師・特殊技能スキル。1戦闘中1回限定\\n6ターンの間、パーティー全員の防御は、全て術式防御扱いとなる",
-   "en": "Black Mage Special Skill. Once per battle. For\\n6 turns, all defense by the whole party counts\\nas Spell Defense.",
+   "en": "Black Mage Special Skill. Once per battle. For 6\\nturns all party defense is Spell Defense.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -21493,7 +21493,7 @@
     53912
    ],
    "jp": "STR[自]「+4」。AGL[自]「+4」。DEX[自]「+4」。PIT[自]「+4」。INT[自]「+4」。WIS[自]「+4」。CHR[自]「+4」。",
-   "en": "STR (Self): +4. AGL (Self): +4. DEX (Self):\\n+4. PIT (Self): +4. INT (Self): +4. WIS (Self):\\n+4. CHR (Self): +4.",
+   "en": "STR, AGL, DEX, PIT, INT, WIS,\\nCHR (Self): +4 each.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -21851,7 +21851,7 @@
     53896
    ],
    "jp": "特殊技能スキル。1戦闘1回限定\\n異常な数値の補正を受ける。HP30%回復。自身の全能力+4上昇",
-   "en": "Special Skill. Once per battle. Applies\\nabnormal bonuses. Restores 30% HP. Raises\\nall your stats by 4.",
+   "en": "Special Skill, once per battle. Abnormal\\nbonuses: restores 30% HP, all your stats +4.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -21927,7 +21927,7 @@
     54080
    ],
    "jp": "特殊技能スキル。1戦闘1回限定\\n異常な数値の補正を受ける。HP30%回復。自身の全能力+6上昇",
-   "en": "Special Skill. Once per battle. Applies\\nabnormal bonuses. Restores 30% HP. Raises\\nall your stats by 6.",
+   "en": "Special Skill, once per battle. Abnormal\\nbonuses: restores 30% HP, all your stats +6.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -21951,7 +21951,7 @@
     54096
    ],
    "jp": "STR[自]「+6」。AGL[自]「+6」。DEX[自]「+6」。PIT[自]「+6」。INT[自]「+6」。WIS[自]「+6」。CHR[自]「+6」。",
-   "en": "STR (Self): +6. AGL (Self): +6. DEX (Self):\\n+6. PIT (Self): +6. INT (Self): +6. WIS (Self):\\n+6. CHR (Self): +6.",
+   "en": "STR, AGL, DEX, PIT, INT, WIS,\\nCHR (Self): +6 each.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -21975,7 +21975,7 @@
     54264
    ],
    "jp": "特殊技能スキル。1戦闘1回限定\\n異常な数値の補正を受ける。HP30%回復。自身の全能力+7上昇",
-   "en": "Special Skill. Once per battle. Applies\\nabnormal bonuses. Restores 30% HP. Raises\\nall your stats by 7.",
+   "en": "Special Skill, once per battle. Abnormal\\nbonuses: restores 30% HP, all your stats +7.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -21999,7 +21999,7 @@
     54280
    ],
    "jp": "STR[自]「+7」。AGL[自]「+7」。DEX[自]「+7」。PIT[自]「+7」。INT[自]「+7」。WIS[自]「+7」。CHR[自]「+7」。",
-   "en": "STR (Self): +7. AGL (Self): +7. DEX (Self):\\n+7. PIT (Self): +7. INT (Self): +7. WIS (Self):\\n+7. CHR (Self): +7.",
+   "en": "STR, AGL, DEX, PIT, INT, WIS,\\nCHR (Self): +7 each.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -22391,7 +22391,7 @@
     55368
    ],
    "jp": "特殊技能スキル。1戦闘中1回限定\\n6ターンの間、味方パーティーのあらゆる防御が物理防御扱いとなる",
-   "en": "Special Skill. Once per battle. For 6 turns,\\nevery kind of defense by your party counts as\\nPhysical Defense.",
+   "en": "Special Skill, once per battle. For 6 turns, all\\nparty defense counts as Physical Defense.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -23215,7 +23215,7 @@
     56656
    ],
    "jp": "特殊技能スキル。1戦闘中1回。これを唱えられた敵パーティーは\\n9ターン後までに勝たないと全員が戦闘不能になる",
-   "en": "Special Skill. Once per battle. If the enemy party\\ndoes not win within 9 turns of this chant, all of\\nthem are Knocked Out.",
+   "en": "Special Skill, once per battle. Enemies who do\\nnot win within 9 turns are all Knocked Out.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -23281,7 +23281,7 @@
     56840
    ],
    "jp": "特殊技能スキル。1戦闘中1回。これを唱えられた敵パーティーは、\\n6ターン後までに勝たないと全員が戦闘不能になる",
-   "en": "Special Skill. Once per battle. If the enemy party\\ndoes not win within 6 turns of this chant, all of\\nthem are Knocked Out.",
+   "en": "Special Skill, once per battle. Enemies who do\\nnot win within 6 turns are all Knocked Out.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -23317,7 +23317,7 @@
     57024
    ],
    "jp": "特殊技能スキル。1戦闘中1回。これを唱えられた敵パーティーは、\\n3ターン後までに勝たないと全員が戦闘不能になる",
-   "en": "Special Skill. Once per battle. If the enemy party\\ndoes not win within 3 turns of this chant, all of\\nthem are Knocked Out.",
+   "en": "Special Skill, once per battle. Enemies who do\\nnot win within 3 turns are all Knocked Out.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -23899,7 +23899,7 @@
     57576
    ],
    "jp": "特殊技能スキル。1戦闘中1回限定。6ターンの間\\n味方パーティー全員のあらゆる攻撃が全て物理ダメージ扱いとなる",
-   "en": "Special Skill. Once per battle. For 6 turns, every\\nkind of attack by the whole party counts as\\nphysical damage.",
+   "en": "Special Skill, once per battle. For 6 turns, all\\nparty attacks deal physical damage.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26045,7 +26045,7 @@
     62544
    ],
    "jp": "特殊技能スキル。戦闘時の物理攻撃力を自身のレベルに応じて上げる\\n重ねて持つことで効果増大",
-   "en": "Special Skill. Raises Physical Attack in\\ncombat according to your level. Stacking it\\nincreases the effect.",
+   "en": "Special Skill. Raises Physical Attack in combat\\nby your level. Effect stacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26167,7 +26167,7 @@
     64200
    ],
    "jp": "特殊技能スキル。戦闘時の術式攻撃力を自身のレベルに応じて上げる\\n重ねて持つことで効果増大",
-   "en": "Special Skill. Raises Spell Attack in combat\\naccording to your level. Stacking it\\nincreases the effect.",
+   "en": "Special Skill. Raises Spell Attack in combat by\\nyour level. Effect stacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26389,7 +26389,7 @@
     66408
    ],
    "jp": "特殊技能スキル。戦闘時の物理防御力を自身のレベルに応じて上げる\\n重ねて持つことで効果増大",
-   "en": "Special Skill. Raises Physical Defense in\\ncombat according to your level. Stacking it\\nincreases the effect.",
+   "en": "Special Skill. Raises Physical Defense in combat\\nby your level. Effect stacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26496,7 +26496,7 @@
     67512
    ],
    "jp": "特殊技能スキル。戦闘時の術式防御力を自身のレベルに応じて上げる\\n重ねて持つことで効果増大",
-   "en": "Special Skill. Raises Spell Defense in\\ncombat according to your level. Stacking it\\nincreases the effect.",
+   "en": "Special Skill. Raises Spell Defense in combat by\\nyour level. Effect stacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34518,7 +34518,7 @@
     75804
    ],
    "jp": "３つ先までのフロアの罠情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "Shows trap information up to 3 floors\\nahead. Learning a higher version replaces it\\nautomatically. If others in the party hold this\\ntype of skill, the higher one takes priority.",
+   "en": "Shows trap information up to 3 floors ahead.\\nHigher versions replace it. If others in the party\\nhave this type of skill, the highest takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34584,7 +34584,7 @@
     75988
    ],
    "jp": "９つ先までのフロアの罠情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "Shows trap information up to 9 floors\\nahead. Learning a higher version replaces it\\nautomatically. If others in the party hold this\\ntype of skill, the higher one takes priority.",
+   "en": "Shows trap information up to 9 floors ahead.\\nHigher versions replace it. If others in the party\\nhave this type of skill, the highest takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34620,7 +34620,7 @@
     76172
    ],
    "jp": "12個先までのフロアの罠情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "Shows trap information up to 12 floors\\nahead. Learning a higher version replaces it\\nautomatically. If others in the party hold this\\ntype of skill, the higher one takes priority.",
+   "en": "Shows trap information up to 12 floors ahead.\\nHigher versions replace it. If others in the party\\nhave this type of skill, the highest takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34930,7 +34930,7 @@
     76356
    ],
    "jp": "３つ先までのフロアのモンスター情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "Shows monster information up to 3 floors\\nahead. Learning a higher version replaces it\\nautomatically. If others in the party hold this\\ntype of skill, the higher one takes priority.",
+   "en": "Shows monster information up to 3 floors ahead.\\nHigher versions replace it. If others in the party\\nhave this type of skill, the highest takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34996,7 +34996,7 @@
     76540
    ],
    "jp": "９つ先までのフロアのモンスター情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "Shows monster information up to 9 floors\\nahead. Learning a higher version replaces it\\nautomatically. If others in the party hold this\\ntype of skill, the higher one takes priority.",
+   "en": "Shows monster information up to 9 floors ahead.\\nHigher versions replace it. If others in the party\\nhave this type of skill, the highest takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -35032,7 +35032,7 @@
     76724
    ],
    "jp": "12個先までのフロアのモンスター情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "Shows monster information up to 12 floors\\nahead. Learning a higher version replaces it\\nautomatically. If others in the party hold this\\ntype of skill, the higher one takes priority.",
+   "en": "Shows monster info up to 12 floors ahead.\\nHigher versions replace it. If others in the party\\nhave this type of skill, the highest takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37204,7 +37204,7 @@
     80772
    ],
    "jp": "総長の役職に就ける。このスキルを持った者がPリーダーになってミッションに出た場合、その間、パーティーの\nHP/MPが10％増しとなる。途中でPリーダーになった場合は無効。\n※高LV.時に複数の総長が出来てしまいますが、これは仕様と割り切ります。",
-   "en": "Gives you the post of Chancellor. Party\\nHP/MP +10% on missions the holder starts\\nas party leader. No effect if made leader\\npartway through.\\n*At high LV. you may end up with several\\nChancellors. We call that a feature.",
+   "en": "Lets you be Chancellor. Party HP/MP +10% on\\nmissions the holder starts as party leader, not if\\nmade leader partway. *At high LV. you may have\\nseveral Chancellors. We call that a feature.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37805,7 +37805,7 @@
     82968
    ],
    "jp": "戦闘中、1ターン終了の度、味方側パーティーHPが+5%回復する\\nきっと、彼がカレーを振る舞ったに違いない",
-   "en": "In combat, restores 5% of your party's\\nHP at the end of every turn. No doubt he\\nserved everyone curry.",
+   "en": "In combat, restores 5% of party HP every turn\\nend. No doubt he served everyone curry.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39803,7 +39803,7 @@
     85740
    ],
    "jp": "経済フレーム時の左右三番艦に配置する事により、ミッションのドロップアイテムのレア確率を、『武蔵ルール』に則り上げられる。",
-   "en": "Economy Frame, 3rd side ship: raises the\\nchance of rare item drops on missions by\\nthe 'Musashi Rules'.",
+   "en": "Economy Frame, 3rd side ship: more rare drops\\non missions, by the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -41499,7 +41499,7 @@
     90524
    ],
    "jp": "獲得者のいるパーティーが、各ランク(下位～最上位)に合わせた空中での戦闘ミッションが可能になる。\n獲得したスキルよりもランクが下のものはミッション可能。\nこのスキルの場合、ランクUPと同時に自動的にスキルが差し替わる。\nつまり、『空質戦闘・中位』と『空質戦闘・上位』を同時に持つ事は無い。",
-   "en": "Lets a party with the holder take combat\\nmissions in the air to match each\\nrank (Low to Top).\\nMissions below your skill's rank are open too.\\nThis skill is replaced automatically on rank up.\\nSo you never hold 'Air Combat II' and 'Air\\nCombat III' at once.",
+   "en": "Lets a party with the holder take combat\\nmissions in the air of each rank (Low to Top), up\\nto your skill's rank. Replaced automatically on\\nrank up, so you never hold 'Air Combat II' and\\n'Air Combat III' at once.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -41611,7 +41611,7 @@
     92180
    ],
    "jp": "獲得者のいるパーティーが、各ランク(下位～最上位)に合わせた空中での採取ミッションが可能になる。\n獲得したスキルよりもランクが下のものはミッション可能。\nこのスキルの場合、ランクUPと同時に自動的にスキルが差し替わる。\nつまり、『空質採取・中位』と『空質採取・上位』を同時に持つ事は無い。",
-   "en": "Lets a party with the holder take gathering\\nmissions in the air to match each\\nrank (Low to Top).\\nMissions below your skill's rank are open too.\\nThis skill is replaced automatically on rank up.\\nSo you never hold 'Air Gathering II' and 'Air\\nGathering III' at once.",
+   "en": "Lets a party with the holder take gathering\\nmissions in the air of each rank (Low to Top), up\\nto your skill's rank. Replaced automatically on\\nrank up, so you never hold 'Air Gathering II' and\\n'Air Gathering III' at once.",
    "max": null,
    "box": "skill",
    "status": "todo",

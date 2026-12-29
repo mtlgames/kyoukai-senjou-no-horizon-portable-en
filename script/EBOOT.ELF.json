@@ -7404,7 +7404,7 @@
     3530688
    ],
    "jp": "女性専用のスタイルで鎖・鞭系、楽器系武器のスペシャリスト。\nトリッキーなスタイルスキルが多く、戦況を変えたい局面で重宝。",
-   "en": "Women only. Specializes in chains, whips and\ninstruments. Its many tricky Style Skills can\nturn the tide of battle.",
+   "en": "Women only. For chains, whips and instruments.\nMany tricky Style Skills to turn the tide.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7416,7 +7416,7 @@
     3530692
    ],
    "jp": "回復・能力補助に特化したスタイル。知力系ステータスの成長率が\n高い反面、腕力系は低い。武器は符系、銃系がメインとなる。",
-   "en": "Devoted to healing and support. INT-type stats\ngrow fast, but STR-type stats are low. Main\nweapons: charms and firearms.",
+   "en": "For healing and support. INT-type stats grow\nfast, STR-type are low. Charms and firearms.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7428,7 +7428,7 @@
     3530696
    ],
    "jp": "攻撃系術式に特化したスタイルで、符系、銃系がメインの武器。\n知力系の成長率は高いが腕力系は低い。扉を開ける術式も憶える。",
-   "en": "For attack spells. Main weapons: charms and\nfirearms. INT-type stats grow fast, STR-type\nstats are low. Learns a spell to open doors.",
+   "en": "Attack spells, charms and firearms. INT grows\nfast, STR slowly. Learns to open doors.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7440,7 +7440,7 @@
     3530700
    ],
    "jp": "女性専用のスタイルで弓系のスペシャリスト。\n攻撃力は高くはないが、術式を無効化するスキル『結界』は重宝する。",
-   "en": "Women only. Specialist in bow weapons. Its\nAttack is not high, but the skill 'Ward', which\nnullifies spells, is a great help.",
+   "en": "Women only. Bow specialist. Attack is not high,\nbut 'Ward', which nullifies spells, is a great help.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7452,7 +7452,7 @@
     3530704
    ],
    "jp": "各種の錬金が出来る唯一のスタイル。主力武器は符系と槌系という\n遠近万能型なので、いろいろな役割を果たせるが、成長は遅い。",
-   "en": "The only Style that can do alchemy. With charms\nand hammers it fights near and far and fills many\nroles, but it grows slowly.",
+   "en": "The only alchemy Style. Charms and hammers,\nnear or far. Many roles, slow growth.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7464,7 +7464,7 @@
     3530708
    ],
    "jp": "槍と盾がメインの攻防に優れた戦闘系スタイル。一部からしか\nスタイルチェンジ出来ない狭き門だが、頑強な武装は大きな魅力。",
-   "en": "A combat Style strong in attack and defense\nwith spear and shield. Few can change to it, but\nits sturdy gear is a great attraction.",
+   "en": "Spear and shield Style, strong on attack and\ndefense. Hard to change to, but has sturdy gear.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7476,7 +7476,7 @@
     3530712
    ],
    "jp": "拳メインの戦闘系スタイル。強力な打撃スキルが充実しているが、\n中距離以上の相手に苦戦必至という弱点がある。HP成長率が高い。",
-   "en": "Fights with fists. Powerful striking skills and\nfast HP growth, but struggles against foes at\nmedium range or beyond.",
+   "en": "Fist fighter. Strong striking skills and fast HP\ngrowth, but weak at medium range and beyond.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7488,7 +7488,7 @@
     3530716
    ],
    "jp": "刀がメインの戦闘系スタイルだが、槍も扱えるので、力押しの\nパーティーには欠かせない存在。攻撃スキル、防御スキルも優秀。",
-   "en": "A combat Style of blades that can also use\nspears, vital to a party that wins by force. Its\nattack and defense skills are excellent, too.",
+   "en": "Fights with blades and spears. Vital for winning\nby force. Fine attack and defense skills.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7512,7 +7512,7 @@
     3530724
    ],
    "jp": "扱える武器が多彩で、解錠といった特殊技能を持つ、器用さが売りの\nスタイル。成長は早めだが強力な攻撃スキルは少なめ。",
-   "en": "A versatile Style with many weapons and special\nskills such as unlocking. It grows fairly fast but\nhas few powerful attack skills.",
+   "en": "Versatile, with many weapons and skills such as\nunlocking. Grows fast; few powerful attacks.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7548,7 +7548,7 @@
     3530736
    ],
    "jp": "中位、上位、最上位、及びランクを持たないスタイルスキルを\n全て引き継ぎます。その後、連続して他の物を引き継ぐ事も可能。",
-   "en": "Carry over every Middle, High, Top and unranked\nStyle Skill. After that, you can go on to\ncarry over others.",
+   "en": "Carry over every Middle, High, Top and unranked\nStyle Skill. You can go on to carry over others.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7560,7 +7560,7 @@
     3530740
    ],
    "jp": "上位、最上位、及びランクを持たないスタイルスキルを\n全て引き継ぎます。その後、連続して他の物を引き継ぐ事も可能。",
-   "en": "Carry over every High, Top and unranked\nStyle Skill. After that, you can go on to\ncarry over others.",
+   "en": "Carry over every High, Top and unranked Style\nSkill. You can go on to carry over others.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7692,7 +7692,7 @@
     3530784
    ],
    "jp": "最上位の遊び人専用服を７色(並・火・水・地・風・重力・霊属性)\n錬金強化で生産する。",
-   "en": "Make Top-rank Entertainer Garb in 7 colors\n(Normal, Fire, Water, Earth, Wind, Gravity, Ghost)\nwith Alchemy Enhancement.",
+   "en": "Make Top Entertainer Garb in 7 colors (Normal,\nFire, Water, Earth, Wind, Gravity, Ghost).",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7704,7 +7704,7 @@
     3530788
    ],
    "jp": "武蔵ランクが最上位時、無装備のトーリと他でパーティーを組み、\n10回ミッションクリアする。",
-   "en": "At Musashi Rank Top, clear 10 missions with Tori\nand at least one other party member. Tori must\nhave nothing equipped.",
+   "en": "At Musashi Rank Top, clear 10 missions with an\nunequipped Tori and at least one other.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7716,7 +7716,7 @@
     3530792
    ],
    "jp": "トーリのキャラクターイベント１～９を見、\nスキル『トーリの心』を獲得後、トーリを奥多摩に連続60日配置。",
-   "en": "See Tori's Character Events 1-9, gain 'Heart\nof Tori', then station Tori on the Okutama for\n60 straight days.",
+   "en": "Get 'Heart of Tori' (Events 1-9), then station\nTori on the Okutama for 60 straight days.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7848,7 +7848,7 @@
     3530836
    ],
    "jp": "ホライゾンのキャラクターイベント１～９を見、ｽｷﾙ『ホライゾンの心』を\n獲得後、ホライゾンを多摩に14日間連続で配置。",
-   "en": "See Horizon's Character Events 1-9, gain 'Heart\nof Horizon', then station Horizon on the Tama\nfor 14 straight days.",
+   "en": "Horizon's Events 1-9 and 'Heart of Horizon',\nthen Horizon on the Tama 14 days straight.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8028,7 +8028,7 @@
     3530896
    ],
    "jp": "上位以上のミッション『シェイクスピア対ネシンバラ編』クリア後、\nネシンバラを品川に連続５日配置する。",
-   "en": "Clear 'Shakespeare Versus Neshinbara' at\nHigh or above, then station Neshinbara on the\nShinagawa for 5 straight days.",
+   "en": "Clear 'Shakespeare Versus Neshinbara' at High+,\nthen keep Neshinbara on Shinagawa 5 days.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8052,7 +8052,7 @@
     3530904
    ],
    "jp": "ネシンバラのイベント４を見た後、上位以上の『シェイクスピア対\nネシンバラ編』をクリア。30日以上開けて英国に再訪、５日経過。",
-   "en": "See Neshinbara's Event 4 and clear\n'Shakespeare Versus Neshinbara' at High\nor above. After 30 or more days, return to\nEngland for 5 days.",
+   "en": "Event 4, 'Shakespeare Versus Neshinbara' at\nHigh+, 30 days later 5 days in England.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8112,7 +8112,7 @@
     3530924
    ],
    "jp": "ネシンバラのキャラクターイベント１～９を見、ｽｷﾙ『ネシンバラの心』を\n獲得後、学生にスタイルチェンジして30日経過。",
-   "en": "See Neshinbara's Character Events 1-9, gain\n'Heart of Neshinbara', then change to Student\nand let 30 days pass.",
+   "en": "Get 'Heart of Neshinbara' (Events 1-9), then be\na Student for 30 days.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8124,7 +8124,7 @@
     3530928
    ],
    "jp": "夏(７～８月)、最上位の水着(男性用)を信頼度５以上のネシンバラに着せ、\n夕方を迎える。但し、水着は新品のみ。",
-   "en": "In summer (July-August), dress Neshinbara\n(trust 5+) in a new Top-rank Men's\nSwimsuit until evening.",
+   "en": "July-August: Neshinbara (trust 5+) in a new\nTop-rank Men's Swimsuit until evening.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8160,7 +8160,7 @@
     3530940
    ],
    "jp": "上位以上のミッション『三河消失』を見た後、三河着港状態のまま\nシロジロを多摩か武蔵野に配置して連続３日が経過する。",
-   "en": "See 'Mikawa's Disappearance' at High or above,\nthen, still in port, station Shirojiro on the Tama\nor the Musashino for 3 straight days.",
+   "en": "See 'Mikawa's Disappearance' at High+. Still in\nport, Shirojiro on Tama/Musashino 3 days.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8172,7 +8172,7 @@
     3530944
    ],
    "jp": "イベント３を見た後、ミッション『ハワードと交渉』をクリアし、\n英国着港状態でシロジロを多摩か武蔵野に配置して連続３日が経過。",
-   "en": "See Event 3 and clear 'Negotiating with\nHoward', then, in port in England, station\nShirojiro on the Tama or the Musashino\nfor 3 straight days.",
+   "en": "See Event 3, clear 'Negotiating with Howard'. In\nEngland, Shirojiro on Tama/Musashino 3 days.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8208,7 +8208,7 @@
     3530956
    ],
    "jp": "上位以上のミッション『ハワードと交渉』をクリア。\n30日以上開けてから英国を再訪し、英国着港のまま10日が経過する。",
-   "en": "Clear 'Negotiating with Howard' at High or\nabove. After 30 or more days, return to England\nand stay in port for 10 days.",
+   "en": "Clear 'Negotiating with Howard' at High+. After\n30+ days, return to England for 10 days.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8220,7 +8220,7 @@
     3530960
    ],
    "jp": "シロジロのキャラクターイベント７を見ている状態で、上位以上の\nミッション『隆包対シロジロ』をクリア。その後、英国を再訪。",
-   "en": "With Shirojiro's Character Event 7 seen, clear\n'Takakane Versus Shirojiro' at High or above,\nthen return to England.",
+   "en": "See Shirojiro's Event 7, clear 'Takakane Versus\nShirojiro' at High+, then return to England.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8244,7 +8244,7 @@
     3530968
    ],
    "jp": "シロジロのキャラクターイベント１～９を見、スキル『シロジロの心』を\n獲得後、最上位ランクの武蔵を下関に連続14日停泊させる。",
-   "en": "See Shirojiro's Character Events 1-9, gain\n'Heart of Shirojiro', then keep the Top-rank\nMusashi in Shimonoseki for 14 straight days.",
+   "en": "Get 'Heart of Shirojiro' (Events 1-9), then dock\na Top-rank Musashi in Shimonoseki 14 days.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8256,7 +8256,7 @@
     3530972
    ],
    "jp": "夏(７～８月)、最上位の水着(男性用)を信頼度５以上のシロジロに着せ、\n夕方を迎える。但し、水着は新品のみ。",
-   "en": "In summer (July-August), dress Shirojiro\n(trust 5+) in a new Top-rank Men's\nSwimsuit until evening.",
+   "en": "July-August: Shirojiro (trust 5+) in a new\nTop-rank Men's Swimsuit until evening.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8364,7 +8364,7 @@
     3531008
    ],
    "jp": "IZUMO内で点蔵とメアリのペアを30回ミッションに派遣する。\n※結果は問わない。",
-   "en": "Send just Tenzo and Mary on 30\nmissions in IZUMO.\n(Any result counts.)",
+   "en": "Send just Tenzo and Mary on 30 missions in\nIZUMO. (Any result counts.)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8376,7 +8376,7 @@
     3531012
    ],
    "jp": "点蔵のキャラクターイベント１～９を見、\nスキル『点蔵の心』を獲得後、点蔵を多摩に連続14日配置する。",
-   "en": "See Tenzo's Character Events 1-9, gain 'Heart\nof Tenzo', then station Tenzo on the Tama for\n14 straight days.",
+   "en": "Get 'Heart of Tenzo' (Events 1-9), then station\nTenzo on the Tama for 14 straight days.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8448,7 +8448,7 @@
     3531036
    ],
    "jp": "ウルキアガのキャラクターイベント４を見た後、\nミッション『再戦！ｳﾙｷｱｶﾞ対ﾍﾞｰｺﾝ』をクリア、７日が経過する。",
-   "en": "See Ulquiaga's Character Event 4, clear\n'Rematch! Ulquiaga Versus Bacon',\nthen let 7 days pass.",
+   "en": "See Ulquiaga's Event 4, clear 'Rematch! Ulquiaga\nVersus Bacon', then let 7 days pass.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8508,7 +8508,7 @@
     3531056
    ],
    "jp": "ウルキアガのキャラクターイベント１～９を見、\nスキル『ウルキアガの心』を獲得後、学生となり、そのまま７日が経過する。",
-   "en": "See Ulquiaga's Character Events 1-9, gain\n'Heart of Ulquiaga', then become a Student and\nstay one for 7 days.",
+   "en": "Get 'Heart of Ulquiaga' (Events 1-9), then be a\nStudent for 7 days.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8520,7 +8520,7 @@
     3531060
    ],
    "jp": "夏(７～８月)、最上位の水着(男性用)を信頼度５以上のウルキアガに着せ、\n夕方を迎える。但し、水着は新品のみ。",
-   "en": "In summer (July-August), dress Ulquiaga\n(trust 5+) in a new Top-rank Men's\nSwimsuit until evening.",
+   "en": "In summer (July-August), dress Ulquiaga (trust\n5+) in a new Top Men's Swimsuit until evening.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8640,7 +8640,7 @@
     3531100
    ],
    "jp": "ナイトのキャラクターイベント１～９を見、\nスキル『ナイトの心』を獲得後、ナイトを奥多摩に連続14日間配置する。",
-   "en": "See Naito's Character Events 1-9, gain 'Heart\nof Naito', then station Naito on the Okutama for\n14 straight days.",
+   "en": "Get 'Heart of Naito' (Events 1-9), then station\nNaito on the Okutama for 14 straight days.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8772,7 +8772,7 @@
     3531144
    ],
    "jp": "ナルゼのキャラクターイベント１～９を見、\nスキル『ナルゼの心』を獲得後、ナルゼを奥多摩に連続14日配置する。",
-   "en": "See Naruze's Character Events 1-9, gain 'Heart\nof Naruze', then station Naruze on the Okutama\nfor 14 straight days.",
+   "en": "Get 'Heart of Naruze' (Events 1-9), then keep\nNaruze on the Okutama for 14 straight days.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8820,7 +8820,7 @@
     3531160
    ],
    "jp": "最上位ランクの武蔵でミトツダイラが奥多摩に配置されている間、\n食料備蓄90％越えが連続14日経過する。",
-   "en": "At Musashi Rank Top, with Mitotsudaira\nstationed on the Okutama, keep food above 90\npercent for 14 straight days.",
+   "en": "At Musashi Rank Top, Mitotsudaira on the\nOkutama, food over 90% for 14 days straight.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8904,7 +8904,7 @@
     3531188
    ],
    "jp": "ミトツダイラのキャラクターイベント１～９を見、\nスキル『ミトツダイラの心』を獲得後、最上位の銀鎖を錬金強化で生産する。",
-   "en": "See Mitotsudaira's Character Events 1-9, gain\n'Heart of Mitotsudaira', then make Top-rank\nSilver Chains with Alchemy Enhancement.",
+   "en": "Get 'Heart of Mitotsudaira' (Events 1-9), then\nalchemize Top-rank Silver Chains.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9072,7 +9072,7 @@
     3531244
    ],
    "jp": "アデーレのイベント１を見た後、ミッション『アデーレ対砲撃』を\nクリア。その後、アデーレを含めたパーティーを10回派遣する。",
-   "en": "See Adele's Event 1, then clear 'Adele\nVersus Shelling'. After that, send parties with\nAdele on 10 missions.",
+   "en": "See Adele's Event 1, clear 'Adele Versus\nShelling', then do 10 missions with Adele.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9096,7 +9096,7 @@
     3531252
    ],
    "jp": "アデーレを武蔵フレーム全枠(品川・浅草・多摩・村山・高尾・\n青梅・武蔵野・奥多摩)に配置する、を３回。(※最低１艦１日配置)",
-   "en": "Station Adele in every frame slot (Shinagawa,\nAsakusa, Tama, Murayama, Takao, Oume,\nMusashino, Okutama) 3 times. (1+ day each.)",
+   "en": "Station Adele in all 8 frame slots (Shinagawa to\nOkutama) 3 times, 1+ day on each ship.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9168,7 +9168,7 @@
     3531276
    ],
    "jp": "アデーレのイベント１～９を見、スキル『アデーレの心』を獲得後、\nミッション『武蔵上のクリスマス』をアデーレをＰリーダーでクリア。",
-   "en": "See Adele's Events 1-9, gain 'Heart of\nAdele', then clear 'Musashi Christmas' with\nAdele as party leader.",
+   "en": "Get 'Heart of Adele' (Events 1-9), then clear\n'Musashi Christmas' with Adele as leader.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9228,7 +9228,7 @@
     3531296
    ],
    "jp": "ノリキを多摩に配置し、上位以上の『三征西班牙戦・対一般戦士団』\n『三征西班牙戦・二代対隆包』『三征西班牙戦・直政対房栄』をクリア。",
-   "en": "Station Noriki on the Tama and clear 'Tres\nEspana: Rank and File', 'Tres Espana: Futayo\nVersus Takakane' and 'Tres Espana: Naomasa\nVersus Fusae' at High or above.",
+   "en": "Noriki on Tama: clear 'Tres Espana' Rank and\nFile, Futayo/Takakane, Naomasa/Fusae at High+.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9300,7 +9300,7 @@
     3531320
    ],
    "jp": "ノリキのキャラクターイベント１～９を見、スキル『ノリキの心』を獲得後、\nトーリ、シロジロ、ネシンバラ、点蔵、ウルキアガを同時に騎士にする。",
-   "en": "See Noriki's Character Events 1-9, gain 'Heart\nof Noriki', then make Tori, Shirojiro, Neshinbara,\nTenzo and Ulquiaga Knights at the same time.",
+   "en": "Get 'Heart of Noriki' (Events 1-9). Make Tori,\nShirojiro, Neshinbara, Tenzo, Ulquiaga Knights.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9432,7 +9432,7 @@
     3531364
    ],
    "jp": "浅間のキャラクターイベント１～９を見、\nスキル『浅間の心』を獲得後、浅間を奥多摩に連続14日配置する。",
-   "en": "See Asama's Character Events 1-9, gain 'Heart\nof Asama', then station Asama on the Okutama\nfor 14 straight days.",
+   "en": "Get 'Heart of Asama' (Events 1-9), then station\nAsama on the Okutama for 14 straight days.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9456,7 +9456,7 @@
     3531372
    ],
    "jp": "最上位の蜻蛉切を所持している状態で、\n二代が最上位のダンジョンミッションを２つ、単独でクリアする。",
-   "en": "With Top-rank Tonbokiri in your possession,\nclear 2 Top-rank dungeon missions\nwith Futayo alone.",
+   "en": "Own a Top Tonbokiri, then clear 2 Top-rank\ndungeon missions with Futayo alone.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9564,7 +9564,7 @@
     3531408
    ],
    "jp": "二代のキャラクターイベント１～９を見、スキル『二代の心』を獲得後、\n最上位のミッション『二代対宗茂』をクリアし、７日が経過する。",
-   "en": "See Futayo's Character Events 1-9, gain 'Heart\nof Futayo', clear 'Futayo Versus Muneshige' at\nTop, then let 7 days pass.",
+   "en": "Futayo's Events 1-9, 'Heart of Futayo', clear\n'Futayo Versus Muneshige' at Top, wait 7 days.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9792,7 +9792,7 @@
     3531484
    ],
    "jp": "武蔵ランクが最上位時、喜美とトーリを奥多摩に連続30日配置する。\n※どちらが指揮官でも構わない。",
-   "en": "At Musashi Rank Top, station Kimi and Tori\non the Okutama for 30 straight days. (Either\nmay be commander.)",
+   "en": "At Musashi Rank Top, Kimi and Tori on the\nOkutama 30 days straight, either as commander.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9816,7 +9816,7 @@
     3531492
    ],
    "jp": "武蔵ランクが最上位時、夏(７～８月)に喜美、浅間、ミトツダイラに\n専用水着を着せ、３人とも連続20日ミッションに出さない。",
-   "en": "At Musashi Rank Top, in summer (July-August),\ndress Kimi, Asama and Mitotsudaira in swimsuits\nand keep all 3 off missions for 20 straight days.",
+   "en": "Musashi Rank Top, July-August: Kimi, Asama,\nMitotsudaira in swimsuits, 20 days off missions.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9828,7 +9828,7 @@
     3531496
    ],
    "jp": "喜美のキャラクターイベント１～９を見、\nスキル『喜美の心』を獲得後、喜美を多摩に連続14日配置する。",
-   "en": "See Kimi's Character Events 1-9, gain 'Heart\nof Kimi', then station Kimi on the Tama for\n14 straight days.",
+   "en": "Get 'Heart of Kimi' (Events 1-9), then station\nKimi on the Tama for 14 straight days.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -10056,7 +10056,7 @@
     3531572
    ],
    "jp": "誾のイベント５を見た後、ミッション『海水浴場運営』をクリアする。\n海が運営期間中(７～８月)に讃岐に再訪し、10日が経過する。",
-   "en": "See Gin's Event 5, clear 'Running the Beach\nResort', then return to Sanuki in beach season\n(July-August) for 10 days.",
+   "en": "See Gin's Event 5, clear 'Running the Beach\nResort', then 10 days in Sanuki in July-August.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -10092,7 +10092,7 @@
     3531584
    ],
    "jp": "誾のキャラクターイベント１～９を見、スキル『誾の心』を獲得後から\nカウントし、誾＆宗茂ペアのミッション派遣数が10回到達。※結果は不問。",
-   "en": "See Gin's Character Events 1-9, gain 'Heart of\nGin', then send just Gin and Muneshige on 10\nmissions. (Any result counts.)",
+   "en": "See Gin's Events 1-9, gain 'Heart of Gin', then\nsend Gin and Muneshige as a pair on 10 missions.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -10128,7 +10128,7 @@
     3531596
    ],
    "jp": "上位以上の『三河消失』を見た後、三河に着港状態のまま、\n宗茂と誾のペアをミッションに10回派遣する。※結果は問わない。",
-   "en": "See 'Mikawa's Disappearance' at High or above,\nthen, still in port, send just Muneshige and Gin\non 10 missions. (Any result counts.)",
+   "en": "See 'Mikawa's Disappearance' at High+. Still in\nport, send Muneshige and Gin on 10 missions.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -10140,7 +10140,7 @@
     3531600
    ],
    "jp": "上位以上のミッション『二代対宗茂』をクリア後からカウントし、\n宗茂と二代のペアをミッションに10回派遣する。※結果は問わない。",
-   "en": "Clear 'Futayo Versus Muneshige' at High or\nabove, then send just Muneshige and Futayo on\n10 missions. (Any result counts.)",
+   "en": "Clear 'Futayo Versus Muneshige' at High+, then\n10 missions with just Muneshige and Futayo.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -10152,7 +10152,7 @@
     3531604
    ],
    "jp": "上位以上のミッション『祭り』クリア後からカウントし、IZUMOにて\n宗茂と誾のペアを10回ミッションに派遣する。※結果は問わない。",
-   "en": "Clear 'The Festival' at High or above, then send\njust Muneshige and Gin on 10 missions in IZUMO.\n(Any result counts.)",
+   "en": "Clear 'The Festival' at High+, then 10 missions\nin IZUMO with just Muneshige and Gin.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -10212,7 +10212,7 @@
     3531624
    ],
    "jp": "宗茂のキャラクターイベント６を見た後からカウントし、\n宗茂と誾のペアをミッションに50回派遣する。※結果は問わない。",
-   "en": "See Muneshige's Character Event 6, then\nsend just Muneshige and Gin on 50 missions.\n(Any result counts.)",
+   "en": "See Muneshige's Event 6, then do 50 missions\nwith just Muneshige and Gin. (Any result.)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -10224,7 +10224,7 @@
     3531628
    ],
    "jp": "宗茂のキャラクターイベント１～９を見、スキル『宗茂の心』を獲得後、\n宗茂を奥多摩に配置、連続20日が経過する。",
-   "en": "See Muneshige's Character Events 1-9, gain\n'Heart of Muneshige', then station Muneshige on\nthe Okutama for 20 straight days.",
+   "en": "Get 'Heart of Muneshige' (Events 1-9), then\nkeep Muneshige on Okutama 20 straight days.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -10236,7 +10236,7 @@
     3531632
    ],
    "jp": "夏(７～８月)、最上位の水着(男性用)を信頼度５以上の宗茂に着せ、\n夕方を迎える。但し、水着は新品のみ。",
-   "en": "In summer (July-August), dress Muneshige\n(trust 5+) in a new Top-rank Men's\nSwimsuit until evening.",
+   "en": "July-August: Muneshige (trust 5+) in a new\nTop-rank Men's Swimsuit until evening.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11141,7 +11141,7 @@
     3536608
    ],
    "jp": "左舷一番艦\"浅草\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：物理索敵・外交索敵・採取索敵・\n運航指揮・総長連合・倉庫管理・貿易手段・銀行管理・食料生産・生徒会",
-   "en": "Port ship 1, Asakusa. Crew abilities boost\ncommander skills: Physical Scouting, Diplomatic\nScouting, Gathering Scouting, Navigation\nCommand, Chancellor's Officers, Warehouse\nManagement, Trade Methods, Bank Management,\nFood Production, Student Council",
+   "en": "Asakusa. Boosts: Physical/Diplomacy/Gathering\nScouting, Navigation, Chancellor's Officers,\nWarehouse, Trade, Bank, Food, Student Council",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11153,7 +11153,7 @@
     3536612
    ],
    "jp": "右舷一番艦\"品川\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：物理索敵・外交索敵・採取索敵・\n運航指揮・総長連合・倉庫管理・貿易手段・銀行管理・食料生産・生徒会",
-   "en": "Starboard ship 1, Shinagawa. Crew abilities boost\ncommander skills: Physical Scouting, Diplomatic\nScouting, Gathering Scouting, Navigation\nCommand, Chancellor's Officers, Warehouse\nManagement, Trade Methods, Bank Management,\nFood Production, Student Council",
+   "en": "Shinagawa: Physical/Diplomacy/Gathering\nScouting, Navigation, Chancellor's Officers,\nWarehouse, Trade, Bank, Food, Student Council",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11165,7 +11165,7 @@
     3536616
    ],
    "jp": "左舷二番艦\"村山\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：物理索敵・外交索敵・採取索敵・\n運航指揮・総長連合・倉庫管理・貿易手段・銀行管理・食料生産・生徒会",
-   "en": "Port ship 2, Murayama. Crew abilities boost\ncommander skills: Physical Scouting, Diplomatic\nScouting, Gathering Scouting, Navigation\nCommand, Chancellor's Officers, Warehouse\nManagement, Trade Methods, Bank Management,\nFood Production, Student Council",
+   "en": "Murayama: Physical/Diplomacy/Gathering\nScouting, Navigation, Chancellor's Officers,\nWarehouse, Trade, Bank, Food, Student Council",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11177,7 +11177,7 @@
     3536620
    ],
    "jp": "右舷二番艦\"多摩\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：物理索敵・外交索敵・採取索敵・\n運航指揮・総長連合・倉庫管理・貿易手段・銀行管理・食料生産・生徒会",
-   "en": "Starboard ship 2, Tama. Crew abilities boost\ncommander skills: Physical Scouting, Diplomatic\nScouting, Gathering Scouting, Navigation\nCommand, Chancellor's Officers, Warehouse\nManagement, Trade Methods, Bank Management,\nFood Production, Student Council",
+   "en": "Tama. Boosts: Physical/Diplomacy/Gathering\nScouting, Navigation, Chancellor's Officers,\nWarehouse, Trade, Bank, Food, Student Council",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11189,7 +11189,7 @@
     3536624
    ],
    "jp": "左舷三番艦\"青梅\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：物理索敵・外交索敵・採取索敵・\n運航指揮・総長連合・倉庫管理・貿易手段・銀行管理・食料生産・生徒会",
-   "en": "Port ship 3, Oume. Crew abilities boost\ncommander skills: Physical Scouting, Diplomatic\nScouting, Gathering Scouting, Navigation\nCommand, Chancellor's Officers, Warehouse\nManagement, Trade Methods, Bank Management,\nFood Production, Student Council",
+   "en": "Oume. Boosts: Physical/Diplomacy/Gathering\nScouting, Navigation, Chancellor's Officers,\nWarehouse, Trade, Bank, Food, Student Council",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11201,7 +11201,7 @@
     3536628
    ],
    "jp": "右舷三番艦\"高尾\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：物理索敵・外交索敵・採取索敵・\n運航指揮・総長連合・倉庫管理・貿易手段・銀行管理・食料生産・生徒会",
-   "en": "Starboard ship 3, Takao. Crew abilities boost\ncommander skills: Physical Scouting, Diplomatic\nScouting, Gathering Scouting, Navigation\nCommand, Chancellor's Officers, Warehouse\nManagement, Trade Methods, Bank Management,\nFood Production, Student Council",
+   "en": "Takao. Boosts: Physical/Diplomacy/Gathering\nScouting, Navigation, Chancellor's Officers,\nWarehouse, Trade, Bank, Food, Student Council",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11213,7 +11213,7 @@
     3536632
    ],
    "jp": "中央前艦\"武蔵野\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：物理索敵・外交索敵・採取索敵・\n運航指揮・総長連合・倉庫管理・貿易手段・銀行管理・食料生産・生徒会",
-   "en": "Fore ship, Musashino. Crew abilities boost\ncommander skills: Physical Scouting, Diplomatic\nScouting, Gathering Scouting, Navigation\nCommand, Chancellor's Officers, Warehouse\nManagement, Trade Methods, Bank Management,\nFood Production, Student Council",
+   "en": "Musashino: Physical/Diplomacy/Gathering\nScouting, Navigation, Chancellor's Officers,\nWarehouse, Trade, Bank, Food, Student Council",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11228,7 +11228,7 @@
     3536732
    ],
    "jp": "中央後艦\"奥多摩\"\n後部スロット：指揮官室。ここに配置された者が指揮官となります。\n前部スロット：補佐室。ここに配置された者が補佐となります。",
-   "en": "Aft ship, Okutama.\nRear slot: commander's room. The person\nstationed here is the commander.\nFront slot: aide's room, for the aide.",
+   "en": "Aft ship, Okutama.\nRear slot: commander's room.\nFront slot: aide's room.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11240,7 +11240,7 @@
     3536640
    ],
    "jp": "左舷一番艦\"浅草\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：術式索敵・運航指揮・総長連合・\n倉庫管理・貿易手段・銀行管理・食料生産・生徒会・術式防衛・中庭休憩",
-   "en": "Port ship 1, Asakusa. Crew abilities boost\ncommander skills: Spell Scouting, Navigation\nCommand, Chancellor's Officers, Warehouse\nManagement, Trade Methods, Bank Management,\nFood Production, Student Council, Spell\nProtection, Yard Nap",
+   "en": "Asakusa. Boosts: Spell Scouting/Protection,\nNavigation, Chancellor's Officers, Warehouse,\nTrade, Bank, Food, Student Council, Yard Nap",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11253,7 +11253,7 @@
     3536676
    ],
    "jp": "右舷一番艦\"品川\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：術式索敵・運航指揮・総長連合・\n倉庫管理・貿易手段・銀行管理・食料生産・生徒会・術式防衛・中庭休憩",
-   "en": "Starboard ship 1, Shinagawa. Crew abilities boost\ncommander skills: Spell Scouting, Navigation\nCommand, Chancellor's Officers, Warehouse\nManagement, Trade Methods, Bank Management,\nFood Production, Student Council, Spell\nProtection, Yard Nap",
+   "en": "Shinagawa. Boosts: Spell Scouting/Protection,\nNavigation, Chancellor's Officers, Warehouse,\nTrade, Bank, Food, Student Council, Yard Nap",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11266,7 +11266,7 @@
     3536680
    ],
    "jp": "左舷二番艦\"村山\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：術式索敵・運航指揮・総長連合・\n倉庫管理・貿易手段・銀行管理・食料生産・生徒会・術式防衛・中庭休憩",
-   "en": "Port ship 2, Murayama. Crew abilities boost\ncommander skills: Spell Scouting, Navigation\nCommand, Chancellor's Officers, Warehouse\nManagement, Trade Methods, Bank Management,\nFood Production, Student Council, Spell\nProtection, Yard Nap",
+   "en": "Murayama. Boosts: Spell Scouting/Protection,\nNavigation, Chancellor's Officers, Warehouse,\nTrade, Bank, Food, Student Council, Yard Nap",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11279,7 +11279,7 @@
     3536684
    ],
    "jp": "右舷二番艦\"多摩\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：術式索敵・運航指揮・総長連合・\n倉庫管理・貿易手段・銀行管理・食料生産・生徒会・術式防衛・中庭休憩",
-   "en": "Starboard ship 2, Tama. Crew abilities boost\ncommander skills: Spell Scouting, Navigation\nCommand, Chancellor's Officers, Warehouse\nManagement, Trade Methods, Bank Management,\nFood Production, Student Council, Spell\nProtection, Yard Nap",
+   "en": "Tama. Crew boosts: Spell Scouting/Protection,\nNavigation, Chancellor's Officers, Warehouse,\nTrade, Bank, Food, Student Council, Yard Nap",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11292,7 +11292,7 @@
     3536688
    ],
    "jp": "左舷三番艦\"青梅\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：術式索敵・運航指揮・総長連合・\n倉庫管理・貿易手段・銀行管理・食料生産・生徒会・術式防衛・中庭休憩",
-   "en": "Port ship 3, Oume. Crew abilities boost\ncommander skills: Spell Scouting, Navigation\nCommand, Chancellor's Officers, Warehouse\nManagement, Trade Methods, Bank Management,\nFood Production, Student Council, Spell\nProtection, Yard Nap",
+   "en": "Oume. Crew boosts: Spell Scouting/Protection,\nNavigation, Chancellor's Officers, Warehouse,\nTrade, Bank, Food, Student Council, Yard Nap",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11305,7 +11305,7 @@
     3536692
    ],
    "jp": "右舷三番艦\"高尾\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：術式索敵・運航指揮・総長連合・\n倉庫管理・貿易手段・銀行管理・食料生産・生徒会・術式防衛・中庭休憩",
-   "en": "Starboard ship 3, Takao. Crew abilities boost\ncommander skills: Spell Scouting, Navigation\nCommand, Chancellor's Officers, Warehouse\nManagement, Trade Methods, Bank Management,\nFood Production, Student Council, Spell\nProtection, Yard Nap",
+   "en": "Takao. Crew boosts: Spell Scouting/Protection,\nNavigation, Chancellor's Officers, Warehouse,\nTrade, Bank, Food, Student Council, Yard Nap",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11318,7 +11318,7 @@
     3536696
    ],
    "jp": "中央前艦\"武蔵野\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：術式索敵・運航指揮・総長連合・\n倉庫管理・貿易手段・銀行管理・食料生産・生徒会・術式防衛・中庭休憩",
-   "en": "Fore ship, Musashino. Crew abilities boost\ncommander skills: Spell Scouting, Navigation\nCommand, Chancellor's Officers, Warehouse\nManagement, Trade Methods, Bank Management,\nFood Production, Student Council, Spell\nProtection, Yard Nap",
+   "en": "Musashino. Boosts: Spell Scouting/Protection,\nNavigation, Chancellor's Officers, Warehouse,\nTrade, Bank, Food, Student Council, Yard Nap",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11330,7 +11330,7 @@
     3536672
    ],
    "jp": "左舷一番艦\"浅草\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：物理索敵・運航指揮・総長連合・\n倉庫管理・貿易手段・銀行管理・食料生産・生徒会・物理防衛・学食主導",
-   "en": "Port ship 1, Asakusa. Crew abilities boost\ncommander skills: Physical Scouting, Navigation\nCommand, Chancellor's Officers, Warehouse\nManagement, Trade Methods, Bank Management,\nFood Production, Student Council, Physical\nProtection, Meal Plan",
+   "en": "Asakusa. Boosts: Physical Scouting/Protection,\nNavigation, Chancellor's Officers, Warehouse,\nTrade, Bank, Food, Student Council, Meal Plan",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11342,7 +11342,7 @@
     3536704
    ],
    "jp": "左舷一番艦\"浅草\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：根回交渉・採取検索・運航指揮・\n総長連合・倉庫管理・貿易手段・銀行管理・食料生産・生徒会・捜索鑑定",
-   "en": "Port ship 1, Asakusa. Crew abilities boost\ncommander skills: Groundwork Talks, Gathering\nSearch, Navigation Command, Chancellor's\nOfficers, Warehouse Management, Trade\nMethods, Bank Management, Food Production,\nStudent Council, Search and Appraisal",
+   "en": "Asakusa. Crew boosts: Talks, Search,\nNavigation, Chancellor's Officers, Warehouse,\nTrade, Banking, Food, Student Council, Appraisal",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11354,7 +11354,7 @@
     3536708
    ],
    "jp": "右舷一番艦\"品川\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：根回交渉・採取検索・運航指揮・\n総長連合・倉庫管理・貿易手段・銀行管理・食料生産・生徒会・捜索鑑定",
-   "en": "Starboard ship 1, Shinagawa. Crew abilities boost\ncommander skills: Groundwork Talks, Gathering\nSearch, Navigation Command, Chancellor's\nOfficers, Warehouse Management, Trade\nMethods, Bank Management, Food Production,\nStudent Council, Search and Appraisal",
+   "en": "Shinagawa. Crew boosts: Talks, Search,\nNavigation, Chancellor's Officers, Warehouse,\nTrade, Banking, Food, Student Council, Appraisal",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11366,7 +11366,7 @@
     3536712
    ],
    "jp": "左舷二番艦\"村山\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：根回交渉・採取検索・運航指揮・\n総長連合・倉庫管理・貿易手段・銀行管理・食料生産・生徒会・捜索鑑定",
-   "en": "Port ship 2, Murayama. Crew abilities boost\ncommander skills: Groundwork Talks, Gathering\nSearch, Navigation Command, Chancellor's\nOfficers, Warehouse Management, Trade\nMethods, Bank Management, Food Production,\nStudent Council, Search and Appraisal",
+   "en": "Murayama. Crew boosts: Talks, Search,\nNavigation, Chancellor's Officers, Warehouse,\nTrade, Banking, Food, Student Council, Appraisal",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11378,7 +11378,7 @@
     3536716
    ],
    "jp": "右舷二番艦\"多摩\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：根回交渉・採取検索・運航指揮・\n総長連合・倉庫管理・貿易手段・銀行管理・食料生産・生徒会・捜索鑑定",
-   "en": "Starboard ship 2, Tama. Crew abilities boost\ncommander skills: Groundwork Talks, Gathering\nSearch, Navigation Command, Chancellor's\nOfficers, Warehouse Management, Trade\nMethods, Bank Management, Food Production,\nStudent Council, Search and Appraisal",
+   "en": "Tama. Crew boosts: Talks, Search, Navigation,\nChancellor's Officers, Warehouse, Trade,\nBanking, Food, Student Council, Appraisal",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11390,7 +11390,7 @@
     3536720
    ],
    "jp": "左舷三番艦\"青梅\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：根回交渉・採取検索・運航指揮・\n総長連合・倉庫管理・貿易手段・銀行管理・食料生産・生徒会・捜索鑑定",
-   "en": "Port ship 3, Oume. Crew abilities boost\ncommander skills: Groundwork Talks, Gathering\nSearch, Navigation Command, Chancellor's\nOfficers, Warehouse Management, Trade\nMethods, Bank Management, Food Production,\nStudent Council, Search and Appraisal",
+   "en": "Oume. Crew boosts: Talks, Search, Navigation,\nChancellor's Officers, Warehouse, Trade,\nBanking, Food, Student Council, Appraisal",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11402,7 +11402,7 @@
     3536724
    ],
    "jp": "右舷三番艦\"高尾\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：根回交渉・採取検索・運航指揮・\n総長連合・倉庫管理・貿易手段・銀行管理・食料生産・生徒会・捜索鑑定",
-   "en": "Starboard ship 3, Takao. Crew abilities boost\ncommander skills: Groundwork Talks, Gathering\nSearch, Navigation Command, Chancellor's\nOfficers, Warehouse Management, Trade\nMethods, Bank Management, Food Production,\nStudent Council, Search and Appraisal",
+   "en": "Takao. Crew boosts: Talks, Search, Navigation,\nChancellor's Officers, Warehouse, Trade,\nBanking, Food, Student Council, Appraisal",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11414,7 +11414,7 @@
     3536728
    ],
    "jp": "中央前艦\"武蔵野\"。指揮官が該当するスキルを所持していると配置人員の\n能力分、補正を受けられます。／スキル：根回交渉・採取検索・運航指揮・\n総長連合・倉庫管理・貿易手段・銀行管理・食料生産・生徒会・捜索鑑定",
-   "en": "Fore ship, Musashino. Crew abilities boost\ncommander skills: Groundwork Talks, Gathering\nSearch, Navigation Command, Chancellor's\nOfficers, Warehouse Management, Trade\nMethods, Bank Management, Food Production,\nStudent Council, Search and Appraisal",
+   "en": "Musashino. Crew boosts: Talks, Search,\nNavigation, Chancellor's Officers, Warehouse,\nTrade, Banking, Food, Student Council, Appraisal",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -12353,7 +12353,7 @@
     3544600
    ],
    "jp": "経験値を充分貯めた人に食事させる事でレベルアップが行えます。\nレベルの上がる人がいないと選べません。――以上。",
-   "en": "Giving a meal to someone with enough EXP\nlevels them up. This cannot be chosen if no one\ncan level up. --That is all.",
+   "en": "A meal levels up anyone with enough EXP. Only if\nsomeone can level up. --That is all.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -30724,7 +30724,7 @@
     3623112
    ],
    "jp": "各キャラのステータスや所持品、スキルの確認、装備(＋スキルのセット)が\n出来ます。倉庫(\"武蔵\")内のアイテム確認や受け渡しも出来ます。",
-   "en": "Check each character's stats, inventory and skills,\nand equip gear (and set its skills). You can also check\nand transfer items in the warehouse (Musashi).",
+   "en": "Check stats, items and skills, equip gear (and its\nskills). Check and move Musashi warehouse items.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -30748,7 +30748,7 @@
     3623120
    ],
    "jp": "各キャラの所持品、スキルの確認、装備(＋スキルのセット)が出来ます。\nステータスの確認もここから行えます。",
-   "en": "Check each character's inventory and skills,\nand equip gear (and set its skills). You can also\ncheck stats from here.",
+   "en": "Check each character's inventory, skills and stats,\nand equip gear (and set its skills).",
    "max": null,
    "box": "executable",
    "status": "todo",

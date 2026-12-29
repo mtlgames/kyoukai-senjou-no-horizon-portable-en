@@ -21,7 +21,7 @@ def test_position_independent():
 
 def test_counter_widths():
     w = ep.widths()
-    assert len(w) == 95 and w[0] == 7 and w[ord('W') - 32] == 13
+    assert len(w) == 95 and w[0] == 38 and w[ord('W') - 32] == 71
 
 
 @pytest.mark.skipif(not ELF.exists(), reason='plain EBOOT not dumped')

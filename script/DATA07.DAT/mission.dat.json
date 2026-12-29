@@ -9434,7 +9434,7 @@
     147088
    ],
    "jp": "依頼人の話を黙って聞く。\\nクリア条件：10ターン、スキル『何もしない』だけで生き残る。",
-   "en": "Listen to the client in silence.\\nClear condition: Survive 10 turns using only\\nthe skill 'Do Nothing'.",
+   "en": "Listen to the client in silence.\\nClear condition: 'Do Nothing' for 10 turns.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -9586,7 +9586,7 @@
     147632
    ],
    "jp": "喜美とミトツダイラをデートで満足させる。\\nクリア条件：最終ルームの喜美とミトツダイラに交渉で勝つ。",
-   "en": "Satisfy Kimi and Mitotsudaira on a date.\\nClear condition: Out-negotiate Kimi and\\nMitotsudaira in the final room.",
+   "en": "Satisfy Kimi and Mitotsudaira on a date.\\nClear condition: Out-negotiate them both.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -12796,7 +12796,7 @@
     159600
    ],
    "jp": "ペテン師一味と交渉し、依頼人から巻き上げた金を取り戻す。\\nクリア条件：最終ルームの突破。",
-   "en": "Negotiate with the con man's gang and take\\nback the client's money.\\nClear condition: Get through the final room.",
+   "en": "Negotiate with the con man's gang,\\nregain the money.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -14509,7 +14509,7 @@
     166808
    ],
    "jp": "錬金術士のパーティーが『長寿の秘薬の素』を届ける。\\nクリア条件：『長寿の秘薬の素』１個を所持して最終ルーム突破。",
-   "en": "Alchemist party: deliver a 'Life Elixir Base'.\\nClear condition: Get through the final room\\nholding 'Life Elixir Base' x1.",
+   "en": "Alchemist party: deliver a 'Life Elixir Base'.\\nClear condition: Clear the final room with it.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -14960,7 +14960,7 @@
     168848
    ],
    "jp": "栄光丸に一定以上ダメージを与える。\\nクリア条件：５ターン以内に栄光丸のＨＰを50％以下にする。",
-   "en": "Deal the Regno Unito a set amount of damage.\\nClear condition: Bring the Regno Unito's HP to\\n50% or less within 5 turns.",
+   "en": "Deal the Regno Unito a set amount of damage.\\nClear condition: Its HP at 50% within 5 turns.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -17647,7 +17647,7 @@
     180136
    ],
    "jp": "教皇総長、ガリレオに粗相の無いように接する。\\nクリア条件：楽器を使用した交渉で教皇総長、ガリレオに勝つ。",
-   "en": "Treat the Pope-Chancellor and Galileo well.\\nClear condition: Out-negotiate them both,\\nusing musical instruments.",
+   "en": "Treat the Pope-Chancellor and Galileo well.\\nClear condition: Win the talks by instrument.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -18491,7 +18491,7 @@
     183536
    ],
    "jp": "三征西班牙の高速船を牽制する。\\nクリア条件：10ターン相手を殺さずに、HPを減少させて終了。",
-   "en": "Keep Tres Espana's fast ships in check.\\nClear condition: Reduce enemy HP without\\nkilling the enemy for 10 turns.",
+   "en": "Check Tres Espana's fast ships for 10 turns.\\nClear condition: Cut enemy HP without killing.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -20188,7 +20188,7 @@
     152120
    ],
    "jp": "斧系の武器を用い森を開墾する。森を聖域とする勢力に要注意！\\nクリア条件：最終ルームの突破。",
-   "en": "Clear the forest with axes. Beware of those\\nwho hold it sacred!\\nClear condition: Get through the final room.",
+   "en": "Clear a forest some hold sacred, using axes.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",

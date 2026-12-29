@@ -2,67 +2,82 @@
 
 Addresses are module addresses (RAM = 0x08804000 + address, ELF file offset = address + 0xC0).
 
-**Status (interim): squeezing is feasible, but the patch has not yet run in the emulator.** Every "effective
-limit" below is the design value. Treat all of them as unverified until this line changes. The 0.6 floor is
-a design choice; legibility has not been tested on screen.
+**Status: proven in PPSSPP on the signed English build** (`tools/build.py` path, cold boot): the patch is in
+RAM and squeezes the sites marked "English" below; dialogue and speaker plate draw as before. Not tested on
+real hardware.
+
+## Space width
+
+- **Dialogue: 4.6 px** (measured on screen: `|`, `| 10 spaces |`, `| 20 spaces |` put the second bar at
+  x 60, 106, 152, so 46 px per 10 spaces). `docs/widths.tsv` says 5, which is safe for wrapping. Narration
+  was not measured separately.
+- **Menu draw (`0x18ec68`): half the drawn size, 7 px at 14** (code at `0x18eef0`; the hook uses the same
+  rule). Count menu spaces as 7, not 5.
 
 ## Draw path
 
-- `0x18ec68` `draw(obj, str, float pos[2], colour, float spacing[2], float size[2])`: the string draw for
-  menus, lists, footers, mission and battle text. `size.x` sets both glyph quad width and advance
-  (`size.x / cell`), independent of `size.y`, so narrowing `size.x` squeezes a string with no other change.
-  Proportional: advance = PGF advance (26.6) at `glyph+0x30`. A space advances half the size
-  (**7 px at size 14, not the 5 in docs/widths.tsv**). It draws left to right from `pos` and never clips.
-- `0x17868` is a shared widget that calls `draw` at `0x17934` for most lists (command, weapon, skill, item
-  popup). Those are told apart by `pos.x` and the widget's own caller.
-- Dialogue and narration use other classes (vtables at `0x38e040`, functions `0x191440`, `0x18fe4c`,
-  `0x192b6c`, `0x195178`). The patch does not touch them.
-- Font object: vtable at `obj+0x38`; `+0x40` returns the font (`+0` proportional flag, `+0x3c` cell width),
-  `+0x80` glyph index of a character, `+0x90` glyph info.
-- Centred lists take `left = centre - count * size / 2`, with `count` from `0x1a6ddc` (characters, so English
-  is placed as if each letter were 14 px). 14 call sites.
+- `0x18ec68` `draw(obj, str, float pos[2], colour, float spacing[2], float size[2])`: menus, lists, footers,
+  mission and battle text. `size.x` sets glyph quad width and advance (`size.x / cell`, cell = 19),
+  independent of `size.y`, so narrowing `size.x` squeezes a string and nothing else. Advance = `glyph+0x30`
+  (26.6). It draws left to right from `pos` and never clips. A glyph not preloaded by `0x19ec28` is skipped.
+- `0x17868` is a shared widget that calls `draw` at `0x17934` for most lists. The patch tells them apart by
+  the widget's caller (saved at `0x68($sp)`) and `pos.x`.
+- Dialogue and narration use other classes (vtables at `0x38e040`: `0x191440`, `0x18fe4c`, `0x192b6c`,
+  `0x195178`). Not patched.
+- Font object: vtable at `obj+0x38`; `+0x40` returns the font (`+0` proportional flag, `+0x3c` cell),
+  `+0x80` glyph index, `+0x90` glyph info.
+- Centred text is placed by the caller as `centre - count * size / 2`, `count` from `0x1a6ddc` (characters).
 
-## Patch (tools/enginepatch.py, not yet in the build)
+## Patch (tools/enginepatch.py, applied by tools/build.py)
 
-- Hook on `0x18ec68`: for a call site in `SITES` and an all-ASCII string wider than its cell,
-  `size.x *= max(0.6, cell / width)` (widest line of a multi-line string).
-- `0x1a6ddc` returns `round(width at size 14 / 14)`, so centred lists use the real width.
-- Code sits in `0x1894f4..0x189ad0` (unreferenced functions, no relocation entry inside). Position
-  independent, relocation table unchanged.
-- Nothing calls `apply()` yet: `tools/insert.py` must call it on the ELF before signing.
+- Hook on `0x18ec68`: for a site in `SITES` and an all-ASCII string wider than its cell,
+  `size.x *= max(0.5, cell / width)` (widest line). Centred sites also move right by half of what was saved.
+- `0x1a6ddc` returns `round(width / full cell)`, so centred lists use the real width (at most size / 4 off).
+- Code in `0x1894f4..0x189ad0` (unreferenced functions, no relocation inside). Position independent.
 
-## Limits for translators
+## Boxes
 
-`natural` = string width at size 14 (docs/widths.tsv, space = 7). Longest natural width that fits after
-squeezing = box / 0.6 * 14 / drawn size. Without the patch it is box * 14 / size. A box only gets the larger
-figure if its row says the call site is known **and** the status line above says proven.
+Longest natural width (size 14, space 7) that the patch fits: `box * 14 / size / scale`. Translators: use
+scale 0.55. 0.5 is the floor; beyond it text overflows.
 
-| box | px | size | call site (pos.x) | natural max at 0.6 |
+"English" = squeezed on the signed English build. "marker" = squeezed or checked with the patch poked into
+the marker image. "site" = draw call identified, squeeze not seen there. "guess" = limit or alignment assumed.
+
+| box | SITES limit | size | draw key | evidence |
 |---|---|---|---|---|
-| mission (list) | 202 | 12 | 165120 (77) | 393 |
-| mission (title bar) | 202 | 14 | 1645a0 (104) | **336, use this for titles** |
-| mission-status | 132 | 12 | 164e1c (328) | 256 |
-| mission-prompt | 138 | 14 | 165208 (334) | 230 |
-| mission-summary (+client, reward, condition: one string) | 390 | 14 | 164be8 (72) | 650, per line |
-| mission-label | 40 | 14 | 1649d8 (16) | 66 |
-| name (crew tab) | 104 | 14 | 17934 (48) | 173 |
-| inventory | 134 | 14 | 17934 (84) | 223 |
-| command | 112 | 14 | 17934 (30) | 186 |
-| card | 80 | 14 | 17934 (45), shares pos with the item list | 133 |
-| skill | 216 | 14 | 81384 (39), 17934 (113) | 360 |
-| skill-use (centred) | 96 | 14 | 17934 (154) | 160 |
-| skill-value (right aligned) | 58 | 14 | 17934 (290, 406) | 96 |
-| weapon-type (right aligned) | 40 | 14 | 17934 (155) | 66 |
-| equipment-heading | 228 | 14 | 17934 (189) | 380 |
-| item-action | 80 | 14 | 17934 (244) | 133 |
-| prompt | 170 | 14 | 5e4e8 (4) | 283 |
-| style | 50 | 14 | 84434 (308), 84684 (379) | 83 |
-| personal | 112 | 14 | 81834 | 186 |
-| hub (centred) | 82 | 14 | 5e3f8 | 136 |
-| system (centred) | 82 | 14 | 16df00 | 136 |
-| option (centred) | 72 | 14 | e5ee0, e5fd4, e60c8 | 120 |
-| label, material, quantity | 118 to 170 | 14 | eb91c (300) | box / 0.6 |
-| battle | 408 | 14 | 1db8b0 (44) | 680 |
-| dialogue, narration | 356 | - | not patched | unchanged |
-| speaker, ship-type, frame, reward (alone), client (alone), rank, outside, party, position, party-line, location, slot, save, save-place, save-slot, notice, map-intro, briefing, weapon list outside the shop | | | **call site not found: unverified, assume no squeeze** | box only |
-| footer, description, detail | 408 to 450 | 14 | 5e574, 17934 (12), multi-line, fits already | box only |
+| mission (title bar, list) | 202 | 14 / 12 | `0x1645a0`, `0x165120` | site. **Titles: natural max at 0.55 = 367 (title bar), 428 (list)** |
+| mission-summary (client, reward, condition: one string) | 390 | 14 | `0x164be8` | marker |
+| mission-label | 40 | 14 | `0x1649d8` | English |
+| mission-status | 132 | 12 | `0x164e1c` | site |
+| mission-prompt | 138 | 14 | `0x165208` | site |
+| hub (centred) | 82 | 14 | `0x5e3f8` | English |
+| system (centred) | 82 | 14 | `0x16df00` | English |
+| option (centred) | 72 | 14 | `0xe5ee0`, `0xe5fd4`, `0xe60c8` | site |
+| outside (centred) | 112 | 14 | `0x1421c8` | English |
+| slot (centred) | 118 | 14 | `0xe9e48` | site |
+| party | 150 | 14 | `0x13e568` | English |
+| party-line, position included | 440 | 14 | `0x13e688` | marker |
+| inventory (shop weapon list) | 134 | 12 | `0xedeec`, x 84 | marker |
+| name (shop crew tab) | 104 | 10 | `0x1d09c`, x 48 | site |
+| name plate on profile screens | 140 | 14 | `0x841e8` | guess |
+| command | 112 | 14 | `0xedeec` x 30, `0xb0aac` x 30 | site |
+| item list on character screens | 176 | 14 | `0x79dd8`, x 45 | site |
+| card (skill list) | **not covered**: shares the item list's key, so 176 | 14 | `0x79dd8`, x 45 | - |
+| item-action | 80 | 14 | `0x79dd8`, x 244 | English |
+| equipment-heading | 228 | 14 | `0x2a678`, x 189 | site |
+| weapon-type (treated as left aligned) | 40 | 12 | `0x2a678`, x 155 | guess |
+| skill (detail heading) | 216 | 14 | `0x20dfc` x 113, `0x81384` | site |
+| item detail heading | 216 | 14 | `0x7e9e0` | guess (limit) |
+| skill-use (treated as left aligned) | 96 | 12 | `0x20dfc`, x 154 | guess |
+| skill-value (treated as left aligned) | 58 | 12 | `0x20dfc`, x 290 / 406 | guess |
+| prompt | 170 | 14 | `0x5e4e8`, `0x16dfe8`, `0x1422bc`, `0x17ad0` x 4 | site |
+| style | 50 | 14 | `0x84434`, `0x84684` | English |
+| personal | 112 | 14 | `0x81834` | English |
+| ship-type | 144 | 10 | `0x17ad0`, x 304 | site |
+| frame (and the name above it) | 140 | 12 | `0x17ad0`, x 314 | site |
+| label, material, quantity | 170 | 14 | `0xeb91c` | guess (limit) |
+| save, save-place, save-slot | not patchable: the firmware's save dialog draws them | | | - |
+| battle unit names, battle message box | not patched | | `0x1d788c`, `0x1db8b0` | - |
+| speaker, narration, dialogue | not patched | | dialogue classes | unchanged |
+| rank, reward/client alone, location, map-intro, briefing, notice | no site found | | | box only |
+| footer, description, detail, condition | multi-line, fit already | | | box only |
