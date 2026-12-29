@@ -26,6 +26,10 @@ class Game(psp.Run):
         self.ws.call('cpu.breakpoint.add', address=BASE + vaddr, enabled=True)
         self.hooks[BASE + vaddr] = fn
 
+    def unhook(self, vaddr):
+        self.ws.call('cpu.breakpoint.remove', address=BASE + vaddr)
+        self.hooks.pop(BASE + vaddr, None)
+
     def reg(self, name): return self.ws.call('cpu.getReg', name=name)['uintValue']
     def set_reg(self, name, v): self.ws.call('cpu.setReg', name=name, value=v)
     def write(self, addr, data):
