@@ -34,7 +34,7 @@
     168
    ],
    "jp": "何もしないで、行動を1回パスする",
-   "en": "",
+   "en": "Does nothing and passes for one action.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -46,7 +46,7 @@
     180
    ],
    "jp": "何もしない。",
-   "en": "",
+   "en": "Does nothing.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -71,7 +71,7 @@
     364
    ],
    "jp": "何もない。",
-   "en": "",
+   "en": "There is nothing here.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -211,7 +211,7 @@
     904
    ],
    "jp": "物理ATKスキル。足元の石を投げつける\\n距離は無制限判定",
-   "en": "",
+   "en": "Physical ATK skill. Throws a stone lying at your\\nfeet. Unlimited range.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -355,7 +355,7 @@
     1456
    ],
    "jp": "物理ATKスキル。足元の石を力いっぱい投げつける\\n距離は、無制限判定",
-   "en": "",
+   "en": "Physical ATK skill. Throws a stone lying at your\\nfeet with all your might. Unlimited range.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -439,7 +439,7 @@
     2008
    ],
    "jp": "物理ATKスキル。足元の大岩を投げつける\\n距離は、無制限判定",
-   "en": "",
+   "en": "Physical ATK skill. Throws a boulder lying at your\\nfeet. Unlimited range.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -559,7 +559,7 @@
     2560
    ],
    "jp": "物理ATKスキル。1戦闘中1回限定\\n霊系に対し、大ダメージ",
-   "en": "",
+   "en": "Physical ATK skill. Once per battle. Deals heavy\\ndamage to ghost-type enemies.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -689,7 +689,7 @@
     3112
    ],
    "jp": "物理ATKスキル。1戦闘中1回限定。倍効果の\\n重撃と威力は超でかいが、回避の場合外れる。術式防御時、効果増大",
-   "en": "",
+   "en": "Physical ATK skill. Once per battle. Twice as\\nstrong as Hard Hit. Fails against Evasion.\\nStronger against Spell Defense.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -1052,7 +1052,7 @@
     4216
    ],
    "jp": "物理ATKスキル。1戦闘中1回限定\\n戦闘用のでかいダメージを敵に与える",
-   "en": "",
+   "en": "Physical ATK skill. Once per battle. For combat.\\nDeals big damage to the enemy.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -1274,7 +1274,7 @@
     4768
    ],
    "jp": "物理ATKスキル。1戦闘中1回限定\\n戦闘用の大きなダメージを敵に与える",
-   "en": "",
+   "en": "Physical ATK skill. Once per battle. For combat.\\nDeals great damage to the enemy.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -1658,7 +1658,7 @@
     5320
    ],
    "jp": "物理ATKスキル。1戦闘中1回限定。重い攻撃を放つ為の補正を行う\\n攻撃力が増える補正が掛かる",
-   "en": "",
+   "en": "Physical ATK skill. Once per battle. Readies\\nyou to deliver a heavy attack with a bonus\\nthat raises Attack.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -1790,7 +1790,7 @@
     5872
    ],
    "jp": "物理ATKスキル。武器を利用し、振って斬る",
-   "en": "",
+   "en": "Physical ATK skill. Swings the weapon to slash.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -1966,7 +1966,7 @@
     6976
    ],
    "jp": "物理ATKスキル。武器を利用し、直線的に刺す",
-   "en": "",
+   "en": "Physical ATK skill. Thrusts the\\nweapon straight ahead.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -2069,7 +2069,7 @@
     8080
    ],
    "jp": "物理ATKスキル。武器を利用し、横に一線払う",
-   "en": "",
+   "en": "Physical ATK skill. Sweeps the weapon sideways\\nin a single stroke.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -2155,7 +2155,7 @@
     8632
    ],
    "jp": "物理ATKスキル。重い武器を利用し、斬る",
-   "en": "",
+   "en": "Physical ATK skill. Cuts with a heavy weapon.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -2239,7 +2239,7 @@
     9184
    ],
    "jp": "物理ATKスキル。殴る。素手にも装着可能である",
-   "en": "",
+   "en": "Physical ATK skill. Punches. Can be set even\\nwhen bare-handed.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -2323,7 +2323,7 @@
     9736
    ],
    "jp": "物理ATKスキル。蹴る",
-   "en": "",
+   "en": "Physical ATK skill. Kicks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -2407,7 +2407,7 @@
     10288
    ],
    "jp": "物理ATKスキル。投げ技を繰り出す",
-   "en": "",
+   "en": "Physical ATK skill. Performs a throw.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -2491,7 +2491,7 @@
     10840
    ],
    "jp": "物理ATKスキル。極め技でしめる",
-   "en": "",
+   "en": "Physical ATK skill. Squeezes with a joint lock.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -2575,7 +2575,7 @@
     11392
    ],
    "jp": "物理ATKスキル。受け流して攻撃",
-   "en": "",
+   "en": "Physical ATK skill. Parries and attacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -2659,7 +2659,7 @@
     11944
    ],
    "jp": "物理ATKスキル。払うことによる攻撃",
-   "en": "",
+   "en": "Physical ATK skill. Attacks with a swipe.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -3070,7 +3070,7 @@
     12496
    ],
    "jp": "物理ATKスキル。お試しスターターセット\\n攻撃力最大値+40して物理攻撃",
-   "en": "",
+   "en": "Physical ATK skill. Trial starter set. Physical\\nAttack with maximum Attack +40.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -3107,7 +3107,7 @@
     12680
    ],
    "jp": "物理ATKスキル。お試しスターターセット\\n攻撃力最大値+80して物理攻撃",
-   "en": "",
+   "en": "Physical ATK skill. Trial starter set. Physical\\nAttack with maximum Attack +80.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -3202,7 +3202,7 @@
     13784
    ],
    "jp": "物理ATKスキル。相手が戦闘不能になることがある",
-   "en": "",
+   "en": "Physical ATK skill. May leave the\\ntarget Knocked Out.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -3645,7 +3645,7 @@
     14336
    ],
    "jp": "物理ATKスキル。ツメを使った\\nダメージをくらった相手は確率によって、毒が発症する",
-   "en": "",
+   "en": "Physical ATK skill. Uses claws. A damaged\\ntarget may be afflicted with Poison.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -3766,7 +3766,7 @@
     14888
    ],
    "jp": "物理ATKスキル。ツメで引き裂く\\nダメージをくらった相手は確率によって、毒が発症する",
-   "en": "",
+   "en": "Physical ATK skill. Rends with claws. A damaged\\ntarget may be afflicted with Poison.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -3864,7 +3864,7 @@
     15440
    ],
    "jp": "物理ATKスキル。ツメでの数多い\\nダメージをくらった相手は確率によって、マヒが発症する",
-   "en": "",
+   "en": "Physical ATK skill. A flurry of claws. A damaged\\ntarget may be afflicted with Paralysis.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -3984,7 +3984,7 @@
     15992
    ],
    "jp": "物理ATKスキル。牙を使ったかみつき攻撃",
-   "en": "",
+   "en": "Physical ATK skill. A biting attack with fangs.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4068,7 +4068,7 @@
     16544
    ],
    "jp": "物理ATKスキル。牙でかみ砕くかみつき大攻撃",
-   "en": "",
+   "en": "Physical ATK skill. A big biting attack that\\ncrushes with fangs.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4152,7 +4152,7 @@
     17096
    ],
    "jp": "物理ATKスキル。牙ですごくかみ砕くすごい攻撃",
-   "en": "",
+   "en": "Physical ATK skill. A terrific attack that crushes\\nterrifically with fangs.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4236,7 +4236,7 @@
     17648
    ],
    "jp": "物理ATKスキル。槍を利用した火属性の連続突き",
-   "en": "",
+   "en": "Physical ATK skill. A rapid series of\\nfire-attribute thrusts with a spear.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4536,7 +4536,7 @@
     18200
    ],
    "jp": "ミトツダイラ専用・物理ATKスキル\\n特殊な軌道を描く銀鎖での攻撃",
-   "en": "",
+   "en": "Mitotsudaira's Physical ATK skill. A Silver Chains\\nattack that follows an odd path.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4610,7 +4610,7 @@
     18752
    ],
    "jp": "ミトツダイラ専用・物理ATKスキル\\n特殊な軌道を描くスペシャル技。攻撃回数の幅が大きい",
-   "en": "",
+   "en": "Mitotsudaira's Physical ATK skill. Special move,\\nodd path. Attack count varies widely.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4730,7 +4730,7 @@
     19304
    ],
    "jp": "ミトツダイラ専用・物理ATKスキル。特殊な軌道を描く\\n超スペシャル技。攻撃回数の幅が大きく、威力の幅も大きい",
-   "en": "",
+   "en": "Mitotsudaira's Physical ATK skill. Super special,\\nodd path. Attack count and power vary widely.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4850,7 +4850,7 @@
     19856
    ],
    "jp": "ノリキ専用・物理ATKスキル。1戦闘中1回限定\\n超スペシャル技。相手をマヒ状態とする",
-   "en": "",
+   "en": "Noriki's Physical ATK skill. Once per battle.\\nSuper special move that inflicts Paralysis.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -5190,7 +5190,7 @@
     20408
    ],
    "jp": "物理ATKスキル。文字通りの体当たり攻撃",
-   "en": "",
+   "en": "Physical ATK skill. A tackle, just\\nas the name says.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -5264,7 +5264,7 @@
     20960
    ],
    "jp": "蜻蛉切り専用物理ATKスキル。1戦闘中1回限定\\n大ダメージを与えるが、自身が姿勢制御・防御が発症する",
-   "en": "",
+   "en": "Physical ATK skill for Tonbokiri. Once per battle.\\nBig damage; user gets Stance Control (Defense).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6334,7 +6334,7 @@
     21512
    ],
    "jp": "物理ATKスキル\\n威力高めの攻撃だが、攻撃回数幅の最大値が－１される",
-   "en": "",
+   "en": "Physical ATK skill. A fairly powerful attack, but\\nthe maximum attack count drops by 1.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6464,7 +6464,7 @@
     22064
    ],
    "jp": "物理ATKスキル。楽器を使った攻撃",
-   "en": "",
+   "en": "Physical ATK skill. An attack\\nusing an instrument.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6628,7 +6628,7 @@
     22616
    ],
    "jp": "物理ATKスキル。1戦闘中1回限定\\n交渉用スキルで、『説得』属性の強烈な一撃で、相手の胸を打つ",
-   "en": "",
+   "en": "Physical ATK skill. Once per battle. A fierce\\n'Persuasion' blow to the heart for negotiation.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6759,7 +6759,7 @@
     22800
    ],
    "jp": "物理ATKスキル。交渉用。ダメージが大きめ",
-   "en": "",
+   "en": "Physical ATK skill. For negotiation.\\nFairly large damage.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6813,7 +6813,7 @@
     22984
    ],
    "jp": "物理ATKスキル。交渉用。ダメージがでかい",
-   "en": "",
+   "en": "Physical ATK skill. For negotiation. Big damage.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6837,7 +6837,7 @@
     23168
    ],
    "jp": "物理ATKスキル。交渉用。ダメージがすごい",
-   "en": "",
+   "en": "Physical ATK skill. For\\nnegotiation. Terrific damage.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6937,7 +6937,7 @@
     23720
    ],
    "jp": "物理ATKスキル。1戦闘中1回限定\\n交渉用の重い攻撃を放つ",
-   "en": "",
+   "en": "Physical ATK skill. Once per battle. For\\nnegotiation. Delivers a heavy attack.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7011,7 +7011,7 @@
     24272
    ],
    "jp": "物理ATKスキル\\n素手でも可能な交渉用。戦闘スキル『殴る』に相当する",
-   "en": "",
+   "en": "Physical ATK skill. For negotiation, even\\nbare-handed. Equal to the combat skill 'Punch'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7081,7 +7081,7 @@
     24456
    ],
    "jp": "物理ATKスキル。交渉用お試しスターターセット\\n攻撃力最大値+40して物理攻撃",
-   "en": "",
+   "en": "Physical ATK skill. Negotiation trial starter set.\\nPhysical Attack with maximum Attack +40.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7106,7 +7106,7 @@
     24640
    ],
    "jp": "物理ATKスキル。交渉用お試しスターターセット\\n攻撃力最大値+80して物理攻撃",
-   "en": "",
+   "en": "Physical ATK skill. Negotiation trial starter set.\\nPhysical Attack with maximum Attack +80.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7276,7 +7276,7 @@
     25192
    ],
    "jp": "物理ATKスキル。交渉用、懐柔系の口撃",
-   "en": "",
+   "en": "Physical ATK skill. For negotiation. A\\nConciliation-type verbal attack.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7406,7 +7406,7 @@
     25744
    ],
    "jp": "物理ATKスキル。交渉用、恫喝系の口撃",
-   "en": "",
+   "en": "Physical ATK skill. For negotiation. An\\nIntimidation-type verbal attack.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7536,7 +7536,7 @@
     26296
    ],
    "jp": "物理ATKスキル。交渉用、説得系の口撃",
-   "en": "",
+   "en": "Physical ATK skill. For negotiation. A\\nPersuasion-type verbal attack.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7730,7 +7730,7 @@
     26848
    ],
    "jp": "弓専用・射撃ATKスキル。矢を放つ",
-   "en": "",
+   "en": "Bow-only Ranged ATK skill. Shoots an arrow.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7863,7 +7863,7 @@
     27400
    ],
    "jp": "銃火器専用・射撃ATKスキル。弾を放つ",
-   "en": "",
+   "en": "Firearm-only Ranged ATK skill. Fires a bullet.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -8157,7 +8157,7 @@
     27952
    ],
    "jp": "射撃物理ATKスキル。命中するとダメージを食らう以外に、\\n隊列をランダムで入れ替えられる効果がある",
-   "en": "",
+   "en": "Ranged Physical ATK skill. A hit deals damage\\nand randomly shuffles the enemy formation.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -8657,7 +8657,7 @@
     28504
    ],
    "jp": "術式ATKスキル。睡眠を促す効果がある",
-   "en": "",
+   "en": "Spell ATK skill. Has the effect of inducing sleep.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -8903,7 +8903,7 @@
     28688
    ],
    "jp": "一斉系・術式ATKスキル。1戦闘中1回限定。INT、WISを上げ\\n攻撃が発動されるが、味方全員が姿勢制御・防御が発症する",
-   "en": "",
+   "en": "Simultaneous-Type Spell ATK skill. Once per\\nbattle. Raises INT and WIS to attack. All allies\\nsuffer Stance Control (Defense).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -9059,7 +9059,7 @@
     56856
    ],
    "jp": "発動ターン「6」。",
-   "en": "",
+   "en": "Activation Turn: 6.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -9151,7 +9151,7 @@
     57040
    ],
    "jp": "発動ターン「3」。",
-   "en": "",
+   "en": "Activation Turn: 3.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -9221,7 +9221,7 @@
     29240
    ],
    "jp": "術式ATKスキル。相手の攻撃回数、攻撃力\\nの最大値を50％にする。交渉時「脱力」が抵抗値無視で掛かる",
-   "en": "",
+   "en": "Spell ATK skill. Halves the foe's Attack and\\nattack counts. 'Weakness' always lands in talks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -9326,7 +9326,7 @@
     30344
    ],
    "jp": "術式ATKスキル。石化の効果を与えることがある",
-   "en": "",
+   "en": "Spell ATK skill. May inflict Petrification.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -9659,7 +9659,7 @@
     30896
    ],
    "jp": "術式ATKスキル。火の属性の武器で使用可能\\n火系術式で攻撃",
-   "en": "",
+   "en": "Spell ATK skill. Usable with Fire-attribute\\nweapons. Attacks with a Fire spell.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -9789,7 +9789,7 @@
     31448
    ],
    "jp": "術式ATKスキル。水の属性の武器で使用可能\\n水系術式で攻撃",
-   "en": "",
+   "en": "Spell ATK skill. Usable with Water-attribute\\nweapons. Attacks with a Water spell.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -9919,7 +9919,7 @@
     32000
    ],
    "jp": "術式ATKスキル。風の属性の武器で使用可能\\n風系術式で攻撃",
-   "en": "",
+   "en": "Spell ATK skill. Usable with Wind-attribute\\nweapons. Attacks with a Wind spell.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10049,7 +10049,7 @@
     32552
    ],
    "jp": "術式ATKスキル。地の属性の武器で使用可能\\n地系術式で攻撃",
-   "en": "",
+   "en": "Spell ATK skill. Usable with Earth-attribute\\nweapons. Attacks with an Earth spell.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10179,7 +10179,7 @@
     33104
    ],
    "jp": "術式ATKスキル。重力の属性の武器で使用可能\\n重力系術式で攻撃",
-   "en": "",
+   "en": "Spell ATK skill. Usable with Gravity-attribute\\nweapons. Attacks with a Gravity spell.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10309,7 +10309,7 @@
     33656
    ],
    "jp": "術式ATKスキル。霊の属性の武器で使用可能\\n霊系術式で攻撃",
-   "en": "",
+   "en": "Spell ATK skill. Usable with Ghost-attribute\\nweapons. Attacks with a Ghost spell.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10435,7 +10435,7 @@
     33840
    ],
    "jp": "術式ATKスキル。交渉用お試しスターターセット\\n攻撃力最大値+40して術式攻撃",
-   "en": "",
+   "en": "Spell ATK skill. Negotiation trial starter set.\\nSpell Attack with maximum Attack +40.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10471,7 +10471,7 @@
     34024
    ],
    "jp": "術式ATKスキル。交渉用お試しスターターセット\\n攻撃力最大値+80して術式攻撃",
-   "en": "",
+   "en": "Spell ATK skill. Negotiation trial starter set.\\nSpell Attack with maximum Attack +80.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10581,7 +10581,7 @@
     34576
    ],
    "jp": "術式ATKスキル。対戦相手(=打者)のACを強制的に下げて\\n火属性の攻撃を命中させる",
-   "en": "",
+   "en": "Spell ATK skill. Forces down the opponent's\\n(=batter's) AC to land a fire-attribute attack.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10669,7 +10669,7 @@
     35128
    ],
    "jp": "ガリレオ専用術式ATKスキル。1戦闘1回限定。重力を付与し\\n相手パーティー全員のACを強制的に無効化する術式",
-   "en": "",
+   "en": "Galileo's Spell ATK skill. Once per battle. Adds\\ngravity and forcibly nullifies all foes' AC.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10787,7 +10787,7 @@
     35680
    ],
    "jp": "術式ATKスキル。雷撃系・既存の相性値を無視した攻撃となる",
-   "en": "",
+   "en": "Spell ATK skill. Lightning type. The attack\\nignores existing affinity values.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10913,7 +10913,7 @@
     36232
    ],
    "jp": "術式ATKスキル。爆発系・既存の相性値を無視した攻撃となる",
-   "en": "",
+   "en": "Spell ATK skill. Explosion type. The attack\\nignores existing affinity values.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10987,7 +10987,7 @@
     36784
    ],
    "jp": "術式ATKスキル。咆吼系・既存の相性値を無視した攻撃となる",
-   "en": "",
+   "en": "Spell ATK skill. Roar type. The attack ignores\\nexisting affinity values.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -11271,7 +11271,7 @@
     37336
    ],
    "jp": "術式ATKスキル。交渉用。懐柔系属性の武器で使用可能\\n懐柔系術式で攻撃",
-   "en": "",
+   "en": "Spell ATK skill. For negotiation. Attacks with a\\nConciliation spell. Needs a Conciliation weapon.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -11401,7 +11401,7 @@
     37888
    ],
    "jp": "術式ATKスキル。交渉用。恫喝系属性の武器で使用可能\\n恫喝系術式で攻撃",
-   "en": "",
+   "en": "Spell ATK skill. For negotiation. Attacks with an\\nIntimidation spell. Needs an Intimidation weapon.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -11531,7 +11531,7 @@
     38440
    ],
    "jp": "術式ATKスキル。交渉用。説得系属性の武器で使用可能\\n説得系術式で攻撃",
-   "en": "",
+   "en": "Spell ATK skill. For negotiation. Attacks with a\\nPersuasion spell. Needs a Persuasion weapon.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -11751,7 +11751,7 @@
     38992
    ],
    "jp": "術式ATKスキル。1戦闘1回限定\\n相手を混乱させる効果がある",
-   "en": "",
+   "en": "Spell ATK skill. Once per battle. Has the effect\\nof confusing the target.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -12549,7 +12549,7 @@
     39544
    ],
    "jp": "物理DEFスキル。物理攻撃による被ダメージ量をかなり軽減するが\\n術式攻撃は、それに比べて多めの被ダメージ量となる",
-   "en": "",
+   "en": "Physical DEF skill. Greatly reduces damage\\ntaken from Physical Attacks, but damage from\\nSpell Attacks is higher by comparison.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -12669,7 +12669,7 @@
     40096
    ],
    "jp": "術式DEFスキル。術式攻撃による被ダメージ量をかなり軽減するが\\n物理攻撃は、それに比べて多めの被ダメージ量となる",
-   "en": "",
+   "en": "Spell DEF skill. Greatly reduces damage taken\\nfrom Spell Attacks, but damage from Physical\\nAttacks is higher by comparison.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -12789,7 +12789,7 @@
     40648
    ],
    "jp": "汎用DEFスキル。物理、術式攻撃による被ダメージ量を軽減するが\\nどちらも、中間分の被ダメージ量となる",
-   "en": "",
+   "en": "All-Purpose DEF skill. Reduces damage taken\\nfrom both Physical and Spell Attacks, but only\\nby a middling amount for each.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -13429,7 +13429,7 @@
     41200
    ],
    "jp": "術式DEFスキル。1戦闘1回限定\\n自身のACをMAXまで引き上げる",
-   "en": "",
+   "en": "Spell DEF skill. Once per battle. Raises\\nyour own AC to MAX.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -13541,7 +13541,7 @@
     41752
    ],
    "jp": "術式DEFスキル\\n相手の物理攻撃が無効化され、術式が50％の威力となる",
-   "en": "",
+   "en": "Spell DEF skill. Nullifies the foe's Physical\\nAttacks and cuts the power of spells to 50%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -13729,7 +13729,7 @@
     42304
    ],
    "jp": "術式DEFスキル。物理／術式を本来受けるべき\\nダメージ量の25％を攻撃者へ的確に返す",
-   "en": "",
+   "en": "Spell DEF skill. Returns exactly 25% of physical\\nor spell damage due to you to the attacker.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -14033,7 +14033,7 @@
     53528
    ],
    "jp": "汎用DEFスキル。1戦闘1回限定\\n自身へのあらゆるダメージを、1発分無効化する",
-   "en": "",
+   "en": "All-Purpose DEF skill. Once per battle. Nullifies\\na single hit of any kind of damage to you.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -14242,7 +14242,7 @@
     42672
    ],
    "jp": "喜美専用・汎用DEFスキル。1戦闘1回限定\\n受けたダメージを0にする",
-   "en": "",
+   "en": "Kimi's All-Purpose DEF skill. Once per battle.\\nReduces the damage taken to 0.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -14854,7 +14854,7 @@
     45248
    ],
    "jp": "回避系DEFスキル。回避率を上げる技能",
-   "en": "",
+   "en": "Evasion DEF skill. A technique that\\nraises evasion rate.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -14919,7 +14919,7 @@
     43224
    ],
    "jp": "回避系DEFスキル。回避。",
-   "en": "",
+   "en": "Evasion DEF skill. Evasion.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -14971,7 +14971,7 @@
     43776
    ],
    "jp": "回避系DEFスキル。1戦闘1回限定\\n回避率を上げる技能",
-   "en": "",
+   "en": "Evasion DEF skill. Once per battle. A technique\\nthat raises evasion rate.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -15091,7 +15091,7 @@
     44144
    ],
    "jp": "回避系DEFスキル。1戦闘1回限定\\n物理攻撃を100％避ける",
-   "en": "",
+   "en": "Evasion DEF skill. Once per battle. Evades 100%\\nof Physical Attacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -15318,7 +15318,7 @@
     44696
    ],
    "jp": "回避系DEFスキル。攻撃を回避する",
-   "en": "",
+   "en": "Evasion DEF skill. Evades attacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -15335,7 +15335,7 @@
     45996
    ],
    "jp": "回避。",
-   "en": "",
+   "en": "Evasion.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -15538,7 +15538,7 @@
     45432
    ],
    "jp": "ミトツダイラ専用。回避系DEFスキル。1戦闘1回限定\\n物理攻撃を100％避ける",
-   "en": "",
+   "en": "Mitotsudaira's Evasion DEF skill. Once per\\nbattle. Evades 100% of Physical Attacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -15627,7 +15627,7 @@
     45984
    ],
    "jp": "回避系DEFスキル。交渉用。スルーで受け流す",
-   "en": "",
+   "en": "Evasion DEF skill. For negotiation. Lets the\\nremark slide right by.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -15651,7 +15651,7 @@
     46536
    ],
    "jp": "回避系DEFスキル。交渉用。回避率を上げる技能",
-   "en": "",
+   "en": "Evasion DEF skill. For negotiation. A technique\\nthat raises evasion rate.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -15935,7 +15935,7 @@
     47088
    ],
    "jp": "特殊技能スキル。1戦闘中1回限定\\n使用者のMAXHP分だけ回復する",
-   "en": "",
+   "en": "Special Skill. Once per battle. Restores HP equal\\nto the user's MAX HP.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -16113,7 +16113,7 @@
     47640
    ],
    "jp": "特殊技能スキル。HPを全回復する",
-   "en": "",
+   "en": "Special Skill. Restores all HP.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -16186,7 +16186,7 @@
     47824
    ],
    "jp": "特殊技能スキル\\n3ターンの間、自分の能力(STR～CHR)値を+1ずつ上げる",
-   "en": "",
+   "en": "Special Skill. For 3 turns, raises each of your\\nstats (STR to CHR) by 1.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -16355,7 +16355,7 @@
     48008
    ],
    "jp": "特殊技能スキル。3ターンの間、相手の能力(STR～CHR)値を\\n-1ずつ下げる。高LV敵には効かない。",
-   "en": "",
+   "en": "Special Skill. For 3 turns, lowers each foe stat\\n(STR to CHR) by 1. Fails on high-LV enemies.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -16707,7 +16707,7 @@
     48192
    ],
    "jp": "特殊技能スキル\\n自分の状態異常・毒、恐怖、睡魔、脱力、挑発を回復する",
-   "en": "",
+   "en": "Special Skill. Cures your own Poison, Fear,\\nSleep, Weakness and Provocation.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -16773,7 +16773,7 @@
     48376
    ],
    "jp": "特殊技能スキル\\n自分の状態異常・戦闘不能以外を回復する",
-   "en": "",
+   "en": "Special Skill. Cures all your own status ailments\\nexcept Knocked Out.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -16809,7 +16809,7 @@
     48560
    ],
    "jp": "特殊技能スキル\\n自分の全ての状態異常を回復する",
-   "en": "",
+   "en": "Special Skill. Cures all your own status ailments.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -17156,7 +17156,7 @@
     48744
    ],
    "jp": "特殊技能スキル\\n1ミッション中、パーティー全体のACを+2上げる",
-   "en": "",
+   "en": "Special Skill. Raises the whole party's AC by\\n2 for one mission.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -17482,7 +17482,7 @@
     49296
    ],
    "jp": "特殊技能スキル\\nAGLを上げて、判定を行い、パーティーが戦線を離脱する",
-   "en": "",
+   "en": "Special Skill. Raises AGL, then makes a check\\nfor the party to withdraw from the battle.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -17633,7 +17633,7 @@
     49480
    ],
    "jp": "特殊技能スキル。自分達のレンジを変えられた際に、元に戻すスキル",
-   "en": "",
+   "en": "Special Skill. Restores your party's range after\\nit has been changed.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -17905,7 +17905,7 @@
     50032
    ],
    "jp": "特殊技能スキル。1戦闘中1回限定\\n6ターンの間、パーティー全員の術式攻撃によるダメージ量が×2",
-   "en": "",
+   "en": "Special Skill. Once per battle. For 6 turns, the\\nwhole party's Spell Attacks deal x2 damage.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -18037,7 +18037,7 @@
     50584
    ],
    "jp": "特殊技能スキル。1戦闘中1回限定\\n6ターンの間、パーティー全員の攻撃が術式攻撃化する",
-   "en": "",
+   "en": "Special Skill. Once per battle. For 6 turns, the\\nwhole party's attacks become Spell Attacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -18169,7 +18169,7 @@
     51136
    ],
    "jp": "黒魔術師・特殊技能スキル。1戦闘中1回限定\\n6ターンの間、パーティー全員の防御は、全て術式防御扱いとなる",
-   "en": "",
+   "en": "Black Mage Special Skill. Once per battle. For\\n6 turns, all defense by the whole party counts\\nas Spell Defense.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -18271,7 +18271,7 @@
     51688
    ],
    "jp": "特殊技能スキル。1戦闘中1回限定\\n3ターンの間、味方パーティー全員の全抵抗値が＋30％される",
-   "en": "",
+   "en": "Special Skill. Once per battle. For 3 turns, raises\\nall resistances of the whole party by 30%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -18914,7 +18914,7 @@
     51872
    ],
    "jp": "特殊技能スキル。1戦闘中1回限定\\n敵の術式攻撃を無効化する",
-   "en": "",
+   "en": "Special Skill. Once per battle. Nullifies\\nenemy Spell Attacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -19043,7 +19043,7 @@
     52056
    ],
    "jp": "浅間限定・特殊技能スキル。1戦闘中1回限定\\n敵の術式攻撃を反射する",
-   "en": "",
+   "en": "Asama's Special Skill. Once per battle. Reflects\\nenemy Spell Attacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -20128,7 +20128,7 @@
     52240
    ],
    "jp": "特殊技能スキル\\n味方パーティー全員の攻撃回数を上昇させる",
-   "en": "",
+   "en": "Special Skill. Raises the attack count\\nof the whole party.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -20268,7 +20268,7 @@
     52424
    ],
    "jp": "特殊技能スキル。1戦闘1回限定。翌ターンの開始時\\nローテーションの行動順番がＳ→Ｌ→Ｍの順番で前進して変わる",
-   "en": "",
+   "en": "Special Skill. Once per battle. From the next\\nturn, action order rotates forward (S-L-M).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -20316,7 +20316,7 @@
     52608
    ],
    "jp": "特殊技能スキル。1戦闘1回限定。翌ターンの開始時\\nローテーションの行動順番がＳ→Ｍ→Ｌの順番で後退して変わる",
-   "en": "",
+   "en": "Special Skill. Once per battle. From the next\\nturn, action order rotates back (S-M-L).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -20743,7 +20743,7 @@
     52792
    ],
    "jp": "特殊技能スキル。相手を戦闘不能にする効果がある",
-   "en": "",
+   "en": "Special Skill. Has the effect of leaving the\\ntarget Knocked Out.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -20780,7 +20780,7 @@
     52976
    ],
    "jp": "特殊技能スキル。戦闘中、物理攻撃・物理防御のみ有効となる",
-   "en": "",
+   "en": "Special Skill. Only Physical Attack and Physical\\nDefense work during the battle.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -20792,7 +20792,7 @@
     52988
    ],
    "jp": "特殊技能。戦闘種類限定物理。",
-   "en": "",
+   "en": "Special Skill. Combat Type Limit: Physical.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -20804,7 +20804,7 @@
     52992
    ],
    "jp": "戦闘種類限定物理。",
-   "en": "",
+   "en": "Combat Type Limit: Physical.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -20869,7 +20869,7 @@
     53160
    ],
    "jp": "特殊技能スキル\\n敵パーティー全員の全ての属性抵抗値を無効化にする",
-   "en": "",
+   "en": "Special Skill. Nullifies all attribute resistances of\\nthe whole enemy party.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -20929,7 +20929,7 @@
     53344
    ],
    "jp": "特殊技能スキル。敵パーティー全員の隊列を確実に\\n前衛→後衛／中堅→前衛／後衛→中堅に入れ替える",
-   "en": "",
+   "en": "Special Skill. Always reorders the enemy party:\\nfront to back, middle to front, back to middle.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -21648,7 +21648,7 @@
     56672
    ],
    "jp": "発動ターン「9」。",
-   "en": "",
+   "en": "Activation Turn: 9.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -21763,7 +21763,7 @@
     53712
    ],
    "jp": "特殊技能スキル。1戦闘1回限定\\n1戦闘中の回避率を上昇のため、ACを上げる",
-   "en": "",
+   "en": "Special Skill. Once per battle. Raises AC to\\nincrease evasion rate during the battle.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -21851,7 +21851,7 @@
     53896
    ],
    "jp": "特殊技能スキル。1戦闘1回限定\\n異常な数値の補正を受ける。HP30%回復。自身の全能力+4上昇",
-   "en": "",
+   "en": "Special Skill. Once per battle. Applies\\nabnormal bonuses. Restores 30% HP. Raises\\nall your stats by 4.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -21927,7 +21927,7 @@
     54080
    ],
    "jp": "特殊技能スキル。1戦闘1回限定\\n異常な数値の補正を受ける。HP30%回復。自身の全能力+6上昇",
-   "en": "",
+   "en": "Special Skill. Once per battle. Applies\\nabnormal bonuses. Restores 30% HP. Raises\\nall your stats by 6.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -21975,7 +21975,7 @@
     54264
    ],
    "jp": "特殊技能スキル。1戦闘1回限定\\n異常な数値の補正を受ける。HP30%回復。自身の全能力+7上昇",
-   "en": "",
+   "en": "Special Skill. Once per battle. Applies\\nabnormal bonuses. Restores 30% HP. Raises\\nall your stats by 7.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -22289,7 +22289,7 @@
     54816
    ],
    "jp": "騎士・特殊技能スキル。1戦闘中1回限定\\n6ターンの間、敵パーティー全員が近距離扱いとなる",
-   "en": "",
+   "en": "Knight Special Skill. Once per battle. For 6\\nturns, all enemies count as close range.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -22391,7 +22391,7 @@
     55368
    ],
    "jp": "特殊技能スキル。1戦闘中1回限定\\n6ターンの間、味方パーティーのあらゆる防御が物理防御扱いとなる",
-   "en": "",
+   "en": "Special Skill. Once per battle. For 6 turns,\\nevery kind of defense by your party counts as\\nPhysical Defense.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -23066,7 +23066,7 @@
     56472
    ],
    "jp": "特殊技能スキル。1戦闘中1回\\nPリーダー所持で、INVの権利を確実にとる",
-   "en": "",
+   "en": "Special Skill. Once per battle. Guarantees\\nInitiative (INV) if the party leader has it.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -23215,7 +23215,7 @@
     56656
    ],
    "jp": "特殊技能スキル。1戦闘中1回。これを唱えられた敵パーティーは\\n9ターン後までに勝たないと全員が戦闘不能になる",
-   "en": "",
+   "en": "Special Skill. Once per battle. If the enemy party\\ndoes not win within 9 turns of this chant, all of\\nthem are Knocked Out.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -23281,7 +23281,7 @@
     56840
    ],
    "jp": "特殊技能スキル。1戦闘中1回。これを唱えられた敵パーティーは、\\n6ターン後までに勝たないと全員が戦闘不能になる",
-   "en": "",
+   "en": "Special Skill. Once per battle. If the enemy party\\ndoes not win within 6 turns of this chant, all of\\nthem are Knocked Out.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -23317,7 +23317,7 @@
     57024
    ],
    "jp": "特殊技能スキル。1戦闘中1回。これを唱えられた敵パーティーは、\\n3ターン後までに勝たないと全員が戦闘不能になる",
-   "en": "",
+   "en": "Special Skill. Once per battle. If the enemy party\\ndoes not win within 3 turns of this chant, all of\\nthem are Knocked Out.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -23899,7 +23899,7 @@
     57576
    ],
    "jp": "特殊技能スキル。1戦闘中1回限定。6ターンの間\\n味方パーティー全員のあらゆる攻撃が全て物理ダメージ扱いとなる",
-   "en": "",
+   "en": "Special Skill. Once per battle. For 6 turns, every\\nkind of attack by the whole party counts as\\nphysical damage.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -24011,7 +24011,7 @@
     58128
    ],
    "jp": "特殊技能スキル。1戦闘中1回限定。交渉時、6ターンの間\\n味方パーティーが与えるダメージ量を20%上げる",
-   "en": "",
+   "en": "Special Skill. Once per battle. In negotiation,\\nraises your party's damage by 20% for 6 turns.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -24143,7 +24143,7 @@
     58680
    ],
    "jp": "特殊技能スキル。1戦闘中1回限定。交渉時、6ターンの間\\n味方パーティーが防御力を20%上げる",
-   "en": "",
+   "en": "Special Skill. Once per battle. In negotiation,\\nraises your party's Defense by 20% for 6 turns.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -24490,7 +24490,7 @@
     58864
    ],
    "jp": "正純専用・特殊技能スキル。1戦闘中1回限定\\n交渉時、INVの権利がとれる",
-   "en": "",
+   "en": "Masazumi's Special Skill. Once per battle.\\nGrants Initiative (INV) in negotiation.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -24748,7 +24748,7 @@
     59048
    ],
    "jp": "特殊技能スキル\\nPリーダー所持で、最大ターン数が10となる",
-   "en": "",
+   "en": "Special Skill. If the party leader has it, the turn\\nlimit becomes 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -24760,7 +24760,7 @@
     59060
    ],
    "jp": "特殊技能。最大ターン数「10」(リーダー)。",
-   "en": "",
+   "en": "Special Skill. Turn Limit (Leader): 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -24772,7 +24772,7 @@
     59064
    ],
    "jp": "最大ターン数「10」(リーダー)。",
-   "en": "",
+   "en": "Turn Limit (Leader): 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -24836,7 +24836,7 @@
     59232
    ],
    "jp": "特殊技能スキル\\nPリーダー所持で、最大ターン数が20となる",
-   "en": "",
+   "en": "Special Skill. If the party leader has it, the turn\\nlimit becomes 20.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -24848,7 +24848,7 @@
     59244
    ],
    "jp": "特殊技能。最大ターン数「20」(リーダー)。",
-   "en": "",
+   "en": "Special Skill. Turn Limit (Leader): 20.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -24860,7 +24860,7 @@
     59248
    ],
    "jp": "最大ターン数「20」(リーダー)。",
-   "en": "",
+   "en": "Turn Limit (Leader): 20.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -24884,7 +24884,7 @@
     59416
    ],
    "jp": "特殊技能スキル\\nPリーダー所持で、最大ターン数が30となる",
-   "en": "",
+   "en": "Special Skill. If the party leader has it, the turn\\nlimit becomes 30.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -24896,7 +24896,7 @@
     59428
    ],
    "jp": "特殊技能。最大ターン数「30」(リーダー)。",
-   "en": "",
+   "en": "Special Skill. Turn Limit (Leader): 30.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -24908,7 +24908,7 @@
     59432
    ],
    "jp": "最大ターン数「30」(リーダー)。",
-   "en": "",
+   "en": "Turn Limit (Leader): 30.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -25728,7 +25728,7 @@
     59968
    ],
    "jp": "特殊技能スキル\\nINVの権利がとれる",
-   "en": "",
+   "en": "Special Skill. Grants Initiative (INV).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -25837,7 +25837,7 @@
     60152
    ],
    "jp": "特殊技能スキル\\nPリーダー所持の場合、2、5、8ターンがSPターンになる",
-   "en": "",
+   "en": "Special Skill. If the party leader has it, turns 2, 5\\nand 8 are SP turns.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -25849,7 +25849,7 @@
     60164
    ],
    "jp": "特殊技能。ターン変更SP「2」(リーダー)。ターン変更SP「5」(リーダー)。ターン変更SP「8」(リーダー)。",
-   "en": "",
+   "en": "Special Skill. SP Turn (Leader): 2. SP Turn\\n(Leader): 5. SP Turn (Leader): 8.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -25861,7 +25861,7 @@
     60168
    ],
    "jp": "ターン変更SP「2」(リーダー)。ターン変更SP「5」(リーダー)。ターン変更SP「8」(リーダー)。",
-   "en": "",
+   "en": "SP Turn (Leader): 2. SP Turn (Leader): 5. SP\\nTurn (Leader): 8.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -25900,7 +25900,7 @@
     60520
    ],
    "jp": "特殊技能スキル\\nPリーダー所持の場合、3、6、9ターンがSPターンになる",
-   "en": "",
+   "en": "Special Skill. If the party leader has it, turns 3, 6\\nand 9 are SP turns.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -25913,7 +25913,7 @@
     60532
    ],
    "jp": "特殊技能。ターン変更SP「3」(リーダー)。ターン変更SP「6」(リーダー)。ターン変更SP「9」(リーダー)。",
-   "en": "",
+   "en": "Special Skill. SP Turn (Leader): 3. SP Turn\\n(Leader): 6. SP Turn (Leader): 9.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -25926,7 +25926,7 @@
     60536
    ],
    "jp": "ターン変更SP「3」(リーダー)。ターン変更SP「6」(リーダー)。ターン変更SP「9」(リーダー)。",
-   "en": "",
+   "en": "SP Turn (Leader): 3. SP Turn (Leader): 6. SP\\nTurn (Leader): 9.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -25965,7 +25965,7 @@
     60888
    ],
    "jp": "特殊技能スキル\\nPリーダー所持の場合、1ターンがHSPターンになる",
-   "en": "",
+   "en": "Special Skill. If the party leader has it, turn\\n1 is an HSP turn.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -25978,7 +25978,7 @@
     60900
    ],
    "jp": "特殊技能。ターン変更HSP「1」(リーダー)。",
-   "en": "",
+   "en": "Special Skill. HSP Turn (Leader): 1.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -25991,7 +25991,7 @@
     60904
    ],
    "jp": "ターン変更HSP「1」(リーダー)。",
-   "en": "",
+   "en": "HSP Turn (Leader): 1.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26045,7 +26045,7 @@
     62544
    ],
    "jp": "特殊技能スキル。戦闘時の物理攻撃力を自身のレベルに応じて上げる\\n重ねて持つことで効果増大",
-   "en": "",
+   "en": "Special Skill. Raises Physical Attack in\\ncombat according to your level. Stacking it\\nincreases the effect.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26167,7 +26167,7 @@
     64200
    ],
    "jp": "特殊技能スキル。戦闘時の術式攻撃力を自身のレベルに応じて上げる\\n重ねて持つことで効果増大",
-   "en": "",
+   "en": "Special Skill. Raises Spell Attack in combat\\naccording to your level. Stacking it\\nincreases the effect.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26282,7 +26282,7 @@
     65304
    ],
    "jp": "特殊技能スキル。交渉時の攻撃力を自身のレベルに応じて上げる\\n重ねて持つことで効果増大",
-   "en": "",
+   "en": "Special Skill. Raises Attack in negotiation with\\nyour level. Stacking it increases the effect.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26389,7 +26389,7 @@
     66408
    ],
    "jp": "特殊技能スキル。戦闘時の物理防御力を自身のレベルに応じて上げる\\n重ねて持つことで効果増大",
-   "en": "",
+   "en": "Special Skill. Raises Physical Defense in\\ncombat according to your level. Stacking it\\nincreases the effect.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26496,7 +26496,7 @@
     67512
    ],
    "jp": "特殊技能スキル。戦闘時の術式防御力を自身のレベルに応じて上げる\\n重ねて持つことで効果増大",
-   "en": "",
+   "en": "Special Skill. Raises Spell Defense in\\ncombat according to your level. Stacking it\\nincreases the effect.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26631,7 +26631,7 @@
     67696
    ],
    "jp": "特殊技能スキル。石化することがなくなる",
-   "en": "",
+   "en": "Special Skill. You can no longer be petrified.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26695,7 +26695,7 @@
     68248
    ],
    "jp": "特殊技能スキル。交渉時の防御力を自身のレベルに応じて上げる\\n重ねて持つことで効果増大",
-   "en": "",
+   "en": "Special Skill. Raises Defense in negotiation with\\nyour level. Stacking it increases the effect.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26949,7 +26949,7 @@
     68800
    ],
    "jp": "特殊技能スキル。攻撃力が増し\\n霊属性の武器でなくても、霊属性の敵にダメージを与えられる",
-   "en": "",
+   "en": "Special Skill. Raises Attack. Can damage Ghost\\nenemies even without a Ghost weapon.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27045,7 +27045,7 @@
     68984
    ],
    "jp": "特殊技能スキル\\nパーティー全員、全ての２次属性の抵抗値が+10％上がる",
-   "en": "",
+   "en": "Special Skill. Raises the whole party's\\nresistance to every secondary attribute by 10%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27133,7 +27133,7 @@
     69168
    ],
    "jp": "特殊技能スキル\\nパーティー全員、全ての２次属性の抵抗値が+30％上がる",
-   "en": "",
+   "en": "Special Skill. Raises the whole party's\\nresistance to every secondary attribute by 30%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27157,7 +27157,7 @@
     69352
    ],
    "jp": "特殊技能スキル\\nパーティー全員、全ての２次属性の抵抗値が+50％上がる",
-   "en": "",
+   "en": "Special Skill. Raises the whole party's\\nresistance to every secondary attribute by 50%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27209,7 +27209,7 @@
     69904
    ],
    "jp": "特殊技能スキル。1ターン毎に\\n相手PHPの最大値の10％を、自動的に削る効果を持つ",
-   "en": "",
+   "en": "Special Skill. Every turn, automatically cuts the\\nfoe's PHP by 10% of its maximum.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27489,7 +27489,7 @@
     70088
    ],
    "jp": "特殊技能スキル。1ミッション中１回\\nPHPが15％未満になった場合、PHPを50％まで自動的に回復する",
-   "en": "",
+   "en": "Special Skill. Once per mission. If PHP falls\\nbelow 15%, it is automatically restored to 50%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27555,7 +27555,7 @@
     70272
    ],
    "jp": "特殊技能スキル。1ミッション中１回\\nPHPが15％未満になった場合、PHPを80％まで自動的に回復する",
-   "en": "",
+   "en": "Special Skill. Once per mission. If PHP falls\\nbelow 15%, it is automatically restored to 80%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27591,7 +27591,7 @@
     70456
    ],
    "jp": "特殊技能スキル。1ミッション中１回\\nPHPが15％未満になった場合、PHPを自動的に全回復する",
-   "en": "",
+   "en": "Special Skill. Once per mission. If PHP falls\\nbelow 15%, it is automatically restored in full.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27723,7 +27723,7 @@
     71008
    ],
    "jp": "特殊技能スキル\\n残りHPが少なくなるとSTR、DEX、INTが上昇する",
-   "en": "",
+   "en": "Special Skill. Raises STR, DEX and INT when\\nremaining HP runs low.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27885,7 +27885,7 @@
     71192
    ],
    "jp": "特殊技能スキル。これがある限り、状態異常・戦闘不能にはならない",
-   "en": "",
+   "en": "Special Skill. As long as you have it, you cannot\\nbe Knocked Out.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -28194,7 +28194,7 @@
     71376
    ],
    "jp": "特殊技能スキル。これがある限り、状態異常・マヒにはならない",
-   "en": "",
+   "en": "Special Skill. As long as you have it, you\\ncannot suffer Paralysis.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -28313,7 +28313,7 @@
     71560
    ],
    "jp": "特殊技能スキル。これがある限り、状態異常・睡魔にはならない",
-   "en": "",
+   "en": "Special Skill. As long as you have it, you\\ncannot suffer Sleep.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -28373,7 +28373,7 @@
     71744
    ],
    "jp": "特殊技能スキル。これがある限り、全ての状態異常にはならない",
-   "en": "",
+   "en": "Special Skill. As long as you have it, you cannot\\nsuffer any status ailment.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -28422,7 +28422,7 @@
     71928
    ],
    "jp": "特殊技能スキル。立ち位置を無視した攻撃が可能になる",
-   "en": "",
+   "en": "Special Skill. Lets you attack\\nregardless of position.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -28894,7 +28894,7 @@
     72480
    ],
    "jp": "特殊技能スキル\\n自身のＡＣを上げる",
-   "en": "",
+   "en": "Special Skill. Raises your own AC.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33084,7 +33084,7 @@
     72664
    ],
    "jp": "力場の障壁を解除出来る工士の技",
-   "en": "",
+   "en": "An Engineer's technique that can dispel\\nforce field barriers.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33096,7 +33096,7 @@
     72676
    ],
    "jp": "罠が当たっている場合、100％解除出来る。当たっていない場合でも60％は解除出来る。１巡のみ。",
-   "en": "",
+   "en": "Disarms a trap 100% of the time if correctly\\nidentified, 60% if not. One round only.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33162,7 +33162,7 @@
     72848
    ],
    "jp": "力場の障壁を解除出来る忍者の技",
-   "en": "",
+   "en": "A Ninja's technique that can dispel\\nforce field barriers.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33174,7 +33174,7 @@
     72860
    ],
    "jp": "罠が当たっている場合、95％解除出来る。当たっていない場合でも50％は解除出来る。",
-   "en": "",
+   "en": "Disarms a trap 95% of the time if correctly\\nidentified, 50% if not.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33529,7 +33529,7 @@
     73032
    ],
    "jp": "ドロップの金を、一律20%上げる術式",
-   "en": "",
+   "en": "A spell that raises all dropped money by 20%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33541,7 +33541,7 @@
     73044
    ],
    "jp": "ドロップの金を、一律20％上げる術式。",
-   "en": "",
+   "en": "A spell that raises all dropped money by 20%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33566,7 +33566,7 @@
     73216
    ],
    "jp": "Pリーダー所持時、敵のHPのMax.値を、一律-10%する",
-   "en": "",
+   "en": "If the party leader has it, lowers every enemy's\\nMax. HP by 10%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33578,7 +33578,7 @@
     73228
    ],
    "jp": "敵のHPのMax.値を、一律-10％する。パーティーリーダー所持",
-   "en": "",
+   "en": "Lowers every enemy's Max. HP by 10%. The\\nparty leader must have it.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33673,7 +33673,7 @@
     73400
    ],
    "jp": "開かない扉を解錠する術式",
-   "en": "",
+   "en": "A spell that unlocks doors that will not open.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33685,7 +33685,7 @@
     73412
    ],
    "jp": "開かない扉を100％解錠する術式。",
-   "en": "",
+   "en": "A spell that unlocks doors that will not open,\\n100% of the time.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33810,7 +33810,7 @@
     73584
    ],
    "jp": "地面から浮き上がり、落とし穴・地雷を無効化する術式。\\n1ミッション中ずっと有効",
-   "en": "",
+   "en": "A spell to float off the ground, nullifying pitfalls\\nand land mines for the whole mission.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33822,7 +33822,7 @@
     73596
    ],
    "jp": "地面から浮き上がり、落とし穴・地雷・マグマの地面を無効化する術式。１ミッション中ずっと有効。",
-   "en": "",
+   "en": "A spell to float above ground, nullifying pitfalls,\\nmines and magma floors for the whole mission.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33862,7 +33862,7 @@
     74136
    ],
    "jp": "トーリ専用の術式。1ミッション中1回\\nパーティーの全HP、MP、状態異常を回復する",
-   "en": "",
+   "en": "Tori-only spell. Once per mission, restores all\\nparty HP and MP and cures status ailments.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33876,7 +33876,7 @@
     74148
    ],
    "jp": "トーリ専用の術式。各ランク、１ミッション中１回限定(重ね持ちOK)で、パーティーの全HPを回復する。",
-   "en": "",
+   "en": "Tori-only spell. Fully restores party HP.\\nOnce per rank per mission. Ranks stack.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33958,7 +33958,7 @@
     74320
    ],
    "jp": "ミッションマップ画面で\\n通常では見逃す下位の隠し扉に気付く",
-   "en": "",
+   "en": "On the mission map screen, reveals Low hidden\\ndoors you would normally miss.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33970,7 +33970,7 @@
     74332
    ],
    "jp": "非戦闘画面(=MAP)に於いて、通常では見逃す下位の隠し扉や罠に気付く。",
-   "en": "",
+   "en": "On the non-combat screen (=MAP), reveals Low\\nhidden doors and traps you would normally miss.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34002,7 +34002,7 @@
     74516
    ],
    "jp": "非戦闘画面(=MAP)に於いて、通常では見逃す等位以下の隠し扉や罠に気付く。",
-   "en": "",
+   "en": "On the non-combat screen (=MAP), reveals\\nmissable hidden doors and traps up to its rank.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34026,7 +34026,7 @@
     74504
    ],
    "jp": "ミッションマップ画面で\\n通常では見逃す上位以下の隠し扉に気付く",
-   "en": "",
+   "en": "On the mission map screen, reveals hidden doors\\nup to High that you would normally miss.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34050,7 +34050,7 @@
     74688
    ],
    "jp": "ミッションマップ画面で\\n通常では見逃す全ての隠し扉に気付く",
-   "en": "",
+   "en": "On the mission map screen, reveals all hidden\\ndoors you would normally miss.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34062,7 +34062,7 @@
     74700
    ],
    "jp": "非戦闘画面(=MAP)に於いて、通常では見逃す隠し扉や罠に気付く。",
-   "en": "",
+   "en": "On the non-combat screen (=MAP), reveals\\nhidden doors and traps you would normally miss.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34087,7 +34087,7 @@
     74872
    ],
    "jp": "戦闘勝利後、通常より多くの経験値が入る。5%増し",
-   "en": "",
+   "en": "Winning a battle earns more EXP than usual. +5%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34099,7 +34099,7 @@
     74884
    ],
    "jp": "戦闘勝利後、通常より多くの経験値が入る。5%増し。他ランクや他人との重ね持ち有効だが、リミットは40%増しまで。",
-   "en": "",
+   "en": "Winning a battle earns more EXP than usual. +5%.\\nStacks across ranks and people, up to +40%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34214,7 +34214,7 @@
     75056
    ],
    "jp": "ドロップによるレアアイテム出現が一定の確率で上昇する。+2%",
-   "en": "",
+   "en": "Raises the chance of rare item drops by\\na fixed rate. +2%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34226,7 +34226,7 @@
     75068
    ],
    "jp": "ドロップによるレアアイテム出現が一定の確率で上昇する。＋２％。重ね持ちで確率が加算。",
-   "en": "",
+   "en": "Raises the chance of rare item drops by a fixed\\nrate. +2%. Stacking adds the rates together.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34354,7 +34354,7 @@
     75240
    ],
    "jp": "戦闘、交渉に勝つと、どこからともなく拍手が送られる",
-   "en": "",
+   "en": "Winning a battle or negotiation draws\\napplause from nowhere.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34366,7 +34366,7 @@
     75252
    ],
    "jp": "戦闘、交渉に勝つと、どこからともなく拍手が送られる。重ね持ちしていた場合、より上位のものを優先。",
-   "en": "",
+   "en": "Applause from nowhere for winning a battle or\\nnegotiation. The highest rank counts.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34420,7 +34420,7 @@
     75424
    ],
    "jp": "戦闘、交渉に勝つと、どこからともなく、すごい拍手が送られる",
-   "en": "",
+   "en": "Winning a battle or negotiation draws great\\napplause from nowhere.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34432,7 +34432,7 @@
     75436
    ],
    "jp": "戦闘、交渉に勝つと、どこからともなく、すごい拍手が送られる。重ね持ちしていた場合、より上位のものを優先。",
-   "en": "",
+   "en": "Great applause from nowhere for winning a battle\\nor negotiation. The highest rank counts.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34456,7 +34456,7 @@
     75608
    ],
    "jp": "戦闘、交渉に勝つと、どこからともなく、ものすごい拍手が送られる",
-   "en": "",
+   "en": "Winning a battle or negotiation draws\\ntremendous applause from nowhere.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34468,7 +34468,7 @@
     75620
    ],
    "jp": "戦闘、交渉に勝つと、どこからともなく、ものすごい拍手が送られる。重ね持ちしていた場合、より上位のものを優先。",
-   "en": "",
+   "en": "Tremendous applause from nowhere for winning a\\nbattle or negotiation. The highest rank counts.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34506,7 +34506,7 @@
     75792
    ],
    "jp": "3つ先までのフロアの罠情報を見る",
-   "en": "",
+   "en": "Shows trap information up to 3 floors ahead.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34518,7 +34518,7 @@
     75804
    ],
    "jp": "３つ先までのフロアの罠情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "",
+   "en": "Shows trap information up to 3 floors\\nahead. Learning a higher version replaces it\\nautomatically. If others in the party hold this\\ntype of skill, the higher one takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34572,7 +34572,7 @@
     75976
    ],
    "jp": "9つ先までのフロアの罠情報を見る",
-   "en": "",
+   "en": "Shows trap information up to 9 floors ahead.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34584,7 +34584,7 @@
     75988
    ],
    "jp": "９つ先までのフロアの罠情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "",
+   "en": "Shows trap information up to 9 floors\\nahead. Learning a higher version replaces it\\nautomatically. If others in the party hold this\\ntype of skill, the higher one takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34608,7 +34608,7 @@
     76160
    ],
    "jp": "12個先までのフロアの罠情報を見る",
-   "en": "",
+   "en": "Shows trap information up to 12 floors ahead.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34620,7 +34620,7 @@
     76172
    ],
    "jp": "12個先までのフロアの罠情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "",
+   "en": "Shows trap information up to 12 floors\\nahead. Learning a higher version replaces it\\nautomatically. If others in the party hold this\\ntype of skill, the higher one takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34918,7 +34918,7 @@
     76344
    ],
    "jp": "3つ先までのフロアのモンスター情報を見る",
-   "en": "",
+   "en": "Shows monster information up to 3 floors ahead.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34930,7 +34930,7 @@
     76356
    ],
    "jp": "３つ先までのフロアのモンスター情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "",
+   "en": "Shows monster information up to 3 floors\\nahead. Learning a higher version replaces it\\nautomatically. If others in the party hold this\\ntype of skill, the higher one takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34984,7 +34984,7 @@
     76528
    ],
    "jp": "9つ先までのフロアのモンスター情報を見る",
-   "en": "",
+   "en": "Shows monster information up to 9 floors ahead.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34996,7 +34996,7 @@
     76540
    ],
    "jp": "９つ先までのフロアのモンスター情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "",
+   "en": "Shows monster information up to 9 floors\\nahead. Learning a higher version replaces it\\nautomatically. If others in the party hold this\\ntype of skill, the higher one takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -35020,7 +35020,7 @@
     76712
    ],
    "jp": "12個先までのフロアのモンスター情報を見る",
-   "en": "",
+   "en": "Shows monster information up\\nto 12 floors ahead.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -35032,7 +35032,7 @@
     76724
    ],
    "jp": "12個先までのフロアのモンスター情報を見る。現状より上位のスキルを覚えると自動的にそちらへ移行する。\n同パーティー内に同系スキルの所持者がいた場合、より上位の物が優先される。",
-   "en": "",
+   "en": "Shows monster information up to 12 floors\\nahead. Learning a higher version replaces it\\nautomatically. If others in the party hold this\\ntype of skill, the higher one takes priority.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -35798,7 +35798,7 @@
     76896
    ],
    "jp": "トーリのキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Tori's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -35829,7 +35829,7 @@
     80404
    ],
    "jp": "最高信頼度をキープ出来る。最高信頼度イベントを見る事が出来る。",
-   "en": "",
+   "en": "Keeps trust at its maximum. Lets you view the\\nmaximum trust event.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -35915,7 +35915,7 @@
     77080
    ],
    "jp": "ホライゾンのキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Horizon's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -35981,7 +35981,7 @@
     77264
    ],
    "jp": "正純のキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Masazumi's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -36047,7 +36047,7 @@
     77448
    ],
    "jp": "ネシンバラのキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Neshinbara's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -36113,7 +36113,7 @@
     77632
    ],
    "jp": "シロジロのキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Shirojiro's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -36179,7 +36179,7 @@
     77816
    ],
    "jp": "点蔵のキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Tenzo's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -36245,7 +36245,7 @@
     78000
    ],
    "jp": "ウルキアガのキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Ulquiaga's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -36311,7 +36311,7 @@
     78184
    ],
    "jp": "ナイトのキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Naito's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -36377,7 +36377,7 @@
     78368
    ],
    "jp": "ナルゼのキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Naruze's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -36443,7 +36443,7 @@
     78552
    ],
    "jp": "ミトツダイラのキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Mitotsudaira's\\nCharacter Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -36509,7 +36509,7 @@
     78736
    ],
    "jp": "直政のキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Naomasa's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -36575,7 +36575,7 @@
     78920
    ],
    "jp": "アデーレのキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Adele's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -36641,7 +36641,7 @@
     79104
    ],
    "jp": "ノリキのキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Noriki's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -36707,7 +36707,7 @@
     79288
    ],
    "jp": "浅間のキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Asama's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -36773,7 +36773,7 @@
     79472
    ],
    "jp": "二代のキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Futayo's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -36839,7 +36839,7 @@
     79656
    ],
    "jp": "鈴のキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Suzu's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -36905,7 +36905,7 @@
     79840
    ],
    "jp": "喜美のキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Kimi's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -36971,7 +36971,7 @@
     80024
    ],
    "jp": "メアリのキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Mary's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37037,7 +37037,7 @@
     80208
    ],
    "jp": "誾のキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Gin's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37103,7 +37103,7 @@
     80392
    ],
    "jp": "宗茂のキャラクターイベント10を見る事が出来る",
-   "en": "",
+   "en": "Lets you view Muneshige's Character Event 10.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37191,7 +37191,7 @@
     80760
    ],
    "jp": "総長の役職に就ける。Pリーダーとしてミッションに出た場合、\\nその間、パーティーHP/MPが10%増しとなる",
-   "en": "",
+   "en": "Grants the post of Chancellor. Party HP/MP\\n+10% if you start the mission as party leader.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37204,7 +37204,7 @@
     80772
    ],
    "jp": "総長の役職に就ける。このスキルを持った者がPリーダーになってミッションに出た場合、その間、パーティーの\nHP/MPが10％増しとなる。途中でPリーダーになった場合は無効。\n※高LV.時に複数の総長が出来てしまいますが、これは仕様と割り切ります。",
-   "en": "",
+   "en": "Gives you the post of Chancellor. Party\\nHP/MP +10% on missions the holder starts\\nas party leader. No effect if made leader\\npartway through.\\n*At high LV. you may end up with several\\nChancellors. We call that a feature.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37292,7 +37292,7 @@
     81128
    ],
    "jp": "副長の役職に就ける。Pリーダーとしてミッションに出た場合、\\nその間、パーティーHPが10%増しとなる",
-   "en": "",
+   "en": "Grants the post of Vice Chancellor. Party HP\\n+10% if you start the mission as party leader.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37305,7 +37305,7 @@
     81140
    ],
    "jp": "副長の役職に就ける。このスキルを持った者がPリーダーになってミッションに出た場合、その間、パーティーの\nHPが10%増しとなる。『総長』と異なりMPは増えず、HPに特化している。途中でPリーダーになった場合は無効。",
-   "en": "",
+   "en": "Gives you the post of Vice Chancellor. Party\\nHP +10% on missions the holder starts as party\\nleader. Unlike 'Chancellor', it raises only HP, not\\nMP. No effect if made leader partway.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37393,7 +37393,7 @@
     81496
    ],
    "jp": "副会長の役職に就ける。Pリーダーとしてミッションに出た場合、\\nその間、パーティーMPが10%増しとなる",
-   "en": "",
+   "en": "Grants the post of Vice President. Party MP\\n+10% if you start the mission as party leader.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37406,7 +37406,7 @@
     81508
    ],
    "jp": "副会長の役職に就ける。このスキルを持った者がPリーダーになってミッションに出た場合、その間、パーティーの\nMPが10％増しとなる。『副長』とは逆にHPは増えず、MPに特化している。途中でPリーダーになった場合は無効。",
-   "en": "",
+   "en": "Gives you the post of Vice President. Party MP\\n+10% on missions the holder starts as party\\nleader. Unlike 'Vice Chancellor', it raises only\\nMP, not HP. No effect if made leader partway.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37494,7 +37494,7 @@
     81864
    ],
    "jp": "書記の役職に就ける。Pリーダーとしてミッションに出た場合、\\nその間、稼いだ経験値が10%増しとなる",
-   "en": "",
+   "en": "Gives you the post of Secretary. EXP earned\\n+10% on missions you lead as party leader.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37507,7 +37507,7 @@
     81876
    ],
    "jp": "書記の役職に就ける。このスキルを持った者がPリーダーになってミッションに出た場合、その間、パーティーが稼いだ経験値が10%増しとなる。途中でPリーダーになった場合もその間だけ有効。",
-   "en": "",
+   "en": "Gives you the post of Secretary. EXP earned by\\nthe party +10% on missions the holder starts as\\nparty leader. If made leader partway, it works\\nfor that time only.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37584,7 +37584,7 @@
     82232
    ],
    "jp": "会計の役職に就ける。Pリーダーとしてミッションに出た場合、\\nその間、稼いだ宝箱の金が10%増しとなる",
-   "en": "",
+   "en": "Gives you the post of Treasurer. Chest money\\n+10% on missions you lead as party leader.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37597,7 +37597,7 @@
     82244
    ],
    "jp": "会計の役職に就ける。このスキルを持った者がPリーダーになってミッションに出た場合、その間、パーティーが稼いだ宝箱の金が10％増しとなる。途中でPリーダーになった場合もその間だけ有効。",
-   "en": "",
+   "en": "Gives you the post of Treasurer. Chest money\\nearned by the party +10% on missions the holder\\nstarts as party leader. If made leader partway, it\\nworks for that time only.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37694,7 +37694,7 @@
     82416
    ],
    "jp": "交渉時、味方側パーティー全員が与えるダメージ量が+10%される",
-   "en": "",
+   "en": "In negotiation, raises the damage dealt by your\\nwhole party by 10%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37706,7 +37706,7 @@
     82428
    ],
    "jp": "交渉時、味方側パーティー全員の与ダメージ量が＋10％される。",
-   "en": "",
+   "en": "In negotiation, raises the damage dealt by your\\nwhole party by 10%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37731,7 +37731,7 @@
     82600
    ],
    "jp": "戦闘時、味方側パーティー全員の受けるダメージ量が-10%される",
-   "en": "",
+   "en": "In combat, lowers the damage taken by your\\nwhole party by 10%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37743,7 +37743,7 @@
     82612
    ],
    "jp": "戦闘時、味方側パーティー全員の被ダメージ量が－10％される。",
-   "en": "",
+   "en": "In combat, lowers the damage taken by your\\nwhole party by 10%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37768,7 +37768,7 @@
     82784
    ],
    "jp": "戦闘時、味方側パーティーのIVが+10%される\\nきっと、彼が敵パーティーの足を粘着したに違いない",
-   "en": "",
+   "en": "In combat, raises party IV by 10%. No doubt he\\nglued the enemies' feet to the ground.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37780,7 +37780,7 @@
     82796
    ],
    "jp": "戦闘時、味方側パーティーのイニシャーチブが＋10％される。きっと、彼が敵パーティーの足を粘着したに違いない。",
-   "en": "",
+   "en": "In combat, raises party initiative by 10%. He\\nmust have glued down the enemy party's feet.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37805,7 +37805,7 @@
     82968
    ],
    "jp": "戦闘中、1ターン終了の度、味方側パーティーHPが+5%回復する\\nきっと、彼がカレーを振る舞ったに違いない",
-   "en": "",
+   "en": "In combat, restores 5% of your party's\\nHP at the end of every turn. No doubt he\\nserved everyone curry.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37817,7 +37817,7 @@
     82980
    ],
    "jp": "戦闘中、１ターン終了の度、味方側パーティーの総HPが＋５％回復する。きっと、彼がカレーを振る舞ったに違いない。",
-   "en": "",
+   "en": "In combat, restores 5% of total party HP every\\nturn end. No doubt he served everyone curry.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37842,7 +37842,7 @@
     83152
    ],
    "jp": "戦闘中、1ターン終了の度、味方側パーティーMPが+3%回復する",
-   "en": "",
+   "en": "In combat, restores 3% of your party's MP at\\nthe end of every turn.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37854,7 +37854,7 @@
     83164
    ],
    "jp": "戦闘中、１ターン終了の度、味方側パーティーの総MPが＋３％回復する。",
-   "en": "",
+   "en": "In combat, restores 3% of your party's total MP\\nat the end of every turn.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37879,7 +37879,7 @@
     83336
    ],
    "jp": "戦闘時、味方側パーティー全員が与えるダメージ量が+5%される",
-   "en": "",
+   "en": "In combat, raises the damage dealt by your\\nwhole party by 5%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37891,7 +37891,7 @@
     83348
    ],
    "jp": "戦闘時、味方側パーティー全員の与ダメージ量が＋５％される。",
-   "en": "",
+   "en": "In combat, raises the damage dealt by your\\nwhole party by 5%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37916,7 +37916,7 @@
     83520
    ],
    "jp": "交渉時、味方側パーティー全員の受けるダメージ量が-10%される",
-   "en": "",
+   "en": "In negotiation, lowers the damage taken by your\\nwhole party by 10%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37928,7 +37928,7 @@
     83532
    ],
    "jp": "交渉時、味方側パーティー全員の被ダメージ量が－10％される。",
-   "en": "",
+   "en": "In negotiation, lowers the damage taken by your\\nwhole party by 10%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -38623,7 +38623,7 @@
     83704
    ],
    "jp": "一度錬金した物を解除し、錬金前の2品にする",
-   "en": "",
+   "en": "Undoes an item's alchemy, returning it to the 2\\nitems it was made from.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -38635,7 +38635,7 @@
     83716
    ],
    "jp": "一度錬金した物を解除し、錬金前の２品にする。",
-   "en": "",
+   "en": "Undoes an item's alchemy, returning it to the 2\\nitems it was made from.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -38690,7 +38690,7 @@
     83888
    ],
    "jp": "武蔵のＨＰが上がる合金が作れる。補強分は他のフレームに\\n換装しても継承される",
-   "en": "",
+   "en": "Makes an alloy that raises the Musashi's HP. The\\ngain carries over to other frames.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -38702,7 +38702,7 @@
     83900
    ],
    "jp": "武蔵の耐久度が上がる合金が作れる。現ランクより上位ランクの物になる際は上書きされるので同時に複数のランクは持てない。",
-   "en": "",
+   "en": "Makes an alloy that raises Musashi durability.\\nHigher ranks overwrite it, so you hold only one.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39097,7 +39097,7 @@
     84072
    ],
    "jp": "所持した者を通常型・戦闘型フレームの指揮官室に配置する事で\\n戦闘ミッションの難度を下げられる",
-   "en": "",
+   "en": "In a Standard or Combat Frame commander's\\nroom, the holder eases combat missions.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39109,7 +39109,7 @@
     84084
    ],
    "jp": "通常&戦闘フレーム時の左右一番艦に配置する事により、戦闘ミッションの難度を、『武蔵ルール』に則り下げられる。",
-   "en": "",
+   "en": "Standard or Combat Frame, 1st side ship: eases\\ncombat missions by the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39174,7 +39174,7 @@
     84256
    ],
    "jp": "所持した者を指揮官室に配置する事で、\\n食料・燃料の最大量を上げられる",
-   "en": "",
+   "en": "In the commander's room, the holder raises\\nmaximum food and fuel.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39186,7 +39186,7 @@
     84268
    ],
    "jp": "左右一番艦に配置する事により、全資源の最大量を、『武蔵ルール』に則り上げられる。",
-   "en": "",
+   "en": "1st side ship: raises the maximum of all\\nresources by the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39251,7 +39251,7 @@
     84440
    ],
    "jp": "所持した者を通常型フレームの指揮官室に配置する事で\\n交渉ミッションの難度を下げられる",
-   "en": "",
+   "en": "In a Standard Frame commander's room, the\\nholder eases negotiation missions.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39263,7 +39263,7 @@
     84452
    ],
    "jp": "通常フレーム時の左右二番艦に配置する事により、交渉ミッションの難易度を、『武蔵ルール』に則り下げられる。",
-   "en": "",
+   "en": "Standard Frame, 2nd side ship: eases\\nnegotiation missions by the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39328,7 +39328,7 @@
     84624
    ],
    "jp": "所持した者を戦闘型フレームの指揮官室に配置する事で\\nミッション派遣時の最大パーティーHPを上げられる",
-   "en": "",
+   "en": "In a Combat Frame commander's room, the\\nholder raises maximum party HP on missions.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39340,7 +39340,7 @@
     84636
    ],
    "jp": "戦闘フレーム時の左右二番艦に配置する事により、戦闘ミッション時の最大HPを、『武蔵ルール』に則り下げられる。",
-   "en": "",
+   "en": "Combat Frame, 2nd side ship: raises maximum HP\\non combat missions by the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39406,7 +39406,7 @@
     87752
    ],
    "jp": "所持した者を指揮官室に配置する事で、\\n1ターン毎にお金が入る",
-   "en": "",
+   "en": "In the commander's room, the holder brings in\\nmoney every turn.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39418,7 +39418,7 @@
     84820
    ],
    "jp": "左右二番艦に配置する事により、１ターンに入るYenが、『武蔵ルール』に則り増加する。",
-   "en": "",
+   "en": "2nd side ship: raises the Yen gained every turn\\nby the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39483,7 +39483,7 @@
     84992
    ],
    "jp": "所持した者を通常型フレームの指揮官室に配置する事で\\n採取ミッションの難度を下げられる",
-   "en": "",
+   "en": "In a Standard Frame commander's room, the\\nholder eases gathering missions.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39495,7 +39495,7 @@
     85004
    ],
    "jp": "通常フレーム時の左右三番艦に配置する事により、採取ミッションの難度を、『武蔵ルール』に則り下げられる。",
-   "en": "",
+   "en": "Standard Frame, 3rd side ship: eases gathering\\nmissions by the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39560,7 +39560,7 @@
     85176
    ],
    "jp": "所持した者を指揮官室に配置する事で、\\n1ターン毎に食料が入る",
-   "en": "",
+   "en": "In the commander's room, the holder brings\\nin food every turn.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39572,7 +39572,7 @@
     85188
    ],
    "jp": "左右三番艦に配置する事により、１ターンに入るFoodの量が、『武蔵ルール』に則り増加する。",
-   "en": "",
+   "en": "3rd side ship: raises the Food gained every turn\\nby the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39637,7 +39637,7 @@
     85360
    ],
    "jp": "所持した者を指揮官室に配置する事で、\\n武蔵の疲弊度の割合が軽減される",
-   "en": "",
+   "en": "In the commander's room, the holder reduces\\nthe Musashi's rate of fatigue.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39649,7 +39649,7 @@
     85372
    ],
    "jp": "中央前艦に配置する事により、武蔵の損耗量が、『武蔵ルール』に則り軽減される。",
-   "en": "",
+   "en": "Central forward ship: reduces wear on the\\nMusashi by the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39714,7 +39714,7 @@
     85544
    ],
    "jp": "所持した者を経済型フレームの指揮官室に配置する事で\\n採取ミッションの難度を下げられる",
-   "en": "",
+   "en": "In an Economy Frame commander's room, the\\nholder eases gathering missions.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39726,7 +39726,7 @@
     85556
    ],
    "jp": "経済フレーム時の左右一番艦に配置する事により、採取ミッションの難度を、『武蔵ルール』に則り下げられる。",
-   "en": "",
+   "en": "Economy Frame, 1st side ship: eases gathering\\nmissions by the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39791,7 +39791,7 @@
     85728
    ],
    "jp": "所持した者を経済型フレームの指揮官室に配置する事で\\nドロップアイテムのレア率を下げられる",
-   "en": "",
+   "en": "In an Economy Frame commander's room, the\\nholder lowers the chance of rare item drops.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39803,7 +39803,7 @@
     85740
    ],
    "jp": "経済フレーム時の左右三番艦に配置する事により、ミッションのドロップアイテムのレア確率を、『武蔵ルール』に則り上げられる。",
-   "en": "",
+   "en": "Economy Frame, 3rd side ship: raises the\\nchance of rare item drops on missions by\\nthe 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39868,7 +39868,7 @@
     85912
    ],
    "jp": "所持した者を術式型フレームの指揮官室に配置する事で\\n戦闘ミッションの難度を下げられる",
-   "en": "",
+   "en": "In a Spell Frame commander's room, the holder\\neases combat missions.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39880,7 +39880,7 @@
     85924
    ],
    "jp": "術式フレーム時の左右一番艦に配置する事により、全ミッション時の最大MPを、『武蔵ルール』に則り上げられる。",
-   "en": "",
+   "en": "Spell Frame, 1st side ship: raises maximum MP\\non all missions by the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39945,7 +39945,7 @@
     86096
    ],
    "jp": "所持した者を術式型フレームの指揮官室に配置する事で\\nミッション時の最大MPを上げられる",
-   "en": "",
+   "en": "In a Spell Frame commander's room, the holder\\nraises maximum MP on missions.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39957,7 +39957,7 @@
     86108
    ],
    "jp": "術式フレーム時の左右二番艦に配置する事により、戦闘ミッションの難度を、『武蔵ルール』に則り下げられる。",
-   "en": "",
+   "en": "Spell Frame, 2nd side ship: eases combat\\nmissions by the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40022,7 +40022,7 @@
     86280
    ],
    "jp": "所持した者を術式型フレームの指揮官室に配置する事で\\nミッション中、一定の法則でMPが回復する",
-   "en": "",
+   "en": "In a Spell Frame commander's room, the holder\\nrestores MP by a set rule during missions.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40034,7 +40034,7 @@
     86292
    ],
    "jp": "術式フレーム時の左右三番艦に配置する事により、ミッション終了後に回復するMP量を、『武蔵ルール』に則り上げられる。",
-   "en": "",
+   "en": "Spell Frame, 3rd side ship: raises MP restored\\nafter missions by the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40099,7 +40099,7 @@
     86464
    ],
    "jp": "所持した者を戦闘型フレームの指揮官室に配置する事で\\nミッション中の防御力が上げられる",
-   "en": "",
+   "en": "In a Combat Frame commander's room, the\\nholder raises Defense during missions.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40111,7 +40111,7 @@
     86476
    ],
    "jp": "戦闘フレーム時の左右三番艦に配置する事により、ミッション帰還時にHPが回復する量を、『武蔵ルール』に則り上げられる。",
-   "en": "",
+   "en": "Combat Frame, 3rd side ship: raises HP restored\\non return from missions by the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40189,7 +40189,7 @@
     86648
    ],
    "jp": "拠点に於ける武蔵の停泊日数を1日増やせる\\nリミットは+14日。『指揮官』のみ有効",
-   "en": "",
+   "en": "Extends the Musashi's stay at a base by 1 day.\\nLimit: +14 days. Only for the 'commander'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40201,7 +40201,7 @@
     86660
    ],
    "jp": "拠点に於ける武蔵の停泊日数を１日増やせる。他ランクと重ね持ち有効。港に入った時点の情報のみ有効。\nリミットは＋14日で、『リーダー』のみ有効。",
-   "en": "",
+   "en": "Extends the Musashi's stay at a base by 1 day.\\nStacks with other ranks. Fixed on entering port.\\nLimit: +14 days. Only for the 'leader'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40255,7 +40255,7 @@
     86832
    ],
    "jp": "拠点に於ける武蔵の停泊日数を4日増やせる\\nリミットは+14日。『指揮官』のみ有効",
-   "en": "",
+   "en": "Extends the Musashi's stay at a base by 4 days.\\nLimit: +14 days. Only for the 'commander'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40267,7 +40267,7 @@
     86844
    ],
    "jp": "拠点に於ける武蔵の停泊日数を４日増やせる。他ランクと重ね持ち有効。港に入った時点の情報のみ有効。\nリミットは＋14日で、『リーダー』のみ有効。",
-   "en": "",
+   "en": "Extends the Musashi's stay at a base by 4 days.\\nStacks with other ranks. Fixed on entering port.\\nLimit: +14 days. Only for the 'leader'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40291,7 +40291,7 @@
     87016
    ],
    "jp": "拠点に於ける武蔵の停泊日数を７日増やせる\\nリミットは+14日。『指揮官』のみ有効",
-   "en": "",
+   "en": "Extends the Musashi's stay at a base by 7 days.\\nLimit: +14 days. Only for the 'commander'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40303,7 +40303,7 @@
     87028
    ],
    "jp": "拠点に於ける武蔵の停泊日数を７日増やせる。他ランクと重ね持ち有効。港に入った時点の情報のみ有効。\nリミットは＋14日で、『リーダー』のみ有効。",
-   "en": "",
+   "en": "Extends the Musashi's stay at a base by 7 days.\\nStacks with other ranks. Fixed on entering port.\\nLimit: +14 days. Only for the 'leader'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40343,7 +40343,7 @@
     87568
    ],
    "jp": "武蔵の疲弊を速く回復させる。1つのスキル当たり+1%で、\\n他ランク等との重ね持ちで加算される",
-   "en": "",
+   "en": "Speeds the Musashi's recovery from fatigue.\\n+1% per skill; stacks with other ranks and so on.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40357,7 +40357,7 @@
     87580
    ],
    "jp": "武蔵の疲弊を速く回復させる。1人当たり1％。トータル(重ね持ち有効)で回復値を加算。",
-   "en": "",
+   "en": "Speeds the Musashi's recovery from fatigue. 1%\\nper person. The total (stacking works) is added.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40426,7 +40426,7 @@
     87764
    ],
    "jp": "中央前艦に配置する事により、戦闘終了後に入るYenが、『武蔵ルール』に則り増加する。",
-   "en": "",
+   "en": "Central forward ship: raises the Yen gained after\\ncombat by the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40491,7 +40491,7 @@
     87936
    ],
    "jp": "所持した者を指揮官室に配置する事で\\nミッション中、一定の法則でHPが回復する",
-   "en": "",
+   "en": "In the commander's room, the holder restores\\nHP by a set rule during missions.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40503,7 +40503,7 @@
     87948
    ],
    "jp": "中央後艦に配置する事により、戦闘終了後に全キャラのHPが、『武蔵ルール』に則り回復する。",
-   "en": "",
+   "en": "Central rear ship: restores all characters' HP\\nafter combat by the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40568,7 +40568,7 @@
     88120
    ],
    "jp": "所持した者を指揮官室に配置する事で、\\nミッション時の各キャラの能力値が上昇する",
-   "en": "",
+   "en": "In the commander's room, the holder raises\\nevery character's stats on missions.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40580,7 +40580,7 @@
     88132
    ],
    "jp": "中央後艦に配置する事により、ミッション派遣時の全キャラの能力が、『武蔵ルール』に則り増加補正される。",
-   "en": "",
+   "en": "Central rear ship: raises all characters' stats on\\nmissions by the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40645,7 +40645,7 @@
     88304
    ],
    "jp": "所持した者を経済型フレームの指揮官室に配置する事で\\n交渉ミッションの難度を下げられる",
-   "en": "",
+   "en": "In an Economy Frame commander's room, the\\nholder eases negotiation missions.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40657,7 +40657,7 @@
     88316
    ],
    "jp": "経済フレーム時の左右二番艦に配置する事により、交渉ミッションの難度を、『武蔵ルール』に則り下げられる。",
-   "en": "",
+   "en": "Economy Frame, 2nd side ship: eases\\nnegotiation missions by the 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -41087,7 +41087,7 @@
     88856
    ],
    "jp": "スキル所持者のいるパーティーが\\nランクに合わせた特殊エリアでの採取ミッションが可能になる",
-   "en": "",
+   "en": "Lets a party with the holder take gathering\\nmissions in special areas to match the rank.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -41101,7 +41101,7 @@
     88868
    ],
    "jp": "獲得者のいるパーティーが、各ランク(下位～最上位)に合わせた陸上での採取ミッションが可能になる。獲得したスキルよりもランクが下のものはミッション可能。このスキルの場合、ランクUPと同時に自動的にスキルが差し替わる。つまり、『陸質採取・中位』と『陸質採取・上位』を同時に持つ事は無い。",
-   "en": "",
+   "en": "Lets a party with the holder take gathering\\nmissions on land to match each rank (Low to\\nTop). Lower ranks are open too. Ranking up\\nreplaces the skill, so you never hold 'Land\\nGathering II' and 'Land Gathering III' at once.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -41479,7 +41479,7 @@
     90512
    ],
    "jp": "スキル所持者のいるパーティーが\\nランクに合わせた空中での戦闘ミッションが可能になる",
-   "en": "",
+   "en": "Lets a party with the holder take combat\\nmissions in the air to match the rank.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -41499,7 +41499,7 @@
     90524
    ],
    "jp": "獲得者のいるパーティーが、各ランク(下位～最上位)に合わせた空中での戦闘ミッションが可能になる。\n獲得したスキルよりもランクが下のものはミッション可能。\nこのスキルの場合、ランクUPと同時に自動的にスキルが差し替わる。\nつまり、『空質戦闘・中位』と『空質戦闘・上位』を同時に持つ事は無い。",
-   "en": "",
+   "en": "Lets a party with the holder take combat\\nmissions in the air to match each\\nrank (Low to Top).\\nMissions below your skill's rank are open too.\\nThis skill is replaced automatically on rank up.\\nSo you never hold 'Air Combat II' and 'Air\\nCombat III' at once.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -41591,7 +41591,7 @@
     92168
    ],
    "jp": "スキル所持者のいるパーティーが\\nランクに合わせた空中での採取ミッションが可能になる",
-   "en": "",
+   "en": "Lets a party with the holder take gathering\\nmissions in the air to match the rank.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -41611,7 +41611,7 @@
     92180
    ],
    "jp": "獲得者のいるパーティーが、各ランク(下位～最上位)に合わせた空中での採取ミッションが可能になる。\n獲得したスキルよりもランクが下のものはミッション可能。\nこのスキルの場合、ランクUPと同時に自動的にスキルが差し替わる。\nつまり、『空質採取・中位』と『空質採取・上位』を同時に持つ事は無い。",
-   "en": "",
+   "en": "Lets a party with the holder take gathering\\nmissions in the air to match each\\nrank (Low to Top).\\nMissions below your skill's rank are open too.\\nThis skill is replaced automatically on rank up.\\nSo you never hold 'Air Gathering II' and 'Air\\nGathering III' at once.",
    "max": null,
    "box": "skill",
    "status": "todo",

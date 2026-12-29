@@ -53,7 +53,13 @@ really a different word (鈴 the bell), reword if natural, else report it as `UN
 - Same Japanese, same English within a batch for system text; families of names follow one pattern (glossary).
 
 ## Mistakes from earlier reviews
-(none yet)
+- Set phrases taken word for word: 死んだ気でついてきなさい is "Keep up even if it kills you", not "a little bit dead";
+  頭が上がらない is owing someone and not being able to stand up to them, not a head.
+- Tightening that changed who or what: 今日は自由出席のはず is about Masazumi, not the class. When you shorten to fit,
+  reread the line against the Japanese: subject, tense, and what is certain or supposed.
+- Fragments that hang the wrong name on the wrong thing ("Testament Union, a God of War"): keep the relation (whose, from
+  where).
+- Compressing so hard that an emotional or callback line turns opaque. Drop a filler clause, not the feeling.
 
 ## Report (reply with only this, under 200 words)
 Batches written with entry counts and the check result; then any lines `NEW TERM: jp -> en`, `UNSURE: key - note`,

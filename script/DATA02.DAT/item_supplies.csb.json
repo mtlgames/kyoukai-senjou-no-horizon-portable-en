@@ -129,7 +129,7 @@
     480
    ],
    "jp": "ミッション中、パーティーＨＰを小回復させる",
-   "en": "",
+   "en": "Restores a little party HP during a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -189,7 +189,7 @@
     516
    ],
    "jp": "ミッション中、パーティーＨＰを中回復させる",
-   "en": "",
+   "en": "Restores a fair amount of party\\nHP during a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -249,7 +249,7 @@
     552
    ],
    "jp": "ミッション中、パーティーＨＰを大回復させる",
-   "en": "",
+   "en": "Restores a lot of party HP during a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -309,7 +309,7 @@
     588
    ],
    "jp": "ミッション中、パーティーＨＰを全回復させる",
-   "en": "",
+   "en": "Restores all party HP during a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -369,7 +369,7 @@
     624
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・毒が治る",
-   "en": "",
+   "en": "Use it with the 'Use Item' skill on a mission to\\ncure the party of Poison.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -429,7 +429,7 @@
     660
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・マヒ／姿勢制御が治る",
-   "en": "",
+   "en": "Use it with the 'Use Item' skill on a mission to\\ncure the party of Paralysis and Stance Control.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -489,7 +489,7 @@
     696
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・睡魔が治る",
-   "en": "",
+   "en": "Use it with the 'Use Item' skill on a mission to\\ncure the party of Sleep.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -549,7 +549,7 @@
     732
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・石化が治る",
-   "en": "",
+   "en": "Use it with the 'Use Item' skill on a mission to\\ncure the party of Petrification.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -609,7 +609,7 @@
     768
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・恐怖が治る",
-   "en": "",
+   "en": "Use it with the 'Use Item' skill on a mission to\\ncure the party of Fear.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -669,7 +669,7 @@
     804
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・混乱が治る",
-   "en": "",
+   "en": "Use it with the 'Use Item' skill on a mission to\\ncure the party of Confusion.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -729,7 +729,7 @@
     840
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・威圧が治る",
-   "en": "",
+   "en": "Use it with the 'Use Item' skill on a mission to\\ncure the party of Pressure.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -789,7 +789,7 @@
     876
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・脱力が治る",
-   "en": "",
+   "en": "Use it with the 'Use Item' skill on a mission to\\ncure the party of Weakness.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -849,7 +849,7 @@
     912
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nパーティー全員の状態異常・挑発が治る",
-   "en": "",
+   "en": "Use it with the 'Use Item' skill on a mission to\\ncure the party of Provocation.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -909,7 +909,7 @@
     948
    ],
    "jp": "ミッション中に使うとＨＰが200減少する。\\n売るしかないか…",
-   "en": "",
+   "en": "Costs you 200 HP if used during a mission.\\nNothing to do but sell it, then...",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -969,7 +969,7 @@
     984
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが10回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 10 HP through the\\n'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1029,7 +1029,7 @@
     1020
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが20回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 20 HP through the\\n'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1089,7 +1089,7 @@
     1056
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが30回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 30 HP through the\\n'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1149,7 +1149,7 @@
     1092
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが40回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 40 HP through the\\n'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1209,7 +1209,7 @@
     1128
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが100回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 100 HP through the\\n'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1257,7 +1257,7 @@
     1164
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが250回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 250 HP through the\\n'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1305,7 +1305,7 @@
     1200
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが500回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 500 HP through the\\n'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1353,7 +1353,7 @@
     1236
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが1000回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 1000 HP through the\\n'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1401,7 +1401,7 @@
     1272
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが20回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 20 HP through the\\n'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1461,7 +1461,7 @@
     1308
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが40回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 40 HP through the\\n'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1521,7 +1521,7 @@
     1344
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが80回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 80 HP through the\\n'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1581,7 +1581,7 @@
     1380
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが160回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 160 HP through the\\n'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1641,7 +1641,7 @@
     1416
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが50回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 50 HP through the\\n'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1689,7 +1689,7 @@
     1452
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが100回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 100 HP through the\\n'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1737,7 +1737,7 @@
     1488
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが150回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 150 HP through the\\n'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1785,7 +1785,7 @@
     1524
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが200回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 200 HP through the\\n'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1833,7 +1833,7 @@
     1560
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが20～30の範囲で回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 20 to 30 HP through\\nthe 'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1893,7 +1893,7 @@
     1596
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが１～８の範囲で回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 1 to 8 HP through the\\n'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -1953,7 +1953,7 @@
     1632
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが10～45の範囲で回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 10 to 45 HP through\\nthe 'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -2013,7 +2013,7 @@
     1668
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが20～90の範囲で回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 20 to 90 HP through\\nthe 'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -2073,7 +2073,7 @@
     1704
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが40～180の範囲で回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 40 to 180 HP through\\nthe 'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -2133,7 +2133,7 @@
     1740
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが80～360の範囲で回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 80 to 360 HP through\\nthe 'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -2193,7 +2193,7 @@
     1776
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが200～400の範囲で回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 200 to 400 HP\\nthrough the 'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -2253,7 +2253,7 @@
     1812
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが200～4000の範囲で回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 200 to 4000 HP\\nthrough the 'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -2313,7 +2313,7 @@
     1848
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが200～200000の範囲で回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 200 to 200000 HP\\nthrough the 'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -2373,7 +2373,7 @@
     1884
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが200～1000000の範囲で回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 200 to 1000000 HP\\nthrough the 'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -2433,7 +2433,7 @@
     1920
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが30～40の範囲で回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 30 to 40 HP through\\nthe 'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -2493,7 +2493,7 @@
     1956
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが70～100の範囲で回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 70 to 100 HP through\\nthe 'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -2553,7 +2553,7 @@
     1992
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが180～250の範囲で回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 180 to 250 HP\\nthrough the 'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -2613,7 +2613,7 @@
     2028
    ],
    "jp": "ミッション中、スキル『道具を使う』で使用すると、\\nＨＰが400～500の範囲で回復する消費アイテム",
-   "en": "",
+   "en": "A consumable that restores 400 to 500 HP\\nthrough the 'Use Item' skill on a mission.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -2673,7 +2673,7 @@
     2064
    ],
    "jp": "パーティーＭＰが50回復する",
-   "en": "",
+   "en": "Restores 50 party MP.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -2721,7 +2721,7 @@
     2100
    ],
    "jp": "パーティーＭＰが100回復するアイテム",
-   "en": "",
+   "en": "An item that restores 100 party MP.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -2781,7 +2781,7 @@
     2136
    ],
    "jp": "パーティーＭＰが500回復するアイテム",
-   "en": "",
+   "en": "An item that restores 500 party MP.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -2841,7 +2841,7 @@
     2172
    ],
    "jp": "パーティーＭＰが1000回復するアイテム",
-   "en": "",
+   "en": "An item that restores 1000 party MP.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",
@@ -2901,7 +2901,7 @@
     2208
    ],
    "jp": "パーティーＭＰが10000回復するアイテム",
-   "en": "",
+   "en": "An item that restores 10000 party MP.",
    "max": null,
    "box": "item_supplies.7",
    "status": "todo",

@@ -4,6 +4,8 @@
     python -X utf8 tools/review.py story [CHAPTER ..]     chapters without a current verdict: work/qa/story/reports/
     python -X utf8 tools/review.py fixes NAME ..          Critical/Important replacement lines of those reports to
                                                           work/tl/fix_NAME.tsv, checked; Minors to docs/polish.md
+    python -X utf8 tools/review.py cycle b004 ..          merge what passes, review it, apply the fixes that pass; what
+                                                          it prints as held back needs a hand-written line
     --agent SPEC (default codex), --jobs N (default 4), --redo (review batches that already have a report)
 
 A report ends with `### Fixes`: key<TAB>English for every Critical and Important issue.
@@ -113,12 +115,42 @@ def fixes(names):
     return 1 if bad else 0
 
 
+def cycle(names, agent, count):
+    """Merge the batches that pass their check, review them, apply the reviewers' fixes that pass it too."""
+    log = tool('batches.py', 'merge', *names)[1]
+    ready = [b for b in names if f'{b}: OK\n' in log]
+    print('merged', ready, 'not passing', sorted(set(names) - set(ready)), flush=True)
+    batches.loaded.cache_clear()
+    jobs = []
+    for b in ready:
+        batches.pairs([b], REVIEW / f'{b}.txt')
+        body = (REVIEW / f'{b}.txt').read_text(encoding='utf8')
+        jobs.append((b, prompt('docs/reviewer-brief.md', body), REVIEW / f'{b}.report.md'))
+    failed = run(jobs, agent, count)
+    done = [b for b in ready if (REVIEW / f'{b}.report.md').exists()]
+    failed |= fixes(done)
+    if done:
+        failed |= tool('batches.py', 'fix', *[f'work/tl/fix_{b}.tsv' for b in done])[0]
+    return failed
+
+
+def tool(*args):
+    """(exit code, stdout) of one of this repo's tools."""
+    p = subprocess.run([sys.executable, '-X', 'utf8', 'tools/' + args[0], *args[1:]], cwd=ROOT, capture_output=True,
+                       text=True, encoding='utf8', errors='replace')
+    if p.returncode:
+        print('\n'.join((p.stdout + p.stderr).splitlines()[:60]))
+    return p.returncode, p.stdout
+
+
 def main(argv):
     agent, count = batches.opt(argv, '--agent', 'codex'), int(batches.opt(argv, '--jobs', 4))
     redo = '--redo' in argv
     mode, *names = [a for a in argv if a != '--redo']
     if mode == 'fixes':
         return fixes(names)
+    if mode == 'cycle':
+        return cycle(names, agent, count)
     jobs = []
     if mode == 'batches':
         for b in names:

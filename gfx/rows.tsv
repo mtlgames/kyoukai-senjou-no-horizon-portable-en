@@ -1,0 +1,118 @@
+row	group	status	texture	png
+logo1	screens	done	DATA04/logo1.gim	gfx/out/screens/logo1.png
+logo6	screens	kept: trial build only, unused	DATA04/logo6.gim	gfx/out/screens/logo6.png
+loading.loading_part	screens	done	DATA04/loading.psb:loading_part	gfx/out/screens/loading.loading_part.png
+title.title_01	screens	kept: logo D5/D9; copyright line	DATA04/title.psb:title_01	gfx/out/screens/title.title_01.png
+gameover.gameover_01	screens	done	DATA04/gameover.psb:gameover_01	gfx/out/screens/gameover.gameover_01.png
+keyguide.keyguide	keyguides	done	DATA04/keyguide.psb:keyguide	gfx/out/keyguides/keyguide.keyguide.png
+system.keyguide	keyguides	done	DATA04/system.psb:keyguide	gfx/out/keyguides/system.keyguide.png
+system.system_test	menus	done	DATA04/system.psb:system_test	gfx/out/menus/system.system_test.png
+maincmd.maincmd.UI_status	options-status	done	DATA04/maincmd.pak.d/maincmd.psb:UI_status	gfx/out/options-status/maincmd.maincmd.UI_status.png
+maincmd.maincmd.calender	map-places	done	DATA04/maincmd.pak.d/maincmd.psb:calender	gfx/out/map-places/maincmd.maincmd.calender.png
+maincmd.maincmd.option_menu	options-status	done	DATA04/maincmd.pak.d/maincmd.psb:option_menu	gfx/out/options-status/maincmd.maincmd.option_menu.png
+councilmap.map.map_part01	map-places	done	DATA04/councilmap.pak.d/map.psb:map_part01	gfx/out/map-places/councilmap.map.map_part01.png
+signframe.signframe	icons	done	DATA04/signframe.psb:signframe	gfx/out/icons/signframe.signframe.png
+menuicon.ICset	icons	done	DATA04/menuicon.pak.d/ICset.gim	gfx/out/icons/menuicon.ICset.png
+parts.ICset	icons	done	DATA04/parts.pak.d/ICset.gim	gfx/out/icons/parts.ICset.png
+menuicon.tagset	icons	kept: no text	DATA04/menuicon.pak.d/tagset.gim	gfx/out/icons/menuicon.tagset.png
+parts.tagset	icons	kept: no text	DATA04/parts.pak.d/tagset.gim	gfx/out/icons/parts.tagset.png
+menuicon.fieldtag	icons	done	DATA04/menuicon.pak.d/fieldtag.gim	gfx/out/icons/menuicon.fieldtag.png
+parts.fieldtag	icons	done	DATA04/parts.pak.d/fieldtag.gim	gfx/out/icons/parts.fieldtag.png
+mission.room_01	icons	done	DATA04/mission.pak.d/room_01.gim	gfx/out/icons/mission.room_01.png
+mission.room_01LO	icons	done	DATA04/mission.pak.d/room_01LO.gim	gfx/out/icons/mission.room_01LO.png
+battle1	icons	done	DATA03/battle1.gim	gfx/out/icons/battle1.png
+graphic.battle1	icons	done	DATA03/graphic.pak.d/battle1.gim	gfx/out/icons/graphic.battle1.png
+ssn_01.lo	plates	done	DATA03/ssn_01.gim:lo	gfx/out/plates/ssn_01.lo.png
+ssn_01.bco	plates	done	DATA04/ssn_01.bco	gfx/out/plates/ssn_01.bco.png
+spn_01.lo	plates	done	DATA03/spn_01.gim:lo	gfx/out/plates/spn_01.lo.png
+spn_01.bco	plates	done	DATA04/spn_01.bco	gfx/out/plates/spn_01.bco.png
+external.gin	icons	kept: unused once the name is romanised	DATA01/external.pak.d/gin.gim	gfx/out/icons/external.gin.png
+TBN_00	banners	kept: no text	DATA04/top_BN.psb:TBN_00	gfx/out/banners/TBN_00.png
+TBN_01	banners	done	DATA04/top_BN.psb:TBN_01	gfx/out/banners/TBN_01.png
+TBN_02	banners	done	DATA04/top_BN.psb:TBN_02	gfx/out/banners/TBN_02.png
+TBN_03	banners	done	DATA04/top_BN.psb:TBN_03	gfx/out/banners/TBN_03.png
+TBN_04	banners	done	DATA04/top_BN.psb:TBN_04	gfx/out/banners/TBN_04.png
+TBN_05	banners	done	DATA04/top_BN.psb:TBN_05	gfx/out/banners/TBN_05.png
+TBN_06	banners	done	DATA04/top_BN.psb:TBN_06	gfx/out/banners/TBN_06.png
+TBN_07	banners	done	DATA04/top_BN.psb:TBN_07	gfx/out/banners/TBN_07.png
+TBN_08	banners	done	DATA04/top_BN.psb:TBN_08	gfx/out/banners/TBN_08.png
+TBN_09	banners	done	DATA04/top_BN.psb:TBN_09	gfx/out/banners/TBN_09.png
+TBN_10	banners	done	DATA04/top_BN.psb:TBN_10	gfx/out/banners/TBN_10.png
+TBN_11	banners	done	DATA04/top_BN.psb:TBN_11	gfx/out/banners/TBN_11.png
+TBN_12	banners	done	DATA04/top_BN.psb:TBN_12	gfx/out/banners/TBN_12.png
+TBN_13	banners	done	DATA04/top_BN.psb:TBN_13	gfx/out/banners/TBN_13.png
+TBN_14	banners	done	DATA04/top_BN.psb:TBN_14	gfx/out/banners/TBN_14.png
+TBN_15	banners	done	DATA04/top_BN.psb:TBN_15	gfx/out/banners/TBN_15.png
+TBN_16	banners	done	DATA04/top_BN.psb:TBN_16	gfx/out/banners/TBN_16.png
+TBN_17	banners	done	DATA04/top_BN.psb:TBN_17	gfx/out/banners/TBN_17.png
+TBN_18	banners	done	DATA04/top_BN.psb:TBN_18	gfx/out/banners/TBN_18.png
+TBN_19	banners	done	DATA04/top_BN.psb:TBN_19	gfx/out/banners/TBN_19.png
+TBN_20	banners	done	DATA04/top_BN.psb:TBN_20	gfx/out/banners/TBN_20.png
+TBN_21	banners	done	DATA04/top_BN.psb:TBN_21	gfx/out/banners/TBN_21.png
+TBN_22	banners	done	DATA04/top_BN.psb:TBN_22	gfx/out/banners/TBN_22.png
+TBN_23	banners	done	DATA04/top_BN.psb:TBN_23	gfx/out/banners/TBN_23.png
+TBN_24	banners	done	DATA04/top_BN.psb:TBN_24	gfx/out/banners/TBN_24.png
+TBN_25	banners	done	DATA04/top_BN.psb:TBN_25	gfx/out/banners/TBN_25.png
+TBN_26	banners	done	DATA04/top_BN.psb:TBN_26	gfx/out/banners/TBN_26.png
+TBN_27	banners	done	DATA04/top_BN.psb:TBN_27	gfx/out/banners/TBN_27.png
+TBN_28	banners	done	DATA04/top_BN.psb:TBN_28	gfx/out/banners/TBN_28.png
+TBN_29	banners	done	DATA04/top_BN.psb:TBN_29	gfx/out/banners/TBN_29.png
+TBN_30	banners	done	DATA04/top_BN.psb:TBN_30	gfx/out/banners/TBN_30.png
+TBN_31	banners	done	DATA04/top_BN.psb:TBN_31	gfx/out/banners/TBN_31.png
+TBN_32	banners	done	DATA04/top_BN.psb:TBN_32	gfx/out/banners/TBN_32.png
+TBN_33	banners	done	DATA04/top_BN.psb:TBN_33	gfx/out/banners/TBN_33.png
+TBN_34	banners	done	DATA04/top_BN.psb:TBN_34	gfx/out/banners/TBN_34.png
+TBN_35	banners	done	DATA04/top_BN.psb:TBN_35	gfx/out/banners/TBN_35.png
+TBN_36	banners	done	DATA04/top_BN.psb:TBN_36	gfx/out/banners/TBN_36.png
+TBN_37	banners	done	DATA04/top_BN.psb:TBN_37	gfx/out/banners/TBN_37.png
+bg_f000.BGpart	headers	done	DATA05/bg_f000.psb:BGpart	gfx/out/headers/bg_f000.BGpart.png
+bg_f001.BGpart	headers	done	DATA05/bg_f001.psb:BGpart	gfx/out/headers/bg_f001.BGpart.png
+bg_f002.BGpart	headers	done	DATA05/bg_f002.psb:BGpart	gfx/out/headers/bg_f002.BGpart.png
+bg_f003.BGpart	headers	done	DATA05/bg_f003.psb:BGpart	gfx/out/headers/bg_f003.BGpart.png
+bga_00_00_00.BGpart	headers	done	DATA05/bga_00_00_00.psb:BGpart	gfx/out/headers/bga_00_00_00.BGpart.png
+bg_f004.BGpart	headers	done	DATA05/bg_f004.psb:BGpart	gfx/out/headers/bg_f004.BGpart.png
+bg_f005.BGpart	headers	done	DATA05/bg_f005.psb:BGpart	gfx/out/headers/bg_f005.BGpart.png
+bg_f006.BGpart	headers	done	DATA05/bg_f006.psb:BGpart	gfx/out/headers/bg_f006.BGpart.png
+bg_f007.BGpart	headers	done	DATA05/bg_f007.psb:BGpart	gfx/out/headers/bg_f007.BGpart.png
+ev01.BGpart	headers	done	DATA05/ev01.psb:BGpart	gfx/out/headers/ev01.BGpart.png
+ev01.bg	tutorial	todo	DATA05/ev01.psb:bg	gfx/out/tutorial/ev01.bg.png
+ev02.bg	tutorial	todo	DATA05/ev02.psb:bg	gfx/out/tutorial/ev02.bg.png
+ev04.bg	tutorial	todo	DATA05/ev04.psb:bg	gfx/out/tutorial/ev04.bg.png
+ev05.bg	tutorial	todo	DATA05/ev05.psb:bg	gfx/out/tutorial/ev05.bg.png
+ev06.bg	tutorial	todo	DATA05/ev06.psb:bg	gfx/out/tutorial/ev06.bg.png
+ev03.bg	tutorial	kept: trial-version advert; unused in retail is unverified	DATA05/ev03.psb:bg	gfx/out/tutorial/ev03.bg.png
+eventcard.eventcard_door.event_font	events	done	DATA04/eventcard.pak.d/eventcard_door.psb:event_font	gfx/out/events/eventcard.eventcard_door.event_font.png
+eventcard.eventcard_drop.event_font_01	events	done	DATA04/eventcard.pak.d/eventcard_drop.psb:event_font_01	gfx/out/events/eventcard.eventcard_drop.event_font_01.png
+eventcard.eventcard_force.event_font	events	done	DATA04/eventcard.pak.d/eventcard_force.psb:event_font	gfx/out/events/eventcard.eventcard_force.event_font.png
+eventcard_oasis.event_font_02	events	done	DATA04/eventcard_oasis.psb:event_font_02	gfx/out/events/eventcard_oasis.event_font_02.png
+eventcard.eventcard_switch.event_font	events	done	DATA04/eventcard.pak.d/eventcard_switch.psb:event_font	gfx/out/events/eventcard.eventcard_switch.event_font.png
+eventcard.eventcard_trap.event_font	events	done	DATA04/eventcard.pak.d/eventcard_trap.psb:event_font	gfx/out/events/eventcard.eventcard_trap.event_font.png
+eventcard.eventcard_force.card_1_神術	events	done	DATA04/eventcard.pak.d/eventcard_force.psb:card_1_神術	gfx/out/events/eventcard.eventcard_force.card_1_神術.png
+ev13_121	cgs	todo	DATA05/ev13_121.gim	gfx/out/cgs/ev13_121.png
+ev13_142-03	cgs	todo	DATA05/ev13_142-03.gim	gfx/out/cgs/ev13_142-03.png
+ev14_311	cgs	todo	DATA05/ev14_311.gim	gfx/out/cgs/ev14_311.png
+ev16_203_02	cgs	todo	DATA05/ev16_203_02.gim	gfx/out/cgs/ev16_203_02.png
+ev16_322	cgs	todo	DATA05/ev16_322.gim	gfx/out/cgs/ev16_322.png
+ev19_185	cgs	todo	DATA05/ev19_185.gim	gfx/out/cgs/ev19_185.png
+ev23_216_01	cgs	todo	DATA05/ev23_216_01.gim	gfx/out/cgs/ev23_216_01.png
+ev08_084	cgs	todo	DATA05/ev08_084.gim	gfx/out/cgs/ev08_084.png
+ev08_093	cgs	todo	DATA05/ev08_093.gim	gfx/out/cgs/ev08_093.png
+GGU_064_a	cgs	todo	DATA05/GGU_064_a.gim	gfx/out/cgs/GGU_064_a.png
+GGU_099_a	cgs	todo	DATA05/GGU_099_a.gim	gfx/out/cgs/GGU_099_a.png
+GGU_104_a	cgs	todo	DATA05/GGU_104_a.gim	gfx/out/cgs/GGU_104_a.png
+GGU_200_a	cgs	todo	DATA05/GGU_200_a.gim	gfx/out/cgs/GGU_200_a.png
+thumbnail.GGU_999_a	cgs	todo	DATA04/thumbnail.pak.d/GGU_999_a.gim	gfx/out/cgs/thumbnail.GGU_999_a.png
+BG03_221	cgs	todo	DATA05/BG03_221.gim	gfx/out/cgs/BG03_221.png
+GGU_053_a	cgs	kept: decorative	DATA05/GGU_053_a.gim	gfx/out/cgs/GGU_053_a.png
+ev25_130_02	cgs	kept: decorative	DATA05/ev25_130_02.gim	gfx/out/cgs/ev25_130_02.png
+BG09_108	cgs	kept: decorative	DATA05/BG09_108.gim	gfx/out/cgs/BG09_108.png
+ev10_356	cgs	kept: no text	DATA05/ev10_356.gim	gfx/out/cgs/ev10_356.png
+GGU_185_a	cgs	kept: illegible	DATA05/GGU_185_a.gim	gfx/out/cgs/GGU_185_a.png
+BG22_098	cgs	kept: illegible	DATA05/BG22_098.gim	gfx/out/cgs/BG22_098.png
+BG19_154_BG1	cgs	kept: scenery	DATA05/BG19_154_BG1.gim	gfx/out/cgs/BG19_154_BG1.png
+GGU_154_a	cgs	kept: scenery	DATA05/GGU_154_a.gim	gfx/out/cgs/GGU_154_a.png
+GGU_176_a	cgs	kept: scenery	DATA05/GGU_176_a.gim	gfx/out/cgs/GGU_176_a.png
+ev12_166	cgs	kept: scenery	DATA05/ev12_166.gim	gfx/out/cgs/ev12_166.png
+GGU_208_a	cgs	kept: D9	DATA05/GGU_208_a.gim	gfx/out/cgs/GGU_208_a.png
+GGU_210_a	cgs	kept: D9	DATA05/GGU_210_a.gim	gfx/out/cgs/GGU_210_a.png
+ev18_116_02	cgs	kept: scenery, D10	DATA05/ev18_116_02.gim	gfx/out/cgs/ev18_116_02.png

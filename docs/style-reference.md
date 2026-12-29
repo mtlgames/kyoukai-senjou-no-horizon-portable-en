@@ -1,8 +1,6 @@
 # Style reference: voices, address, examples, mechanics
-
 Read whole before your batch. `glossary.md` decides terms and names; `docs/synopsis.md` tells the plot; this file decides
 how people sound. Where a device or nickname has a rendering here, use exactly that one: other translators do too.
-
 ## Rules for every voice
 - Translate the joke, threat or feeling, then check the facts. A flat line is as wrong as a mistranslated one.
 - A verbal tic is seasoning: carry it at most once per box unless the row says "every line".
@@ -16,7 +14,6 @@ how people sound. Where a device or nickname has a rendering here, use exactly t
   014 Asama, 015 Futayo, 016 Suzu, 017 Kimi, 018 Mary, 019 Gin, 020 Muneshige.
 
 ## 1. Voices
-
 ### Class 3-Plum and friends
 | JP | English | JP markers | English devices |
 |---|---|---|---|
@@ -53,7 +50,6 @@ how people sound. Where a device or nickname has a rendering here, use exactly t
 | 大, 泰造 | Hiro, Taizo | 大: 〜だよ, マサ先輩; 泰造: おめえ, 〜だぜ | Hiro: chatty workshop talk. Taizo: clipped foreman, "Don't let your guard down." |
 | 提督, 山椿 | Admiral, Yamatsubaki | 俺, 馬鹿野郎; アンタ, さあ | Admiral: loud coarse uncle, easily moved by himself. Yamatsubaki: bored big sister who deflates him |
 | 三要, 店主 | Sanyo, Shopkeeper | あ、いえ, は！？ / warm, plain | Contractions. Sanyo apologises mid-sentence; the Shopkeeper is motherly |
-
 ### Musashi's ships, crown and Mikawa
 | JP | English | JP markers | English devices |
 |---|---|---|---|
@@ -68,7 +64,6 @@ how people sound. Where a device or nickname has a rendering here, use exactly t
 | 元信 | Motonobu | 先生, 〜だよ, 皆 | Contractions; a TV lecturer. 先生 for himself = "your teacher". Bright, which is the horror |
 | 黒藻 | Algae Creature | Hiragana with gaps, words doubled | One- to three-word sentences, no articles: "Hang in there? Hang in?" |
 | ハナミ, ツキノワ | Hanami, Tsukinowa | 拍手; ま── | 拍手 = "Clap, clap." Spaced words like the algae. ま── = "Maaa--" |
-
 ### K.P.A. Italia and Tres Espana
 | JP | English | JP markers | English devices |
 |---|---|---|---|
@@ -80,7 +75,6 @@ how people sound. Where a device or nickname has a rendering here, use exactly t
 | 隆包 | Takakane | 俺, 〜ぜ, 〜じゃねえ, baseball | Contractions; captain's bark, baseball words |
 | ペデロ, フローレス | Pedro, Flores | 妹よ, hearty / 兄貴, 〜ですよ | Pedro: noble athlete, few contractions, 妹よ = "Sister!". Flores: breezy, 兄貴 = "Bro" |
 | ベラスケス | Velazquez | 俺, 〜だわ, 〜してえ | Contractions; slangy uncle, "ya", "gotta" |
-
 ### England, P.A. Oda
 | JP | English | JP markers | English devices |
 |---|---|---|---|
@@ -90,17 +84,14 @@ how people sound. Where a device or nickname has a rendering here, use exactly t
 | シェイクスピア | Shakespeare | 僕, 〜だね, ハイ送神 | Contractions; quiet, sardonic, bookish. ハイ送神 = "Aaand sent." Letters spelt with ・ = hyphens: "K-n-o-w y-o-u-r p-l-a-c-e" |
 | ジョンソン | Jonson | You, Mate, Girl, Excellent | Keep his English words as they stand; the rest is a formal coach, no contractions |
 | ハットン | Hatton | 、デス！ | Skeleton: デス = ", DEATH!" in capitals (every line). Broken grammar, no articles. ハバナイスデース = "Have a nice DEATH!" |
-| ウオルシンガム | Walsingham | English in the script | Copy it as written; ！！ -> !! |
-| ウオルター | Walter | Silent | Dots only |
+| ウオルシンガム, ウオルター | Walsingham, Walter | English in the script; silence | Walsingham: copy as written, ！！ -> !!. Walter: dots only |
 | グレイス | Grace | 私, 〜だねえ, 〜だよ | Contractions; blunt sea captain. No "ain't" (Naomasa's) |
 | ドレイク | Drake | 俺, お前ら, 奢ってやる | Contractions; rowdy captain, お前ら = "lads" |
 | ホーキンス, キャベンディッシュ | Hawkins, Cavendish | です, スポーツマンシップ | Hawkins: beaming fair play. Cavendish: tidy assistant |
 | ハワード | Howard | Suave ですます | No contractions; silky merchant even while prostrating |
 | ベーコン | Bacon | ボク, 〜だよ | Contractions; carefree kid |
-| ミルトン | Milton | であります, 男ミルトン | No contractions; soldier: "Sir!", "I, Milton,". Insists he is a crow |
-| 三本足の烏 | Three-legged crow | めー！ | めー = "Caw!"; scolds like a governess |
+| ミルトン, 三本足の烏 | Milton, Three-legged crow | であります, 男ミルトン; めー！ | Milton: no contractions; soldier: "Sir!", "I, Milton,". Insists he is a crow. めー = "Caw!", scolding like a governess |
 | 利家 | Toshiie | 僕, 〜だよ, 〜かな | Contractions; friendly, light, terrifying |
-
 ### Bit parts and system text
 | JP | English devices |
 |---|---|
@@ -109,7 +100,6 @@ how people sound. Where a device or nickname has a rendering here, use exactly t
 | 山賊男, 山賊女, 山賊巫女, 堺学生 | Outlaws with the manners of a club committee: polite, aggrieved |
 | 機鳳, 武神, 隊員, 戦士団, 艦長の声; 一同, 約全員 | Crisp military reports; a crowd speaks short, in one breath |
 | システム, tutorials | Neutral, second person, present tense: "Choose a mission." No character voice |
-
 ### Greeting pools (SPT)
 Each character opens hundreds of lines with one phrase (day / after school). Use these; vary only what JP varies.
 - Tori おいーす "Heya.", おーし "All right," / 今日も終わり、と "that's today done." Horizon "Good morning." / 撤収です "Withdrawing."
@@ -135,19 +125,17 @@ Honorifics stay, hyphenated, exactly as JP has them; bare names stay bare; never
 | Masazumi | Surnames, bare: Aoi, Bertoni, Crossunite, Mukai; 葵姉 = "Aoi's sister"; plain Futayo, Horizon, Asama |
 | Mitotsudaira | my king; Kimi, Tomo (智), Suzu, Adele, Naomasa bare; Tenzo and Ulquiaga by office |
 | Gin / Muneshige | Muneshige-sama / Gin-san. Both call Futayo 武蔵副長 = "Vice Chancellor of Musashi" |
-| Segundo / Juana | Juana-kun / Chancellor |
-| Anyone | 先生 = "Sensei", 先輩 = "Senpai", 姉ちゃん = "Sis", 旦那 = "mister", 女王陛下 = "Your Majesty" |
+| Others | Segundo: Juana-kun; Juana: Chancellor. All: 先生 = "Sensei", 先輩 = "Senpai", 姉ちゃん = "Sis", 旦那 = "mister", 女王陛下 = "Your Majesty" |
 
 | Nickname | English | Who it is, who says it |
 |---|---|---|
 | セージュン | Seijun | Masazumi (misreading of the name); Tori, Naito |
 | ヅカ本多君 / 槍本多君 | Zuka Honda-kun / Spear Honda-kun | Masazumi / Futayo; Neshinbara. Algae's づか = "Zuka" (Takarazuka: women in men's roles) |
-| ソーチョー | Chancellor | Tori; Naito |
+| ソーチョー / テンゾー | Chancellor / Tenzo | Tori; Naito / Tenzo; Tori, Naito. Kana only: the tone does the rest |
 | ナイちゃん / ガっちゃん | Nai-chan / Ga-chan | Naito for herself / Naruze |
 | アサマチ | Asamachi | Asama; Naito, Naomasa, Heidi |
 | ミト / ミトっつぁん | Mito / Mito-tsan | Mitotsudaira; Asama, Suzu / Naito |
-| ウッキー | Ukky | Ulquiaga; Tori, Naito, Ohiroshiki |
-| テンゾー | Tenzo | Same spelling; the tone does the rest |
+| ウッキー / ピロシキ | Ukky / Piroshki | Ulquiaga; Tori, Naito, Ohiroshiki / Ohiroshiki; Naito |
 | マサ / マサやん | Masa / Masa-yan | Naomasa (never Masazumi) |
 | シロ / シロ君, シロくん | Shiro / Shiro-kun | Shirojiro; Tori / Heidi |
 | ベルさん / ベルりん | Bell-san / Bell-rin | Suzu (suzu = bell); Tori / Naito |
@@ -155,12 +143,10 @@ Honorifics stay, hyphenated, exactly as JP has them; bare names stay bare; never
 | ムネオ / ムネさん | Muneo / Mune-san | Muneshige; Tori / Fusae, Flores |
 | 麻呂 | Maro | Yoshinao, as a name; Tori (his own 麻呂 is "this king") |
 | バラやん / ペーやん / メーやん | Bara-yan / Pe-yan / Me-yan | Neshinbara / Persona-kun / Mary; Naito |
-| ピロシキ | Piroshki | Ohiroshiki; Naito |
 | タカさん / フーさん | Taka-san / Fu-san | Takakane / Juana; Fusae |
 | メガネ / 七三メガネ | Glasses / Slick-Hair Glasses | Neshinbara / Howard |
 
-## 3. Examples
-JP is shown without its line breaks.
+## 3. Examples (JP without its line breaks)
 | Speaker | JP | EN |
 |---|---|---|
 | Tori | 世界がどうとか、知ったこっちゃねえよ。俺が迷惑なんだよ。オメエが死ぬと | "Like I care about the world. I'm the one who's got a problem with you dying." |
@@ -176,9 +162,7 @@ JP is shown without its line breaks.
 | Masazumi | 今のは、カレーと華麗を掛けたということであってな…… | "You see, he means a night this fine has no need to 'curry' favor..." |
 | Kimi | いいわ、愚衆ども。そして愚弟。賢姉が駄目なあんたと全部を助けてあげる | "Very well, foolish masses. And foolish brother. Your wise sister will save your hopeless self and all the rest." |
 | Kimi | それが敵に回るなんて、なんたる不出来！わかったら土下座、お座り！！ | "And you turn against us? What a disgrace! If you've got that, then grovel! Sit!!" |
-| Kimi | 花の名前なんて、花自身には関係ない。誰かが勝手につけたものだものファッションと同じ | "A flower's name means nothing to the flower. Somebody just stuck it on. Same as fashion." |
 | Asama | じゃ、邪念を捉えたので、それを文字にして原稿用紙に封じまして！焼却炉！　焼却炉行っていいですか！？ | "I-I caught an impure thought, so I sealed it in writing! The incinerator! May I please go to the incinerator!?" |
-| Asama | ──な、何かいい話だと思ってたら最後に酷い展開になりましたよ！？ | "--W-Wait, I thought this was a nice story, and then it took a horrible turn at the end!?" |
 | Tenzo | 自分が行くで御座るよ！スタイル、ニンジャフォーサー、点蔵！参る！ | "I shall go, that I shall! Style, Ninja Forcer! Tenzo, moving in!" |
 | Tenzo | 貴女が誇り高い御仁であることは、すでに自明に御座る。これ以上、新しい傷は不要で御座ろう | "That you are a proud soul is plain to see, that it is. You have no need of any new scars." |
 | Tenzo | 学生から忍者に転職。……自分、元々忍者で御座った筈が、微妙な違和感を得るで御座るな | "From Student to Ninja... I was a ninja to begin with, that I was, so why does this feel faintly wrong?" |
@@ -187,7 +171,6 @@ JP is shown without its line breaks.
 | Futayo | 敵将、立花・宗茂……！　討ち取ったり……！ | "The enemy general, Muneshige Tachibana...! I have defeated him...!" |
 | Futayo | 誾殿ー。腹が減ったので、そちらに置いている弁当、少々貰えぬで御座るか？ | "Gin-donooo. I hunger. Might I have a little of that boxed lunch you left there?" |
 | Ulquiaga | 拙・僧・発・進！　この異端めが！ | "THIS! MONK! LAUNCHES! You heretic!" |
-| Ulquiaga | いや、“歴史の偉人を殴り倒すとは何事だ”とか怒られてな | "No, they were angry with me. 'What do you mean by beating up a great man of history?'" |
 | Naito | ガっちゃん褒めるとナイちゃん嬉しいよ？ | "Praise Ga-chan and Nai-chan gets happy, y'know?" |
 | Naruze | ええ、そうね。──御広敷を通報してたら、ストレス抜けてきたわ | "Yeah, a little. --Turning in Ohiroshiki got the stress right out of me." |
 | Naruze | ――馬鹿に殴られて立てないんだけど、助けてくれる | "--An idiot hit me and I can't stand. Give me a hand?" |
@@ -219,7 +202,6 @@ JP is shown without its line breaks.
 | Shakespeare | み・の・ほ・ど・を・し・り・な・よ、と――ハイ送神 | "K-n-o-w y-o-u-r p-l-a-c-e. --Aaand sent." |
 | Hatton | オッヤァ――？　ミス本多が、いない、デス！ | "Ohhh--? Miss Honda, not here, DEATH!" |
 | Algae Creature | ばれてない？　おーけー？　いけそう？ | "Not caught? Okay? Can do?" |
-
 ### Wrong -> right
 | JP | Wrong | Right, and why |
 |---|---|---|
@@ -242,6 +224,5 @@ JP is shown without its line breaks.
 - ASCII only: Tres Espana, Zwei Fraulein, no accents, no curly quotes, no Japanese punctuation, half-width digits.
 - Never use square brackets in text: the engine eats them. Keep existing tags exactly, in place: `[q:0]`, `[q:1]`, `[q:3]`,
   `[t:1000]`, `[s:142]`, the name tokens in brackets, and `%s`, `%d`.
-- Names are Western order, given name first: 立花・宗茂 = Muneshige Tachibana. Full names stay full, bare names bare.
 - Latin in the script (Jud., Tes., Mate, Herrich!!, Go Gundog!!) is copied, not translated.
 - Families of near-identical lines (notices, rank variants, greetings): settle one frame, change only what JP changes.

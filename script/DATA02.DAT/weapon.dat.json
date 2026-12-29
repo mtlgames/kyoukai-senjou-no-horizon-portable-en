@@ -77,7 +77,7 @@
     3292
    ],
    "jp": "何も武器を装備していない状態。言うまでもないが売却不能。\\n",
-   "en": "",
+   "en": "No weapon equipped. Needless to say,\\nthis cannot be sold.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -90,7 +90,7 @@
     268
    ],
    "jp": "※敵専用として使用します。",
-   "en": "",
+   "en": "*For enemy use only.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -172,7 +172,7 @@
     6652
    ],
    "jp": "『空手ナックル』の改良型で、攻撃回数の上昇を実現させている。\\n",
-   "en": "",
+   "en": "An improved 'Karate Knuckles' that achieves a\\nhigher attack count.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -254,7 +254,7 @@
     10012
    ],
    "jp": "最も基礎的なナックル系の武器。お手頃価格に見合った性能。\\n",
-   "en": "",
+   "en": "The most basic knuckle-type weapon.\\nPerformance to match its affordable price.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -327,7 +327,7 @@
     13372
    ],
    "jp": "コボルドご自慢のツメ。良く手入れされている。\\n",
-   "en": "",
+   "en": "The claws a Kobold is proud of.\\nVery well groomed.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -341,7 +341,7 @@
     10684
    ],
    "jp": "コボルドご自慢のツメ。良く手入れされている。\\n状態異常『石化』付き。",
-   "en": "",
+   "en": "The claws a Kobold is proud of. Very well\\ngroomed. Inflicts Petrification.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -355,7 +355,7 @@
     11020
    ],
    "jp": "コボルドご自慢のツメ。良く手入れされている。\\n状態異常『毒』付き。",
-   "en": "",
+   "en": "The claws a Kobold is proud of. Very well\\ngroomed. Inflicts Poison.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -369,7 +369,7 @@
     11356
    ],
    "jp": "コボルドご自慢のツメ。良く手入れされている。\\n状態異常『恐怖』『マヒ』付き。",
-   "en": "",
+   "en": "The claws a Kobold is proud of. Very well\\ngroomed. Inflicts Fear and Paralysis.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -451,7 +451,7 @@
     16732
    ],
    "jp": "術式を使用し、極限まで攻撃回数を上げたナックル系武器。\\n一撃の重みはさほどでは無いが、安定した攻撃が可能なのは魅力。",
-   "en": "",
+   "en": "Knuckles that use spells to push attack count to\\nthe limit. Light blows, but appealingly steady.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -533,7 +533,7 @@
     20092
    ],
    "jp": "棍棒を利用したナックル系武器としては最も基礎的な物。\\n『空手ナックル』より最低攻撃力が高いが最低攻撃回数は少ない。",
-   "en": "",
+   "en": "The most basic club knuckles. Higher minimum\\nAttack but fewer attacks than 'Karate Knuckles'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -615,7 +615,7 @@
     23452
    ],
    "jp": "『トンファー』の改良型で、攻撃力が上昇している。\\n",
-   "en": "",
+   "en": "An improved 'Tonfa' with higher Attack.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -697,7 +697,7 @@
     26812
    ],
    "jp": "ナックル系の弱点である中距離以上への攻撃を実現させた武器。\\n",
-   "en": "",
+   "en": "Allows attacks at medium range and beyond, the\\nweak point of knuckle-type weapons.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -779,7 +779,7 @@
     30172
    ],
    "jp": "MHRR製のナックル系武器。仕様面に謎が多い為、\\n後継の武器は作れないが、技術の流用なら可能そうだ。",
-   "en": "",
+   "en": "M.H.R.R.-made knuckles. Too mysterious to build\\na successor, but the technology may be reusable.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -861,7 +861,7 @@
     33532
    ],
    "jp": "槌の威力を拳に乗せるというコンセプトで設計された武器。\\n威力も攻撃回数もそれなりにあるが、ムラが多い。",
-   "en": "",
+   "en": "Designed to put a hammer's power behind the fist.\\nDecent power and attack count, but very uneven.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -943,7 +943,7 @@
     36892
    ],
    "jp": "『ハンマーナックル』のコンセプトを継承した上位モデル。\\nナックル系としては最大の攻撃力を誇るが、やはりムラが大きい。",
-   "en": "",
+   "en": "A higher 'Hammer Knuckles' model. The most\\nAttack of any knuckles, but still very uneven.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -1025,7 +1025,7 @@
     40252
    ],
    "jp": "『インファイトの命は正確な一撃』をモットーに設計された。\\nＨＣを徹底的に極めたモデルに仕上がっている。",
-   "en": "",
+   "en": "Designed on the motto 'Accurate blows are the\\nlife of infighting'. A model that perfects HC.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -1107,7 +1107,7 @@
     43612
    ],
    "jp": "ずば抜けた物こそ無いが、万能的に強いナックル系武器の最高峰。\\n",
-   "en": "",
+   "en": "Outstanding at nothing, strong at everything: the\\npinnacle of knuckle-type weapons.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -1189,7 +1189,7 @@
     46972
    ],
    "jp": "『ライトナックル』の後継モデルで、攻撃力の上昇が図られている。\\n間合いを伸ばした影響からか、ＨＣは若干落ちてしまった。",
-   "en": "",
+   "en": "Successor to the 'Light Knuckles', designed\\nfor higher Attack. Perhaps because of its longer\\nreach, HC has dropped slightly.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -1271,7 +1271,7 @@
     50332
    ],
    "jp": "最も安い値段で買えるナックル系武器。\\n性能面に期待は出来ないが、素手で戦うよりは格段に良いだろう。",
-   "en": "",
+   "en": "The cheapest knuckle-type weapon. Expect little\\nof it, but it is far better than fighting bare-handed.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -3721,7 +3721,7 @@
     1306972
    ],
    "jp": "３０文字×２行内で各武器・防具の詳細説明が入ります。－以上。\\n１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０",
-   "en": "",
+   "en": "Weapon and armor details go here, 30 x 2. --Over.\\n123456789012345678901234567890",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -3967,7 +3967,7 @@
     70492
    ],
    "jp": "極東で使用されるスタンダードな剣。\\n値段も性能も無難なので、序盤なら重宝するだろう。",
-   "en": "",
+   "en": "A standard sword used in the Far East. Safe in\\nprice and performance, so handy early on.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -4049,7 +4049,7 @@
     73852
    ],
    "jp": "最安値で買える剣系武器。\\n",
-   "en": "",
+   "en": "The cheapest sword-type weapon you can buy.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -4131,7 +4131,7 @@
     77212
    ],
    "jp": "三征西班牙製の剣で、２次属性『毒』付き。\\n",
-   "en": "",
+   "en": "A sword made in Tres Espana, with the secondary\\nattribute 'Poison'.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -4213,7 +4213,7 @@
     80572
    ],
    "jp": "K.P.A.Italia製の剣で、２次属性『マヒ』付き。\\n",
-   "en": "",
+   "en": "A sword made in K.P.A. Italia, with the secondary\\nattribute 'Paralysis'.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -4295,7 +4295,7 @@
     83932
    ],
    "jp": "剣系の弱点であるＨＣの不安を解消すべく開発された剣。\\n威力面に不満はあるが、攻撃回数でカバー出来るだろう。",
-   "en": "",
+   "en": "Made to fix the weak HC of swords. Lacks power,\\nbut its attack count can make up for it.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -4377,7 +4377,7 @@
     87292
    ],
    "jp": "『Obstacleショートソード』の発展系で、攻撃回数そのままに\\n攻撃力の上昇に成功した。",
-   "en": "",
+   "en": "Evolved from the 'Obstacle Shortsword'. Raises\\nAttack while keeping the same attack count.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -4459,7 +4459,7 @@
     90652
    ],
    "jp": "重量を増す事で攻撃力を、素材『ペガサスの宝』の使用で攻撃回数を\\n上昇させた使い勝手の良い剣。",
-   "en": "",
+   "en": "A handy sword with Attack raised by added\\nweight, and attack count raised by the use of\\n'Pegasus Prize' as a material.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -4541,7 +4541,7 @@
     94012
    ],
    "jp": "破壊力重視で作成されたオリオトライ・真喜子専用の剣。\\n手練れの戦士でも満足に扱えない為、レプリカの製作は見送られた。",
-   "en": "",
+   "en": "A sword for Makiko Oriotorai alone, built for\\ndestructive power. Even skilled warriors cannot\\nhandle it, so plans for a replica were dropped.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -4623,7 +4623,7 @@
     97372
    ],
    "jp": "軽量化設計により、高めの攻撃回数を実現させた剣。\\n安定したダメージが期待できる。",
-   "en": "",
+   "en": "A sword whose light design gives it a high attack\\ncount. Expect steady damage.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -4705,7 +4705,7 @@
     100732
    ],
    "jp": "カットラスの設計コンセプトを継承しつつ、攻撃力を高めた剣。\\n高い安定性を誇る。",
-   "en": "",
+   "en": "A sword that inherits the Cutlass design concept\\nand raises Attack. Boasts high stability.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -4787,7 +4787,7 @@
     104092
    ],
    "jp": "\"見下し魔山\"の技術が結集した剣系武器最高峰のひとつ。\\nその名の通り、竜に対して多大なダメージを与えられる。",
-   "en": "",
+   "en": "Edel Brocken technology made one of the finest\\nswords. True to its name, it devastates dragons.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -4869,7 +4869,7 @@
     107452
    ],
    "jp": "反則的なまでにハンパ無いスペックを誇る剣。\\n",
-   "en": "",
+   "en": "A sword with specs so insane they\\nfeel like cheating.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -4951,7 +4951,7 @@
     110812
    ],
    "jp": "英国の技術を取り入れた剣という以外、これといった特徴は無い。\\n強いて挙げるとすれば、同価格の剣よりも若干攻撃力が高め。",
-   "en": "",
+   "en": "Uses English technology, but has no real features.\\nIf pressed: slightly higher Attack for its price.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -5033,7 +5033,7 @@
     114172
    ],
    "jp": "初心者向けの剣で、扱いは容易いが威力は弱い。\\n強い剣を得るには作成必須の武器でもある。",
-   "en": "",
+   "en": "A beginner's sword, easy to use but weak. You\\nmust make it to obtain stronger swords.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -5238,7 +5238,7 @@
     127612
    ],
    "jp": "ホライゾンの感情”哀”をベースにした大罪武装。当たらなくても\\n気にしない。基本、剣として使用される。",
-   "en": "",
+   "en": "Logismoi Oplo of Horizon's emotion 'Sorrow'.\\nNever mind if it misses. Mostly used as a sword.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -5320,7 +5320,7 @@
     130972
    ],
    "jp": "王賜剣二型のレプリカモデル。鹵獲が出来ていない為、\\nオリジナルよりスペックは落ちていると推測される。",
-   "en": "",
+   "en": "Replica of Ex. Caliburn 2. Since the original\\neluded capture, the copy is presumed inferior.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -5402,7 +5402,7 @@
     134332
    ],
    "jp": "売却不可能のメアリ専用の剣。\\n長さ１メートル半ほどの二振りの片刃剣で、かなり強力な武器。",
-   "en": "",
+   "en": "For Mary only. Cannot be sold. Two powerful\\nsingle-edged swords, each about 1.5 meters long.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -5484,7 +5484,7 @@
     137692
    ],
    "jp": "王賜剣一型のレプリカモデルで、\\nオリジナルとほぼ同等のスペックを誇る。",
-   "en": "",
+   "en": "Replica of Ex. Caliburn 1. Its specs are nearly\\nequal to the original's.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -5607,7 +5607,7 @@
     144412
    ],
    "jp": "『三征西班牙剣』の強化型で、より強力になった\\n２次属性『毒』付き。",
-   "en": "",
+   "en": "An enhanced 'Tres Espana Sword' with a stronger\\nsecondary attribute 'Poison'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -5689,7 +5689,7 @@
     147772
    ],
    "jp": "『三征西班牙剣・二式』の強化型で、更に強力になった\\n２次属性『毒』付き。",
-   "en": "",
+   "en": "An enhanced 'Tres Espana Sword 2' with an even\\nstronger secondary attribute 'Poison'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -5771,7 +5771,7 @@
     151132
    ],
    "jp": "『三征西班牙剣・三式』の強化型で、超強力になった\\n２次属性『毒』付き。",
-   "en": "",
+   "en": "An enhanced 'Tres Espana Sword 3' with a super\\nstrong secondary attribute 'Poison'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -5853,7 +5853,7 @@
     154492
    ],
    "jp": "『K.P.A.Italia剣』の強化型で、より強力になった\\n２次属性『マヒ』付き。",
-   "en": "",
+   "en": "An enhanced 'K.P.A. Italia Sword' with a stronger\\nsecondary attribute 'Paralysis'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -5935,7 +5935,7 @@
     157852
    ],
    "jp": "『K.P.A.Italia剣・二式』の強化型で、更に強力になった\\n２次属性『マヒ』付き。",
-   "en": "",
+   "en": "An enhanced 'K.P.A. Italia Sword 2' with an even\\nstronger secondary attribute 'Paralysis'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -6017,7 +6017,7 @@
     161212
    ],
    "jp": "『K.P.A.Italia剣・三式』の強化型で、超強力になった\\n２次属性『マヒ』付き。",
-   "en": "",
+   "en": "An enhanced 'K.P.A. Italia Sword 3' with a super\\nstrong secondary attribute 'Paralysis'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -6099,7 +6099,7 @@
     164572
    ],
    "jp": "極東で使用されるスタンダードな刀。値段の割には威力がある。\\n",
-   "en": "",
+   "en": "A standard blade used in the Far East.\\nPowerful for its price.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -6181,7 +6181,7 @@
     167932
    ],
    "jp": "最安値で買える刀系武器。\\n",
-   "en": "",
+   "en": "The cheapest blade-type weapon you can buy.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -6263,7 +6263,7 @@
     171292
    ],
    "jp": "攻撃回数の上昇が図られた『極東短刀』の強化型。\\n攻撃力もそこそこあり、攻撃幅のブレも平均的で使い易い。",
-   "en": "",
+   "en": "An enhanced 'Far Eastern Dagger': more attacks,\\ndecent Attack, average spread, easy to use.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -6345,7 +6345,7 @@
     174652
    ],
    "jp": "刃が付いていない為、攻撃力は劣るが、『霊』属性付きなので、\\n霊系の敵に対しては重宝するだろう。",
-   "en": "",
+   "en": "Low Attack, as it has no edge, but its 'Ghost'\\nattribute is handy against ghost-type enemies.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -6427,7 +6427,7 @@
     178012
    ],
    "jp": "攻撃回数が超安定している二代専用の刀。\\n売却は不可能。",
-   "en": "",
+   "en": "A blade for Futayo alone, with an extremely\\nconsistent attack count. Cannot be sold.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -6509,7 +6509,7 @@
     181372
    ],
    "jp": "刀系の中では希有な中距離への攻撃が可能な武器。\\n",
-   "en": "",
+   "en": "A rare blade-type weapon that can\\nattack at medium range.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -6591,7 +6591,7 @@
     184732
    ],
    "jp": "攻撃にムラが少なく、ＨＣも高いので頼れる刀と言える。",
-   "en": "",
+   "en": "A reliable blade with even attacks and high HC.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -6673,7 +6673,7 @@
     188092
    ],
    "jp": "『極東太刀』の強化型。切れ味を高める事で攻撃力が増した。\\n",
-   "en": "",
+   "en": "An enhanced 'Far Eastern Tachi'. A sharper edge\\ngives it more Attack.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -6755,7 +6755,7 @@
     191452
    ],
    "jp": "レアな素材を使った高価な刀。刀系としてはＨＣが高く、\\n攻撃回数、攻撃力も高めで色々使える。",
-   "en": "",
+   "en": "A costly blade of rare materials. High HC for a\\nblade; good attack count and Attack. Versatile.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -6837,7 +6837,7 @@
     194812
    ],
    "jp": "『侍の命』をテーマに作られた拘りの刀。\\nＨＣは『子烏丸大刀』を凌ぐ。",
-   "en": "",
+   "en": "A blade made with care on the theme of 'the life of\\na samurai'. Its HC beats the 'Kogarasumaru'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -6919,7 +6919,7 @@
     198172
    ],
    "jp": "『疾きこと風の如く』をコンセプトに設計された刀。\\nとにかく手数。手数で勝負。",
-   "en": "",
+   "en": "Designed around the concept 'swift as the wind'.\\nAttack count, nothing but attack count.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -7001,7 +7001,7 @@
     201532
    ],
    "jp": "両手に装備する事で攻撃回数を上昇させた刀系武器。\\n",
-   "en": "",
+   "en": "A pair of blades wielded one in each hand\\nto increase attack count.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -7124,7 +7124,7 @@
     208252
    ],
    "jp": "一撃の重さはさほどでは無いが、最大攻撃回数は脅威。\\n",
-   "en": "",
+   "en": "Its single blows are not that heavy, but its\\nmaximum attack count is a menace.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -7206,7 +7206,7 @@
     211612
    ],
    "jp": "攻撃力を得る為、忍者短刀よりＨＣがやや下がったものの、\\n頼れる事に変わりはない。",
-   "en": "",
+   "en": "Trades a little of the Ninja Dagger's HC for more\\nAttack, but it is just as reliable.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -7259,7 +7259,7 @@
     211724
    ],
    "jp": "『重力刀』のレプリカ。ＨＣ、状態異常付与はオリジナルに劣るが、\\n他はオリジナルと同等。その破壊力と中距離攻撃は魅力である。",
-   "en": "",
+   "en": "Replica 'Gravity Blade'. Lower HC and weaker\\nailments, but otherwise the original's equal. Great\\npower and medium range are its appeal.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -7299,7 +7299,7 @@
     214972
    ],
    "jp": "『重力刀』のレプリカ。ＨＣはオリジナルに劣るが、\\n他はオリジナルと同等。その破壊力と中距離攻撃は魅力である。",
-   "en": "",
+   "en": "Replica 'Gravity Blade'. Weaker HC, but otherwise\\nequal. Its appeal: power and medium range.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -7381,7 +7381,7 @@
     218332
    ],
    "jp": "対霊を強化した『シデ木刀』の発展型。専用スキルが無くても\\nゴースト系の敵に物理ダメージを与えられるのは大きい。",
-   "en": "",
+   "en": "A 'Shide Bokuto' built up against ghosts. Physical\\ndamage to them with no special skill.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -7463,7 +7463,7 @@
     221692
    ],
    "jp": "更に対霊を強化した『シデ木刀』の発展型。専用スキルが無くても\\nゴースト系の敵に物理ダメージを与えられるのは大きい。",
-   "en": "",
+   "en": "A 'Shide Bokuto' built further against ghosts.\\nPhysical damage to them with no special skill.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -7545,7 +7545,7 @@
     225052
    ],
    "jp": "対霊を強化した『シデ木刀・対霊型』の究極型。専用スキルが無くても\\nゴースト系の敵に物理ダメージを与えられるのは大きい。",
-   "en": "",
+   "en": "The ultimate 'Shide Bokuto (Anti-Ghost)'. A great\\nhelp: it deals physical damage to ghost-type\\nenemies even without a special skill.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -7627,7 +7627,7 @@
     228412
    ],
    "jp": "対魔神族、対怪異に大ダメージを与えられる『シデ木刀』の発展型。\\n戦う相手次第では頼れる存在と言えるだろう。",
-   "en": "",
+   "en": "An evolved 'Shide Bokuto' that deals heavy\\ndamage to demons and aberrations. Against the\\nright opponent, it is a weapon you can rely on.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -7709,7 +7709,7 @@
     231772
    ],
    "jp": "更に対魔に特化した『シデ木刀』の発展型。\\n戦う相手次第では頼れる存在と言えるだろう。",
-   "en": "",
+   "en": "A 'Shide Bokuto' specialized further against\\ndemons. Reliable against the right opponent.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -7791,7 +7791,7 @@
     235132
    ],
    "jp": "対魔に特化した『シデ木刀・対魔型』の究極型。\\n戦う相手次第では頼れる存在と言えるだろう。",
-   "en": "",
+   "en": "The ultimate 'Shide Bokuto (Anti-Demon)'.\\nReliable against the right opponent.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -7873,7 +7873,7 @@
     238492
    ],
    "jp": "対竜に特化した『シデ木刀』の発展型。\\n竜の棲むダンジョン等では頼れる存在となるだろう。",
-   "en": "",
+   "en": "A 'Shide Bokuto' specialized against dragons.\\nReliable in places like dragon-infested dungeons.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -7955,7 +7955,7 @@
     241852
    ],
    "jp": "更に対竜を強化した『シデ木刀』の発展型。\\n竜の棲むダンジョン等では頼れる存在となるだろう。",
-   "en": "",
+   "en": "A 'Shide Bokuto' built further against dragons.\\nReliable in places like dragon-infested dungeons.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -8037,7 +8037,7 @@
     245212
    ],
    "jp": "対竜を強化した『シデ木刀・対竜型』の究極型。\\n竜の棲むダンジョン等では頼れる存在となるだろう。",
-   "en": "",
+   "en": "The ultimate 'Shide Bokuto (Anti-Dragon)'.\\nReliable in places like dragon-infested dungeons.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -8119,7 +8119,7 @@
     248572
    ],
    "jp": "『羽刀』の長所を伸ばし、最大攻撃回数のみを増やした強化型。\\n",
-   "en": "",
+   "en": "An enhanced 'Feather Blade' that raises only its\\nstrong point, maximum attack count.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -8201,7 +8201,7 @@
     251932
    ],
    "jp": "『羽刀・二式』の長所である最大攻撃回数を更に伸ばした強化型。\\n",
-   "en": "",
+   "en": "An enhanced 'Feather Blade 2' that further raises\\nits strong point, maximum attack count.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -8283,7 +8283,7 @@
     255292
    ],
    "jp": "『羽刀・三式』の長所である最大攻撃回数を極限まで伸ばした強化型。\\nここまで来ると、ただの意地としか思えない…。",
-   "en": "",
+   "en": "An enhanced 'Feather Blade 3' that pushes its\\nstrong point, maximum attack count, to the limit.\\nAt this point it can only be sheer stubbornness...",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -8365,7 +8365,7 @@
     258652
    ],
    "jp": "極東で使用されるスタンダードな弓。\\n基礎部分となる攻撃回数の振り幅が少ない。",
-   "en": "",
+   "en": "A standard bow used in the Far East. Its base\\nattack count has little spread.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -8447,7 +8447,7 @@
     262012
    ],
    "jp": "ミッションの報酬限定で獲得出来るM.H.R.R.製の弓。\\n２次属性『混乱』付き。",
-   "en": "",
+   "en": "An M.H.R.R.-made bow, available only as a mission\\nreward. Secondary attribute 'Confusion'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -8529,7 +8529,7 @@
     265372
    ],
    "jp": "連射能力を高めた弓。\\n能力が安定しているので戦術の計画が立て易い。",
-   "en": "",
+   "en": "A bow with better rapid fire. Its steady\\nperformance makes tactics easy to plan.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -8611,7 +8611,7 @@
     268732
    ],
    "jp": "一撃の攻撃力を高めた弓。\\n特殊な技術が使われている為、英国でのみ生産可能。",
-   "en": "",
+   "en": "A bow with more Attack per shot. It uses special\\ntechnology, so only England can make it.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -8693,7 +8693,7 @@
     272092
    ],
    "jp": "使い易さを追求するというコンセプトに基づき設計された弓。\\n攻撃回数、攻撃力の振り幅が狭く、安定したダメージが期待出来る。",
-   "en": "",
+   "en": "A bow designed around the concept of ease of\\nuse. Attack count and Attack have a narrow\\nspread, so you can expect steady damage.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -8775,7 +8775,7 @@
     275452
    ],
    "jp": "ＨＣを高めた小型の弓で、攻撃回数、攻撃力の改善も図られている。\\n",
-   "en": "",
+   "en": "A small bow with higher HC. Its attack count and\\nAttack are improved too.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -8857,7 +8857,7 @@
     278812
    ],
    "jp": "『Obstacleショートボウ』の攻撃力を増幅させるべく大型化した弓。\\n",
-   "en": "",
+   "en": "An 'Obstacle Shortbow' made larger to\\nboost its Attack.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -8939,7 +8939,7 @@
     282172
    ],
    "jp": "『レンジャー弓』のスペックを総合的に上昇させた弓。\\n",
-   "en": "",
+   "en": "A bow that raises the specs of the 'Ranger Bow'\\nacross the board.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -9021,7 +9021,7 @@
     285532
    ],
    "jp": "ＨＣが高めで、状態異常『毒』を持つのが特徴の弓。\\n",
-   "en": "",
+   "en": "A bow known for its high HC and the status\\nailment 'Poison'.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -9103,7 +9103,7 @@
     288892
    ],
    "jp": "弓系武器中、最高のＨＣを持つのがウリ。\\nランクアップによる性能上昇率も良いので粘り強く強化すべし。",
-   "en": "",
+   "en": "Its selling point is the best HC of all bows. It\\ngains well from rank ups, so keep enhancing it.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -9185,7 +9185,7 @@
     292252
    ],
    "jp": "連射性、攻撃力、ＨＣが総合的に高めの弓。\\nバランスは非常に良く、地味に強い。",
-   "en": "",
+   "en": "Fairly high rapid fire, Attack and HC all round. Very\\nwell balanced and quietly strong.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -9297,7 +9297,7 @@
     298972
    ],
    "jp": "浅間専用の弓。売却は不可能。\\n",
-   "en": "",
+   "en": "A bow for Asama alone. Cannot be sold.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -9420,7 +9420,7 @@
     302332
    ],
    "jp": "浅間専用の弓で、弓系の中では最強クラスの武器。\\n売却は不可能。",
-   "en": "",
+   "en": "A bow for Asama alone. Among the most\\npowerful bows available. Cannot be sold.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -9502,7 +9502,7 @@
     305692
    ],
    "jp": "片梅のレプリカモデルで、オリジナルと同等のスペックを持つ。\\n",
-   "en": "",
+   "en": "Replica of Kataume. Its specs equal the original's.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -9584,7 +9584,7 @@
     309052
    ],
    "jp": "片椿のレプリカモデルで、オリジナルと同等のスペックを持つ。\\n",
-   "en": "",
+   "en": "Replica of Katatsubaki. Its specs\\nequal the original's.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -9666,7 +9666,7 @@
     312412
    ],
    "jp": "梅椿のレプリカモデルで、オリジナルと同等のスペックを持つ。\\n故に弓系武器としては最強クラス。",
-   "en": "",
+   "en": "Replica of Umetsubaki. Its specs equal the\\noriginal's: among the strongest of all bows.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -9748,7 +9748,7 @@
     315772
    ],
    "jp": "コボルドアーチャー、ゴブリンアーチャーが愛用する弓。\\n射撃の他、殴る事も出来るワイルドな武器。",
-   "en": "",
+   "en": "Favored by Kobold Archers and Goblin Archers. A\\nwild weapon that can shoot and also clobber.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -9830,7 +9830,7 @@
     319132
    ],
    "jp": "『円弓』の強化型。状態異常『混乱』の発症率も上昇している。\\n",
-   "en": "",
+   "en": "An enhanced 'Round Bow'. It also has a higher\\nchance of inflicting 'Confusion'.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -9912,7 +9912,7 @@
     322492
    ],
    "jp": "『円弓・二式』の強化型。\\n状態異常『混乱』の発症率は更に上昇している。",
-   "en": "",
+   "en": "An enhanced 'Round Bow 2'. Its chance of\\ninflicting 'Confusion' is higher still.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -9994,7 +9994,7 @@
     325852
    ],
    "jp": "『円弓・三式』の強化型。\\n状態異常『混乱』の発症率は更に上昇している。",
-   "en": "",
+   "en": "An enhanced 'Round Bow 3'. Its chance of\\ninflicting 'Confusion' is higher still.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -10076,7 +10076,7 @@
     329212
    ],
    "jp": "極東で使用されるスタンダードな銃で基礎形。\\n",
-   "en": "",
+   "en": "A standard gun used in the Far\\nEast. The basic model.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -10158,7 +10158,7 @@
     332572
    ],
    "jp": "三征西班牙で使用されている銃で状態異常『毒』『挑発』付き。\\n",
-   "en": "",
+   "en": "A gun used in Tres Espana. Inflicts the status\\nailments 'Poison' and 'Provocation'.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -10240,7 +10240,7 @@
     335932
    ],
    "jp": "K.P.A.Italiaで使用されている銃で状態異常『混乱』付き。\\n",
-   "en": "",
+   "en": "A gun used in K.P.A. Italia. Inflicts the status\\nailment 'Confusion'.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -10322,7 +10322,7 @@
     339292
    ],
    "jp": "攻撃回数こそ少ないがＨＣと火力は銃火器系武器中最強を誇る。\\n",
-   "en": "",
+   "en": "Its attack count is low, but it has the best HC and\\nfirepower of all firearms.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -10404,7 +10404,7 @@
     342652
    ],
    "jp": "何事にも(重力にさえ)囚われない海賊魂をモットーに設計された銃。\\n全てのスロットがフリーなのが魅力。",
-   "en": "",
+   "en": "A gun designed on the motto of a pirate spirit\\nbound by nothing (not even gravity). Its appeal:\\nevery slot is free.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -10486,7 +10486,7 @@
     346012
    ],
    "jp": "十字架型の浮遊砲で誾の固有武器。一撃の火力が非常に高い。\\nその反面、攻撃回数は少ない。",
-   "en": "",
+   "en": "Gin's own floating cross cannon. Huge firepower\\nper shot, but a low attack count.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -10568,7 +10568,7 @@
     349372
    ],
    "jp": "十字架型の浮遊砲で誾の固有武器。火力が高く、攻撃回数も多め。\\n普段は義椀の二律空間に収めてある。",
-   "en": "",
+   "en": "Gin's floating cross cannon fires often and hard.\\nStored in her prosthetic arms' binary space.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -10650,7 +10650,7 @@
     352732
    ],
    "jp": "三征西班牙製の銃。状態異常『毒』の他に『挑発』も\\n付加されているので戦闘の他、交渉ミッションでも役に立つ。",
-   "en": "",
+   "en": "Made in Tres Espana. 'Poison' and 'Provocation'\\nhelp in combat and negotiation missions.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -10732,7 +10732,7 @@
     356092
    ],
    "jp": "K.P.A.Italia製の銃で状態異常『混乱』付き。\\n",
-   "en": "",
+   "en": "A gun made in K.P.A. Italia. Inflicts the status\\nailment 'Confusion'.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -10814,7 +10814,7 @@
     359452
    ],
    "jp": "火力重視で設計された銃。結果、一撃の攻撃力は大幅に伸びた。\\n",
-   "en": "",
+   "en": "A gun designed for firepower. As a result, its\\nAttack per shot has soared.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -10896,7 +10896,7 @@
     362812
    ],
    "jp": "一撃の攻撃力は低いが銃火器系最大の攻撃回数を誇る。\\n防御力の高い相手に対してはスキルでカバーする方向で。",
-   "en": "",
+   "en": "Weak shots, but the most attacks of any firearm.\\nUse skills to make up for it against high Defense.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -10978,7 +10978,7 @@
     366172
    ],
    "jp": "一撃の火力だけに重点を置いて設計された銃砲。\\n最大攻撃回数の低さは安定した火力でカバー。",
-   "en": "",
+   "en": "Designed purely for firepower per shot. Steady\\nfirepower covers its low maximum attack count.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -11060,7 +11060,7 @@
     369532
    ],
    "jp": "火縄大砲の設計コンセプトを継承しつつ、\\nその欠点であった攻撃回数を補った銃砲。",
-   "en": "",
+   "en": "A cannon that inherits the Fuse Cannon concept\\nand makes up for its low attack count.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -11142,7 +11142,7 @@
     372892
    ],
    "jp": "火縄大砲の設計コンセプトを継承し、長所である火力を上げた銃砲。\\n最大攻撃回数が極度に少ないドラスティックな設計。",
-   "en": "",
+   "en": "Inherits the Fuse Cannon concept and raises its\\nstrong point, firepower. A drastic design with an\\nextremely low maximum attack count.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -11224,7 +11224,7 @@
     376252
    ],
    "jp": "『銃の命は命中精度』をコンセプトに設計された銃。\\nそのコンセプトに恥じないＨＣを持つ。",
-   "en": "",
+   "en": "Designed around the concept 'Accuracy is the life\\nof a gun'. Its HC does that concept proud.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -11306,7 +11306,7 @@
     379612
    ],
    "jp": "誾用の銃系武器『十字砲火(ヘビー)』のレプリカモデル。\\nオリジナルと同等のスペックを誇り、一撃の火力が非常に高い。",
-   "en": "",
+   "en": "Replica of Gin's gun 'Arcabuz Cruz (Heavy)'. The\\noriginal's equal. Huge firepower per shot.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -11388,7 +11388,7 @@
     382972
    ],
    "jp": "誾用の銃系武器『十字砲火(ライト)』のレプリカモデル。\\nオリジナルと同等のスペックを誇り、攻撃回数、火力に優れる。",
-   "en": "",
+   "en": "Replica of Gin's gun 'Arcabuz Cruz (Light)'. The\\noriginal's equal. Many attacks, high firepower.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -11634,7 +11634,7 @@
     399772
    ],
    "jp": "海賊銃の上位機種。\\nやはり全てのスロットがフリー。",
-   "en": "",
+   "en": "A higher model of the Pirate Gun. Once again,\\nevery slot is free.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -11716,7 +11716,7 @@
     403132
    ],
    "jp": "海賊銃・二式の改良型。\\nやはり全てのスロットがフリー。",
-   "en": "",
+   "en": "An improved Pirate Gun 2. Once again,\\nevery slot is free.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -11798,7 +11798,7 @@
     406492
    ],
    "jp": "海賊銃・三式の改良型で海賊銃の最終進化形。\\nやはり全てのスロットがフリー。",
-   "en": "",
+   "en": "An improved Pirate Gun 3, the final form of the\\nPirate Gun. Once again, every slot is free.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -11880,7 +11880,7 @@
     409852
    ],
    "jp": "『三征西班牙銃』の改良型で、連射性が高められている他、\\n状態異常『毒』『挑発』の発症率が高められている。",
-   "en": "",
+   "en": "An improved 'Tres Espana Gun' with faster fire\\nand better odds of 'Poison' and 'Provocation'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -11962,7 +11962,7 @@
     413212
    ],
    "jp": "『三征西班牙銃改』の強化型で全体的にチューンされている。\\n状態異常『毒』『挑発』の発症率は更に高められている。",
-   "en": "",
+   "en": "'Tres Espana Gun Revised', tuned all over. Even\\nbetter odds of 'Poison' and 'Provocation'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -12044,7 +12044,7 @@
     416572
    ],
    "jp": "『K.P.A.Italia銃』の改良型で、連射性が高められている他、\\n状態異常『混乱』の発症率が高められている。",
-   "en": "",
+   "en": "An improved 'K.P.A. Italia Gun' with faster fire and\\nbetter odds of 'Confusion'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -12126,7 +12126,7 @@
     419932
    ],
    "jp": "『K.P.A.Italia銃改』の強化型で全体的にチューンされている。\\n状態異常『混乱』の発症率は更に高められている。",
-   "en": "",
+   "en": "'K.P.A. Italia Gun Revised', tuned all over. Even\\nbetter odds of 'Confusion'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -12208,7 +12208,7 @@
     423292
    ],
    "jp": "最も基礎的な鞭。中距離攻撃が可能、溜め能力が得意といった\\nこの系統の特徴は、この武器で体感出来るだろう。",
-   "en": "",
+   "en": "The most basic whip. It shows you what whips are\\nabout: medium range and skill at charging up.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -12290,7 +12290,7 @@
     426652
    ],
    "jp": "リーズナブルな価格と『鞭の未来』をテーマに製作された武器。\\n将来への拡張性がネックとなり、ＨＣ向上以外は『鞭』と差が無い。",
-   "en": "",
+   "en": "Made for a reasonable price and 'the future of the\\nwhip'. Room to expand was the bottleneck: apart\\nfrom better HC, it is no different from the 'Whip'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -12372,7 +12372,7 @@
     430012
    ],
    "jp": "『鞭』の進化形のひとつで、攻撃力に重点を絞っている。\\n",
-   "en": "",
+   "en": "One evolved form of the 'Whip',\\nfocused on Attack.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -12454,7 +12454,7 @@
     433372
    ],
    "jp": "『鞭』の進化形のひとつで、万能的にパワーアップさせている。\\nその結果、『鎖系』の鞭というデザインになった。",
-   "en": "",
+   "en": "One evolved form of the 'Whip', stronger in every\\nway. The result is a whip of 'chain-type' design.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -12536,7 +12536,7 @@
     436732
    ],
    "jp": "攻撃回数の振り幅には目を瞑り、高めのＨＣと\\n振り幅の少ない攻撃力を実現させた鞭系武器。",
-   "en": "",
+   "en": "A whip that accepts a wide attack count spread\\nto achieve high HC and Attack with little spread.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -12618,7 +12618,7 @@
     440092
    ],
    "jp": "攻撃回数の振り幅には目を瞑り、高めで振り幅の少ない攻撃力と\\n高めのＨＣを実現させた鞭。結果、値段は革製よりも上がった。",
-   "en": "",
+   "en": "Wide attack count spread, but high, even Attack\\nand high HC. Costs more than the leather one.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -12700,7 +12700,7 @@
     443452
    ],
    "jp": "ミトツダイラ専用の鎖系武器で、そのカテゴリー中では最強クラス。\\n遠距離攻撃が可能な点も魅力。固有武器ゆえ売却は不可能。",
-   "en": "",
+   "en": "For Mitotsudaira alone. Among the strongest\\nchains, with the added benefit of long-range\\nattacks. Cannot be sold.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -12782,7 +12782,7 @@
     446812
    ],
    "jp": "触手の動きをヒントに生み出された鞭系武器で高いＨＣを誇る他、\\n拘り抜かれた人肌の感触は多くの愛好家を持つという。",
-   "en": "",
+   "en": "A whip inspired by tentacles. Besides high HC, its\\nperfected feel of human skin has many devotees.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -12864,7 +12864,7 @@
     450172
    ],
    "jp": "高いＨＣと、高めで振り幅の無い攻撃力が魅力の鞭。\\n攻撃回数の振り幅が気になるが、値段から考えればお得と言える。",
-   "en": "",
+   "en": "Its appeal: high HC and high Attack with no spread.\\nAttack count varies, but it is a bargain.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -12946,7 +12946,7 @@
     453532
    ],
    "jp": "『自由な発想』をモットーに生み出された鎖系武器。\\n一撃の重さはあるものの、ＨＣの低さがネックとなっている。",
-   "en": "",
+   "en": "A chain-type weapon born of 'free ideas'. Its\\nblows are heavy, but low HC is the bottleneck.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -13028,7 +13028,7 @@
     456892
    ],
    "jp": "攻撃回数を抑える代わりに一撃の重さに重点を置いた鎖系武器。\\n銃の『狙いを定める』という概念も汲んでいる為、ＨＣもそれなり。",
-   "en": "",
+   "en": "A chain-type weapon that trades attack count for\\nheavy single blows. It also borrows the gun's idea\\nof 'taking aim', so its HC is decent.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -13110,7 +13110,7 @@
     460252
    ],
    "jp": "所持していると防御力が＋１される、攻防一体の鎖系武器。\\n攻撃回数は『銀鎖』に劣るが攻撃力では勝る鎖系最強武器のひとつ。",
-   "en": "",
+   "en": "Simply owning it raises Defense by 1.\\nFewer attacks than 'Silver Chains', but higher\\nAttack. One of the strongest chains.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -13192,7 +13192,7 @@
     463612
    ],
    "jp": "完全に『鎖』系の武器としてリデザインされた意欲作。振り幅の\\n少ない攻撃回数と、それなりの攻撃力を持つ武器に仕上がった。",
-   "en": "",
+   "en": "An ambitious redesign as a pure 'chain' weapon.\\nEven attack count and decent Attack.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -13274,7 +13274,7 @@
     466972
    ],
    "jp": "異端審問で使用される鎖系武器遠距離攻撃も可能。\\n何もかもそこそこの能力がある為、汎用的に使える。",
-   "en": "",
+   "en": "A chain-type weapon used in inquisition. Long\\nrange too. Fair at everything, so good all round.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -13356,7 +13356,7 @@
     470332
    ],
    "jp": "『銀鎖』のレプリカモデル。オリジナルと同等のスペックを誇る。\\n",
-   "en": "",
+   "en": "Replica of the 'Silver Chains'. Its specs\\nequal the original's.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -13438,7 +13438,7 @@
     473692
    ],
    "jp": "ロングレンジに改良された『モーニングスター砲』。\\n威力もＨＣもアップしている。",
-   "en": "",
+   "en": "A 'Star Cannon' improved for long range. Both\\npower and HC are up.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -13520,7 +13520,7 @@
     477052
    ],
    "jp": "最も基礎的な槌系武器。\\nＨＣが低く、一撃は重いが振り幅が１から始まるのが槌系の特徴。",
-   "en": "",
+   "en": "The most basic hammer. Typical of hammers: low\\nHC, and heavy blows whose spread starts at 1.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -13602,7 +13602,7 @@
     480412
    ],
    "jp": "打撃にも有効な巨大な工具。ターン回復能力付き。\\n",
-   "en": "",
+   "en": "A giant tool that is also good for bludgeoning.\\nHas turn recovery.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -13684,7 +13684,7 @@
     483772
    ],
    "jp": "衛士御用達の打撃に特化した武器。\\n軽量化の分、槌系としては威力は弱めだがＨＣはそれなり。",
-   "en": "",
+   "en": "A striking weapon favored by guards. Light, so\\nweak for a hammer, but its HC is decent.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -13766,7 +13766,7 @@
     487132
    ],
    "jp": "『警棒』からの進化形で、槌系の魅力である一撃の攻撃力の上昇が\\n図られている。",
-   "en": "",
+   "en": "Evolved from the 'Truncheon', it raises the appeal\\nof hammers: Attack per blow.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -13848,7 +13848,7 @@
     490492
    ],
    "jp": "完全に戦闘向けに設計された槌系武器。\\n攻撃力が大幅に上昇している他、ＨＣも槌系としては高め。",
-   "en": "",
+   "en": "A hammer designed fully for combat. Greatly\\nraised Attack, and high HC for a hammer.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -13930,7 +13930,7 @@
     493852
    ],
    "jp": "槌の部分に金庫を流用した、商人御用達のハンマー系武器。\\n運び易さを追及したデザインがＨＣの高さを生み出した。",
-   "en": "",
+   "en": "A hammer with a safe for a head, favored by\\nmerchants. Being easy to carry gives it high HC.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -14012,7 +14012,7 @@
     497212
    ],
    "jp": "『金庫ハンマー』の金庫部分を大型にする事で攻撃力が上昇した。\\nまた、重量を抑える工夫が、ＨＣと攻撃回数の上昇につながった。",
-   "en": "",
+   "en": "A 'Safe Hammer' with a bigger safe for more\\nAttack. Kept light for more HC and attacks.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -14135,7 +14135,7 @@
     503932
    ],
    "jp": "攻撃力、攻撃回数、ＨＣをバランス良く上昇させた槌系武器。\\nリーズナブルな価格が魅力。",
-   "en": "",
+   "en": "A hammer-type weapon with a balanced rise in\\nAttack, attack count and HC. Reasonably priced.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -14217,7 +14217,7 @@
     507292
    ],
    "jp": "打撃部分を長めに取る事でＨＣの上昇を図った槌系武器。\\n一撃の攻撃力は減ったが、その分攻撃回数が上昇した。",
-   "en": "",
+   "en": "A hammer with a longer striking head for more HC.\\nLess Attack per blow, but more attacks.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -14299,7 +14299,7 @@
     510652
    ],
    "jp": "野球部御用達のバット。槌系としては珍しく、最低でも３回振れる。\\n",
-   "en": "",
+   "en": "A bat favored by the Baseball Club. Rare for a\\nhammer, it gets at least 3 swings.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -14422,7 +14422,7 @@
     517372
    ],
    "jp": "ウルキアガの所有する異端審問用武器。売却は不可能。\\n",
-   "en": "",
+   "en": "An inquisition weapon owned by\\nUlquiaga. Cannot be sold.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -14504,7 +14504,7 @@
     520732
    ],
    "jp": "ウルキアガの所有する『審問官のペンチ』のレプリカモデル。\\nオリジナルと同等のスペックを持つ。",
-   "en": "",
+   "en": "Replica of the 'Inquisitor's Pliers' owned by\\nUlquiaga. Its specs equal the original's.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -14586,7 +14586,7 @@
     524092
    ],
    "jp": "最大攻撃回数を犠牲にし、破壊力に重点を置いた槌。\\nその一撃の攻撃力はプレイヤーが扱える槌の中では最大である。",
-   "en": "",
+   "en": "Trades attack count for power. Its Attack per\\nblow tops every hammer a player can wield.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -14668,7 +14668,7 @@
     527452
    ],
    "jp": "打撃部分の面積を拡げる事で、攻撃力、攻撃回数、ＨＣを\\nバランス良く上昇させた槌系武器。",
-   "en": "",
+   "en": "A hammer with a wider striking face for a balanced\\nrise in Attack, attack count and HC.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -14791,7 +14791,7 @@
     534172
    ],
    "jp": "賢者の力を以て、ダメージの振り幅が１からではない槌系武器。\\n威力もＨＣも高いが、素材集めがネックである。",
-   "en": "",
+   "en": "A sage's power raises minimum damage above 1.\\nHigh power and HC, but materials are hard to find.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -14873,7 +14873,7 @@
     537532
    ],
    "jp": "槌系で最高のＨＣを誇る隆包モデルのバット。\\nオリジナルにはやや劣るが高めの攻撃回数も魅力。",
-   "en": "",
+   "en": "Takakane's bat model. The best HC of any hammer\\nand many attacks, if a bit under the original.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -14955,7 +14955,7 @@
     540892
    ],
    "jp": "コボルドプリースト、ゴブリンプリーストが愛用する巨大な数珠。\\n中距離への攻撃が可能。",
-   "en": "",
+   "en": "Giant prayer beads favored by Kobold Priests and\\nGoblin Priests. Can attack at medium range.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -15078,7 +15078,7 @@
     547612
    ],
    "jp": "ランダムで状態異常『行動不能』が掛かるのも特徴。\\n",
-   "en": "",
+   "en": "Also known for randomly inflicting the status\\nailment 'Unable to Act'.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -15160,7 +15160,7 @@
     550972
    ],
    "jp": "最も基礎的な符系武器。最大攻撃力は低いが、振り幅は少ない。\\n",
-   "en": "",
+   "en": "The most basic charm-type weapon. Low\\nmaximum Attack, but little spread.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -15242,7 +15242,7 @@
     554332
    ],
    "jp": "神の国の食べ物。神聖な力を持つ。\\n",
-   "en": "",
+   "en": "Food from the land of the gods. It\\nholds sacred power.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -15324,7 +15324,7 @@
     557692
    ],
    "jp": "極東の配達業者が使用する強化機殻。\\n完全な戦闘用ではないが、そこそこ使える。",
-   "en": "",
+   "en": "An enhanced shell used by Far Eastern couriers.\\nNot made purely for combat, but fairly useful.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -15406,7 +15406,7 @@
     561052
    ],
    "jp": "初級者向けの符系武器。\\n『Obstacle符フォルダ』に対し、全てのスペックで勝っている。",
-   "en": "",
+   "en": "A charm-type weapon for beginners. Beats the\\n'Obstacle Charm Folder' in every spec.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -15488,7 +15488,7 @@
     564412
    ],
    "jp": "戦闘用に設計された極東魔女隊の強化機殻で、\\n攻撃力の上昇が図られている。",
-   "en": "",
+   "en": "An enhanced shell of the Far Eastern Witch Corps,\\ndesigned for combat, with more Attack.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -15570,7 +15570,7 @@
     567772
    ],
    "jp": "『符フォルダーシラサゴ』の豪華版とも言うべき符系武器。\\n様々な点でスペックが上乗せされている。",
-   "en": "",
+   "en": "A deluxe version of the 'Shirasago Folder', so to\\nspeak. Its specs are improved in various ways.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -15652,7 +15652,7 @@
     571132
    ],
    "jp": "\"見下し魔山\"のテスターとしてナイトに与えられた強化機殻。\\n売却は不可能。",
-   "en": "",
+   "en": "An enhanced shell given to Naito as a tester for\\nEdel Brocken. Cannot be sold.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -15734,7 +15734,7 @@
     574492
    ],
    "jp": "一撃の攻撃力を抑える代わりに攻撃回数とＨＣを上昇させた機種。\\n\"見下し魔山\"(EdelBrocken)でないと生産出来ない。",
-   "en": "",
+   "en": "A model with less Attack per blow but more\\nattacks and HC. Only Edel Brocken can make it.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -15816,7 +15816,7 @@
     577852
    ],
    "jp": "\"見下し魔山\"(EdelBrocken)のテスターとしてナイトに与えられた\\n強化機殻。売却は不可能。",
-   "en": "",
+   "en": "An enhanced shell given to Naito as a tester for\\nEdel Brocken. Cannot be sold.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -15898,7 +15898,7 @@
     581212
    ],
    "jp": "攻撃回数を抑える代わりに最大攻撃力を上昇させた機種。\\n\"見下し魔山\"(EdelBrocken)でないと生産出来ない。",
-   "en": "",
+   "en": "A model with fewer attacks but more maximum\\nAttack. Only Edel Brocken can make it.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -15980,7 +15980,7 @@
     584572
    ],
    "jp": "\"見下し魔山\"(EdelBrocken)のテスターとしてナルゼに与えられた\\n強化機殻。売却は不可能。",
-   "en": "",
+   "en": "An enhanced shell given to Naruze as a tester for\\nEdel Brocken. Cannot be sold.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -16062,7 +16062,7 @@
     587932
    ],
    "jp": "盾が装着されている箒型の強化機殻。\\n符系武器としては唯一、防御力を持つ。",
-   "en": "",
+   "en": "A broom-shaped enhanced shell fitted with a\\nshield. The only charm-type weapon with Defense.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -16144,7 +16144,7 @@
     591292
    ],
    "jp": "術式を書いて使うタイプの符系武器。安価。\\n",
-   "en": "",
+   "en": "A charm-type weapon used by\\nwriting spells. Cheap.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -16226,7 +16226,7 @@
     594652
    ],
    "jp": "『筆』の発展型で、やはり術式を書いて使うタイプ。\\n",
-   "en": "",
+   "en": "Evolved from the 'Brush'. This one too is used\\nby writing spells.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -16308,7 +16308,7 @@
     598012
    ],
    "jp": "交渉について書かれた本。\\n万能的に使える反面、決め手に欠けるとのレビュー多し。",
-   "en": "",
+   "en": "A book about negotiation. Good for everything,\\nbut many reviews say it lacks a decisive edge.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -16390,7 +16390,7 @@
     601372
    ],
    "jp": "１次属性『恫喝』が付加されている交渉用の武器。\\n『説得』付加の防具を纏った相手には有利に戦える。",
-   "en": "",
+   "en": "For negotiation. Primary attribute 'Intimidation'.\\nStrong against 'Persuasion' armor.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -16472,7 +16472,7 @@
     604732
    ],
    "jp": "１次属性『懐柔』が付加されている交渉用の武器。\\n『恫喝』付加の防具を纏った相手には有利に戦える。",
-   "en": "",
+   "en": "For negotiation. Primary attribute 'Conciliation'.\\nStrong against 'Intimidation' armor.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -16554,7 +16554,7 @@
     608092
    ],
    "jp": "１次属性『説得』が付加されている交渉用の武器。\\n『懐柔』付加の防具を纏った相手には有利に戦える。",
-   "en": "",
+   "en": "For negotiation. Primary attribute 'Persuasion'.\\nStrong against 'Conciliation' armor.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -16636,7 +16636,7 @@
     611452
    ],
    "jp": "『黒嬢』のレプリカモデル。オリジナルと同等のスペックを持つ。\\n",
-   "en": "",
+   "en": "Replica of the 'Schwarz Fraulein'. Its specs\\nequal the original's.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -16718,7 +16718,7 @@
     614812
    ],
    "jp": "『白嬢』のレプリカモデル。オリジナルと同等のスペックを持つ。\\n",
-   "en": "",
+   "en": "Replica of the 'Weiss Fraulein'. Its specs\\nequal the original's.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -16800,7 +16800,7 @@
     618172
    ],
    "jp": "『黒嬢』の改良型。スペックも強化されている。\\n『黒嬢』同様、ナイト専用でやはり売却は不可。",
-   "en": "",
+   "en": "An improved 'Schwarz Fraulein' with better specs.\\nStill for Naito only. Cannot be sold.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -16882,7 +16882,7 @@
     621532
    ],
    "jp": "『白嬢』の改良型。スペックも強化されている。\\n『白嬢』同様、ナルゼ専用でやはり売却は不可。",
-   "en": "",
+   "en": "An improved 'Weiss Fraulein' with better specs.\\nStill for Naruze only. Cannot be sold.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -16964,7 +16964,7 @@
     624892
    ],
    "jp": "『黒嬢二型』のレプリカモデル。スペックはオリジナルと同等。\\n",
-   "en": "",
+   "en": "Replica of the 'Schwarz Fraulein 2'. Its specs\\nequal the original's.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -17046,7 +17046,7 @@
     628252
    ],
    "jp": "『白嬢二型』のレプリカモデル。スペックはオリジナルと同等。\\n",
-   "en": "",
+   "en": "Replica of the 'Weiss Fraulein 2'. Its specs\\nequal the original's.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -17158,7 +17158,7 @@
     634972
    ],
    "jp": "\"見下し魔山\"でのみ生産可能な術式陣。\\nその多くの部分は謎に包まれている。",
-   "en": "",
+   "en": "A spell array that only Edel Brocken can make.\\nMuch of it is shrouded in mystery.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -17281,7 +17281,7 @@
     638332
    ],
    "jp": "『カレー』の強化版で、超神聖な力を持つという。\\n",
-   "en": "",
+   "en": "An enhanced version of 'Curry', said to hold\\nsuper sacred power.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -17363,7 +17363,7 @@
     641692
    ],
    "jp": "弦楽器系の入門者向け武器。距離を無視した攻撃が可能。\\n",
-   "en": "",
+   "en": "A string instrument for beginners.\\nAttacks at any distance.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -17445,7 +17445,7 @@
     645052
    ],
    "jp": "その名の通り三征西班牙製のラッパ。\\n状態異常『混乱』を掛ける能力がある。",
-   "en": "",
+   "en": "A trumpet made, as the name says, in Tres\\nEspana. Can inflict the status ailment 'Confusion'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -17527,7 +17527,7 @@
     648412
    ],
    "jp": "その名の通りK.P.A.Italia製のラッパ。\\n状態異常『恐怖』を掛ける能力がある。",
-   "en": "",
+   "en": "A trumpet made, as the name says, in K.P.A. Italia.\\nCan inflict the status ailment 'Fear'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -17609,7 +17609,7 @@
     651772
    ],
    "jp": "中級者向けの弦楽器系武器。\\n『ターン回復』を敵・味方関わらず掛ける能力がある。",
-   "en": "",
+   "en": "A string instrument for intermediates. Can give\\n'turn recovery' to friend and foe alike.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -17691,7 +17691,7 @@
     655132
    ],
    "jp": "打楽器系の入門者向け武器。距離を無視した攻撃が可能。\\n",
-   "en": "",
+   "en": "A percussion instrument for beginners.\\nAttacks at any distance.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -17773,7 +17773,7 @@
     658492
    ],
    "jp": "吹奏楽器系の入門者向け武器。距離を無視した攻撃が可能。\\n楽器系武器中では最安値。",
-   "en": "",
+   "en": "A wind instrument for beginners. Attacks at any\\ndistance. The cheapest of all instruments.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -17855,7 +17855,7 @@
     661852
    ],
    "jp": "上級者向けの吹奏楽器系武器。敵・味方関わらず掛かる\\n２次属性『睡魔』の発症確率は『竜笛』より強力。",
-   "en": "",
+   "en": "A wind instrument for experts. Better odds than\\nthe 'Ryuteki' of putting friend and foe to 'Sleep'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -17937,7 +17937,7 @@
     665212
    ],
    "jp": "中級者向けの吹奏楽器系武器。\\n２次属性『睡魔』が掛かるのが特徴。",
-   "en": "",
+   "en": "A wind instrument for intermediates. Known for\\nits secondary attribute 'Sleep'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -18019,7 +18019,7 @@
     668572
    ],
    "jp": "上級者向けの弦楽器系武器。\\n敵・味方関わらず掛かるターン回復量は『リュート』より上。",
-   "en": "",
+   "en": "A string instrument for experts. More turn\\nrecovery for friend and foe alike than the 'Lute'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -18101,7 +18101,7 @@
     671932
    ],
    "jp": "下関でしか買えない高級な弦楽器。\\n状態異常の類は特に無いが、強い攻撃力を持つ。",
-   "en": "",
+   "en": "A fine string instrument sold only in Shimonoseki.\\nNo status ailments, but strong Attack.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -18183,7 +18183,7 @@
     675292
    ],
    "jp": "究極の楽器を銘打つだけあり値段も超高級。\\n状態異常『姿勢制御・攻撃』と最大攻撃回数＋10が掛かる。",
-   "en": "",
+   "en": "Billed as Ultimate, at a luxury price. 'Stance\\nControl (Attack)' and maximum attack count +10.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -18265,7 +18265,7 @@
     678652
    ],
    "jp": "プロ向けの弦楽器系武器。\\n敵・味方関わらず掛かるターン回復量は『琵琶』より上。",
-   "en": "",
+   "en": "A string instrument for professionals. More turn\\nrecovery for friend and foe alike than the 'Biwa'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -18347,7 +18347,7 @@
     682012
    ],
    "jp": "上級者向けの打楽器系武器。\\n状態異常『脱力』が掛かるのが特徴。",
-   "en": "",
+   "en": "A percussion instrument for experts. Known for\\nthe status ailment 'Weakness'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -18429,7 +18429,7 @@
     685372
    ],
    "jp": "三征西班牙ラッパの強化型。\\n状態異常『混乱』の能力が増している。",
-   "en": "",
+   "en": "An enhanced Tres Espana Trumpet. Its status\\nailment 'Confusion' is stronger.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -18511,7 +18511,7 @@
     688732
    ],
    "jp": "K.P.A.Italiaラッパの強化型。\\n状態異常『恐怖』の能力が増している。",
-   "en": "",
+   "en": "An enhanced K.P.A. Italia Trumpet. Its status\\nailment 'Fear' is stronger.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -18593,7 +18593,7 @@
     692092
    ],
    "jp": "極東で使用されるスタンダードな槍。\\n",
-   "en": "",
+   "en": "A standard spear used in the Far East.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -18675,7 +18675,7 @@
     695452
    ],
    "jp": "三征西班牙で使用されるスタンダードな槍。\\n状態異常『睡魔』付き。",
-   "en": "",
+   "en": "A standard spear used in Tres Espana. Inflicts the\\nstatus ailment 'Sleep'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -18757,7 +18757,7 @@
     698812
    ],
    "jp": "K.P.A.Italiaで使用されるスタンダードな槍。\\n状態異常『恐怖』付き。",
-   "en": "",
+   "en": "A standard spear used in K.P.A. Italia. Inflicts the\\nstatus ailment 'Fear'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -18839,7 +18839,7 @@
     702172
    ],
    "jp": "ＨＣを上昇させる為、刃を三つ叉に設計した槍。\\n攻撃力は伸び悩んだが、ＨＣの他、攻撃回数が上昇した。",
-   "en": "",
+   "en": "A spear with a three-pronged blade for more HC.\\nAttack barely grew, but HC and attack count did.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -18962,7 +18962,7 @@
     708892
    ],
    "jp": "アデーレ専用の大型の槍。売却は不可能。\\n攻撃回数は少なめだが、攻撃力は高め。",
-   "en": "",
+   "en": "A large spear for Adele only. Cannot be sold.\\nLow attack count, but high Attack.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -19044,7 +19044,7 @@
     712252
    ],
    "jp": "『極東槍』のバージョンアップ版と言うべき武器で\\n攻撃力がいい感じに強化されている。",
-   "en": "",
+   "en": "An upgraded 'Far Eastern Spear', so to speak,\\nwith its Attack nicely enhanced.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -19126,7 +19126,7 @@
     715612
    ],
    "jp": "二代の父・忠勝の用いていた神格武装。売却は不可能。\\n槍系武器としては最強クラスのひとつ。",
-   "en": "",
+   "en": "The divine weapon of Futayo's father Tadakatsu.\\nCannot be sold. Among the strongest spears.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -19208,7 +19208,7 @@
     718972
    ],
    "jp": "F・ウォルシンガム専用の1対の十字ハンドル型の武装。\\n攻撃力、攻撃回数、共に高い最強クラスの槍のひとつ。",
-   "en": "",
+   "en": "F. Walsingham's twin cross-handled weapons. A\\ntop-class spear: high Attack and attack count.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -19290,7 +19290,7 @@
     722332
    ],
    "jp": "『コルセスカ』のコンセプトをもう一段推し進めた結果、\\n重量と攻撃力は更に増し、『叩き斬る』が必須となってしまった。",
-   "en": "",
+   "en": "The 'Corseque' concept taken further. More\\nweight and Attack, but 'Cleave' is now required.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -19372,7 +19372,7 @@
     725692
    ],
    "jp": "刃の面積を拡げる事で威力を増強しようと設計された槍。\\n重量が増し威力が高まったが『薙ぎ払う』が必須となってしまった。",
-   "en": "",
+   "en": "A spear designed with a wider blade for more\\npower. The added weight made it stronger, but\\n'Sweep' is now required.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -19454,7 +19454,7 @@
     729052
    ],
    "jp": "刃の面積を極限まで拡げ、『突く』『叩き斬る』を強力にした槍。\\n結果、攻撃力とＨＣが跳ね上がったが、必須スキルも増えた。",
-   "en": "",
+   "en": "A giant blade boosts 'Thrust' and 'Cleave'.\\nAttack and HC soared, but it needs more skills.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -19536,7 +19536,7 @@
     732412
    ],
    "jp": "『管槍』からの発展型で攻撃力、攻撃回数、共に強化されている。\\n",
-   "en": "",
+   "en": "Evolved from the 'Kudayari', with both Attack and\\nattack count enhanced.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -19618,7 +19618,7 @@
     735772
    ],
    "jp": "軽量化を図り、リーチが短めにデザインされた槍。\\n一撃の威力は物足りないが攻撃回数とＨＣの高さでカバーは可能。",
-   "en": "",
+   "en": "A light spear with a shorter reach. Lacks power\\nper blow, but attack count and HC can cover it.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -19700,7 +19700,7 @@
     739132
    ],
    "jp": "斧や剣に近付いてしまった『グレイブ』に反省した開発陣は、\\n槍本来の『突く』ダメージを強化すべく槍の太さに拘った。",
-   "en": "",
+   "en": "Sorry that the 'Glaive' became an axe or a sword,\\nits makers thickened the spear for a true 'Thrust'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -19782,7 +19782,7 @@
     742492
    ],
    "jp": "『極東槍』と双璧をなす槍の基礎型。\\n『極東槍』よりもＨＣが高く、攻撃の振り幅が少ない。",
-   "en": "",
+   "en": "The other basic spear beside the 'Far Eastern\\nSpear'. Higher HC and less Attack spread.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -19864,7 +19864,7 @@
     745852
    ],
    "jp": "ホーキンスの所有する槍のレプリカモデル。\\n攻撃力・攻撃回数はオリジナルと同スペックを誇る。",
-   "en": "",
+   "en": "Replica of the spear owned by Hawkins. Its\\nAttack and attack count equal the original's.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -19946,7 +19946,7 @@
     749212
    ],
    "jp": "アデーレの所有する槍のレプリカモデル。\\nオリジナルと同等のスペックを持つ。",
-   "en": "",
+   "en": "Replica of the spear owned by Adele. Its specs\\nequal the original's.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -20028,7 +20028,7 @@
     752572
    ],
    "jp": "『蜻蛉切』のレプリカモデル。オリジナルと同等のスペックを誇る。\\n",
-   "en": "",
+   "en": "Replica of 'Tonbokiri'. Its specs\\nequal the original's.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -20110,7 +20110,7 @@
     755932
    ],
    "jp": "Ｆ・ウオルシンガムの所有する『千本薔薇十字』のレプリカモデル。\\nスキルスロット数以外はオリジナルと同等で、最強クラスの槍。",
-   "en": "",
+   "en": "Replica of the 'Thousand Rose Cross' owned by\\nF. Walsingham. Equal to the original except in skill\\nslots: a spear of the strongest class.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -20191,7 +20191,7 @@
     759292
    ],
    "jp": "コボルド、ゴブリンが愛用する簡素な槍。\\n",
-   "en": "",
+   "en": "A simple spear favored by Kobolds and Goblins.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -20326,7 +20326,7 @@
     766012
    ],
    "jp": "『三征西班牙槍』の強化型。\\n攻撃力の他、２次属性『睡魔』の発症確率も強化された。",
-   "en": "",
+   "en": "An enhanced 'Tres Espana Spear'. More Attack,\\nand secondary attribute 'Sleep' is likelier.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -20408,7 +20408,7 @@
     769372
    ],
    "jp": "『三征西班牙槍・二式』の強化型。\\n攻撃力の他、２次属性『睡魔』の発症確率も強化された。",
-   "en": "",
+   "en": "Enhanced 'Tres Espana Spear (2)'. More Attack,\\nand secondary attribute 'Sleep' is likelier.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -20490,7 +20490,7 @@
     772732
    ],
    "jp": "『三征西班牙槍・三式』の強化型。\\n攻撃力の他、２次属性『睡魔』の発症確率も強化された。",
-   "en": "",
+   "en": "Enhanced 'Tres Espana Spear (3)'. More Attack,\\nand secondary attribute 'Sleep' is likelier.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -20572,7 +20572,7 @@
     776092
    ],
    "jp": "『K.P.A.Italia槍』の強化型。\\n攻撃力の他、２次属性『恐怖』の発症確率も強化された。",
-   "en": "",
+   "en": "An enhanced 'K.P.A. Italia Spear'. More Attack,\\nand secondary attribute 'Fear' is likelier.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -20654,7 +20654,7 @@
     779452
    ],
    "jp": "『K.P.A.Italia槍・二式』の強化型。\\n攻撃力の他、２次属性『恐怖』の発症確率も強化された。",
-   "en": "",
+   "en": "Enhanced 'K.P.A. Italia Spear (2)'. More Attack,\\nand secondary attribute 'Fear' is likelier.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -20736,7 +20736,7 @@
     782812
    ],
    "jp": "『K.P.A.Italia槍・三式』の強化型。\\n攻撃力の他、２次属性『恐怖』の発症確率も強化された。",
-   "en": "",
+   "en": "Enhanced 'K.P.A. Italia Spear (3)'. More Attack,\\nand secondary attribute 'Fear' is likelier.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -20818,7 +20818,7 @@
     786172
    ],
    "jp": "火の精霊の加護を得られる符。\\n火属性の攻撃を持つ敵に対して有効。",
-   "en": "",
+   "en": "A charm that grants the divine protection of fire\\nspirits. Works against Fire-attribute attacks.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -20900,7 +20900,7 @@
     789532
    ],
    "jp": "水の精霊の加護を得られる符。\\n水属性の攻撃を持つ敵に対して有効。",
-   "en": "",
+   "en": "A charm that grants the divine protection of water\\nspirits. Works against Water-attribute attacks.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -20982,7 +20982,7 @@
     792892
    ],
    "jp": "土の精霊の加護を得られる符。\\n地属性の攻撃を持つ敵に対して有効。",
-   "en": "",
+   "en": "A charm that grants the divine protection of earth\\nspirits. Works against Earth-attribute attacks.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -21064,7 +21064,7 @@
     796252
    ],
    "jp": "風の精霊の加護を得られる符。\\n風属性の攻撃を持つ敵に対して有効。",
-   "en": "",
+   "en": "A charm that grants the divine protection of wind\\nspirits. Works against Wind-attribute attacks.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -21146,7 +21146,7 @@
     799612
    ],
    "jp": "K.P.A.Italia製の聖譜Tsirhc系護符。\\n術式攻撃に対しては防御力数値が２倍化される。",
-   "en": "",
+   "en": "A Testament Tsirhc amulet made in K.P.A. Italia.\\nDoubles Defense against Spell Attacks.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -21228,7 +21228,7 @@
     802972
    ],
    "jp": "M.H.R.R.製の聖譜Tsirhc系護符。\\n術式攻撃に対しては防御力数値が２倍化される。",
-   "en": "",
+   "en": "A Testament Tsirhc amulet made in M.H.R.R.\\nDoubles Defense against Spell Attacks.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -21310,7 +21310,7 @@
     806332
    ],
    "jp": "アデーレが父親から受け継いだ女性型の機動殻。\\n高い防御力を誇る。売却は不可能。",
-   "en": "",
+   "en": "A female mobile shell Adele inherited from her\\nfather. Boasts high Defense. Cannot be sold.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -21392,7 +21392,7 @@
     809692
    ],
    "jp": "極東で使用されるスタンダードな盾。\\n",
-   "en": "",
+   "en": "A standard shield used in the Far East.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -21474,7 +21474,7 @@
     813052
    ],
    "jp": "小型の盾。回避能力も防御力もそこそこあり、バランスが良い。\\n",
-   "en": "",
+   "en": "A small shield. Decent Evasion and\\nDefense, well balanced.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -21556,7 +21556,7 @@
     816412
    ],
    "jp": "大型の盾。防御力重視の設計から回避能力がやや低くなっている。\\n",
-   "en": "",
+   "en": "A large shield. Designed for Defense, so its\\nEvasion is a little low.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -21638,7 +21638,7 @@
     819772
    ],
    "jp": "K.P.A.Italia製の大型の盾。\\n防御力はあるが、回避能力は低い。",
-   "en": "",
+   "en": "A large shield made in K.P.A. Italia. It has Defense,\\nbut its Evasion is low.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -21720,7 +21720,7 @@
     823132
    ],
    "jp": "主にコボルドナイト、ゴブリンナイトが愛用する木製の盾。\\n軽量なのでＡＣが優れている。",
-   "en": "",
+   "en": "A wooden shield favored mainly by Kobold Knights\\nand Goblin Knights. Light, so its AC is excellent.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -21925,7 +21925,7 @@
     836572
    ],
    "jp": "斧系はダメージ量は大きいが振り幅が１から始まる特徴を持つ。\\n値段も素材も手頃な『ハチェット』でそれを学ぶのも良いだろう。",
-   "en": "",
+   "en": "Axes hit hard, but their spread starts at 1. The\\ncheap, easily made 'Hatchet' teaches you so.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -22007,7 +22007,7 @@
     839932
    ],
    "jp": "攻撃回数の少なさ、攻撃力の高さ等、『ハチェット』以上に\\n斧系の特徴が際立っている。格闘士にも装備可能という特徴もある。",
-   "en": "",
+   "en": "Few attacks, high Attack: even more of a typical\\naxe than the 'Hatchet'. Another feature is that\\nBrawlers can equip it too.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -22089,7 +22089,7 @@
     843292
    ],
    "jp": "刃を薄く伸ばす事で軽量化を図った斧。『ハチェット』より一撃の\\n最大攻撃力は劣るが、代わりにＨＣと最大攻撃回数が上昇した。",
-   "en": "",
+   "en": "Its thin blade keeps it light. Less maximum Attack\\nthan the 'Hatchet', but more HC and attacks.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -22171,7 +22171,7 @@
     846652
    ],
    "jp": "斧系としては遠距離の攻撃範囲を持つ唯一無二の武器。\\n",
-   "en": "",
+   "en": "The one and only axe-type weapon with a\\nlong attack range.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -22253,7 +22253,7 @@
     850012
    ],
    "jp": "『バトルアクス』の改良型で、ＨＣと最大攻撃回数の上昇が\\n施されている。",
-   "en": "",
+   "en": "An improved 'Battle Axe' with higher HC and\\nmaximum attack count.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -22335,7 +22335,7 @@
     853372
    ],
    "jp": "『鎌斧』の改良型で、ＨＣと最大攻撃回数に加え、\\n最大攻撃力の上昇が施されている。",
-   "en": "",
+   "en": "An improved 'Sickle Axe' with higher HC, maximum\\nattack count and maximum Attack.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -22417,7 +22417,7 @@
     856732
    ],
    "jp": "楽に木を伐採したいという要望から誕生した斧。電気を動力源にする\\n事で振りかぶる動作が省略され、攻撃回数の振り幅が小さくなった。",
-   "en": "",
+   "en": "An axe born from the wish to fell trees with ease.\\nRunning on electricity, it needs no wind-up, so its\\nattack count has little spread.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -22499,7 +22499,7 @@
     860092
    ],
    "jp": "斧系の弱点である連撃技能を高める為、徹底的に軽量化された斧。\\n威力は『半月斧(円盤ホイール型)』と同等。",
-   "en": "",
+   "en": "Made as light as possible to fix the weak combos\\nof axes. Strong as the 'Disc Wheel Moon Axe'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -22581,7 +22581,7 @@
     863452
    ],
    "jp": "より強力で使い易い斧を作るべく、新技術を採用した武器。\\n結果、飛躍的に攻撃力が増した。",
-   "en": "",
+   "en": "Uses new technology for a stronger, handier axe.\\nAs a result, its Attack rose dramatically.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -22653,7 +22653,7 @@
     866700
    ],
    "jp": "攻撃回数とＨＣには目をつぶり、斧系の長所である攻撃力を\\n極めた超重量級の斧。大型ゆえに中距離判定を持つ。",
-   "en": "",
+   "en": "Perfects Attack, ignoring attack count and HC. A\\nsuper heavy axe, so big it has medium range.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -22674,7 +22674,7 @@
     866812
    ],
    "jp": "ＨＣには目をつぶり、斧系の長所である攻撃力を\\n極めた超重量級の斧。大型ゆえに中距離判定を持つ。",
-   "en": "",
+   "en": "Perfects Attack, ignoring HC. A super heavy axe,\\nso big it has medium range.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -22756,7 +22756,7 @@
     870172
    ],
    "jp": "所持するとドロップのレア度が5％補正される武器。\\n状態異常『マヒ』『威圧』を併せ持つ為、戦闘・交渉・採取と万能。",
-   "en": "",
+   "en": "Holding it adjusts drop rarity by 5%. With the\\nstatus ailments 'Paralysis' and 'Pressure', it suits\\ncombat, negotiation and gathering alike.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -22838,7 +22838,7 @@
     873532
    ],
    "jp": "所持するとドロップのレア度が10％補正される武器。\\n状態異常『マヒ』『威圧』を併せ持つのは『ツルハシ』と同じ。",
-   "en": "",
+   "en": "Holding it adjusts drop rarity by 10%. Has\\n'Paralysis' and 'Pressure', just like the 'Pickaxe'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -22892,7 +22892,7 @@
     873868
    ],
    "jp": "※敵専用の素体として使用します。",
-   "en": "",
+   "en": "*Used as a base body for enemies only.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -22974,7 +22974,7 @@
     880252
    ],
    "jp": "武蔵アリアダスト教導院の男子制服で袷と黒を基調とした中量級。\\n基礎的な防具のひとつ。",
-   "en": "",
+   "en": "Musashi Ariadust Academy boys' uniform, lined\\nand mostly black. Medium weight. Basic armor.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -23056,7 +23056,7 @@
     883612
    ],
    "jp": "武蔵アリアダスト教導院の女子制服で袷と黒を基調とした中量級。\\n基礎的な防具のひとつ。",
-   "en": "",
+   "en": "Musashi Ariadust Academy girls' uniform, lined and\\nmostly black. Medium weight. Basic armor.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -23138,7 +23138,7 @@
     886972
    ],
    "jp": "遊び人用の職業服で、耳がチャームポイント。\\n専用の物がある喜美には、こちらは装備出来ない。",
-   "en": "",
+   "en": "Entertainer garb with adorable ears. Kimi has\\nher own and cannot equip this one.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -23220,7 +23220,7 @@
     890332
    ],
    "jp": "喜美専用の遊び人職業服。\\nスペック自体は通常の遊び人服と変わらない。",
-   "en": "",
+   "en": "Entertainer garb for Kimi only. Its specs\\nmatch those of standard Entertainer garb.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -23302,7 +23302,7 @@
     893692
    ],
    "jp": "白魔術師・男性用の職業服。\\n",
-   "en": "",
+   "en": "Garb for male White Mages.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -23384,7 +23384,7 @@
     897052
    ],
    "jp": "白魔術師・女性用の職業服。\\n",
-   "en": "",
+   "en": "Garb for female White Mages.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -23466,7 +23466,7 @@
     900412
    ],
    "jp": "白魔術師専用服の強化型でナルゼ専用。\\n",
-   "en": "",
+   "en": "An enhanced White Mage garb. For Naruze only.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -23548,7 +23548,7 @@
     903772
    ],
    "jp": "黒魔術師・男性用の職業服。\\n",
-   "en": "",
+   "en": "Garb for male Black Mages.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -23630,7 +23630,7 @@
     907132
    ],
    "jp": "黒魔術師・女性用の職業服。\\n",
-   "en": "",
+   "en": "Garb for female Black Mages.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -23712,7 +23712,7 @@
     910492
    ],
    "jp": "黒魔術師専用服の強化型でナイト専用。\\n",
-   "en": "",
+   "en": "An enhanced Black Mage garb. For Naito only.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -23794,7 +23794,7 @@
     913852
    ],
    "jp": "巫女用の職業服。\\n専用の物がある浅間には、こちらは装備出来ない。",
-   "en": "",
+   "en": "Shrine Maiden garb. Asama has her own and\\ncannot equip this one.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -23876,7 +23876,7 @@
     917212
    ],
    "jp": "デフォルトで所持している浅間専用の巫女服で、売却は不可能。\\nスペック自体は通常の巫女服と変わらない。",
-   "en": "",
+   "en": "Asama starts with this Shrine Maiden garb.\\nFor her only. Standard specs. Cannot be sold.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -23958,7 +23958,7 @@
     920572
    ],
    "jp": "錬金術士・男性用の職業服。\\n",
-   "en": "",
+   "en": "Garb for male Alchemists.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -24040,7 +24040,7 @@
     923932
    ],
    "jp": "錬金術士・女性用の職業服。\\n",
-   "en": "",
+   "en": "Garb for female Alchemists.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -24122,7 +24122,7 @@
     927292
    ],
    "jp": "騎士・男性用の職業服。\\n",
-   "en": "",
+   "en": "Garb for male Knights.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -24204,7 +24204,7 @@
     930652
    ],
    "jp": "騎士・女性用の職業服。\\n",
-   "en": "",
+   "en": "Garb for female Knights.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -24286,7 +24286,7 @@
     934012
    ],
    "jp": "格闘士・男性用の職業服。\\n",
-   "en": "",
+   "en": "Garb for male Brawlers.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -24368,7 +24368,7 @@
     937372
    ],
    "jp": "格闘士・女性用の職業服。\\n",
-   "en": "",
+   "en": "Garb for female Brawlers.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -24450,7 +24450,7 @@
     940732
    ],
    "jp": "侍・男性用の職業服。\\n",
-   "en": "",
+   "en": "Garb for male Samurai.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -24532,7 +24532,7 @@
     944092
    ],
    "jp": "侍・女性用の職業服。\\n",
-   "en": "",
+   "en": "Garb for female Samurai.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -24614,7 +24614,7 @@
     947452
    ],
    "jp": "忍者・男性用の職業服。\\n",
-   "en": "",
+   "en": "Garb for male Ninja.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -24696,7 +24696,7 @@
     950812
    ],
    "jp": "忍者・女性用の職業服。\\n",
-   "en": "",
+   "en": "Garb for female Ninja.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -24778,7 +24778,7 @@
     954172
    ],
    "jp": "工士・男性用の職業服。\\n",
-   "en": "",
+   "en": "Garb for male Engineers.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -24860,7 +24860,7 @@
     957532
    ],
    "jp": "工士・女性用の職業服。\\n",
-   "en": "",
+   "en": "Garb for female Engineers.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -24942,7 +24942,7 @@
     960892
    ],
    "jp": "男性用の水着。防御力は薄いが回避能力は高い。\\n",
-   "en": "",
+   "en": "A swimsuit for men. Its Defense is thin, but\\nits Evasion is high.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -25024,7 +25024,7 @@
     964252
    ],
    "jp": "ホライゾン専用の水着。防御力は薄いが回避能力は高い。\\n",
-   "en": "",
+   "en": "A swimsuit for Horizon only. Its Defense is thin,\\nbut its Evasion is high.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -25106,7 +25106,7 @@
     967612
    ],
    "jp": "正純専用の水着。防御力は薄いが回避能力は高い。\\n",
-   "en": "",
+   "en": "A swimsuit for Masazumi only. Its Defense is thin,\\nbut its Evasion is high.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -25188,7 +25188,7 @@
     970972
    ],
    "jp": "ナイト専用の水着。防御力は薄いが回避能力は高い。\\n",
-   "en": "",
+   "en": "A swimsuit for Naito only. Its Defense is thin, but\\nits Evasion is high.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -25270,7 +25270,7 @@
     974332
    ],
    "jp": "ナルゼ専用の水着。防御力は薄いが回避能力は高い。\\n",
-   "en": "",
+   "en": "A swimsuit for Naruze only. Its Defense is thin,\\nbut its Evasion is high.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -25352,7 +25352,7 @@
     977692
    ],
    "jp": "ミトツダイラ専用の水着。防御力は薄いが回避能力は高い。\\n",
-   "en": "",
+   "en": "A swimsuit for Mitotsudaira only. Its Defense is\\nthin, but its Evasion is high.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -25434,7 +25434,7 @@
     981052
    ],
    "jp": "直政専用の水着。防御力は薄いが回避能力は高い。\\n",
-   "en": "",
+   "en": "A swimsuit for Naomasa only. Its Defense is thin,\\nbut its Evasion is high.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -25516,7 +25516,7 @@
     984412
    ],
    "jp": "アデーレ専用の水着。防御力は薄いが回避能力は高い。\\n",
-   "en": "",
+   "en": "A swimsuit for Adele only. Its Defense is thin, but\\nits Evasion is high.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -25598,7 +25598,7 @@
     987772
    ],
    "jp": "浅間専用の水着。防御力は薄いが回避能力は高い。\\n",
-   "en": "",
+   "en": "A swimsuit for Asama only. Its Defense is thin,\\nbut its Evasion is high.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -25680,7 +25680,7 @@
     991132
    ],
    "jp": "二代専用の水着。防御力は薄いが回避能力は高い。\\n",
-   "en": "",
+   "en": "A swimsuit for Futayo only. Its Defense is thin,\\nbut its Evasion is high.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -25762,7 +25762,7 @@
     994492
    ],
    "jp": "鈴専用の水着。防御力は薄いが回避能力は高い。\\n",
-   "en": "",
+   "en": "A swimsuit for Suzu only. Its Defense is thin, but\\nits Evasion is high.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -25844,7 +25844,7 @@
     997852
    ],
    "jp": "喜美専用の水着。防御力は薄いが回避能力は高い。\\n",
-   "en": "",
+   "en": "A swimsuit for Kimi only. Its Defense is thin, but\\nits Evasion is high.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -25926,7 +25926,7 @@
     1001212
    ],
    "jp": "メアリ専用の水着。防御力は薄いが回避能力は高い。\\n",
-   "en": "",
+   "en": "A swimsuit for Mary only. Its Defense is thin, but\\nits Evasion is high.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -26008,7 +26008,7 @@
     1004572
    ],
    "jp": "誾専用の水着。防御力は薄いが回避能力は高い。\\n",
-   "en": "",
+   "en": "A swimsuit for Gin only. Its Defense is thin, but\\nits Evasion is high.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -26090,7 +26090,7 @@
     1007932
    ],
    "jp": "モブ子専用の水着。防御力は薄いが回避能力は高い。\\n",
-   "en": "",
+   "en": "A swimsuit for Mobuko only. Its Defense is thin,\\nbut its Evasion is high.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -26172,7 +26172,7 @@
     1011292
    ],
    "jp": "ホライゾンの私服。売却は不可能。\\n",
-   "en": "",
+   "en": "Horizon's casuals. Cannot be sold.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -26254,7 +26254,7 @@
     1014652
    ],
    "jp": "二代の甲冑。売却は不可能。\\n",
-   "en": "",
+   "en": "Futayo's armor. Cannot be sold.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -26336,7 +26336,7 @@
     1018012
    ],
    "jp": "誾が着用する三征西班牙の制服で、売却は不可能。\\nスペックは極東の制服と変わらない。",
-   "en": "",
+   "en": "Tres Espana uniform worn by Gin. Cannot be sold.\\nSpecs match the Far Eastern uniform.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -26418,7 +26418,7 @@
     1021372
    ],
    "jp": "宗茂が着用する三征西班牙の制服で、売却は不可能。\\nスペックは極東の制服と変わらない。",
-   "en": "",
+   "en": "Tres Espana uniform worn by Muneshige. Cannot\\nbe sold. Specs match the Far Eastern uniform.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -26711,7 +26711,7 @@
     1034812
    ],
    "jp": "英国・オクスフォード教導院の制服で売却は不可能。\\n",
-   "en": "",
+   "en": "The uniform of Oxford Academy in\\nEngland. Cannot be sold.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -28228,7 +28228,7 @@
     1155772
    ],
    "jp": "コボルドメイジ、ゴブリンメイジが愛用する帽子。\\n装着すると頭がスッキリする効果があるとか無いとか。",
-   "en": "",
+   "en": "A hat favored by Kobold Mages and Goblin Mages.\\nSaid to clear your head when worn. Or not.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -28761,7 +28761,7 @@
     1196092
    ],
    "jp": "ネシンバラの私服。売却は不可能。\\n",
-   "en": "",
+   "en": "Neshinbara's casuals. Cannot be sold.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -28843,7 +28843,7 @@
     1199452
    ],
    "jp": "シロジロの商人服。売却は不可能。\\n",
-   "en": "",
+   "en": "Shirojiro's merchant clothes. Cannot be sold.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -28925,7 +28925,7 @@
     1202812
    ],
    "jp": "単に上着を脱いだ姿だが、一応は『私服』という扱い。\\n売却は不可能。",
-   "en": "",
+   "en": "He has simply taken his jacket off, but it does\\ncount as 'Casuals'. Cannot be sold.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -29007,7 +29007,7 @@
     1206172
    ],
    "jp": "ミトツダイラ専用の騎士服で、売却は不可能。\\n通常の騎士服よりも防御力が優れている。",
-   "en": "",
+   "en": "Knight garb for Mitotsudaira only. Cannot be sold.\\nBetter Defense than standard Knight garb.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -29089,7 +29089,7 @@
     1209532
    ],
    "jp": "直政の私服。売却は不可能。\\n",
-   "en": "",
+   "en": "Naomasa's casuals. Cannot be sold.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -29171,7 +29171,7 @@
     1212892
    ],
    "jp": "ノリキの私服。売却は不可能。\\n",
-   "en": "",
+   "en": "Noriki's casuals. Cannot be sold.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -29253,7 +29253,7 @@
     1216252
    ],
    "jp": "鈴のドレス。英国に入国後、装備可能となる。売却は不可能。\\n動きにくい為、ＡＣは低い。",
-   "en": "",
+   "en": "Suzu's dress. Equippable once in England. Cannot\\nbe sold. Hard to move in, so its AC is low.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -29335,7 +29335,7 @@
     1219612
    ],
    "jp": "メアリの私服。売却は不可能。\\n",
-   "en": "",
+   "en": "Mary's casuals. Cannot be sold.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -29417,7 +29417,7 @@
     1222972
    ],
    "jp": "\"傷有り\"時の衣装。売却は不可能。\\n",
-   "en": "",
+   "en": "The outfit from her time as\\nScarred. Cannot be sold.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -29499,7 +29499,7 @@
     1226332
    ],
    "jp": "ペデロ・バルデス愛用のグラブ。\\n",
-   "en": "",
+   "en": "Pedro Valdes's favorite glove.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -29581,7 +29581,7 @@
     1229692
    ],
    "jp": "フローレス・バルデス愛用のグラブ。\\n",
-   "en": "",
+   "en": "Flores Valdes's favorite glove.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -29745,7 +29745,7 @@
     1239772
    ],
    "jp": "女性専用の装飾品。そこそこな防御力とＡＣを持ち合わせる。\\n状態異常『石化』に対しての抵抗値が高いのも特徴。",
-   "en": "",
+   "en": "For women only. Decent Defense and AC. Also\\nknown for high resistance to 'Petrification'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -29827,7 +29827,7 @@
     1243132
    ],
    "jp": "工の技が施された装飾品。防御力は『かんざし』を凌ぐ。\\n",
-   "en": "",
+   "en": "An accessory of fine craftsmanship. Its Defense\\nbeats the 'Kanzashi'.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -29909,7 +29909,7 @@
     1246492
    ],
    "jp": "格闘士専用の装飾品。ＡＣ、防御力に優れ、バランスが良い。\\n状態異常『行動不能』『石化』の掛かりにくさも心強い。",
-   "en": "",
+   "en": "For Brawlers only. Balanced, with fine AC and\\nDefense. Resists 'Unable to Act', 'Petrification'.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -29991,7 +29991,7 @@
     1249852
    ],
    "jp": "危機を回避する力が加わる装飾品。\\nＡＣの高さと全ての抵抗値が備わっている点がウリ。",
-   "en": "",
+   "en": "An accessory with the power to avoid danger. Its\\nselling points: high AC and every resistance.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -30073,7 +30073,7 @@
     1253212
    ],
    "jp": "ボス級の敵専用の装飾品。梅組人員の装備は不可能だが、\\n魔除けの効能から、強力な箒や術式陣の素材として重宝される。",
-   "en": "",
+   "en": "For bosses, not Class 3-Plum, but it wards off\\nevil: prized for strong brooms and spell arrays.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -30365,7 +30365,7 @@
     1280092
    ],
    "jp": "ボス級の敵専用の装飾品。梅組人員の装備は不可能だが、\\n強力な武器の素材として重宝される。",
-   "en": "",
+   "en": "For bosses, not Class 3-Plum, but prized as\\nmaterial for strong weapons.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -30734,7 +30734,7 @@
     1283452
    ],
    "jp": "ボス級の敵専用の装飾品。梅組人員の装備は不可能だが、\\nその美しさから高額で取引される。",
-   "en": "",
+   "en": "For bosses, not Class 3-Plum, but its beauty\\nfetches a high price.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -30816,7 +30816,7 @@
     1286812
    ],
    "jp": "直政が所有する女性型の武神。売却は不可能。\\n",
-   "en": "",
+   "en": "A female God of War owned by\\nNaomasa. Cannot be sold.\\n",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -30898,7 +30898,7 @@
     1290172
    ],
    "jp": "江良・房江が所有する女性型の武神。能力『道』により、\\nどんな場所も足場として回避を行う『大道』を作る。",
-   "en": "",
+   "en": "Fusae Era's female God of War. Its power 'Road'\\nlays a 'Highway' to dodge on anywhere.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -31185,7 +31185,7 @@
     1310332
    ],
    "jp": "アルカラ・デ・エナレス陸上部御用達の投擲系武器。\\n攻撃回数は少なく、ＨＣも低いが一撃の威力は高い。",
-   "en": "",
+   "en": "Throwing weapon of the Alcala de Henares Track\\nClub. Few attacks and low HC, but big power.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -31267,7 +31267,7 @@
     1313692
    ],
    "jp": "アルカラ・デ・エナレス野球部御用達の投擲系武器。攻撃回数は\\n少なめだが、威力はそれなりにある。投擲系中では最もＨＣが高い。",
-   "en": "",
+   "en": "Throwing weapon of the Alcala de Henares\\nBaseball Club. Rather few attacks, but decent\\npower. The best HC of all throwing weapons.",
    "max": null,
    "box": "weapon",
    "status": "todo",
@@ -31349,7 +31349,7 @@
     1317052
    ],
    "jp": "『砲丸』をよりドメスティックに強化した投擲系武器。\\n錬金でＨＣを強化すれば使えるようになるか。",
-   "en": "",
+   "en": "A 'Shot Put' with more domestic violence. With\\nHC raised by alchemy, it might be useful.",
    "max": null,
    "box": "weapon",
    "status": "todo",

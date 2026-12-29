@@ -1,0 +1,25 @@
+DATA04/maincmd.pak.d/maincmd.psb:UI_status	63,18,50,18	attack	攻撃力	status
+DATA04/maincmd.pak.d/maincmd.psb:UI_status	113,18,50,18	defense	防御力	status
+DATA04/maincmd.pak.d/maincmd.psb:UI_status	196,16,50,18	MP cost	消費MP	status
+DATA04/maincmd.pak.d/maincmd.psb:UI_status	0,36,50,18	use limit	回数制限	status
+DATA04/maincmd.pak.d/maincmd.psb:UI_status	50,36,50,18	phase	フェイズ	status
+DATA04/maincmd.pak.d/maincmd.psb:UI_status	100,36,50,18	duration	効果時間	status
+DATA04/maincmd.pak.d/maincmd.psb:UI_status	196,34,50,18	hits	攻撃回数	status
+DATA04/maincmd.pak.d/maincmd.psb:UI_status	196,52,50,18	page	ページ	status
+DATA04/maincmd.pak.d/maincmd.psb:UI_status	238,70,18,18	type	系	status
+DATA04/maincmd.pak.d/maincmd.psb:UI_status	129,192,34,18	use	用途	status
+DATA04/maincmd.pak.d/maincmd.psb:UI_status	196,202,34,18	target	対象	status
+DATA04/maincmd.pak.d/maincmd.psb:UI_status	129,210,34,18	range	射程	status
+DATA04/maincmd.pak.d/maincmd.psb:UI_status	50,208,34,18	trigger	発動	status
+DATA04/maincmd.pak.d/maincmd.psb:UI_status	84,208,34,18	kind	種別	status
+DATA04/maincmd.pak.d/maincmd.psb:UI_status	50,226,34,18	heal	回復	status
+DATA04/maincmd.pak.d/maincmd.psb:UI_status	84,226,34,18	slot	枠	status
+DATA04/maincmd.pak.d/maincmd.psb:option_menu	98,0,98,18	Show Portraits	バストアップ表示	opt
+DATA04/maincmd.pak.d/maincmd.psb:option_menu	0,18,93,18	Message Skip	メッセージスキップ	opt
+DATA04/maincmd.pak.d/maincmd.psb:option_menu	182,18,66,18	All Parts	全体パート	opt
+DATA04/maincmd.pak.d/maincmd.psb:option_menu	0,36,87,18	VOICE by Character	キャラ別VOICE	opt
+DATA04/maincmd.pak.d/maincmd.psb:option_menu	87,36,84,18	Message Speed	メッセージ速度	opt
+DATA04/maincmd.pak.d/maincmd.psb:option_menu	171,36,84,18	Restore Defaults	初期設定に戻す	opt
+DATA04/maincmd.pak.d/maincmd.psb:option_menu	0,54,80,18	ADV Part	ADVパート	opt
+DATA04/maincmd.pak.d/maincmd.psb:option_menu	159,54,66,18	Battle Part	戦闘パート	opt
+DATA04/maincmd.pak.d/maincmd.psb:option_menu	0,72,72,15	Show Effects	エフェクト表示	opt

@@ -1,0 +1,24 @@
+DATA05/ev01.psb:bg	6,46,14,14	CBT	戦	ui:narrow
+DATA05/ev01.psb:bg	24,46,14,14	GEN	汎	ui:narrow
+DATA05/ev01.psb:bg	60,47,27,13	Cave	洞窟	ui:narrow
+DATA05/ev01.psb:bg	88,47,179,13	Punishing the Kobold Knight	コボルドナイトへのお仕置き	ui:serif
+DATA05/ev01.psb:bg	284,84,178,15	Beauties and Dirty Jobs	綺麗どころと汚れ系	ui:serif
+DATA05/ev01.psb:bg	164,141,18,16	CBT	戦	ui:narrow
+DATA05/ev02.psb:bg	110,52,112,18	This is a skill	これがスキル	caption
+DATA05/ev02.psb:bg	130,156,134,18	Pick one and confirm!	選んで決定！	caption
+DATA05/ev02.psb:bg	137,100,16,40		若さ	card
+DATA05/ev02.psb:bg	163,100,16,40		叩き斬る	card
+DATA05/ev02.psb:bg	189,100,16,40		祈る	card
+DATA05/ev02.psb:bg	215,100,16,40		突く	card
+DATA05/ev02.psb:bg	241,100,16,40		殴る	card
+DATA05/ev02.psb:bg	267,100,16,40		薙ぎ払い	card
+DATA05/ev02.psb:bg	293,100,16,40		蹴る	card
+DATA05/ev02.psb:bg	319,100,16,40		パス	card
+DATA05/ev04.psb:bg	11,87,16,40		物理防御	card
+DATA05/ev04.psb:bg	456,87,16,40		射撃・弓	card
+DATA05/ev05.psb:bg	11,87,16,40		物理防御	card
+DATA05/ev05.psb:bg	456,87,16,40		射撃・弓	card
+DATA05/ev06.psb:bg	11,87,16,40		物理防御	card
+DATA05/ev06.psb:bg	456,87,16,40		射撃・弓	card
+DATA05/ev05.psb:bg	334,69,146,32	If this hits 0,|the mission fails!	ここが０になったらミッション失敗！	swap:DATA05/ev06.psb:bg
+DATA05/ev06.psb:bg	180,84,148,32	Finish them before|this reaches 10!	ここが１０になる前にカタをつけよう！	swap:DATA05/ev05.psb:bg

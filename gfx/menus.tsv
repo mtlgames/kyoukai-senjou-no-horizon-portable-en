@@ -1,0 +1,62 @@
+DATA04/system.psb:system_test	34,0,98,18	All	すべて	white
+DATA04/system.psb:system_test	132,0,98,18	Active Skills	アクティブスキル	white
+DATA04/system.psb:system_test	230,0,98,18	Passive Skills	パッシブスキル	white
+DATA04/system.psb:system_test	394,0,82,18	Change Leader	リーダー変更	grey13
+DATA04/system.psb:system_test	34,18,82,18	Disband Party	パーティ解散	grey13
+DATA04/system.psb:system_test	266,18,50,26	Confirm	決定	grey18
+DATA04/system.psb:system_test	394,18,50,26	Skills	技能	grey18
+DATA04/system.psb:system_test	444,18,50,26	Missions	任務	grey18
+DATA04/system.psb:system_test	328,26,66,18	Student	学生	grey13
+DATA04/system.psb:system_test	34,36,66,18	Entertainer	遊び人	grey13
+DATA04/system.psb:system_test	34,54,66,18	Samurai	侍	grey13
+DATA04/system.psb:system_test	116,44,66,18	White Mage	白魔術師	grey13
+DATA04/system.psb:system_test	182,44,66,18	Black Mage	黒魔術師	grey13
+DATA04/system.psb:system_test	248,44,66,18	Shrine Maiden	巫女	grey13
+DATA04/system.psb:system_test	314,44,66,18	Alchemist	錬金術士	grey13
+DATA04/system.psb:system_test	380,44,66,18	Knight	騎士	grey13
+DATA04/system.psb:system_test	446,44,66,18	Brawler	格闘士	grey13
+DATA04/system.psb:system_test	116,62,66,18	Ninja	忍者	grey13
+DATA04/system.psb:system_test	182,62,66,18	Engineer	工士	grey13
+DATA04/system.psb:system_test	248,62,66,18	Other	その他	grey13
+DATA04/system.psb:system_test	224,106,50,18	Auto	お任せ	grey13
+DATA04/system.psb:system_test	274,106,50,18	Set	セット	grey13
+DATA04/system.psb:system_test	324,106,50,18	Skills	スキル	grey13
+DATA04/system.psb:system_test	380,114,50,18	Clear All	全解除	grey13
+DATA04/system.psb:system_test	284,178,26,18	Type	種類	grey11
+DATA04/system.psb:system_test	310,178,26,18	Accept	受諾	grey11
+DATA04/system.psb:system_test	336,178,26,18	Place	場所	grey11
+DATA04/system.psb:system_test	380,176,26,18	Combat	戦闘	grey11
+DATA04/system.psb:system_test	406,176,26,18	Talks	交渉	grey11
+DATA04/system.psb:system_test	432,176,26,18	Gather	採取	grey11
+DATA04/system.psb:system_test	0,186,26,18	Rank	難度	grey11
+DATA04/system.psb:system_test	170,186,26,18	Info	内容	grey11
+DATA04/system.psb:system_test	222,186,26,18	To Do	未完	grey11
+DATA04/system.psb:system_test	116,18,50,26	Council	会議場	tag
+DATA04/system.psb:system_test	166,18,50,26	Engines	機関部	tag
+DATA04/system.psb:system_test	216,18,50,26	Transport	輸送区	tag
+DATA04/system.psb:system_test	34,72,42,26	Coast	海岸	tag
+DATA04/system.psb:system_test	0,98,42,26	Farmland	農地	tag
+DATA04/system.psb:system_test	42,98,42,26	Workshop	工房	tag
+DATA04/system.psb:system_test	116,80,42,26	Riverside	川辺	tag
+DATA04/system.psb:system_test	158,80,42,26	Underwater	水中	tag
+DATA04/system.psb:system_test	200,80,42,26	Grassland	草原	tag
+DATA04/system.psb:system_test	242,80,42,26	Cave	洞窟	tag
+DATA04/system.psb:system_test	284,80,42,26	Town	町中	tag
+DATA04/system.psb:system_test	326,80,42,26	Church	教会	tag
+DATA04/system.psb:system_test	380,62,42,26	On Deck	艦上	tag
+DATA04/system.psb:system_test	422,62,42,26	Inboard	艦内	tag
+DATA04/system.psb:system_test	464,62,42,26	Classroom	教室	tag
+DATA04/system.psb:system_test	380,88,42,26	Shrine	神社	tag
+DATA04/system.psb:system_test	422,88,42,26	Stage	舞台	tag
+DATA04/system.psb:system_test	464,88,42,26	Mountains	山岳	tag
+DATA04/system.psb:system_test	220,142,26,26	Empty	空	tag
+DATA04/system.psb:system_test	248,196,18,18	CBT	戦	pix
+DATA04/system.psb:system_test	266,196,18,18	NEG	交	pix
+DATA04/system.psb:system_test	326,196,18,18	GTH	採	pix
+DATA04/system.psb:system_test	344,196,18,18	SPR	泉	pix
+DATA04/system.psb:system_test	458,200,18,18	DOOR	扉	pix
+DATA04/system.psb:system_test	476,200,18,18	TRAP	罠	pix
+DATA04/system.psb:system_test	494,200,18,18	LOOT	宝	pix
+DATA04/system.psb:system_test	34,202,18,18	NIL	空	pix
+DATA04/system.psb:system_test	52,202,18,18	ON	続	box
+DATA04/system.psb:system_test	116,202,18,18	END	了	box

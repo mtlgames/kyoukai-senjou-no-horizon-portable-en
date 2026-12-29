@@ -152,12 +152,16 @@ def problems(e, en, terms):
 
 
 @lru_cache
+def loaded():
+    return tltext.load()
+
+
 def index():
-    return tltext.load()[0]
+    return loaded()[0]
 
 
 def scenes():
-    return tltext.load()[1]
+    return loaded()[1]
 
 
 def read_tsv(path):
@@ -473,24 +477,26 @@ def main(argv):
         return 1 if bad else 0
     if cmd == "fix":  # a reviewer's corrections across batches: merge takes only whole batches
         dry, since = "--dry" in args, opt(args, "--since")
-        name, = [a for a in args if a != "--dry"]
-        rows = [(r[0], "\t".join(r[1:])) for r in read_tsv(ROOT / name)]
-        since = since or reviewed(name)
-        if since and since != "none":
-            old, rows = stale(rows, since)
-            if old:
-                print(f"{len(old)} rows skipped, English changed since {since} was reviewed (review them again; "
-                      "--since none writes them anyway):")
-                print("\n".join(f"  {i}" for i, _ in old))
-        entries = index()
-        bad = [f"{i}: {p}: {en!r}" for i, en in rows
-               for p in (problems(entries[i], en, glossary()) if i in entries else ["unknown key"])]
-        print(f"{name}: " + ("OK" if not bad else f"{len(bad)} problems"))
-        for line in bad:
-            print("  " + line)
-        if not bad and not dry:
-            merge(dict(rows), True)
-        return 1 if bad else 0
+        entries, good, failed = index(), {}, 0
+        for name in [a for a in args if a != "--dry"]:
+            rows = [(r[0], "\t".join(r[1:])) for r in read_tsv(ROOT / name)]
+            seen = since or reviewed(name)
+            if seen and seen != "none":
+                old, rows = stale(rows, seen)
+                if old:
+                    print(f"{len(old)} rows skipped, English changed since {seen} was reviewed (review them again; "
+                          "--since none writes them anyway):")
+                    print("\n".join(f"  {i}" for i, _ in old))
+            bad = [f"{i}: {p}: {en!r}" for i, en in rows
+                   for p in (problems(entries[i], en, glossary()) if i in entries else ["unknown key"])]
+            print(f"{name}: " + ("OK" if not bad else f"{len(bad)} problems"))
+            for line in bad:
+                print("  " + line)
+            good.update({} if bad else rows)
+            failed |= bool(bad)
+        if good and not dry:
+            merge(good, True)
+        return int(failed)
     overwrite = "--overwrite" in args
     over = opt(args, "--overflow-out")
     names = [a for a in args if a != "--overwrite"]
@@ -503,7 +509,7 @@ def main(argv):
         return gate()
     if cmd not in ("check", "merge") or not names:
         sys.exit(__doc__)
-    failed = 0
+    failed, ready = 0, {}
     for batch in names:
         refresh_terms(batch)
         bad, rows = check_batch(batch, index(), glossary())
@@ -511,8 +517,9 @@ def main(argv):
         print(f"{batch}: " + ("OK" if not bad else f"{len(bad)} problems"))
         for line in bad:
             print("  " + line)
-        if cmd == "merge" and not bad:
-            merge(rows, overwrite)
+        ready.update({} if bad else rows)
+    if cmd == "merge" and ready:
+        merge(ready, overwrite)
     return 1 if failed else 0
 
 

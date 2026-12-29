@@ -1,0 +1,440 @@
+"""Messages inside event pictures (group cgs): gfx/out/cgs/*.png, and the rects of gfx/cgs.tsv.
+
+  python -X utf8 tools/gfx_cgs.py [ROW..]     (no argument: every picture; the tsv is always rewritten whole)
+
+Each picture is a list of erase() areas (inpaint the Japanese) and text() lines, in texture pixels.
+"""
+import sys
+from pathlib import Path
+
+import cv2
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+import gfx
+
+ROOT = Path(__file__).resolve().parents[1]
+FONTS = {'serif': 'LiberationSerif-Bold', 'sans': 'LiberationSans-Bold', 'narrow': 'LiberationSansNarrow-Bold',
+         'thin': 'LiberationSansNarrow-Regular', 'heavy': 'Anton-Regular'}
+S = 8  # supersampling
+WHITE, BLACK = (235, 235, 235), (16, 16, 16)
+
+
+def erase(poly, mode, thr=25, grow=1, size=9, fill=None):
+    """mode: light/dark = stands out from its surroundings by thr; all = the whole polygon; or f(r, g, b) -> mask."""
+    return 'erase', dict(poly=poly, mode=mode, thr=thr, grow=grow, size=size, fill=fill)
+
+
+def text(s, at, h, color=WHITE, font='narrow', glow=None, edge=None, upright=False, behind=None, spread=0,
+         align=0.5):
+    """at = (x0, y0, x1, y1), the middle line of the lettering, or 4 corners TL TR BR BL. h = letter height.
+    upright keeps the sides vertical; behind=N draws only where the original is darker than N (hair in front)."""
+    if len(at) == 4 and not isinstance(at[0], tuple):
+        x0, y0, x1, y1 = at
+        d = np.array([x1 - x0, y1 - y0], float)
+        n = np.array([0, 1.0]) if upright else np.array([-d[1], d[0]]) / np.hypot(*d)
+        at = [tuple(p) for p in (np.array([x0, y0]) - n * h / 2, np.array([x1, y1]) - n * h / 2,
+                                 np.array([x1, y1]) + n * h / 2, np.array([x0, y0]) + n * h / 2)]
+    return 'text', dict(s=s, quad=at, color=color, font=font, glow=glow, edge=edge, behind=behind, spread=spread,
+                        align=align)
+
+
+def band(x0, y0, x1, y1, h):
+    """The strip of height h around a line of lettering."""
+    return [(x0, y0 - h / 2), (x1, y1 - h / 2), (x1, y1 + h / 2), (x0, y0 + h / 2)]
+
+
+def bbox(points, pad, w, h):
+    xs, ys = [p[0] for p in points], [p[1] for p in points]
+    x0, y0 = max(0, int(min(xs) - pad)), max(0, int(min(ys) - pad))
+    x1, y1 = min(w, int(np.ceil(max(xs) + pad)) + 1), min(h, int(np.ceil(max(ys) + pad)) + 1)
+    return x0, y0, x1 - x0, y1 - y0
+
+
+def do_erase(img, orig, op):
+    h, w = img.shape[:2]
+    area = np.zeros((h, w), np.uint8)
+    cv2.fillPoly(area, [np.array(op['poly'], np.int32)], 255)
+    if op['fill'] is not None:
+        img[area > 0] = op['fill']
+        return
+    mode = op['mode']
+    if mode == 'all':
+        mask = area
+    else:
+        if callable(mode):
+            r, g, b = (orig[:, :, i].astype(int) for i in range(3))
+            hit = mode(r, g, b)
+        else:
+            grey = cv2.cvtColor(orig, cv2.COLOR_RGB2GRAY)
+            kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (op['size'],) * 2)
+            kind = cv2.MORPH_TOPHAT if mode == 'light' else cv2.MORPH_BLACKHAT
+            hit = cv2.morphologyEx(grey, kind, kernel) > op['thr']
+        mask = hit.astype(np.uint8) * 255
+        if op['grow']:
+            mask = cv2.dilate(mask, np.ones((3, 3), np.uint8), iterations=op['grow'])
+        mask &= area
+    img[:] = cv2.inpaint(img, mask, 3, cv2.INPAINT_TELEA)
+
+
+def coverage(op, size):
+    """Lettering coverage 0..1 at picture size, warped into the quad."""
+    w, h = size
+    quad = np.array(op['quad'], np.float32)
+    bw = int(round((np.linalg.norm(quad[1] - quad[0]) + np.linalg.norm(quad[2] - quad[3])) / 2 * S))
+    bh = int(round((np.linalg.norm(quad[3] - quad[0]) + np.linalg.norm(quad[2] - quad[1])) / 2 * S))
+    font = ImageFont.truetype(str(ROOT / ('fonts/%s.ttf' % FONTS[op['font']])), 200)
+    s, track = op['s'], op['spread'] * 200
+    top = font.getbbox('H', anchor='ls')[1]
+    bottom = font.getbbox('p', anchor='ls')[3] if set(s) & set('gjpqy,') else 0
+    width = sum(font.getlength(c) for c in s) + track * (len(s) - 1)
+    canvas = Image.new('L', (int(width) + 80, bottom - top + 60))
+    draw, x = ImageDraw.Draw(canvas), 40.0
+    if track:
+        for c in s:
+            draw.text((x, 30 - top), c, font=font, fill=255, anchor='ls')
+            x += font.getlength(c) + track
+    else:
+        draw.text((x, 30 - top), s, font=font, fill=255, anchor='ls')
+    scale = bh / (bottom - top)
+    out_w = min(bw, int(width * scale))  # condense only what does not fit
+    ink = canvas.crop((40, 0, 40 + int(width), canvas.height))
+    ink = ink.resize((max(1, out_w), max(1, int(ink.height * scale))), Image.Resampling.LANCZOS)
+    pad = 4 * S
+    box = Image.new('L', (bw + 2 * pad, bh + 2 * pad))
+    box.paste(ink, (pad + int((bw - out_w) * op['align']), pad - int(30 * scale)))
+    src = np.array([(pad, pad), (pad + bw, pad), (pad + bw, pad + bh), (pad, pad + bh)], np.float32)
+    m = cv2.getPerspectiveTransform(src, quad * S)
+    big = cv2.warpPerspective(np.array(box), m, (w * S, h * S), flags=cv2.INTER_LINEAR)
+    return cv2.resize(big, (w, h), interpolation=cv2.INTER_AREA).astype(float) / 255
+
+
+def paint(img, alpha, color):
+    a = np.clip(alpha, 0, 1)[:, :, None]
+    img[:] = np.round(img * (1 - a) + np.array(color, float) * a).astype(np.uint8)
+
+
+def do_text(img, orig, op):
+    cov = coverage(op, (img.shape[1], img.shape[0]))
+    cov = np.clip(cov * 1.15, 0, 1)
+    keep = 1.0
+    if op['behind']:
+        keep = (cv2.cvtColor(orig, cv2.COLOR_RGB2GRAY) < op['behind']).astype(float)
+    if op['glow']:
+        color, radius, strength = op['glow']
+        halo = cv2.GaussianBlur(cv2.dilate(cov, np.ones((2, 2))), (0, 0), radius)
+        paint(img, halo * strength * keep, color)
+    if op['edge']:
+        paint(img, cv2.dilate(cov, np.ones((3, 3))) * keep, op['edge'])
+    paint(img, cov * keep, op['color'])
+
+
+def box(x0, y0, x1, y1):
+    return [(x0, y0), (x1, y0), (x1, y1), (x0, y1)]
+
+
+def ev13_121():
+    g = ((190, 200, 185), 1.6, 0.55)
+    return [
+        erase(band(186, 168, 240, 136, 17), 'all'),
+        erase(band(193, 187, 312, 111, 27), 'all'),
+        erase(band(210, 210, 311, 144, 30), 'all'),
+        erase(band(243, 224, 301, 185, 15), 'all'),
+        text('Horizon-sama', (189, 166, 237, 136), 8, glow=g),
+        text('3rd Safety Release', (197, 186, 308, 117), 13, font='serif', glow=g),
+        text("'Soul Activation'", (214, 208, 307, 148), 15, (250, 240, 20), 'serif', glow=((150, 140, 0), 1.8, 0.7)),
+        text('Please proceed', (247, 222, 298, 188), 7, glow=g),
+    ]
+
+
+def ev13_142_03():
+    pink, gold = (196, 148, 190), (108, 74, 0)
+    dim = (112, 92, 112)
+    g = ((90, 50, 90), 1.2, 0.5)
+    goldish = lambda r, g, b: (r > 40) & (g > 25) & (b < g)
+    light = lambda r, g, b: (r > 65) & (b > 65)
+    return [
+        erase([(66, 0), (115, 0), (113, 17), (80, 14)], light),
+        erase([(48, 13), (106, 24), (103, 45), (46, 36)], goldish, grow=2),
+        text('...ase', (80, 3, 111, 9), 9, (150, 130, 150)),
+        text('0 sec', (52, 24, 101, 36), 13, gold, 'serif', glow=((60, 40, 0), 1.5, 0.6)),
+        erase([(167, 61), (172, 59), (205, 72), (202, 80), (168, 71)], 'light', 20),
+        erase([(162, 79), (175, 83), (208, 96), (205, 106), (164, 94)], 'light', 20),
+        erase([(160, 96), (184, 103), (182, 113), (161, 108)], 'light', 20),
+        text('Gear Equip', (169, 65, 204, 77), 8, pink, glow=g),
+        text('Link: Normal', (163, 86, 206, 100), 8, pink, glow=g),
+        text('Verified', (162, 101, 184, 109), 7, pink, glow=g),
+        erase([(322, 44), (361, 56), (357, 66), (320, 54)], 'light', 18),
+        erase([(302, 53), (335, 64), (332, 76), (300, 66)], lambda r, g, b: (b > 110) & (r < 150) & (g > 80),
+              grow=2),
+        text('Emotion Input', (322, 48, 360, 61), 6, (170, 140, 170), glow=g),
+        text('Accepted', (309, 61, 335, 70), 8, (100, 170, 210), glow=((30, 60, 90), 1.2, 0.5)),
+        erase([(433, 123), (475, 137), (472, 148), (431, 134)], lambda r, g, b: (r > 35) & (b > 35), grow=1),
+        erase([(428, 138), (462, 150), (459, 164), (426, 152)], goldish, grow=2),
+        text('Safety', (436, 130, 471, 142), 8, dim),
+        text('Soul', (431, 146, 458, 155), 10, gold, 'serif', glow=((60, 40, 0), 1.2, 0.5)),
+        erase([(36, 201), (50, 206), (46, 214), (35, 210)], lambda r, g, b: r > 75),
+        erase([(48, 214), (76, 222), (72, 234), (50, 228)], lambda r, g, b: (r > 60) & (r < 180), grow=1),
+        erase([(72, 228), (113, 240), (108, 250), (72, 238)], lambda r, g, b: (r > 60) & (r < 180), grow=1),
+        text('Horizon Ariadust', (33, 213, 112, 244), 10, (175, 125, 185), behind=75),
+    ]
+
+
+def ev14_311():
+    white_on_green = lambda r, g, b: (r > 130) & (b > 130)
+    return [
+        erase([(281, 0), (432, 0), (438, 22), (418, 68), (380, 61), (345, 50), (313, 45), (279, 37)],
+              lambda r, g, b: ((r > 225) & (b > 215) & (g > 190)) | ((r > 215) & (r - g > 40) & (b > 110)), grow=2),
+        text('Asama Shrine', [(290, -1), (440, 29), (427, 63), (277, 33)], 0, (255, 250, 250), 'serif',
+             glow=((230, 110, 120), 1.6, 0.9)),
+        erase(band(372, 149, 480, 172, 9.5), white_on_green),
+        text('Asama Shrine', (376, 150, 478, 171.5), 8, (250, 255, 250)),
+        erase([(293, 215), (345, 224), (400, 236), (442, 247), (480, 253), (480, 272), (408, 272), (380, 262),
+               (293, 243)], lambda r, g, b: (r > 110) & (g < 70) & (b < 80) & (r - g > 70), grow=2),
+        text('School Entrance Ceremony', (297, 231, 478, 263), 15, (255, 10, 25), 'serif',
+             glow=((120, 0, 10), 1.8, 0.8)),
+    ]
+
+
+def ev16_203_02():
+    g = ((0, 0, 0), 1.0, 0.4)
+    grey, ink = (170, 168, 165), (50, 44, 10)
+
+    def row(x0, y0, x1, y1, pad=4.5):
+        return [(x0, y0 - pad), (x1, y1 - pad), (x1, y1 + pad), (x0, y0 + pad)]
+
+    return [
+        erase([(221, 74), (389, 108), (386, 119), (219, 87)], 'light', 8, 2, 17),
+        erase(row(182, 92, 238, 103, 4), 'light', 18),
+        erase(row(207, 108.5, 355, 141), 'dark', 14),
+        erase(row(205, 135.5, 401, 180), 'light', 18),
+        erase(row(234, 151, 262, 157), 'light', 18),
+        erase(row(202, 160.5, 377, 204.5), 'light', 18),
+        erase(row(201, 186.5, 214, 189), 'light', 18),
+        erase(row(226, 191, 344, 223), 'light', 18),
+        erase([(199, 209), (216, 211), (297, 232), (295, 239), (268, 232), (199, 215)], 'light', 18),
+        text('Inari SANCT', (226, 81, 385, 114), 11, (190, 160, 160), 'serif', glow=g, spread=0.05),
+        text('Musashi Live Transmission', (183, 92, 262, 107.5), 6, (215, 180, 180)),
+        text("Maru-Be: 'OK, while Shiro-kun buys time,", (209, 109, 354, 140), 6.5, ink, align=0),
+        text("Asama: 'Mine can attach video and such, so if", (206, 135.5, 398, 179), 6.5, grey, align=0),
+        text("you need it, go ahead.'", (233, 151, 318, 170), 6.5, grey, align=0),
+        text("Asama: 'It lags, so please stop doing that!'", (203, 161, 378, 204.5), 6.5, grey, align=0),
+        text('Me:', (202, 186.5, 215, 190), 6.5, grey, align=0),
+        text("'D-Damn, no mercy, as usual!'", (227, 192, 343, 222), 6.5, grey, align=0),
+        text('Me has reconnected.', (217, 213, 295, 235), 5.5, (150, 145, 140), align=0),
+    ]
+
+
+def ev16_322():
+    bright = lambda r, g, b: (r > 110) & (g > 100) & (b > 100)
+    return [
+        erase([(184, 37), (217, 22), (221, 31), (188, 46)], lambda r, g, b: (g > 110) & (b > 110)),
+        text('Inari SANCT', (187, 41, 219, 26), 5.5, (255, 225, 225)),
+        erase([(184, 83), (219, 75), (219, 102), (185, 114)], 'all'),
+        text('Approved', (180, 101, 224, 87), 11, (240, 240, 245), 'serif'),
+    ]
+
+
+def ev19_185():
+    pale = ((255, 215, 205), 1.2, 0.6)
+    return [
+        erase([(73, 75), (245, 18), (249, 46), (81, 101)], 'light', 10, 2, 15),
+        erase([(283, 24), (392, 101), (388, 128), (281, 51)], 'light', 12, 2, 15),
+        erase(band(63, 124, 167, 241, 19), 'all'),
+        erase(band(257, 245.5, 405, 164, 23), 'all'),
+        text('Under Treatment', (94, 82, 232, 36), 13, (255, 253, 245), 'serif', edge=(228, 165, 130), upright=True),
+        text('Under Treatment', (291, 45, 382, 110), 13, (255, 253, 245), 'serif', edge=(228, 165, 130),
+             upright=True),
+        text('Under Treatment', (65, 128, 165, 240), 13, (255, 240, 238), 'serif', glow=pale, upright=True),
+        text('Under Treatment', (262, 243, 401, 167), 15, (255, 240, 238), 'serif', glow=pale, upright=True),
+    ]
+
+
+def ev23_216_01():
+    g = ((90, 90, 80), 1.2, 0.6)
+    edge = (40, 45, 20)
+    return [
+        erase([(25, 87), (45, 91), (101, 112), (97, 128), (60, 117), (26, 109)],
+              lambda r, g, b: (b > 75) & (r > 75) & (g > 75), grow=2),
+        text('Purification Ward', (27, 99, 98, 119), 13, WHITE, 'serif', glow=g, edge=edge),
+        erase([(428, 49), (452, 56), (480, 70), (480, 93), (450, 80), (428, 70)],
+              lambda r, g, b: (r > 75) & (b > 75), grow=2),
+        text('Smite Evil', (431, 62, 479, 80), 12, WHITE, 'serif', glow=g, edge=edge),
+        erase([(212, 63), (312, 45), (315, 61), (215, 79)], lambda r, g, b: (r > 110) & (b > 90), grow=1),
+        text('Asama Shrine', (215, 72, 311, 54), 9, (235, 250, 235)),
+    ]
+
+
+def ev08_084():
+    return [
+        erase(box(317, 119, 345, 130), 'all', fill=(198, 247, 255)),
+        erase(box(345, 119, 367, 130), 'all', fill=(198, 247, 255)),
+        text('Transmitting', (320, 124.5, 364, 124.5), 7.5, (80, 100, 215), 'sans'),
+    ]
+
+
+def ev08_093():
+    ink = (28, 26, 30)
+
+    def line(x0, y0, x1, y1, pad=7):
+        return [(x0, y0 - pad), (x1, y1 - pad), (x1, y1 + pad), (x0, y0 + pad)]
+
+    def rub(poly, thr=18):
+        return erase(poly, 'dark', thr, 1, 9)
+
+    return [
+        rub([(322, 130), (472, 138), (474, 154), (322, 151)]),
+        rub(line(345, 181, 480, 189.5)),
+        rub(line(345, 205, 432, 214)),
+        rub(line(328, 230, 480, 244, 6.5)),
+        rub(line(305, 245, 480, 262.5, 6.5)),
+        rub(line(294, 259, 425, 274, 5.5), 14),
+        text('How to Save Her', (329, 142, 468, 148), 13, ink, 'thin', spread=0.05),
+        text('Benefits of going', (356, 181, 478, 189), 9.5, ink, 'thin'),
+        text('Secure sovereignty', (347, 206, 432, 213), 9.5, ink, 'thin'),
+        text('Abilities a state needs:', (330, 228, 478, 243), 9, ink, 'thin'),
+        text('1. To stand equal to others', (312, 243, 478, 261), 9, ink, 'thin'),
+        text('2. To sustain the state', (297, 258, 424, 271), 8.5, ink, 'thin'),
+    ]
+
+
+def GGU_064_a():
+    ivory = (232, 232, 225)
+    return [
+        erase(box(200, 227, 292, 236), lambda r, g, b: (r > 225) & (g > 215) & (b > 150)),
+        text('Kitano Tenmangu', (207, 231.5, 284, 231.5), 6, (255, 252, 225)),
+        erase(box(268, 239, 300, 246), lambda r, g, b: (r > 90) & (g > 90) & (b > 90), grow=1),
+        text('Musashi', (270, 242.5, 298, 242.5), 5.5, ivory),
+        erase(box(206, 244, 285, 253), lambda r, g, b: (r > 70) & (g > 70) & (b > 70), grow=1),
+        text("Release Musashi's tow-belt link?", (207, 248.5, 284, 248.5), 6.5, ivory),
+        erase(box(228, 255, 269, 272), 'all', fill=(245, 244, 240)),
+        text('Approved', (230, 263, 267, 263), 11, BLACK, 'serif'),
+    ]
+
+
+def GGU_099_a():
+    return [
+        erase(box(184, 217, 252, 234), lambda r, g, b: (r > 80) & (g > 80) & (b > 90), grow=1),
+        text('Receiving Audio', (185, 226, 251, 226), 9.5, (238, 238, 245), 'sans'),
+    ]
+
+
+def GGU_104_a():
+    bubble = (152, 36, 36)
+    return [
+        erase(box(291, 57, 348, 62), lambda r, g, b: (r > 165) & (b > 165), grow=1),
+        text('Asama Shrine', (294, 59.5, 344, 59.5), 4.5, (245, 255, 245)),
+        erase(box(270, 66, 333, 90), lambda r, g, b: (r > 90) & (g > 80) & (b < g - 25), grow=2),
+        erase(box(274, 89, 325, 104), 'all', fill=bubble),
+        erase(box(324, 90, 333, 101), lambda r, g, b: (g > 75) & (b > 75)),
+        erase(box(295, 99, 361, 114), lambda r, g, b: (g > 75) & (b > 75)),
+        erase(box(342, 78, 361, 84), lambda r, g, b: g < 200, grow=0),
+        text('Try it!', (343, 81, 360, 81), 4.5, (170, 30, 40)),
+        text('Recommended!!', (271, 79, 336, 76), 13, (250, 236, 30), 'heavy', glow=((110, 90, 0), 1.5, 0.7)),
+        text('Ley line travel', (279, 96.5, 341, 94.5), 9, (250, 90, 20), 'sans', edge=(250, 190, 40)),
+        text('is just what we advise!!', (290, 108, 361, 105), 8, (240, 225, 225), 'sans'),
+    ]
+
+
+def GGU_200_a():
+    lit = lambda r, g, b: (r > 90) & (g > 90) & (b > 100)
+    return [
+        erase(box(0, 175, 39, 188), lit, grow=1),
+        text('Transmitting', (1, 181.5, 39, 181.5), 8, (225, 232, 240), 'narrow'),
+        erase(box(432, 183, 468, 197), lit, grow=1),
+        text('Transmitting', (431, 189, 469, 191), 8, (225, 232, 240), 'narrow'),
+    ]
+
+
+def BG03_221():
+    carve = dict(color=(62, 72, 68), font='serif', edge=None, glow=((215, 228, 215), 0.7, 0.55))
+
+    def line(s, i, h=9.5):
+        y = 94 + i * 21
+        return text(s, (167, y, 308, y + 28), h, upright=True, **carve)
+
+    return [
+        erase([(166, 84), (311, 113), (311, 205), (166, 170)], 'dark', 14, 1, 9),
+        line('1638', 0, 11), line('For the repose of', 1), line('the girl Horizon A.', 2),
+        line('All the people of Musashi', 3, 8.5),
+    ]
+
+
+def thumbnail_GGU_999_a(img):
+    """Card: replace the upright Japanese on the black half; the upside-down EVENT CG is the original design."""
+    big = Image.new('L', (96 * S, 54 * S))
+    ImageDraw.Draw(big).ellipse([(48 - 23.7) * S, (27 - 23.7) * S, (48 + 23.7) * S, (27 + 23.7) * S],
+                                outline=110, width=int(0.6 * S))
+    ring = np.array(big.resize((96, 54), Image.Resampling.BOX))
+    img[5:26, 12:84] = ring[5:26, 12:84, None]
+    do_text(img, img.copy(), text('MEMORIES', (15, 17.5, 81, 17.5), 11, (0, 0, 0), 'serif',
+                                  edge=(200, 200, 200))[1])
+    return [(12, 5, 72, 21)]
+
+
+# row -> (English, Japanese) for the tsv
+NOTES = {
+    'ev13_121': ("Horizon-sama / 3rd Safety Release / 'Soul Activation' / Please proceed",
+                 'ホライゾン様 第3セイフティ解除 "魂の起動" お願い致します'),
+    'ev13_142-03': ('0 sec / Gear Equip / Link: Normal / Verified / Emotion Input / Accepted / Safety / Soul / '
+                    'Horizon Ariadust', '0秒 式装 接続:正常化 認識 個体感情 セイフティ 魂の アリアダスト'),
+    'ev14_311': ('Asama Shrine / School Entrance Ceremony', '浅間神社 等部入学式'),
+    'ev16_203_02': ('Inari SANCT / Musashi Live Transmission / chat log', '稲荷SANCT 武蔵内実況通神'),
+    'ev16_322': ('Inari SANCT / Approved', '稲荷SANCT 承認'),
+    'ev19_185': ('Under Treatment', '治療中'),
+    'ev23_216_01': ('Purification Ward / Smite Evil / Asama Shrine', '禊祓結界 破邪顕正 浅間神社'),
+    'ev08_084': ('Transmitting', '通神中'),
+    'ev08_093': ('How to Save Her / notes', '救う方法'),
+    'GGU_064_a': ("Kitano Tenmangu / Release Musashi's tow-belt link? / Approved",
+                  '北野天満宮 武蔵牽引帯接続を解除しますか。 承認'),
+    'GGU_099_a': ('Receiving Audio', '音声受信中'),
+    'GGU_104_a': ('Recommended!! Ley line travel is just what we advise!!', 'オススメ!! 地脈間移動をお薦め致します!!'),
+    'GGU_200_a': ('Transmitting', '通神中'),
+    'thumbnail.GGU_999_a': ('MEMORIES', '回想画像'),
+    'BG03_221': ('1638 For the repose of the girl Horizon A. All the people of Musashi',
+                 '一六三八年 少女ホライゾン・Aの冥福を祈って 武蔵住人一同'),
+}
+
+
+def build(row):
+    orig = np.array(gfx.original(row))
+    h, w = orig.shape[:2]
+    rgb = orig[:, :, :3].copy()
+    fn = globals()[row['row'].replace('-', '_').replace('.', '_')]
+    if row['row'].startswith('thumbnail'):
+        rects, work = None, rgb.copy()
+        rects = fn(work)
+    else:
+        work, rects = rgb.copy(), []
+        for kind, op in fn():
+            if kind == 'erase':
+                do_erase(work, rgb if op['fill'] is None else work, op)
+                rects.append(bbox(op['poly'], 0, w, h))
+            else:
+                do_text(work, rgb, op)
+                rects.append(bbox(op['quad'], 4, w, h))
+    out = orig.copy()
+    for x, y, rw, rh in rects:
+        out[y:y + rh, x:x + rw, :3] = work[y:y + rh, x:x + rw]
+    path = ROOT / row['png']
+    path.parent.mkdir(parents=True, exist_ok=True)
+    Image.fromarray(out).save(path)
+    return rects
+
+
+def main():
+    wanted = sys.argv[1:]
+    rows = {r['row']: r for r in gfx.rows() if r['group'] == 'cgs' and r['row'] in NOTES}
+    lines = []
+    for name, (en, jp) in NOTES.items():
+        if wanted and name not in wanted:
+            old = (ROOT / 'gfx/cgs.tsv').read_text(encoding='utf-8').splitlines()
+            lines += [x for x in old if x.split('\t')[0] == rows[name]['texture']]
+            continue
+        rects = build(rows[name])
+        lines.append('\t'.join([rows[name]['texture'], ' '.join('%d,%d,%d,%d' % r for r in rects), en, jp]))
+    (ROOT / 'gfx/cgs.tsv').write_text('\n'.join(lines) + '\n', encoding='utf-8', newline='\n')
+
+
+if __name__ == '__main__':
+    main()

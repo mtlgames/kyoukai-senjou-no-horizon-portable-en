@@ -198,7 +198,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Terms: story (advisory)
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| ──以上 | That is all. | | automaton closing formula; two em-dashes before it become "...That is all." per style sheet | |
+| ──以上 | --That is all. | | automaton closing formula, on every line that has it and no other | |
 | Jud. | Jud. | | Latin in the script; affirmative of the Far East; keep the period | |
 | 術式 | spell | | fixed; 防護術式 = protection spell | |
 | 判断出来ます | I can judge that | | automaton formula; keep the word "judge" in every line | |
@@ -528,7 +528,10 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 称号 | title | | 勇者 Hero, 快男児 Gallant, 猛者 Veteran, 益荒男 Stalwart | |
 | 周目 | playthrough | | 2周目 = second playthrough | |
 | 戻る | Back | |  | |
-| 所持品 | Belongings | |  | |
+| 所持品 | Inventory | | same word on the drawn banner | Belongings |
+| ミッション派遣 | Mission Dispatch | |  | |
+| 本日の収支報告 | Today's Finances | |  | |
+| 本日の活動 | Today's Activities | |  | |
 | 食堂 | Cafeteria | | also spaced 食　堂 | |
 | 生徒会室 | Student Council Room | |  | |
 | パーティー編成 | Party Formation | | パーティー = party | |
@@ -586,6 +589,61 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | …の身だしなみ | ... Attire | | Style Change item; Shrine Maiden Attire is 20 letters, one over | |
 | …DX / …ＤＸ | ... Deluxe | | consumable tier 2 | |
 | 聖術符(…) | ... Holy Charm | | Catholic Holy Charm 19; Protestant Holy Charm 21, two over | |
+
+## Terms: from the script batches (advisory)
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| 臨時副長 | acting Vice Chancellor | | |  |
+| ストライクフォーサー | Strike Forcer | | |  |
+| 陸上部 | Track Club | | |  |
+| 八艘 | Eight-Boat Leap | | |  |
+| 天恵契約 | godsend contract | | |  |
+| 射殺巫女 | shoot-to-kill shrine maiden | | |  |
+| 白砂代座 | White Sand Pedestal | | |  |
+| ハワード卿 | Lord Howard | | |  |
+| ドレイク閣下 | Lord Drake | | |  |
+| 部活横町 | Club Alley | | |  |
+| 同好会 | hobby circle | | |  |
+| 会計補佐 | Treasurer's Aide | | |  |
+| 記録確認 | record check | | |  |
+| 学食 | cafeteria | | |  |
+| 対霊術式 | anti-ghost spell | | |  |
+| 第一班 | 1st Squad | | |  |
+| 四聖 | Four Sacred Beasts | | |  |
+| クアトロクルス | Cuatro Cruz | | |  |
+| 個人評価 | individual standing | | |  |
+| グレートアポカリプス | Great Apocalypse | | |  |
+| 石玉 | stone orb | | |  |
+| バトリング | Battling | | |  |
+| 全部入り | The Works | | |  |
+| 船舶部 | Ship Division | | |  |
+| 水泳部 | Swimming Club | | |  |
+| 勝利条件 | Victory condition | | |  |
+| 指揮官室 | commander's room | | |  |
+| 武蔵ルール | 'Musashi Rules' | | |  |
+| 強化機殻 | enhanced shell | | |  |
+| 二律空間 | binary space | | |  |
+| 極東魔女隊 | Far Eastern Witch Corps | | |  |
+| 超祝福艦隊 | Supremely Blessed Fleet | | |  |
+| カガ・ミリオネンガイスト | Kaga Millionen Geist | | |  |
+| 神州 | Divine States | | |  |
+| 重奏統合争乱 | Harmonic Unification War | | |  |
+| 総艦長 | Captain General | | |  |
+| 流体駆動器 | ether drive | | |  |
+| ステルス防護障壁 | stealth barrier | | |  |
+| 魔術都市 | city of magic | | |  |
+| ボスオンパ | boss parade | | |  |
+| 従士隊 | the squires | | |  |
+| 女王の盾符 | the Queen's Trumps | | |  |
+| 副団長 | Vice Commander | | |  |
+| 機竜 | mechanical dragon | | |  |
+| 『神速』 | 'Godspeed' | | |  |
+| 居留地 | settlement | | |  |
+| 新名古屋城教導院 | New Nagoya Castle Academy | | |  |
+| 睡蓮 | lotus | | |  |
+| ぬるはちっ | Nuruhachi! | | |  |
+| 結べ、蜻蛉切 | Bind, Tonbokiri | | |  |
+| 通りませ | Pass through, pass. What narrow way is this? The way to Tenjin. (Horizon's song, same words every time) | | |  |
 
 ## Rank families
 Rank words in prose and on their own: 下位 Low, 中位 Middle, 上位 High, 最上位 Top. At the end of a gear or skill name

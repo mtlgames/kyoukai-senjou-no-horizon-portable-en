@@ -5,7 +5,9 @@ pinned by tools/extract.py check, so keys don't move). `refs` lists every (file,
 """
 import hashlib
 import json
+import os
 import re
+import time
 from collections import defaultdict
 from functools import lru_cache
 from pathlib import Path
@@ -34,8 +36,9 @@ def files():
 
 def plan():
     """[[key, layouts, literal, speakers, [[file, row index], ..]], ..] and {scene file: [key, ..]} in playing order."""
-    stamp = hashlib.sha1(b''.join((ROOT / 'tools' / f).read_bytes() for f in
-                                  ('marker.py', 'scenes.py', 'tltext.py', 'textformats.py'))).hexdigest()
+    # Raise the number when the grouping below changes. Keys in work/tl batches depend on it.
+    stamp = hashlib.sha1(b'plan 1' + b''.join((ROOT / 'tools' / f).read_bytes() for f in
+                                              ('marker.py', 'scenes.py', 'textformats.py'))).hexdigest()
     if CACHE.exists():
         saved = json.loads(CACHE.read_text(encoding='utf8'))
         if saved['stamp'] == stamp:
@@ -70,9 +73,7 @@ def plan():
         order[name] = list(dict.fromkeys(first + list(keys.values())))
     result = {'stamp': stamp, 'entries': list(entries.values()), 'order': {k: v for k, v in order.items() if v}}
     CACHE.parent.mkdir(parents=True, exist_ok=True)
-    part = CACHE.with_suffix(f'.{hashlib.sha1(str(id(result)).encode()).hexdigest()[:8]}.part')
-    part.write_text(json.dumps(result, ensure_ascii=False), encoding='utf8')
-    part.replace(CACHE)
+    replace(CACHE, json.dumps(result, ensure_ascii=False))
     return result
 
 
@@ -204,5 +205,18 @@ def write(new):
         for n, value in edits:
             changed += doc['strings'][n]['en'] != value
             doc['strings'][n]['en'] = value
-        (SCRIPT / name).write_text(json.dumps(doc, ensure_ascii=False, indent=1) + '\n', encoding='utf8', newline='\n')
+        replace(SCRIPT / name, json.dumps(doc, ensure_ascii=False, indent=1) + '\n')
     return changed
+
+
+def replace(path, text):
+    """Whole-file swap: translators' checks read these files while others are merged."""
+    part = path.with_name(f'{path.name}.{os.getpid()}.part')
+    part.write_text(text, encoding='utf8', newline='\n')
+    for attempt in range(40):  # Windows refuses the swap while a reader has the file open
+        try:
+            return part.replace(path)
+        except PermissionError:
+            time.sleep(0.1)
+    part.unlink()
+    raise PermissionError(path)

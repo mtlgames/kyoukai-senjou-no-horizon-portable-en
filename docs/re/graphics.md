@@ -7,58 +7,124 @@
 - **PSB** (M2 motion, version 2, header not encrypted): UI screens and effects. `tools/psb.py` reads the tree and the
   textures (verified by eye): CI4/CI8 with an RGBA palette resource, PSP swizzle (16 B x 8 rows), trailing empty
   blocks not stored.
+- **Battle plates**, 512x320, two stored forms of the same two sheets: `DATA03/ssn_01.gim`, `spn_01.gim` (idx8,
+  linear; high nibble is 15 everywhere, the low nibble is the glyph coverage, the embedded palette renders solid white)
+  and `DATA04/ssn_01.bco`, `spn_01.bco` (`BCO `, u32 width, height, 16-byte header, 16 RGBA entries, then linear 4bpp,
+  low nibble first; matches the GIM mask to 4/255 on average). Which the game loads is unverified: redraw both.
 - **TEM** (DATA06, dialogue portraits, holds TIM2): character art, no text seen (not decoded; phase-8 tour confirms).
 - **PMF** movies (DATA09/10): not surveyed for burned-in text yet; check the opening in phase 8.
 
-## Rows (all to be redrawn in English unless marked)
+## Pipeline
 
-| Texture | Japanese text | Screen |
+`tools/gfx.py` (`decode`, `encode`, `members`, `check`; texture-id syntax in its docstring). State per row:
+`gfx/rows.tsv`; strings and redraw rects: `gfx/<group>.tsv`; group split: `work/gfx/<group>.txt`; agent brief:
+`docs/graphics-brief.md`. Ids below are relative to `work/unpacked`. Identical copies of a texture under other names
+or archives are found and written by `members` (one row per distinct texture).
+
+## Rows
+
+`check` reads the first column (texture ids) and whether the last column starts with `keep`.
+
+### UI
+
+| Texture | Japanese text | Screen / verdict |
 |---|---|---|
-| DATA04 `logo1.gim` | ご注意 piracy notice | boot |
-| DATA04 `logo6.gim` | ご注意 trial-version notice | trial build only (likely unused) |
-| DATA04 `loading.psb` loading_part | ただいま読み込み中です | loading ticker |
-| DATA04 `title.psb` title_01 | logo 境界線上のホライゾン, copyright line | title: logo kept (official English already on it, D5/D9); copyright line kept |
-| DATA04 `gameover.psb` | 航行継続不能 (beside GAME OVER) | game over |
-| DATA04 `keyguide.psb` | システム, 一括鑑定, 選択, 情報切替, 追加操作, 決定, 対面切替, ソート, 戻る, メニュー消去, 詳細, 外す, 編成 | button guides |
-| DATA04 `system.psb` keyguide | 補助メニュー, 行動開始, メニュー消去, 選択, 決定, 戻る, 詳細, お店 | button guides |
-| DATA04 `system.psb` system_test | skill tabs, 決定, 技能, 任務, job names, place names, 空, etc. | menus |
-| DATA04 `maincmd.psb` UI_status | stat labels (攻撃力, 防御力, 消費MP, 回数制限, 効果時間, フェイズ, ページ, 用途, 対象, 射程, 発動, 種別, 回復, 枠) | status |
-| DATA04 `maincmd.psb` calender | 停泊期間:残り, 航行中, place names, 月, 日 | calendar |
-| DATA04 `maincmd.psb` option_menu | option labels (メッセージスキップ, 速度, 初期設定に戻す ...) | options |
-| DATA04 `map.psb` map_part01 | 種子島, 三河, 安芸, 堺, 下関, 英国, 平戸, 讃岐 | world map |
-| DATA04 `top_BN.psb` TBN_00-37 | screen-title banners (ミッション選択, パーティー編成, 獲得武器一覧, セーブ, ロード ...) | menu headers |
-| DATA04 `eventcard_*.psb` event_font | 扉発見！, 宝物入手！, 宝箱発見！, 力場の障壁！, 泉発見！, スイッチ発見！, 罠の気配！ | dungeon events |
-| DATA04 `eventcard_force.psb` card_1 | 障壁 | dungeon events |
-| DATA04 `menuicon.pak`/`parts.pak` `ICset.gim`, `tagset.gim` | job/type icons with kanji (学 遊 白 黒 ... 戦 交 採 複), 汎用 メイン サブ, 派遣中, 受理, 執行中 | menus |
-| DATA04 `fieldtag.gim` | 27 place tags (会議場, 平原, 森林, ...) | battle/mission |
-| DATA04 `room_01.gim` | 戦 交 採 泉 扉 罠 宝 空 | dungeon map |
-| DATA03 `battle1.gim` | 攻, 防 | battle HUD |
-| DATA03 `ssn_01.gim`, `spn_01.gim` | vertical names including 振る, 反論, 突く, 熱意 | battle skill cards, 512×320 each. Run `python -X utf8 tools/plate_scan.py`. The embedded palette renders solid white. Text is in the low nibble of each index. Preserve the high nibble. |
-| DATA01 `external.pak` `gin.gim` | 間 (single glyph) | unknown |
-| Locate in UI assets or drawing code | 是 and 非 | tutorial confirmation, still present in marker/tutorial/skip.png |
-| Locate in UI assets or drawing code | 男 and 女 | profile badge, inspect marker/info/profile.png and distinguish from CSVB gender keys |
+| `DATA04/logo1.gim` | ご注意 piracy notice | boot |
+| `DATA04/logo6.gim` | ご注意 trial-version notice | keep (trial build only, unused) |
+| `DATA04/loading.psb:loading_part` | ただいま読み込み中です (NOW LOADING beside it) | loading ticker |
+| `DATA04/title.psb:title_01` | logo 境界線上のホライゾン, copyright line | keep (logo D5/D9; copyright line) |
+| `DATA04/gameover.psb:gameover_01` | 航行継続不能 (beside GAME OVER; halves stored upside down) | game over |
+| `DATA04/keyguide.psb:keyguide` | システム, 一括鑑定, 選択, 情報切替, 追加操作, 決定, 対面切替, ソート, 戻る, メニュー消去, 詳細, 外す, 編成 | button guides |
+| `DATA04/system.psb:keyguide` | 補助メニュー, 行動開始, メニュー消去, 選択, 決定, 戻る, 詳細, お店 | button guides |
+| `DATA04/system.psb:system_test` | すべて, アクティブスキル, パッシブスキル, リーダー変更, パーティ解散, 会議場 機関部 輸送区 and other place tags, 決定, 技能, 任務, job names, お任せ, セット, スキル, 全解除, 難度, 内容, 未完, 種類, 受諾, 場所, 戦闘 交渉 採取, 戦 交 採 泉 扉 罠 宝, 空, 続, 了 | menus |
+| `DATA04/maincmd.pak.d/maincmd.psb:UI_status` | 攻撃力, 防御力, 消費MP, 回数制限, フェイズ, 効果時間, 攻撃回数, ページ, 系, 用途, 対象, 射程, 発動, 種別, 回復, 枠 | status |
+| `DATA04/maincmd.pak.d/maincmd.psb:calender` | 停泊期間:残り, 航行中, 英国 三河 安芸 平戸 下関 種子島 讃岐 堺, 月, 日 | calendar |
+| `DATA04/maincmd.pak.d/maincmd.psb:option_menu` | バストアップ表示, メッセージスキップ, 全体パート, キャラ別VOICE, メッセージ速度, 初期設定に戻す, ADVパート, 戦闘パート, エフェクト表示 (SOUND-, BGM, VOICE, SE are Latin) | options |
+| `DATA04/councilmap.pak.d/map.psb:map_part01` | 種子島, 三河, 安芸, 堺, 下関, 英国, 平戸, 讃岐 | world map |
+| `DATA04/signframe.psb:signframe` | 是, 非 | confirmation dialogs |
+| `DATA04/menuicon.pak.d/ICset.gim` | 学 遊 白 黒 巫 錬 騎 格 侍 忍 工, 戦 交 採 複, 汎用 メイン サブ ダン 究ダ ボス 名 順, 男 女, 究ボ 解説, 派遣中 待機中 受理 執行中 | menu icons, profile badge |
+| `DATA04/parts.pak.d/ICset.gim` | same, but 究極 特究 修練 in place of ダン 究ダ ボス 究ボ 解説 | menu icons |
+| `DATA04/menuicon.pak.d/tagset.gim` `DATA04/parts.pak.d/tagset.gim` | none (colour frames; the kanji are in ICset) | keep (no text) |
+| `DATA04/menuicon.pak.d/fieldtag.gim` `DATA04/parts.pak.d/fieldtag.gim` | 27 place tags (会議場, 平原, 森林, ...) | battle/mission |
+| `DATA04/mission.pak.d/room_01.gim` `DATA04/mission.pak.d/room_01LO.gim` | ? 戦 交 採 泉 扉 罠 宝 空 | dungeon map |
+| `DATA03/battle1.gim` `DATA03/graphic.pak.d/battle1.gim` | 攻, 防 (ATK/DEF printed under them) | battle HUD |
+| `DATA03/ssn_01.gim:lo` `DATA04/ssn_01.bco` | about 200 vertical skill names (艦砲射撃, 突く, 熱意, ...) | battle skill cards |
+| `DATA03/spn_01.gim:lo` `DATA04/spn_01.bco` | about 200 vertical character skill and combo names | battle skill cards |
+| `DATA01/external.pak.d/gin.gim` | 誾, the external character for 立花・誾 (not a JIS X 0208 kanji) | keep (unused once the name is romanised) |
+
+### Screen banners and headers
+
+| Texture | Japanese text | Screen / verdict |
+|---|---|---|
+| `DATA04/top_BN.psb:TBN_00` | none (corner ornament) | keep (no text) |
+| `DATA04/top_BN.psb:TBN_01` `DATA04/top_BN.psb:TBN_02` `DATA04/top_BN.psb:TBN_03` `DATA04/top_BN.psb:TBN_04` `DATA04/top_BN.psb:TBN_05` `DATA04/top_BN.psb:TBN_06` `DATA04/top_BN.psb:TBN_07` `DATA04/top_BN.psb:TBN_08` `DATA04/top_BN.psb:TBN_09` `DATA04/top_BN.psb:TBN_10` `DATA04/top_BN.psb:TBN_11` `DATA04/top_BN.psb:TBN_12` `DATA04/top_BN.psb:TBN_13` `DATA04/top_BN.psb:TBN_14` `DATA04/top_BN.psb:TBN_15` `DATA04/top_BN.psb:TBN_16` `DATA04/top_BN.psb:TBN_17` `DATA04/top_BN.psb:TBN_18` `DATA04/top_BN.psb:TBN_19` `DATA04/top_BN.psb:TBN_20` `DATA04/top_BN.psb:TBN_21` `DATA04/top_BN.psb:TBN_22` `DATA04/top_BN.psb:TBN_23` `DATA04/top_BN.psb:TBN_24` `DATA04/top_BN.psb:TBN_25` `DATA04/top_BN.psb:TBN_26` `DATA04/top_BN.psb:TBN_27` `DATA04/top_BN.psb:TBN_28` `DATA04/top_BN.psb:TBN_29` `DATA04/top_BN.psb:TBN_30` `DATA04/top_BN.psb:TBN_31` `DATA04/top_BN.psb:TBN_32` `DATA04/top_BN.psb:TBN_33` `DATA04/top_BN.psb:TBN_34` `DATA04/top_BN.psb:TBN_35` `DATA04/top_BN.psb:TBN_36` `DATA04/top_BN.psb:TBN_37` | screen titles, one per texture (strings in `gfx/banners.tsv`) | menu headers |
+| `DATA05/bg_f000.psb:BGpart` | 栄光丸 (AFTERNOON MIKAWA already English) | location header |
+| `DATA05/bg_f001.psb:BGpart` | 教導院 | location header |
+| `DATA05/bg_f002.psb:BGpart` | ミッション選択 | screen header |
+| `DATA05/bg_f003.psb:BGpart` `DATA05/bga_00_00_00.psb:BGpart` | ミッション進行中 | screen header |
+| `DATA05/bg_f004.psb:BGpart` | キャラクター詳細 | screen header |
+| `DATA05/bg_f005.psb:BGpart` | 装備スキルセット | screen header |
+| `DATA05/bg_f006.psb:BGpart` | リーダー室 | location header |
+| `DATA05/bg_f007.psb:BGpart` | 審問艦 | location header |
+| `DATA05/ev01.psb:BGpart` | 本日の活動, 本日の活動2, 3, 4 | screen header |
+
+### Tutorial slides (screenshots with text burned in)
+
+| Texture | Japanese text | Screen / verdict |
+|---|---|---|
+| `DATA05/ev01.psb:bg` | mission screen: コボルドナイトへのお仕置き, 綺麗どころと汚れ系, 洞窟, 戦, 汎 | tutorial |
+| `DATA05/ev02.psb:bg` | これがスキル, 選んで決定！, skill names on the cards | tutorial |
+| `DATA05/ev04.psb:bg` | battle screen: 物理防御, 射撃・弓 | tutorial |
+| `DATA05/ev05.psb:bg` | ここが０になったらミッション失敗！ (and battle plates) | tutorial |
+| `DATA05/ev06.psb:bg` | ここが１０になる前にカタをつけよう！ (and battle plates) | tutorial |
+| `DATA05/ev03.psb:bg` | release advert: date, price, publisher | keep (trial-version advert; unused in retail is unverified) |
+
+### Event-card text
+
+| Texture | Japanese text | Screen / verdict |
+|---|---|---|
+| `DATA04/eventcard.pak.d/eventcard_door.psb:event_font` | 扉発見！ | dungeon event |
+| `DATA04/eventcard.pak.d/eventcard_drop.psb:event_font_01` | 宝物入手！, 宝箱発見！ | dungeon event |
+| `DATA04/eventcard.pak.d/eventcard_force.psb:event_font` | 力場の障壁！ | dungeon event |
+| `DATA04/eventcard_oasis.psb:event_font_02` | 泉発見！ | dungeon event |
+| `DATA04/eventcard.pak.d/eventcard_switch.psb:event_font` | スイッチ発見！ | dungeon event |
+| `DATA04/eventcard.pak.d/eventcard_trap.psb:event_font` | 罠の気配！ | dungeon event |
+| `DATA04/eventcard.pak.d/eventcard_force.psb:card_1_神術` | 障壁 on the barrier signs (card_2 reads "Barriere" in German) | dungeon event |
 
 ## Pictures with text (DATA05 CGs and backgrounds; D10)
 
-Found by OCR plus a contact-sheet sweep of 976 textures; readings are rough, zoom before redrawing. Costume variants
-(`a`-`j`) of a listed CG carry the same text. Titles and messages are redrawn; scenery lettering stays.
+Found by OCR plus a contact-sheet sweep of 976 textures; the listed ones were then viewed and zoomed. Titles and
+messages are redrawn; scenery lettering stays. Gallery thumbnails of these CGs (`DATA04/thumbnail.pak.d`, 96x54) are
+illegible and stay.
 
-| Texture | Text | Kind |
+| Texture | Text | Verdict |
 |---|---|---|
-| `ev13_121`, `ev13_142-03` | 第3セイフティ解除 "魂の起動" | sign-frame message: redraw |
-| `ev14_311` | 浅間神社 ... 情報 | sign-frame: redraw |
-| `ev16_203_02` | 稲荷SANCT chat log | sign-frame: redraw if legible |
-| `ev16_322` | ○○承認 | approval cards: redraw |
-| `ev19_185` | 治療中 | status frame: redraw |
-| `ev23_216_01` | warning labels | sign-frame: redraw if legible |
-| `ev08_084` | 通神中 | status: redraw |
-| `GGU_064_a`, `GGU_099_a`, `GGU_104_a`, `GGU_200_a` | 承認, voice-change panel, オススメ!!, 中継 | sign-frames: redraw |
-| `GGU_999_a` (DATA04 thumbnail) | 回想画像 EVENT CG | placeholder card: redraw |
-| `BG03_221` | memorial-stone inscription | readable plot caption: redraw |
-| `GGU_053_a`, `ev25_130_02`, `BG09_108`, `ev10_356`, `GGU_185_a` | spell rings, partial glyphs | check when zoomed, keep if decorative |
-| `ev08_093`, `BG22_098` | handwriting, map notes | keep (illegible) |
-| `BG19_154_BG1`, `GGU_154_a`, `GGU_176_a`, `ev12_166`, street signs | 浅間神社, 多摩, shop signs | keep (scenery) |
-| `GGU_208_a`, `GGU_210_a` | title logo | keep (D9) |
-| `ev18_116_02` | 英国 on a seal | keep |
+| `DATA05/ev13_121.gim` | ホライゾン様 第3セイフティ解除 "魂の起動" お願い致します | redraw |
+| `DATA05/ev13_142-03.gim` | several tilted sign-frame panels (セイフティ, 魂の起動, weapon status) | redraw what reads |
+| `DATA05/ev14_311.gim` | 浅間神社 title, 刑 emblem, a red alert line on the screen | redraw |
+| `DATA05/ev16_203_02.gim` | 稲荷SANCT chat log 武蔵内実況通神 (legible) | redraw |
+| `DATA05/ev16_322.gim` | 承認 card (the other card is already mirrored アプリョウ-style lettering) | redraw |
+| `DATA05/ev19_185.gim` | 治療中 on the four sides of the frame | redraw |
+| `DATA05/ev23_216_01.gim` | warning banners beside the bombs, partly mirrored | redraw what reads |
+| `DATA05/ev08_084.gim` | 通神中 | redraw |
+| `DATA05/ev08_093.gim` | handwritten sheet, heading "…う方法" and lines below (legible; earlier survey said not) | redraw |
+| `DATA05/GGU_064_a.gim` | 承認 on the yellow panel, upside down to the viewer | redraw |
+| `DATA05/GGU_099_a.gim` | 音声受神中, written right to left as seen (earlier: "voice change") | redraw |
+| `DATA05/GGU_104_a.gim` | オススメ!! 地脈間移動をお薦め致します!! | redraw |
+| `DATA05/GGU_200_a.gim` | 通神中 on the held panels (earlier: 中継) | redraw |
+| `DATA04/thumbnail.pak.d/GGU_999_a.gim` | 回想画像 / EVENT CG placeholder card | redraw |
+| `DATA05/BG03_221.gim` | 一六三八年 少女ホライゾン・Aの冥福を祈って 武蔵住人一同 | redraw |
+| `DATA05/GGU_053_a.gim` `DATA05/ev25_130_02.gim` | spell-chant rings (祓へ給へ ... style) | keep (decorative) |
+| `DATA05/BG09_108.gim` | edge of a spell ring, partial glyphs | keep (decorative) |
+| `DATA05/ev10_356.gim` | none readable (video frames) | keep (no text) |
+| `DATA05/GGU_185_a.gim` | tilted, blurred panel | keep (illegible) |
+| `DATA05/BG22_098.gim` | pencil map notes | keep (illegible) |
+| `DATA05/BG19_154_BG1.gim` `DATA05/GGU_154_a.gim` `DATA05/GGU_176_a.gim` `DATA05/ev12_166.gim` | 浅間神社, 多摩, shop and street signs | keep (scenery) |
+| `DATA05/GGU_208_a.gim` `DATA05/GGU_210_a.gim` | title logo | keep (D9) |
+| `DATA05/ev18_116_02.gim` | 英国 on a seal | keep (scenery, D10) |
 
-Already English: `side_bn.psb` (place and time banners), `mission_eff_*` (COMPLETE/FAILED/RESULT), `damage.gim`.
+Already English, not rows: `side_bn.psb` (place, time and name banners; DATA04 and DATA05), `mission_eff_*`
+(COMPLETE/FAILED/RESULT), `damage.gim`, `maincmd.psb` UI_main and ship, `skill_plt.gim`, `logo2`-`logo5`,
+`DATA01/savedata_*.png` (title logo, SAVE DATA / SYSTEM DATA).
+Checked and textless: DATA03 effect PSBs and `TURN.psb`, weapon PSBs and icons, `emblem.gim`, `missionBG_*`,
+`gin.gim` aside `external.pak`.
