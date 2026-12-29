@@ -54,3 +54,4 @@ gate	px	312	work/qa/p7/popup/sheet.png	Shared popup (0x1586c) in mode 0: gate fr
 gate-ask	px	312	work/qa/p7/popup/sheet.png	The same popup with the Yes and No buttons: text from y144.	7	0
 council-help	px	456	work/qa/p7/council/c2.png	Student council footer: x12, y228/242/256 (0xb47b0, 0xad7e8). Panel y224..271.	3	0
 recipe	px	154	work/qa/marker/items/itemdetail.png	Material lists of the synthesis popup, not seen on screen: read from the code (0x65ffc, 0x66240): size 12, popup x+4, blocks 40 px apart.	3	0
+log	px	448	work/qa/menus/tutorial_a018.png	Mission log (0x11add0): x12 to the scroll bar at x457, one 14 px row per entry, newest at y250.	1	0

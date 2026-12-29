@@ -32,8 +32,12 @@ real hardware.
 
 - Hook on `0x18ec68`: for a site in `SITES` and an all-ASCII string wider than its cell,
   `size.x *= max(0.42, cell / width)` (widest line). Centred sites also move right by half of what was saved.
-- `0x1a6ddc` returns `round(width / full cell)`, so centred lists use the real width (at most size / 4 off).
-- Code in `0x1894f4..0x189ad0` (unreferenced functions, no relocation inside). Position independent.
+- `0x1a6ddc` returns `round(width / full cell)`, so centred lists use the real width; the hook corrects what the rounding leaves.
+- Code in `0x1894f4..0x189ad0`, the `SITES` table in `0x2505e0..0x250d44` (unreferenced functions, no relocation inside).
+  Position independent.
+- The alchemy room's gear list and orb list are one call (`0x60ed4`, x 70). Their object (`0x24c` of the caller's frame) has the
+  tab at +0xd8: 2 = orbs. There only 64 px are free before the icons, so the hook ends the list's own copy of the name before
+  " Enhancement Orb".
 
 ## Boxes
 
@@ -73,13 +77,19 @@ the marker image. "site" = draw call identified, squeeze not seen there. "guess"
 | skill-use (centred by the caller) | 96 | 12 | `0x20dfc`, cells 1, 3, 6 | seen |
 | skill-value (centred by the caller) | 58 | 12 | `0x20dfc`, cells 2, 4, 5, 7, 8 | seen |
 | prompt | 170 | 14 | `0x5e4e8`, `0x16dfe8`, `0x1422bc`, `0x17ad0` x 4 | site |
-| style | 54 | 14 | `0x84434`, `0x84684` | English |
+| style | 48 | 14 | `0x84434`, `0x84684` | seen |
 | personal | 112 | 14 | `0x81834` | English |
 | slot-help (council footer, 3 lines) | 456 | 14 | `0x17ad0`, x 12 | SITE_CREW |
-| crew assignment bonus label | 72 | 14 | `0xb0aac`, x 374 | SITE_CREW |
+| crew assignment bonus label | 62 | 14 | `0xb0aac`, x 374 | seen |
+| frame list | 136 | 12 | `0xb0aac`, x 24; name under it 164, `0x17ad0`, x 40 | seen |
+| cafeteria: command, name | 112, 80 | 14, 12 | `0xbf26c`, x 30, x 62 | seen |
+| alchemy room: command, recipe, gear, alchemist | 112, 188, 146, 80 | 14, 12 | `0x60ed4`, x 30, 51, 70, 71 | seen |
+| alchemy room: orb popup heading, abilities; recipe heading | 134, 102; 210 | 12 | `0x65100`, `0x65ba8`; `0x17ad0`, x 48 | seen |
+| inventory (shop, selling) | 150 | 12 | `0xedeec`, x 56 | seen |
+| prompt at the top right (alchemist, donation) | 164 | 14 | `0x17ad0`, x 308 | seen |
 | frame name over the crew assignment | 150 | 14 | `0x17ad0`, x 10 | SITE_CREW |
 | ship-type | 144 | 10 | `0x17ad0`, x 304 | site |
-| frame (and the name above it) | 140 | 12 | `0x17ad0`, x 314 | site |
+| frame (and the name above it) | 136 | 12 | `0x17ad0`, x 314 | site |
 | label, material, quantity | 170 | 14 | `0xeb91c` | guess (limit) |
 | label: 強化玉の属性 over the attribute tags of the orb popup (function `0x64be8`; popup x + 4, tags end at x + 158) | 154 | 12 | `0x65734` | read from the code |
 | save, save-place, save-slot | not patchable: the firmware's save dialog draws them | | | - |

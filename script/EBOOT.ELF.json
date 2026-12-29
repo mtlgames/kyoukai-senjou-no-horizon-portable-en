@@ -11486,7 +11486,7 @@
     3536756
    ],
    "jp": "資源最大量",
-   "en": "Maximum Resources",
+   "en": "Max Resources",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -12236,7 +12236,7 @@
     ]
    ],
    "jp": "●武蔵復旧工事依頼\n\n工賃として%lldYen掛かりますが\n武蔵を修理しますか？",
-   "en": "●Musashi Repair Order\n\nLabor will cost %lldYen.\nRepair the Musashi?",
+   "en": "●Musashi Repair Order\n\nLabor will cost %lld Yen.\nRepair the Musashi?",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -12479,7 +12479,7 @@
     ]
    ],
    "jp": "昇段者全員",
-   "en": "All Eligible Characters",
+   "en": "All Eligible",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -12539,7 +12539,7 @@
     ]
    ],
    "jp": "寄付者：%s　金額：%lldYen\n上記の金額を寄付しますがよろしいですか？",
-   "en": "Donor: %s Amount:\n%lldYen Donate the amount above?",
+   "en": "Donor: %s\nDonate %lld Yen?",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -12869,7 +12869,7 @@
     ]
    ],
    "jp": "スタイルスキル\n",
-   "en": "Style Skill\n",
+   "en": "New Style Skill:\n",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -12884,7 +12884,7 @@
     ]
    ],
    "jp": "【%s】を\n獲得した！\n",
-   "en": "%s\ngained!\n",
+   "en": "%s\n",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -16587,7 +16587,7 @@
     ]
    ],
    "jp": "武蔵・俗称",
-   "en": "Musashi Nicknames",
+   "en": "Nicknames",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -16741,7 +16741,7 @@
     ]
    ],
    "jp": "ミッションで戦闘不能になった人全員を治療します。\nTotal治療費：%lldYen",
-   "en": "Treat everyone Knocked Out on missions.\nTotal cost: %lldYen",
+   "en": "Treat everyone Knocked Out on missions.\nTotal cost: %lld Yen",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -16816,7 +16816,7 @@
     ]
    ],
    "jp": "%sですね。\n治療費が%lldYenになります。",
-   "en": "%s, right?\nTreatment will cost %lldYen.",
+   "en": "%s, right?\nTreatment will cost %lld Yen.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -16846,7 +16846,7 @@
     ]
    ],
    "jp": "治療費として%lldyen掛かりますが\nよろしいですか？",
-   "en": "Treatment will cost %lldYen.\nIs that all right?",
+   "en": "Treatment will cost %lld Yen.\nIs that all right?",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -16861,7 +16861,7 @@
     ]
    ],
    "jp": "寄付者：%s\n金額：%lldYen\n上記の金額を寄付しますがよろしいですか？",
-   "en": "Donor: %s\nAmount: %lldYen\nDonate the amount above?",
+   "en": "Donor: %s\nAmount: %lld Yen\nDonate the amount above?",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18025,7 +18025,7 @@
     ]
    ],
    "jp": "%sは敵と遭遇。戦闘に突入した！",
-   "en": "%s ran into foes.\nThe battle began!",
+   "en": "%s ran into foes. The battle began!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18070,7 +18070,7 @@
     ]
    ],
    "jp": "%sは目的の狼を%d匹狩った！（目標達成！）",
-   "en": "%s hunted %d of the\ntarget wolves! (Goal reached!)",
+   "en": "%s hunted %d of the target wolves! (Goal reached!)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18085,7 +18085,7 @@
     ]
    ],
    "jp": "%sは目的の狼を%d匹狩った！（目標達成済みです）",
-   "en": "%s hunted %d of the\ntarget wolves! (Goal already reached)",
+   "en": "%s hunted %d of the target wolves! (Goal already reached)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18100,7 +18100,7 @@
     ]
    ],
    "jp": "%sは目的の狼を%d匹狩った！（残り%d匹）",
-   "en": "%s hunted %d of the\ntarget wolves! (%d to go)",
+   "en": "%s hunted %d of the target wolves! (%d to go)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18175,7 +18175,7 @@
     ]
    ],
    "jp": "%sはHPとMPを回復した。",
-   "en": "%s\nrecovered HP and MP.",
+   "en": "%s recovered HP and MP.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18280,7 +18280,7 @@
     ]
    ],
    "jp": "%sのリーダースキル『総長』の効果が発動！",
-   "en": "%s's leader skill\n'Chancellor' took effect!",
+   "en": "%s's leader skill 'Chancellor' took effect!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18295,7 +18295,7 @@
     ]
    ],
    "jp": "%sのHPとMPが増加した！",
-   "en": "%s's HP\nand MP increased!",
+   "en": "%s's HP and MP increased!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18310,7 +18310,7 @@
     ]
    ],
    "jp": "%sのリーダースキル『副長』の効果が発動！",
-   "en": "%s's leader skill 'Vice\nChancellor' took effect!",
+   "en": "%s's leader skill 'Vice Chancellor' took effect!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18340,7 +18340,7 @@
     ]
    ],
    "jp": "%sのリーダースキル『副会長』の効果が発動！",
-   "en": "%s's leader skill 'Vice\nPresident' took effect!",
+   "en": "%s's leader skill 'Vice President' took effect!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18535,7 +18535,7 @@
     ]
    ],
    "jp": "%sは%sを%d個手に入れた！（目標達成！）",
-   "en": "%s got (goal!)\n%s x%d",
+   "en": "%s got %s x%d! (Goal reached!)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18550,7 +18550,7 @@
     ]
    ],
    "jp": "%sは%sを%d個手に入れた！（目標達成済みです）",
-   "en": "%s got (already met)\n%s x%d",
+   "en": "%s got %s x%d! (Goal already reached)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18565,7 +18565,7 @@
     ]
    ],
    "jp": "%sは%sを%d個手に入れた！（残り%d個）",
-   "en": "%s got\n%s x%d! (%d to go)",
+   "en": "%s got %s x%d! (%d to go)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18580,7 +18580,7 @@
     ]
    ],
    "jp": "%sは%sを%d個手に入れた！",
-   "en": "%s got\n%s x%d!",
+   "en": "%s got %s x%d!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18595,7 +18595,7 @@
     ]
    ],
    "jp": "%sは『迷子の仔猫』を無事保護した！",
-   "en": "%s safely rescued\nthe 'Lost Kitten'!",
+   "en": "%s safely rescued the 'Lost Kitten'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18610,7 +18610,7 @@
     ]
    ],
    "jp": "%sは『究極のスパイス』を獲得した！",
-   "en": "%s got the\n'Ultimate Spice'!",
+   "en": "%s got the 'Ultimate Spice'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18640,7 +18640,7 @@
     ]
    ],
    "jp": "%sは『極上のスパイス』を獲得した！",
-   "en": "%s got\nthe 'Superb Spice'!",
+   "en": "%s got the 'Superb Spice'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18670,7 +18670,7 @@
     ]
    ],
    "jp": "%sは『家出中の父親』の説得に成功した！",
-   "en": "%s persuaded the\n'Runaway Father'!",
+   "en": "%s persuaded the 'Runaway Father'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18685,7 +18685,7 @@
     ]
    ],
    "jp": "%sは『家出中の忍犬』を捕獲した！",
-   "en": "%s caught the\n'Runaway Ninja Dog'!",
+   "en": "%s caught the 'Runaway Ninja Dog'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18700,7 +18700,7 @@
     ]
    ],
    "jp": "%sは『地底湖の花』を獲得した！",
-   "en": "%s got the\n'Underground Lake Flower'!",
+   "en": "%s got the 'Underground Lake Flower'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18715,7 +18715,7 @@
     ]
    ],
    "jp": "%sは『長寿の秘薬の素』を獲得した！",
-   "en": "%s got the\n'Longevity Elixir Base'!",
+   "en": "%s got the 'Longevity Elixir Base'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18730,7 +18730,7 @@
     ]
    ],
    "jp": "%sは『麻酔草』を依頼人に手渡した！",
-   "en": "%s handed the\n'Anesthetic Herb' to the client!",
+   "en": "%s handed the 'Anesthetic Herb' to the client!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18745,7 +18745,7 @@
     ]
    ],
    "jp": "%sは『馬の薬』を依頼人に手渡した！",
-   "en": "%s handed the 'Horse\nMedicine' to the client!",
+   "en": "%s handed the 'Horse Medicine' to the client!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18760,7 +18760,7 @@
     ]
    ],
    "jp": "%sは任務を達成した！",
-   "en": "%s\ncompleted the mission!",
+   "en": "%s completed the mission!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18775,7 +18775,7 @@
     ]
    ],
    "jp": "%sはスイッチを無視し、先を急いだ。",
-   "en": "%s ignored the\nswitch and hurried on.",
+   "en": "%s ignored the switch and hurried on.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18814,7 +18814,7 @@
     ]
    ],
    "jp": "%sは扉を無視し、先を急いだ。",
-   "en": "%s ignored the\ndoor and hurried on.",
+   "en": "%s ignored the door and hurried on.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19042,7 +19042,7 @@
     ]
    ],
    "jp": "罠・地雷が発動！　しかしノーダメージで切り抜けた！",
-   "en": "Trap triggered: Landmine! But no\ndamage was taken!",
+   "en": "Trap triggered: Landmine! But no damage was taken!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19095,7 +19095,7 @@
     ]
    ],
    "jp": "%sのMPが%lld回復した！",
-   "en": "%s\nrecovered %lld MP!",
+   "en": "%s recovered %lld MP!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19110,7 +19110,7 @@
     ]
    ],
    "jp": "%sのHPが%lld回復した！",
-   "en": "%s\nrecovered %lld HP!",
+   "en": "%s recovered %lld HP!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19125,7 +19125,7 @@
     ]
    ],
    "jp": "%sは罠・異常重力通路を突破した！",
-   "en": "%s got through the trap:\nAbnormal Gravity Passage!",
+   "en": "%s got through the trap: Abnormal Gravity Passage!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19140,7 +19140,7 @@
     ]
    ],
    "jp": "%sは罠・異常重力通路を突破出来ない！",
-   "en": "%s cannot get through\nthe trap: Abnormal Gravity Passage!",
+   "en": "%s cannot get through the trap: Abnormal Gravity Passage!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19155,7 +19155,7 @@
     ]
    ],
    "jp": "%sは罠・術式禁止区域に突入した！",
-   "en": "%s entered the\ntrap: No-Spell Zone!",
+   "en": "%s entered the trap: No-Spell Zone!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19170,7 +19170,7 @@
     ]
    ],
    "jp": "%sは罠・物理禁止区域に突入した！",
-   "en": "%s entered the trap:\nNo Physical Attacks Zone!",
+   "en": "%s entered the trap: No Physical Attacks Zone!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19249,7 +19249,7 @@
     ]
    ],
    "jp": "%sはマヒから回復した！",
-   "en": "%s\nrecovered from paralysis!",
+   "en": "%s recovered from paralysis!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19264,7 +19264,7 @@
     ]
    ],
    "jp": "罠・異常冷気が発動！　%lldのダメージ！",
-   "en": "Trap triggered: Abnormal Cold!\n%lld damage!",
+   "en": "Trap triggered: Abnormal Cold! %lld damage!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19279,7 +19279,7 @@
     ]
    ],
    "jp": "罠・異常冷気が発動！　しかしノーダメージで切り抜けた！",
-   "en": "Trap triggered: Abnormal Cold! But no\ndamage was taken!",
+   "en": "Trap triggered: Abnormal Cold! But no damage was taken!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19294,7 +19294,7 @@
     ]
    ],
    "jp": "罠・異常熱風が発動！　%lldのダメージ！",
-   "en": "Trap triggered: Abnormal Hot Wind!\n%lld damage!",
+   "en": "Trap triggered: Abnormal Hot Wind! %lld damage!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19309,7 +19309,7 @@
     ]
    ],
    "jp": "罠・異常熱風が発動！　しかしノーダメージで切り抜けた！",
-   "en": "Trap triggered: Abnormal Hot Wind! But no\ndamage was taken!",
+   "en": "Trap triggered: Abnormal Hot Wind! But no damage was taken!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19324,7 +19324,7 @@
     ]
    ],
    "jp": "%sは罠・黒い霧区域に突入した！",
-   "en": "%s entered the\ntrap: Black Fog Zone!",
+   "en": "%s entered the trap: Black Fog Zone!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19339,7 +19339,7 @@
     ]
    ],
    "jp": "罠・電撃通路が発動！　%lldのダメージ！",
-   "en": "Trap triggered: Electrified Passage!\n%lld damage!",
+   "en": "Trap triggered: Electrified Passage! %lld damage!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19384,7 +19384,7 @@
     ]
    ],
    "jp": "罠・ギロチンが発動！　しかしノーダメージで切り抜けた！",
-   "en": "Trap triggered: Guillotine! But no\ndamage was taken!",
+   "en": "Trap triggered: Guillotine! But no damage was taken!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19414,7 +19414,7 @@
     ]
    ],
    "jp": "罠・鉄球が発動！　しかしノーダメージで切り抜けた！",
-   "en": "Trap triggered: Iron Ball! But no\ndamage was taken!",
+   "en": "Trap triggered: Iron Ball! But no damage was taken!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19429,7 +19429,7 @@
     ]
    ],
    "jp": "スキル『罠解除』が無い！　罠・異常重力通路を突破出来ない！",
-   "en": "No 'Disarm Trap' skill! Cannot get through the\ntrap: Abnormal Gravity Passage!",
+   "en": "Trap: Abnormal Gravity Passage! Cannot get through without 'Disarm Trap'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19444,7 +19444,7 @@
     ]
    ],
    "jp": "MP不足で罠・力場の障壁を突破出来ない！",
-   "en": "Not enough MP to get through the trap:\nForce Field Barrier!",
+   "en": "Not enough MP to get through the trap: Force Field Barrier!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19459,7 +19459,7 @@
     ]
    ],
    "jp": "%sは罠・力場の障壁を突破した！",
-   "en": "%s got through the trap:\nForce Field Barrier!",
+   "en": "%s got through the trap: Force Field Barrier!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19528,7 +19528,7 @@
     ]
    ],
    "jp": "%sは扉を開け、前進した！",
-   "en": "%s opened the\ndoor and advanced!",
+   "en": "%s opened the door and advanced!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19547,7 +19547,7 @@
     ]
    ],
    "jp": "%sは扉を開け、%dルーム前進した！",
-   "en": "%s opened the door and\nadvanced %d rooms!",
+   "en": "%s opened the door and advanced %d rooms!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19562,7 +19562,7 @@
     ]
    ],
    "jp": "%sは扉を開けた！　……が%dルーム後退した！",
-   "en": "%s opened the door!\n...But fell back %d rooms!",
+   "en": "%s opened the door! ...But fell back %d rooms!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19637,7 +19637,7 @@
     ]
    ],
    "jp": "ここより先は物理禁止区域のようだ。",
-   "en": "A No Physical Attacks Zone\nseems to start here.",
+   "en": "A No Physical Attacks Zone seems to start here.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19667,7 +19667,7 @@
     ]
    ],
    "jp": "罠・黒い霧が発生！　ここより先、(鈴を除き)ＨＣが半減される。",
-   "en": "Trap: Black Fog! From here on, HC is halved\n(except for Suzu).",
+   "en": "Trap: Black Fog! From here on, HC is halved (except for Suzu).",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19682,7 +19682,7 @@
     ]
    ],
    "jp": "罠・電撃通路を発見！　通過の際にはダメージ必至！",
-   "en": "Trap found: Electrified Passage! Going through is\nsure to cause damage!",
+   "en": "Trap found: Electrified Passage! Going through is sure to cause damage!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19712,7 +19712,7 @@
     ]
    ],
    "jp": "扉がある！　これを開けない限り先へ進めない！",
-   "en": "There is a door! You cannot go on\nunless you open it!",
+   "en": "There is a door! You cannot go on unless you open it!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19742,7 +19742,7 @@
     ]
    ],
    "jp": "怪しい気配を感じる。……しかし、何も見つけられなかった。",
-   "en": "You sense something suspicious... But you could\nnot find anything.",
+   "en": "You sense something suspicious... But you could not find anything.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24188,7 +24188,7 @@
     ]
    ],
    "jp": "報酬：金＋%dYen",
-   "en": "Reward: Money +%dYen",
+   "en": "Reward: Money +%d Yen",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24324,7 +24324,7 @@
     ]
    ],
    "jp": "入手金%lldYen",
-   "en": "Earned: %lldYen",
+   "en": "Earned: %lld Yen",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -30243,7 +30243,7 @@
     ]
    ],
    "jp": "】　",
-   "en": "",
+   "en": ")　",
    "max": null,
    "box": "executable",
    "status": "todo",

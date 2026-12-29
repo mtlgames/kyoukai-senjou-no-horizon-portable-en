@@ -14,23 +14,27 @@ BASE = 0xC0
 DRAW = 0x18ec68          # draw(obj, str, float pos[2], colour, float spacing[2], float size[2])
 COUNT = 0x1a6ddc         # int count(str): characters, used only as `left = centre - count * size / 2`
 CAVE = (0x1894f4, 0x189ad0)     # unreferenced functions without a relocation inside
+TABLE = (0x2505e0, 0x250d44)    # SITES: small vector functions nothing calls, no relocation inside
 WIDTHS_AT = inlinetext.DEAD[1]  # the letter widths: 96 bytes at the end of another one
 MIN_SCALE = 0.42       # translators are held to about 0.55; this only stops overflow in the worst cells
 MIN_SCALE_BITS = struct.unpack('<I', struct.pack('<f', MIN_SCALE))[0]
 WIDGET = 0x17934         # DRAW call of the shared list widget: keyed by the widget's caller instead
 ITEMS = 0x079dd8         # widget call of the character screens' list: items on tab 1, skills on tab 2
 CARD = 88                # skill names there end at the turn column
+ALCHEMY = 0x060ed4       # widget call of the alchemy room's lists; its orb list shows only the first word of the name
+ORB = 64                 # orb names end at the ability icons
 CELL = 0x1000            # added to a cell number of the list widget, where the caller centres and x moves with the text
 
 # (call site of DRAW, x of the string, CELL + number or None for any) -> (cell width in px, alignment)
-# '' the position stands; 'c' centred with COUNT; 'b' centred by the caller at half a cell per byte
+# '' the position stands; 'c' centred with COUNT; 'b' centred by the caller at half a cell per byte; 'm' the caller passes
+# the cell's left edge and the hook centres
 SITES = {
     # list widget (keys are its callers); names are docs/boxes.tsv groups
     (0x0edeec, 30): (112, ''),        # command
     (0x0edeec, 84): (134, ''),        # inventory: shop weapon list
     (0x0b0aac, 30): (112, ''),        # command: student council
     (0x01d09c, 48): (104, ''),        # name: shop crew tab
-    (0x0b0aac, 374): (72, ''),        # label: crew assignment bonus
+    (0x0b0aac, 374): (62, ''),       # label: crew assignment bonus
     (0x079dd8, 45): (176, ''),        # item list; the skill tab gets CARD
     (0x079dd8, 244): (80, ''),        # item-action
     (0x02a678, 189): (228, ''),       # equipment-heading
@@ -49,21 +53,54 @@ SITES = {
     (0x017ad0, 12): (456, ''),        # slot-help: council footer
     (0x017ad0, 10): (150, ''),        # frame name over the crew assignment
     (0x017ad0, 304): (144, ''),       # ship-type
-    (0x017ad0, 314): (140, ''),       # frame, and the name above it
+    (0x017ad0, 314): (136, ''),       # frame, and the name above it
+    (0x017ad0, 40): (164, ''),        # frame under the frame list
+    (0x0edeec, 56): (150, ''),        # inventory: shop, selling
+    (0x017ad0, 48): (210, ''),        # inventory: heading under the recipe list
+    (0x017ad0, 308): (164, ''),       # prompt at the top right
+    (0x0bf26c, 30): (112, ''),        # command: cafeteria
+    (0x0bf26c, 62): (80, ''),         # name: cafeteria
+    (0x0b0aac, 24): (136, ''),        # frame list
+    (0x060ed4, 30): (112, ''),        # command: alchemy room
+    (0x060ed4, 51): (188, ''),        # inventory: recipes
+    (0x060ed4, 70): (146, ''),        # inventory: gear to enhance, up to the spec; orbs are cut to a word that fits
+    (0x060ed4, 71): (80, ''),         # name: alchemists
     # direct calls
+    (0x065100, None): (134, ''),      # label: heading of the orb popup
+    (0x065ba8, None): (102, ''),      # label: abilities of the orb
     (0x05e4e8, None): (170, ''),      # prompt
     (0x16dfe8, None): (170, ''),      # prompt: system
     (0x1422bc, None): (170, ''),      # prompt: outside
+    (0x0a0580, None): (56, 'm'),      # style: Style Change screen, see LEFT
+    (0x0a08b4, None): (52, 'm'),
+    (0x0a0abc, None): (52, 'm'),
+    (0x0a0df8, None): (26, 'm'),
+    (0x0a101c, None): (26, 'm'),
+    (0x0a2304, None): (48, 'm'),
+    (0x0a18e0, None): (140, ''),      # name there
+    (0x09a6c8, 74): (98, ''),         # card: skills to carry over
+    (0x09d650, None): (226, ''),      # skill: heading there
+    (0x09a6c8, 62): (76, ''),         # name: classroom
+    (0x018a64, 30): (112, ''),        # command: gallery
+    (0x018a64, 174): (78, ''),
+    (0x0ce110, None): (164, ''),      # inventory: gallery
+    (0x0d3568, None): (140, ''),      # name: outfits there
+    (0x0d3904, None): (54, 'b'),      # style
+    (0x0d3e5c, None): (30, ''),       # element
+    (0x0cf8a8, None): (124, ''),      # card: skills there
+    (0x0cfe14, None): (182, ''),      # ship nicknames there
+    (0x0d0574, None): (182, ''),      # titles there
     (0x05e3f8, None): (82, 'c'),      # hub
     (0x07e9e0, None): (216, ''),      # item detail heading
     (0x081384, None): (216, ''),      # skill detail heading
     (0x081834, None): (112, ''),      # personal
     (0x0841e8, None): (140, ''),      # profile name plate
-    (0x084434, None): (54, ''),       # style
-    (0x084684, None): (54, ''),
+    (0x084434, None): (48, ''),       # style
+    (0x084684, None): (48, ''),
     (0x0e5ee0, None): (72, 'c'),      # option
     (0x0e5fd4, None): (72, 'c'),
     (0x0e60c8, None): (72, 'c'),
+    **{(at, None): (72, 'c') for at in (0x0e6a24, 0x0e6b18, 0x0e6c0c, 0x0e6d00, 0x0e6df4)},
     (0x0e9e48, None): (118, 'c'),     # slot
     (0x13e568, None): (150, ''),      # party
     (0x13e688, None): (440, ''),      # party-line, position included
@@ -80,11 +117,26 @@ SITES = {
     (0x065734, None): (154, ''),      # label: heading of the enhancement orb popup
     (0x065ffc, None): (154, ''),      # recipe: materials in the synthesis popup
     (0x066240, None): (154, ''),
-    (0x1db484, None): (48, 'b'),      # style beside the portrait in battle, centred on x 452 (names: inlinetext.STYLES)
+    (0x11a000, None): (188, ''),      # mission: name on the mission screen
+    (0x11add0, None): (448, ''),      # log: one row per entry
+    (0x11e7ac, None): (70, ''),       # label: Current Floor, up to the number
+    (0x11e810, None): (156, ''),      # party: mission panel
+    (0x1db484, None): (48, 'b'),     # style beside the portrait in battle, centred on x 452 (names: inlinetext.STYLES)
     (0x1d2924, None): (36, 'b'),      # style on the battle's status panel
     (0x1d588c, None): (70, ''),       # card: effects listed there, up to the rank star at x 100
 }
-ALIGN = {'': 0, 'c': 0x8000, 'b': 0x4000}
+ALIGN = {'': 0, 'c': 0x8000, 'b': 0x4000, 'm': 0xc000}
+
+# The Style Change screen centres names by `(46 - 5 * bytes) >> 1`, unsigned: from 10 letters on they land off the screen.
+# These make it pass the left edge instead ('m' above). address: (old, new)
+LEFT = {
+    0xa03a4: (0x00042042, 0x00002021),      # current style: srl $a0, $a0, 1 -> move $a0, $zero
+    0xa2114: (0x00042042, 0x00002021),      # style buttons
+    0xa06d8: (0x26840089, 0x26840080),      # Commander: x - 9
+    0xa08e0: (0x26840089, 0x26840080),
+    0xa0c20: (0x268400c4, 0x268400bd),      # Male, Female: x - 7
+    0xa0e44: (0x268400c4, 0x268400bd),
+}
 
 # The skill panel cuts its own font size by the byte count (12 px down to 3 for 19 letters) before it draws.
 # `slti $rt, width, N` becomes `ori $rt, $zero, 1` (short enough), so the squeeze alone fits the text.
@@ -181,14 +233,37 @@ match:
     lhu $s1, -2($t7)
     lui $t6, {items_hi}
     ori $t6, $t6, {items_lo}
-    bne $t8, $t6, limit     # items and skills share a list: its object holds the open tab
+    bne $t8, $t6, orbs      # items and skills share a list: its object holds the open tab
     nop
     lw $t6, 0xdd4($sp)      # the list's caller keeps the object at 0xd14 of its frame
     lw $t6, 0xd8($t6)
     ori $t5, $zero, 2
     bne $t6, $t5, limit
     nop
+    b limit
     ori $s1, $zero, {card}
+orbs:
+    lui $t6, {alchemy_hi}
+    ori $t6, $t6, {alchemy_lo}
+    bne $t8, $t6, limit     # gear and enhancement orbs share a list too: object at 0x24c, 2 = orbs
+    nop
+    lw $t6, 0x30c($sp)
+    lw $t6, 0xd8($t6)
+    ori $t5, $zero, 2
+    bne $t6, $t5, limit
+    move $t7, $a1
+    ori $s1, $zero, {orb}
+word:                      # the list's own copy of the name: end it before " Enhancement Orb"
+    lbu $t6, 0($t7)
+    beqz $t6, limit
+    addiu $t7, $t7, 1
+    lbu $t5, 0($t7)
+    addiu $t6, $t6, -0x20
+    bnez $t6, word
+    addiu $t5, $t5, -0x45
+    bnez $t5, word
+    nop
+    sb $zero, -1($t7)
 limit:
     beqz $a1, out
     nop
@@ -303,20 +378,37 @@ measured:
     andi $t5, $s1, 0xc000
     beqz $t5, out          # left aligned: the position stands
     mul.s $f3, $f0, $f2    # the width it is drawn at
-    andi $t5, $s1, 0x8000
-    bnez $t5, centre       # the caller allowed the full width: right by half of what was saved
+    andi $t4, $t5, 0x8000
+    beqz $t4, bytes
+    move $t7, $t1
+    andi $t4, $t5, 0x4000
+    bnez $t4, inside
     nop
+    @bal {counter}         # the caller allowed whole cells: ask for its count again
+    lw $a0, 0x18($sp)
+    b allowed
+    sll $t5, $v0, 1
+inside:                    # the caller passes the cell's left edge
+    andi $t5, $s1, 0x3fff
+    mult $t5, $t6
+    mflo $t5
+    sll $t5, $t5, 6
+    mtc1 $t5, $f0
+    b shift
+    cvt.s.w $f0, $f0
+bytes:
     lw $t5, 0x18($sp)      # the caller allowed half a cell per byte
     subu $t5, $s0, $t5
     addiu $t5, $t5, -1
+allowed:                   # half cells: move right by half of what the text leaves of them
     mult $t5, $t6
     mflo $t5
     sll $t5, $t5, 5
     mtc1 $t5, $f0
-    lwc1 $f1, 0($t1)
+    lwc1 $f1, 0($t7)
     cvt.s.w $f0, $f0
     mul.s $f0, $f0, $f1
-centre:
+shift:
     sll $t6, $t6, 7
     mtc1 $t6, $f4
     sub.s $f3, $f0, $f3
@@ -353,7 +445,7 @@ cont:
 """
 
 # Returns round(width / full-width cell), so the 14 callers keep their `count * size / 2` arithmetic.
-# Japanese strings count as before. Rounding leaves the centre at most size / 4 pixels off.
+# Japanese strings count as before. Rounding leaves the centre at most size / 4 pixels off; the hook corrects that ('c').
 COUNTER = """
     beqz $a0, done
     move $v0, $zero
@@ -413,14 +505,18 @@ def patches():
     sites = b''.join(struct.pack('<I2H', site, 0xffff if x is None else x, limit | ALIGN[align])
                      for (site, x), (limit, align) in SITES.items()) + bytes(4)
 
+    if len(sites) > TABLE[1] - TABLE[0]:
+        raise ValueError('too many sites')
+
     def build(hook_at, counter_at, table, wid):
         fill = {'{table_hi}': str(table >> 16), '{table_lo}': str(table & 0xffff),
                 '{widget_hi}': str(WIDGET >> 16), '{widget_lo}': str(WIDGET & 0xffff),
                 '{cell}': str(CELL), '{items_hi}':str(ITEMS >> 16), '{items_lo}': str(ITEMS & 0xffff), '{card}': str(CARD),
+                '{alchemy_hi}': str(ALCHEMY >> 16), '{alchemy_lo}': str(ALCHEMY & 0xffff), '{orb}': str(ORB),
                 '{min_hi}': str(MIN_SCALE_BITS >> 16), '{min_lo}': str(MIN_SCALE_BITS & 0xffff),
                 '{widths_hi}': str(wid >> 16), '{widths_lo}': str(wid & 0xffff)}
         texts = []
-        for text in (HOOK.replace('{resume}', hex(DRAW + 8)), COUNTER):
+        for text in (HOOK.replace('{resume}', hex(DRAW + 8)).replace('{counter}', hex(counter_at)), COUNTER):
             for k, v in fill.items():
                 text = text.replace(k, v)
             texts.append(text)
@@ -429,32 +525,35 @@ def patches():
     # Sizes do not depend on the constants, so one dry run fixes the layout.
     hook, counter = build(CAVE[0], CAVE[0], 0, 0)
     counter_at = CAVE[0] + len(hook)
-    table = counter_at + len(counter)
-    hook, counter = build(CAVE[0], counter_at, table, WIDTHS_AT)
-    blob = hook + counter + sites
+    hook, counter = build(CAVE[0], counter_at, TABLE[0], WIDTHS_AT)
+    blob = hook + counter
     if CAVE[0] + len(blob) > CAVE[1]:
         raise ValueError('patch outgrew the cave')
 
     def jump(at, to):
         return struct.pack('<2I', 0x10000000 | (to - at - 4 >> 2 & 0xffff), 0)
 
-    return [(CAVE[0], None, blob),
+    return [(CAVE[0], None, blob), (TABLE[0], None, sites),
             (DRAW, struct.pack('<2I', 0x27bdfeb0, 0xafb0011c), jump(DRAW, CAVE[0])),
             (COUNT, struct.pack('<2I', 0x27bdfff0, 0xafb00000), jump(COUNT, counter_at)),
             (WIDTHS_AT, None, widths() + b'\0'),
             *((at, struct.pack('<I', w), struct.pack('<I', 0x34000001 | w & 0x1f0000))
-              for at, w in SHRINK.items())] + inlinetext.patches()
+              for at, w in SHRINK.items()),
+            *((at, struct.pack('<I', old), struct.pack('<I', new)) for at, (old, new) in LEFT.items())] + inlinetext.patches()
 
 
-# SHA-256 of the cave as dumped: proves we overwrite the functions that were analysed.
+# SHA-256 of both areas as dumped: proves we overwrite the functions that were analysed.
 CAVE_SHA256 = '7a742a0b505b8c6e37379192871ba44770375b3b1950263275585e94deeb7d2e'
+TABLE_SHA256 = '2ebcd6c623848538b11bc8201b2617c2e55f71ac84211afcd7a8750be3f51019'
 
 
 def apply(elf: bytearray) -> None:
     import hashlib
     todo = patches()
-    inline = b''.join(elf[at + BASE:at + BASE + len(new)] for at, old, new in todo if old is None and at != CAVE[0])
-    for code, pin in ((elf[CAVE[0] + BASE:CAVE[1] + BASE], CAVE_SHA256), (inline, inlinetext.SHA256)):
+    inline = b''.join(elf[at + BASE:at + BASE + len(new)] for at, old, new in todo
+                      if old is None and at not in (CAVE[0], TABLE[0]))
+    for code, pin in ((elf[CAVE[0] + BASE:CAVE[1] + BASE], CAVE_SHA256),
+                      (elf[TABLE[0] + BASE:TABLE[1] + BASE], TABLE_SHA256), (inline, inlinetext.SHA256)):
         if hashlib.sha256(code).hexdigest() != pin:
             raise ValueError('the code to overwrite is not the original')
     for at, old, _ in todo:

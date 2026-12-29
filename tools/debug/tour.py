@@ -1,106 +1,223 @@
-"""Scene tour of a build: play event scripts page by page and shoot every page.
+"""Scene tour of a build: play event scripts page by page, shoot every page, log every script string that ran.
 
-  python -X utf8 tools/debug/tour.py [NAME..] [--rom ISO] [--out DIR] [--pages 40] [--jobs 4]
+  python -X utf8 tools/debug/tour.py [NAME..] [--rom ISO] [--out DIR] [--jobs 4]
+  python -X utf8 tools/debug/tour.py --missing [--out DIR]      English script lines no scene showed (id, text)
+  python -X utf8 tools/debug/tour.py --sheets [--out DIR]       text-box sheets, 16 pages each: DIR/sheets/<first page>.png
 
-NAME is a script (EV_A050_00_0_00); without one, every event script with English text. Frames: DIR/<name>/pNN.png, sheets of
-the text boxes: DIR/sheets/<name>.png. Scripts whose sheet is newer than the ISO are skipped, so a stopped run goes on
-where it was. Every scene starts from one title-menu savestate, made on the same ISO.
+NAME is a script (EV_A050_00_0_00); without one, every event script with English text. DIR/<name>/pNNN.png are the frames
+and DIR/<name>/shown.txt has `page<TAB>id` for every English string on them (written last: a scene with one newer than the
+ISO is skipped, so a stopped run goes on where it was).
+
+Each worker keeps one emulator and loads one of its two savestates per scene. Both are taken at the moment the game asks
+for a script file (the first one of a new game, or the hub's morning greeting), where the name is swapped.
 """
 import argparse
-import concurrent.futures
 import hashlib
 import json
-import os
-import subprocess
+import queue
+import struct
 import sys
+import threading
+import traceback
 from pathlib import Path
+
+from PIL import Image, ImageDraw
 
 import warp
 from build import OUTPUT, ROOT
-from psp_game import psp
-from skill import SKILL
+from psp_game import BASE, SPRINTF, psp
 
-BOX = '0,176,480,96'     # the message window with its speaker plate
-TYPING = 130             # frames until three full lines have typed
-
-
-def menu_state(rom, out):
-    state = out / 'title.ppst'
-    if not state.exists() or state.stat().st_mtime < rom.stat().st_mtime:
-        g = warp.Game(str(rom), str(out / '_title'))
-        try:
-            g.boot_to_menu()
-            g.save_state(str(state))
-        finally:
-            g.close()
-    return state
+BOX = (30, 180, 450, 272)   # the message window with its speaker plate
+TEXT = (40, 196, 410, 266)  # its text; the blinking cursor lies outside
+CHAR = 2                    # frames per typed character (measured)
+IDLE = 6                    # presses without a new string before a scene counts as over
+FETCH = 0x1c1ba4            # script interpreter, opcode fetch: a0 = its object, a2 = the script in RAM
+START = {'': 'circle w900 circle w600', 'EV_G': 'circle w90 up w30 circle w300 w600 circle w300 w900'}
 
 
-def route(name):
-    """The scenes.tsv route, or the plain swap for a script without a row (greetings swap the hub's own)."""
-    known = {r[0]: r[1] for r in warp.rows()}
-    if name in known:
-        return known[name]
-    return f'greet:{name} circle w90 up w30 circle w300 e' if name.startswith('EV_G') else f'script:{name} e'
+class Reached(Exception):
+    pass
 
 
-def lines(name):
-    """Pages the script can show: its English lines (speaker names count too, which only adds slack)."""
+class Worker(warp.Game):
+    """An emulator past the title menu, with its own savestates: one loaded by another process draws no text."""
+    def __init__(self, rom, out):
+        super().__init__(str(rom), str(out))
+        self.boot_to_menu()
+        self.states = {None: out / 'title.ppst'}
+        self.save_state(str(self.states[None]))
+
+    def load(self, state):
+        for address in list(self.hooks):
+            self.unhook(address - BASE)
+        self.ws.call('game.state.load', path=str(state.resolve()), wait=True)
+        self.base, self.f, self.keys = self.ws.call('cpu.status')['us'], 0, None
+
+    def swap(self, name):
+        """Stop where the game formats the path of its first script, or of its greeting for a greeting NAME, and make
+        it load NAME instead."""
+        of = 'EV_G' if name.startswith('EV_G') else ''
+        if of not in self.states:
+            self.load(self.states[None])
+            self.hook(SPRINTF, lambda g: g.reached(of))
+            try:
+                for step in START[of].split():
+                    if step[0] == 'w':
+                        self.run(int(step[1:]))
+                    else:
+                        self.tap(step)
+                raise RuntimeError(f'the game never asked for a script {of}')
+            except Reached:
+                pass
+        self.load(self.states[of])
+        self.write(warp.SCRATCH + 0x3f00, name.encode() + b'\0')
+        self.set_reg('a2', warp.SCRATCH + 0x3f00)
+        self._done = BASE + SPRINTF
+
+    def reached(self, of):
+        if self.cstr(self.reg('a1')) == 'SCRIPT>%s.bin' and self.cstr(self.reg('a2')).startswith(of):
+            state = self.states[None].with_name(f'swap{of}.ppst')
+            self.save_state(str(state))
+            self.states[of] = state
+            raise Reached
+
+
+def rows(name):
+    """The English strings of a script."""
     path = ROOT / f'script/DATA02.DAT/{name}.bin.json'
-    return sum(bool(r['en']) for r in json.loads(path.read_text(encoding='utf8'))['strings'])
+    return [r for r in json.loads(path.read_text(encoding='utf8'))['strings'] if r['en']]
 
 
 def scripts():
     """Every event script with English text."""
     names = (p.name.removesuffix('.bin.json') for p in sorted((ROOT / 'script/DATA02.DAT').glob('EV_*.bin.json')))
-    return [n for n in names if lines(n)]
+    return [n for n in names if rows(n)]
 
 
-def typed(g):
-    """Wait until the text area holds still for 24 frames (the blinking cursor lies outside it), at most TYPING."""
-    last, still = None, 0
-    for _ in range(TYPING // 12 + 1):
-        g.run(12)
-        _w, _h, bpp, px = psp.sheetmod.read_png(g.shot('_probe.png'))
-        now = [bytes(row[40 * bpp:410 * bpp]) for row in px[196:266]]
-        still = still + 1 if now == last else 0
-        if still == 2:
+class Scene:
+    """Script NAME, started in the running emulator G."""
+    def __init__(self, g, name):
+        self.g, self.rows, self.at, self.new = g, rows(name), None, []
+        self.header = warp.script_code(name)[1][8:16]     # code start and size: unchanged by the build
+        g.swap(name)
+        g.hook(FETCH, self.fetch)
+
+    def fetch(self, g):
+        """First instruction of the script: learn its address and hook the handler of op 06, which pushes a string."""
+        script, this = g.reg('a2'), g.reg('a0')
+        if g.mem(script + 8, 8) != self.header:
             return
-        last = now
+        self.at = script
+        self.code = g.mem(script, 32 + struct.unpack('<I', self.header[4:])[0])
+        self.of = {}
+        for r in self.rows:
+            for p in r['ptr']:
+                self.of[struct.unpack_from('<I', self.code, p)[0]] = r
+        delta, index, function = struct.unpack('<2hI', g.mem(this + 0x1c + 6 * 8, 8))
+        if index:                                         # a virtual method: look it up like the game does
+            table = struct.unpack('<I', g.mem(this + delta + function, 4))[0]
+            function = struct.unpack('<I', g.mem(table + index * 8 + 4, 4))[0]
+        g.unhook(FETCH)
+        g.hook(function - BASE, self.push)
 
+    def push(self, g):
+        if row := self.of.get(g.reg('a1')):
+            self.new.append(row)
+            self.since = g.frame()
 
-def scene(name, rom, out, state, pages):
-    folder, sheet = out / name, out / 'sheets' / f'{name}.png'
-    if sheet.exists() and sheet.stat().st_mtime > rom.stat().st_mtime:
-        return name, 'kept'
-    folder.mkdir(parents=True, exist_ok=True)
-    for old in folder.glob('p*.png'):
-        old.unlink()
-    g, _ = warp.play(route(name), str(folder), str(rom), state=str(state))
-    try:
-        g.unhook(warp.SPRINTF)          # every stop on it costs a round trip: half the run time
-        head, at = warp.script_code(name)[0][:64], warp.find_script(g, name)
-        last, same = None, 0
-        for n in range(min(pages, lines(name) + 6)):
-            shot = folder / f'p{n:02}.png'
-            g.shot(shot.name)
-            digest = hashlib.sha1(shot.read_bytes()).digest()
-            same = same + 1 if digest == last else 0
-            if digest == last:
-                shot.unlink()
-            last = digest
-            if same > 4 or at and g.mem(at, 64) != head:   # stuck, or the script has left memory
+    def look(self):
+        with Image.open(self.g.shot('_probe.png')) as im:
+            return im.convert('RGB').crop(TEXT).tobytes()
+
+    def settle(self):
+        """Let the new string type out. A press completes a long one, so press only while much of it is left."""
+        size, count = max(len(r['en']) for r in self.new) * CHAR, len(self.new)
+        last, still, pressed = None, 0, False
+        while self.g.f - self.since < size + 150:
+            self.g.run(12)
+            now, spent = self.look(), self.g.f - self.since
+            still = still + 1 if now == last else 0
+            if still >= 2 and spent > 30:
+                return
+            if last and not still and not pressed and spent < size - 40:
+                self.g.run(4, ['circle'])
+                pressed = True
+                assert len(self.new) == count, 'a press meant to complete a line skipped it'
+            last = now
+
+    def play(self, folder):
+        """Shoot every page; returns [(page, string id)]."""
+        g, shown, page, idle, last = self.g, [], 0, 0, None
+        for _ in range(60):                               # no input until the script has drawn over the loading screen
+            g.run(60)
+            if self.at and (self.new or warp.lum(g, 60) < 250 or warp.lum(g, 150) < 250):
                 break
+        else:
+            raise RuntimeError('the script never drew a screen' if self.at else 'the script never ran')
+        while idle < IDLE:
+            for _ in range(10):
+                if self.new:
+                    break
+                g.run(12)
+            if self.new:
+                self.settle()
+            shot = folder / f'p{page:03}.png'
+            digest = hashlib.sha1(Path(g.shot(shot.name)).read_bytes()).digest()
+            if self.new:
+                shown += [(shot.stem, r['id']) for r in self.new]
+                self.new, idle = [], 0
+            else:
+                idle += 1
+                if g.mem(self.at, 16)[8:] != self.header or g.mem(self.at + 32, 32) != self.code[32:64]:
+                    shot.unlink()                         # the script has left memory
+                    break
+                if digest == last or psp.blank(str(shot)):
+                    shot.unlink()
+            if shot.exists():
+                page += 1
+            last = digest
             g.run(6, ['circle'])
-            typed(g)
-    finally:
-        g.close()
-    shots = sorted(folder.glob('p*.png'))
-    sheet.parent.mkdir(exist_ok=True)
-    subprocess.run([sys.executable, '-X', 'utf8', os.path.join(SKILL, 'scripts', 'sheet.py'),
-                    str(folder / 'p*.png'), '--crop', BOX, '--zoom', '2', '--cols', '2', '--out', str(sheet)],
-                   check=True, capture_output=True)
-    return name, f'{len(shots)} pages'
+        return shown
+
+
+def missing(out):
+    n = 0
+    for name in scripts():
+        log = out / name / 'shown.txt'
+        shown = {l.split('\t')[-1] for l in log.read_text(encoding='utf8').splitlines()} if log.exists() else set()
+        for r in rows(name):
+            if r['id'] not in shown:
+                n += 1
+                print(r['id'], json.dumps(r['en'], ensure_ascii=False), sep='\t')
+    print(n, 'English script strings not shown', file=sys.stderr)
+    return 1 if n else 0
+
+
+def sheets(out, per=16):
+    """Text boxes at double size, 2 x 8 to a sheet, labelled script/page. A page without new text shows the whole frame."""
+    folder = out / 'sheets'
+    folder.mkdir(exist_ok=True)
+    for old in folder.glob('*.png'):
+        old.unlink()
+    pages = []
+    for name in scripts():
+        log = out / name / 'shown.txt'
+        if log.exists():
+            text = {l.split('\t')[0] for l in log.read_text(encoding='utf8').splitlines()}
+            pages += [(p, p.stem in text) for p in sorted((out / name).glob('p*.png'))]
+    w, h = (BOX[2] - BOX[0]) * 2, (BOX[3] - BOX[1]) * 2
+    for i in range(0, len(pages), per):
+        sheet = Image.new('RGB', (2 * w + 6, per // 2 * (h + 14)), (0, 0, 60))
+        for k, (p, boxed) in enumerate(pages[i:i + per]):
+            x, y = k % 2 * (w + 6), k // 2 * (h + 14)
+            with Image.open(p) as im:
+                im = im.convert('RGB')
+                tile = im.crop(BOX).resize((w, h), Image.NEAREST) if boxed else im.resize((h * 480 // 272, h))
+            sheet.paste(tile, (x, y + 14))
+            ImageDraw.Draw(sheet).text((x + 2, y + 1), f'{p.parent.name}/{p.stem}', fill=(255, 255, 0))
+        sheet.save(folder / f'{pages[i][0].parent.name}_{pages[i][0].stem}.png')
+    print(len(pages), 'pages')
+    return 0
 
 
 def main():
@@ -108,22 +225,66 @@ def main():
     ap.add_argument('names', nargs='*')
     ap.add_argument('--rom', type=Path, default=OUTPUT)
     ap.add_argument('--out', type=Path, default=ROOT / 'work/qa/tour')
-    ap.add_argument('--pages', type=int, default=200)
     ap.add_argument('--jobs', type=int, default=4)
+    ap.add_argument('--missing', action='store_true')
+    ap.add_argument('--sheets', action='store_true')
     args = ap.parse_args()
-    names = args.names or scripts()
+    if args.missing:
+        return missing(args.out)
+    if args.sheets:
+        return sheets(args.out)
     args.out.mkdir(parents=True, exist_ok=True)
-    state, bad = menu_state(args.rom, args.out), 0
-    with concurrent.futures.ThreadPoolExecutor(args.jobs) as pool:
-        jobs = {pool.submit(scene, n, args.rom, args.out, state, args.pages): n for n in names}
-        for job in concurrent.futures.as_completed(jobs):
+    todo, bad = queue.Queue(), []
+    for name in args.names or scripts():
+        log = args.out / name / 'shown.txt'
+        if not log.exists() or log.stat().st_mtime < args.rom.stat().st_mtime:
+            todo.put((name, 1))
+    print(todo.qsize(), 'scenes to play', flush=True)
+    if todo.empty():
+        return 0
+
+    def work(n):
+        g = None
+        while True:
             try:
-                print(*job.result(), flush=True)
-            except (Exception, SystemExit) as e:
-                bad += 1
-                print('FAIL', jobs[job], repr(e)[:200], flush=True)
+                name, tries = todo.get_nowait()
+            except queue.Empty:
+                break
+            try:
+                folder = args.out / name
+                folder.mkdir(exist_ok=True)
+                for old in folder.glob('*.*'):
+                    if old.is_file():
+                        old.unlink()
+                g = g or Worker(args.rom, args.out / f'_worker{n}')
+                g.out = str(folder)
+                played = Scene(g, name)
+                shown = played.play(folder)
+                (folder / '_probe.png').unlink(missing_ok=True)
+                (folder / 'shown.txt').write_text(''.join(f'{p}\t{i}\n' for p, i in shown), encoding='utf8')
+                print(name, len(list(folder.glob('p*.png'))), 'pages', len({i for _, i in shown}), 'of',
+                      len(played.rows), 'strings', flush=True)
+            except Exception as e:                        # a dead or confused emulator: replace it, retry once
+                if g:
+                    g.close()
+                g = None
+                if tries:
+                    todo.put((name, tries - 1))
+                else:
+                    bad.append(name)
+                    print('FAIL', name, repr(e)[:200], traceback.format_exc()[-300:], flush=True)
+        if g:
+            g.close()
+
+    pool = [threading.Thread(target=work, args=(n,)) for n in range(args.jobs)]
+    for t in pool:
+        t.start()
+    for t in pool:
+        t.join()
+    print(len(bad), 'failed', *bad)
     return 1 if bad else 0
 
 
 if __name__ == '__main__':
+    sys.stdout.reconfigure(encoding='utf-8')
     sys.exit(main())

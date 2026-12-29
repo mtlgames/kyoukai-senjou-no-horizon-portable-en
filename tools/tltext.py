@@ -198,12 +198,15 @@ WINDOW = {k: box for box, keys in {
     'gate-ask': '1C7L 1CHQ 1CHS 1CHT 1D9Q 1D9R',
     'council-help': '1C4I 1C4J 1C4K 1C4L 1C4M 1C4R 1C51 1C52 1C53 1C54 1C55',
     'recipe': '1BTZ 1BU0 1BU1'}.items() for k in keys.split()}
+LOG = '1CK1', '1CN6'    # the mission screen's log: every entry goes through 0x2436f0 and gets one 14 px row
 
 def boxes_of(e):
     """The entry's boxes under their docs/squeeze.tsv names: skill.dat's `detail` is the one measured panel, the
     executable lines filed under `detail` are drawn elsewhere and are not squeezed."""
     if e['id'] in WINDOW:
         return [WINDOW[e['id']]] * len(e['boxes'])
+    if LOG[0] <= e['id'] <= LOG[1]:
+        return ['log'] * len(e['boxes'])
     skill = e.get('file', '').endswith('/skill.dat.json')
     name = '%s' in e['jp']   # an item name in a label (%s×%d): wider than any fixed label
     return ['skill-info' if skill and b == 'detail' else 'label-name' if name and b == 'label' else b

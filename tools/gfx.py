@@ -216,10 +216,11 @@ def copies(tids):
                         for t in near:
                             if tex.key() == want[t]:
                                 out[t].append(rel + ':' + name)
-            else:  # GIM/BCO copies are identical files
+            else:  # GIM/BCO copies are files of one size; the header may differ (missionmap.pak's room_01.gim)
                 for t in mine:
-                    if data == stored[t]:
-                        out[t].append(rel + t[len(t.partition(':')[0]):])
+                    part = t[len(t.partition(':')[0]):]
+                    if want[t][3] in data and load(rel + part, data).key() == want[t]:
+                        out[t].append(rel + part)
     return out
 
 
