@@ -104,7 +104,8 @@ def label(text):
     raise ValueError('does not fit: ' + text)
 
 
-def main():
+def sheets():
+    """-> [(row, the sheet plates.tsv asks for)]."""
     rows = {r['texture']: r for r in gfx.rows() if r['group'] == 'plates'}
     done, sizes = {}, {}  # texture id -> {(x, y): rotated cell}
     for line_ in (ROOT / 'gfx/plates.tsv').read_text(encoding='utf-8').splitlines():
@@ -118,12 +119,25 @@ def main():
             print('condensed to %d%%: %s' % (100 * squeeze, en))
         done.setdefault(tid, {})[x, y] = cell.transpose(Image.Transpose.ROTATE_270)
     print('sizes', sizes)
+    out = []
     for tid, row in rows.items():
         sheet = tid.split('/')[1].split('.')[0]  # ssn_01 / spn_01
         cells = {**done['DATA03/%s.gim:lo' % sheet], **done[tid]}
         img = gfx.original(row)
         for xy, cell in cells.items():
             img.paste(Image.merge('RGBA', (cell, cell, cell, Image.new('L', cell.size, 255))), xy)
+        out.append((row, img))
+    return out
+
+
+def stale():
+    """Committed sheets that no longer match plates.tsv."""
+    return ['%s is stale: run tools/gfx_plates.py' % row['png'] for row, img in sheets()
+            if Image.open(ROOT / row['png']).convert('RGBA').tobytes() != img.convert('RGBA').tobytes()]
+
+
+def main():
+    for row, img in sheets():
         img.save(ROOT / row['png'])
 
 

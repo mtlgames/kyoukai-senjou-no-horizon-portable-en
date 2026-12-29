@@ -283,6 +283,8 @@ def check():
     """-> list of problems."""
     keep, bad = survey()
     bad += plate_names()
+    import gfx_plates  # it imports this module
+    bad += gfx_plates.stale()
     table = rows()
     by_tex = {r['texture']: r for r in table}
     if len(by_tex) != len(table) or len({r['row'] for r in table}) != len(table):
