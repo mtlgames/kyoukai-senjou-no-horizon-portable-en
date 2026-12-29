@@ -1,6 +1,7 @@
 """Build the PSP image directly from the verified dump.
 
-python -X utf8 tools/build.py --identity
+python -X utf8 tools/build.py              English image: script/, gfx/out/ and the engine patch
+python -X utf8 tools/build.py --identity   unedited rebuild, compared byte for byte
 """
 import argparse
 import hashlib
@@ -53,15 +54,20 @@ def verify_identity(src, dst):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--identity', action='store_true', help='rebuild without edits and compare every byte')
-    parser.parse_args()
+    args = parser.parse_args()
     start = time.monotonic()
     check_rom.check()
     OUTPUT.parent.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(dir=OUTPUT.parent) as tmp:
         image = Path(tmp) / OUTPUT.name
-        # Identity is also the default until the translation is ready.
-        rebuild_disc(ISO, image)
-        verify_identity(ISO, image)
+        if args.identity:
+            rebuild_disc(ISO, image)
+            verify_identity(ISO, image)
+        else:
+            import enginepatch  # these import this module
+            import gfx
+            import insert
+            insert.image(insert.translation(), image, gfx.members(), enginepatch.apply)
         image.replace(OUTPUT)
     print(f'Built {OUTPUT.relative_to(ROOT)} in {time.monotonic() - start:.1f}s')
 

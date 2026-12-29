@@ -77,6 +77,12 @@ and LO16 instruction offsets (nested lists in `ptr`). A high half can be shared.
 before moving strings. No detected relocation points inside a candidate. Exclude relocated pointer words
 and the nine short numeric constants in `elftext.NUMERIC` that decode as characters.
 
+**Insertion** (`tools/elfstrings.py`): 851 of the 2,006 English strings are longer than their slots, so all of them
+share the space the Japanese ones leave, unaligned, longest first, with common endings stored once. The relocation
+table interleaves lui/addiu pairs: pair a low half with the last lui of its base register, not with the last HI16
+entry (that gives three false references). A lui with several low halves keeps its value, and its strings stay in
+range of it.
+
 The gate checks unmasked CP932 runs of two or more kana and selected character names against extracted
 boundaries in the text containers and the two ELF regions. UTF-8 uses quoted fields and typed metadata.
 `python -X utf8 tools/textscan.py > work/textscan.tsv` also scanned every leaf of DATA01-08 for four-kana

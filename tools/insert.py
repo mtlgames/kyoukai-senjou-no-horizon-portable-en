@@ -1,8 +1,10 @@
 """Insert selected strings by original file offset. No changes to opaque records."""
 import struct
 import hashlib
+import json
 from pathlib import Path
 
+import elfstrings
 import iso9660
 import pack
 from build import ISO, ROOT
@@ -69,16 +71,24 @@ def replace_fields(name, b, edits):
     return bytes(out)
 
 
-def signed(edits, directory):
+def translation():
+    """{member path: {offset: English bytes}} for every translated row of script/."""
+    edits = {}
+    for f in sorted((ROOT / 'script').rglob('*.json')):
+        doc = json.loads(f.read_text(encoding='utf-8'))
+        rows = {int(r['id'].rpartition(':')[2], 16): r['en'].encode('cp932') for r in doc['strings'] if r['en']}
+        if rows:
+            edits.update(dict.fromkeys(doc['sources'], rows))
+    return edits
+
+
+def signed(edits, directory, patch=None):
     import pyeboot
     b = (ROOT / 'work/EBOOT.ELF').read_bytes()
     require(hashlib.sha256(b).hexdigest() == ELF_SHA256, 'wrong plain EBOOT')
-    out = bytearray(b)
-    for off, raw in edits.items():
-        end = b.index(0, off)
-        stop = off + 120 if off >= 0x35ff30 else (end + 4) & ~3
-        require(len(raw) < stop - off and not any(b[end:stop]), f'bad EBOOT slot {off:#x}')
-        out[off:stop] = raw.ljust(stop - off, b'\0')
+    out = elfstrings.place(b, edits)
+    if patch:
+        patch(out)
     elf, eboot, check = [Path(directory) / f for f in ('plain.elf', 'EBOOT.BIN', 'check.elf')]
     elf.write_bytes(out)
     pyeboot.sign(str(elf), str(eboot), '1')
@@ -87,17 +97,21 @@ def signed(edits, directory):
     return eboot.read_bytes()
 
 
-def image(edits, target):
-    """Build just the touched archive trees, preserving other compressed members."""
+def image(edits, target, members=None, patch=None):
+    """Build just the touched archive trees, preserving other compressed members.
+
+    edits: {path: {offset: new text bytes}}; members: {path: whole new file}; patch: function that edits the plain ELF."""
+    members = members or {}
+    require(not edits.keys() & members.keys(), 'a member has both text edits and new contents')
     changes = {}
     seen = set()
-    paths = {tuple(k.split('/')) for k in edits}
+    paths = {tuple(k.split('/')) for k in [*edits, *members]}
     branches = {p[:i] for p in paths for i in range(1, len(p) + 1)}
 
     def edit(path, data):
         key = '/'.join(path)
         seen.add(key)
-        return replace_fields(path[-1], data, edits[key])
+        return members[key] if key in members else replace_fields(path[-1], data, edits[key])
 
     with ISO.open('rb') as f:
         for path, lba, size, _ in iso9660.listing(f):
@@ -112,7 +126,8 @@ def image(edits, target):
                 changes[path] = pack.rebuild(b, edit, (name,), select=branches.__contains__)
             print(name, size, '->', len(changes[path]), flush=True)
     if 'EBOOT.ELF' in edits:
-        changes['PSP_GAME/SYSDIR/EBOOT.BIN'] = signed(edits['EBOOT.ELF'], target.parent)
+        changes['PSP_GAME/SYSDIR/EBOOT.BIN'] = signed(edits['EBOOT.ELF'], target.parent, patch)
         seen.add('EBOOT.ELF')
-    require(seen == edits.keys(), f'unused: {sorted(edits.keys() - seen)[:3]}')
+    want = edits.keys() | members.keys()
+    require(seen == want, f'unused: {sorted(want - seen)[:3]}')
     iso9660.patch(ISO, target, changes)

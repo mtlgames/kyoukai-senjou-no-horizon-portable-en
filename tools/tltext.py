@@ -23,6 +23,7 @@ BR = '\\n'  # how a hard line break is written in batches, reviews and fixes
 CODE = re.compile(r'\[(?:[a-z]:\d+|モブ[夫妻子])\]|%(?:2|ll)?[ds]')
 EXPAND = {'%s': 'Mitotsudaira', '%d': '999', '%2d': '99', '%lld': '9999999'}
 SYMBOLS = {c: 14 for c in '★☆♪♥●○■□◆◇△▽▲▼※→←↑↓×α∞'}
+GAME = '境界線上のホライゾン PORTABLE'  # the title in the PSP's own menus, which take no line break
 SPOKEN = {'dialogue', 'narration'}
 
 
@@ -125,6 +126,8 @@ def pixels(line, script=False):
 
 def limits(e):
     """(px, lines, centred cells) over all windows. Text no wider or longer than the Japanese original also passes."""
+    if e['jp'] == GAME:
+        return 480, 1, 0
     boxes = [(squeezed()[b], tables()[0][b][1], 0) if b in squeezed() else tables()[0][b] for b in e['boxes']]
     px, count = min(b[0] for b in boxes), min(b[1] for b in boxes)
     cells = min((b[2] for b in boxes if b[2]), default=0)

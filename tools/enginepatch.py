@@ -39,6 +39,8 @@ SITES = {
     (0x017ad0, 314): (140, ''),       # frame, and the name above it
     # direct calls
     (0x05e4e8, None): (170, ''),      # prompt
+    (0x16dfe8, None): (170, ''),      # prompt: system
+    (0x1422bc, None): (170, ''),      # prompt: outside
     (0x05e3f8, None): (82, 'c'),      # hub
     (0x07e9e0, None): (216, ''),      # item detail heading
     (0x081384, None): (216, ''),      # skill detail heading
