@@ -204,7 +204,7 @@
     121792
    ],
    "jp": "新年の迎えの儀式で教皇総長の話を聞く。\\nクリア条件：教皇総長との交渉を防御で10ターン凌ぐ。",
-   "en": "Attend the Pope-Chancellor's New Year talk.\\nClear condition: Last 10 turns on defense.",
+   "en": "Attend the Pope-Chancellor's New Year talk.\\nClear condition: Defend for 10 turns.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -1258,7 +1258,7 @@
     122192
    ],
    "jp": "安芸ボス\"武蔵の怪異祓い\"",
-   "en": "Aki Boss \"Exorcism on the Musashi\"",
+   "en": "Aki Boss \"Aberration Exorcism on the Musashi\"",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -1308,7 +1308,7 @@
     122328
    ],
    "jp": "種子島ダンジョン\"射撃防御\"",
-   "en": "Tanegashima Dungeon \"Range and Guard\"",
+   "en": "Tanegashima Dungeon \"Shooting and Defense\"",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -1426,7 +1426,7 @@
     122464
    ],
    "jp": "出場",
-   "en": "Taking the Field",
+   "en": "Deploy",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -1560,7 +1560,7 @@
     122880
    ],
    "jp": "演奏して相手を魅了する。\\nクリア条件：最終ルームの相手を魅了する＝交渉で勝つ。",
-   "en": "Play music and charm your listeners.\\nClear condition: Charm the final room in talks.",
+   "en": "Play music and charm your listeners.\\nClear condition: Win the final negotiation.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -2619,7 +2619,7 @@
     124784
    ],
    "jp": "倫敦への救出部隊、海戦へ向かう部隊、それぞれの出陣。\\nクリア条件：このミッションはストーリーのみです。",
-   "en": "One force leaves for London, one for the sea.\\nClear condition: This mission is story only.",
+   "en": "The London rescue and naval forces set out.\\nClear condition: This mission is story only.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -2722,7 +2722,7 @@
     125048
    ],
    "jp": "武神団と喧嘩１",
-   "en": "God of War Brawl 1",
+   "en": "God of War Corps Brawl 1",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -2764,7 +2764,7 @@
     125188
    ],
    "jp": "父を亡くした長男夫婦",
-   "en": "Grieving Couple",
+   "en": "Bereaved Son and Wife",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -2810,7 +2810,7 @@
     125320
    ],
    "jp": "大至急、麻酔草が必要だ",
-   "en": "Numbing Herb, Urgent!",
+   "en": "Anesthetic Herb Needed Urgently!",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -2838,7 +2838,7 @@
     125328
    ],
    "jp": "制限時間内に麻酔草を目的地まで届ける。\\nクリア条件：トータル30ターン以内に最終ルームを突破。",
-   "en": "Deliver the Numbing Herb before time is up.\\nClear condition: Final room done by turn 30.",
+   "en": "Deliver the Anesthetic Herb in time.\\nClear condition: Final room within 30 turns.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -3124,7 +3124,7 @@
     5232
    ],
    "jp": "１次属性戦闘・並",
-   "en": "Attribute Combat: Normal",
+   "en": "Primary Attribute Combat: Normal",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -3164,7 +3164,7 @@
     126140
    ],
    "jp": "かき氷店店長",
-   "en": "Ice Shop Owner",
+   "en": "Shaved Ice Shop Owner",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -3178,7 +3178,7 @@
     126144
    ],
    "jp": "クリア条件：ドロップで『氷筍』か『立派な氷筍』を\\n　　　　　　１個獲得する。（※それらは帰還後に消失）",
-   "en": "Clear condition: Get 1 'Ice Stalagmite' or\\n'Fine Stalagmite' drop. (Lost on your return.)",
+   "en": "Clear condition: Get 1 'Ice Stalagmite' or\\n'Fine Ice Stalagmite' drop. (Lost on return.)",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -3232,7 +3232,7 @@
     126544
    ],
    "jp": "堺の商工会からの商業権獲得",
-   "en": "Win Sakai's Trade Rights",
+   "en": "Win Trade Rights from Sakai's Merchants",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -3253,7 +3253,7 @@
     141372
    ],
    "jp": "武蔵商工会",
-   "en": "Musashi Merchants",
+   "en": "Musashi Trade Association",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -3267,7 +3267,7 @@
     126552
    ],
    "jp": "堺の商工会と交渉・戦闘で商業権を得る。\\nクリア条件：最終ルームの突破。",
-   "en": "Talk and fight the Sakai merchants for rights.\\nClear condition: Get through the final room.",
+   "en": "Win trade rights by talk and combat in Sakai.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -3305,7 +3305,7 @@
     126680
    ],
    "jp": "中州に取り残された人を救って！",
-   "en": "Stranded on a Sandbar!",
+   "en": "Save the People Stranded on the Sandbar!",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -3785,7 +3785,7 @@
     127908
    ],
    "jp": "堺商工会",
-   "en": "Sakai Merchants",
+   "en": "Sakai Chamber of Commerce",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -4055,7 +4055,7 @@
     128856
    ],
    "jp": "幻のキノコが食べたい",
-   "en": "Craving a Rare Mushroom",
+   "en": "Craving a Phantom Mushroom",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -4160,7 +4160,7 @@
     129128
    ],
    "jp": "種子島ダンジョン\"射撃術式\"",
-   "en": "Tanegashima Dungeon \"Ranged and Spells\"",
+   "en": "Tanegashima Dungeon \"Shooting and Spells\"",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -4184,7 +4184,7 @@
     8776
    ],
    "jp": "迎撃系女子から回避だけで生き残る。\\nクリア条件：最終ルームの突破。",
-   "en": "Dodge, and only dodge, girls who shoot back.\\nClear condition: Get through the final room.",
+   "en": "Survive the girls' attacks by Evasion alone.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -4254,7 +4254,7 @@
     129272
    ],
    "jp": "己の持つある術式の使用を浅間に依頼するトーリ。\\nクリア条件：このミッションはストーリーのみです。",
-   "en": "Tori asks Asama to let him use a certain spell.\\nClear condition: This mission is story only.",
+   "en": "Tori asks Asama to use a certain spell of his.\\nClear condition: This mission is story only.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -4552,7 +4552,7 @@
     130080
    ],
    "jp": "冬休みバイト１・荷物運び",
-   "en": "Winter Job 1: Hauling Cargo",
+   "en": "Winter Break Part-Time Job 1: Hauling Cargo",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -4832,7 +4832,7 @@
     10808
    ],
    "jp": "武蔵上の身体測定・貧",
-   "en": "Musashi Physical Exam: Small Group",
+   "en": "Musashi Physical Exam: Small Busts",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -4844,7 +4844,7 @@
     10816
    ],
    "jp": "交渉で貧グループの良さを知らしめる。\\nクリア条件：最終ルームの突破。",
-   "en": "Negotiate to teach the Small Group's merits.\\nClear condition: Get through the final room.",
+   "en": "Make the case for small busts in negotiation.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -4926,7 +4926,7 @@
     131096
    ],
    "jp": "ナイト限定・黒嬢系以外の武器装備(ヘルパーＯＫ)",
-   "en": "Naito only, no Schwarz Fraulein (helpers allowed)",
+   "en": "Naito only: equip a non-Schwarz Fraulein weapon (helpers allowed)",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -5189,7 +5189,7 @@
     131856
    ],
    "jp": "英国への攻撃を促すベラスケスとの交渉。\\nクリア条件：ベラスケスに交渉で勝つ。",
-   "en": "Velazquez urges a strike on England. Object.\\nClear condition: Out-negotiate Velazquez.",
+   "en": "Velazquez urges an attack on England.\\nClear condition: Out-negotiate Velazquez.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -5203,7 +5203,7 @@
     131984
    ],
    "jp": "武神団と喧嘩２",
-   "en": "God of War Brawl 2",
+   "en": "God of War Corps Brawl 2",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -5509,7 +5509,7 @@
     12984
    ],
    "jp": "１次属性戦闘・火",
-   "en": "Attribute Combat: Fire",
+   "en": "Primary Attribute Combat: Fire",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -6152,7 +6152,7 @@
     14892
    ],
    "jp": "春期学園祭実行委員",
-   "en": "Festival Committee",
+   "en": "Spring Festival Committee",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -6290,7 +6290,7 @@
     135656
    ],
    "jp": "伝説のワラビが欲しい",
-   "en": "I Want Fabled Bracken",
+   "en": "I Want Legendary Bracken",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -6368,7 +6368,7 @@
     135928
    ],
    "jp": "種子島ﾀﾞﾝｼﾞｮﾝ\"森林異族と渉外\"",
-   "en": "Tanegashima Dungeon \"Forest Talks\"",
+   "en": "Tanegashima Dungeon \"Talks with Forest Folk\"",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -6393,7 +6393,7 @@
     30124
    ],
    "jp": "体育祭実行委員",
-   "en": "Sports Committee",
+   "en": "Sports Festival Committee",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -6473,7 +6473,7 @@
     16396
    ],
    "jp": "燃料+300,魔術師の探求心×3",
-   "en": "Fuel +300, Mage Inquiry x3",
+   "en": "Fuel +300, Mage's Curiosity x3",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -6607,7 +6607,7 @@
     136880
    ],
    "jp": "冬休みバイト２・薪の管理",
-   "en": "Winter Job 2: Firewood Upkeep",
+   "en": "Winter Break Part-Time Job 2: Firewood Duty",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -6813,7 +6813,7 @@
     137424
    ],
    "jp": "借金のカタを返してくれません！",
-   "en": "Return My Collateral!",
+   "en": "They Won't Give Back My Collateral!",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -6992,7 +6992,7 @@
     138032
    ],
    "jp": "ナルゼ限定・白嬢系以外の武器装備(ヘルパーＯＫ)",
-   "en": "Naruze only, no Weiss Fraulein (helpers allowed)",
+   "en": "Naruze only: equip a non-Weiss Fraulein weapon (helpers allowed)",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -7020,7 +7020,7 @@
     138108
    ],
    "jp": "鬼女フリークの彼氏持ち",
-   "en": "Oni Fan's Girlfriend",
+   "en": "Oni Woman Fan's Girlfriend",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -7046,7 +7046,7 @@
     18572
    ],
    "jp": "お金+100Yen,鬼女の下着×1",
-   "en": "Money +100 Yen, Oni Undies x1",
+   "en": "Money +100 Yen, Oni Woman's Undies x1",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -7137,7 +7137,7 @@
     138520
    ],
    "jp": "物理中心の極東学生を相手に修行する。\\nクリア条件：最終ルームの突破。",
-   "en": "Train against Far Eastern melee students.\\nClear condition: Get through the final room.",
+   "en": "Train against physical-type Far East students.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -7444,7 +7444,7 @@
     139608
    ],
    "jp": "サン・マルティンを「交渉」で発見し、「戦闘」で破る。\\nクリア条件：最終ルームの突破。",
-   "en": "Find the San Martin by talk; sink it by force.\\nClear condition: Get through the final room.",
+   "en": "Find the San Martin by talks; beat it in combat.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -7470,7 +7470,7 @@
     19920
    ],
    "jp": "１次属性戦闘・水",
-   "en": "Attribute Combat: Water",
+   "en": "Primary Attribute Combat: Water",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -7720,7 +7720,7 @@
     140480
    ],
    "jp": "投擲系武器を所持した遊び人限定(ヘルパーＯＫ)",
-   "en": "Entertainers, throwing weapons (helpers allowed)",
+   "en": "Only Entertainers carrying throwing weapons (helpers allowed)",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -7985,7 +7985,7 @@
     62628
    ],
    "jp": "学年主任",
-   "en": "Head Teacher",
+   "en": "Head of Year",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -8029,7 +8029,7 @@
     141920
    ],
    "jp": "幽霊祓いの最中に、トーリ達は三河の異変を見る。\\nクリア条件：このミッションはストーリーのみです。",
-   "en": "On the ghost hunt, Tori sees Mikawa change.\\nClear condition: This mission is story only.",
+   "en": "Tori's ghost hunters see trouble in Mikawa.\\nClear condition: This mission is story only.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -8149,7 +8149,7 @@
     142456
    ],
    "jp": "受取手のない手紙を届けて",
-   "en": "A Letter with No Taker",
+   "en": "Deliver a Letter with No Recipient",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -8177,7 +8177,7 @@
     142464
    ],
    "jp": "交渉で町の人達に受取手の情報を聞き出す。\\nクリア条件：最終ルームの突破。",
-   "en": "Get the townsfolk to tell you who it is for.\\nClear condition: Get through the final room.",
+   "en": "Ask the townsfolk about the recipient.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -8730,7 +8730,7 @@
     144504
    ],
    "jp": "ゴブリンナイトにおやつの弁償をさせる。\\nクリア条件：最終ルームのゴブリンナイトを倒す。",
-   "en": "Make the Goblin Knight pay for the snack.\\nClear condition: Beat the final Goblin Knight.",
+   "en": "Make the Goblin Knight pay for the snack.\\nClear condition: Beat the last room's Knight.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -8800,7 +8800,7 @@
     144776
    ],
    "jp": "誾は英国のやり方に矛盾を唱え、戦闘に臨む。\\nクリア条件：ドレイクを倒す。",
-   "en": "Gin disputes England's methods, blade in hand.\\nClear condition: Defeat Drake.",
+   "en": "Gin disputes England's methods and fights.\\nClear condition: Defeat Drake.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -8872,7 +8872,7 @@
     145040
    ],
    "jp": "K.P.A.Italiaの女スパイ潜入",
-   "en": "K.P.A. Italia's Lady Spies",
+   "en": "K.P.A. Italia's Lady Spies Sneak In",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -9013,7 +9013,7 @@
     151768
    ],
    "jp": "アルマダ海戦へ向かったキャラクター限定(ヘルパーＯＫ)",
-   "en": "Armada battle party only (helpers allowed)",
+   "en": "Battle of the Armada participants only (helpers allowed)",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -9067,7 +9067,7 @@
     145996
    ],
    "jp": "有志代表",
-   "en": "Volunteer Rep",
+   "en": "Volunteer Representative",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -9175,7 +9175,7 @@
     146268
    ],
    "jp": "オクスフォード教導院水泳部",
-   "en": "Oxford Academy Swimmers",
+   "en": "Oxford Swimming Club",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -9242,7 +9242,7 @@
     26720
    ],
    "jp": "１次属性戦闘・風",
-   "en": "Attribute Combat: Wind",
+   "en": "Primary Attribute Combat: Wind",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -9614,7 +9614,7 @@
     147764
    ],
    "jp": "焼肉屋店長",
-   "en": "Grill Owner",
+   "en": "Grill Manager",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -9809,7 +9809,7 @@
     148448
    ],
    "jp": "ホライゾンへの告白を考えていたトーリは多摩へと急ぐ。\\nクリア条件：最終ルームのK.P.A.Italia戦士団を倒す。",
-   "en": "Tori, set to confess to Horizon, runs to Tama.\\nClear condition: Beat K.P.A. Italia's warriors.",
+   "en": "Tori, set to confess to Horizon, runs to Tama.\\nClear condition: Beat K.P.A. Italia's corps.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -9833,7 +9833,7 @@
     28960
    ],
    "jp": "１周目：特に無し／英国ED.到達以降：ホライゾン以外",
-   "en": "Run 1: none / From England ending: anyone except Horizon",
+   "en": "Playthrough 1: None / After the England ending: Anyone except Horizon",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -9930,7 +9930,7 @@
     148856
    ],
    "jp": "対砲撃の防御試験を行い、武装開発を補助する。\\nクリア条件：最終ルームの突破。",
-   "en": "Test defenses against shelling, for research.\\nClear condition: Get through the final room.",
+   "en": "Test shelling defenses to aid weapon work.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -10159,7 +10159,7 @@
     149800
    ],
    "jp": "種子島・採掘１-射撃武器部品-",
-   "en": "Tanegashima: Mining 1 (Ranged Parts)",
+   "en": "Tanegashima: Mining 1 (Ranged Weapon Parts)",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -10351,7 +10351,7 @@
     150344
    ],
    "jp": "三征西班牙戦・対一般戦士団",
-   "en": "Tres Espana: Rank and File",
+   "en": "Tres Espana: Versus the Regular Warrior Corps",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -10467,7 +10467,7 @@
     150624
    ],
    "jp": "トレントオールドに水の独占をやめさせる。\\nクリア条件：トレントオールドに交渉で勝つ。",
-   "en": "Make the Elder Treant stop hogging the water.\\nClear condition: Out-talk the Elder Treant.",
+   "en": "Make the Elder Treant stop hogging the water.\\nClear condition: Win the talks with it.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -10519,7 +10519,7 @@
     150892
    ],
    "jp": "乗馬倶楽部従業員",
-   "en": "Riding Club",
+   "en": "Riding Club Employee",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -10623,7 +10623,7 @@
     151296
    ],
    "jp": "ﾊﾟｰﾃｨｰ制大食い大会参加者募集！",
-   "en": "Big Eating Parties Wanted!",
+   "en": "Eating Contest: Teams Wanted!",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -10637,7 +10637,7 @@
     151300
    ],
    "jp": "輸送区在庫処分担当",
-   "en": "Surplus Clerk",
+   "en": "District Surplus Clerk",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -10651,7 +10651,7 @@
     151304
    ],
    "jp": "３人制の大食い大会で優勝する。\\nクリア条件：最終ルームの突破。",
-   "en": "Win a three-person big eating contest.\\nClear condition: Get through the final room.",
+   "en": "Win the eating contest with a team of 3.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -10808,7 +10808,7 @@
     152112
    ],
    "jp": "森を開墾したい。伐採者募集！",
-   "en": "Woodcutters Wanted!",
+   "en": "Help Clear the Forest! Woodcutters Wanted!",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -10822,7 +10822,7 @@
     152116
    ],
    "jp": "土地開発業務部主任",
-   "en": "Land Office Chief",
+   "en": "Land Development Chief",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -10942,7 +10942,7 @@
     33656
    ],
    "jp": "１次属性戦闘・地",
-   "en": "Attribute Combat: Earth",
+   "en": "Primary Attribute Combat: Earth",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -10996,7 +10996,7 @@
     152800
    ],
    "jp": "配達品の解呪の為、呪いの元凶を全て破壊する。\\nクリア条件：最終ルームの突破。",
-   "en": "Destroy every source of the cursed parcels.\\nClear condition: Get through the final room.",
+   "en": "Destroy every source of the parcels' curse.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -11229,7 +11229,7 @@
     153888
    ],
    "jp": "カラオケ合戦に勝つ。\\nクリア条件：最終ルームの鈴達に交渉で勝つ。",
-   "en": "Win the karaoke battle.\\nClear condition: Out-negotiate Suzu's side.",
+   "en": "Win the karaoke battle.\\nClear condition: Out-negotiate Suzu's group.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -11278,7 +11278,7 @@
     154020
    ],
    "jp": "エロゲ大好き同盟",
-   "en": "Eroge Alliance",
+   "en": "Eroge Lovers' Alliance",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -11292,7 +11292,7 @@
     154024
    ],
    "jp": "交渉で依頼人達の妻にエロゲを認めさせる。\\nクリア条件：最終ルームの突破。",
-   "en": "Make the clients' wives accept eroge.\\nClear condition: Get through the final room.",
+   "en": "Talk the clients' wives into accepting eroge.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -11496,7 +11496,7 @@
     154704
    ],
    "jp": "大罪武装を取り出すため、ホライゾンの自害が決定した。\\nクリア条件：このミッションはストーリーのみです。",
-   "en": "Horizon must die to yield her Logismoi Oplo.\\nClear condition: This mission is story only.",
+   "en": "Horizon must die to release her Logismoi Oplo.\\nClear condition: This mission is story only.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -11524,7 +11524,7 @@
     154840
    ],
    "jp": "シロジロに勝つ(途中、交渉あり)。\\nクリア条件：最終ルームの突破。",
-   "en": "Beat Shirojiro (with some talking on the way).\\nClear condition: Get through the final room.",
+   "en": "Beat Shirojiro (includes negotiation).\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -11877,7 +11877,7 @@
     156056
    ],
    "jp": "種子島・採掘２-射撃武器部品-",
-   "en": "Tanegashima: Mining 2 (Ranged Parts)",
+   "en": "Tanegashima: Mining 2 (Ranged Weapon Parts)",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -12159,7 +12159,7 @@
     156880
    ],
    "jp": "教皇総長の仮想存在との疑似戦闘で勝つ。\\nクリア条件：教皇総長の仮想存在に勝つ。",
-   "en": "Beat a virtual Pope-Chancellor in mock battle.\\nClear condition: Defeat the virtual Pope.",
+   "en": "Beat a virtual Pope-Chancellor in mock battle.\\nClear condition: Beat the Pope-Chancellor.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -12373,7 +12373,7 @@
     157824
    ],
    "jp": "誘拐犯から幼女を取り戻せ！",
-   "en": "Save a Girl from Kidnappers!",
+   "en": "Rescue a Little Girl from Kidnappers!",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -12455,7 +12455,7 @@
     39108
    ],
    "jp": "睡蓮の花・白×1",
-   "en": "White Lily x1",
+   "en": "White Lotus x1",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -12633,7 +12633,7 @@
     39912
    ],
    "jp": "１次属性戦闘・重力",
-   "en": "Attribute Combat: Gravity",
+   "en": "Primary Attribute Combat: Gravity",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -13093,7 +13093,7 @@
     161092
    ],
    "jp": "機関部資材管理担当",
-   "en": "Engine Division Stock",
+   "en": "Engine Division Storekeeper",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -13429,7 +13429,7 @@
     43052
    ],
    "jp": "ﾎﾗｲｿﾞﾝ 学生服,1周目:出港権獲得",
-   "en": "Horizon's uniform; run 1: departure rights",
+   "en": "Horizon's uniform; 1st run: right to sail",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -13483,7 +13483,7 @@
     162584
    ],
    "jp": "種子島・採掘３-射撃武器部品-",
-   "en": "Tanegashima: Mining 3 (Ranged Parts)",
+   "en": "Tanegashima: Mining 3 (Ranged Weapon Parts)",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -13683,7 +13683,7 @@
     163272
    ],
    "jp": "妖精女王の仮想存在との疑似戦闘で勝つ。\\nクリア条件：妖精女王の仮想存在に勝つ。",
-   "en": "Beat a virtual Fairy Queen in mock battle.\\nClear condition: Defeat the virtual queen.",
+   "en": "Beat a virtual Fairy Queen in mock battle.\\nClear condition: Defeat the Fairy Queen.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -13899,7 +13899,7 @@
     164220
    ],
    "jp": "三征西班牙戦術班",
-   "en": "Tres Espana Tactics",
+   "en": "Tres Espana Tactics Team",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -14096,7 +14096,7 @@
     165032
    ],
    "jp": "配達依頼-日用品・食材-",
-   "en": "Delivery: Food and Goods",
+   "en": "Delivery: Daily Necessities and Ingredients",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -14232,7 +14232,7 @@
     46576
    ],
    "jp": "１次属性戦闘・霊",
-   "en": "Attribute Combat: Ghost",
+   "en": "Tier 1 Attribute Combat: Ghost",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -14312,7 +14312,7 @@
     165852
    ],
    "jp": "讃岐屋台村連盟",
-   "en": "Sanuki Stalls",
+   "en": "Sanuki Stall Federation",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -14411,7 +14411,7 @@
     166396
    ],
    "jp": "朝に弱い弟を持つ姉",
-   "en": "Sleeper's Sister",
+   "en": "Late Riser's Big Sister",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -14467,7 +14467,7 @@
     166672
    ],
    "jp": "神在月の余波による怪異を収めるべく、戦闘で勝つ。\\nクリア条件：最終ルームの突破。",
-   "en": "Quell Month of the Gods aberrations.\\nClear condition: Get through the final room.",
+   "en": "Win to quell Month of the Gods aberrations.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -14919,7 +14919,7 @@
     168712
    ],
    "jp": "交渉で武蔵への補給の権利を迅速に勝ち取る。\\nクリア条件：10ターン以内に勝利。",
-   "en": "Quickly win resupply rights for the Musashi.\\nClear condition: Win within 10 turns.",
+   "en": "Negotiate resupply rights for the Musashi fast.\\nClear condition: Win within 10 turns.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -15078,7 +15078,7 @@
     169392
    ],
    "jp": "皆を乗せた輸送艦は英国南西部の海に落下した。\\nクリア条件：このミッションはストーリーのみです。",
-   "en": "The transport ship fell off southwest England.\\nClear condition: This mission is story only.",
+   "en": "The transport crashed off southwest England.\\nClear condition: This mission is story only.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -15123,7 +15123,7 @@
     169528
    ],
    "jp": "\"傷有り\"の行く墓所までの移送を手伝う。\\nクリア条件：最終ルームの突破。",
-   "en": "Help haul things to Scarred's graveyard.\\nClear condition: Get through the final room.",
+   "en": "Help haul goods to the graveyard with Scarred.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -15261,7 +15261,7 @@
     170208
    ],
    "jp": "不良学生達を力で屈服、更生させる。\\nクリア条件：最終ルームの不良学生グループを倒す。",
-   "en": "Subdue the delinquents and reform them.\\nClear condition: Beat the final delinquents.",
+   "en": "Subdue the delinquents by force; reform them.\\nClear condition: Beat the final room's group.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -15345,7 +15345,7 @@
     170612
    ],
    "jp": "三征西班牙医療局",
-   "en": "Tres Espana Medics",
+   "en": "Tres Espana Medical Bureau",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -15401,7 +15401,7 @@
     170752
    ],
    "jp": "クリア条件：４種のエレメントを生け捕る。\\n　　　　　　生け捕りの定義：HPを1～5の範囲にする。",
-   "en": "Clear condition: Capture all 4 Elementals alive,\\nmeaning bring their HP to between 1 and 5.",
+   "en": "Clear condition: Capture all 4 Elementals alive\\nby reducing their HP to 1-5.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -15512,7 +15512,7 @@
     171160
    ],
    "jp": "新型双嬢で、武蔵に向かった機鳳を追撃する。\\nクリア条件：最終ルームの突破。",
-   "en": "Zwei Fraulein pursues mechanical phoenixes.\\nClear condition: Clear the final room.",
+   "en": "Zwei Fraulein pursues mechanical phoenixes.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -15649,7 +15649,7 @@
     171700
    ],
    "jp": "人手不足のシスター",
-   "en": "Busy Sister",
+   "en": "Shorthanded Nun",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -15689,7 +15689,7 @@
     171976
    ],
    "jp": "資材運び（資材との戦闘）の後、武神との模擬戦に勝つ。\\nクリア条件：最終ルームの突破。",
-   "en": "Haul (fight) materials, then fight a God of War.\\nClear condition: Get through the final room.",
+   "en": "Haul (fight) goods, then beat a God of War.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -15783,7 +15783,7 @@
     172248
    ],
    "jp": "洪水でピンチな家族を救出する。\\nクリア条件：最終ルームにいる水害の原因を倒す。",
-   "en": "Rescue a family in peril from a flood.\\nClear condition: Beat the cause of the flood.",
+   "en": "Rescue a family in peril from a flood.\\nClear condition: Beat the flood's cause.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -16017,7 +16017,7 @@
     173332
    ],
    "jp": "いじられ役の後輩遊び人",
-   "en": "Teased Junior",
+   "en": "Teased Junior Entertainer",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -16059,7 +16059,7 @@
     173468
    ],
    "jp": "下関祭事事務局",
-   "en": "Shimonoseki Rites",
+   "en": "Shimonoseki Festival Office",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -16262,7 +16262,7 @@
     55280
    ],
    "jp": "ガス通路5・以上熱風",
-   "en": "Gas Passage 5: Abnormal Heat",
+   "en": "Gas Passage 5: Abnormally Hot Wind",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -16533,7 +16533,7 @@
     175508
    ],
    "jp": "ゴブリン弓道協会師範代",
-   "en": "Goblin Bow Teacher",
+   "en": "Goblin Archery Instructor",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -16941,7 +16941,7 @@
     177004
    ],
    "jp": "下関商工会",
-   "en": "Shimonoseki Traders",
+   "en": "Shimonoseki Trade Guild",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -16955,7 +16955,7 @@
     177008
    ],
    "jp": "屋台村の建築補助後、フードファイトに勝つ。\\nクリア条件：最終ルームの突破。",
-   "en": "Help build the stalls, then win a food fight.\\nClear condition: Get through the final room.",
+   "en": "Help build stalls, then win an eating contest.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -17053,7 +17053,7 @@
     177552
    ],
    "jp": "配送業実力者・提督との相対で勝つ。\\nクリア条件：最終ルームの突破。",
-   "en": "Duel the Admiral, the courier trade's big name.\\nClear condition: Get through the final room.",
+   "en": "Win a duel with the Admiral, a top courier.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -17164,7 +17164,7 @@
     178092
    ],
    "jp": "地上げに苦しむ住民",
-   "en": "Squeezed Tenant",
+   "en": "Resident Facing Eviction",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -17340,7 +17340,7 @@
     178776
    ],
    "jp": "鉄砲水で大ピンチな人を救出する。\\nクリア条件：最終ルームにいる水害の原因を倒す。",
-   "en": "Save folk in great peril from a flash flood.\\nClear condition: Beat the cause of the flood.",
+   "en": "Rescue people caught in a flash flood.\\nClear condition: Beat the flood's cause.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -17368,7 +17368,7 @@
     178908
    ],
    "jp": "英国陸上部隊一同",
-   "en": "England's Troops",
+   "en": "England's Ground Troops",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -17469,7 +17469,7 @@
     179320
    ],
    "jp": "フードファイトで勝つ。\\nクリア条件：最終ルームの突破。",
-   "en": "Win the food fight.\\nClear condition: Get through the final room.",
+   "en": "Win the eating contest.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -17511,7 +17511,7 @@
     179720
    ],
    "jp": "私の義足が故障して動けない！",
-   "en": "My Artificial Leg Broke!",
+   "en": "My Prosthetic Leg Broke! I Can't Move!",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -17525,7 +17525,7 @@
     179724
    ],
    "jp": "義足の少女",
-   "en": "One-Legged Girl",
+   "en": "Girl with a Prosthetic Leg",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -17675,7 +17675,7 @@
     180268
    ],
    "jp": "輸送区廃棄担当",
-   "en": "Transport Scrapper",
+   "en": "Transport Waste Officer",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -18157,7 +18157,7 @@
     182032
    ],
    "jp": "呪いでスイカが全部石に！",
-   "en": "The Watermelons Are Stone!",
+   "en": "A Curse Turned All My Watermelons to Stone!",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -18199,7 +18199,7 @@
     182304
    ],
    "jp": "春休みバイト・水の管理",
-   "en": "Spring Job: Water Upkeep",
+   "en": "Spring Break Part-Time Job: Water Management",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -18213,7 +18213,7 @@
     182312
    ],
    "jp": "水の管理（水汲みとの戦闘）。\\nクリア条件：最終ルームの突破。",
-   "en": "Manage the water (fight the Haulers).\\nClear condition: Get through the final room.",
+   "en": "Manage the water (fight the Water Carriers).\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -18393,7 +18393,7 @@
     183128
    ],
    "jp": "無断で行われた焚き火を消しつつ、犯人を退治する。\\nクリア条件：最終ルームの連続焚き火犯を倒す。",
-   "en": "Douse the illicit bonfires; slay the firebug.\\nClear condition: Beat the final room's firebug.",
+   "en": "Put out illicit bonfires and stop the culprit.\\nClear condition: Beat the final room's firebug.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -18449,7 +18449,7 @@
     183400
    ],
    "jp": "フードファイトでセシルに勝つ。\\nクリア条件：最終ルームの突破。",
-   "en": "Beat Cecil in a food fight.\\nClear condition: Get through the final room.",
+   "en": "Beat Cecil in an eating contest.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -18533,7 +18533,7 @@
     183672
    ],
    "jp": "クリア条件：最終ルームにいる黒魔術師を生け捕る。\\n　　　　　　(手加減して・・・倒す)",
-   "en": "Clear condition: Capture a Black Mage alive.\\n(Go easy... and beat the mage)",
+   "en": "Clear condition: Capture the Black Mage alive.\\n(Hold back... and beat the mage)",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -18727,7 +18727,7 @@
     184620
    ],
    "jp": "人手不足の配達員",
-   "en": "Busy Courier",
+   "en": "Short-Staffed Courier",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -18875,7 +18875,7 @@
     185168
    ],
    "jp": "津波で超ピンチな人を救出する。\\nクリア条件：最終ルームにいる水害の原因を倒す。",
-   "en": "Save folk in super peril from a tsunami.\\nClear condition: Beat the cause of the flood.",
+   "en": "Rescue people caught in a tsunami.\\nClear condition: Beat the flood's cause.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -18988,7 +18988,7 @@
     185712
    ],
    "jp": "武蔵の運用の為、企業体や組織へ挨拶をする。\\nクリア条件：最終ルームの突破。",
-   "en": "Pay calls on firms to keep the Musashi running.\\nClear condition: Get through the final room.",
+   "en": "Call on firms and groups that help run Musashi.\\nClear condition: Get through the final room.",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -19912,7 +19912,7 @@
     81404
    ],
    "jp": "お金+800Yen,鬼女の下着×1",
-   "en": "Money +800 Yen, Oni Undies x1",
+   "en": "Money +800 Yen, Oni Woman's Underwear x1",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -20352,7 +20352,7 @@
     97724
    ],
    "jp": "睡蓮の花・白×3",
-   "en": "White Lily x3",
+   "en": "White Lotus x3",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -20626,7 +20626,7 @@
     112820
    ],
    "jp": "水汲みの根気×6",
-   "en": "Hauler Patience x6",
+   "en": "Water Hauler's Patience x6",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -20823,7 +20823,7 @@
     122736
    ],
    "jp": "種子島究極ダンジョン\"射撃祭\"",
-   "en": "Tanegashima Ultimate: Shooting Fest",
+   "en": "Tanegashima Ultimate: Shooting Festival",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -20991,7 +20991,7 @@
     124504
    ],
    "jp": "英国究極ボス\"トリックスター\"",
-   "en": "England Ultimate: Trickster",
+   "en": "England Ultimate Boss: Trickster",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21112,7 +21112,7 @@
     125456
    ],
    "jp": "IZUMO究極ボス\"左舷陣営\"",
-   "en": "IZUMO Ultimate: The Port Side",
+   "en": "IZUMO Ultimate Boss: The Port Side",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21215,7 +21215,7 @@
     126408
    ],
    "jp": "IZUMO究極ボス\"とったど──！\"",
-   "en": "IZUMO Ultimate: Gotchaaa--!",
+   "en": "IZUMO Ultimate Boss: Gotchaaa--!",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21246,7 +21246,7 @@
     126816
    ],
    "jp": "IZUMO究極ボス\"ステイステイ\"",
-   "en": "IZUMO Ultimate: Stay, Stay",
+   "en": "IZUMO Ultimate Boss: Stay, Stay",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21311,7 +21311,7 @@
     128040
    ],
    "jp": "三河究極ボス\"東国の果て\"",
-   "en": "Mikawa Ultimate: The End of the East",
+   "en": "Mikawa Ultimate Boss: The End of the East",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21384,7 +21384,7 @@
     129536
    ],
    "jp": "種子島究D\"倉庫とｺﾎﾞﾙﾄﾞと…\"",
-   "en": "Tanegashima Ultimate: Warehouse, Kobold...",
+   "en": "Tanegashima Ultimate: Warehouse, Kobolds...",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21412,7 +21412,7 @@
     130760
    ],
    "jp": "下関究極ボス\"新型大将\"",
-   "en": "Shimonoseki Ultimate: New-Model General",
+   "en": "Shimonoseki Ultimate Boss: New-Model General",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21454,7 +21454,7 @@
     131440
    ],
    "jp": "英国究極ボス\"艦戦指南\"",
-   "en": "England Ultimate: Ship Combat Lessons",
+   "en": "England Ultimate Boss: Ship Combat Lessons",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21515,7 +21515,7 @@
     132392
    ],
    "jp": "IZUMO究極ボス\"右舷陣営\"",
-   "en": "IZUMO Ultimate: The Starboard Side",
+   "en": "IZUMO Ultimate Boss: The Starboard Side",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21602,7 +21602,7 @@
     133344
    ],
    "jp": "IZUMO究極ボス\"元気なムネオ\"",
-   "en": "IZUMO Ultimate: Lively Muneo",
+   "en": "IZUMO Ultimate Boss: Lively Muneo",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21686,7 +21686,7 @@
     133888
    ],
    "jp": "IZUMO究極ボス\"カースト一位\"",
-   "en": "IZUMO Ultimate: Top of the Caste",
+   "en": "IZUMO Ultimate Boss: Top of the Pecking Order",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21698,7 +21698,7 @@
     134976
    ],
    "jp": "三河究極ボス\"東国無双\"",
-   "en": "Mikawa Ultimate: Unrivaled in the East",
+   "en": "Mikawa Ultimate Boss: Unrivaled in the East",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21710,7 +21710,7 @@
     135520
    ],
    "jp": "三河究極ダンジョン\"艦長ズ\"",
-   "en": "Mikawa Ultimate: The Captains",
+   "en": "Mikawa Ultimate Dungeon: The Captains",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21734,7 +21734,7 @@
     136212
    ],
    "jp": "燃料+12000,魔術師の探求心×3",
-   "en": "Fuel +12000, Mage Inquiry x3",
+   "en": "Fuel +12000, Mage's Curiosity x3",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21770,7 +21770,7 @@
     137560
    ],
    "jp": "英国究極ボス\"詩人の活動\"",
-   "en": "England Ultimate: A Poet at Work",
+   "en": "England Ultimate Boss: A Poet at Work",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21806,7 +21806,7 @@
     138116
    ],
    "jp": "お金+2500Yen,鬼女の下着×1",
-   "en": "Money +2500 Yen, Oni Undies x1",
+   "en": "Money +2500 Yen, Oni Woman's Undies x1",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21818,7 +21818,7 @@
     138376
    ],
    "jp": "英国究極ボス\"トランプの推薦\"",
-   "en": "England Ultimate: Trump Recommendation",
+   "en": "England Ultimate Boss: Trump Recommendation",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21878,7 +21878,7 @@
     139328
    ],
    "jp": "IZUMO究極B\"暫定議員と話そう\"",
-   "en": "IZUMO Ultimate: Provisional Council Chat",
+   "en": "IZUMO Ultimate: Talk to the Provisional Council",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -21947,7 +21947,7 @@
     140008
    ],
    "jp": "IZUMO究極ボス\"超誾さん\"",
-   "en": "IZUMO Ultimate: Super Gin-san",
+   "en": "IZUMO Ultimate Boss: Super Gin-san",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22019,7 +22019,7 @@
     141640
    ],
    "jp": "三河究極ボス\"価値観とは\"",
-   "en": "Mikawa Ultimate: What Are Values?",
+   "en": "Mikawa Ultimate Boss: What Are Values?",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22043,7 +22043,7 @@
     142184
    ],
    "jp": "三河究極ダンジョン\"集まれ妖物\"",
-   "en": "Mikawa Ultimate: Fiends, Unite",
+   "en": "Mikawa Ultimate Dungeon: Fiends, Unite",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22055,7 +22055,7 @@
     142728
    ],
    "jp": "安芸究極ボス\"安芸の人達\"",
-   "en": "Aki Ultimate: The People of Aki",
+   "en": "Aki Ultimate Boss: The People of Aki",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22079,7 +22079,7 @@
     143680
    ],
    "jp": "下関究極ボス\"地上戦と？\"",
-   "en": "Shimonoseki Ultimate: Ground War and...?",
+   "en": "Shimonoseki Ultimate Boss: Ground War and...?",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22103,7 +22103,7 @@
     144360
    ],
    "jp": "英国究極ボス\"船舶部実習\"",
-   "en": "England Ultimate: Ship Division Training",
+   "en": "England Ultimate Boss: Ship Division Training",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22154,7 +22154,7 @@
     145176
    ],
    "jp": "英国究極ボス\"妖精女王との歓談\"",
-   "en": "England Ultimate: Fairy Queen Tea Chat",
+   "en": "England Ultimate: Chat with the Fairy Queen",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22190,7 +22190,7 @@
     145856
    ],
    "jp": "IZUMO究極ボス\"月下の分かち人\"",
-   "en": "IZUMO Ultimate: Parted in the Moonlight",
+   "en": "IZUMO Ultimate: Sharers of the Moonlight",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22202,7 +22202,7 @@
     146672
    ],
    "jp": "IZUMO究極ボス\"地摺朱雀\"",
-   "en": "IZUMO Ultimate: Jizuri Suzaku",
+   "en": "IZUMO Ultimate Boss: Jizuri Suzaku",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22226,7 +22226,7 @@
     147216
    ],
    "jp": "IZUMO究極ボス\"きみとあさまで\"",
-   "en": "IZUMO Ultimate: Kimi to Asama de",
+   "en": "IZUMO Ultimate Boss: Kimi to Asama de",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22274,7 +22274,7 @@
     148712
    ],
    "jp": "堺究極ダンジョン\"地上げ交渉\"",
-   "en": "Sakai Ultimate: Land Grab Talks",
+   "en": "Sakai Ultimate Dungeon: Land Grab Talks",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22286,7 +22286,7 @@
     149256
    ],
    "jp": "安芸究極ボス\"教授と勝負\"",
-   "en": "Aki Ultimate: A Match with the Professor",
+   "en": "Aki Ultimate Boss: A Match with the Professor",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22336,7 +22336,7 @@
     150752
    ],
    "jp": "英国究極ボス\"焼き肉\"",
-   "en": "England Ultimate: Grilled Meat",
+   "en": "England Ultimate Boss: Grilled Meat",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22408,7 +22408,7 @@
     152384
    ],
    "jp": "IZUMO究極ボス\"1、2のさんげき\"",
-   "en": "IZUMO Ultimate: One, Two, Tragedy",
+   "en": "IZUMO Ultimate Boss: One, Two, Tragedy",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22420,7 +22420,7 @@
     153064
    ],
    "jp": "IZUMO究極ボス\"守銭奴交渉\"",
-   "en": "IZUMO Ultimate: Miser Negotiation",
+   "en": "IZUMO Ultimate Boss: Negotiating with a Miser",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22444,7 +22444,7 @@
     153472
    ],
    "jp": "IZUMO究極ボス\"バッテリー\"",
-   "en": "IZUMO Ultimate: The Battery",
+   "en": "IZUMO Ultimate Boss: The Battery",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22468,7 +22468,7 @@
     154968
    ],
    "jp": "堺究極ダンジョン\"交渉祭りだ！\"",
-   "en": "Sakai Ultimate: Negotiation Festival!",
+   "en": "Sakai Ultimate Dungeon: Negotiation Festival!",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22492,7 +22492,7 @@
     155512
    ],
    "jp": "安芸究極ボス\"話せば解る\"",
-   "en": "Aki Ultimate: We Can Talk This Out",
+   "en": "Aki Ultimate Boss: We Can Talk This Out",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22516,7 +22516,7 @@
     156464
    ],
    "jp": "下関究極ボス\"アルマダの後で\"",
-   "en": "Shimonoseki Ultimate: After the Armada",
+   "en": "Shimonoseki Ultimate Boss: After the Armada",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22553,7 +22553,7 @@
     157144
    ],
    "jp": "英国究極ボス\"新劇場術式\"",
-   "en": "England Ultimate: The New Theater Spell",
+   "en": "England Ultimate Boss: The New Theater Spell",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22589,7 +22589,7 @@
     157972
    ],
    "jp": "睡蓮の花・白×4",
-   "en": "White Lily x4",
+   "en": "White Lotus x4",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22613,7 +22613,7 @@
     158640
    ],
    "jp": "IZUMO究極B\"\"武蔵さん\"出撃ﾌﾗｸﾞ\"",
-   "en": "IZUMO Ultimate: Musashi-san Sortie Flag",
+   "en": "IZUMO Ultimate Boss: Musashi-san Sortie Flag",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22637,7 +22637,7 @@
     159184
    ],
    "jp": "IZUMO究極ﾎﾞｽ\"ふたりはノリキア\"",
-   "en": "IZUMO Ultimate: Together, We're Norikia",
+   "en": "IZUMO Ultimate Boss: Together, We're Norikia",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22661,7 +22661,7 @@
     159728
    ],
    "jp": "IZUMO究極ﾎﾞｽ\"梅組だよ全員集合\"",
-   "en": "IZUMO Ultimate: Class 3-Plum, Assemble!",
+   "en": "IZUMO Ultimate Boss: Class 3-Plum, Assemble!",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22685,7 +22685,7 @@
     161496
    ],
    "jp": "堺究極ダンジョン\"地下水源にて\"",
-   "en": "Sakai Ultimate: Underground Spring",
+   "en": "Sakai Ultimate Dungeon: Underground Spring",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22697,7 +22697,7 @@
     162040
    ],
    "jp": "安芸究極ボス\"教皇総長だなあ\"",
-   "en": "Aki Ultimate: That's Our Pope-Chancellor",
+   "en": "Aki Ultimate Boss: That's Our Pope-Chancellor",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22721,7 +22721,7 @@
     162448
    ],
    "jp": "IZUMO究極ﾀﾞﾝｼﾞｮﾝ\"ﾓﾝｽﾀｰ大入り\"",
-   "en": "IZUMO Ultimate: Monster Full House",
+   "en": "IZUMO Ultimate: Full House of Monsters",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22733,7 +22733,7 @@
     162856
    ],
    "jp": "下関究極ボス\"四死球\"",
-   "en": "Shimonoseki Ultimate: Walks & Beanballs",
+   "en": "Shimonoseki Ultimate: Walks and Hit Batters",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22757,7 +22757,7 @@
     163672
    ],
    "jp": "英国究極ボス\"剣術指南\"",
-   "en": "England Ultimate: Sword Lessons",
+   "en": "England Ultimate Boss: Sword Lessons",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22817,7 +22817,7 @@
     165304
    ],
    "jp": "IZUMO究極ボス\"先鋒・次鋒\"",
-   "en": "IZUMO Ultimate: Vanguard and Second",
+   "en": "IZUMO Ultimate Boss: Vanguard and Second",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22841,7 +22841,7 @@
     165984
    ],
    "jp": "IZUMO究極ボス\"冷酷副会長\"",
-   "en": "IZUMO Ultimate: Cruel Vice President",
+   "en": "IZUMO Ultimate Boss: Cruel Vice President",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22889,7 +22889,7 @@
     167344
    ],
    "jp": "堺究極ボス\"洋物亡霊祓い\"",
-   "en": "Sakai Ultimate: Western Phantom Exorcism",
+   "en": "Sakai Ultimate Boss: Western Phantom Exorcism",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22913,7 +22913,7 @@
     168160
    ],
    "jp": "讃岐究極ダンジョン\"土地竜様\"",
-   "en": "Sanuki Ultimate: Lord Local Dragon",
+   "en": "Sanuki Ultimate: The Local Dragon Lord",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22938,7 +22938,7 @@
     168976
    ],
    "jp": "IZUMO究極ﾀﾞﾝｼﾞｮﾝ”梅組オンパ”",
-   "en": "IZUMO Ultimate: Class 3-Plum Parade",
+   "en": "IZUMO Ultimate Dungeon: Class 3-Plum Parade",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22962,7 +22962,7 @@
     169248
    ],
    "jp": "下関究極ボス\"バント人生\"",
-   "en": "Shimonoseki Ultimate: A Life of Bunts",
+   "en": "Shimonoseki Ultimate Boss: A Life of Bunts",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -22986,7 +22986,7 @@
     170064
    ],
    "jp": "英国究極ボス\"説教指南\"",
-   "en": "England Ultimate: Sermon Lessons",
+   "en": "England Ultimate Boss: Sermon Lessons",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -23034,7 +23034,7 @@
     171832
    ],
    "jp": "IZUMO究極ボス\"武蔵さん御登場\"",
-   "en": "IZUMO Ultimate: Enter Musashi-san",
+   "en": "IZUMO Ultimate Boss: Enter Musashi-san",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -23058,7 +23058,7 @@
     172512
    ],
    "jp": "IZUMO究極ボス\"同人作家光臨\"",
-   "en": "IZUMO Ultimate: Doujin Author Descends",
+   "en": "IZUMO Ultimate Boss: Doujin Author Descends",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -23084,7 +23084,7 @@
     173736
    ],
    "jp": "堺究極ボス\"集まれ砂場仲間\"",
-   "en": "Sakai Ultimate: Sandbox Pals, Unite",
+   "en": "Sakai Ultimate Boss: Sandbox Pals, Unite",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -23121,7 +23121,7 @@
     174416
    ],
    "jp": "讃岐究極Ｄ\"集まれ妖物水泳部\"",
-   "en": "Sanuki Ultimate: Swim Fiends, Unite",
+   "en": "Sanuki Ultimate Dungeon: Fiend Swim Club, Unite",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -23145,7 +23145,7 @@
     175368
    ],
    "jp": "IZUMO究極ダンジョン\"全部入り\"",
-   "en": "IZUMO Ultimate: The Works",
+   "en": "IZUMO Ultimate Dungeon: The Works",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -23157,7 +23157,7 @@
     175776
    ],
    "jp": "下関究極ボス\"武神妻\"",
-   "en": "Shimonoseki Ultimate: God of War Wife",
+   "en": "Shimonoseki Ultimate Boss: God of War Wife",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -23193,7 +23193,7 @@
     176456
    ],
    "jp": "英国究極ボス\"戦闘指南\"",
-   "en": "England Ultimate: Combat Lessons",
+   "en": "England Ultimate Boss: Combat Lessons",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -23229,7 +23229,7 @@
     177408
    ],
    "jp": "IZUMO究極ﾎﾞｽ\"濃いめ連中大集合\"",
-   "en": "IZUMO Ultimate: Oddball Grand Gathering",
+   "en": "IZUMO Ultimate Boss: Oddballs Assemble",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -23278,7 +23278,7 @@
     178360
    ],
    "jp": "IZUMO究極ボス\"あの忍者…!\"",
-   "en": "IZUMO Ultimate: That Ninja...!",
+   "en": "IZUMO Ultimate Boss: That Ninja...!",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -23302,7 +23302,7 @@
     179040
    ],
    "jp": "IZUMO究極ボス\"白黒白\"",
-   "en": "IZUMO Ultimate: White-Black-White",
+   "en": "IZUMO Ultimate Boss: White-Black-White",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -23362,7 +23362,7 @@
     180400
    ],
    "jp": "堺究極ボス\"集まれ草原好き\"",
-   "en": "Sakai Ultimate: Grassland Fans, Unite",
+   "en": "Sakai Ultimate Boss: Grassland Fans, Unite",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -23386,7 +23386,7 @@
     180944
    ],
    "jp": "讃岐究極ダンジョン\"讃岐の臍\"",
-   "en": "Sanuki Ultimate: Sanuki's Navel",
+   "en": "Sanuki Ultimate Dungeon: Sanuki's Navel",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -23410,7 +23410,7 @@
     182168
    ],
    "jp": "下関究極ボス\"絵描き魂\"",
-   "en": "Shimonoseki Ultimate: A Painter's Soul",
+   "en": "Shimonoseki Ultimate Boss: A Painter's Soul",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -23434,7 +23434,7 @@
     182984
    ],
    "jp": "英国究極ボス\"商業王\"",
-   "en": "England Ultimate: The King of Commerce",
+   "en": "England Ultimate Boss: The King of Commerce",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -23470,7 +23470,7 @@
     183800
    ],
    "jp": "IZUMO究極ボス\"教師の説得\"",
-   "en": "IZUMO Ultimate: Persuading the Teachers",
+   "en": "IZUMO Ultimate Boss: Persuading the Teachers",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -23494,7 +23494,7 @@
     184752
    ],
    "jp": "IZUMO究極B\"こいつ、硬いぞ…!\"",
-   "en": "IZUMO Ultimate: This One's Solid...!",
+   "en": "IZUMO Ultimate Boss: This One's Tough...!",
    "max": null,
    "box": "mission",
    "status": "todo",
@@ -23506,7 +23506,7 @@
     185432
    ],
    "jp": "IZUMO究極ボス\"黒白黒\"",
-   "en": "IZUMO Ultimate: Black-White-Black",
+   "en": "IZUMO Ultimate Boss: Black-White-Black",
    "max": null,
    "box": "mission",
    "status": "todo",

@@ -14,12 +14,53 @@ BASE = 0xC0
 DRAW = 0x18ec68          # draw(obj, str, float pos[2], colour, float spacing[2], float size[2])
 COUNT = 0x1a6ddc         # int count(str): characters, used only as `left = centre - count * size / 2`
 CAVE = (0x1894f4, 0x189ad0)     # unreferenced functions without a relocation inside
-MIN_SCALE = 0.6
-
+MIN_SCALE = 0.5          # translators are held to about 0.55; this only stops overflow in the worst cells
+MIN_SCALE_BITS = struct.unpack('<I', struct.pack('<f', MIN_SCALE))[0]
 WIDGET = 0x17934         # DRAW call of the shared list widget: keyed by the widget's caller instead
 
 # (call site of DRAW, x of the string or None for any) -> (cell width in px, alignment '', 'c' or 'r')
 SITES = {
+    # list widget (keys are its callers); names are docs/boxes.tsv groups
+    (0x0edeec, 30): (112, ''),        # command
+    (0x0edeec, 84): (134, ''),        # inventory: shop weapon list
+    (0x0b0aac, 30): (112, ''),        # command: student council
+    (0x01d09c, 48): (104, ''),        # name: shop crew tab
+    # items and the profile skill list share this key; 'card' (80) would halve item names
+    (0x079dd8, 45): (176, ''),
+    (0x079dd8, 244): (80, ''),        # item-action
+    (0x02a678, 189): (228, ''),       # equipment-heading
+    (0x02a678, 155): (40, ''),        # weapon-type
+    (0x020dfc, 113): (216, ''),       # skill: detail heading
+    (0x020dfc, 154): (96, ''),        # skill-use
+    (0x020dfc, 290): (58, ''),        # skill-value
+    (0x020dfc, 406): (58, ''),
+    (0x017ad0, 4): (170, ''),         # prompt
+    (0x017ad0, 304): (144, ''),       # ship-type
+    (0x017ad0, 314): (140, ''),       # frame, and the name above it
+    # direct calls
+    (0x05e4e8, None): (170, ''),      # prompt
+    (0x05e3f8, None): (82, 'c'),      # hub
+    (0x07e9e0, None): (216, ''),      # item detail heading
+    (0x081384, None): (216, ''),      # skill detail heading
+    (0x081834, None): (112, ''),      # personal
+    (0x0841e8, None): (140, ''),      # profile name plate
+    (0x084434, None): (50, ''),       # style
+    (0x084684, None): (50, ''),
+    (0x0e5ee0, None): (72, 'c'),      # option
+    (0x0e5fd4, None): (72, 'c'),
+    (0x0e60c8, None): (72, 'c'),
+    (0x0e9e48, None): (118, 'c'),     # slot
+    (0x13e568, None): (150, ''),      # party
+    (0x13e688, None): (440, ''),      # party-line, position included
+    (0x1421c8, None): (112, 'c'),     # outside
+    (0x1645a0, None): (202, ''),      # mission: title bar
+    (0x165120, None): (202, ''),      # mission: list
+    (0x164be8, None): (390, ''),      # mission-summary
+    (0x1649d8, None): (40, ''),       # mission-label
+    (0x164e1c, None): (132, ''),      # mission-status
+    (0x165208, None): (138, ''),      # mission-prompt
+    (0x16df00, None): (82, 'c'),      # system
+    (0x0eb91c, None): (170, ''),      # label, material, quantity
 }
 ALIGN = {'': 0, 'c': 0x8000, 'r': 0x4000}
 
@@ -205,8 +246,8 @@ measured:
     bc1f out
     nop
     div.s $f2, $f2, $f0
-    lui $t5, 0x3f19
-    ori $t5, $t5, 0x999a
+    lui $t5, {min_hi}
+    ori $t5, $t5, {min_lo}
     mtc1 $t5, $f3
     nop
     c.lt.s $f2, $f3
@@ -331,6 +372,7 @@ def patches():
     def build(hook_at, counter_at, table, wid):
         fill = {'{table_hi}': str(table >> 16), '{table_lo}': str(table & 0xffff),
                 '{widget_hi}': str(WIDGET >> 16), '{widget_lo}': str(WIDGET & 0xffff),
+                '{min_hi}': str(MIN_SCALE_BITS >> 16), '{min_lo}': str(MIN_SCALE_BITS & 0xffff),
                 '{widths_hi}': str(wid >> 16), '{widths_lo}': str(wid & 0xffff)}
         texts = []
         for text in (HOOK.replace('{resume}', hex(DRAW + 8)), COUNTER):

@@ -2185,7 +2185,7 @@
     3510664
    ],
    "jp": "永続",
-   "en": "Lasting",
+   "en": "Permanent",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -2682,7 +2682,7 @@
     3511464
    ],
    "jp": "無・拳",
-   "en": "Fists",
+   "en": "None/Fist",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -2742,7 +2742,7 @@
     3511484
    ],
    "jp": "鎖・鞭",
-   "en": "Whips",
+   "en": "Chain/Whip",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -3402,7 +3402,7 @@
     3511704
    ],
    "jp": "攻撃力幅＋",
-   "en": "Attack Spread +",
+   "en": "Attack Power Spread +",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -3724,7 +3724,7 @@
     ]
    ],
    "jp": "生徒会副会長",
-   "en": "Student Council Deputy",
+   "en": "Council Vice President",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -3769,7 +3769,7 @@
     ]
    ],
    "jp": "生徒会書記",
-   "en": "Student Council Scribe",
+   "en": "Council Secretary",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -5740,7 +5740,7 @@
     3518416
    ],
    "jp": "攻撃力幅＋",
-   "en": "Attack Spread +",
+   "en": "Attack Power Spread +",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -6587,7 +6587,7 @@
     3528260
    ],
    "jp": "無・拳",
-   "en": "Fists",
+   "en": "Unarmed / Fists",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -6647,7 +6647,7 @@
     3528280
    ],
    "jp": "鎖・鞭",
-   "en": "Whips",
+   "en": "Chain and Whip",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -8496,7 +8496,7 @@
     3531052
    ],
    "jp": "武蔵ランクが最上位の状態で、安芸に10倍数目の寄港を果たす。",
-   "en": "At Musashi Rank Top, visit Aki 10\ntimes (or a multiple).",
+   "en": "At Musashi Rank Top, make a 10th visit to Aki\n(or 20th, 30th...).",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9900,7 +9900,7 @@
     3531520
    ],
    "jp": "点蔵が上位以上の学生服か忍者専用服を着用時に、\nメアリに未着衣である上位以上の忍者専用服を着せる。",
-   "en": "With Tenzo in High-rank+ uniform or Ninja Garb,\nput High-rank+ Ninja Garb on Mary (first time).",
+   "en": "With Tenzo in High+ Student Uniform or Ninja\nGarb, put High+ Ninja Garb on Mary (first time).",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11637,7 +11637,7 @@
     3542084
    ],
    "jp": "通常型フレーム 上位",
-   "en": "Standard Frame II",
+   "en": "Standard Frame (High)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11663,7 +11663,7 @@
     3542088
    ],
    "jp": "通常型フレーム 最上位",
-   "en": "Standard Frame III",
+   "en": "Standard Frame (Top)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11730,7 +11730,7 @@
     3542100
    ],
    "jp": "術式型フレーム 上位",
-   "en": "Spell Frame II",
+   "en": "Spell Frame (High)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11756,7 +11756,7 @@
     3542104
    ],
    "jp": "術式型フレーム 最上位",
-   "en": "Spell Frame III",
+   "en": "Spell Frame (Top)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11823,7 +11823,7 @@
     3542116
    ],
    "jp": "戦闘型フレーム 上位",
-   "en": "Combat Frame II",
+   "en": "Combat Frame (High)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11849,7 +11849,7 @@
     3542120
    ],
    "jp": "戦闘型フレーム 最上位",
-   "en": "Combat Frame III",
+   "en": "Combat Frame (Top)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11916,7 +11916,7 @@
     3542132
    ],
    "jp": "経済型フレーム 上位",
-   "en": "Economy Frame II",
+   "en": "Economy Frame (High)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11942,7 +11942,7 @@
     3542136
    ],
    "jp": "経済型フレーム 最上位",
-   "en": "Economy Frame III",
+   "en": "Economy Frame (Top)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11990,7 +11990,7 @@
     3541608
    ],
    "jp": "未開大陸・四国東北部に位置する極東寄りの拠点のひとつ。\n暫定支配は”仮地”として行われている。",
-   "en": "A pro-Far East base in northeast Shikoku, an\nundeveloped continent held as 'provisional land'.",
+   "en": "A pro-Far East base in northeast Shikoku, an\nundeveloped continent; ruled as 'provisional land'.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -13478,7 +13478,7 @@
     3585124
    ],
    "jp": "学園祭都市艦“武蔵”",
-   "en": "Festival Ship Musashi",
+   "en": "School Festival Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -13670,7 +13670,7 @@
     3585188
    ],
    "jp": "巫女好き艦“武蔵”",
-   "en": "Maiden Fan Ship Musashi",
+   "en": "Shrine Maiden Fan Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -13982,7 +13982,7 @@
     3585292
    ],
    "jp": "極東主義艦“武蔵”",
-   "en": "Far Eastern Ship Musashi",
+   "en": "Far East First Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14006,7 +14006,7 @@
     3585300
    ],
    "jp": "48年度 極東航空都市艦“武蔵”",
-   "en": "1648 Far Eastern Ship Musashi",
+   "en": "1648 Far Eastern Aerial City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14150,7 +14150,7 @@
     3585348
    ],
    "jp": "航空都市艦“武蔵”",
-   "en": "Aerial Ship Musashi",
+   "en": "Aerial City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14246,7 +14246,7 @@
     3585380
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･トーリ",
-   "en": "Collector: Tori",
+   "en": "Skill Collector: Tori",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14270,7 +14270,7 @@
     3585388
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･ホライゾン",
-   "en": "Collector: Horizon",
+   "en": "Skill Collector: Horizon",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14294,7 +14294,7 @@
     3585396
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･正純",
-   "en": "Collector: Masazumi",
+   "en": "Skill Collector: Masazumi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14318,7 +14318,7 @@
     3585404
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･ネシンバラ",
-   "en": "Collector: Neshinbara",
+   "en": "Skill Collector: Neshinbara",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14342,7 +14342,7 @@
     3585412
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･シロジロ",
-   "en": "Collector: Shirojiro",
+   "en": "Skill Collector: Shirojiro",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14366,7 +14366,7 @@
     3585420
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･点蔵",
-   "en": "Collector: Tenzo",
+   "en": "Skill Collector: Tenzo",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14390,7 +14390,7 @@
     3585428
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･ウルキアガ",
-   "en": "Collector: Ulquiaga",
+   "en": "Skill Collector: Ulquiaga",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14414,7 +14414,7 @@
     3585436
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･ナイト",
-   "en": "Collector: Naito",
+   "en": "Skill Collector: Naito",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14438,7 +14438,7 @@
     3585444
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･ナルゼ",
-   "en": "Collector: Naruze",
+   "en": "Skill Collector: Naruze",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14462,7 +14462,7 @@
     3585452
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･ミトツダイラ",
-   "en": "Collector: Mitotsudaira",
+   "en": "Skill Collector: Mitotsudaira",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14486,7 +14486,7 @@
     3585460
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･直政",
-   "en": "Collector: Naomasa",
+   "en": "Skill Collector: Naomasa",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14510,7 +14510,7 @@
     3585468
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･アデーレ",
-   "en": "Collector: Adele",
+   "en": "Skill Collector: Adele",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14534,7 +14534,7 @@
     3585476
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･ノリキ",
-   "en": "Collector: Noriki",
+   "en": "Skill Collector: Noriki",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14558,7 +14558,7 @@
     3585484
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･浅間",
-   "en": "Collector: Asama",
+   "en": "Skill Collector: Asama",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14582,7 +14582,7 @@
     3585492
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･二代",
-   "en": "Collector: Futayo",
+   "en": "Skill Collector: Futayo",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14606,7 +14606,7 @@
     3585500
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･鈴",
-   "en": "Collector: Suzu",
+   "en": "Skill Collector: Suzu",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14630,7 +14630,7 @@
     3585508
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･喜美",
-   "en": "Collector: Kimi",
+   "en": "Skill Collector: Kimi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14654,7 +14654,7 @@
     3585516
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･メアリ",
-   "en": "Collector: Mary",
+   "en": "Skill Collector: Mary",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14678,7 +14678,7 @@
     3585524
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･誾",
-   "en": "Collector: Gin",
+   "en": "Skill Collector: Gin",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14702,7 +14702,7 @@
     3585532
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･宗茂",
-   "en": "Collector: Muneshige",
+   "en": "Skill Collector: Muneshige",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14726,7 +14726,7 @@
     3585540
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･モブ夫",
-   "en": "Collector: Mobuo",
+   "en": "Skill Collector: Mobuo",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14750,7 +14750,7 @@
     3585548
    ],
    "jp": "ｽｷﾙｺﾚｸﾀｰ･モブ子",
-   "en": "Collector: Mobuko",
+   "en": "Skill Collector: Mobuko",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -17490,7 +17490,7 @@
     3598772
    ],
    "jp": "セーブする確認記録情報を選択します。\n各記録情報毎に最大１０個のセーブファイルが管理されています。",
-   "en": "Choose the Record Info to save to.\nEach one holds up to 10 save files.",
+   "en": "Choose a record to save to.\nEach record holds up to 10 save files.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -17502,7 +17502,7 @@
     3598776
    ],
    "jp": "ロードする確認記録情報を選択します。\n各記録情報毎に最大１０個のセーブファイルが管理されています。",
-   "en": "Choose the Record Info to load from.\nEach one holds up to 10 save files.",
+   "en": "Choose a record to load from.\nEach record holds up to 10 save files.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -17514,7 +17514,7 @@
     3598780
    ],
    "jp": "記録情報を選んで下さい",
-   "en": "Choose Record Info",
+   "en": "Choose a Record",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18370,7 +18370,7 @@
     ]
    ],
    "jp": "『万里眼』の効果が発動！",
-   "en": "'10000-Ri Eye' took effect!",
+   "en": "'Ten-Thousand-League Eye' took effect!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18385,7 +18385,7 @@
     ]
    ],
    "jp": "『千里眼』の効果が発動！",
-   "en": "'1000-Ri Eye' took effect!",
+   "en": "'Thousand-League Eye' took effect!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18400,7 +18400,7 @@
     ]
    ],
    "jp": "『百里眼』の効果が発動！",
-   "en": "'100-Ri Eye' took effect!",
+   "en": "'Hundred-League Eye' took effect!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18415,7 +18415,7 @@
     ]
    ],
    "jp": "『十里眼』の効果が発動！",
-   "en": "'10-Ri Eye' took effect!",
+   "en": "'Ten-League Eye' took effect!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18430,7 +18430,7 @@
     ]
    ],
    "jp": "『察知・最上位』の効果が発動！",
-   "en": "'Detection IV' took effect!",
+   "en": "'Detection (Top)' took effect!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18445,7 +18445,7 @@
     ]
    ],
    "jp": "『察知・上位』の効果が発動！",
-   "en": "'Detection III' took effect!",
+   "en": "'Detection (High)' took effect!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18460,7 +18460,7 @@
     ]
    ],
    "jp": "『察知・下位』の効果が発動！",
-   "en": "'Detection I' took effect!",
+   "en": "'Detection (Low)' took effect!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18475,7 +18475,7 @@
     ]
    ],
    "jp": "『斥候・最上位』の効果が発動！",
-   "en": "'Scouting IV' took effect!",
+   "en": "'Scouting (Top)' took effect!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18490,7 +18490,7 @@
     ]
    ],
    "jp": "『斥候・上位』の効果が発動！",
-   "en": "'Scouting III' took effect!",
+   "en": "'Scouting (High)' took effect!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18505,7 +18505,7 @@
     ]
    ],
    "jp": "『斥候・下位』の効果が発動！",
-   "en": "'Scouting I' took effect!",
+   "en": "'Scouting (Low)' took effect!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18685,7 +18685,7 @@
     ]
    ],
    "jp": "%sは『家出中の忍犬』を捕獲した！",
-   "en": "%s caught the 'Runaway Dog'!",
+   "en": "%s caught the 'Runaway Ninja Dog'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18700,7 +18700,7 @@
     ]
    ],
    "jp": "%sは『地底湖の花』を獲得した！",
-   "en": "%s got the 'Cave Flower'!",
+   "en": "%s got the 'Underground Lake Flower'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18715,7 +18715,7 @@
     ]
    ],
    "jp": "%sは『長寿の秘薬の素』を獲得した！",
-   "en": "%s got the 'Life Elixir Base'!",
+   "en": "%s got the 'Longevity Elixir Base'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19637,7 +19637,7 @@
     ]
    ],
    "jp": "ここより先は物理禁止区域のようだ。",
-   "en": "A No-Physical Zone seems to start here.",
+   "en": "A No Physical Attacks Zone\nseems to start here.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -20014,7 +20014,7 @@
     ]
    ],
    "jp": "パーティーの全HP、全MP、状態異常を回復しました。\n武蔵の流体燃料を%d消費しました。",
-   "en": "All party HP, MP and status ailments recovered.\nUsed %d of the Musashi's Ether Fuel.",
+   "en": "Restored all party HP and MP, cured ailments.\nUsed %d of the Musashi's Ether Fuel.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -21537,7 +21537,7 @@
     3612988
    ],
    "jp": "会計補佐。シロジロのパートナーで白狐エリマキつき。\n交渉スキル『後押し』：パーティー全員の与ダメージ量が＋10％。",
-   "en": "Treasurer's aide, Shirojiro's partner. White fox scarf.\nNegotiation skill 'Backing': party damage dealt +10%",
+   "en": "Treasurer's Aide, Shirojiro's partner. White fox scarf.\nNegotiation skill 'Backing': party damage dealt +10%",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -21549,7 +21549,7 @@
     3612992
    ],
    "jp": "帝の子で半神。能力など全て封じられて武蔵で生活する。\n交渉スキル『弁護』：パーティー全員の被ダメージ量が－10％。",
-   "en": "The emperor's demigod child, all powers sealed.\nNegotiation skill 'Counsel': party damage taken -10%",
+   "en": "Emperor's demigod child, living on Musashi, sealed.\nNegotiation skill 'Counsel': party damage taken -10%",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -21561,7 +21561,7 @@
     3612996
    ],
    "jp": "バケツへルムの超マッチョ。無口で怪力で心優しい。\n戦闘スキル『鋼の壁』：パーティー全員の被ダメージ量が－10％。",
-   "en": "A silent, strong, kind he-man in a bucket helm.\nCombat skill 'Iron Wall': party damage taken -10%",
+   "en": "A silent, strong, kind he-man in a bucket helm.\nCombat skill 'Steel Wall': party damage taken -10%",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -21573,7 +21573,7 @@
     3613000
    ],
    "jp": "某乳酸菌飲料マーク系インド人。カレーだけ食って飲んで生きてる。\n戦闘スキル『カレー』：ターン終了毎にパーティーHPが５％回復。",
-   "en": "An Indian like a certain drink's logo. Lives on curry.\nCombat skill 'Curry': party HP after each turn +5%",
+   "en": "Indian resembling a yogurt drink logo. Lives on curry.\nCombat skill 'Curry': party HP after each turn +5%",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23100,7 +23100,7 @@
     3613568
    ],
    "jp": "わだつみさま・雲相",
-   "en": "Cloud Wadatsumi",
+   "en": "Lord Wadatsumi (Cloud)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23293,7 +23293,7 @@
     3613636
    ],
    "jp": "わだつみさま・牙相",
-   "en": "Fang Wadatsumi",
+   "en": "Lord Wadatsumi (Fang)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23305,7 +23305,7 @@
     3613640
    ],
    "jp": "わだつみさま・空型",
-   "en": "Sky Wadatsumi",
+   "en": "Lord Wadatsumi (Sky)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23329,7 +23329,7 @@
     3613648
    ],
    "jp": "わだつみさま・丘型",
-   "en": "Hill Wadatsumi",
+   "en": "Lord Wadatsumi (Hill)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23779,7 +23779,7 @@
     ]
    ],
    "jp": "きみとあさまだけ",
-   "en": "Only Kimi to Asama",
+   "en": "Just Kimi, Mito and Asama",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23825,7 +23825,7 @@
     3613888
    ],
    "jp": "航空都市艦“武蔵”",
-   "en": "Aerial Ship Musashi",
+   "en": "Aerial City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23837,7 +23837,7 @@
     3613772
    ],
    "jp": "学園都市艦“武蔵”",
-   "en": "Academy Ship Musashi",
+   "en": "Academy City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23849,7 +23849,7 @@
     3613776
    ],
    "jp": "学園祭都市艦“武蔵”",
-   "en": "Festival Ship Musashi",
+   "en": "School Festival Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23861,7 +23861,7 @@
     3613780
    ],
    "jp": "享楽都市艦“武蔵”",
-   "en": "Pleasure Ship Musashi",
+   "en": "Pleasure City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23885,7 +23885,7 @@
     3613788
    ],
    "jp": "白魔術都市艦“武蔵”",
-   "en": "White Magic Ship Musashi",
+   "en": "White Magic City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23909,7 +23909,7 @@
     3613796
    ],
    "jp": "黒魔術都市艦“武蔵”",
-   "en": "Black Magic Ship Musashi",
+   "en": "Black Magic City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23933,7 +23933,7 @@
     3613804
    ],
    "jp": "神道都市艦“武蔵”",
-   "en": "Shinto Ship Musashi",
+   "en": "Shinto City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23945,7 +23945,7 @@
     3613808
    ],
    "jp": "巫女好き艦“武蔵”",
-   "en": "Maiden Fan Ship Musashi",
+   "en": "Shrine Maiden Fan Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23957,7 +23957,7 @@
     3613812
    ],
    "jp": "錬金都市艦“武蔵”",
-   "en": "Alchemy Ship Musashi",
+   "en": "Alchemy City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23969,7 +23969,7 @@
     3613816
    ],
    "jp": "異端都市艦“武蔵”",
-   "en": "Heretic Ship Musashi",
+   "en": "Heretic City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23981,7 +23981,7 @@
     3613820
    ],
    "jp": "封建都市艦“武蔵”",
-   "en": "Feudal Ship Musashi",
+   "en": "Feudal City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23993,7 +23993,7 @@
     3613824
    ],
    "jp": "我が王都市艦“武蔵”",
-   "en": "My King Ship Musashi",
+   "en": "'My King' City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24005,7 +24005,7 @@
     3613828
    ],
    "jp": "格闘都市艦“武蔵”",
-   "en": "Brawling Ship Musashi",
+   "en": "Brawling City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24017,7 +24017,7 @@
     3613832
    ],
    "jp": "バーリトゥード都市艦“武蔵”",
-   "en": "Vale Tudo Ship Musashi",
+   "en": "Vale Tudo City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24029,7 +24029,7 @@
     3613836
    ],
    "jp": "忠義都市艦“武蔵”",
-   "en": "Loyalty Ship Musashi",
+   "en": "Loyalty City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24041,7 +24041,7 @@
     3613840
    ],
    "jp": "ハラキリ都市艦“武蔵”",
-   "en": "Harakiri Ship Musashi",
+   "en": "Harakiri City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24077,7 +24077,7 @@
     3613852
    ],
    "jp": "工業都市艦“武蔵”",
-   "en": "Industrial Ship Musashi",
+   "en": "Industrial City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24089,7 +24089,7 @@
     3613856
    ],
    "jp": "ガガガガガ都市艦“武蔵”",
-   "en": "Rat-a-Tat Ship Musashi",
+   "en": "Rat-a-Tat City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24101,7 +24101,7 @@
     3613860
    ],
    "jp": "極東主義艦“武蔵”",
-   "en": "Far Eastern Ship Musashi",
+   "en": "Far East First Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24137,7 +24137,7 @@
     3613872
    ],
    "jp": "指揮用都市艦“武蔵”",
-   "en": "Command Ship Musashi",
+   "en": "Command City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24149,7 +24149,7 @@
     3613876
    ],
    "jp": "術式都市艦“武蔵”",
-   "en": "Spell Ship Musashi",
+   "en": "Spell City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24161,7 +24161,7 @@
     3613880
    ],
    "jp": "戦闘都市艦“武蔵”",
-   "en": "Combat Ship Musashi",
+   "en": "Combat City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24173,7 +24173,7 @@
     3613884
    ],
    "jp": "経済都市艦“武蔵”",
-   "en": "Economy Ship Musashi",
+   "en": "Economic City Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24233,7 +24233,7 @@
     ]
    ],
    "jp": "報酬：武蔵の修復＋%d",
-   "en": "Reward: Musashi Fix +%d",
+   "en": "Musashi repairs +%d",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -26300,7 +26300,7 @@
     ]
    ],
    "jp": "アルマダ海戦へ向かったキャラクター限定。",
-   "en": "Those who went to the Armada battle only",
+   "en": "Only those who went to the Battle of the Armada",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -26555,7 +26555,7 @@
     ]
    ],
    "jp": "白魔術師か黒魔術師か巫女か錬金術士限定。",
-   "en": "Mages, Shrine Maidens or Alchemists only",
+   "en": "White Mages, Black Mages, Shrine Maidens or Alchemists only",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -26570,7 +26570,7 @@
     ]
    ],
    "jp": "白魔術師か黒魔術師か巫女か錬金術士か忍者限定。",
-   "en": "Mages, Shrine Maidens, Alchemists or Ninja only",
+   "en": "White Mages, Black Mages, Shrine Maidens, Alchemists or Ninja only",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -26915,7 +26915,7 @@
     ]
    ],
    "jp": "拳・ナックル系の武器限定。",
-   "en": "Fist-type weapons only",
+   "en": "Fist- and knuckle-type weapons only",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -26945,7 +26945,7 @@
     ]
    ],
    "jp": "刀系の武器限定。",
-   "en": "Blade-type weapons only",
+   "en": "Katana-type weapons only",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -27155,7 +27155,7 @@
     ]
    ],
    "jp": "剣系、または刀系の武器限定。",
-   "en": "Sword- or blade-type weapons only",
+   "en": "Sword- or katana-type weapons only",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -27260,7 +27260,7 @@
     ]
    ],
    "jp": "拳・ナックル系の武器禁止。",
-   "en": "No fist-type weapons",
+   "en": "No fist- or knuckle-type weapons",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -27290,7 +27290,7 @@
     ]
    ],
    "jp": "刀系の武器禁止。",
-   "en": "No blade-type weapons",
+   "en": "No katana-type weapons",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -30179,7 +30179,7 @@
     ]
    ],
    "jp": "武蔵ランク【",
-   "en": "Musashi Rank [",
+   "en": "Musashi Rank (",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -30454,7 +30454,7 @@
     3622712
    ],
    "jp": "依頼を選択して下さい",
-   "en": "Pick a request",
+   "en": "Select a request",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -32847,7 +32847,7 @@
    "id": "EBOOT.ELF:360080",
    "ptr": [],
    "jp": "通常型フレーム 上位",
-   "en": "Standard Frame II",
+   "en": "Standard Frame High",
    "max": 119,
    "box": "frame",
    "status": "todo",
@@ -32857,7 +32857,7 @@
    "id": "EBOOT.ELF:360128",
    "ptr": [],
    "jp": "通常型フレーム 最上位",
-   "en": "Standard Frame III",
+   "en": "Standard Frame Top",
    "max": 119,
    "box": "frame",
    "status": "todo",
@@ -32887,7 +32887,7 @@
    "id": "EBOOT.ELF:360320",
    "ptr": [],
    "jp": "術式型フレーム 上位",
-   "en": "Spell Frame II",
+   "en": "Spell Frame (High)",
    "max": 119,
    "box": "frame",
    "status": "todo",
@@ -32897,7 +32897,7 @@
    "id": "EBOOT.ELF:3603C8",
    "ptr": [],
    "jp": "術式型フレーム 最上位",
-   "en": "Spell Frame III",
+   "en": "Spell Frame (Top)",
    "max": 119,
    "box": "frame",
    "status": "todo",
@@ -32927,7 +32927,7 @@
    "id": "EBOOT.ELF:3605C0",
    "ptr": [],
    "jp": "戦闘型フレーム 上位",
-   "en": "Combat Frame II",
+   "en": "Combat Frame (High)",
    "max": 119,
    "box": "frame",
    "status": "todo",
@@ -32937,7 +32937,7 @@
    "id": "EBOOT.ELF:360668",
    "ptr": [],
    "jp": "戦闘型フレーム 最上位",
-   "en": "Combat Frame III",
+   "en": "Combat Frame (Top)",
    "max": 119,
    "box": "frame",
    "status": "todo",
@@ -32967,7 +32967,7 @@
    "id": "EBOOT.ELF:360860",
    "ptr": [],
    "jp": "経済型フレーム 上位",
-   "en": "Economy Frame II",
+   "en": "Economy Frame (High)",
    "max": 119,
    "box": "frame",
    "status": "todo",
@@ -32977,7 +32977,7 @@
    "id": "EBOOT.ELF:360908",
    "ptr": [],
    "jp": "経済型フレーム 最上位",
-   "en": "Economy Frame III",
+   "en": "Economy Frame (Top)",
    "max": 119,
    "box": "frame",
    "status": "todo",

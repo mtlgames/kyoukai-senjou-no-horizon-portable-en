@@ -23,7 +23,9 @@ TL = ROOT / 'work/tl'
 NAMES = {'inventory', 'inventory+material', 'skill', 'card', 'card+skill'}
 # Rank words in list names become numerals. Skills have four ranks, gear three.
 SKILL = {'下位': 'I', '中位': 'II', '上位': 'III', '最上位': 'IV'}
-GEAR = {'ベース': 'I', '並': 'I', '上位': 'II', '最上位': 'III'}
+GEAR = {'ベース': 'I', '並': 'I', '下位': 'I', '上位': 'II', '最上位': 'III'}
+SILENT = {'デフォルト'}  # a "default gear" remark
+ENEMY = re.compile('モンスター(武器|防具|$)|^[A-Z][01][0-9].+戦闘武器')
 TARGET = {'自': 'Self', '相': 'Foe', '自全': 'All Allies', '相全': 'All Foes'}
 LOG = re.compile(r'("?)%sの「(.+?)」！("?)(?:\\n(.+))?')
 EFFECT = re.compile(r'([^\[\]「」]+)(?:\[(自全|相全|自|相)\])?(?:\[([^\]]+)\])?(?:「([^」]*)」)?(?:\(([^)]*)\)|（([^）]*)）)?')
@@ -34,13 +36,21 @@ PLAIN = re.compile(r'[-+=×x\d.,%/~ ]+')
 def name(jp, ranks):
     """(base, numeral, other parts). A dot between two katakana words belongs to the word unless a rank follows."""
     ghost = '※霊' in jp
+    jp = jp.replace('※デフォルト所持用', '')
     pieces = [p.strip('\u3000 ') for p in KATAKANA.sub('\0', jp.replace('※霊', '')).split('・')]
     flat = []
     for p in pieces:
-        *lead, last = p.split('\0')
-        flat += ['・'.join(lead), last] if lead and last in ranks else [p.replace('\0', '・')]
+        run = []
+        for word in p.split('\0') + ['']:
+            if word and word not in ranks and word not in SILENT:
+                run.append(word)
+                continue
+            flat += ['・'.join(run)] * bool(run) + [word] * (word in ranks)
+            run = []
     rank = [p for p in flat[1:] if p in ranks]
-    rest = [p for p in flat[1:] if p not in ranks] + rank[1:]
+    if ENEMY.search(flat[0]):  # never in the player's hands: the base name and rank are enough
+        return flat[0], ranks[rank[0]] if rank else '', []
+    rest = [p for p in flat[1:] if p not in ranks and not p.endswith('レンジ')] + rank[1:]
     return flat[0], ranks[rank[0]] if rank else '', rest + (['※霊'] if ghost else [])
 
 
@@ -83,7 +93,8 @@ def gear(t, base, rank, rest):
 
 def sentence(t, what, target, inner, value, remark):
     say = [v if PLAIN.fullmatch(v) else t['value', v] for v in (inner, value) if v]
-    text = t['effect', what] + (f' ({TARGET[target]})' if target else '') + (': ' + ' '.join(say) if say else '')
+    text = t['effect', what] + (f' ({TARGET[target]})' if target else '')
+    text = text.replace(') (', ', ') + (': ' + ' '.join(say) if say else '')
     if remark:
         text += f" ({remark if PLAIN.fullmatch(remark) else t['value', remark]})"
     return text + '.'

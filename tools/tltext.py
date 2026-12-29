@@ -89,7 +89,7 @@ def load():
         e = dict(id=k, raw=row['jp'], boxes=boxes, literal=literal, speakers=speakers, refs=refs, max=row['max'],
                  file=name, stored=stored, box='+'.join(boxes))
         e['jp'] = shown(row['jp'], literal)
-        e['en'] = shown(next(iter(stored)), literal, soft=bool(SPOKEN & set(boxes))) if len(stored) == 1 else ''
+        e['en'] = shown(next(iter(stored)), literal, soft=bool(SPOKEN & set(boxes))).strip(' ') if len(stored) == 1 else ''
         entries[k] = e
     names = {e['jp']: e['en'] for e in entries.values() if e['boxes'] == ['speaker'] and e['en']}
     for e in entries.values():
