@@ -2,15 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not taken up again after the phase 6 rework of 2026-12-29. Fix the open bug below, then
-  run the check in `docs/status.json`.
+- **Phase:** 8. QA in the emulator: not started. Phase 7 passed 2026-12-29 (check green, smoke boot passed; the party
+  menu overflow is fixed, `tools/debug/drawsites.py` finds the draw call of any screen's text).
 - **Phase 6 passed again 2026-12-29** after a second failed harness review; its five Important findings are settled.
   `tools/batches.py check` now also fails on a batch without a report, on an unruled Critical or Important finding
   (`tools/review.py gate`; rulings in `docs/review-rulings.tsv`), on one Japanese name with two English wordings in the
   same kind of window, and on a battle plate that differs from its skill's name without saying so. The story chapters have
-  a codex `ok` on their current text (changed ones read with `review.py story --final`), except chapter 06: codex's last
-  read wants "provisional" in 045T, which does not fit with the rest of the line. The agent overruled it; the reason is in
-  the verdict file. `docs/polish.md` is fully ticked; a note kept as it was says why.
+  a codex `ok` on their current text (changed ones read with `review.py story --final`). `gfx.py check` also fails on a
+  battle plate sheet older than `gfx/plates.tsv`. `docs/polish.md` is fully ticked; a note kept as it was says why.
 - **Credits:** the ending movie is redrawn in English (`gfx/credits.tsv`, `tools/gfx_credits.py`, `docs/re/graphics.md`) and
   plays to the end in PPSSPP. Names marked `?` were read from the kanji alone (D15).
 - **Text how-to:** `tools/batches.py` (check, fix, lint, pairs, chapters; text format in `tools/tltext.py`: 4-letter keys,
@@ -24,8 +23,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   shop and inventory screens looked right on an earlier build, except that "Commander" sits tight against its frame on the
   character screen. Not seen in the game yet: the "Enhancement Orb Attribute:" heading (squeeze site `0x65734`, position
   read from the code), the ribbons of GGU_053_a, the reworded battle plates, the small job-code strip in ICset.
-- **Open bug (phase 7):** in Party Formation > the party's menu, "Change Members" and "Change Turn Order" run past their
-  buttons: the squeeze patch does not cover that menu's draw call.
 - **Squeeze patch** (`tools/enginepatch.py`, `docs/re/textdraw.md`): seen working in PPSSPP on the English build in the hub,
   system, outside, party name, mission label, style, personal and item-action lists. Not seen yet: mission titles, options,
   slot, crew name tab, command, ship-type, frame and skill headings. Not covered: `card`; save screens are drawn by the PSP

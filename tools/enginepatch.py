@@ -56,6 +56,7 @@ SITES = {
     (0x0e9e48, None): (118, 'c'),     # slot
     (0x13e568, None): (150, ''),      # party
     (0x13e688, None): (440, ''),      # party-line, position included
+    (0x13aee8, None): (112, 'c'),     # party menu: Change Members ...
     (0x1421c8, None): (112, 'c'),     # outside
     (0x1645a0, None): (212, ''),      # mission: title bar
     (0x165120, None): (212, ''),      # mission: list

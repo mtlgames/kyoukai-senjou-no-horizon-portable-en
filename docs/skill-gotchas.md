@@ -4,3 +4,4 @@
 - `references/platform-psp.md` — Check the full ISO path. An updater can have its own PARAM.SFO with a different TITLE offset.
 - `references/pipeline.md` §Width gate — A proportional renderer can center a menu by full character count, pushing the first Latin letters off the left edge before the ink fills the button.
 - `references/graphics.md` §Survey — A solid white GIM can hold masks for hundreds of Japanese labels in the low bits of its indices. Inspect nonuniform index buffers with a grayscale ramp before excluding the texture.
+- `references/graphics.md` §Edit and re-import — A check that reads the generator TSV but not the committed sheet PNGs passes stale art; render in memory and compare pixels.

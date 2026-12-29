@@ -56,6 +56,7 @@ the marker image. "site" = draw call identified, squeeze not seen there. "guess"
 | outside (centred) | 112 | 14 | `0x1421c8` | English |
 | slot (centred) | 118 | 14 | `0xe9e48` | site |
 | party | 150 | 14 | `0x13e568` | English |
+| party menu (centred): Change Members, Change Turn Order | 112 | 14 | `0x13aee8` | English |
 | party-line, position included | 440 | 14 | `0x13e688` | marker |
 | inventory (shop weapon list) | 134 | 12 | `0xedeec`, x 84 | marker |
 | name (shop crew tab) | 104 | 10 | `0x1d09c`, x 48 | site |
