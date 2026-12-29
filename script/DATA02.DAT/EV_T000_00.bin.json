@@ -93,7 +93,7 @@
     193
    ],
    "jp": "『メインストーリー・ミッション』は、１周目では\n全てを見ないと拠点を発てない重要なものです。\n※１周目エンディング以降はこの縛りはなくなります。\n",
-   "en": "You must see every 'Main Story mission'\nto leave a base on playthrough 1. Note:\nthe first ending lifts this limit.\n",
+   "en": "On your first playthrough, you must see\nevery 'Main Story mission' before leaving\na base. This rule ends at the credits.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -105,7 +105,7 @@
     228
    ],
    "jp": "『汎用ミッション』は、受ける・受けないは自由ですが\nストーリー・ミッションに比べてミッションMAPが長く\n報酬も良いので稼ぎたい方は受けた方が良いでしょう。\n",
-   "en": "'General missions' are optional, but their\nmaps are longer than Story missions\nand their rewards better, so take them if\nyou want to earn.\n",
+   "en": "'General missions' are optional. Their\nmaps are longer than Story mission maps,\nbut the rewards are better.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -225,7 +225,7 @@
     578
    ],
    "jp": "●パーティー編成画面の『データ切替』の役割と意味\n",
-   "en": "* What 'Switch Data' Does and Means on\nthe Party Formation Screen\n",
+   "en": "* Using 'Switch Data' on the Party\nFormation Screen\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -309,7 +309,7 @@
     823
    ],
    "jp": "『Atell』の消費は、COMMANDER系、WITCHER系の\nスタイルのメンバーを派遣すると大きくなります。\n「学生」「遊び人」「巫女」等が該当します。\n",
-   "en": "'Atell' use grows when you dispatch\nmembers with COMMANDER or WITCHER\ntype Styles, such as Student, Entertainer\nand Shrine Maiden.\n",
+   "en": "'Atell' use rises with COMMANDER\nor WITCHER Styles, such as Student,\nEntertainer and Shrine Maiden.\n",
    "max": null,
    "box": "script",
    "status": "todo",

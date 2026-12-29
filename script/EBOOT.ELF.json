@@ -2173,7 +2173,7 @@
     3510660
    ],
    "jp": "回数制限",
-   "en": "Limited",
+   "en": "Limited Uses",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -2197,7 +2197,7 @@
     3510668
    ],
    "jp": "指定ターン間",
-   "en": "Set Turns",
+   "en": "Fixed Duration",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -2569,7 +2569,7 @@
     3510796
    ],
    "jp": "敵パーティー",
-   "en": "Foe Party",
+   "en": "Enemy Party",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -3150,7 +3150,7 @@
     3511620
    ],
    "jp": "姿勢制御・防御",
-   "en": "Stance Control: Guard",
+   "en": "Stance Control (Defense)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -5128,7 +5128,7 @@
     3517744
    ],
    "jp": "錬金術士のみ出入りが許された特別な一室で、\n『錬金強化』『アイテム合成』『分解』が出来ます。",
-   "en": "A room only for Alchemists. Offers 'Alchemy\nEnhancement', 'Item Synthesis' and 'Disassemble'.",
+   "en": "Only Alchemists may enter. Offers 'Alchemy\nEnhancement', 'Item Synthesis' and 'Disassemble'.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -5164,7 +5164,7 @@
     3517760
    ],
    "jp": "武蔵のフレーム換装と人員配置が行えます。\n夕方のみ、武蔵を拠点から出港させる事が出来ます。",
-   "en": "Do a Frame Change and Crew Assignment. In the\nevening only, you can also leave port.",
+   "en": "Use Frame Change and Crew Assignment for the\nMusashi. You can also leave port in the evening only.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -5176,7 +5176,7 @@
     3517764
    ],
    "jp": "パーティー編成が出来ます。\n朝のみ、ミッション選択～派遣が出来ます。",
-   "en": "Do Party Formation. In the morning only, you can do\nMission Select and Mission Dispatch.",
+   "en": "Use Party Formation. Mission Select and Mission\nDispatch are available only in the morning.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -5296,7 +5296,7 @@
     3518268
    ],
    "jp": "■合成中の玉■",
-   "en": "■Orb in Synthesis■",
+   "en": "Orb Being Synthesized",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -5488,7 +5488,7 @@
     3518332
    ],
    "jp": "姿勢制御・防御",
-   "en": "Stance Control: Guard",
+   "en": "Stance Control (Defense)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -6161,7 +6161,7 @@
     ]
    ],
    "jp": "荷物欄及び倉庫に空きが足りません。",
-   "en": "There is not enough space in your inventory\nand the warehouse.",
+   "en": "Not enough space in your inventory and warehouse.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -6416,7 +6416,7 @@
     ]
    ],
    "jp": "使用目的を選んで下さい",
-   "en": "Choose a purpose",
+   "en": "Choose an action",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7140,7 +7140,7 @@
     3528444
    ],
    "jp": "姿勢制御・防御",
-   "en": "Stance Control: Guard",
+   "en": "Stance Control (Defense)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7170,7 +7170,7 @@
     ]
    ],
    "jp": "スキルセット終了",
-   "en": "Finish Skill Set",
+   "en": "Finish Setting Skills",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7200,7 +7200,7 @@
     ]
    ],
    "jp": "スキルセットを終了します。",
-   "en": "Finish the skill set.",
+   "en": "Finish setting skills.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7404,7 +7404,7 @@
     3530688
    ],
    "jp": "女性専用のスタイルで鎖・鞭系、楽器系武器のスペシャリスト。\nトリッキーなスタイルスキルが多く、戦況を変えたい局面で重宝。",
-   "en": "Women only. Specialist in chain, whip and\ninstrument weapons. Its many tricky Style Skills\nare a great help in turning the tide of battle.",
+   "en": "Women only. Specializes in chains, whips and\ninstruments. Its many tricky Style Skills can\nturn the tide of battle.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7476,7 +7476,7 @@
     3530712
    ],
    "jp": "拳メインの戦闘系スタイル。強力な打撃スキルが充実しているが、\n中距離以上の相手に苦戦必至という弱点がある。HP成長率が高い。",
-   "en": "A combat Style that fights with its fists. It\nhas many powerful striking skills but is sure\nto struggle against foes at middle range or\nfarther. HP grows fast.",
+   "en": "Fights with fists. Powerful striking skills and\nfast HP growth, but struggles against foes at\nmedium range or beyond.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -7704,7 +7704,7 @@
     3530788
    ],
    "jp": "武蔵ランクが最上位時、無装備のトーリと他でパーティーを組み、\n10回ミッションクリアする。",
-   "en": "At Musashi Rank Top, clear 10 missions with a\nparty of Tori, with nothing equipped, and others.",
+   "en": "At Musashi Rank Top, clear 10 missions with Tori\nand at least one other party member. Tori must\nhave nothing equipped.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9072,7 +9072,7 @@
     3531244
    ],
    "jp": "アデーレのイベント１を見た後、ミッション『アデーレ対砲撃』を\nクリア。その後、アデーレを含めたパーティーを10回派遣する。",
-   "en": "See Adele's Event 1 and clear 'Adele\nVersus Shelling', then send parties with\nAdele on 10 missions.",
+   "en": "See Adele's Event 1, then clear 'Adele\nVersus Shelling'. After that, send parties with\nAdele on 10 missions.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9252,7 +9252,7 @@
     3531304
    ],
    "jp": "ノリキのキャラクターイベント１～５を見た状態で下関に入港、\n下関に着港状態のまま７日が経過する。",
-   "en": "With Noriki's Character Events 1-5 seen, arrive\nin Shimonoseki and stay in port for 7 days.",
+   "en": "See Noriki's Character Events 1-5, then dock in\nShimonoseki and stay in port for 7 days.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9276,7 +9276,7 @@
     3531312
    ],
    "jp": "ノリキのキャラクターイベント７を見た後、\n最上位の格闘士専用服(未着衣)を着せる。",
-   "en": "See Noriki's Character Event 7, then put on\nTop-rank Brawler Garb (never worn before).",
+   "en": "See Noriki's Character Event 7, then dress him\nin Top-rank Brawler Garb (never worn before).",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9456,7 +9456,7 @@
     3531372
    ],
    "jp": "最上位の蜻蛉切を所持している状態で、\n二代が最上位のダンジョンミッションを２つ、単独でクリアする。",
-   "en": "While holding the Top-rank Tonbokiri, clear 2\ndungeon missions at Top with Futayo alone.",
+   "en": "With Top-rank Tonbokiri in your possession,\nclear 2 Top-rank dungeon missions\nwith Futayo alone.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9624,7 +9624,7 @@
     3531428
    ],
    "jp": "上位以上の黒魔術師専用服(未着衣)を着せる。",
-   "en": "Put on High-rank+ Black Mage Garb\n(never worn before).",
+   "en": "Dress Suzu in Black Mage Garb of High rank or\nabove (never worn before).",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -9636,7 +9636,7 @@
     3531432
    ],
    "jp": "上位以上の巫女専用服(未着衣)を着せる。",
-   "en": "Put on High-rank+ Shrine Maiden Garb\n(never worn before).",
+   "en": "Dress Suzu in Shrine Maiden Garb of High rank or\nabove (never worn before).",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -10260,7 +10260,7 @@
     3531640
    ],
    "jp": "上がってしまったミッションのレベルを\n元に戻します。",
-   "en": "Return raised mission levels\nto what they were.",
+   "en": "Reset increased mission levels\nto their original values.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -10784,7 +10784,7 @@
     ]
    ],
    "jp": "　各種素材＋『服地』＋お金で\n　各スタイルの専用服を買いましょう！\n\n　 『服地』は、スタイル“錬金術士”による\n　“錬金合成”で手に入ります！",
-   "en": "  Buy each Style's Garb with\nmaterials + 'Dress Cloth' + money!\n\n'Dress Cloth' comes from the 'Alchemy\nSynthesis' of the 'Alchemist' Style!",
+   "en": "  Buy each Style's Garb with\nmaterials + 'Dress Cloth' + money!\n\nGet 'Dress Cloth' through 'Alchemy Synthesis'\nas an 'Alchemist'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11093,7 +11093,7 @@
     3536592
    ],
    "jp": "武蔵の疲弊度をお金で解決します。\nただし割高なので要注意です。――以上。",
-   "en": "This settles the Musashi's fatigue with money. Please\nnote that it is expensive. --That is all.",
+   "en": "You may pay to relieve the Musashi's fatigue. Please\nnote that the cost is high. --That is all.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11474,7 +11474,7 @@
     3536752
    ],
    "jp": "T回復(HP)",
-   "en": "Turn Recovery (HP)",
+   "en": "HP Recovery per Turn",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11498,7 +11498,7 @@
     3536760
    ],
    "jp": "ターン収入",
-   "en": "Turn Income",
+   "en": "Income per Turn",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11546,7 +11546,7 @@
     3536776
    ],
    "jp": "T回復(MP)",
-   "en": "Turn Recovery (MP)",
+   "en": "MP Recovery per Turn",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -11978,7 +11978,7 @@
     3541604
    ],
    "jp": "近畿に位置するP.A.Oda領。商業都市。",
-   "en": "A P.A. Oda territory in the Kinki region. A\ncity of commerce.",
+   "en": "A trading city in P.A. Oda territory in the Kinki region.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -12026,7 +12026,7 @@
     3541624
    ],
    "jp": "中国地方西部に位置する三征西班牙領最大の港。\n名物は屋台村と賑やかなクリスマス。",
-   "en": "Tres Espana's largest port, in western Chugoku.\nKnown for its stall village and lively Christmas.",
+   "en": "Tres Espana's largest port, in western Chugoku.\nKnown for its food stalls and lively Christmas.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -12062,7 +12062,7 @@
     3541640
    ],
    "jp": "東海に位置する、独立領土のひとつ。\n新名古屋城の地脈炉暴走で消滅。現在、復旧作業中。",
-   "en": "Independent Tokai land, lost when Shin-Nagoya\nCastle's ley line reactor ran wild. Being rebuilt.",
+   "en": "An independent Tokai land, destroyed when\nShin-Nagoya Castle's reactor ran wild. Being rebuilt.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -12074,7 +12074,7 @@
     3541644
    ],
    "jp": "出港をとりやめます",
-   "en": "Cancel leaving port",
+   "en": "Cancel Departure",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -12449,7 +12449,7 @@
     3544632
    ],
    "jp": "ゴージャスでスペシャルなフルコースです。\nレベルアップの際に能力値が下がりません。――以上。",
-   "en": "This is a gorgeous, special full course.\nStats do not drop on level up. --That is all.",
+   "en": "A truly luxurious full-course meal.\nStats do not drop when you level up. --That is all.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -12479,7 +12479,7 @@
     ]
    ],
    "jp": "昇段者全員",
-   "en": "All Leveling Up",
+   "en": "All Eligible Characters",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14030,7 +14030,7 @@
     3585308
    ],
    "jp": "放置プレイ艦“武蔵”",
-   "en": "Neglect Play Ship Musashi",
+   "en": "Left Hanging Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14210,7 +14210,7 @@
     3585368
    ],
    "jp": "武蔵のフレームをコンプリートする。",
-   "en": "Complete the Musashi's frames.",
+   "en": "Collect every frame for the Musashi.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14234,7 +14234,7 @@
     3585376
    ],
    "jp": "武蔵の俗称をコンプリートする。",
-   "en": "Complete the Musashi's nicknames.",
+   "en": "Collect every nickname for the Musashi.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14258,7 +14258,7 @@
     3585384
    ],
    "jp": "トーリのパーソナルスキルをコンプリートする。",
-   "en": "Complete Tori's Personal Skills.",
+   "en": "Obtain all of Tori's Personal Skills.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -14786,7 +14786,7 @@
     3585560
    ],
    "jp": "全てのパーソナルスキルをコンプリートする。",
-   "en": "Complete every Personal Skill.",
+   "en": "Obtain every Personal Skill.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -16034,7 +16034,7 @@
     3585976
    ],
    "jp": "全女子の水着イベントを制覇する。",
-   "en": "Master every girl's swimsuit event.",
+   "en": "Complete every girl's swimsuit event.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -16058,7 +16058,7 @@
     3585984
    ],
    "jp": "全男子の水着イベントを制覇する。",
-   "en": "Master every boy's swimsuit event.",
+   "en": "Complete every boy's swimsuit event.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -16106,7 +16106,7 @@
     3586000
    ],
    "jp": "『勇者』の称号を獲得した上で、全てを抹消する。\n※このスキルは残り続けます。",
-   "en": "With the title 'Hero' obtained, erase everything.\n(This skill will remain.)",
+   "en": "Earn the title 'Hero', then erase everything.\n(This skill will remain.)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -16801,7 +16801,7 @@
     ]
    ],
    "jp": "個別に指定します。",
-   "en": "Choose one by one",
+   "en": "Select individually",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -16984,7 +16984,7 @@
     3598204
    ],
    "jp": "モブキャラクターは男子１名、女子１名です。\nここでは男子を作成します。",
-   "en": "There are 1 male and 1 female Mob characters.\nHere you create the male.",
+   "en": "There are two Mob characters, a boy and a girl.\nCreate the boy here.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -16996,7 +16996,7 @@
     3598208
    ],
    "jp": "モブキャラクターは男子１名、女子１名です。\nここでは女子を作成します。",
-   "en": "There are 1 male and 1 female Mob characters.\nHere you create the female.",
+   "en": "There are two Mob characters, a boy and a girl.\nCreate the girl here.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -17619,7 +17619,7 @@
     3607068
    ],
    "jp": "所持品を売る",
-   "en": "Sell Inventory",
+   "en": "Sell Items",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -17770,7 +17770,7 @@
     ]
    ],
    "jp": "いろいろ取り揃えてあるよ。必要な物は何だい？",
-   "en": "All kinds of goods are in stock. What do you need?",
+   "en": "We've got all kinds of goods. What do you need?",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -18115,7 +18115,7 @@
     ]
    ],
    "jp": "%sは金を%lldYen手に入れた！",
-   "en": "%s got %lldYen!",
+   "en": "%s got %lld Yen!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19095,7 +19095,7 @@
     ]
    ],
    "jp": "%sのMPが%lld回復した！",
-   "en": "%s's MP recovered by %lld!",
+   "en": "%s recovered %lld MP!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19110,7 +19110,7 @@
     ]
    ],
    "jp": "%sのHPが%lld回復した！",
-   "en": "%s's HP recovered by %lld!",
+   "en": "%s recovered %lld HP!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -19577,7 +19577,7 @@
     ]
    ],
    "jp": "■■■ 未定義の罠 : %d ■■■",
-   "en": "■■■ Undefined trap : %d ■■■",
+   "en": "*** Undefined trap: %d ***",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -21280,7 +21280,7 @@
     3612900
    ],
    "jp": "副会長。昨年度の三河からの真面目転入生。\nいろいろ家庭の事情あり。",
-   "en": "Vice President. An earnest transfer student from\nMikawa last year. Has various family matters.",
+   "en": "Vice President. An earnest transfer from Mikawa last\nyear. Complicated family situation.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -21364,7 +21364,7 @@
     3612928
    ],
    "jp": "第五特務。水戸松平の襲名者で騎士家系。人狼ハーフ。",
-   "en": "5th Special Duty Officer. Inheritor of Mito Matsudaira,\nfrom a knight family. Half werewolf.",
+   "en": "5th Special Duty Officer. Inheritor of Mito Matsudaira.\nFrom a family of knights. Half werewolf.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -21460,7 +21460,7 @@
     3612960
    ],
    "jp": "元三河の学生。本多・忠勝の息女。\n自称拙者、御座る語尾の濃い目。",
-   "en": "A former Mikawa student, Tadakatsu Honda's\ndaughter. An intense one with old samurai speech.",
+   "en": "Ex-Mikawa student, Tadakatsu Honda's daughter.\nLays the samurai talk on thick.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -21525,7 +21525,7 @@
     3612984
    ],
    "jp": "豊満で大柄な体格の食通でオタク。\n戦闘スキル『礼賛』：ターン終了毎にパーティーMPが３％回復。",
-   "en": "A gourmet and otaku of ample, hefty build.\nCombat skill 'Praise': party MP after each turn +3%",
+   "en": "A hefty gourmet and otaku.\nCombat skill 'Praise': party MP after each turn +3%",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -23173,7 +23173,7 @@
     3613596
    ],
    "jp": "幽霊（？）の少女",
-   "en": "Ghost (?) Girl",
+   "en": "Ghost Girl (?)",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24125,7 +24125,7 @@
     3613868
    ],
    "jp": "放置プレイ艦“武蔵”",
-   "en": "Neglect Play Ship Musashi",
+   "en": "'Ignore Me' Ship Musashi",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24309,7 +24309,7 @@
     ]
    ],
    "jp": "ミッション失敗につき報酬無し",
-   "en": "No reward, as the mission failed",
+   "en": "Mission failed. No reward.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24423,7 +24423,7 @@
     3619808
    ],
    "jp": "パーティーメンバーの行動順番を変更出来るぞ。\nちなみに行動順番の一番手がパーティーリーダーだ。",
-   "en": "Change the party members' turn order.\nBy the way, whoever goes first is the party leader.",
+   "en": "Change the party members' turn order.\nThe first to act is the party leader.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24447,7 +24447,7 @@
     3619816
    ],
    "jp": "パーティーＨＰ・ＭＰと、派遣コストの表示を切り替えるぞ。",
-   "en": "Switch the display between party HP and MP and\nthe dispatch cost.",
+   "en": "Toggle between party HP/MP and dispatch cost.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -24927,7 +24927,7 @@
     ]
    ],
    "jp": "パーティー条件が満たされていません。\n\n",
-   "en": "The party conditions are not met.\n\n",
+   "en": "Your party does not meet the requirements.\n\n",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -25017,7 +25017,7 @@
     ]
    ],
    "jp": "武蔵の耐久度が足りません。",
-   "en": "The Musashi does not have enough durability.",
+   "en": "The Musashi's durability is too low.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -25032,7 +25032,7 @@
     ]
    ],
    "jp": "ミッションに合ったスキルが装備品にセットされていない人が\nいますが、よろしいですか？",
-   "en": "Someone's gear is not set with skills suited to the\nmission. Is that all right?",
+   "en": "Someone's gear lacks skills suited to this mission.\nProceed anyway?",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -25047,7 +25047,7 @@
     ]
    ],
    "jp": "上位以上のキャラクターのみ。",
-   "en": "High-rank characters or above only.",
+   "en": "Only characters of High rank or above.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -27095,7 +27095,7 @@
     ]
    ],
    "jp": "服系の防具限定。",
-   "en": "Clothes-type armor only",
+   "en": "Clothing-type armor only",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -27440,7 +27440,7 @@
     ]
    ],
    "jp": "服系の防具禁止。",
-   "en": "No clothes-type armor",
+   "en": "No clothing-type armor",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -27860,7 +27860,7 @@
     ]
    ],
    "jp": "行動順番の変更はパーティに2人以上必要です。\n（ヘルパーは除く）",
-   "en": "Changing the turn order takes 2 or more in the\nparty. (Helper not counted.)",
+   "en": "You need at least 2 party members to change\nthe turn order. Helpers do not count.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -27935,7 +27935,7 @@
     ]
    ],
    "jp": "武蔵の耐久度が10%修復された！",
-   "en": "The Musashi's durability was repaired by 10%!",
+   "en": "The Musashi regained 10% durability!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -28120,7 +28120,7 @@
     ]
    ],
    "jp": "金を10000Yen手に入れた！\n武蔵の耐久度が1%減少した！",
-   "en": "You got 10000Yen!\nThe Musashi's durability fell by 1%!",
+   "en": "You got 10000 Yen!\nThe Musashi's durability fell by 1%!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -29969,7 +29969,7 @@
     ]
    ],
    "jp": "- 確認記録情報%d -",
-   "en": "- Record Info %d -",
+   "en": "- Record Information %d -",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -30288,7 +30288,7 @@
     ]
    ],
    "jp": "称号『快男児』",
-   "en": "Title 'Gallant'",
+   "en": "Title 'Dashing Man'",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -30784,7 +30784,7 @@
     3623132
    ],
    "jp": "パーティー情報を確認出来ます。",
-   "en": "Check the party's information.",
+   "en": "View party information.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -30845,7 +30845,7 @@
     3623156
    ],
    "jp": "音量、スキップ、メッセージスピードなどの調整や、\n戦闘の読み込みスピードの調整が出来ます。",
-   "en": "Adjust the volume, skip, message speed and so on,\nas well as the battle loading speed.",
+   "en": "Adjust volume, skip settings, message speed,\ncombat loading speed and more.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -30869,7 +30869,7 @@
     3623164
    ],
    "jp": "確認ポップアップを経て、タイトル画面へ戻ります。",
-   "en": "Return to the title screen after a confirmation.",
+   "en": "Confirm to return to the title screen.",
    "max": null,
    "box": "executable",
    "status": "todo",

@@ -121,7 +121,7 @@
     383
    ],
    "jp": "表示されているキャラクターと\nネームバナーの名前に関連付けられた\nキャラクター番号から判断して口パクします\n",
-   "en": "The lips move based on the character on\nscreen and the character number tied to\nthe name on the name banner.\n",
+   "en": "Lip movement depends on the character\non screen and the character number linked\nto the displayed name.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -157,7 +157,7 @@
     458
    ],
    "jp": "といったように二人同時に口パクもできますが\nこのような時は専用のコマンドで強制的に口パクを指定してあげると\n良いかもしれませんね\n",
-   "en": "Two people's lips can move at once, just\nlike that, but at times like these, it may be\nbetter to force the lip movement with its\nown special command.\n",
+   "en": "Both can move their lips at once, as you\nsaw. In that case, you may want to force\nit with a dedicated command.\n",
    "max": null,
    "box": "script",
    "status": "todo",

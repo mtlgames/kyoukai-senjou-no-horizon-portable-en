@@ -34,7 +34,7 @@
     168
    ],
    "jp": "何もしないで、行動を1回パスする",
-   "en": "Does nothing and passes for one action.",
+   "en": "Skips one action without doing anything.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -1658,7 +1658,7 @@
     5320
    ],
    "jp": "物理ATKスキル。1戦闘中1回限定。重い攻撃を放つ為の補正を行う\\n攻撃力が増える補正が掛かる",
-   "en": "Physical ATK skill. Once per battle. Readies\\nyou to deliver a heavy attack with a bonus\\nthat raises Attack.",
+   "en": "Physical ATK skill. Once per battle. Raises\\nAttack to deliver a heavy blow.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -2491,7 +2491,7 @@
     10840
    ],
    "jp": "物理ATKスキル。極め技でしめる",
-   "en": "Physical ATK skill. Squeezes with a joint lock.",
+   "en": "Physical ATK skill. Applies a joint lock.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10581,7 +10581,7 @@
     34576
    ],
    "jp": "術式ATKスキル。対戦相手(=打者)のACを強制的に下げて\\n火属性の攻撃を命中させる",
-   "en": "Spell ATK skill. Forces down the opponent's\\n(=batter's) AC to land a fire-attribute attack.",
+   "en": "Spell ATK skill. Forces the batter's AC down\\nto land a Fire-attribute attack.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -13729,7 +13729,7 @@
     42304
    ],
    "jp": "術式DEFスキル。物理／術式を本来受けるべき\\nダメージ量の25％を攻撃者へ的確に返す",
-   "en": "Spell DEF skill. Returns exactly 25% of physical\\nor spell damage due to you to the attacker.",
+   "en": "Spell DEF skill. The attacker takes 25% of the\\nphysical or spell damage you would have taken.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -20743,7 +20743,7 @@
     52792
    ],
    "jp": "特殊技能スキル。相手を戦闘不能にする効果がある",
-   "en": "Special Skill. Has the effect of leaving the\\ntarget Knocked Out.",
+   "en": "Special Skill. Leaves the target Knocked Out.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -28313,7 +28313,7 @@
     71560
    ],
    "jp": "特殊技能スキル。これがある限り、状態異常・睡魔にはならない",
-   "en": "Special Skill. As long as you have it, you\\ncannot suffer Sleep.",
+   "en": "Special Skill. As long as you have it, you\\nare immune to Sleep.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33566,7 +33566,7 @@
     73216
    ],
    "jp": "Pリーダー所持時、敵のHPのMax.値を、一律-10%する",
-   "en": "If the party leader has it, lowers every enemy's\\nMax. HP by 10%.",
+   "en": "If the party leader has it, every enemy's\\nmaximum HP drops by 10%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33958,7 +33958,7 @@
     74320
    ],
    "jp": "ミッションマップ画面で\\n通常では見逃す下位の隠し扉に気付く",
-   "en": "On the mission map screen, reveals Low hidden\\ndoors you would normally miss.",
+   "en": "On the mission map, reveals Low-rank hidden\\ndoors you would normally miss.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33970,7 +33970,7 @@
     74332
    ],
    "jp": "非戦闘画面(=MAP)に於いて、通常では見逃す下位の隠し扉や罠に気付く。",
-   "en": "On the non-combat screen (=MAP), reveals Low\\nhidden doors and traps you would normally miss.",
+   "en": "Outside combat, reveals Low-rank hidden doors\\nand traps you would normally miss on the map.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34002,7 +34002,7 @@
     74516
    ],
    "jp": "非戦闘画面(=MAP)に於いて、通常では見逃す等位以下の隠し扉や罠に気付く。",
-   "en": "On the non-combat screen (=MAP), reveals\\nmissable hidden doors and traps up to its rank.",
+   "en": "On the map, reveals hidden doors and traps\\nup to the skill's rank that you would miss.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -34226,7 +34226,7 @@
     75068
    ],
    "jp": "ドロップによるレアアイテム出現が一定の確率で上昇する。＋２％。重ね持ちで確率が加算。",
-   "en": "Raises the chance of rare item drops by a fixed\\nrate. +2%. Stacking adds the rates together.",
+   "en": "Raises the chance of rare item drops by 2%.\\nBonuses from multiple copies stack.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37507,7 +37507,7 @@
     81876
    ],
    "jp": "書記の役職に就ける。このスキルを持った者がPリーダーになってミッションに出た場合、その間、パーティーが稼いだ経験値が10%増しとなる。途中でPリーダーになった場合もその間だけ有効。",
-   "en": "Gives you the post of Secretary. EXP earned by\\nthe party +10% on missions the holder starts as\\nparty leader. If made leader partway, it works\\nfor that time only.",
+   "en": "Grants the post of Secretary. Party EXP +10%\\nwhile you lead, even if you become party leader\\npartway through a mission.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37597,7 +37597,7 @@
     82244
    ],
    "jp": "会計の役職に就ける。このスキルを持った者がPリーダーになってミッションに出た場合、その間、パーティーが稼いだ宝箱の金が10％増しとなる。途中でPリーダーになった場合もその間だけ有効。",
-   "en": "Gives you the post of Treasurer. Chest money\\nearned by the party +10% on missions the holder\\nstarts as party leader. If made leader partway, it\\nworks for that time only.",
+   "en": "Grants the post of Treasurer. Gain 10% more\\nmoney from chests while party leader, even if\\nyou take over mid-mission.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -38702,7 +38702,7 @@
     83900
    ],
    "jp": "武蔵の耐久度が上がる合金が作れる。現ランクより上位ランクの物になる際は上書きされるので同時に複数のランクは持てない。",
-   "en": "Makes an alloy that raises Musashi durability.\\nHigher ranks overwrite it, so you hold only one.",
+   "en": "Makes an alloy that raises the Musashi's\\ndurability. Higher ranks replace lower ones.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40357,7 +40357,7 @@
     87580
    ],
    "jp": "武蔵の疲弊を速く回復させる。1人当たり1％。トータル(重ね持ち有効)で回復値を加算。",
-   "en": "Speeds the Musashi's recovery from fatigue. 1%\\nper person. The total (stacking works) is added.",
+   "en": "Speeds the Musashi's recovery from fatigue.\\nAdds 1% per person. Bonuses stack.",
    "max": null,
    "box": "skill",
    "status": "todo",
