@@ -31,6 +31,7 @@ import json
 import re
 import subprocess
 import sys
+import unicodedata
 from collections import Counter
 from functools import lru_cache
 from pathlib import Path
@@ -273,9 +274,21 @@ def merge(new, overwrite):
     print(f"merged: {tltext.write(new)} rows changed")
 
 
+def two_names(entries):
+    """One Japanese name, title or label with two English wordings in the same kind of window. The game spells some
+    of them with half-width kana or other blanks in one of its tables, so they are separate entries."""
+    seen = {}
+    for e in entries.values():
+        if e["en"] and not SPOKEN & set(e["boxes"]):
+            jp = re.sub(r"\s", "", unicodedata.normalize("NFKC", e["jp"]))
+            seen.setdefault((e["box"], jp), {}).setdefault(e["en"], e["id"])
+    return [f"{' and '.join(ens.values())}: one Japanese, two wordings: {' / '.join(map(repr, ens))}"
+            for ens in seen.values() if len(ens) > 1]
+
+
 def check_all(entries, terms):
     """All English, and JP with none unless script/keep_jp.txt lists it."""
-    bad = []
+    bad = two_names(entries)
     for k, e in entries.items():
         if len(e["stored"]) > 1:
             bad.append(f"{k}: copies of one line differ: {sorted(e['stored'])[:3]}")

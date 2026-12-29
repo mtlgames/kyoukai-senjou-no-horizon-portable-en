@@ -65,6 +65,7 @@ SITES = {
     (0x165208, None): (138, ''),      # mission-prompt
     (0x16df00, None): (82, 'c'),      # system
     (0x0eb91c, None): (170, ''),      # label, material, quantity
+    (0x065734, None): (154, ''),      # label: heading of the enhancement orb popup
 }
 ALIGN = {'': 0, 'c': 0x8000, 'r': 0x4000}
 

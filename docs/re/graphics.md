@@ -115,7 +115,7 @@ illegible and stay.
 | `DATA05/GGU_200_a.gim` | 通神中 on the held panels (earlier: 中継) | redraw |
 | `DATA04/thumbnail.pak.d/GGU_999_a.gim` | 回想画像 / EVENT CG placeholder card | redraw |
 | `DATA05/BG03_221.gim` | 一六三八年 少女ホライゾン・Aの冥福を祈って 武蔵住人一同 | redraw |
-| `DATA05/GGU_053_a.gim` `DATA05/ev25_130_02.gim` | spell-chant rings (祓へ給へ ... style) | keep (decorative) |
+| `DATA05/GGU_053_a.gim` `DATA05/ev25_130_02.gim` | purification prayer on ribbons (祓へ給へ ...) | redraw (`ribbon()` in `tools/gfx_cgs.py`) |
 | `DATA05/BG09_108.gim` | edge of a spell ring, partial glyphs | keep (decorative) |
 | `DATA05/ev10_356.gim` | none readable (video frames) | keep (no text) |
 | `DATA05/GGU_185_a.gim` | tilted, blurred panel | keep (illegible) |

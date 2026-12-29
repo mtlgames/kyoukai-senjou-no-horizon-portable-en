@@ -16,6 +16,7 @@ import os
 import re
 import struct
 import sys
+import unicodedata
 from functools import lru_cache
 from pathlib import Path
 
@@ -258,9 +259,30 @@ def survey():
     return out, bad
 
 
+def plate_names():
+    """Battle plates worded differently from the skill's name in the script."""
+    def flat(jp):
+        return re.sub(r'[\s・]', '', unicodedata.normalize('NFKC', jp))
+
+    names, bad = {}, []
+    for line in (ROOT / 'script/parts.tsv').read_text(encoding='utf-8').splitlines():
+        jp, kind, _, _, en = line.split('\t')
+        if kind == 'name':
+            names.setdefault(flat(jp), set()).add(en)
+    for line in (ROOT / 'gfx/plates.tsv').read_text(encoding='utf-8').splitlines():
+        _, rect, en, jp, *full = line.split('\t')
+        want = names.get(flat(full[0] if full else jp))
+        if want and en not in want:
+            bad.append('gfx/plates.tsv: %s %s: %r, the script says %s' % (rect, jp, en, sorted(want)))
+        elif full and not want:
+            bad.append('gfx/plates.tsv: %s %s: no name %s in script/parts.tsv' % (rect, jp, full[0]))
+    return bad
+
+
 def check():
     """-> list of problems."""
     keep, bad = survey()
+    bad += plate_names()
     table = rows()
     by_tex = {r['texture']: r for r in table}
     if len(by_tex) != len(table) or len({r['row'] for r in table}) != len(table):

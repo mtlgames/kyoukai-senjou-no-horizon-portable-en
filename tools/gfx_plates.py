@@ -14,16 +14,8 @@ import gfx
 ROOT = Path(__file__).resolve().parents[1]
 FONTS = ROOT / 'fonts'
 W, H = 39, 15  # of the 40x16 cell: one pixel stays empty towards each neighbour
-# plate wording where the script name does not fit at a legible size
-SHORT = {
-    'Counterargument': 'Counter-argument',
-    'Physical Attack Training': 'Physical ATK Training',
-    'Physical Defense Training': 'Physical DEF Training',
-    'Spell Attack Training': 'Spell ATK Training',
-    'Spell Defense Training': 'Spell DEF Training',
-    'Negotiation Attack Training': 'Talk ATK Training',
-    'Negotiation Defense Training': 'Talk DEF Training',
-}
+# a hyphen lets the one word that is too long for a line break; the wording itself is the script's (gfx.py check)
+SHORT = {'Counterargument': 'Counter-argument'}
 # largest first; Bold closes up at 8 px, so the smallest size is Regular
 SIZES = ((11, 'Bold'), (10, 'Bold'), (9, 'Bold'), (8, 'Bold'), (8, 'Regular'))
 S = 8
@@ -116,7 +108,7 @@ def main():
     rows = {r['texture']: r for r in gfx.rows() if r['group'] == 'plates'}
     done, sizes = {}, {}  # texture id -> {(x, y): rotated cell}
     for line_ in (ROOT / 'gfx/plates.tsv').read_text(encoding='utf-8').splitlines():
-        tid, rect, en, jp = line_.split('\t')
+        tid, rect, en, jp = line_.split('\t')[:4]  # a fifth column is the script's name of a shortened plate
         if not jp:  # the "same cells" line: only declares rects
             continue
         x, y = map(int, rect.split(',')[:2])

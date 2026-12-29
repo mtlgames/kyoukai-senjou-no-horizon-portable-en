@@ -79,6 +79,7 @@ the marker image. "site" = draw call identified, squeeze not seen there. "guess"
 | ship-type | 144 | 10 | `0x17ad0`, x 304 | site |
 | frame (and the name above it) | 140 | 12 | `0x17ad0`, x 314 | site |
 | label, material, quantity | 170 | 14 | `0xeb91c` | guess (limit) |
+| label: 強化玉の属性 over the attribute tags of the orb popup (function `0x64be8`; popup x + 4, tags end at x + 158) | 154 | 12 | `0x65734` | read from the code |
 | save, save-place, save-slot | not patchable: the firmware's save dialog draws them | | | - |
 | battle unit names, battle message box | not patched | | `0x1d788c`, `0x1db8b0` | - |
 | speaker, narration, dialogue | not patched | | dialogue classes | unchanged |

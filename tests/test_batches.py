@@ -57,6 +57,14 @@ def test_rules():
     assert batches.punctuation('「……！？」') == '"...!?"' and batches.punctuation('「あ」') is None
 
 
+def test_one_name_one_wording():
+    def named(i, jp, en, box='mission'):
+        return entry(jp, (box,)) | dict(id=i, en=en)
+    pool = [named('0001', '究極ボス', 'Ultimate Boss'), named('0002', '究極ﾎﾞｽ', 'Ultimate'), named('0003', '究極ボス', 'Boss', 'dialogue')]
+    assert len(batches.two_names({e['id']: e for e in pool})) == 1  # half-width kana match; dialogue is free
+    assert not batches.two_names({e['id']: e for e in pool[::2]})
+
+
 def test_scene_order():
     pool = 32 + 40
     code = b''.join(struct.pack('<BIBI', 6, pool + a, 25, call) for a, call in ((0, 38), (8, 0), (4, 38), (12, 0)))

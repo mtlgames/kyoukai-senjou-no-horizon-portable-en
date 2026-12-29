@@ -23,7 +23,9 @@ personal	203
 hub	149
 system	149
 option	130
-label	218
+# 118 px free beside the numbers. The widest, "Enhancement Orb Attribute:", draws 215 px at full size and has its own call site
+# with 154 px at size 12 (0x065734).
+label	234
 material	252
 quantity	309
 # One string with the briefing, 390 px a line: client and reward share the first line.
@@ -41,5 +43,6 @@ outside	203
 slot	214
 save-place	116
 save-slot	272
-# Not squeezed: the plate ends at 167 px and docs/widths.tsv rounds every letter up.
-speaker	168
+# Not squeezed: the plate ends at 167 px and docs/widths.tsv rounds every letter up ("Bandit Shrine Maiden", 170 here,
+# draws 154 px wide).
+speaker	170

@@ -12,6 +12,12 @@ from gfx_keyguides import NARROW, SANS, pixel_mask, run, text_mask
 STATES = {'DISPATCH': ((255, 255, 255), (83, 130, 181)), 'STANDBY': ((62, 90, 132), None),
           'ACCEPTED': ((79, 50, 50), None), 'ACTIVE': ((255, 255, 255), (130, 160, 130, 150))}
 
+# the game's own 5-pixel letters of the small job strip, and an E to match
+SMALL = {'E': '### #.. ##. #.. ###', 'N': '#..# ##.# #.## #..# #..#', 'T': '### .#. .#. .#. .#.',
+         'S': '.### #... .##. ...# ###.', 'H': '#..# #..# #### #..# #..#', 'R': '###. #..# ###. #..# #..#',
+         'K': '#..# #.#. ##.. #.#. #..#', 'B': '###. #..# ###. #..# ###.', 'G': '.### #... #.## #..# .##.',
+         'W': '#...# #.#.# #.#.# #.#.# ##.##'}
+
 
 def colours(sheet, rect):
     """Original colours inside rect, commonest first."""
@@ -45,6 +51,21 @@ def draw(sheet, rect, text, style):
             sheet.put((x, y), mask, (79, 50, 50))
         else:
             centred(sheet, (x, y, w, h), pixel_mask(text, 9), (255, 255, 255))
+    elif style == 'strip':
+        seen = [c for c in colours(sheet, rect) if c[3] > 200]
+        ink = max(seen, key=lambda c: sum(c[:3]))
+        rim = next(c for c in seen if sum(c[:3]) < 400)
+        dots, pen = [], x + (w - 1 - sum(SMALL[c].index(' ') + 1 for c in text)) // 2 + 1
+        for c in text:
+            rows = SMALL[c].split()
+            dots += [(pen + i, y + 1 + j) for j, row in enumerate(rows) for i, dot in enumerate(row) if dot == '#']
+            pen += len(rows[0]) + 1
+        sheet.erase(rect)
+        for i, j in dots:
+            for p in ((i + a, j + b) for a in (-1, 0, 1) for b in (-1, 0, 1)):
+                sheet.img.putpixel(p, rim)
+        for p in dots:
+            sheet.img.putpixel(p, ink)
     elif style == 'room':
         seen = colours(sheet, rect)
         paper = seen[0]

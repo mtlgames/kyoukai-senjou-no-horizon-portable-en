@@ -1,4 +1,4 @@
-DATA03/ssn_01.gim:lo	0,0,16,40	Meal Plan	学食主導
+DATA03/ssn_01.gim:lo	0,0,16,40	Cafeteria Management	学食主導
 DATA03/ssn_01.gim:lo	16,0,16,40	Yard Nap	中庭休憩
 DATA03/ssn_01.gim:lo	32,0,16,40	Spell Protection	術式防衛
 DATA03/ssn_01.gim:lo	48,0,16,40	Spell Scouting	術式索敵
@@ -22,44 +22,44 @@ DATA03/ssn_01.gim:lo	320,0,16,40	Air Combat	空質戦闘
 DATA03/ssn_01.gim:lo	336,0,16,40	Art Gathering	芸術採取
 DATA03/ssn_01.gim:lo	352,0,16,40	Farm Gathering	農業採取
 DATA03/ssn_01.gim:lo	368,0,16,40	Industrial Gathering	工業採取
-DATA03/ssn_01.gim:lo	384,0,16,40	Water Gathering	水質採取
+DATA03/ssn_01.gim:lo	384,0,16,40	Aquatic Gathering	水質採取	水域採取
 DATA03/ssn_01.gim:lo	400,0,16,40	Land Gathering	陸質採取
 DATA03/ssn_01.gim:lo	416,0,16,40	Political Negotiation	政質交渉
 DATA03/ssn_01.gim:lo	432,0,16,40	Land Combat	陸質戦闘
-DATA03/ssn_01.gim:lo	448,0,16,40	Water Combat	水質戦闘
+DATA03/ssn_01.gim:lo	448,0,16,40	Aquatic Combat	水質戦闘	水域戦闘
 DATA03/ssn_01.gim:lo	464,0,16,40	Town Combat	街質戦闘
 DATA03/ssn_01.gim:lo	480,0,16,40	Ship Combat	艦質戦闘
 DATA03/ssn_01.gim:lo	496,0,16,40	Pass	パス
 DATA03/ssn_01.gim:lo	0,40,16,40	Poison Boost	毒性強化
 DATA03/ssn_01.gim:lo	32,40,16,40	Big Blast	大発破
-DATA03/ssn_01.gim:lo	48,40,16,40	Resist Up	抵抗値上昇
-DATA03/ssn_01.gim:lo	64,40,16,40	Physical	物理変換
+DATA03/ssn_01.gim:lo	48,40,16,40	Resistance Up	抵抗値上昇
+DATA03/ssn_01.gim:lo	64,40,16,40	Physical Shift	物理変換
 DATA03/ssn_01.gim:lo	80,40,16,40	Barrage	乱れ撃ち
-DATA03/ssn_01.gim:lo	96,40,16,40	Defense (Spell)	防変更・術
+DATA03/ssn_01.gim:lo	96,40,16,40	Defense Change (Spell)	防変更・術
 DATA03/ssn_01.gim:lo	112,40,16,40	Dark Gift	黒き恵み
-DATA03/ssn_01.gim:lo	128,40,16,40	Dark Rite	黒い祝福
+DATA03/ssn_01.gim:lo	128,40,16,40	Dark Blessing	黒い祝福
 DATA03/ssn_01.gim:lo	144,40,16,40	Best Wishes	祝意
 DATA03/ssn_01.gim:lo	160,40,16,40	Vigor	強壮
 DATA03/ssn_01.gim:lo	176,40,16,40	Quit While Ahead	勝ち逃げ
 DATA03/ssn_01.gim:lo	192,40,16,40	Toying With Them	手玉
 DATA03/ssn_01.gim:lo	208,40,16,40	Sultry Allure	濃艶
 DATA03/ssn_01.gim:lo	224,40,16,40	Turn Reset	Tリセット
-DATA03/ssn_01.gim:lo	240,40,16,40	Youth	若さ
+DATA03/ssn_01.gim:lo	240,40,16,40	Attack With Youth	若さ	若さでアタック
 DATA03/ssn_01.gim:lo	256,40,16,40	Patience	辛抱
 DATA03/ssn_01.gim:lo	272,40,16,40	Pulling Rank	先輩風
-DATA03/ssn_01.gim:lo	288,40,16,40	Minor	マイナー
-DATA03/ssn_01.gim:lo	304,40,16,40	Major	メジャー
-DATA03/ssn_01.gim:lo	320,40,16,40	Windmill	風車
+DATA03/ssn_01.gim:lo	288,40,16,40	Minor Complex	マイナー	マイナーコンプレックス
+DATA03/ssn_01.gim:lo	304,40,16,40	Major Complex	メジャー	メジャーコンプレックス
+DATA03/ssn_01.gim:lo	320,40,16,40	Windmill Theory	風車	風車の理論
 DATA03/ssn_01.gim:lo	336,40,16,40	Carefree	気楽
-DATA03/ssn_01.gim:lo	352,40,16,40	King's Hopes	王期待
+DATA03/ssn_01.gim:lo	352,40,16,40	Royal Expectations	王期待	王の期待
 DATA03/ssn_01.gim:lo	368,40,16,40	Hero	英雄
 DATA03/ssn_01.gim:lo	384,40,16,40	Meal Time	食事
-DATA03/ssn_01.gim:lo	400,40,16,40	Diet	減量
+DATA03/ssn_01.gim:lo	400,40,16,40	Diet	減量	ダイエット
 DATA03/ssn_01.gim:lo	416,40,16,40	Leeway	融通
 DATA03/ssn_01.gim:lo	432,40,16,40	Unlock	解錠
 DATA03/ssn_01.gim:lo	448,40,16,40	Unlock+	解錠+
 DATA03/ssn_01.gim:lo	464,40,16,40	Keen Eye	細心
-DATA03/ssn_01.gim:lo	480,40,16,40	Leader Change	PL変更
+DATA03/ssn_01.gim:lo	480,40,16,40	Change Party Leader	PL変更	Pリーダー変更
 DATA03/ssn_01.gim:lo	496,40,16,40	Dozing Off	居眠り
 DATA03/ssn_01.gim:lo	0,80,16,40	Divine Favor	恩寵
 DATA03/ssn_01.gim:lo	16,80,16,40	Where There Is a Will	精神一到
@@ -69,11 +69,11 @@ DATA03/ssn_01.gim:lo	64,80,16,40	Return the Curse	呪詛返し
 DATA03/ssn_01.gim:lo	80,80,16,40	Retaliation	報復
 DATA03/ssn_01.gim:lo	96,80,16,40	God of Laughter	笑いの神
 DATA03/ssn_01.gim:lo	112,80,16,40	Change Music	楽曲変更
-DATA03/ssn_01.gim:lo	128,80,16,40	Confusion	どさくさ
+DATA03/ssn_01.gim:lo	128,80,16,40	Amid the Chaos	どさくさ	どさくさ紛れ
 DATA03/ssn_01.gim:lo	144,80,16,40	Whatever	適当
 DATA03/ssn_01.gim:lo	160,80,16,40	Knack	要領
-DATA03/ssn_01.gim:lo	176,80,16,40	All Guard	皆守
-DATA03/ssn_01.gim:lo	192,80,16,40	All Charge	皆行
+DATA03/ssn_01.gim:lo	176,80,16,40	Everybody Defend	皆守	皆で守ろう
+DATA03/ssn_01.gim:lo	192,80,16,40	Everybody Attack	皆行	皆で行こう
 DATA03/ssn_01.gim:lo	208,80,16,40	Assemble	集合
 DATA03/ssn_01.gim:lo	224,80,16,40	Unity	団結
 DATA03/ssn_01.gim:lo	240,80,16,40	Gloom	消沈
@@ -97,26 +97,26 @@ DATA03/ssn_01.gim:lo	0,120,16,40	Rewind	逆回し
 DATA03/ssn_01.gim:lo	16,120,16,40	Smoke Bomb	煙玉
 DATA03/ssn_01.gim:lo	32,120,16,40	Total Sadist	ドS
 DATA03/ssn_01.gim:lo	48,120,16,40	Applause	喝采
-DATA03/ssn_01.gim:lo	64,120,16,40	Reflect	反射結界
+DATA03/ssn_01.gim:lo	64,120,16,40	Reflective Ward	反射結界
 DATA03/ssn_01.gim:lo	80,120,16,40	Ward	結界
-DATA03/ssn_01.gim:lo	96,120,16,40	Waste	無駄
+DATA03/ssn_01.gim:lo	96,120,16,40	Useless	無駄	無駄だ
 DATA03/ssn_01.gim:lo	112,120,16,40	Shortcut	近道
-DATA03/ssn_01.gim:lo	128,120,16,40	First Move	先手
+DATA03/ssn_01.gim:lo	128,120,16,40	Act First	先手	先手必勝
 DATA03/ssn_01.gim:lo	144,120,16,40	Whim	気紛
 DATA03/ssn_01.gim:lo	160,120,16,40	Honing	研磨
 DATA03/ssn_01.gim:lo	176,120,16,40	Tune-Up	整調
 DATA03/ssn_01.gim:lo	192,120,16,40	Trap Appraisal	罠鑑
 DATA03/ssn_01.gim:lo	208,120,16,40	Trap Appraisal+	罠鑑+
-DATA03/ssn_01.gim:lo	224,120,16,40	Disarm	罠解
-DATA03/ssn_01.gim:lo	240,120,16,40	Disarm+	罠解+
-DATA03/ssn_01.gim:lo	256,120,16,40	Transmute	錬成
-DATA03/ssn_01.gim:lo	272,120,16,40	Erase	抹消
+DATA03/ssn_01.gim:lo	224,120,16,40	Disarm Trap	罠解
+DATA03/ssn_01.gim:lo	240,120,16,40	Disarm Trap+	罠解+
+DATA03/ssn_01.gim:lo	256,120,16,40	Transmutation	錬成	練成
+DATA03/ssn_01.gim:lo	272,120,16,40	Erase the Record	抹消	記録抹消
 DATA03/ssn_01.gim:lo	288,120,16,40	Wicker Trunk	つづら
 DATA03/ssn_01.gim:lo	304,120,16,40	Precaution	予防策
 DATA03/ssn_01.gim:lo	320,120,16,40	Appraisal	鑑定
-DATA03/ssn_01.gim:lo	336,120,16,40	Supplement	サプリ
+DATA03/ssn_01.gim:lo	336,120,16,40	Simple Supplement	サプリ	簡易サプリ
 DATA03/ssn_01.gim:lo	352,120,16,40	Dispel	解呪
-DATA03/ssn_01.gim:lo	368,120,16,40	Shake-Up	揺振
+DATA03/ssn_01.gim:lo	368,120,16,40	Shake Up	揺振	揺さぶり
 DATA03/ssn_01.gim:lo	384,120,16,40	Repairs	復旧
 DATA03/ssn_01.gim:lo	400,120,16,40	Inside Tip	秘密情報
 DATA03/ssn_01.gim:lo	416,120,16,40	Coaching	入れ知恵
@@ -133,7 +133,7 @@ DATA03/ssn_01.gim:lo	64,160,16,40	Reckless Tackle	捨て身
 DATA03/ssn_01.gim:lo	80,160,16,40	Assault	突撃
 DATA03/ssn_01.gim:lo	96,160,16,40	Swipe	払い
 DATA03/ssn_01.gim:lo	112,160,16,40	Parry	受流
-DATA03/ssn_01.gim:lo	128,160,16,40	Shoot (Gun)	射撃・銃
+DATA03/ssn_01.gim:lo	128,160,16,40	Shoot (Firearm)	射撃・銃	射撃(銃)
 DATA03/ssn_01.gim:lo	144,160,16,40	Shoot (Bow)	射撃・弓
 DATA03/ssn_01.gim:lo	160,160,16,40	Armlock	極め技
 DATA03/ssn_01.gim:lo	176,160,16,40	Throw	投げ技
@@ -199,9 +199,9 @@ DATA03/ssn_01.gim:lo	96,240,16,40	Rebuttal	反論
 DATA03/ssn_01.gim:lo	112,240,16,40	Swing	振る
 DATA03/ssn_01.gim:lo	128,240,16,40	Excavation	発掘
 DATA03/ssn_01.gim:lo	144,240,16,40	Oratory	熱弁
-DATA03/ssn_01.gim:lo	160,240,16,40	Null Attribute Resist	属抗無効
-DATA03/ssn_01.gim:lo	176,240,16,40	Null Spell Resist	術抗無効
-DATA03/ssn_01.gim:lo	192,240,16,40	Null Physical Resist	物抗無効
+DATA03/ssn_01.gim:lo	160,240,16,40	Nullify Attribute Resistance	属抗無効	属性抵抗無効
+DATA03/ssn_01.gim:lo	176,240,16,40	Nullify Spell Resistance	術抗無効	術式抵抗無効
+DATA03/ssn_01.gim:lo	192,240,16,40	Nullify Physical Resistance	物抗無効	物理抵抗無効
 DATA03/ssn_01.gim:lo	208,240,16,40	Hard Talk	交渉重撃
 DATA03/ssn_01.gim:lo	224,240,16,40	Combo Talk	交渉連撃
 DATA03/ssn_01.gim:lo	240,240,16,40	Vanish Without a Trace	微塵隠れ
@@ -213,31 +213,31 @@ DATA03/ssn_01.gim:lo	320,240,16,40	HP Recovery	HP回復
 DATA03/ssn_01.gim:lo	336,240,16,40	Pray	祈る
 DATA03/ssn_01.gim:lo	352,240,16,40	Temptation	誘惑
 DATA03/ssn_01.gim:lo	368,240,16,40	Break Defense	防御解除
-DATA03/ssn_01.gim:lo	384,240,16,40	Items	道具
+DATA03/ssn_01.gim:lo	384,240,16,40	Use Item	道具	道具を使う
 DATA03/ssn_01.gim:lo	400,240,16,40	Quibbling	屁理屈
 DATA03/ssn_01.gim:lo	416,240,16,40	Sophistry	詭弁
-DATA03/ssn_01.gim:lo	432,240,16,40	Flank	回込
-DATA03/ssn_01.gim:lo	448,240,16,40	Unarmed Catch	無刀取
+DATA03/ssn_01.gim:lo	432,240,16,40	Circle Around	回込	回り込み
+DATA03/ssn_01.gim:lo	448,240,16,40	Bare-Handed Disarm	無刀取	無刀取り
 DATA03/ssn_01.gim:lo	464,240,16,40	Foresight	見切
-DATA03/ssn_01.gim:lo	480,240,16,40	Fake-Out	猫騙
+DATA03/ssn_01.gim:lo	480,240,16,40	Startling Clap	猫騙	猫騙し
 DATA03/ssn_01.gim:lo	496,240,16,40	Martial Arts	体術
 DATA03/ssn_01.gim:lo	0,280,16,40	Neck Breaker	首折弾
-DATA03/ssn_01.gim:lo	16,280,16,40	Iai Slash	居合斬
+DATA03/ssn_01.gim:lo	16,280,16,40	Quick-Draw Slash	居合斬	居合い斬り
 DATA03/ssn_01.gim:lo	32,280,16,40	Winding Spear	巻槍
 DATA03/ssn_01.gim:lo	48,280,16,40	Pull Down	引落
 DATA03/ssn_01.gim:lo	64,280,16,40	Heal	癒す
 DATA03/ssn_01.gim:lo	80,280,16,40	Play Music	奏でる
 DATA03/ssn_01.gim:lo	96,280,16,40	Mindbend	精神操作
-DATA03/ssn_01.gim:lo	112,280,16,40	Fudge It	うやむや
+DATA03/ssn_01.gim:lo	112,280,16,40	Art of Fudging	うやむや	うやむやの術
 DATA03/ssn_01.gim:lo	128,280,16,40	Sweet Talk	口車
 DATA03/ssn_01.gim:lo	144,280,16,40	Dull Wits	愚鈍
 DATA03/ssn_01.gim:lo	160,280,16,40	Lightning Speed	電光石火
 DATA03/ssn_01.gim:lo	176,280,16,40	Sky Dance Art	舞空術
 DATA03/ssn_01.gim:lo	192,280,16,40	Levitate	浮遊術
-DATA03/ssn_01.gim:lo	208,280,16,40	Resistance Art	抗属術
-DATA03/ssn_01.gim:lo	224,280,16,40	Lasting Resist Art	続抗属術
+DATA03/ssn_01.gim:lo	208,280,16,40	Attribute Resistance Art	抗属術
+DATA03/ssn_01.gim:lo	224,280,16,40	Lasting Attribute Resistance Art	続抗属術	持続性抗属術
 DATA03/ssn_01.gim:lo	240,280,16,40	Trap Removal Art	解罠術
-DATA03/ssn_01.gim:lo	256,280,16,40	Trap Insight Art	見破術
+DATA03/ssn_01.gim:lo	256,280,16,40	Art of Discernment	見破術
 DATA03/ssn_01.gim:lo	272,280,16,40	Key Art	鍵術
 DATA03/ssn_01.gim:lo	288,280,16,40	Group Sluggishness	集団鈍重
 DATA03/ssn_01.gim:lo	304,280,16,40	Sluggishness	鈍重
@@ -250,18 +250,18 @@ DATA03/ssn_01.gim:lo	400,280,16,40	Interest	利子
 DATA03/ssn_01.gim:lo	416,280,16,40	Good Karma	功徳
 DATA03/ssn_01.gim:lo	432,280,16,40	Group Exhaustion	集団困憊
 DATA03/ssn_01.gim:lo	448,280,16,40	Exhaustion	困憊
-DATA03/ssn_01.gim:lo	464,280,16,40	Torrent	怒濤陣
-DATA03/ssn_01.gim:lo	480,280,16,40	Torrent Art	怒濤術
+DATA03/ssn_01.gim:lo	464,280,16,40	Torrent Formation	怒濤陣
+DATA03/ssn_01.gim:lo	480,280,16,40	Raging Torrent Art	怒濤術
 DATA03/ssn_01.gim:lo	496,280,16,40	Escape	脱出
 DATA03/spn_01.gim:lo	0,0,16,40	Super Alloy	超合金
 DATA03/spn_01.gim:lo	16,0,16,40	Salesmanship	商魂
-DATA03/spn_01.gim:lo	32,0,16,40	Special Clause	特約
+DATA03/spn_01.gim:lo	32,0,16,40	Extra Coverage	特約
 DATA03/spn_01.gim:lo	48,0,16,40	Life Insurance	生保
-DATA03/spn_01.gim:lo	64,0,16,40	Haggle	値切
+DATA03/spn_01.gim:lo	64,0,16,40	Haggling	値切	値切り
 DATA03/spn_01.gim:lo	80,0,16,40	Jizuri Suzaku	地摺朱雀
 DATA03/spn_01.gim:lo	96,0,16,40	Tenacity	頑強
-DATA03/spn_01.gim:lo	112,0,16,40	Laugh Resistance	笑耐性
-DATA03/spn_01.gim:lo	128,0,16,40	Mosaic	モザイク
+DATA03/spn_01.gim:lo	112,0,16,40	Laughter Resistance	笑耐性	笑いの耐性
+DATA03/spn_01.gim:lo	128,0,16,40	God Mosaic	モザイク	ゴッドモザイク
 DATA03/spn_01.gim:lo	144,0,16,40	Money Luck	金運
 DATA03/spn_01.gim:lo	160,0,16,40	Divine Punishment	神罰
 DATA03/spn_01.gim:lo	176,0,16,40	Bribery	買収
@@ -273,7 +273,7 @@ DATA03/spn_01.gim:lo	256,0,16,40	General Remarks	総論
 DATA03/spn_01.gim:lo	272,0,16,40	Spirit Formation	精霊陣
 DATA03/spn_01.gim:lo	288,0,16,40	Spirit Festival	精霊祭
 DATA03/spn_01.gim:lo	304,0,16,40	Annulment	滅却
-DATA03/spn_01.gim:lo	320,0,16,40	Spirit Blessing	精霊加護
+DATA03/spn_01.gim:lo	320,0,16,40	Spirits' Divine Protection	精霊加護	精霊の加護
 DATA03/spn_01.gim:lo	336,0,16,40	Treasurer	会計
 DATA03/spn_01.gim:lo	352,0,16,40	Secretary	書記
 DATA03/spn_01.gim:lo	368,0,16,40	Vice Chancellors	副長会
@@ -312,83 +312,83 @@ DATA03/spn_01.gim:lo	368,40,16,40	Lottery	福引き
 DATA03/spn_01.gim:lo	384,40,16,40	Fighting Words	啖呵
 DATA03/spn_01.gim:lo	400,40,16,40	Loan	借金
 DATA03/spn_01.gim:lo	416,40,16,40	Retreat	退散
-DATA03/spn_01.gim:lo	432,40,16,40	Hide	隠れ身
+DATA03/spn_01.gim:lo	432,40,16,40	Art of Hiding	隠れ身	隠れ身の術
 DATA03/spn_01.gim:lo	448,40,16,40	Groveling Apology	土下座
 DATA03/spn_01.gim:lo	464,40,16,40	Cornered Rat	窮鼠
-DATA03/spn_01.gim:lo	480,40,16,40	MP Buyout	MP買収
+DATA03/spn_01.gim:lo	480,40,16,40	Buy Internal Ether (MP)	MP買収	拝気(MP)買取
 DATA03/spn_01.gim:lo	496,40,16,40	Self-Destruct	自爆
 DATA03/spn_01.gim:lo	0,80,16,40	Claw Run	駆爪
 DATA03/spn_01.gim:lo	16,80,16,40	Sky Wing	翔翼
-DATA03/spn_01.gim:lo	32,80,16,40	Words	幾重言葉
+DATA03/spn_01.gim:lo	32,80,16,40	Layered Words	幾重言葉
 DATA03/spn_01.gim:lo	48,80,16,40	Sharp Tongue	毒舌
 DATA03/spn_01.gim:lo	64,80,16,40	Quick Break	一服
 DATA03/spn_01.gim:lo	80,80,16,40	Spirit Jig	精霊の舞
 DATA03/spn_01.gim:lo	96,80,16,40	Exorcism	祓
-DATA03/spn_01.gim:lo	112,80,16,40	Kimi Book♥	喜美本♥
-DATA03/spn_01.gim:lo	128,80,16,40	Suzu Book♥	鈴本♥
-DATA03/spn_01.gim:lo	144,80,16,40	Asama Book♥	浅間本♥
-DATA03/spn_01.gim:lo	160,80,16,40	Mito Book♥	ミト本♥
-DATA03/spn_01.gim:lo	176,80,16,40	Naito Book♥	ナイト本♥
-DATA03/spn_01.gim:lo	192,80,16,40	Naruze Book♥	ナルゼ本♥
-DATA03/spn_01.gim:lo	208,80,16,40	Horizon Book♥	ホラ本♥
-DATA03/spn_01.gim:lo	224,80,16,40	Tori Book♥	トーリ本♥
-DATA03/spn_01.gim:lo	240,80,16,40	Super Delusion	超妄想
-DATA03/spn_01.gim:lo	256,80,16,40	Kimi Book	喜美本
-DATA03/spn_01.gim:lo	272,80,16,40	Suzu Book	鈴本
-DATA03/spn_01.gim:lo	288,80,16,40	Futayo Book	二代本
-DATA03/spn_01.gim:lo	304,80,16,40	Asama Book	浅間本
-DATA03/spn_01.gim:lo	320,80,16,40	Nori Book	ノリ本
-DATA03/spn_01.gim:lo	336,80,16,40	Adele Book	アデ本
-DATA03/spn_01.gim:lo	352,80,16,40	Mito Book	ミト本
-DATA03/spn_01.gim:lo	368,80,16,40	Naruze Book	ナルゼ本
-DATA03/spn_01.gim:lo	384,80,16,40	Naito Book	ナイト本
-DATA03/spn_01.gim:lo	400,80,16,40	Masazumi Book	正純本
-DATA03/spn_01.gim:lo	416,80,16,40	Horizon Book	ホラ本
-DATA03/spn_01.gim:lo	432,80,16,40	Tori Book	トーリ本
+DATA03/spn_01.gim:lo	112,80,16,40	Doujinshi: Kimi♥	喜美本♥
+DATA03/spn_01.gim:lo	128,80,16,40	Doujinshi: Suzu♥	鈴本♥
+DATA03/spn_01.gim:lo	144,80,16,40	Doujinshi: Asama♥	浅間本♥
+DATA03/spn_01.gim:lo	160,80,16,40	Doujinshi: Mitotsudaira♥	ミト本♥
+DATA03/spn_01.gim:lo	176,80,16,40	Doujinshi: Naito♥	ナイト本♥
+DATA03/spn_01.gim:lo	192,80,16,40	Doujinshi: Naruze♥	ナルゼ本♥
+DATA03/spn_01.gim:lo	208,80,16,40	Doujinshi: Horizon♥	ホラ本♥
+DATA03/spn_01.gim:lo	224,80,16,40	Doujinshi: Tori♥	トーリ本♥
+DATA03/spn_01.gim:lo	240,80,16,40	Super Delusion Power	超妄想	スーパー妄想力
+DATA03/spn_01.gim:lo	256,80,16,40	Doujinshi: Kimi	喜美本
+DATA03/spn_01.gim:lo	272,80,16,40	Doujinshi: Suzu	鈴本
+DATA03/spn_01.gim:lo	288,80,16,40	Doujinshi: Futayo	二代本
+DATA03/spn_01.gim:lo	304,80,16,40	Doujinshi: Asama	浅間本
+DATA03/spn_01.gim:lo	320,80,16,40	Doujinshi: Noriki	ノリ本
+DATA03/spn_01.gim:lo	336,80,16,40	Doujinshi: Adele	アデ本
+DATA03/spn_01.gim:lo	352,80,16,40	Doujinshi: Mitotsudaira	ミト本
+DATA03/spn_01.gim:lo	368,80,16,40	Doujinshi: Naruze	ナルゼ本
+DATA03/spn_01.gim:lo	384,80,16,40	Doujinshi: Naito	ナイト本
+DATA03/spn_01.gim:lo	400,80,16,40	Doujinshi: Masazumi	正純本
+DATA03/spn_01.gim:lo	416,80,16,40	Doujinshi: Horizon	ホラ本
+DATA03/spn_01.gim:lo	432,80,16,40	Doujinshi: Tori	トーリ本
 DATA03/spn_01.gim:lo	448,80,16,40	Delusion Power	妄想力
 DATA03/spn_01.gim:lo	464,80,16,40	Heart (Muneshige)	心・宗茂
 DATA03/spn_01.gim:lo	480,80,16,40	Heart (Gin)	心・誾
 DATA03/spn_01.gim:lo	496,80,16,40	Heart (Mary)	心・メアリ
 DATA03/spn_01.gim:lo	0,120,16,40	Backing	後押し
-DATA03/spn_01.gim:lo	16,120,16,40	Diploma 3/3	卒免3/3
-DATA03/spn_01.gim:lo	32,120,16,40	Diploma 2/3	卒免2/3
-DATA03/spn_01.gim:lo	48,120,16,40	Diploma 1/3	卒免1/3
-DATA03/spn_01.gim:lo	64,120,16,40	Diploma	卒免
+DATA03/spn_01.gim:lo	16,120,16,40	Graduation License 3/3	卒免3/3	卒業免許3/3
+DATA03/spn_01.gim:lo	32,120,16,40	Graduation License 2/3	卒免2/3	卒業免許2/3
+DATA03/spn_01.gim:lo	48,120,16,40	Graduation License 1/3	卒免1/3	卒業免許1/3
+DATA03/spn_01.gim:lo	64,120,16,40	Graduation License	卒免	卒業免許
 DATA03/spn_01.gim:lo	80,120,16,40	Divine Answer	冥応
 DATA03/spn_01.gim:lo	96,120,16,40	Long Story	長話
 DATA03/spn_01.gim:lo	112,120,16,40	Sense of Duty	使命感
 DATA03/spn_01.gim:lo	128,120,16,40	Cursed Blow	呪一打
-DATA03/spn_01.gim:lo	144,120,16,40	Stomp and Kick	踏蹴
-DATA03/spn_01.gim:lo	160,120,16,40	Follow-Up Hit	追打
+DATA03/spn_01.gim:lo	144,120,16,40	Insult to Injury	踏蹴	踏んだり蹴ったり
+DATA03/spn_01.gim:lo	160,120,16,40	Follow-Up Blow	追打	追い打ち
 DATA03/spn_01.gim:lo	176,120,16,40	Sturdy	屈強
 DATA03/spn_01.gim:lo	192,120,16,40	Pride	誇り
 DATA03/spn_01.gim:lo	208,120,16,40	Black Magic Talent	黒魔才能
 DATA03/spn_01.gim:lo	224,120,16,40	Transform	変身
 DATA03/spn_01.gim:lo	240,120,16,40	Grudge	恨み節
 DATA03/spn_01.gim:lo	256,120,16,40	Vigilance	広認識
-DATA03/spn_01.gim:lo	272,120,16,40	Nirvana	踊り成仏
+DATA03/spn_01.gim:lo	272,120,16,40	Nirvana Dance	踊り成仏
 DATA03/spn_01.gim:lo	288,120,16,40	Healing	治癒
 DATA03/spn_01.gim:lo	304,120,16,40	Renewal+	再生+
 DATA03/spn_01.gim:lo	320,120,16,40	Renewal	再生
-DATA03/spn_01.gim:lo	336,120,16,40	Minister's Troupe	大臣一座
+DATA03/spn_01.gim:lo	336,120,16,40	Chamberlain's Men	大臣一座
 DATA03/spn_01.gim:lo	352,120,16,40	Drugs	薬物
-DATA03/spn_01.gim:lo	368,120,16,40	Spirit	精霊術
+DATA03/spn_01.gim:lo	368,120,16,40	Spirit Spell	精霊術
 DATA03/spn_01.gim:lo	384,120,16,40	Repel	打ち払い
 DATA03/spn_01.gim:lo	400,120,16,40	Sharing	分け与え
 DATA03/spn_01.gim:lo	416,120,16,40	Heliocentrism	地動説
 DATA03/spn_01.gim:lo	432,120,16,40	Geocentrism	天動説
-DATA03/spn_01.gim:lo	448,120,16,40	Fireball	魔球
-DATA03/spn_01.gim:lo	464,120,16,40	White Tiger	白虎
+DATA03/spn_01.gim:lo	448,120,16,40	Magic Pitch	魔球
+DATA03/spn_01.gim:lo	464,120,16,40	Michiyuki Byakko	白虎	道征き白虎
 DATA03/spn_01.gim:lo	480,120,16,40	Band	バンド
 DATA03/spn_01.gim:lo	496,120,16,40	Tall Peak Dance	高嶺舞
 DATA03/spn_01.gim:lo	0,160,16,40	Absorb (Water)	吸収・水
 DATA03/spn_01.gim:lo	16,160,16,40	Absorb (Fire)	吸収・火
 DATA03/spn_01.gim:lo	32,160,16,40	Consecutive Use	連続使用
 DATA03/spn_01.gim:lo	48,160,16,40	Boulder	大岩投げ
-DATA03/spn_01.gim:lo	64,160,16,40	Pelting	石つぶて
+DATA03/spn_01.gim:lo	64,160,16,40	Stone Volley	石つぶて
 DATA03/spn_01.gim:lo	80,160,16,40	Rock Lob	石投げ
-DATA03/spn_01.gim:lo	96,160,16,40	Fire Stab	烈火突
-DATA03/spn_01.gim:lo	112,160,16,40	Big Crush	超噛砕
+DATA03/spn_01.gim:lo	96,160,16,40	Blazing Thrust	烈火突
+DATA03/spn_01.gim:lo	112,160,16,40	Super Crush	超噛砕
 DATA03/spn_01.gim:lo	128,160,16,40	Crush	噛砕
 DATA03/spn_01.gim:lo	144,160,16,40	Bite	噛付
 DATA03/spn_01.gim:lo	160,160,16,40	Claw Riot	爪乱舞
@@ -404,7 +404,7 @@ DATA03/spn_01.gim:lo	304,160,16,40	Zero Out	チャラ
 DATA03/spn_01.gim:lo	320,160,16,40	Spell Showdown	術式勝負
 DATA03/spn_01.gim:lo	336,160,16,40	Spell Ban	術式封印
 DATA03/spn_01.gim:lo	352,160,16,40	Wrap Up	切り上げ
-DATA03/spn_01.gim:lo	368,160,16,40	Scatter Cash	ばらまき
+DATA03/spn_01.gim:lo	368,160,16,40	Throwing Money Around	ばらまき	金ばらまき
 DATA03/spn_01.gim:lo	384,160,16,40	Ether Aid	流体供給
 DATA03/spn_01.gim:lo	400,160,16,40	Damp Hands	湿った手
 DATA03/spn_01.gim:lo	416,160,16,40	Counsel	弁護
@@ -412,23 +412,23 @@ DATA03/spn_01.gim:lo	432,160,16,40	Lechery	淫靡
 DATA03/spn_01.gim:lo	448,160,16,40	Praise	礼賛
 DATA03/spn_01.gim:lo	464,160,16,40	Curry	カレー
 DATA03/spn_01.gim:lo	480,160,16,40	Sticky	粘着
-DATA03/spn_01.gim:lo	496,160,16,40	Iron Wall	鋼の壁
+DATA03/spn_01.gim:lo	496,160,16,40	Steel Wall	鋼の壁
 DATA03/spn_01.gim:lo	0,200,16,40	Rip and Tear	掻き毟り
 DATA03/spn_01.gim:lo	16,200,16,40	Sever	割断
 DATA03/spn_01.gim:lo	32,200,16,40	Pile Shot	杭打ち
 DATA03/spn_01.gim:lo	48,200,16,40	Tackle	体当たり
-DATA03/spn_01.gim:lo	64,200,16,40	Appoint	任命
+DATA03/spn_01.gim:lo	64,200,16,40	Appointed, Like It or Not	任命	勝手に任命
 DATA03/spn_01.gim:lo	80,200,16,40	Hard Hit Reflection	重撃反射
 DATA03/spn_01.gim:lo	96,200,16,40	Combo Reflection	連撃反射
 DATA03/spn_01.gim:lo	112,200,16,40	By a Thread	首の皮
 DATA03/spn_01.gim:lo	128,200,16,40	Numbness	痺れ
-DATA03/spn_01.gim:lo	144,200,16,40	Null Defense	防御無効
+DATA03/spn_01.gim:lo	144,200,16,40	Nullify Defense	防御無効	防御無効化
 DATA03/spn_01.gim:lo	160,200,16,40	Yayoi	弥生月
 DATA03/spn_01.gim:lo	176,200,16,40	Kisaragi	如月
 DATA03/spn_01.gim:lo	192,200,16,40	Mutsuki	睦月
-DATA03/spn_01.gim:lo	208,200,16,40	Royal SP	銀鎖RSP
-DATA03/spn_01.gim:lo	224,200,16,40	Chain SP	銀鎖SP
-DATA03/spn_01.gim:lo	240,200,16,40	Chain Hit	銀鎖攻撃
+DATA03/spn_01.gim:lo	208,200,16,40	Silver Chains RSP	銀鎖RSP
+DATA03/spn_01.gim:lo	224,200,16,40	Silver Chains SP	銀鎖SP
+DATA03/spn_01.gim:lo	240,200,16,40	Silver Chains Hit	銀鎖攻撃
 DATA03/spn_01.gim:lo	256,200,16,40	Concentrated Fire	集中砲火
 DATA03/spn_01.gim:lo	272,200,16,40	Bombardment	砲撃
 DATA03/spn_01.gim:lo	288,200,16,40	Bullet Storm	弾幕
@@ -448,7 +448,7 @@ DATA03/spn_01.gim:lo	496,200,16,40	Absorb (Wind)	吸収・風
 DATA03/spn_01.gim:lo	208,240,16,40	All Range	距離無視
 DATA03/spn_01.gim:lo	224,240,16,40	Slash to Ribbons	滅多切り
 DATA03/spn_01.gim:lo	240,240,16,40	Off With the Head	首撥ね
-DATA03/spn_01.gim:lo	256,240,16,40	Nature's Fury	自然激怒
+DATA03/spn_01.gim:lo	256,240,16,40	Fury of Nature	自然激怒	自然の激怒
 DATA03/spn_01.gim:lo	272,240,16,40	Wrath of the Forest	森の怒り
 DATA03/spn_01.gim:lo	288,240,16,40	Dance of Leaves	葉の舞い
 DATA03/spn_01.gim:lo	304,240,16,40	Hit and Run	一撃離脱
@@ -466,12 +466,12 @@ DATA03/spn_01.gim:lo	480,240,16,40	Raging Blaze	燃え盛る
 DATA03/spn_01.gim:lo	496,240,16,40	Spell (Water)	術式・水
 DATA03/spn_01.gim:lo	16,280,16,40	Dance	舞う
 DATA03/spn_01.gim:lo	32,280,16,40	Harmony	和気
-DATA03/spn_01.gim:lo	48,280,16,40	Flat Blow	水平打撃
+DATA03/spn_01.gim:lo	48,280,16,40	Horizontal Strike	水平打撃
 DATA03/spn_01.gim:lo	64,280,16,40	Whack-a-Mole	土竜叩き
 DATA03/spn_01.gim:lo	80,280,16,40	Chalk	チョーク
-DATA03/spn_01.gim:lo	96,280,16,40	All Push	押し一手
+DATA03/spn_01.gim:lo	96,280,16,40	Keep Pressing	押し一手
 DATA03/spn_01.gim:lo	112,280,16,40	Raging Torrent	怒濤
-DATA03/spn_01.gim:lo	128,280,16,40	Field Opinion	現場意見
+DATA03/spn_01.gim:lo	128,280,16,40	Voice From the Field	現場意見	現場の意見
 DATA03/spn_01.gim:lo	144,280,16,40	Nodding	相槌
 DATA03/spn_01.gim:lo	160,280,16,40	Good Listener	聞き上手
 DATA03/spn_01.gim:lo	176,280,16,40	Wine and Dine	接待
@@ -484,43 +484,43 @@ DATA03/spn_01.gim:lo	272,280,16,40	Conciliation Defense	懐柔防御
 DATA03/spn_01.gim:lo	288,280,16,40	Pinpoint Focus	一点集中
 DATA03/spn_01.gim:lo	304,280,16,40	Let Loose	ぶっ放す
 DATA03/spn_01.gim:lo	320,280,16,40	Volley Fire	一斉射撃
-DATA03/spn_01.gim:lo	336,280,16,40	Mood M	ムードM
-DATA03/spn_01.gim:lo	352,280,16,40	Re-Range	レンジ戻し
-DATA04/ssn_01.bco	16,40,16,40	Nullify Resist	抵抗無効
-DATA04/ssn_01.bco	384,80,16,40	Bone Cutter	骨断ち
-DATA04/ssn_01.bco	400,80,16,40	Spirit Cleave	一刀霊断
+DATA03/spn_01.gim:lo	336,280,16,40	Life of the Party	ムードM	ムードメーカー
+DATA03/spn_01.gim:lo	352,280,16,40	Reset Range	レンジ戻し
+DATA04/ssn_01.bco	16,40,16,40	Nullify Resistance	抵抗無効
+DATA04/ssn_01.bco	384,80,16,40	Cut to the Bone	骨断ち
+DATA04/ssn_01.bco	400,80,16,40	Ghost Cleaver	一刀霊断
 DATA04/ssn_01.bco	416,80,16,40	Wave Power	波動の力
-DATA04/ssn_01.bco	432,80,16,40	Atemi	当て身
+DATA04/ssn_01.bco	432,80,16,40	Stunning Blow	当て身
 DATA04/ssn_01.bco	96,120,16,40	Block All	絶対防御
-DATA04/ssn_01.bco	416,160,16,40	Physical Attack Training	物攻精進
+DATA04/ssn_01.bco	416,160,16,40	Physical Attack+	物攻精進
 DATA04/ssn_01.bco	0,200,16,40	Evade All	絶対回避
-DATA04/ssn_01.bco	256,200,16,40	Negotiation Defense Training	交防精進
-DATA04/ssn_01.bco	272,200,16,40	Spell Defense Training	術防精進
-DATA04/ssn_01.bco	288,200,16,40	Physical Defense Training	物防精進
-DATA04/ssn_01.bco	304,200,16,40	Negotiation Attack Training	交攻精進
-DATA04/ssn_01.bco	320,200,16,40	Spell Attack Training	術攻精進
-DATA04/ssn_01.bco	48,280,16,40	Certain Kill	必殺
+DATA04/ssn_01.bco	256,200,16,40	Negotiation Defense+	交防精進
+DATA04/ssn_01.bco	272,200,16,40	Spell Defense+	術防精進
+DATA04/ssn_01.bco	288,200,16,40	Physical Defense+	物防精進
+DATA04/ssn_01.bco	304,200,16,40	Negotiation Attack+	交攻精進
+DATA04/ssn_01.bco	320,200,16,40	Spell Attack+	術攻精進
+DATA04/ssn_01.bco	48,280,16,40	Sure Kill	必殺
 DATA04/ssn_01.bco	288,280,16,40	Rotate Back	ロ・テ後退
 DATA04/ssn_01.bco	304,280,16,40	Rotate Forward	ロ・テ前進
 DATA04/ssn_01.bco	0,0,16,40 16,0,16,40 32,0,16,40 48,0,16,40 64,0,16,40 80,0,16,40 96,0,16,40 112,0,16,40 128,0,16,40 144,0,16,40 160,0,16,40 176,0,16,40 192,0,16,40 208,0,16,40 224,0,16,40 240,0,16,40 256,0,16,40 272,0,16,40 288,0,16,40 304,0,16,40 320,0,16,40 336,0,16,40 352,0,16,40 368,0,16,40 384,0,16,40 400,0,16,40 416,0,16,40 432,0,16,40 448,0,16,40 464,0,16,40 480,0,16,40 496,0,16,40 0,40,16,40 32,40,16,40 48,40,16,40 64,40,16,40 80,40,16,40 96,40,16,40 112,40,16,40 128,40,16,40 144,40,16,40 160,40,16,40 176,40,16,40 192,40,16,40 208,40,16,40 224,40,16,40 240,40,16,40 256,40,16,40 272,40,16,40 288,40,16,40 304,40,16,40 320,40,16,40 336,40,16,40 352,40,16,40 368,40,16,40 384,40,16,40 400,40,16,40 416,40,16,40 432,40,16,40 448,40,16,40 464,40,16,40 480,40,16,40 496,40,16,40 0,80,16,40 16,80,16,40 32,80,16,40 48,80,16,40 64,80,16,40 80,80,16,40 96,80,16,40 112,80,16,40 128,80,16,40 144,80,16,40 160,80,16,40 176,80,16,40 192,80,16,40 208,80,16,40 224,80,16,40 240,80,16,40 256,80,16,40 272,80,16,40 288,80,16,40 304,80,16,40 320,80,16,40 336,80,16,40 352,80,16,40 368,80,16,40 448,80,16,40 464,80,16,40 480,80,16,40 496,80,16,40 0,120,16,40 16,120,16,40 32,120,16,40 48,120,16,40 64,120,16,40 80,120,16,40 112,120,16,40 128,120,16,40 144,120,16,40 160,120,16,40 176,120,16,40 192,120,16,40 208,120,16,40 224,120,16,40 240,120,16,40 256,120,16,40 272,120,16,40 288,120,16,40 304,120,16,40 320,120,16,40 336,120,16,40 352,120,16,40 368,120,16,40 384,120,16,40 400,120,16,40 416,120,16,40 432,120,16,40 448,120,16,40 464,120,16,40 480,120,16,40 496,120,16,40 0,160,16,40 16,160,16,40 32,160,16,40 48,160,16,40 64,160,16,40 80,160,16,40 96,160,16,40 112,160,16,40 128,160,16,40 144,160,16,40 160,160,16,40 176,160,16,40 192,160,16,40 208,160,16,40 224,160,16,40 240,160,16,40 256,160,16,40 272,160,16,40 288,160,16,40 304,160,16,40 320,160,16,40 336,160,16,40 352,160,16,40 368,160,16,40 384,160,16,40 400,160,16,40 432,160,16,40 448,160,16,40 464,160,16,40 480,160,16,40 496,160,16,40 16,200,16,40 32,200,16,40 48,200,16,40 64,200,16,40 80,200,16,40 96,200,16,40 112,200,16,40 128,200,16,40 144,200,16,40 160,200,16,40 176,200,16,40 192,200,16,40 208,200,16,40 224,200,16,40 240,200,16,40 336,200,16,40 352,200,16,40 368,200,16,40 384,200,16,40 400,200,16,40 416,200,16,40 432,200,16,40 448,200,16,40 464,200,16,40 480,200,16,40 496,200,16,40 0,240,16,40 16,240,16,40 32,240,16,40 48,240,16,40 64,240,16,40 80,240,16,40 96,240,16,40 112,240,16,40 128,240,16,40 144,240,16,40 160,240,16,40 176,240,16,40 192,240,16,40 208,240,16,40 224,240,16,40 240,240,16,40 256,240,16,40 272,240,16,40 288,240,16,40 304,240,16,40 320,240,16,40 336,240,16,40 352,240,16,40 368,240,16,40 384,240,16,40 400,240,16,40 416,240,16,40 432,240,16,40 448,240,16,40 464,240,16,40 480,240,16,40 496,240,16,40 0,280,16,40 16,280,16,40 32,280,16,40 64,280,16,40 80,280,16,40 96,280,16,40 112,280,16,40 128,280,16,40 144,280,16,40 160,280,16,40 176,280,16,40 192,280,16,40 208,280,16,40 224,280,16,40 240,280,16,40 256,280,16,40 272,280,16,40 320,280,16,40 336,280,16,40 352,280,16,40 368,280,16,40 384,280,16,40 400,280,16,40 416,280,16,40 432,280,16,40 448,280,16,40 464,280,16,40 480,280,16,40 496,280,16,40	(same cells as DATA03/ssn_01.gim:lo)	
-DATA04/spn_01.bco	112,80,16,40	Kimi Book EX	喜美本極
-DATA04/spn_01.bco	128,80,16,40	Suzu Book EX	鈴本極
-DATA04/spn_01.bco	144,80,16,40	Asama Book EX	浅間本極
-DATA04/spn_01.bco	160,80,16,40	Mito Book EX	ミト本極
-DATA04/spn_01.bco	176,80,16,40	Naruze Book EX	ナル本極
-DATA04/spn_01.bco	192,80,16,40	Naito Book EX	ナイ本極
-DATA04/spn_01.bco	208,80,16,40	Horizon Book EX	ホラ本極
-DATA04/spn_01.bco	224,80,16,40	Tori Book EX	トーリ本極
-DATA04/spn_01.bco	400,160,16,40	KO Proof	戦不不可
+DATA04/spn_01.bco	112,80,16,40	Top Secret: Kimi	喜美本極
+DATA04/spn_01.bco	128,80,16,40	Top Secret: Suzu	鈴本極
+DATA04/spn_01.bco	144,80,16,40	Top Secret: Asama	浅間本極
+DATA04/spn_01.bco	160,80,16,40	Top Secret: Mitotsudaira	ミト本極
+DATA04/spn_01.bco	176,80,16,40	Top Secret: Naruze	ナル本極
+DATA04/spn_01.bco	192,80,16,40	Top Secret: Naito	ナイ本極
+DATA04/spn_01.bco	208,80,16,40	Top Secret: Horizon	ホラ本極
+DATA04/spn_01.bco	224,80,16,40	Top Secret: Tori	トーリ本極
+DATA04/spn_01.bco	400,160,16,40	Knockout Immunity	戦不不可
 DATA04/spn_01.bco	0,200,16,40	Spineless	骨抜き
-DATA04/spn_01.bco	112,200,16,40	Immunity	全属不可
+DATA04/spn_01.bco	112,200,16,40	Secondary Immunity	全属不可
 DATA04/spn_01.bco	352,200,16,40	Sleep Immunity	睡魔不可
 DATA04/spn_01.bco	432,200,16,40	Paralysis Immunity	マヒ不可
 DATA04/spn_01.bco	272,240,16,40	Petrify	石化付与
-DATA04/spn_01.bco	416,240,16,40	Too Flat	貧乳回避
+DATA04/spn_01.bco	416,240,16,40	Too Flat to Hit	貧乳回避
 DATA04/spn_01.bco	304,280,16,40	Piercing Round	貫通弾
-DATA04/spn_01.bco	368,280,16,40	Gag Follow-Up	ボケの後
-DATA04/spn_01.bco	384,280,16,40	Gag Lead-In	ボケの先
+DATA04/spn_01.bco	368,280,16,40	Funny Man Last	ボケの後
+DATA04/spn_01.bco	384,280,16,40	Funny Man First	ボケの先
 DATA04/spn_01.bco	400,280,16,40	PRR (Rear)	PRR・後
 DATA04/spn_01.bco	416,280,16,40	PRR (Front)	PRR・前
 DATA04/spn_01.bco	0,0,16,40 16,0,16,40 32,0,16,40 48,0,16,40 64,0,16,40 80,0,16,40 96,0,16,40 112,0,16,40 128,0,16,40 144,0,16,40 160,0,16,40 176,0,16,40 192,0,16,40 208,0,16,40 224,0,16,40 240,0,16,40 256,0,16,40 272,0,16,40 288,0,16,40 304,0,16,40 320,0,16,40 336,0,16,40 352,0,16,40 368,0,16,40 384,0,16,40 400,0,16,40 416,0,16,40 432,0,16,40 448,0,16,40 464,0,16,40 480,0,16,40 496,0,16,40 0,40,16,40 16,40,16,40 32,40,16,40 48,40,16,40 64,40,16,40 80,40,16,40 96,40,16,40 112,40,16,40 128,40,16,40 144,40,16,40 160,40,16,40 176,40,16,40 192,40,16,40 208,40,16,40 224,40,16,40 240,40,16,40 256,40,16,40 272,40,16,40 288,40,16,40 304,40,16,40 320,40,16,40 336,40,16,40 352,40,16,40 368,40,16,40 384,40,16,40 400,40,16,40 416,40,16,40 432,40,16,40 448,40,16,40 464,40,16,40 480,40,16,40 496,40,16,40 0,80,16,40 16,80,16,40 32,80,16,40 48,80,16,40 64,80,16,40 80,80,16,40 96,80,16,40 240,80,16,40 256,80,16,40 272,80,16,40 288,80,16,40 304,80,16,40 320,80,16,40 336,80,16,40 352,80,16,40 368,80,16,40 384,80,16,40 400,80,16,40 416,80,16,40 432,80,16,40 448,80,16,40 464,80,16,40 480,80,16,40 496,80,16,40 0,120,16,40 16,120,16,40 32,120,16,40 48,120,16,40 64,120,16,40 80,120,16,40 96,120,16,40 112,120,16,40 128,120,16,40 144,120,16,40 160,120,16,40 176,120,16,40 192,120,16,40 208,120,16,40 224,120,16,40 240,120,16,40 256,120,16,40 272,120,16,40 288,120,16,40 304,120,16,40 320,120,16,40 336,120,16,40 352,120,16,40 368,120,16,40 384,120,16,40 400,120,16,40 416,120,16,40 432,120,16,40 448,120,16,40 464,120,16,40 480,120,16,40 496,120,16,40 0,160,16,40 16,160,16,40 32,160,16,40 48,160,16,40 64,160,16,40 80,160,16,40 96,160,16,40 112,160,16,40 128,160,16,40 144,160,16,40 160,160,16,40 176,160,16,40 192,160,16,40 208,160,16,40 224,160,16,40 240,160,16,40 256,160,16,40 272,160,16,40 288,160,16,40 304,160,16,40 320,160,16,40 336,160,16,40 352,160,16,40 368,160,16,40 384,160,16,40 416,160,16,40 432,160,16,40 448,160,16,40 464,160,16,40 480,160,16,40 496,160,16,40 16,200,16,40 32,200,16,40 48,200,16,40 64,200,16,40 80,200,16,40 96,200,16,40 128,200,16,40 144,200,16,40 160,200,16,40 176,200,16,40 192,200,16,40 208,200,16,40 224,200,16,40 240,200,16,40 256,200,16,40 272,200,16,40 288,200,16,40 304,200,16,40 320,200,16,40 336,200,16,40 368,200,16,40 384,200,16,40 400,200,16,40 416,200,16,40 448,200,16,40 464,200,16,40 480,200,16,40 496,200,16,40 208,240,16,40 224,240,16,40 240,240,16,40 256,240,16,40 288,240,16,40 304,240,16,40 320,240,16,40 336,240,16,40 352,240,16,40 368,240,16,40 384,240,16,40 400,240,16,40 432,240,16,40 448,240,16,40 464,240,16,40 480,240,16,40 496,240,16,40 16,280,16,40 32,280,16,40 48,280,16,40 64,280,16,40 80,280,16,40 96,280,16,40 112,280,16,40 128,280,16,40 144,280,16,40 160,280,16,40 176,280,16,40 192,280,16,40 208,280,16,40 224,280,16,40 240,280,16,40 256,280,16,40 272,280,16,40 288,280,16,40 320,280,16,40 336,280,16,40 352,280,16,40	(same cells as DATA03/spn_01.gim:lo)	

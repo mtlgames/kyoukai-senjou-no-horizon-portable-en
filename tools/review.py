@@ -268,12 +268,12 @@ def judged():
     now, rows, left = english(), [], []
     asked = {tuple(m) for p in REVIEW.glob('judge_*.txt')
              for m in re.findall(r'^>> (\w{4}) (\w{4}) (\w{10}) ', p.read_text(encoding='utf8'), re.M)}
-    of = {k: review for review, k, _ in asked}
     for path in sorted(REVIEW.glob('judge_*.md')):
         for line in path.read_text(encoding='utf8').splitlines():
             r = line.split('\t')
-            if r[0] == 'review' and len(r) > 1:  # copied from the format line
-                r[0] = of.get(r[1], '')
+            if r[0] == 'review' and len(r) > 1:  # copied from the format line, sometimes with the digest as the key
+                hits = [(review, k) for review, k, digest in asked if r[1] in (k, digest)]
+                r[:2] = hits[0] if len(hits) == 1 else ('', '')
             if len(r) != 5 or r[1] not in now:
                 continue
             same = (r[0], r[1], batches.digest(now[r[1]])) in asked

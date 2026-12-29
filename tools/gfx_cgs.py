@@ -9,7 +9,7 @@ from pathlib import Path
 
 import cv2
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import gfx
 
@@ -37,6 +37,16 @@ def text(s, at, h, color=WHITE, font='narrow', glow=None, edge=None, upright=Fal
                                  np.array([x1, y1]) + n * h / 2, np.array([x0, y0]) + n * h / 2)]
     return 'text', dict(s=s, quad=at, color=color, font=font, glow=glow, edge=edge, behind=behind, spread=spread,
                         align=align)
+
+
+def ribbon(s, points, h, fill, color=(235, 250, 250), glow=((150, 235, 235), 0.8, 0.5)):
+    """Lettering along a curved band, spaced out to fill it. points = its middle line in reading order, h = letter
+    height, fill = height of the strip that first gets the band's own colour (the darker pixels of each stretch)."""
+    x, y = np.array(points, float).T
+    t = np.r_[0, np.cumsum(np.hypot(np.diff(x), np.diff(y)))]
+    fit = [np.polyfit(t, v, min(4, len(t) - 1)) for v in (x, y)]
+    line = np.array([np.polyval(f, np.arange(0, t[-1], 0.25)) for f in fit]).T
+    return 'ribbon', dict(s=s, line=line, h=h, fill=fill, color=color, glow=glow, quad=[tuple(p) for p in line])
 
 
 def band(x0, y0, x1, y1, h):
@@ -110,6 +120,67 @@ def coverage(op, size):
     m = cv2.getPerspectiveTransform(src, quad * S)
     big = cv2.warpPerspective(np.array(box), m, (w * S, h * S), flags=cv2.INTER_LINEAR)
     return cv2.resize(big, (w, h), interpolation=cv2.INTER_AREA).astype(float) / 255
+
+
+def do_ribbon(img, op):
+    line, half = op['line'], op['fill'] / 2
+    h, w = img.shape[:2]
+    # place along (u) and across (v, down the letters) the band of every pixel, supersampled
+    step = np.gradient(line, axis=0)
+    step /= np.hypot(*step.T)[:, None]
+    ys, xs = (np.mgrid[0:h * 4, 0:w * 4] + 0.5) / 4 - 0.5
+    x0, y0, bw, bh = bbox(line, op['fill'], w, h)
+    part = np.s_[y0 * 4:(y0 + bh) * 4, x0 * 4:(x0 + bw) * 4]
+    px, py = xs[part].ravel(), ys[part].ravel()
+    close = np.zeros((h, w), np.uint8)
+    cv2.polylines(close, [np.round(line).astype(np.int32)], False, 1, int(op['fill']) + 6)
+    close = np.repeat(np.repeat(close, 4, 0), 4, 1)[part].ravel() > 0
+    near = np.zeros(px.size, int)
+    near[close] = np.concatenate([
+        np.argmin((a[:, None] - line[:, 0]) ** 2 + (b[:, None] - line[:, 1]) ** 2, 1)
+        for a, b in zip(np.array_split(px[close], 100), np.array_split(py[close], 100))])
+    d = np.array([px, py]).T - line[near]
+    v = d[:, 1] * step[near, 0] - d[:, 0] * step[near, 1]
+    u = d[:, 0] * step[near, 0] + d[:, 1] * step[near, 1]
+    inside = close & (np.abs(u) < 0.5)  # past an end the nearest point is the end itself
+    u = near * 0.25 + u
+
+    def shrink(values):
+        full = np.zeros((h * 4, w * 4))
+        full[part] = np.where(inside, values, 0).reshape(full[part].shape)
+        return cv2.resize(full, (w, h), interpolation=cv2.INTER_AREA)
+
+    # the strip in the band's own colour: over 24 pixels of its length, the mean of the darkest fifth
+    at = near.reshape(bh * 4, bw * 4)[2::4, 2::4] / 4
+    strip = (np.abs(v) <= half - 1).reshape(bh * 4, bw * 4)[2::4, 2::4] & inside.reshape(bh * 4, bw * 4)[2::4, 2::4]
+    crop = img[y0:y0 + bh, x0:x0 + bw].astype(float)
+    places = np.arange(0, line.shape[0] / 4 + 6, 6)
+    tones = []
+    for p in places:
+        c = crop[strip & (np.abs(at - p) <= 12)]
+        tones.append(c[np.argsort(c.sum(1))[:max(1, len(c) // 5)]].mean(0))
+    tone = np.stack([np.interp(at, places, [c[i] for c in tones]) for i in range(3)], 2)
+    full = np.zeros((h, w, 3))
+    full[y0:y0 + bh, x0:x0 + bw] = tone
+    paint(img, shrink(np.abs(v) <= half), full)
+
+    font = ImageFont.truetype(str(ROOT / 'fonts/LiberationSansNarrow-Bold.ttf'), 200)
+    cap = -font.getbbox('H', anchor='ls')[1]
+    k = cap / op['h']  # font pixels per picture pixel
+    room, width = line.shape[0] / 4 * k, font.getlength(op['s'])
+    track = min((room * 0.97 - width) / len(op['s']), cap * 0.25)
+    canvas = Image.new('L', (int(room) + 1, cap + 80))
+    draw, pen = ImageDraw.Draw(canvas), (room - width - track * (len(op['s']) - 1)) / 2
+    for c in op['s']:
+        draw.text((pen, cap + 40), c, font=font, fill=255, anchor='ls')
+        pen += font.getlength(c) + track
+    ink = np.array(canvas.filter(ImageFilter.GaussianBlur(k / 8)))
+    where = [a.astype(np.float32).reshape(bh * 4, bw * 4) for a in (u * k, v * k + cap / 2 + 40)]
+    cov = cv2.remap(ink, *where, cv2.INTER_LINEAR, borderValue=0).ravel()
+    cov = np.clip(shrink(cov / 255) * 1.15, 0, 1)
+    color, radius, strength = op['glow']
+    paint(img, cv2.GaussianBlur(cov, (0, 0), radius) * strength, color)
+    paint(img, cov, op['color'])
 
 
 def paint(img, alpha, color):
@@ -430,6 +501,40 @@ def ev18_116_02():
     ]
 
 
+def GGU_053_a():  # the purification prayer (harae kotoba): the plates carry its refrain, the rings its text
+    lit = dict(color=(240, 253, 253), glow=((0, 225, 232), 2.2, 1.0))
+    return [
+        ribbon('AWAGIHARA', [(121, 3), (116, 9), (112, 22), (110.5, 36), (111.5, 50)], 6, 9),
+        ribbon('CLEANSE US, PURIFY US', [(106, 74), (107.5, 85), (110, 101), (114, 121), (118.5, 139), (125, 157),
+                                         (131, 173), (136, 184)], 7.5, 14),
+        ribbon('HEAR US', [(149, 196), (153, 206), (158.5, 218), (165, 230)], 5.5, 9),
+        ribbon('CLEANSE, PURIFY', [(231, 57), (234, 72), (240, 94), (246, 113), (249.5, 123), (253, 134)], 6.5, 10),
+        erase(band(133, 241.5, 260.5, 228, 17), 'all'),
+        text('CLEANSE US, PURIFY US', (134, 241.5, 260, 228.2), 13, **lit),
+        erase([(104, 256), (123, 253), (123, 265), (104, 267)], 'all'),
+        text('SEAL', (105, 261, 122, 259.5), 9, **lit),
+    ]
+
+
+def ev25_130_02():  # as GGU_053_a; the right side of the ring is its back, so it runs upwards
+    return [
+        ribbon('CLEANSED AT AWAGIHARA, THE GREAT GODS CAME FORTH',
+               [(133, -7), (130, 1), (125, 14), (121.5, 32), (119.5, 60), (120, 85), (123, 112), (128, 148), (135, 180),
+                (144, 204), (157, 232), (174, 260), (188, 280)], 7, 12),
+        ribbon('CLEANSE US, PURIFY US', [(105, 114), (107, 130), (111, 149), (117, 171), (123, 193), (130, 214),
+                                         (138.5, 233), (148, 251), (160, 269), (166, 278)], 11, 16),
+        ribbon('ALL EVIL, SIN AND IMPURITY, CLEANSE AND PURIFY',
+               [(342, 280), (346, 270), (351, 258), (356, 243), (361, 224), (365, 204), (368, 184), (369.5, 160),
+                (369.5, 136), (367.5, 112), (364, 88), (361, 74), (357.5, 60), (350.5, 41)], 7, 12),
+        ribbon('CLEANSE US', [(377, 96), (376, 82), (373, 66), (369, 50), (364.5, 34)], 7, 11),
+        erase([(62, 205), (102, 210), (102, 236), (62, 231)], lambda r, g, b: b > 50, grow=2),
+        text('Internal', [(100, 211), (64, 206), (64, 217), (100, 222)], 0, (80, 215, 220), 'serif',  # seen from behind
+             glow=((20, 110, 115), 1.5, 0.6)),
+        text('Ether', [(96, 223), (68, 219), (68, 230), (96, 234)], 0, (80, 215, 220), 'serif',
+             glow=((20, 110, 115), 1.5, 0.6)),
+    ]
+
+
 def ev03_bg():
     ink = dict(color=(50, 50, 56), edge=(245, 248, 255))
     rows = [(77, 'Release Date:', 'February 28, 2013'), (93, 'Price:', 'First-Run Limited Edition  10,479 yen (tax incl.)'),
@@ -485,6 +590,8 @@ NOTES = {
     'GGU_176_a': ('Asama Shrine / White Sand Pedestal', '浅間神社 白砂代座'),
     'ev12_166': ('Metabo Rip-Off / Ohiroshiki', '滅多ボリ屋 御広敷家'),
     'ev18_116_02': ('ENGLAND', '英国'),
+    'GGU_053_a': ('CLEANSE US, PURIFY US / AT AWAGIHARA / HEAR US / SEAL', '祓比給閉清米給閉 祓詞 関合'),
+    'ev25_130_02': ('CLEANSE US, PURIFY US / the purification prayer / Internal Ether', '祓比給閉清米給閉 祓詞 拝気'),
     'ev03.bg': ('Horizon in the Middle of Nowhere PORTABLE: release date, prices, publisher, developer, genre',
                 '境界線上のホライゾン PORTABLE 発売予定日 価格 発売 企画・製作 開発 ジャンル'),
 }
@@ -504,6 +611,9 @@ def build(row):
             if kind == 'erase':
                 do_erase(work, rgb if op['fill'] is None else work, op)
                 rects.append(bbox(op['poly'], 0, w, h))
+            elif kind == 'ribbon':
+                do_ribbon(work, op)
+                rects.append(bbox(op['quad'], op['fill'], w, h))
             else:
                 do_text(work, rgb, op)
                 rects.append(bbox(op['quad'], 4, w, h))
