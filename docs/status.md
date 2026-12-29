@@ -2,7 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate, not started.
+- **Phase:** 6. Translate, in progress.
+- **Phase 6 how-to:** `tools/batches.py` (split, check, merge, fix, pairs, chapters; text format in `tools/tltext.py`: 4-letter
+  keys, identical strings share one entry, the tool wraps by pixel width). `tools/compose.py` builds gear and skill names,
+  battle log lines and effect lists from `script/parts.tsv`. `tools/review.py` runs codex reviews and turns reports into fix
+  files. `tools/scenes.py NAME` prints a scene with speakers. Batches: b001-b003 names, b004-b100 dialogue in story order,
+  b101-b131 system text, p001-p009 parts. Briefs in `docs/*-brief.md`, voices in `docs/style-reference.md`.
+  To resume: `ls work/tl/b*.out.tsv` against `b???.tsv` shows untranslated batches, `work/review/*.report.md` reviewed ones.
+- **Width overflow:** about 1,040 composed list names and some speaker plates are wider than their cell in full words. An
+  engine change (squeeze wide list text) is being built: `docs/re/textdraw.md`, `tools/enginepatch.py`.
 - **Marker build:** Phase 5 passed 2026-12-29. `python -X utf8 tools/marker.py check` exited 0.
   35,553 IDs, 50 measured groups, boxes.py 0 problems. See `docs/re/markers.md`, `docs/boxes.tsv`,
   `docs/fonts.md`. The disposable `build/horizon-portable_en.iso` (SHA-1
