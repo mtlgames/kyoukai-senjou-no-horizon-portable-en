@@ -73,7 +73,7 @@
     168
    ],
    "jp": "同じ対面レイヤーで続けて対面オープンすると\nクロスフェードで切り替わります\n",
-   "en": "",
+   "en": "Open one portrait after another on the\nsame portrait layer, and they switch\nwith a crossfade.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -115,7 +115,7 @@
     273
    ],
    "jp": "表情だけをクロスフェードで変えられないんですか？\n表情変更コマンドだと一瞬で変わってしまうんですが…\n",
-   "en": "",
+   "en": "Um, can't you crossfade just the\nexpression? With the expression change\ncommand, it changes in an instant...\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -127,7 +127,7 @@
     378
    ],
    "jp": "同じ対面で表情だけ変えてオープンすればできるわね\nまぁ表情データがあればの話だけど\n",
-   "en": "",
+   "en": "You can if you open the same portrait\nwith only the expression changed. Well, if\nthere's expression data for it, that is.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -139,7 +139,7 @@
     788
    ],
    "jp": "ざっとこんな感じかしらね\n",
-   "en": "",
+   "en": "And that's roughly how it goes.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -151,7 +151,7 @@
     893
    ],
    "jp": "あの先輩…\n一瞬だけ暗くなっているんですが\n",
-   "en": "",
+   "en": "Um, Senpai... It goes dark, just\nfor an instant.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -163,7 +163,7 @@
     998
    ],
    "jp": "あぁこれねー\n",
-   "en": "",
+   "en": "Ahh, this, huh?\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -175,7 +175,7 @@
     1033
    ],
    "jp": "本当は同じ対面素体を綺麗にクロスフェードしたい時は\n古い表示はそのままに\n",
-   "en": "",
+   "en": "Really, when you want a clean crossfade\non the same portrait body, you leave the\nold one showing as is,\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -187,7 +187,7 @@
     1068
    ],
    "jp": "新しい表示を上からフェードで表示し終わってから\n古い表示を一瞬で消す…\n",
-   "en": "",
+   "en": "fade the new one in on top of it, and\nonce that's done, wipe the old one\nin an instant...\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -199,7 +199,7 @@
     1103
    ],
    "jp": "といった手順で処理しなければいけないんだけど\n",
-   "en": "",
+   "en": "That's the order you'd have to do it in, but\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -211,7 +211,7 @@
     1138
    ],
    "jp": "今のシステムは違う形状の対面素体を\nクロスフェードすることしか考えてないからねー\n",
-   "en": "",
+   "en": "the current system only has crossfades\nbetween portrait bodies of different\nshapes in mind.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -223,7 +223,7 @@
     1173
    ],
    "jp": "その代わり対面の表情変更は\n読み込みなしで一瞬で変更することが可能だから\n",
-   "en": "",
+   "en": "In exchange, a portrait's expression can\nbe changed in an instant with no loading,\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -235,7 +235,7 @@
     1208
    ],
    "jp": "そこはトレードオフで…\n",
-   "en": "",
+   "en": "so call it a trade-off...\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -247,7 +247,7 @@
     1313
    ],
    "jp": "なんとかならないんですか？\n",
-   "en": "",
+   "en": "Can't anything be done about it?\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -259,7 +259,7 @@
     1418
    ],
    "jp": "必要なら担当にコマンド作らせるけど\n",
-   "en": "",
+   "en": "If we need it, I'll make the person in\ncharge write a command for it, but\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -271,7 +271,7 @@
     1453
    ],
    "jp": "「できれば勘弁して…」\nとか泣き言を言ってたからねぇ\n",
-   "en": "",
+   "en": "they were whining, 'Please, spare\nme if you can...'\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -283,7 +283,7 @@
     1488
    ],
    "jp": "本当にどうしてもってときには\n2枚の対面レイヤーを駆使することで可能だって言ってたわね\n",
-   "en": "",
+   "en": "They did say that if you absolutely\nhave to, you can do it by juggling two\nportrait layers.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -295,7 +295,7 @@
     1523
    ],
    "jp": "準備が面倒くさいけど\nたとえばこんな感じね\n",
-   "en": "",
+   "en": "The setup's a pain, but here's an example.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -307,7 +307,7 @@
     2533
    ],
    "jp": "まぁ表情の変更は素直に対面表情コマンドを使いなさい\nてことで…\n",
-   "en": "",
+   "en": "So the moral is, just be good and use the\nportrait expression command to change\nexpressions...\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -319,7 +319,7 @@
     2638
    ],
    "jp": "えー\n",
-   "en": "",
+   "en": "Awww.\n",
    "max": null,
    "box": "script",
    "status": "todo",

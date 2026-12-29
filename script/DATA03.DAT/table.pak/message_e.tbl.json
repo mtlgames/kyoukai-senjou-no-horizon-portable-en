@@ -9,7 +9,7 @@
     116
    ],
    "jp": "防御フェーズサイドの行動",
-   "en": "",
+   "en": "Defense phase side's action",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -21,7 +21,7 @@
     132
    ],
    "jp": "恐怖の影響で、何もできない！",
-   "en": "",
+   "en": "Under Fear: unable to do anything!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -33,7 +33,7 @@
     148
    ],
    "jp": "マヒの影響で、何もできない！",
-   "en": "",
+   "en": "Under Paralysis: unable to do anything!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -45,7 +45,7 @@
     164
    ],
    "jp": "戦闘不能のため、動けない！",
-   "en": "",
+   "en": "Knocked Out: unable to move!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -57,7 +57,7 @@
     180
    ],
    "jp": "石化のため、動けない！",
-   "en": "",
+   "en": "Petrified: unable to move!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -69,7 +69,7 @@
     196
    ],
    "jp": "姿勢制御・防御の影響で、何もできない！",
-   "en": "",
+   "en": "Under Stance Control (Defense):\\nunable to do anything!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -81,7 +81,7 @@
     212
    ],
    "jp": "混乱の影響で、何もできない！",
-   "en": "",
+   "en": "Under Confusion: unable to do anything!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -93,7 +93,7 @@
     228
    ],
    "jp": "睡魔の影響で、何もできない！",
-   "en": "",
+   "en": "Under Sleep: unable to do anything!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -105,7 +105,7 @@
     244
    ],
    "jp": "威圧の影響で、何もできない！",
-   "en": "",
+   "en": "Under Pressure: unable to do anything!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -117,7 +117,7 @@
     260
    ],
    "jp": "脱力の影響で、攻撃力が低下している！",
-   "en": "",
+   "en": "Under Weakness: Attack is lowered!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -129,7 +129,7 @@
     276
    ],
    "jp": "挑発の影響で、防御力が低下している！",
-   "en": "",
+   "en": "Under Provocation: Defense is lowered!",
    "max": null,
    "box": "battle",
    "status": "todo",

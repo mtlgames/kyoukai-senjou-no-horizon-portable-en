@@ -9,7 +9,7 @@
     252
    ],
    "jp": "勝利条件：\\n10ターン以内に、敵HPを0にして全滅させろ！",
-   "en": "",
+   "en": "Victory condition:\\nWipe out the enemy (HP 0) within 10 turns!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -21,7 +21,7 @@
     268
    ],
    "jp": "勝利条件：\\n15ターン以内に、敵HPを0にして全滅させろ！",
-   "en": "",
+   "en": "Victory condition:\\nWipe out the enemy (HP 0) within 15 turns!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -33,7 +33,7 @@
     284
    ],
    "jp": "勝利条件：\\n20ターン以内に、敵HPを0にして全滅させろ！",
-   "en": "",
+   "en": "Victory condition:\\nWipe out the enemy (HP 0) within 20 turns!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -45,7 +45,7 @@
     300
    ],
    "jp": "勝利条件：\\n30ターン以内に、敵HPを0にして全滅させろ！",
-   "en": "",
+   "en": "Victory condition:\\nWipe out the enemy (HP 0) within 30 turns!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -57,7 +57,7 @@
     316
    ],
    "jp": "勝利条件：\\n3ターン以内に、敵HPを0にして全滅させろ！",
-   "en": "",
+   "en": "Victory condition:\\nWipe out the enemy (HP 0) within 3 turns!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -69,7 +69,7 @@
     332
    ],
    "jp": "勝利条件：\\n5ターン以内に、敵HPを0にして全滅させろ！",
-   "en": "",
+   "en": "Victory condition:\\nWipe out the enemy (HP 0) within 5 turns!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -81,7 +81,7 @@
     348
    ],
    "jp": "勝利条件：\\n10ターン以内に、敵HPを0にして全滅させろ！",
-   "en": "",
+   "en": "Victory condition:\\nWipe out the enemy (HP 0) within 10 turns!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -93,7 +93,7 @@
     364
    ],
    "jp": "勝利条件：\\n5ターン以内に、敵HPを50％以下にしろ！",
-   "en": "",
+   "en": "Victory condition:\\nCut enemy HP to 50% or less within 5 turns!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -105,7 +105,7 @@
     380
    ],
    "jp": "勝利条件：\\n1ターンの間、味方HPを1以上残し、生き残れ！",
-   "en": "",
+   "en": "Victory condition:\\nSurvive for 1 turn with at least 1 ally HP left!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -117,7 +117,7 @@
     396
    ],
    "jp": "勝利条件：\\n3ターンの間、味方HPを1以上残し、生き残れ！",
-   "en": "",
+   "en": "Victory condition:\\nSurvive for 3 turns with at least 1 ally HP left!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -129,7 +129,7 @@
     412
    ],
    "jp": "勝利条件：\\n10ターンの間、味方HPを1以上残し、生き残れ！",
-   "en": "",
+   "en": "Victory condition:\\nSurvive for 10 turns with at least 1 ally HP left!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -141,7 +141,7 @@
     428
    ],
    "jp": "勝利条件：\\n10ターンの間、受けるダメージを総HP10％以内に抑えろ！",
-   "en": "",
+   "en": "Victory condition:\\nLimit damage to 10% of total HP for 10 turns!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -153,7 +153,7 @@
     444
    ],
    "jp": "勝利条件：\\nターンオーバー前に、味方HPを0にしろ！",
-   "en": "",
+   "en": "Victory condition:\\nGet ally HP to 0 before the turns run out!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -165,7 +165,7 @@
     460
    ],
    "jp": "勝利条件：\\nターンオーバー前に、敵HPを1～5の範囲にしろ！",
-   "en": "",
+   "en": "Victory condition:\\nGet enemy HP to 1-5 before the turns run out!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -177,7 +177,7 @@
     476
    ],
    "jp": "勝利条件：\\n5ターン以内に敵全滅、又は5ターン終了時にHPを敵より上回れ！",
-   "en": "",
+   "en": "Victory condition:\\nWipe out the enemy within 5 turns, or have more\\nHP than the enemy when turn 5 ends!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -189,7 +189,7 @@
     492
    ],
    "jp": "勝利条件：\\n敵HPを50％以下にしつつ、味方HPを0にしろ！",
-   "en": "",
+   "en": "Victory condition:\\nCut enemy HP to 50% or less, ally HP to 0!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -201,7 +201,7 @@
     508
    ],
    "jp": "勝利条件：\\n10ターン以内に、敵に攻撃を1回以上命中させろ！",
-   "en": "",
+   "en": "Victory condition:\\nHit the enemy at least once within 10 turns!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -213,7 +213,7 @@
     524
    ],
    "jp": "勝利条件：\\n1ターン以内に、敵に攻撃を1回以上命中させろ！",
-   "en": "",
+   "en": "Victory condition:\\nHit the enemy at least once within 1 turn!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -225,7 +225,7 @@
     540
    ],
    "jp": "勝利条件：\\n1ターン以内に、敵の攻撃を1回以上回避しろ！",
-   "en": "",
+   "en": "Victory condition:\\nEvade at least 1 enemy attack within 1 turn!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -237,7 +237,7 @@
     556
    ],
    "jp": "勝利条件：\\n射撃攻撃を1回以上、実行しろ！",
-   "en": "",
+   "en": "Victory condition:\\nUse a Ranged Attack at least once!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -249,7 +249,7 @@
     572
    ],
    "jp": "勝利条件：\\n物理攻撃・物理防御を１回以上ずつ、実行しろ！",
-   "en": "",
+   "en": "Victory condition:\\nUse Physical Attack and Defense once or more!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -261,7 +261,7 @@
     588
    ],
    "jp": "勝利条件：\\n術式攻撃・術式防御を１回以上ずつ、実行しろ！",
-   "en": "",
+   "en": "Victory condition:\\nUse Spell Attack and Defense once or more!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -273,7 +273,7 @@
     604
    ],
    "jp": "勝利条件：\\n『睦月』を１回以上、実行しろ！",
-   "en": "",
+   "en": "Victory condition:\\nUse 'Mutsuki' at least once!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -285,7 +285,7 @@
     620
    ],
    "jp": "勝利条件：\\n敵全員を状態異常『睡魔』にしろ！",
-   "en": "",
+   "en": "Victory condition:\\nInflict the status ailment 'Sleep' on all enemies!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -297,7 +297,7 @@
     636
    ],
    "jp": "勝利条件：\\n10ターンの間、『何もしない』だけで、生き残れ！",
-   "en": "",
+   "en": "Victory condition:\\nSurvive for 10 turns using only 'Do Nothing'!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -309,7 +309,7 @@
     652
    ],
    "jp": "勝利条件：\\n5ターンの間、攻撃をせず、回避だけで、生き残れ！",
-   "en": "",
+   "en": "Victory condition:\\nSurvive 5 turns by evasion only, no attacking!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -321,7 +321,7 @@
     668
    ],
    "jp": "勝利条件：\\n5ターンの間、防御だけで、生き残れ！",
-   "en": "",
+   "en": "Victory condition:\\nSurvive for 5 turns using only defense!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -333,7 +333,7 @@
     684
    ],
    "jp": "勝利条件：\\n10ターンの間、防御だけで、生き残れ！",
-   "en": "",
+   "en": "Victory condition:\\nSurvive for 10 turns using only defense!",
    "max": null,
    "box": "battle",
    "status": "todo",

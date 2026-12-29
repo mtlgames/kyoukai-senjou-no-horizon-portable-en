@@ -35,7 +35,7 @@
     53
    ],
    "jp": "●メインコマンド『生徒会室』について\n",
-   "en": "",
+   "en": "* About the Main Command 'Student\nCouncil Room'\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -47,7 +47,7 @@
     88
    ],
    "jp": "『生徒会室』は、武蔵のフレーム換装や復旧工事、\n人員配置、次の拠点に向けて出港を行う場所です。\n※出港は夕方限定です。\n",
-   "en": "",
+   "en": "This is the place for the Musashi's Frame\nChange, repairs, Crew Assignment and\nleaving for the next base (evenings only).\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -59,7 +59,7 @@
     123
    ],
    "jp": "●フレーム換装について\n",
-   "en": "",
+   "en": "* About Frame Change\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -71,7 +71,7 @@
     158
    ],
    "jp": "『武蔵フレーム』には『通常型』『術式型』『戦闘型』\n『経済型』の４種類あり、換装＋人員配置する事で\n様々な恩恵を受けられます。\n",
-   "en": "",
+   "en": "There are 4 Musashi Frames: 'Standard',\n'Spell', 'Combat' and 'Economy'. Add\nCrew Assignment for various benefits.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -83,7 +83,7 @@
     193
    ],
    "jp": "最初から装備されている『通常型』以外のフレームは\n購買で買う事になりますが、購買にそれらを並べるには\n特定のミッションをクリアする必要があります。\n",
-   "en": "",
+   "en": "Frames other than the starting 'Standard'\nare sold at the School Store, once certain\nmissions have been cleared.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -95,7 +95,7 @@
     228
    ],
    "jp": "●復旧工事について\n",
-   "en": "",
+   "en": "* About Repairs\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -107,7 +107,7 @@
     263
    ],
    "jp": "パーティーをミッションに派遣すると、\n１ターン経過毎に武蔵のＨＰが損耗していきます。\nこの損耗した率を本ゲームでは『疲弊度』と呼びます。\n",
-   "en": "",
+   "en": "The Musashi loses HP each turn a party\nspends on a mission. 'Fatigue' is the\npercentage of its maximum HP lost.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -119,7 +119,7 @@
     298
    ],
    "jp": "疲弊度が85％になると出港が不可能となります。\n一方で、拠点の停泊期日を超えると\nゲームオーバーとなってしまいます。\n",
-   "en": "",
+   "en": "At 85% Fatigue, you can no longer leave\nport. Yet if you stay at a base past the\ndeadline, it is game over.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -131,7 +131,7 @@
     333
    ],
    "jp": "疲弊度を回復させるには、購買で回復アイテムを買う、\nミッションの報酬、ドロップで回復アイテムを獲得\nする、生徒会室で復旧工事を依頼する等があります。\n",
-   "en": "",
+   "en": "Recovery items (School Store, rewards,\ndrops) and repairs ordered in the Student\nCouncil Room, etc. lower Fatigue.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -143,7 +143,7 @@
     368
    ],
    "jp": "●人員配置について\n",
-   "en": "",
+   "en": "* About Crew Assignment\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -155,7 +155,7 @@
     403
    ],
    "jp": "中央後艦の後部は指揮官室となっており、ここに配置\nされたキャラクターが特定のスキルを持っていた場合、\n武蔵からの様々な恩恵が受けられるようになります。\n",
-   "en": "",
+   "en": "The central rear ship's aft is the\ncommander's room. A character there\nwith certain skills brings various benefits.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -167,7 +167,7 @@
     438
    ],
    "jp": "恩恵の例：\n通常型フレームの時、指揮官がスキル『物理索敵』を\n所持していた場合、ミッションの戦闘難易度が下がる。\n",
-   "en": "",
+   "en": "Example: With the Standard Frame, a\ncommander who has 'Physical Scouting'\nlowers the difficulty of mission battles.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -179,7 +179,7 @@
     473
    ],
    "jp": "恩恵の割合は、他艦に配置された人員のステータスや、\n武蔵ランク、武蔵フレームと指揮官のスタイルの相性と\nいったデータにより変動します。\n",
-   "en": "",
+   "en": "The benefit varies with other ships' crew\nstats, Musashi Rank, and how well Frame\nand commander's Style match.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -191,7 +191,7 @@
     508
    ],
    "jp": "●出港について\n",
-   "en": "",
+   "en": "* About Leaving Port\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -203,7 +203,7 @@
     543
    ],
    "jp": "こなすべき『メインストーリー・ミッション』を全て\nクリアしており(１周目限定)、疲弊度が85％未満なら、\n夕方、次の拠点へ向けて出港する事が出来ます。\n",
-   "en": "",
+   "en": "With every 'Main Story mission' clear\n(playthrough 1 only) and Fatigue under\n85%, you can leave port in the evening.\n",
    "max": null,
    "box": "script",
    "status": "todo",

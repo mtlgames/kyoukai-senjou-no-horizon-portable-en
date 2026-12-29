@@ -109,6 +109,13 @@ def tables():
     return marker.measurements(), {**widths(), **SYMBOLS}
 
 
+@lru_cache
+def squeezed():
+    """{box: px} for windows where the engine patch narrows wide text."""
+    rows = (ROOT / 'docs/squeeze.tsv').read_text(encoding='utf8').splitlines()
+    return {b: int(px) for b, px in (r.split('\t') for r in rows if r and r[0] != '#')}
+
+
 def pixels(line, script=False):
     """A drawn line's width. Codes in event scripts vanish, printf arguments get a long value."""
     line = CODE.sub(lambda m: EXPAND.get(m[0], '') if m[0][0] == '%' else '' if script else m[0], line)
@@ -118,7 +125,7 @@ def pixels(line, script=False):
 
 def limits(e):
     """(px, lines, centred cells) over all windows. Text no wider or longer than the Japanese original also passes."""
-    boxes = [tables()[0][b] for b in e['boxes']]
+    boxes = [(squeezed()[b], tables()[0][b][1], 0) if b in squeezed() else tables()[0][b] for b in e['boxes']]
     px, count = min(b[0] for b in boxes), min(b[1] for b in boxes)
     cells = min((b[2] for b in boxes if b[2]), default=0)
     lines = [x for x in e['jp'].split(BR)]

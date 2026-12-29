@@ -1,0 +1,40 @@
+# Boxes whose draw call tools/enginepatch.py squeezes and centres by real width. The engine's floor is 0.5 of the letter
+# width; these limits hold text to about 0.55 (style and weapon-type, the narrowest cells, to 0.5).
+# box, widest unsqueezed line in px at size 14 that still fits. Source and call sites: docs/re/textdraw.md.
+mission	404
+mission-status	280
+mission-prompt	250
+mission-label	72
+name	194
+inventory	243
+command	203
+card	145
+skill	392
+skill-use	174
+skill-value	105
+weapon-type	92
+equipment-heading	414
+item-action	145
+prompt	309
+style	100
+personal	203
+hub	149
+system	149
+option	130
+label	218
+material	236
+quantity	309
+# One string with the briefing, 390 px a line: client and reward share the first line.
+client	240
+reward	410
+condition	690
+ship-type	261
+frame	254
+party	272
+position	50
+outside	203
+slot	214
+save-place	116
+save-slot	272
+# Not squeezed: the plate ends at 167 px and docs/widths.tsv rounds every letter up.
+speaker	168

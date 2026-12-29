@@ -53,6 +53,9 @@ def bbox(points, pad, w, h):
 
 def do_erase(img, orig, op):
     h, w = img.shape[:2]
+    if op['mode'] == 'line':
+        cv2.polylines(img, [np.array(op['poly'], np.int32)], False, op['fill'], 1, cv2.LINE_AA)
+        return
     area = np.zeros((h, w), np.uint8)
     cv2.fillPoly(area, [np.array(op['poly'], np.int32)], 255)
     if op['fill'] is not None:
@@ -230,7 +233,7 @@ def ev16_322():
     return [
         erase([(184, 37), (217, 22), (221, 31), (188, 46)], lambda r, g, b: (g > 110) & (b > 110)),
         text('Inari SANCT', (187, 41, 219, 26), 5.5, (255, 225, 225)),
-        erase([(184, 83), (219, 75), (219, 102), (185, 114)], 'all'),
+        erase([(183, 82), (220, 75), (220, 97), (183, 112)], 'all', fill=(49, 39, 45)),
         text('Approved', (180, 101, 224, 87), 11, (240, 240, 245), 'serif'),
     ]
 
@@ -260,8 +263,8 @@ def ev23_216_01():
         erase([(428, 49), (452, 56), (480, 70), (480, 93), (450, 80), (428, 70)],
               lambda r, g, b: (r > 75) & (b > 75), grow=2),
         text('Smite Evil', (431, 62, 479, 80), 12, WHITE, 'serif', glow=g, edge=edge),
-        erase([(212, 63), (312, 45), (315, 61), (215, 79)], lambda r, g, b: (r > 110) & (b > 90), grow=1),
-        text('Asama Shrine', (215, 72, 311, 54), 9, (235, 250, 235)),
+        erase(band(212, 70.5, 314, 50.5, 8), lambda r, g, b: (r > 105) & (b > 105), grow=1),
+        text('Asama Shrine', (216, 70, 310, 51.5), 8, (235, 250, 235)),
     ]
 
 
@@ -279,8 +282,8 @@ def ev08_093():
     def line(x0, y0, x1, y1, pad=7):
         return [(x0, y0 - pad), (x1, y1 - pad), (x1, y1 + pad), (x0, y0 + pad)]
 
-    def rub(poly, thr=18):
-        return erase(poly, 'dark', thr, 1, 9)
+    def rub(poly, thr=10):
+        return erase(poly, 'dark', thr, 2, 9)
 
     return [
         rub([(322, 130), (472, 138), (474, 154), (322, 151)]),
@@ -288,13 +291,13 @@ def ev08_093():
         rub(line(345, 205, 432, 214)),
         rub(line(328, 230, 480, 244, 6.5)),
         rub(line(305, 245, 480, 262.5, 6.5)),
-        rub(line(294, 259, 425, 274, 5.5), 14),
+        rub(line(294, 259, 425, 274, 5.5)),
         text('How to Save Her', (329, 142, 468, 148), 13, ink, 'thin', spread=0.05),
-        text('Benefits of going', (356, 181, 478, 189), 9.5, ink, 'thin'),
-        text('Secure sovereignty', (347, 206, 432, 213), 9.5, ink, 'thin'),
-        text('Abilities a state needs:', (330, 228, 478, 243), 9, ink, 'thin'),
-        text('1. To stand equal to others', (312, 243, 478, 261), 9, ink, 'thin'),
-        text('2. To sustain the state', (297, 258, 424, 271), 8.5, ink, 'thin'),
+        text('Benefits of going', (378, 182, 480, 189), 9.5, ink, 'thin'),
+        text('Secure sovereignty', (372, 208, 464, 215), 9.5, ink, 'thin'),
+        text('Abilities a state needs:', (340, 229, 478, 242), 8.5, ink, 'thin'),
+        text('1. To equal other states', (320, 245, 470, 260), 8, ink, 'thin'),
+        text('2. To sustain the state', (305, 261, 424, 272), 7.5, ink, 'thin'),
     ]
 
 
@@ -320,15 +323,20 @@ def GGU_099_a():
 
 
 def GGU_104_a():
-    bubble = (152, 36, 36)
+    # the top of the speech bubble, which the Japanese heading overlapped: redrawn
+    rim = [(275, 91), (281, 88), (288, 90), (294, 87), (300, 89), (305, 90), (311, 88), (316, 87), (322, 89),
+           (327, 90)]
     return [
-        erase(box(291, 57, 348, 62), lambda r, g, b: (r > 165) & (b > 165), grow=1),
-        text('Asama Shrine', (294, 59.5, 344, 59.5), 4.5, (245, 255, 245)),
-        erase(box(270, 66, 333, 90), lambda r, g, b: (r > 90) & (g > 80) & (b < g - 25), grow=2),
-        erase(box(274, 89, 325, 104), 'all', fill=bubble),
-        erase(box(324, 90, 333, 101), lambda r, g, b: (g > 75) & (b > 75)),
-        erase(box(295, 99, 361, 114), lambda r, g, b: (g > 75) & (b > 75)),
-        erase(box(342, 78, 361, 84), lambda r, g, b: g < 200, grow=0),
+        erase(box(291, 57, 348, 61), lambda r, g, b: (r > 165) & (b > 165), grow=0),
+        text('Asama Shrine', (294, 59, 344, 59), 4.5, (245, 255, 245)),
+        erase(box(270, 66, 333, 87), lambda r, g, b: (r > 90) & (g > 80) & (b < g - 25), grow=2),
+        erase(rim + [(327, 86), (275, 86)], 'all', fill=(72, 54, 46)),
+        erase([(274, 91), (325, 88), (327, 101), (275, 105)], 'all', fill=(155, 36, 36)),
+        erase(rim + [(327, 93), (275, 93)], 'all', fill=(155, 36, 36)),
+        erase(rim, 'line', fill=(225, 195, 195)),
+        erase(box(324, 90, 333, 100), lambda r, g, b: (g > 75) & (b > 75)),
+        erase(box(295, 100, 360, 111), lambda r, g, b: (g > 75) & (b > 75)),
+        erase([(341, 79), (344, 77), (358, 78), (362, 82), (359, 85), (345, 84)], 'all', fill=(245, 232, 232)),
         text('Try it!', (343, 81, 360, 81), 4.5, (170, 30, 40)),
         text('Recommended!!', (271, 79, 336, 76), 13, (250, 236, 30), 'heavy', glow=((110, 90, 0), 1.5, 0.7)),
         text('Ley line travel', (279, 96.5, 341, 94.5), 9, (250, 90, 20), 'sans', edge=(250, 190, 40)),
@@ -354,7 +362,9 @@ def BG03_221():
         return text(s, (167, y, 308, y + 28), h, upright=True, **carve)
 
     return [
-        erase([(166, 84), (311, 113), (311, 205), (166, 170)], 'dark', 14, 1, 9),
+        # one area per vertical column, so the stone between them keeps its grain
+        *[erase(box(*c), 'dark', 10, 1, 9) for c in ((172, 105, 188, 182), (217, 88, 232, 160),
+                                                      (245, 95, 261, 212), (283, 106, 298, 170))],
         line('1638', 0, 11), line('For the repose of', 1), line('the girl Horizon A.', 2),
         line('All the people of Musashi', 3, 8.5),
     ]

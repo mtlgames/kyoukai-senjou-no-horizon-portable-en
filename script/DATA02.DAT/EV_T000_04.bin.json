@@ -43,7 +43,7 @@
     53
    ],
    "jp": "●メインコマンド『錬金室』について\n",
-   "en": "",
+   "en": "* About the Main Command\n'Alchemy Room'\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -55,7 +55,7 @@
     88
    ],
    "jp": "『錬金室』は、武器・防具を強化する『錬金強化』と、\n素材を合成してアイテムを作成する『アイテム合成』、\nそして錬金強化を解除する『分解』をする場所です。\n",
-   "en": "",
+   "en": "Enhance gear ('Alchemy Enhancement'),\nmix materials ('Item Synthesis') or undo\nenhancement ('Disassemble') here.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -67,7 +67,7 @@
     123
    ],
    "jp": "いずれも、スタイル・錬金術士のみが許された技能と\nなりますので、まずは『教室』で誰かを錬金術士に\nスタイルチェンジ（転職）させて下さい。\n",
-   "en": "",
+   "en": "Only the Alchemist Style is allowed these\nskills, so first give someone a Style\nChange to Alchemist in the 'Classroom'.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -79,7 +79,7 @@
     158
    ],
    "jp": "●錬金強化について\n",
-   "en": "",
+   "en": "* About Alchemy Enhancement\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -91,7 +91,7 @@
     193
    ],
    "jp": "『錬金強化』は、『強化玉』と呼ばれる強化アイテムを\n武器や防具に付加する事を指します。強化玉自体が持つ\n様々な能力により、付加された物が強化されます。\n",
-   "en": "",
+   "en": "'Alchemy Enhancement' adds items called\n'Enhancement Orbs' to gear. Each orb's\nvarious powers strengthen it.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -103,7 +103,7 @@
     228
    ],
    "jp": "武器・防具にも下位・上位・最上位の３ランクがあり、\nそれぞれ、『玉』の取り付けられる量が、１・３・４と\n決められています。\n",
-   "en": "",
+   "en": "Weapons and armor also have 3 ranks:\nLow, High and Top. They can hold 1, 3 and\n4 'orbs' respectively.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -115,7 +115,7 @@
     263
    ],
    "jp": "●強化アイテム『強化玉』について\n",
-   "en": "",
+   "en": "* About the Enhancement Items\n'Enhancement Orbs'\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -127,7 +127,7 @@
     298
    ],
    "jp": "『強化玉』には様々な能力があります。\nここではその代表的なものを説明します。\n",
-   "en": "",
+   "en": "'Enhancement Orbs' have many different\nabilities. The main ones are explained here.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -139,7 +139,7 @@
     333
    ],
    "jp": "■１次属性：火/水/風/地/重力/霊/懐柔/恫喝/説得\n武器と防具で相性値を持つ属性で、\n組み合わせによって有利不利が決まっています。\n",
-   "en": "",
+   "en": "- Primary: Fire, Water, Wind, Earth,\nGravity, Ghost, Conciliation, Intimidation,\nPersuasion. Weapon vs. armor decides.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -151,7 +151,7 @@
     368
    ],
    "jp": "■２次属性：毒/マヒ/睡魔/姿勢制御/行動不能/etc\n『状態異常』と呼ばれる、バッドステータスに\n関わる能力で、それぞれの上限値は100％です。\n",
-   "en": "",
+   "en": "- Secondary: Poison, Paralysis, Sleep,\nStance Control, Unable to Act, etc.\nStatus ailments; each caps at 100%.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -163,7 +163,7 @@
     403
    ],
    "jp": "武器はそれらをランダムで発症させる能力を、\n防具はそれらに抵抗する能力（抵抗値）を持ちます。\n",
-   "en": "",
+   "en": "Weapons have the power to inflict them\nat random. Armor has the power to resist\nthem (resistance).\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -175,7 +175,7 @@
     438
    ],
    "jp": "発症率と抵抗値が最高値で同率だった場合には\n抵抗値が優先されます。\n",
-   "en": "",
+   "en": "If the infliction rate and the resistance are\ntied at the maximum, the resistance wins.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -187,7 +187,7 @@
     473
    ],
    "jp": "■補助技能：ＡＣ強化/攻撃力幅＋/攻撃回数幅＋/etc\n武器・防具の性能を上げる能力です。\n",
-   "en": "",
+   "en": "- Support: AC Boost, Attack Spread\n+, Attack Count Spread +, etc. These\nimprove weapon and armor performance.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -199,7 +199,7 @@
     508
    ],
    "jp": "■ランクアッパー\n武器・防具のランク（下位→上位等）を変動させます。\nランクが上がると能力値が全体的に上昇します。\n",
-   "en": "",
+   "en": "- Rank Booster: Changes the rank of a\nweapon or armor (Low to High, etc.). A\nhigher rank raises its stats overall.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -211,7 +211,7 @@
     543
    ],
    "jp": "但し、そのランクに満たない者には装備出来ない物と\nなってしまいますので、その点だけは注意して下さい。\n",
-   "en": "",
+   "en": "However, characters below that rank will\nnot be able to equip the item, so take care\non that one point.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -223,7 +223,7 @@
     578
    ],
    "jp": "■Free枠＋\n武器・防具にスキル用のスロットを増設する能力を\n持ちます。但し、最大値である30個は超えません。\n",
-   "en": "",
+   "en": "- Free Slots +\nAdds skill slots to a weapon or armor, but\nnever past the maximum of 30.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -235,7 +235,7 @@
     613
    ],
    "jp": "●アイテム合成について\n",
-   "en": "",
+   "en": "* About Item Synthesis\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -247,7 +247,7 @@
     648
    ],
    "jp": "『アイテム合成』とは、異なる２つの素材を掛け合わせ、\n全く別の錬金アイテムを生産する技術です。\n",
-   "en": "",
+   "en": "'Item Synthesis' is the art of combining\n2 different materials to produce a\ncompletely different alchemy item.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -259,7 +259,7 @@
     683
    ],
    "jp": "●分解について\n",
-   "en": "",
+   "en": "* About Disassemble\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -271,7 +271,7 @@
     718
    ],
    "jp": "『分解』とは、強化済みの武器や防具から『玉』を\n外す技術です。\n",
-   "en": "",
+   "en": "'Disassemble' is the art of removing\n'orbs' from weapons and armor that have\nbeen enhanced.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -283,7 +283,7 @@
     753
    ],
    "jp": "但し、『分解』を行うと、強化素材としていた\n武器防具が元々上位や最上位であったとしても、\n下位の並属性に下がってしまいます。\n",
-   "en": "",
+   "en": "However, 'Disassemble' drops the gear to\nLow rank and Normal attribute, even if it\nwas High or Top to begin with.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -295,7 +295,7 @@
     788
    ],
    "jp": "●錬金強化に於ける錬金術士の技量差について\n",
-   "en": "",
+   "en": "* About Differences in Alchemist Skill in\nAlchemy Enhancement\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -307,7 +307,7 @@
     823
    ],
    "jp": "錬金強化に於いて、錬金術士のレベルでボーナス値が\n付くものがあります。頑張って育成しましょう。\n",
-   "en": "",
+   "en": "Some kinds of Alchemy Enhancement get\na bonus from the Alchemist's level. Do\nyour best to train one up.\n",
    "max": null,
    "box": "script",
    "status": "todo",

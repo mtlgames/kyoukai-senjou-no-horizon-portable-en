@@ -9,7 +9,7 @@
     116
    ],
    "jp": "攻撃フェーズサイドの行動",
-   "en": "",
+   "en": "Attack phase side's action",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -21,7 +21,7 @@
     132
    ],
    "jp": "恐怖の影響で、何もしないしか選べない！",
-   "en": "",
+   "en": "Under Fear: only 'Do Nothing' can be chosen!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -33,7 +33,7 @@
     148
    ],
    "jp": "マヒの影響で、何もしないしか選べない！",
-   "en": "",
+   "en": "Under Paralysis: only 'Do\\nNothing' can be chosen!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -45,7 +45,7 @@
     164
    ],
    "jp": "戦闘不能のため、動けません！",
-   "en": "",
+   "en": "Knocked Out: unable to move!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -57,7 +57,7 @@
     180
    ],
    "jp": "石化のため、動けません！",
-   "en": "",
+   "en": "Petrified: unable to move!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -69,7 +69,7 @@
     196
    ],
    "jp": "姿勢制御・防御の影響で、何もしないしか選べない！",
-   "en": "",
+   "en": "Under Stance Control (Defense): only 'Do\\nNothing' can be chosen!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -81,7 +81,7 @@
     212
    ],
    "jp": "混乱の影響で、ランダムで選ばれたスキルしか選べない！",
-   "en": "",
+   "en": "Under Confusion: only a randomly picked\\nskill can be chosen!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -93,7 +93,7 @@
     228
    ],
    "jp": "睡魔の影響で、何もしないしか選べない！",
-   "en": "",
+   "en": "Under Sleep: only 'Do Nothing' can be chosen!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -105,7 +105,7 @@
     244
    ],
    "jp": "威圧の影響で、何もしないしか選べない！",
-   "en": "",
+   "en": "Under Pressure: only 'Do\\nNothing' can be chosen!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -117,7 +117,7 @@
     260
    ],
    "jp": "脱力の影響で、攻撃力が低下しています！",
-   "en": "",
+   "en": "Under Weakness: Attack is lowered!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -129,7 +129,7 @@
     276
    ],
    "jp": "挑発の影響で、防御力が低下しています！",
-   "en": "",
+   "en": "Under Provocation: Defense is lowered!",
    "max": null,
    "box": "battle",
    "status": "todo",

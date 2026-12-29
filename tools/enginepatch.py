@@ -16,9 +16,12 @@ COUNT = 0x1a6ddc         # int count(str): characters, used only as `left = cent
 CAVE = (0x1894f4, 0x189ad0)     # unreferenced functions without a relocation inside
 MIN_SCALE = 0.6
 
-# call site of DRAW -> pixel width of its cell
+WIDGET = 0x17934         # DRAW call of the shared list widget: keyed by the widget's caller instead
+
+# (call site of DRAW, x of the string or None for any) -> (cell width in px, alignment '', 'c' or 'r')
 SITES = {
 }
+ALIGN = {'': 0, 'c': 0x8000, 'r': 0x4000}
 
 
 def _assemble(source, at):
@@ -75,6 +78,14 @@ here:
     lw $t8, 0x10($sp)
     subu $t8, $t8, $s0
     addiu $t8, $t8, -8
+    lui $t6, {widget_hi}
+    ori $t6, $t6, {widget_lo}
+    bne $t8, $t6, search
+    nop
+    lw $t8, 0xb8($sp)      # the widget saved its caller at 0x68 of its frame
+    subu $t8, $t8, $s0
+    addiu $t8, $t8, -8
+search:
     lui $t7, {table_hi}
     ori $t7, $t7, {table_lo}
     addu $t7, $t7, $s0
@@ -84,7 +95,19 @@ find:
     nop
     bne $t6, $t8, find
     addiu $t7, $t7, 8
-    lw $s1, -4($t7)
+    lhu $t5, -4($t7)
+    ori $t4, $zero, 0xffff
+    beq $t5, $t4, match
+    nop
+    beqz $a2, out
+    nop
+    lwc1 $f0, 0($a2)
+    trunc.w.s $f0, $f0
+    mfc1 $t4, $f0
+    bne $t4, $t5, find
+    nop
+match:
+    lhu $s1, -2($t7)
     beqz $a1, out
     nop
     beqz $t1, out
@@ -170,7 +193,8 @@ measured:
     cvt.s.w $f0, $f0
     mul.s $f0, $f0, $f1    # width * 64 * cell
     lw $t6, 0x44($sp)
-    mult $s1, $t6
+    andi $t5, $s1, 0x3fff
+    mult $t5, $t6
     mflo $t6
     sll $t6, $t6, 6
     mtc1 $t6, $f2
@@ -197,6 +221,33 @@ scale:
     sw $t6, 0x30($sp)
     addiu $t6, $sp, 0x2c
     sw $t6, 0x28($sp)
+    andi $t5, $s1, 0xc000
+    beqz $t5, out          # left aligned: the position stands
+    nop
+    lui $t6, 0x3f80        # the caller placed the full width: move right by what was saved
+    mtc1 $t6, $f3
+    lw $t6, 0x44($sp)
+    sll $t6, $t6, 6
+    mtc1 $t6, $f4
+    sub.s $f3, $f3, $f2    # 1 - k
+    cvt.s.w $f4, $f4
+    mul.s $f3, $f3, $f0
+    andi $t5, $s1, 0x8000
+    beqz $t5, shift
+    div.s $f3, $f3, $f4
+    lui $t6, 0x3f00        # centred: half of it
+    mtc1 $t6, $f4
+    nop
+    mul.s $f3, $f3, $f4
+shift:
+    lw $t6, 0x1c($sp)
+    lwc1 $f4, 0($t6)
+    lw $t5, 4($t6)
+    add.s $f4, $f4, $f3
+    sw $t5, 0x4c($sp)
+    swc1 $f4, 0x48($sp)
+    addiu $t6, $sp, 0x48
+    sw $t6, 0x1c($sp)
 out:
     lw $a0, 0x14($sp)
     lw $a1, 0x18($sp)
@@ -274,10 +325,12 @@ def widths():
 
 def patches():
     """[(module address, original bytes or None for the cave, new bytes)]"""
-    sites = b''.join(struct.pack('<2I', k, v) for k, v in sorted(SITES.items())) + bytes(4)
+    sites = b''.join(struct.pack('<I2H', site, 0xffff if x is None else x, limit | ALIGN[align])
+                     for (site, x), (limit, align) in SITES.items()) + bytes(4)
 
     def build(hook_at, counter_at, table, wid):
         fill = {'{table_hi}': str(table >> 16), '{table_lo}': str(table & 0xffff),
+                '{widget_hi}': str(WIDGET >> 16), '{widget_lo}': str(WIDGET & 0xffff),
                 '{widths_hi}': str(wid >> 16), '{widths_lo}': str(wid & 0xffff)}
         texts = []
         for text in (HOOK.replace('{resume}', hex(DRAW + 8)), COUNTER):

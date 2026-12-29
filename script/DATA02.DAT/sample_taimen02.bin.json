@@ -58,7 +58,7 @@
     223
    ],
    "jp": "対面を開きましたわ\n",
-   "en": "",
+   "en": "I have opened a portrait.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -85,7 +85,7 @@
     258
    ],
    "jp": "左対面はデフォルトで反転表示します\n",
-   "en": "",
+   "en": "The left portrait is flipped by default.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -97,7 +97,7 @@
     293
    ],
    "jp": "目パチは自動的に行いますのね\n",
-   "en": "",
+   "en": "So the blinking is done\nautomatically, I see.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -109,7 +109,7 @@
     348
    ],
    "jp": "口パクも自動的に行います\n",
-   "en": "",
+   "en": "The lip movement is done\nautomatically, too.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -121,7 +121,7 @@
     383
    ],
    "jp": "表示されているキャラクターと\nネームバナーの名前に関連付けられた\nキャラクター番号から判断して口パクします\n",
-   "en": "",
+   "en": "The lips move based on the character on\nscreen and the character number tied to\nthe name on the name banner.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -145,7 +145,7 @@
     423
    ],
    "jp": "ハハハハハ…[t:1000]ハァ\n",
-   "en": "",
+   "en": "Ha ha ha ha ha...[t:1000] Haah.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -157,7 +157,7 @@
     458
    ],
    "jp": "といったように二人同時に口パクもできますが\nこのような時は専用のコマンドで強制的に口パクを指定してあげると\n良いかもしれませんね\n",
-   "en": "",
+   "en": "Two people's lips can move at once, just\nlike that, but at times like these, it may be\nbetter to force the lip movement with its\nown special command.\n",
    "max": null,
    "box": "script",
    "status": "todo",

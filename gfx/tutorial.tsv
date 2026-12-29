@@ -20,5 +20,6 @@ DATA05/ev05.psb:bg	11,87,16,40		物理防御	card
 DATA05/ev05.psb:bg	456,87,16,40		射撃・弓	card
 DATA05/ev06.psb:bg	11,87,16,40		物理防御	card
 DATA05/ev06.psb:bg	456,87,16,40		射撃・弓	card
-DATA05/ev05.psb:bg	334,69,146,32	If this hits 0,|the mission fails!	ここが０になったらミッション失敗！	swap:DATA05/ev06.psb:bg
+DATA05/ev05.psb:bg	338,69,116,32	If this hits 0,|the mission fails!	ここが０になったらミッション失敗！	swap:DATA05/ev06.psb:bg
+DATA05/ev05.psb:bg	454,69,14,17		ら	swap:DATA05/ev06.psb:bg
 DATA05/ev06.psb:bg	180,84,148,32	Finish them before|this reaches 10!	ここが１０になる前にカタをつけよう！	swap:DATA05/ev05.psb:bg

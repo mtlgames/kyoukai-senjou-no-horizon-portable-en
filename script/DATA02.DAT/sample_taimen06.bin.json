@@ -60,7 +60,7 @@
     168
    ],
    "jp": "対面の目パチは基本オートです\n",
-   "en": "",
+   "en": "Portrait blinking is basically automatic.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -72,7 +72,7 @@
     203
    ],
    "jp": "オートで目パチさせたくない場合は\n目のパターンを指定してやってください\n",
-   "en": "",
+   "en": "If you do not want automatic blinking,\nkindly specify an eye pattern.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -84,7 +84,7 @@
     258
    ],
    "jp": "ほらこのとおり\n",
-   "en": "",
+   "en": "There, just like this.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -96,7 +96,7 @@
     293
    ],
    "jp": "またオートで目パチしたいときは\n",
-   "en": "",
+   "en": "And when you want\nautomatic blinking again,\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -108,7 +108,7 @@
     353
    ],
    "jp": "このようにしてやればよいのです\n",
-   "en": "",
+   "en": "all you need do is this.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -120,7 +120,7 @@
     408
    ],
    "jp": "ちなみに\n",
-   "en": "",
+   "en": "Incidentally,\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -132,7 +132,7 @@
     458
    ],
    "jp": "状態リセットコマンドを使用すると\n目パチ口パクはもちろん\n",
-   "en": "",
+   "en": "if you use the state reset command, not\nonly the blinking and lip movement,\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -144,7 +144,7 @@
     493
    ],
    "jp": "表示位置や反転状態、\n表示プライオリティもデフォルトに戻ります\n",
-   "en": "",
+   "en": "but also the display position, the flip\nstate and the display priority return\nto their defaults.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -156,7 +156,7 @@
     528
    ],
    "jp": "これらの状態は対面をオープンクローズしても継続されます。\n",
-   "en": "",
+   "en": "These states carry on even when a\nportrait is opened or closed.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -168,7 +168,7 @@
     563
    ],
    "jp": "状態リセットコマンドは\nクリアコマンド内部でも呼ばれています\n",
-   "en": "",
+   "en": "The state reset command is also called\nfrom inside the clear command.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -180,7 +180,7 @@
     598
    ],
    "jp": "動かしすぎてわけわからなくなったら\nリセットしてやるとよいのではないかと\n",
-   "en": "",
+   "en": "If you have moved things so much that you\nno longer know what is what, a reset might\nbe a good idea.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -192,7 +192,7 @@
     653
    ],
    "jp": "ちなみに表情も実は継続されるのですが\n",
-   "en": "",
+   "en": "Incidentally, the facial expression in fact\ncarries on as well.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -204,7 +204,7 @@
     688
    ],
    "jp": "対面オープンコマンドで\n必ず表情を指定する仕様となっております\n",
-   "en": "",
+   "en": "However, by design, the portrait open\ncommand always specifies an expression.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -216,7 +216,7 @@
     743
    ],
    "jp": "理由は多々あるのですが\n",
-   "en": "",
+   "en": "There are many reasons for this.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -228,7 +228,7 @@
     798
    ],
    "jp": "クロスフェードで切り替えるときに問題があるとかないとか\n",
-   "en": "",
+   "en": "There may or may not be a problem when\nswitching with a crossfade.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -240,7 +240,7 @@
     858
    ],
    "jp": "まぁそんな感じです\n",
-   "en": "",
+   "en": "Well, that is about the size of it.\n",
    "max": null,
    "box": "script",
    "status": "todo",

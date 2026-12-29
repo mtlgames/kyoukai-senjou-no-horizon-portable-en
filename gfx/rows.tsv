@@ -75,11 +75,11 @@ bg_f005.BGpart	headers	done	DATA05/bg_f005.psb:BGpart	gfx/out/headers/bg_f005.BG
 bg_f006.BGpart	headers	done	DATA05/bg_f006.psb:BGpart	gfx/out/headers/bg_f006.BGpart.png
 bg_f007.BGpart	headers	done	DATA05/bg_f007.psb:BGpart	gfx/out/headers/bg_f007.BGpart.png
 ev01.BGpart	headers	done	DATA05/ev01.psb:BGpart	gfx/out/headers/ev01.BGpart.png
-ev01.bg	tutorial	todo	DATA05/ev01.psb:bg	gfx/out/tutorial/ev01.bg.png
-ev02.bg	tutorial	todo	DATA05/ev02.psb:bg	gfx/out/tutorial/ev02.bg.png
-ev04.bg	tutorial	todo	DATA05/ev04.psb:bg	gfx/out/tutorial/ev04.bg.png
-ev05.bg	tutorial	todo	DATA05/ev05.psb:bg	gfx/out/tutorial/ev05.bg.png
-ev06.bg	tutorial	todo	DATA05/ev06.psb:bg	gfx/out/tutorial/ev06.bg.png
+ev01.bg	tutorial	done	DATA05/ev01.psb:bg	gfx/out/tutorial/ev01.bg.png
+ev02.bg	tutorial	done	DATA05/ev02.psb:bg	gfx/out/tutorial/ev02.bg.png
+ev04.bg	tutorial	done	DATA05/ev04.psb:bg	gfx/out/tutorial/ev04.bg.png
+ev05.bg	tutorial	done	DATA05/ev05.psb:bg	gfx/out/tutorial/ev05.bg.png
+ev06.bg	tutorial	done	DATA05/ev06.psb:bg	gfx/out/tutorial/ev06.bg.png
 ev03.bg	tutorial	kept: trial-version advert; unused in retail is unverified	DATA05/ev03.psb:bg	gfx/out/tutorial/ev03.bg.png
 eventcard.eventcard_door.event_font	events	done	DATA04/eventcard.pak.d/eventcard_door.psb:event_font	gfx/out/events/eventcard.eventcard_door.event_font.png
 eventcard.eventcard_drop.event_font_01	events	done	DATA04/eventcard.pak.d/eventcard_drop.psb:event_font_01	gfx/out/events/eventcard.eventcard_drop.event_font_01.png
@@ -88,21 +88,21 @@ eventcard_oasis.event_font_02	events	done	DATA04/eventcard_oasis.psb:event_font_
 eventcard.eventcard_switch.event_font	events	done	DATA04/eventcard.pak.d/eventcard_switch.psb:event_font	gfx/out/events/eventcard.eventcard_switch.event_font.png
 eventcard.eventcard_trap.event_font	events	done	DATA04/eventcard.pak.d/eventcard_trap.psb:event_font	gfx/out/events/eventcard.eventcard_trap.event_font.png
 eventcard.eventcard_force.card_1_神術	events	done	DATA04/eventcard.pak.d/eventcard_force.psb:card_1_神術	gfx/out/events/eventcard.eventcard_force.card_1_神術.png
-ev13_121	cgs	todo	DATA05/ev13_121.gim	gfx/out/cgs/ev13_121.png
-ev13_142-03	cgs	todo	DATA05/ev13_142-03.gim	gfx/out/cgs/ev13_142-03.png
-ev14_311	cgs	todo	DATA05/ev14_311.gim	gfx/out/cgs/ev14_311.png
-ev16_203_02	cgs	todo	DATA05/ev16_203_02.gim	gfx/out/cgs/ev16_203_02.png
-ev16_322	cgs	todo	DATA05/ev16_322.gim	gfx/out/cgs/ev16_322.png
-ev19_185	cgs	todo	DATA05/ev19_185.gim	gfx/out/cgs/ev19_185.png
-ev23_216_01	cgs	todo	DATA05/ev23_216_01.gim	gfx/out/cgs/ev23_216_01.png
-ev08_084	cgs	todo	DATA05/ev08_084.gim	gfx/out/cgs/ev08_084.png
-ev08_093	cgs	todo	DATA05/ev08_093.gim	gfx/out/cgs/ev08_093.png
-GGU_064_a	cgs	todo	DATA05/GGU_064_a.gim	gfx/out/cgs/GGU_064_a.png
-GGU_099_a	cgs	todo	DATA05/GGU_099_a.gim	gfx/out/cgs/GGU_099_a.png
-GGU_104_a	cgs	todo	DATA05/GGU_104_a.gim	gfx/out/cgs/GGU_104_a.png
-GGU_200_a	cgs	todo	DATA05/GGU_200_a.gim	gfx/out/cgs/GGU_200_a.png
-thumbnail.GGU_999_a	cgs	todo	DATA04/thumbnail.pak.d/GGU_999_a.gim	gfx/out/cgs/thumbnail.GGU_999_a.png
-BG03_221	cgs	todo	DATA05/BG03_221.gim	gfx/out/cgs/BG03_221.png
+ev13_121	cgs	done	DATA05/ev13_121.gim	gfx/out/cgs/ev13_121.png
+ev13_142-03	cgs	done	DATA05/ev13_142-03.gim	gfx/out/cgs/ev13_142-03.png
+ev14_311	cgs	done	DATA05/ev14_311.gim	gfx/out/cgs/ev14_311.png
+ev16_203_02	cgs	done	DATA05/ev16_203_02.gim	gfx/out/cgs/ev16_203_02.png
+ev16_322	cgs	done	DATA05/ev16_322.gim	gfx/out/cgs/ev16_322.png
+ev19_185	cgs	done	DATA05/ev19_185.gim	gfx/out/cgs/ev19_185.png
+ev23_216_01	cgs	done	DATA05/ev23_216_01.gim	gfx/out/cgs/ev23_216_01.png
+ev08_084	cgs	done	DATA05/ev08_084.gim	gfx/out/cgs/ev08_084.png
+ev08_093	cgs	done	DATA05/ev08_093.gim	gfx/out/cgs/ev08_093.png
+GGU_064_a	cgs	done	DATA05/GGU_064_a.gim	gfx/out/cgs/GGU_064_a.png
+GGU_099_a	cgs	done	DATA05/GGU_099_a.gim	gfx/out/cgs/GGU_099_a.png
+GGU_104_a	cgs	done	DATA05/GGU_104_a.gim	gfx/out/cgs/GGU_104_a.png
+GGU_200_a	cgs	done	DATA05/GGU_200_a.gim	gfx/out/cgs/GGU_200_a.png
+thumbnail.GGU_999_a	cgs	done	DATA04/thumbnail.pak.d/GGU_999_a.gim	gfx/out/cgs/thumbnail.GGU_999_a.png
+BG03_221	cgs	done	DATA05/BG03_221.gim	gfx/out/cgs/BG03_221.png
 GGU_053_a	cgs	kept: decorative	DATA05/GGU_053_a.gim	gfx/out/cgs/GGU_053_a.png
 ev25_130_02	cgs	kept: decorative	DATA05/ev25_130_02.gim	gfx/out/cgs/ev25_130_02.png
 BG09_108	cgs	kept: decorative	DATA05/BG09_108.gim	gfx/out/cgs/BG09_108.png

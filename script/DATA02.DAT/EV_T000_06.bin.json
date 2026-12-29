@@ -28,7 +28,7 @@
     53
    ],
    "jp": "●メインコマンド『購買』について\n",
-   "en": "",
+   "en": "* About the Main Command 'School Store'\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -40,7 +40,7 @@
     88
    ],
    "jp": "『購買』は、アイテムを売買する場所です。\n",
-   "en": "",
+   "en": "The 'School Store' is where you buy\nand sell items.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -52,7 +52,7 @@
     123
    ],
    "jp": "●購入について\n",
-   "en": "",
+   "en": "* About Buying\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -64,7 +64,7 @@
     158
    ],
    "jp": "アイテムには、代金だけ支払えば買える物と、\n代金の他に素材を要求される物があります。\n素材はミッションの報酬、ドロップで獲得出来ます。\n",
-   "en": "",
+   "en": "Some items take only money, while others\nneed materials too. You get materials from\nmission rewards and drops.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -76,7 +76,7 @@
     193
    ],
    "jp": "●売却について\n",
-   "en": "",
+   "en": "* About Selling\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -88,7 +88,7 @@
     228
    ],
    "jp": "所持品は購買に売却する事ができます。\n売却額が0Yenのものは重要なアイテムであるため、\n売却できません。\n",
-   "en": "",
+   "en": "You can sell what is in your Inventory at\nthe School Store. Anything priced at 0\nYen is important and cannot be sold.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -100,7 +100,7 @@
     263
    ],
    "jp": "●武装品が追加されるルールについて\n",
-   "en": "",
+   "en": "* How New Gear Gets Added\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -112,7 +112,7 @@
     298
    ],
    "jp": "武器や防具の中には、特定の武器や防具を生産したり、\n特定のミッションをクリアする事で購買に並ぶ物が\nあります。\n",
-   "en": "",
+   "en": "Some weapons and armor go on sale at the\nSchool Store when you produce certain\ngear or clear certain missions.\n",
    "max": null,
    "box": "script",
    "status": "todo",

@@ -45,7 +45,7 @@
     53
    ],
    "jp": "●メインコマンド『校外』について\n",
-   "en": "",
+   "en": "* About the Main Command 'Off Campus'\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -57,7 +57,7 @@
     88
    ],
    "jp": "『校外』は、ミッションに派遣する前の準備と\nパーティーをミッションに派遣する場所です\n",
-   "en": "",
+   "en": "'Off Campus' is where you get ready\nfor missions and dispatch your\nparties on them.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -69,7 +69,7 @@
     123
    ],
    "jp": "●ミッションの種類について\n",
-   "en": "",
+   "en": "* About Mission Types\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -81,7 +81,7 @@
     158
    ],
    "jp": "ミッションには、メインストーリー、サブストーリー、\nチュートリアル、汎用、ダンジョン、究極ダンジョン、\nボス、究極ボスといった種類があります。\n",
-   "en": "",
+   "en": "Mission types: Main Story, Side Story,\nTutorial, General, Dungeon, Ultimate\nDungeon, Boss and Ultimate Boss.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -93,7 +93,7 @@
     193
    ],
    "jp": "『メインストーリー・ミッション』は、１周目では\n全てを見ないと拠点を発てない重要なものです。\n※１周目エンディング以降はこの縛りはなくなります。\n",
-   "en": "",
+   "en": "You must see every 'Main Story mission'\nto leave a base on playthrough 1. Note:\nthe first ending lifts this limit.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -105,7 +105,7 @@
     228
    ],
    "jp": "『汎用ミッション』は、受ける・受けないは自由ですが\nストーリー・ミッションに比べてミッションMAPが長く\n報酬も良いので稼ぎたい方は受けた方が良いでしょう。\n",
-   "en": "",
+   "en": "'General missions' are optional, but their\nmaps are longer than Story missions\nand their rewards better, so take them if\nyou want to earn.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -117,7 +117,7 @@
     263
    ],
    "jp": "『ダンジョン』は、強敵が連続して現れるやや長めの\nミッションで、クリアするには相応の実力が必要です。\n",
-   "en": "",
+   "en": "'Dungeons' are longish missions where\nstrong enemies appear one after another.\nYou need real strength to clear them.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -129,7 +129,7 @@
     298
    ],
    "jp": "『究極ダンジョン』は、最上位ランクになると出現する\n長めのミッションです。帰還すると１ルーム目から\nやり直しとなるので、相応の実力と覚悟が必要です。\n",
-   "en": "",
+   "en": "'Ultimate Dungeons' are long and appear\nat Top rank. If you return, you restart\nfrom room 1. Bring strength and resolve.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -141,7 +141,7 @@
     333
    ],
    "jp": "『ボス』は、短めですがボスクラスのみが現れる\nミッションで、クリアするには相応の実力が必要ですが\n稼ぎ場としては最高のミッションです。\n",
-   "en": "",
+   "en": "'Boss' missions are short but hold only\nboss-class foes. They take real strength,\nyet no mission earns you more.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -153,7 +153,7 @@
     368
    ],
    "jp": "『究極ボス』は、最上位ランクになると出現する、\n高レベルのボスクラスのみが現れるミッションです。\n帰還すると１ルーム目からやり直しとなります。\n",
-   "en": "",
+   "en": "'Ultimate Boss' missions appear at Top\nrank, with only high-level boss foes. If you\nreturn, you restart from room 1.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -165,7 +165,7 @@
     403
    ],
    "jp": "●パーティー編成について\n",
-   "en": "",
+   "en": "* About Party Formation\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -177,7 +177,7 @@
     438
    ],
    "jp": "予め、デフォルトで数パーティーが入っていますが、\nメンバー変更、行動順番の変更、パーティー名の変更が\n任意に出来ます。\n",
-   "en": "",
+   "en": "Several parties are set up by default. You\ncan freely change their members, their\nturn order and their names.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -189,7 +189,7 @@
     473
    ],
    "jp": "１パーティーは、最大３人＋ヘルパー１人で構成され、\n行動順番が１番のキャラクターがパーティーリーダーと\nなります。\n",
-   "en": "",
+   "en": "A party is made of up to 3 members plus\n1 helper. The character first in the turn\norder becomes the party leader.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -201,7 +201,7 @@
     508
    ],
    "jp": "パーティー枠内にあるＳ・Ｍ・Ｌは、\nそれぞれ、近距離・中距離・遠距離を意味しています。\n各位置に合った装備を心がけましょう。\n",
-   "en": "",
+   "en": "S, M and L in the party slots stand for\nshort, medium and long range. Try to equip\ngear that suits each position.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -213,7 +213,7 @@
     543
    ],
    "jp": "パーティー枠内にあるＨにはヘルパーが入ります。\nヘルパーは、パッシブのスキルを所持しており、\nミッションの手助けをしてくれます。\n",
-   "en": "",
+   "en": "The H slot in a party holds a helper.\nHelpers have passive skills and lend you a\nhand on missions.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -225,7 +225,7 @@
     578
    ],
    "jp": "●パーティー編成画面の『データ切替』の役割と意味\n",
-   "en": "",
+   "en": "* What 'Switch Data' Does and Means on\nthe Party Formation Screen\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -237,7 +237,7 @@
     613
    ],
    "jp": "『データ切替』を選択すると、パーティーＨＰ・ＭＰと\nそのパーティーが派遣される事で生じるコスト(武蔵の\n運航に影響を与えるデータ)を切り替える事が出来ます。\n",
-   "en": "",
+   "en": "'Switch Data' toggles between party HP\nand MP and that party's dispatch cost\n(which affects the Musashi's operation).\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -249,7 +249,7 @@
     648
    ],
    "jp": "パーティーＨＰとＭＰは、パーティーメンバー全員の\nＨＰ、ＭＰの総和です。\nそのパーティーの強さの目安として御使用下さい。\n",
-   "en": "",
+   "en": "Party HP and MP are the totals of every\nmember's HP and MP. Use them as a rough\nguide to that party's strength.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -261,7 +261,7 @@
     683
    ],
    "jp": "『Musashi』は、そのパーティーが１ターン経過毎に\n武蔵のＨＰを損耗させる量で、レベルが高いキャラ程、\nその量は大きくなっていきます\n",
-   "en": "",
+   "en": "'Musashi' is how much of the Musashi's\nHP the party wears away each turn.\nHigher-level characters wear away more.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -273,7 +273,7 @@
     718
    ],
    "jp": "『Food』は、そのパーティーが１ミッション派遣で\n消費する、武蔵内に貯めた食料の量を表しています。\n",
-   "en": "",
+   "en": "'Food' shows how much of the food\nstored aboard the Musashi the party uses\nup in one mission dispatch.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -285,7 +285,7 @@
     753
    ],
    "jp": "『Food』の消費は、FIGHTER系、STRIDER系の\nスタイルのメンバーを派遣すると大きくなります。\n「騎士」「侍」「忍者」等が該当します。\n",
-   "en": "",
+   "en": "'Food' use grows when you dispatch\nmembers with FIGHTER or STRIDER type\nStyles, such as Knight, Samurai and Ninja.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -297,7 +297,7 @@
     788
    ],
    "jp": "『Atell』は、そのパーティーが１ミッション派遣で\n消費する、武蔵内に貯めた燃料の量を表しています。\n",
-   "en": "",
+   "en": "'Atell' shows how much of the fuel stored\naboard the Musashi the party uses up in\none mission dispatch.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -309,7 +309,7 @@
     823
    ],
    "jp": "『Atell』の消費は、COMMANDER系、WITCHER系の\nスタイルのメンバーを派遣すると大きくなります。\n「学生」「遊び人」「巫女」等が該当します。\n",
-   "en": "",
+   "en": "'Atell' use grows when you dispatch\nmembers with COMMANDER or WITCHER\ntype Styles, such as Student, Entertainer\nand Shrine Maiden.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -321,7 +321,7 @@
     858
    ],
    "jp": "●ミッション選択について\n",
-   "en": "",
+   "en": "* About Mission Select\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -333,7 +333,7 @@
     893
    ],
    "jp": "『ミッション選択』を選択すると、パーティーを\nどのミッションに派遣するかの選択画面に入ります。\n派遣する人員に制限を持つミッションもあります。\n",
-   "en": "",
+   "en": "'Mission Select' opens the screen where\nyou choose the mission to dispatch a\nparty on. Some missions limit who may go.\n",
    "max": null,
    "box": "script",
    "status": "todo",

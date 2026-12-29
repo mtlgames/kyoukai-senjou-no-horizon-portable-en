@@ -10,7 +10,7 @@
     212
    ],
    "jp": "%d回攻撃、%dHit、%dのダメージ！",
-   "en": "",
+   "en": "%d attacks, %d hits, %d damage!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -22,7 +22,7 @@
     228
    ],
    "jp": "攻撃は、当たらなかった",
-   "en": "",
+   "en": "The attack missed.",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -34,7 +34,7 @@
     244
    ],
    "jp": "攻撃を反射！",
-   "en": "",
+   "en": "The attack was reflected!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -46,7 +46,7 @@
     260
    ],
    "jp": "何も起きなかった",
-   "en": "",
+   "en": "Nothing happened.",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -58,7 +58,7 @@
     276
    ],
    "jp": "離脱に成功した！",
-   "en": "",
+   "en": "Got away!",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -70,7 +70,7 @@
     292
    ],
    "jp": "離脱に失敗した…",
-   "en": "",
+   "en": "Failed to get away...",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -82,7 +82,7 @@
     308
    ],
    "jp": "隊列が変更された",
-   "en": "",
+   "en": "The formation was changed.",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -94,7 +94,7 @@
     324
    ],
    "jp": "パーティーリーダーが変更された",
-   "en": "",
+   "en": "The party leader was changed.",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -106,7 +106,7 @@
     340
    ],
    "jp": "正常状態に回復した",
-   "en": "",
+   "en": "Recovered to normal.",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -118,7 +118,7 @@
     356
    ],
    "jp": "回復しなかった",
-   "en": "",
+   "en": "Did not recover.",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -130,7 +130,7 @@
     372
    ],
    "jp": "毒状態になった",
-   "en": "",
+   "en": "Afflicted with Poison.",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -142,7 +142,7 @@
     388
    ],
    "jp": "恐怖状態になった",
-   "en": "",
+   "en": "Afflicted with Fear.",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -154,7 +154,7 @@
     404
    ],
    "jp": "マヒ状態になった",
-   "en": "",
+   "en": "Afflicted with Paralysis.",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -166,7 +166,7 @@
     420
    ],
    "jp": "戦闘不能状態になった",
-   "en": "",
+   "en": "Knocked Out.",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -178,7 +178,7 @@
     436
    ],
    "jp": "石化状態になった",
-   "en": "",
+   "en": "Afflicted with Petrification.",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -190,7 +190,7 @@
     452
    ],
    "jp": "姿勢制御・攻撃状態になった",
-   "en": "",
+   "en": "Afflicted with Stance Control (Attack).",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -202,7 +202,7 @@
     468
    ],
    "jp": "姿勢制御・防御状態になった",
-   "en": "",
+   "en": "Afflicted with Stance Control (Defense).",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -214,7 +214,7 @@
     484
    ],
    "jp": "混乱状態になった",
-   "en": "",
+   "en": "Afflicted with Confusion.",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -226,7 +226,7 @@
     500
    ],
    "jp": "睡魔状態になった",
-   "en": "",
+   "en": "Afflicted with Sleep.",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -238,7 +238,7 @@
     516
    ],
    "jp": "威圧状態になった",
-   "en": "",
+   "en": "Afflicted with Pressure.",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -250,7 +250,7 @@
     532
    ],
    "jp": "脱力状態になった",
-   "en": "",
+   "en": "Afflicted with Weakness.",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -262,7 +262,7 @@
     548
    ],
    "jp": "挑発状態になった",
-   "en": "",
+   "en": "Afflicted with Provocation.",
    "max": null,
    "box": "battle",
    "status": "todo",
@@ -274,7 +274,7 @@
     564
    ],
    "jp": "隊列が元に戻った",
-   "en": "",
+   "en": "The formation returned to normal.",
    "max": null,
    "box": "battle",
    "status": "todo",

@@ -38,7 +38,7 @@
     53
    ],
    "jp": "●装備について\n",
-   "en": "",
+   "en": "* About Equipment\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -50,7 +50,7 @@
     88
    ],
    "jp": "『所持品』では、\nキャラクター各人の武器・防具・アイテムの所持や、\n武器・防具に『スキル』を当てはめる事が出来ます。\n",
-   "en": "",
+   "en": "In 'Inventory', you can give each\ncharacter weapons, armor and items, and\nset 'skills' in weapons and armor.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -62,7 +62,7 @@
     123
    ],
    "jp": "●スキルとは\n",
-   "en": "",
+   "en": "* What Are Skills?\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -74,7 +74,7 @@
     158
    ],
    "jp": "『スキル』とは、各キャラクターが所持する様々な\n技能の事で、キャラクター固有のパーソナル・スキルと\nスタイル依存のスタイル・スキルがあります。\n",
-   "en": "",
+   "en": "'Skills' are techniques characters have:\nPersonal Skills, unique to each, and Style\nSkills, which depend on Style.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -86,7 +86,7 @@
     193
    ],
    "jp": "●スキルを当てはめる方法について\n",
-   "en": "",
+   "en": "* How to Set Skills\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -98,7 +98,7 @@
     228
    ],
    "jp": "武器・防具には、『スロット』と呼ばれるスキルを\n当てはめる枠が存在します。\n",
-   "en": "",
+   "en": "Weapons and armor have 'slots', which are\nspaces to set skills in.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -110,7 +110,7 @@
     263
    ],
    "jp": "スロットには、『ＨＳＰ』『ＳＰ』『Ｃｏ』\n『Ｆｒｅｅ』の４種類が存在します。\nこれより、各スロットの説明をします。\n",
-   "en": "",
+   "en": "There are 4 kinds of slots: 'HSP',\n'SP', 'Co' and 'Free'. Each one is\nexplained below.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -122,7 +122,7 @@
     298
    ],
    "jp": "『ＨＳＰスロット』\nＨＳＰターンでのみ使用可能なスロットです。\nパッシブ系以外のスキルが入れられます。\n",
-   "en": "",
+   "en": "'HSP Slots'\nThese can be used only on an HSP turn.\nThey take any skill except passive ones.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -134,7 +134,7 @@
     333
    ],
    "jp": "『ＳＰスロット』\nＳＰ、ＨＳＰターンでのみ使用可能なスロットです。\nＨＳＰスキルとパッシブ系のスキルは入れられません。\n",
-   "en": "",
+   "en": "'SP Slots'\nUsable only on SP and HSP turns. They do\nnot take HSP skills or passive skills.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -146,7 +146,7 @@
     368
    ],
    "jp": "『Ｃｏスロット』\nあらゆるターンで使用可能なスロットですが、ＨＳＰ、\nＳＰスキル、パッシブ系のスキルは入れられません。\n",
-   "en": "",
+   "en": "'Co Slots'\nThese can be used on any turn, but they\ndo not take HSP, SP or passive skills.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -158,7 +158,7 @@
     403
    ],
    "jp": "『Ｆｒｅｅスロット』\n一部のＦｒｅｅ対応スキルのみが入れられます。\n",
-   "en": "",
+   "en": "'Free Slots'\nThese take only certain\nFree-compatible skills.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -170,7 +170,7 @@
     438
    ],
    "jp": "●必須スキルとは\n",
-   "en": "",
+   "en": "* What Are Required Skills?\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -182,7 +182,7 @@
     473
    ],
    "jp": "ほとんどの武器には、はめる事が義務付けられた\n『必須スキル』と呼ばれる赤いスロットがあります。\n例：『極東槍』に於けるスキル『突く』等。\n",
-   "en": "",
+   "en": "Most weapons have red slots that must be\nfilled: 'Required Skills'. Example: 'Thrust'\nfor the 'Far Eastern Spear'.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -194,7 +194,7 @@
     508
    ],
    "jp": "『必須スキル』を獲得しない限り、その武器を\n装備する事は出来ません。\n",
-   "en": "",
+   "en": "You cannot equip a weapon until you have\nobtained its 'Required Skills'.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -206,7 +206,7 @@
     543
    ],
    "jp": "各武器防具に設定されている『必須スキル』は\n所持品画面の詳細(□ボタン)により確認できます。\n",
-   "en": "",
+   "en": "You can check the 'Required Skills' set\nfor each weapon and armor in its details\n(Square button) on the Inventory screen.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -218,7 +218,7 @@
     578
    ],
    "jp": "●倉庫(武蔵)の利用方法について\n",
-   "en": "",
+   "en": "* How to Use the Warehouse (Musashi)\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -230,7 +230,7 @@
     613
    ],
    "jp": "倉庫(武蔵)は、各人が持ちきれなくなったアイテムの\n置き場所としての役割を持ちます。\n但し、ミッションに派遣中は活用出来ません。\n",
-   "en": "",
+   "en": "The warehouse (Musashi) is a place to\nleave items your characters cannot carry.\nIt cannot be used during a mission.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -242,7 +242,7 @@
     648
    ],
    "jp": "購買に於いて、倉庫(武蔵)から直接アイテムの売買が\n可能です。\n※武蔵ランクにより、入れられる最大量が変化します。\n",
-   "en": "",
+   "en": "At the School Store, you can buy and sell\nstraight from the warehouse (Musashi).\nNote: Musashi Rank sets its capacity.\n",
    "max": null,
    "box": "script",
    "status": "todo",

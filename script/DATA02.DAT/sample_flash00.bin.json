@@ -49,7 +49,7 @@
     168
    ],
    "jp": "画面を赤くフラッシュさせてみますわ\n",
-   "en": "",
+   "en": "I shall try flashing the screen red.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -61,7 +61,7 @@
     288
    ],
    "jp": "半透明を使って薄くしてみましょうか\n",
-   "en": "",
+   "en": "Shall we make it fainter, using\ntransparency?\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -73,7 +73,7 @@
     408
    ],
    "jp": "コマンドのパラメータは省略することもできますわ\n",
-   "en": "",
+   "en": "One may also leave out a\ncommand's parameters.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -85,7 +85,7 @@
     528
    ],
    "jp": "コマンドのパラメータを全て省略すると\n白フラッシュになりますわ\n",
-   "en": "",
+   "en": "Leave out every one of a command's\nparameters, and one gets a white flash.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -97,7 +97,7 @@
     648
    ],
    "jp": "よく使う画面フラッシュのパラメータは\n新たに専用コマンドを作ってしまったほうが\nよろしいかもしれませんわね\n",
-   "en": "",
+   "en": "For screen flash parameters used often,\nit might be rather better to go ahead and\nmake a new command just for them.\n",
    "max": null,
    "box": "script",
    "status": "todo",

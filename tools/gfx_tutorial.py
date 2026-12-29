@@ -95,7 +95,8 @@ def main():
             caption(img, rect, text)
         elif style.startswith('swap:'):
             img.paste(gfx.original(rows[style[5:]]).crop((x, y, x + w, y + h)), (x, y))
-            caption(img, rect, text)
+            if text:
+                caption(img, rect, text)
         else:
             xs = ui(img, rect, text, style.split(':')[1])
             if xs < 0.99:
