@@ -22,7 +22,8 @@ SCRIPT = ROOT / 'script'
 CACHE = ROOT / 'work/tl/plan.json'
 BR = '\\n'  # how a hard line break is written in batches, reviews and fixes
 CODE = re.compile(r'\[(?:[a-z]:\d+|モブ[夫妻子])\]|%(?:2|ll)?[ds]')
-EXPAND = {'%s': 'Mitotsudaira', '%d': '999', '%2d': '99', '%lld': '9999999'}
+MOB = 'Ｗ' * 6    # the player names both mob characters; the PSP keyboard takes 6 characters (limit in the code at 0xe1690)
+EXPAND = {'%d': '999', '%2d': '99', '%lld': '9999999', '[モブ夫]': MOB, '[モブ子]': MOB}
 SYMBOLS = {c: 14 for c in '★☆♪♥●○■□◆◇△▽▲▼※→←↑↓×α∞'}
 GAME = '境界線上のホライゾン PORTABLE'  # the title in the PSP's own menus, which take no line break
 SPOKEN = {'dialogue', 'narration'}
@@ -125,31 +126,39 @@ ARGS = [(jp, classes.split()) for jp, classes in (
     (r'^%sの%sを(この玉で)?(強化|分解)', 'member gear'), (r'^武蔵（倉庫）の%s', 'gear'),
     (r'^%sを(合成しました|破棄しますか)|^%sを(%d個)?(購入|売却)します', 'goods'),
     (r'^%sは%sを%d個', 'member item'),   # counted pick-ups: items, not weapons
-    (r'^報酬：%s|^%s×%d$|^【%s】を\n獲得', 'goods'),
+    (r'^報酬：%s|^%s×%d$', 'goods'), (r'^【%s】を\n獲得', 'skill'),   # the level-up window's only use (0xc6574)
     (r'^%sを%sから%sへ', 'member style style'), (r'^%s→%s\n換装', 'frame frame'),
     (r'^%s ： %s ： %s ： レベル', 'position member style'), (r'^%s ： なし', 'position'),
     (r'^%s　報酬：%s\n%s\n%s$', 'client reward condition briefing'),
-    (r'^武蔵さん : %s : .*%d倍数に達した%s', 'other other'),
-    (r'称号を捨てる|の座に甘んじ', 'other'),
+    # The two functions that get these lines (0x15658c, 0x156688) only set flags: nothing prints them.
+    (r'^武蔵さん : %s : .*%d倍数に達した%s', 'unread'),
+    (r'称号を捨てる', 'title'), (r'の座に甘んじ', 'hero'),
+    (r'^%sですね。\n治療費', 'ailment'),
+    (r'^モブキャラクター\n「%s」|デフォルトネーム： %s', 'mob'),
     # A battle or log line about one actor, who may be an enemy.
-    (r'^"?%sの「|^%sは何もしない$|^%sの先攻|^%sは自爆|^モブキャラクター\n「%s」', 'fighter'),
-    (r'^%s(を担当者|達$|様に|です|限定|以外|は|の)|^スタイルスキル引き継ぎ希望者：%s|デフォルトネーム： %s'
+    (r'^"?%sの「|^%sは何もしない$|^%sの先攻|^%sは自爆', 'fighter'),
+    (r'^%s(を担当者|達$|様に|です|限定|以外|は|の)|^スタイルスキル引き継ぎ希望者：%s'
      r'|^寄付者：%s|^ターンオーバーにより%s', 'member'))]
 # class: (box, script files whose English in that box can be the value)
 VALUES = {
     'member': ('name', 'param_player'), 'fighter': ('name', 'param_player param_enemy enemy'),
     'gear': ('inventory', 'weapon param_armor param_arms'), 'item': ('inventory', 'item item_supplies'),
     'goods': ('inventory', 'weapon param_armor param_arms item item_supplies'),
-    'rank': ('rank', ''), 'style': ('style', ''), 'frame': ('frame', ''), 'position': ('position', ''),
+    'skill': ('skill', 'skill'), 'rank': ('rank', ''), 'style': ('style', ''), 'frame': ('frame', ''), 'position': ('position', ''),
     'client': ('client', ''), 'reward': ('reward', ''), 'condition': ('condition', ''), 'briefing': ('briefing', ''),
 }
+# class: its one or widest value ('hero' and 'ailment' are built in the code: tools/inlinetext.py)
+FIXED = {'mob': MOB, 'hero': 'Hero', 'ailment': 'Petrification', 'unread': ''}
+TITLES = '1C4N', '1C4Q'    # keys of the four titles the code puts into the line (0xad490)
 
 
 @lru_cache
 def widest(cls):
-    """The widest English that can fill a %s of this class; the long default name for dates and suffixes."""
-    if cls not in VALUES:
-        return EXPAND['%s']
+    """The widest English that can fill a %s of this class."""
+    if cls in FIXED:
+        return FIXED[cls]
+    if cls == 'title':
+        return max((e['en'] for k, e in load()[0].items() if TITLES[0] <= k <= TITLES[1]), key=pixels)
     box, names = VALUES[cls]
     found = [line for e in load()[0].values()
              if box in e['boxes'] and e['en'] and '%s' not in e['en']
@@ -171,20 +180,30 @@ def args(e):
 
 
 def pixels(line, script=False, values=None):
-    """A drawn line's width. Codes in event scripts vanish, printf arguments get a long value (%s: the next of
-    `values`, an iterator shared by all lines of one entry)."""
+    """A drawn line's width. Codes in event scripts vanish, name codes and printf arguments get a long value (%s: the
+    next of `values`, an iterator shared by all lines of one entry; without values nothing)."""
     def fill(m):
-        if m[0] == '%s' and values is not None:
-            return next(values, EXPAND['%s'])
-        return EXPAND.get(m[0], '') if m[0][0] == '%' else '' if script else m[0]
+        if m[0] == '%s':
+            return next(values, '') if values is not None else ''
+        return EXPAND[m[0]] if m[0] in EXPAND else '' if script else m[0]
     line = CODE.sub(fill, line)
     advance = tables()[1]
     return sum(advance.get(c, 7 if '\uff61' <= c <= '\uff9f' else 14) for c in line)
 
 
+# Executable lines the extraction files under `detail`, `notice` or `footer`, by the window their code opens.
+WINDOW = {k: box for box, keys in {
+    'gate': '1C46 1C4G 1C88 1C89 1C8A 1C8B 1C8C 1C8D 1C8E 1C8F 1C8G 1C8H 1C8I 1C8J 1C8K 1C8L 1C8M 1C8N 1C8O 1C8P 1C8Q '
+            '1C8U 1C8V 1C8W 1CYT 1CYU 1D48',
+    'gate-ask': '1C7L 1CHQ 1CHS 1CHT 1D9Q 1D9R',
+    'council-help': '1C4I 1C4J 1C4K 1C4L 1C4M 1C4R 1C51 1C52 1C53 1C54 1C55',
+    'recipe': '1BTZ 1BU0 1BU1'}.items() for k in keys.split()}
+
 def boxes_of(e):
     """The entry's boxes under their docs/squeeze.tsv names: skill.dat's `detail` is the one measured panel, the
     executable lines filed under `detail` are drawn elsewhere and are not squeezed."""
+    if e['id'] in WINDOW:
+        return [WINDOW[e['id']]] * len(e['boxes'])
     skill = e.get('file', '').endswith('/skill.dat.json')
     name = '%s' in e['jp']   # an item name in a label (%s×%d): wider than any fixed label
     return ['skill-info' if skill and b == 'detail' else 'label-name' if name and b == 'label' else b
@@ -192,20 +211,18 @@ def boxes_of(e):
 
 
 def limits(e):
-    """(px, lines, centred cells) over all windows. Text no wider or longer than the Japanese original also passes."""
+    """(px, lines, centred cells) over all windows. One line no wider than the Japanese original also passes; the rows
+    are always the measured ones."""
     if e['jp'] == GAME:
         return 480, 1, 0
-    boxes = [(squeezed()[s], tables()[0][b][1], 0) if s in squeezed() else tables()[0][b]
+    measured = tables()[0]
+    boxes = [(squeezed()[s], measured.get(s, measured[b])[1], 0) if s in squeezed() else measured.get(s, measured[b])
              for b, s in zip(e['boxes'], boxes_of(e))]
     px, count = min(b[0] for b in boxes), min(b[1] for b in boxes)
     cells = min((b[2] for b in boxes if b[2]), default=0)
     lines = e['jp'].split(BR)
     if count == 1 and len(lines) == 1:
         px = max(px, pixels(lines[0], not e['literal']))
-    # The measured rows, or as many as the original stores; a long Japanese line grants no more. The skill panel was
-    # tested: a third row lands on its border, even where the original stores one.
-    if 'skill-info' not in boxes_of(e):
-        count = max(count, len(lines))
     if cells:
         cells = max(cells, max(len(x) for x in lines))
     return px, count, cells

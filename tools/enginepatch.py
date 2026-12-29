@@ -8,17 +8,22 @@ Notes and the list of call sites: docs/re/textdraw.md.
 """
 import struct
 
+import inlinetext
+
 BASE = 0xC0
 DRAW = 0x18ec68          # draw(obj, str, float pos[2], colour, float spacing[2], float size[2])
 COUNT = 0x1a6ddc         # int count(str): characters, used only as `left = centre - count * size / 2`
 CAVE = (0x1894f4, 0x189ad0)     # unreferenced functions without a relocation inside
+WIDTHS_AT = inlinetext.DEAD[1]  # the letter widths: 96 bytes at the end of another one
 MIN_SCALE = 0.42       # translators are held to about 0.55; this only stops overflow in the worst cells
 MIN_SCALE_BITS = struct.unpack('<I', struct.pack('<f', MIN_SCALE))[0]
 WIDGET = 0x17934         # DRAW call of the shared list widget: keyed by the widget's caller instead
 ITEMS = 0x079dd8         # widget call of the character screens' list: items on tab 1, skills on tab 2
 CARD = 88                # skill names there end at the turn column
+CELL = 0x1000            # added to a cell number of the list widget, where the caller centres and x moves with the text
 
-# (call site of DRAW, x of the string or None for any) -> (cell width in px, alignment '', 'c' or 'r')
+# (call site of DRAW, x of the string, CELL + number or None for any) -> (cell width in px, alignment)
+# '' the position stands; 'c' centred with COUNT; 'b' centred by the caller at half a cell per byte
 SITES = {
     # list widget (keys are its callers); names are docs/boxes.tsv groups
     (0x0edeec, 30): (112, ''),        # command
@@ -29,12 +34,17 @@ SITES = {
     (0x079dd8, 45): (176, ''),        # item list; the skill tab gets CARD
     (0x079dd8, 244): (80, ''),        # item-action
     (0x02a678, 189): (228, ''),       # equipment-heading
-    (0x02a678, 155): (40, ''),        # weapon-type
+    (0x02a678, CELL + 1): (40, 'b'),  # weapon-type
     (0x020dfc, 24): (408, ''),        # detail: skill description, two rows, no wrap (tltext.boxes_of)
     (0x020dfc, 113): (216, ''),       # skill: detail heading
-    (0x020dfc, 154): (96, ''),        # skill-use
-    (0x020dfc, 290): (58, ''),        # skill-value
-    (0x020dfc, 406): (58, ''),
+    (0x020dfc, CELL + 1): (96, 'b'),  # skill-use: use, duration, kind
+    (0x020dfc, CELL + 3): (96, 'b'),
+    (0x020dfc, CELL + 6): (96, 'b'),
+    (0x020dfc, CELL + 2): (58, 'b'),  # skill-value: trigger, use limit, phase, target, slot
+    (0x020dfc, CELL + 4): (58, 'b'),
+    (0x020dfc, CELL + 5): (58, 'b'),
+    (0x020dfc, CELL + 7): (58, 'b'),
+    (0x020dfc, CELL + 8): (58, 'b'),
     (0x017ad0, 4): (170, ''),         # prompt
     (0x017ad0, 12): (456, ''),        # slot-help: council footer
     (0x017ad0, 10): (150, ''),        # frame name over the crew assignment
@@ -68,8 +78,18 @@ SITES = {
     (0x16df00, None): (82, 'c'),      # system
     (0x0eb91c, None): (170, ''),      # label, material, quantity
     (0x065734, None): (154, ''),      # label: heading of the enhancement orb popup
+    (0x065ffc, None): (154, ''),      # recipe: materials in the synthesis popup
+    (0x066240, None): (154, ''),
+    (0x1db484, None): (48, 'b'),      # style beside the portrait in battle, centred on x 452 (names: inlinetext.STYLES)
+    (0x1d2924, None): (36, 'b'),      # style on the battle's status panel
+    (0x1d588c, None): (70, ''),       # card: effects listed there, up to the rank star at x 100
 }
-ALIGN = {'': 0, 'c': 0x8000, 'r': 0x4000}
+ALIGN = {'': 0, 'c': 0x8000, 'b': 0x4000}
+
+# The skill panel cuts its own font size by the byte count (12 px down to 3 for 19 letters) before it draws.
+# `slti $rt, width, N` becomes `ori $rt, $zero, 1` (short enough), so the squeeze alone fits the text.
+SHRINK = {0x1e53c: 0x28850069, 0x1e628: 0x28860041, 0x1e714: 0x28860069, 0x1e7f8: 0x28860041, 0x1e904: 0x28860041,
+          0x1e9f8: 0x28860069, 0x1ebbc: 0x28a60041, 0x1eca4: 0x28a60041}
 
 
 def _assemble(source, at):
@@ -145,6 +165,9 @@ find:
     addiu $t7, $t7, 8
     lhu $t5, -4($t7)
     ori $t4, $zero, 0xffff
+    beq $t5, $t4, match
+    lw $t4, 0x88($sp)      # the widget's cell number, at 0x38 of its frame
+    addiu $t4, $t4, {cell}
     beq $t5, $t4, match
     nop
     beqz $a2, out
@@ -246,6 +269,7 @@ glyph:
 measured:
     slt $t5, $s3, $s2
     movn $s3, $s2, $t5
+    beqz $s3, out          # a division by zero stops a PSP
     lw $t1, 0x28($sp)
     mtc1 $s3, $f0
     lwc1 $f1, 0($t1)
@@ -254,51 +278,50 @@ measured:
     lw $t6, 0x44($sp)
     andi $t5, $s1, 0x3fff
     mult $t5, $t6
-    mflo $t6
-    sll $t6, $t6, 6
-    mtc1 $t6, $f2
+    mflo $t5
+    sll $t5, $t5, 6
+    mtc1 $t5, $f2
     nop
     cvt.s.w $f2, $f2       # limit * 64 * cell
-    c.lt.s $f2, $f0
-    nop
-    bc1f out
-    nop
     div.s $f2, $f2, $f0
-    lui $t5, {min_hi}
-    ori $t5, $t5, {min_lo}
-    mtc1 $t5, $f3
+    mfc1 $t5, $f2          # k = limit / width, held between the floor and 1: positive floats order like integers
+    lui $t4, 0x3f80
+    slt $t8, $t4, $t5
+    movn $t5, $t4, $t8
+    lui $t4, {min_hi}
+    ori $t4, $t4, {min_lo}
+    slt $t8, $t5, $t4
+    movn $t5, $t4, $t8
+    mtc1 $t5, $f2
     nop
-    c.lt.s $f2, $f3
-    nop
-    bc1f scale
-    nop
-    mov.s $f2, $f3
-scale:
     mul.s $f1, $f1, $f2
     swc1 $f1, 0x2c($sp)
-    lw $t6, 4($t1)
-    sw $t6, 0x30($sp)
-    addiu $t6, $sp, 0x2c
-    sw $t6, 0x28($sp)
+    lw $t5, 4($t1)
+    sw $t5, 0x30($sp)
+    addiu $t5, $sp, 0x2c
+    sw $t5, 0x28($sp)
     andi $t5, $s1, 0xc000
     beqz $t5, out          # left aligned: the position stands
-    nop
-    lui $t6, 0x3f80        # the caller placed the full width: move right by what was saved
-    mtc1 $t6, $f3
-    lw $t6, 0x44($sp)
-    sll $t6, $t6, 6
-    mtc1 $t6, $f4
-    sub.s $f3, $f3, $f2    # 1 - k
-    cvt.s.w $f4, $f4
-    mul.s $f3, $f3, $f0
+    mul.s $f3, $f0, $f2    # the width it is drawn at
     andi $t5, $s1, 0x8000
-    beqz $t5, shift
-    div.s $f3, $f3, $f4
-    lui $t6, 0x3f00        # centred: half of it
-    mtc1 $t6, $f4
+    bnez $t5, centre       # the caller allowed the full width: right by half of what was saved
     nop
-    mul.s $f3, $f3, $f4
-shift:
+    lw $t5, 0x18($sp)      # the caller allowed half a cell per byte
+    subu $t5, $s0, $t5
+    addiu $t5, $t5, -1
+    mult $t5, $t6
+    mflo $t5
+    sll $t5, $t5, 5
+    mtc1 $t5, $f0
+    lwc1 $f1, 0($t1)
+    cvt.s.w $f0, $f0
+    mul.s $f0, $f0, $f1
+centre:
+    sll $t6, $t6, 7
+    mtc1 $t6, $f4
+    sub.s $f3, $f0, $f3
+    cvt.s.w $f4, $f4
+    div.s $f3, $f3, $f4
     lw $t6, 0x1c($sp)
     lwc1 $f4, 0($t6)
     lw $t5, 4($t6)
@@ -393,7 +416,7 @@ def patches():
     def build(hook_at, counter_at, table, wid):
         fill = {'{table_hi}': str(table >> 16), '{table_lo}': str(table & 0xffff),
                 '{widget_hi}': str(WIDGET >> 16), '{widget_lo}': str(WIDGET & 0xffff),
-                '{items_hi}': str(ITEMS >> 16), '{items_lo}': str(ITEMS & 0xffff), '{card}': str(CARD),
+                '{cell}': str(CELL), '{items_hi}':str(ITEMS >> 16), '{items_lo}': str(ITEMS & 0xffff), '{card}': str(CARD),
                 '{min_hi}': str(MIN_SCALE_BITS >> 16), '{min_lo}': str(MIN_SCALE_BITS & 0xffff),
                 '{widths_hi}': str(wid >> 16), '{widths_lo}': str(wid & 0xffff)}
         texts = []
@@ -407,9 +430,8 @@ def patches():
     hook, counter = build(CAVE[0], CAVE[0], 0, 0)
     counter_at = CAVE[0] + len(hook)
     table = counter_at + len(counter)
-    wid = table + len(sites)
-    hook, counter = build(CAVE[0], counter_at, table, wid)
-    blob = hook + counter + sites + widths()
+    hook, counter = build(CAVE[0], counter_at, table, WIDTHS_AT)
+    blob = hook + counter + sites
     if CAVE[0] + len(blob) > CAVE[1]:
         raise ValueError('patch outgrew the cave')
 
@@ -418,7 +440,10 @@ def patches():
 
     return [(CAVE[0], None, blob),
             (DRAW, struct.pack('<2I', 0x27bdfeb0, 0xafb0011c), jump(DRAW, CAVE[0])),
-            (COUNT, struct.pack('<2I', 0x27bdfff0, 0xafb00000), jump(COUNT, counter_at))]
+            (COUNT, struct.pack('<2I', 0x27bdfff0, 0xafb00000), jump(COUNT, counter_at)),
+            (WIDTHS_AT, None, widths() + b'\0'),
+            *((at, struct.pack('<I', w), struct.pack('<I', 0x34000001 | w & 0x1f0000))
+              for at, w in SHRINK.items())] + inlinetext.patches()
 
 
 # SHA-256 of the cave as dumped: proves we overwrite the functions that were analysed.
@@ -427,15 +452,15 @@ CAVE_SHA256 = '7a742a0b505b8c6e37379192871ba44770375b3b1950263275585e94deeb7d2e'
 
 def apply(elf: bytearray) -> None:
     import hashlib
-    for at, old, new in patches():
-        off = at + BASE
-        if old is None:
-            found = hashlib.sha256(elf[CAVE[0] + BASE:CAVE[1] + BASE]).hexdigest()
-            if found != CAVE_SHA256:
-                raise ValueError('cave does not hold the original code')
-        elif elf[off:off + len(old)] != old:
+    todo = patches()
+    inline = b''.join(elf[at + BASE:at + BASE + len(new)] for at, old, new in todo if old is None and at != CAVE[0])
+    for code, pin in ((elf[CAVE[0] + BASE:CAVE[1] + BASE], CAVE_SHA256), (inline, inlinetext.SHA256)):
+        if hashlib.sha256(code).hexdigest() != pin:
+            raise ValueError('the code to overwrite is not the original')
+    for at, old, _ in todo:
+        if old and elf[at + BASE:at + BASE + len(old)] != old:
             raise ValueError(f'unexpected code at {at:#x}')
-    for at, _, new in patches():
+    for at, _, new in todo:
         elf[at + BASE:at + BASE + len(new)] = new
 
 

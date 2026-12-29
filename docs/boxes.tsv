@@ -41,7 +41,7 @@ client	px	116	work/qa/marker/fields/mission.png	O26 begins x73 before RE6 at x19
 reward	px	222	work/qa/marker/fields/mission.png	O24 x233 to right x467. Include reward prefix in combined width check.	1	0
 condition	px	390	work/qa/marker/fields/mission.png	O2B on its own row x73 to x467.	1	0
 briefing	px	390	work/qa/marker/fields/mission.png	OB4 x73 y241, bottom inner edge y268. Keep two stored lines.	2	0
-map-intro	px	418	work/qa/marker/mission/client.png	P9Y in separate full-screen centered display before mission. Preserve literal backslash-n.	5	0
+map-intro	px	418	work/qa/marker/mission/client.png	Separate full-screen centered display before a mission, 16 px a row round y136: a 12-row text spans y40..230 (work/qa/p7/intro/sheet.png), so 14 rows span y24..248. Preserve literal backslash-n.	14	0
 battle	px	408	work/qa/marker/tables/entry.png	MIX x44 to continue symbol x460. Two 14px lines in bottom box y225..271. See also RF1 in fight/b1.	2	0
 frame	px	140	work/qa/marker/council/council.png	QEX x314 to x455 in frame plate.	1	0
 ship-type	px	144	work/qa/marker/council/council.png	R29 x304..454 in type field.	1	0
@@ -50,3 +50,7 @@ save-place	px	64	work/qa/marker/reload/load.png	RD7 between mooring and date fie
 location	px	108	work/qa/marker/port/port.png	QG8 x339 in destination selector x330..456. The map tags themselves are graphics.	1	0
 detail	px	408	work/qa/marker/detail/skilldetail.png	E65 panel x25..455. Two-line information panel, use stored breaks.	2	0
 slot-help	px	456	work/qa/marker/crew/crew.png	Crew assignment footer, x12 to x468, lines at y228/242/256. Stored breaks.	3	0
+gate	px	312	work/qa/p7/popup/sheet.png	Shared popup (0x1586c) in mode 0: gate frame, inside x80..400, text from y94 to the edge at y255. Entries: tltext.WINDOW.	11	0
+gate-ask	px	312	work/qa/p7/popup/sheet.png	The same popup with the Yes and No buttons: text from y144.	7	0
+council-help	px	456	work/qa/p7/council/c2.png	Student council footer: x12, y228/242/256 (0xb47b0, 0xad7e8). Panel y224..271.	3	0
+recipe	px	154	work/qa/marker/items/itemdetail.png	Material lists of the synthesis popup, not seen on screen: read from the code (0x65ffc, 0x66240): size 12, popup x+4, blocks 40 px apart.	3	0

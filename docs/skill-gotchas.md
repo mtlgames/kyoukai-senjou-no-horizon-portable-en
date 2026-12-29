@@ -7,3 +7,8 @@
 - `references/graphics.md` §Edit and re-import — A check that reads the generator TSV but not the committed sheet PNGs passes stale art; render in memory and compare pixels.
 - `references/platform-psp.md` — A string swapped in at a draw call shows gaps: only glyphs preloaded with the screen's own text draw, so overflow tests must reuse the original string's characters.
 - `references/pipeline.md` §Width gate — A width lint that grants extra lines because the Japanese line is long passes text the panel cannot hold; test the row count with injected strings.
+- `SKILL.md` §Tools — Importing `rectcover.py` (and 16 other scripts) runs `sys.path.insert(0, scripts)`, so a repo that only appends SKILL still gets the skill's `iso9660.py` instead of its own copy; move the entry back to the end after the import.
+- `references/pipeline.md` §Checks — A disc check that rebuilds members with the inserter proves nothing about the inserter: check members with a separate list of writable fields.
+- `scripts/romdiff.py` — Walks every differing byte in Python: 313 MB of rebuilt archives take many minutes; count a block wholly inside an allowed range at once.
+- `references/pipeline.md` §Leftover-Japanese scan — Compilers build short strings from immediates (`lui`/`addiu`/`sw`): no dump, pointer scan or `jp_left.py` sees them. Simulate constant stores per base register over the code and list what decodes.
+- `references/pipeline.md` §Width gate — One popup routine can have several layouts picked by an argument; measure it with each caller's own arguments, not with the first caller you can reach.

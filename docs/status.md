@@ -2,17 +2,22 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started. Phase 7 passed 2026-12-29 (check green, smoke boot passed; the party
-  menu overflow is fixed, `tools/debug/drawsites.py` finds the draw call of any screen's text).
-- **Phase 7 rework 2026-12-29** after a failed harness review (5 Important, 1 minor, all fixed): `%s` widths come from
-  their real value sets (`tltext.ARGS`), stored rows are checked as stored, squeezed strings must be ASCII, the skill
-  info panel is two rows and squeezed (new site, seen in PPSSPP, as was the `[Low]` heading), and `tools/check.py` now
-  builds a temporary ISO and runs `disccheck.py --fresh` (every byte accounted; Japanese left pinned in
-  `docs/jp-kept.tsv`; refresh with `tools/jpcheck.py ISO PLAIN_ELF --write`, then give new rows a reason).
-- **For phase 8:** skill-use / skill-value cells are centred by the caller, so the squeeze patch misses them
-  ("Combat, Gatheri" clipped; `docs/re/textdraw.md`). About 900 battle lines now break for the widest actor name, so
-  check how they read with short names. `1CXB` reward label call site unidentified. The `%s` value classes of titles,
-  dates and the achievement log are assumptions.
+- **Phase:** 8. QA in the emulator: not started. Phase 7 passed again 2026-12-30 (its whole check exits 0).
+- **Phase 7 rework 2 (2026-12-30)** after harness review 3 (5 Important), each settled:
+  - Skill panel cells are known by the list widget's cell number and centred by real width; the game's own font shrinking
+    there is switched off (`enginepatch.SHRINK`). "Combat, Gathering" and "Enemy Party" fit in PPSSPP.
+  - Rows are always the measured ones; a long Japanese text grants none. Windows measured with each caller's own
+    arguments (`tltext.WINDOW`, `docs/boxes.tsv`, `docs/re/textdraw.md`): the gate popup is 312 px wide, not 430.
+  - Player-named characters count as six full-width letters, and titles, rank, skill and ailment values come from what the
+    code passes.
+  - `docs/jp-kept.tsv` lists every string left in Japanese with the places that point at it and a reason.
+  - `tools/membercheck.py` checks members without using the inserter, and every ISO write is logged and compared.
+- **Found on the way:** Japanese that code writes as constants (battle style names, tutorial party names, the warehouse as
+  an owner, three of the Musashi's lines, clinic ailments). `tools/inlinetext.py` replaces it and `jpcheck.py` watches it.
+- **For phase 8:** see on screen what was only read from the code: the synthesis popup's material lists (squeezed to
+  154 px), the clinic ("KO, right?", "Petrification, right?"), the Musashi's three lines and the warehouse label. About 900
+  battle lines break for the widest actor name, so check how they read with short names. `1CXB` reward label call site
+  unidentified.
 - **Phase 6 passed again 2026-12-29** after a second failed harness review; its five Important findings are settled.
   `tools/batches.py check` now also fails on a batch without a report, on an unruled Critical or Important finding
   (`tools/review.py gate`; rulings in `docs/review-rulings.tsv`), on one Japanese name with two English wordings in the
@@ -34,9 +39,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   read from the code), the ribbons of GGU_053_a, the reworded battle plates, the small job-code strip in ICset.
 - **Squeeze patch** (`tools/enginepatch.py`, `docs/re/textdraw.md`): seen working in PPSSPP on the English build in the hub,
   system, outside, party name, mission label, style, personal and item-action lists. Not seen yet: mission titles, options,
-  slot, crew name tab, command, ship-type, frame and skill headings. Not covered: `card`; save screens are drawn by the PSP
-  firmware. skill-use, skill-value, weapon-type, item detail heading, profile plate and label/material/quantity use guessed
-  alignment or limits. Untested on real hardware.
+  slot, crew name tab, command, ship-type, the card's skill tab, frame and skill headings. The battle status panel's effect list is squeezed to 70 px and
+  seen in PPSSPP ("Negotiation Attack+" ends before the star). Save screens are drawn by the PSP firmware. Item detail
+  heading, profile plate and label/material/quantity use guessed alignment or limits. Untested on real hardware.
 - **Phase 8 tools:** `tools/debug/tour.py` plays event scripts page by page and makes text-box sheets (about 1,680 scripts,
   10,000 pages; resumable; default is every script with English). `EV_T000_*` (tutorials) can hang when swapped in at the
   title: use `tools/debug/marker_tour.py tutorial`. The GPU renderer (`--graphics=directx11`) draws nothing; keep the

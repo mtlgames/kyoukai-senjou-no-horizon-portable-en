@@ -25,7 +25,11 @@ def listing(f):
 
 def both(v): return struct.pack('<I', v) + struct.pack('>I', v)
 
-def patch(iso_in, iso_out, repl):
+def put(f, at, data, name, log):
+    f.seek(at); old = f.read(len(data)); f.seek(at); f.write(data)
+    if log is not None: log.append(f'{at:x} {old.hex()} {data.hex()} {name}')
+
+def patch(iso_in, iso_out, repl, log=None):   # log: a list that gets a romdiff.py --writes line per directory write
     with open(iso_in, 'rb') as f: files = {p: (lba, ln, pos) for p, lba, ln, pos in listing(f)}
     repl = {'/' + p.replace('\\', '/').lstrip('/'): d for p, d in repl.items()}  # Git Bash rewrites a leading /
     for p in repl:   # before the copy: a failed put must not leave OUT as an unpatched copy
@@ -42,8 +46,8 @@ def patch(iso_in, iso_out, repl):
             old_pad = -(-ln // 2048) * 2048
             if new_lba == lba and len(data) < old_pad:   # clear the tail so stale bytes do not linger
                 f.write(b'\0' * (old_pad - len(data)))
-            f.seek(pos + 2); f.write(both(new_lba)); f.seek(pos + 10); f.write(both(len(data)))
-        f.seek(16 * 2048 + 80); f.write(both(end // 2048))     # volume space size
+            put(f, pos + 2, both(new_lba), p + ' sector', log); put(f, pos + 10, both(len(data)), p + ' size', log)
+        put(f, 16 * 2048 + 80, both(end // 2048), 'volume size', log)
 
 if __name__ == '__main__':
     if sys.argv[1:2] in (['-h'], ['--help']):

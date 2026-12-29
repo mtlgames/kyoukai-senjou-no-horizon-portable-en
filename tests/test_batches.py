@@ -54,6 +54,24 @@ def test_stored_rows_are_counted_whatever_the_japanese_length():
     assert tltext.stored_problems(e)
 
 
+def test_long_japanese_grants_no_rows():
+    e = entry('\\n'.join('一二三'), ('footer',), True)
+    assert tltext.limits(e)[1] == 2 and tltext.width_problems(e, 'one\\ntwo\\nthree')
+    assert tltext.limits(dict(e, id='1C51'))[1] == 3      # the council's footer has its own window
+
+
+def test_popup_in_the_gate_frame_is_narrower():
+    e = entry('「\\n」', ('notice',), True)
+    assert tltext.limits(e)[0] == 430 and tltext.limits(dict(e, id='1D9Q'))[0] == 312
+
+
+def test_player_names_count_at_their_longest():
+    for name in ('[モブ夫]', '[モブ子]'):
+        assert tltext.pixels(name, True) == 6 * 14
+    e = entry('「[モブ夫]様」')
+    assert tltext.width_problems(e, '"[モブ夫]-sama' + 'a' * 300 + '"')
+
+
 def test_limits():
     long = '"' + 'word ' * 40 + 'end"'
     assert any('lines, box has 3' in p for p in tltext.width_problems(entry('「あ」'), long))

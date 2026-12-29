@@ -67,11 +67,11 @@ the marker image. "site" = draw call identified, squeeze not seen there. "guess"
 | card (skill list, the same call) | 88: the patch reads the open tab from the list object (`0xd14` of the caller's frame, tab at +0xd8, 2 = skills) | 14 | `0x79dd8`, x 45 | SITE_ITEMS |
 | item-action | 80 | 14 | `0x79dd8`, x 244 | English |
 | equipment-heading | 228 | 14 | `0x2a678`, x 189 | site |
-| weapon-type (treated as left aligned) | 40 | 12 | `0x2a678`, x 155 | guess |
+| weapon-type (centred by the caller) | 40 | 12 | `0x2a678`, cell 1 | seen |
 | skill (detail heading) | 216 | 14 | `0x20dfc` x 113, `0x81384` | site |
 | item detail heading | 216 | 14 | `0x7e9e0` | guess (limit) |
-| skill-use (treated as left aligned) | 96 | 12 | `0x20dfc`, x 154 | guess |
-| skill-value (treated as left aligned) | 58 | 12 | `0x20dfc`, x 290 / 406 | guess |
+| skill-use (centred by the caller) | 96 | 12 | `0x20dfc`, cells 1, 3, 6 | seen |
+| skill-value (centred by the caller) | 58 | 12 | `0x20dfc`, cells 2, 4, 5, 7, 8 | seen |
 | prompt | 170 | 14 | `0x5e4e8`, `0x16dfe8`, `0x1422bc`, `0x17ad0` x 4 | site |
 | style | 54 | 14 | `0x84434`, `0x84684` | English |
 | personal | 112 | 14 | `0x81834` | English |
@@ -90,6 +90,34 @@ the marker image. "site" = draw call identified, squeeze not seen there. "guess"
 
 The card limit is picked from the open tab; the skill tab itself has not been seen squeezed in game (phase 8).
 
-**Open (phase 8):** the skill-use and skill-value cells are centred by the caller, so their x moves with the text
-and the `x 154 / 290 / 406` keys above never match: "Combat, Gathering" is drawn at x 121 and clipped to "Combat,
-Gatheri" (skill info panel, English build, 2026-12-29).
+The skill-use, skill-value and weapon-type cells are centred by the caller (left = centre - bytes * 3 px), so their x
+moves with the text. The patch knows them by the list widget's cell number (`0x38` of the widget's frame), undoes that
+centring and centres by real width.
+
+The skill panel also shrinks its font by byte count before drawing (`12 - (6 * bytes - 64) / 6 - 1`, from 18 bytes in the
+wide cells and 11 in the narrow ones; 19 letters came out 3 px high). `enginepatch.SHRINK` switches those eight tests off.
+
+In battle, the style beside the portrait (`0x1db484`, size 10, centred on x 452), the style on the status panel
+(`0x1d2924`, size 8) and the effect names listed there (`0x1d588c`, x 28, size 12, 70 px to the rank star) are squeezed too.
+
+## The shared popup (`0x1586c`)
+
+`open(popup, a1 = mode, a2 = text, a3 = tall, t0, t1)`; `0x159a4` adds the Yes and No buttons, `0x159b4` another page.
+14 px a row. Seen in PPSSPP with each caller's own arguments (`work/qa/p7/popup`, `work/qa/p7/gate`).
+
+| Mode | Frame | Text | Rows |
+|---|---|---|---|
+| 1, a3 = 0 | black band | centred on y 141 | 3 |
+| 1, a3 = 1 | black band | centred on y 141; with buttons on y 166 | 5; with buttons 2 |
+| 0 | gate, inside x 80..400 | from y 94; with buttons from y 144 | 11; with buttons 7 |
+
+Mode 0 callers: `0x510a8`, `0x51208`, `0xa3af4`, `0xa3c14`, `0xab788`, `0xb50fc`, `0xc6250`, `0xde868`, `0xde8e8`,
+`0xde96c`. Their entries are listed in `tltext.WINDOW` (boxes `gate`, `gate-ask`). The text window `0x16f68` at x 12, y 228
+(`0xb47b0`, `0xad7e8`) has three rows (box `council-help`).
+
+## Text written by code
+
+Some Japanese is no string at all: the code stores it word by word (`lui`/`addiu`/`sw`): the tutorial's party names, the
+warehouse as an owner, three of the Musashi's lines, `勇者`, the two ailments at the clinic, and two switches over the style
+name (`0x1d2550`, `0x1db118`, battle screens). `tools/inlinetext.py` finds them in the EBOOT and holds their English;
+`tools/jpcheck.py` fails if any is left.

@@ -26,8 +26,10 @@ from PIL import Image
 from skill import SCRIPTS
 
 sys.path.append(SCRIPTS)
-import gim  # noqa: E402
+PATH = sys.path[:]
+import gim # noqa: E402
 import rectcover  # noqa: E402
+sys.path[:] = PATH  # rectcover puts its folder first: it has an iso9660.py too
 from psb import PSB, textures  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]

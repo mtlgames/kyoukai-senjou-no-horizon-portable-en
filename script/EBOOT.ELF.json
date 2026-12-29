@@ -10634,7 +10634,7 @@
     ]
    ],
    "jp": "キャラクターイベントの発生は、\n１日につき１つまでとなっています。\n\n\"武蔵\"による現状確認には、\n　回数制限はありません。\n　但し、キャラクターイベント発生後に限っては\n　他のイベント同様、見られなくなる仕様です。",
-   "en": "Only one Character Event\ncan occur per day.\n\nMusashi's status checks have no limit.\nHowever, once a Character Event has\noccurred, they can no longer be viewed, just\nlike other events.",
+   "en": "Only one Character Event\ncan occur per day.\n\nMusashi's status checks\nhave no limit.\nHowever, once a Character Event\nhas occurred, they can no longer be\nviewed, just like other events.",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -10784,7 +10784,7 @@
     ]
    ],
    "jp": "　各種素材＋『服地』＋お金で\n　各スタイルの専用服を買いましょう！\n\n　 『服地』は、スタイル“錬金術士”による\n　“錬金合成”で手に入ります！",
-   "en": "  Buy each Style's Garb with\nmaterials + 'Dress Cloth' + money!\n\nGet 'Dress Cloth' through 'Alchemy Synthesis'\nas an 'Alchemist'!",
+   "en": "  Buy each Style's Garb with\nmaterials + 'Dress Cloth' + money!\n\nGet 'Dress Cloth' through 'Alchemy\nSynthesis' as an 'Alchemist'!",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -12554,7 +12554,7 @@
     ]
    ],
    "jp": "%sはレベル%dになった！\n",
-   "en": "%s reached level %d!\n",
+   "en": "%s: Lv %d!\n",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -12884,7 +12884,7 @@
     ]
    ],
    "jp": "【%s】を\n獲得した！\n",
-   "en": "'%s'\ngained!\n",
+   "en": "%s\ngained!\n",
    "max": null,
    "box": "executable",
    "status": "todo",
@@ -30911,7 +30911,7 @@
     ]
    ],
    "jp": "ミッションを切り上げて教導院へ帰還します。\nよろしいですか？",
-   "en": "Break off the mission and return to the Academy.\nIs that all right?",
+   "en": "Break off the mission and return to\nthe Academy.\nIs that all right?",
    "max": null,
    "box": "executable",
    "status": "todo",

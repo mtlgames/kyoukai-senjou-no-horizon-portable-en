@@ -68,6 +68,7 @@ def main():
             import gfx
             import insert
             insert.image(insert.translation(), image, gfx.members(), enginepatch.apply)
+            insert.writes_log(image).replace(insert.writes_log(OUTPUT))
         image.replace(OUTPUT)
     print(f'Built {OUTPUT.relative_to(ROOT)} in {time.monotonic() - start:.1f}s')
 

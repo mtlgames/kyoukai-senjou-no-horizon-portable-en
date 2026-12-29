@@ -55,3 +55,5 @@ save-slot	272
 # Not squeezed: the plate ends at 167 px and docs/widths.tsv rounds every letter up ("Bandit Shrine Maiden", 170 here,
 # draws 154 px wide).
 speaker	170
+# Material lists of the synthesis popup: 154 px at size 12, 0.55 (0x065ffc, 0x066240).
+recipe	326

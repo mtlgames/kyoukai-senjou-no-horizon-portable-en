@@ -15,7 +15,8 @@ ELF = ROOT / 'work/EBOOT.ELF'
 
 def test_position_independent():
     (_, _, blob), *jumps = ep.patches()
-    code = blob[:len(blob) - len(ep.SITES) * 8 - 4 - 95]
+    jumps = [j for j in jumps if j[0] != ep.WIDTHS_AT]     # data
+    code = blob[:len(blob) - len(ep.SITES) * 8 - 4]
     for (word,) in struct.iter_unpack('<I', code + b''.join(new for _, _, new in jumps)):
         assert word >> 26 not in (2, 3), 'absolute j/jal needs a relocation'
 
@@ -35,6 +36,7 @@ def test_nothing_jumps_into_the_overwritten_spans():
     code = [(h[3], h[4], h[5]) for h in heads if h[2] & 4]   # SHF_EXECINSTR: address, offset, size
     assert any(a <= ep.DRAW < a + n for a, _, n in code)
     inner = {ep.DRAW + 4, ep.COUNT + 4}
+    caves = ep.CAVE, (ep.inlinetext.DEAD[0], ep.WIDTHS_AT + 96)
     bad = []
     for addr, off, size in code:
         for i, (w,) in enumerate(struct.iter_unpack('<I', b[off:off + size])):
@@ -45,10 +47,10 @@ def test_nothing_jumps_into_the_overwritten_spans():
                 to = (w & 0x3ffffff) * 4
             else:
                 continue
-            if to in inner or ep.CAVE[0] <= to < ep.CAVE[1] and not ep.CAVE[0] <= at < ep.CAVE[1]:
+            if to in inner or any(a <= to < z and not a <= at < z for a, z in caves):
                 bad.append((hex(at), hex(to)))
     refs = elftext.references(b)[0]
-    bad += [hex(r - ep.BASE) for r in refs if r - ep.BASE in inner or ep.CAVE[0] <= r - ep.BASE < ep.CAVE[1]]
+    bad += [hex(r - ep.BASE) for r in refs if r - ep.BASE in inner or any(a <= r - ep.BASE < z for a, z in caves)]
     assert not bad
 
 

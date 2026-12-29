@@ -3,9 +3,10 @@
   python -X utf8 tools/disccheck.py [ISO]      an existing image (default: the build/ one)
   python -X utf8 tools/disccheck.py --fresh    build a temporary image from the current inputs first
 
-Exits 1 when a byte differs that the expected files and their directory records do not account for, when a member
-differs that script/, gfx/out/ or the engine patch does not account for, when one of those changes is missing, or
-when a target slot holds Japanese that docs/jp-kept.tsv does not list (tools/jpcheck.py).
+Exits 1 when a byte differs that the expected files and their directory records do not account for (compared here and
+with romdiff.py over the writes the build logged), when a member differs in anything but its translated strings
+(tools/membercheck.py, which shares no code with the inserter), when a change is missing, or when a string slot
+holds Japanese that docs/jp-kept.tsv does not list (tools/jpcheck.py).
 """
 import mmap
 import struct
@@ -18,7 +19,9 @@ import gfx
 import insert
 import iso9660
 import jpcheck
+import membercheck
 import pack
+import romdiff
 from build import ISO, OUTPUT, ROOT
 
 SECTOR = 2048
@@ -105,14 +108,27 @@ def expected(f, edits, members, tmp):
     return out
 
 
+def logged(old, new, writes, log):
+    """romdiff.py over the image: the directory writes as the build logged them (old and new bytes), and the file
+    contents as ranges worked out from the original's directory."""
+    logs = romdiff.load_writes(log)
+    ranges = [range(off, off + len(data)) for off, data, name in writes if name.startswith('/') and ' record ' not in name]
+    errors = romdiff.check(old, new, ranges, logs)[0]
+    if len(logs) != len(writes) - len(ranges):
+        errors.append(f'{len(logs)} directory writes logged, {len(writes) - len(ranges)} expected')
+    return ['romdiff: ' + e for e in errors]
+
+
 def main(target):
     edits, members, bad, done = insert.translation(), gfx.members(), [], set()
+    skill = None
     with tempfile.TemporaryDirectory(dir=ROOT / 'work') as tmp, ISO.open('rb') as f, open(target, 'rb') as g:
         files = expected(f, edits, members, tmp)
         writes, bad = expected_writes(f, g, files, g.seek(0, 2))
         with mmap.mmap(f.fileno(), 0, access=mmap.ACCESS_READ) as old, \
                 mmap.mmap(g.fileno(), 0, access=mmap.ACCESS_READ) as new:
             bad += stray(old, new, writes)
+            bad += logged(old, new, writes, insert.writes_log(Path(target)))
         # The gate must see one stray byte: the volume identifier's first blank.
         with mmap.mmap(f.fileno(), 0, access=mmap.ACCESS_READ) as old, \
                 mmap.mmap(g.fileno(), 0, access=mmap.ACCESS_COPY) as new:
@@ -133,10 +149,10 @@ def main(target):
                 box.write_bytes(b)
                 pyeboot.decrypt(str(box), str(plain))
                 elf = plain.read_bytes()
-                want = insert.elfstrings.place((ROOT / 'work/EBOOT.ELF').read_bytes(), edits['EBOOT.ELF'])
-                enginepatch.apply(want)
-                if elf != want:
-                    bad.append('EBOOT.BIN is not the translated and patched one')
+                first = (ROOT / 'work/EBOOT.ELF').read_bytes()
+                code = [(at + enginepatch.BASE, was or first[at + enginepatch.BASE:at + enginepatch.BASE + len(now)], now)
+                        for at, was, now in enginepatch.patches()]
+                bad += ['EBOOT.ELF: ' + x for x in membercheck.executable(first, elf, edits['EBOOT.ELF'], code)]
                 done.add('EBOOT.ELF')
                 continue
             if a == b:
@@ -150,14 +166,21 @@ def main(target):
             else:
                 bad.append(f'{path} changed')
             for member, (p, q) in changed.items():
-                if member in members:
-                    ok = q == members[member]
-                else:
-                    ok = member in edits and q == insert.replace_fields(member.rpartition('/')[2], p, edits[member])
                 done.add(member)
-                if not ok:
-                    bad.append(f'{member}: unexpected contents')
-        bad += [f'{m}: not on the disc' for m in sorted((edits.keys() | members.keys()) - done)]
+                if member in members:
+                    if q != members[member]:
+                        bad.append(f'{member}: unexpected contents')
+                elif member not in edits:
+                    bad.append(f'{member}: changed')
+                else:
+                    bad += [f'{member}: {x}' for x in membercheck.problems(member.rpartition('/')[2], p, q, edits[member])]
+                    if member == 'DATA02.DAT/skill.dat':
+                        skill = p, bytearray(q)
+        # The gate must see one wrong byte in a skill record, outside the text and its pointers.
+        skill[1][0x14] ^= 1
+        if not any(x.startswith('0x14:') for x in membercheck.problems('skill.dat', *skill, edits['DATA02.DAT/skill.dat'])):
+            bad.append('the member check missed a change at 0x14 of skill.dat')
+        bad +=[f'{m}: not on the disc' for m in sorted((edits.keys() | members.keys()) - done)]
         bad += jpcheck.check(g, elf)
     print('\n'.join(bad[:20]))
     print(f'{len(done)} members changed, {len(writes)} writes, {len(bad)} problems')

@@ -130,4 +130,11 @@ def image(edits, target, members=None, patch=None):
         seen.add('EBOOT.ELF')
     want = edits.keys() | members.keys()
     require(seen == want, f'unused: {sorted(want - seen)[:3]}')
-    iso9660.patch(ISO, target, changes)
+    log = []
+    iso9660.patch(ISO, target, changes, log)
+    # Every directory write with the bytes it replaced, for tools/disccheck.py (romdiff.py --writes format).
+    writes_log(target).write_text('\n'.join(log) + '\n', encoding='utf8', newline='\n')
+
+
+def writes_log(target):
+    return target.with_suffix('.writes')
