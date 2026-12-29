@@ -293,15 +293,15 @@ def check_all(entries, terms):
 
 def gate():
     """Phase 6 done-when: lint, every batch reviewed, current story-pass verdicts, every graphics row settled."""
-    failed = check_all(index(), glossary())
-    unread = [p.stem for p in existing() if not (ROOT / f"work/review/{p.stem}.report.md").exists()]
-    if unread:
-        failed = 1
-        print(f"{len(unread)} batches without a review report: {unread[:12]}")
     manifest = "work/qa/story/manifest.tsv"
-    for step in ([sys.executable, "-X", "utf8", "tools/skill.py", "qa_gate.py", "check", manifest,
-                  "work/qa/story/verdicts"], [sys.executable, "-X", "utf8", "tools/gfx.py", "check"]):
-        code = subprocess.run(step, cwd=ROOT).returncode
+    steps = [[sys.executable, "-X", "utf8", *step] for step in (
+        ["tools/review.py", "gate"], ["tools/gfx.py", "check"],
+        ["tools/skill.py", "qa_gate.py", "check", manifest, "work/qa/story/verdicts"])]
+    # The steps only read, so they run beside the lint.
+    running = [subprocess.Popen(step, cwd=ROOT) for step in steps]
+    failed = check_all(index(), glossary())
+    for step, process in zip(steps, running):
+        code = process.wait()
         print(f"{'PASS' if code == 0 else 'FAIL'} {' '.join(step[3:])}")
         failed |= code != 0
     return int(failed)
@@ -374,6 +374,7 @@ def chapters(synopsis, out):
     """One file per chapter for the story pass, `>> key | speaker | JP` / EN in story order."""
     out.mkdir(parents=True, exist_ok=True)
     played = scenes()
+    notes = {(f"DATA02.DAT/{scene}.bin.json", k): note for scene, k, note in read_tsv(ROOT / "docs/story-notes.tsv")}
     placed, written = Counter(), set()
     for n, (name, files) in enumerate(chapter_files(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
@@ -386,6 +387,8 @@ def chapters(synopsis, out):
                 text.append(f"## {Path(f).name.removesuffix('.bin.json')}\n")
             for e in spoken:
                 text.append(f">> {e['id']} | {e['speaker']} | {e['jp']}\n   {e['en']}\n")
+                if (f, e["id"]) in notes:
+                    text.append(f"   NOTE: {notes[f, e['id']]}\n")
                 count += 1
         path.write_text("".join(text) + f"## END - {count} entries\n", encoding="utf-8", newline="\n")
         written.add(path.name)

@@ -14,8 +14,8 @@ ROOT = Path(__file__).resolve().parents[1]
 FONT = str(ROOT / 'fonts/LiberationSerif-Bold.ttf')
 S = 8  # supersampling
 # measured on the originals: grey 128 with alpha coverage, no outline; centred at x=78, ink rows 3..21, 140 px at most
-# shortcut: long titles run to x=4+MAXW, past the originals' 148; narrow MAXW if phase 8 shows an overlap
-GREY, CENTRE, BASELINE, SIZE, TRACK, MAXW, BOLD = (128, 128, 128), 78, 19, 23, 0.4, 170, 0.3
+# the plate cuts lettering off at x=160 (seen on "Student Council Room"), so long titles are condensed to end at 150
+GREY, CENTRE, BASELINE, SIZE, TRACK, MAXW, BOLD = (128, 128, 128), 78, 19, 23, 0.4, 146, 0.3
 
 
 def banner(text, w, h):

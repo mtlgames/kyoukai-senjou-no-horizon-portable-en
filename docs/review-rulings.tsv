@@ -1,0 +1,352 @@
+# review	key	digest of the English ruled on	ruling	reason (tools/review.py gate reads this)
+b001	02LO	a13b5d2d3e	rejected	glossary.md fixes the ship 栄光丸 as Regno Unito, and the dialogue beside this label uses it.
+b001	02ME	a13b5d2d3e	rejected	glossary.md fixes the ship 栄光丸 as Regno Unito, and the dialogue beside this label uses it.
+b001	07NH	6e823b9b07	rejected	Full faction and Shrine Maiden exceed 23 letters. The shortened speaker label identifies both adequately.
+b001	07VR	c98990baef	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 175 px of 168. Bandit is the short form the script uses everywhere for this faction.
+b001	07W6	e3e901bcec	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 196 px of 168. Bandit is the short form the script uses everywhere for this faction.
+b002	0OGR	2ec1bb1bee	rejected	The full faction name exceeds the limit alongside Boss and Student. NOW preserves both gameplay distinctions.
+b002	0OH1	8972901673	rejected	The full faction, boss rank and Entertainer exceed 30 letters. NOW preserves rank and class.
+b002	0OH6	9e0ae09a41	rejected	The full faction, boss rank and White Mage exceed 30 letters. NOW preserves rank and class.
+b002	0OHG	bf47629874	rejected	The full faction, boss rank and Black Mage exceed 30 letters. NOW preserves rank and class.
+b003	0OHQ	697d0efbd7	rejected	The full faction, boss rank and Shrine Maiden exceed 30 letters. NOW preserves rank and class.
+b003	0OHV	1f17744f51	rejected	The full faction name exceeds the limit alongside Boss and Alchemist. NOW preserves both gameplay distinctions.
+b003	0OI5	06ee6be357	rejected	Even without punctuation, the full label needs 27 characters. NOW preserves rank and class.
+b003	0OIF	c48c81bc66	rejected	The full faction name exceeds the limit alongside Boss and Brawler. NOW preserves both gameplay distinctions.
+b003	0OIP	d0ed98486e	rejected	The full faction name exceeds the limit alongside Boss and Samurai. NOW preserves both gameplay distinctions.
+b003	0OIZ	e26635b643	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 226 px of 222. Rank and class are both there, as on the other bandit bosses.
+b003	0OJ9	27dd6724af	rejected	The full faction name exceeds the limit alongside Boss and Engineer. NOW preserves both gameplay distinctions.
+b004	002K	100210ea16	fixed	Has the full title and "Who isn't?", Kimi answering her own question.
+b004	008C	a2e79ae1be	fixed	"I hear" restores hearsay, and the limited edition is explicitly mentioned.
+b004	00AC	f45f35b7a7	fixed	For this child's tenth restores the visit's purpose while preserving the established song wording.
+b004	00AU	bdab20583b	fixed	"Governs" distinguishes the administrative branch from the warrior branch without implying exclusive legitimacy.
+b004	00AW	82053e9fc9	fixed	Names Masanobu as Masazumi's parent, not the speaker's father.
+b004	00EP	8e48c91602	fixed	"Scary, like in the song" is Naomasa's own fear and keeps the link to the passing song.
+b005	00II	823e2bed1d	fixed	NOW explicitly identifies the removed initial syllable and the reversal.
+b005	00IM	58e8f7ce97	fixed	Had him take back explicitly conveys the Union's role in restoring his surname.
+b005	00OB	c55c7eb4a6	fixed	The blade explicitly remembers what it reflects.
+b005	00T4	518bb011bd	fixed	The active first-person judgment restores Horizon's characteristic delivery.
+b005	00UE	8660d2d88a	fixed	"Is recognized as" correctly conveys acknowledgment of her existing identity and office.
+b005	00UM	9af4446cec	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 4 lines of 3. New Nagoya Castle and Far East identify the academy; Mikawa is named in the lines around it.
+b006	00ZN	bbc82511ef	fixed	NOW identifies both the negotiator and the provisional council.
+b006	0136	6c7271ef7c	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 4 lines of 3. The line says the class defied the Union and that the assembly decides the future.
+b006	0164	bed205c582	fixed	"Cold Noodle Face" combines both meanings of the Japanese pun in English.
+b006	019D	8cb2e65ea3	fixed	The chivalric obligation and irony of unintentionally winning are both clear.
+b006	019H	c9287d074b	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 4 lines of 3. The Academy is named; its full name is in the scene already.
+b007	01C1	c60d1fa339	fixed	"The final say" conveys ultimate decision-making authority.
+b007	01ET	27cf47e8c4	fixed	The simplified succession procedure and its timing are now explicit.
+b007	01FJ	0d3ff68ebb	fixed	Mikawa has not disappeared, so nobody is liable: the legal loophole, not innocence.
+b007	01FL	d6911820fc	fixed	The counterproposal and explicit demand to review Horizon's treatment are both present.
+b007	01G8	df24dba8c9	fixed	The accusation explicitly identifies Masazumi, her father and their failed name inheritance.
+b007	01H5	1804101fda	fixed	Round 6 wording: nobody else but Seijun could give the answer.
+b007	01HI	606e407197	fixed	"Stay alive and let no one die" preserves both obligations.
+b007	01HK	c0382b1367	fixed	Round 6 wording: all must prevent deaths and answer for them.
+b007	01I4	d5a8667d40	fixed	The conditional opening and continued possession of the girl's stolen emotions are clear.
+b008	01PK	ee64ef8abd	fixed	The historical settlement uses past tense, followed by the upcoming conference date.
+b008	01PO	8955005745	fixed	The speaker now explicitly judges Musashi's decision dangerous and retains the planned extraction.
+b008	01PQ	720246735f	rejected	The extraction already appears in 01PO. Repeating it here would duplicate the measure.
+b008	021V	896e12b67a	fixed	The application and terms are both approved and submitted to the shrine.
+b009	02CV	dc88f5563c	fixed	Russian Orthodox now retains the national distinction.
+b009	02CX	a660890262	fixed	Mech modifies both beasts and birds, and mechanical dragons and air warships retain their distinctions.
+b009	02D3	acf8314101	fixed	Musketeers are explicit, and 02D5 retains all the ranks of rulers.
+b009	02D5	c0fb4b9e1b	fixed	Round 6 wording: the roll call now leads into the challenge.
+b009	02D7	c0dea15c8c	fixed	Round 6 wording, one word shorter to fit three lines.
+b010	02OM	1174c96568	fixed	Round 6 wording: "the other tastes", as in the Japanese.
+b010	02OQ	362c0a9129	fixed	"tied to all you are" and "the horizon between us" are both there; the sins are now the deadly sins.
+b010	02WO	0e5827a8da	fixed	The explicit reference to him and my everything restores Gin's personal meaning.
+b010	02ZR	15241ee85c	fixed	"let them use us to make her look good" keeps the sacrificial opponent.
+b012	03NB	3eab281627	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 4 lines of 3. The strain of the war cry and the dozens of enhancements are both stated.
+b013	045T	41774f4f25	fixed	Names the Far East, the Testament Union's provisional rule and the dated war; the Divine States do not fit (docs/story-notes.tsv).
+b013	046E	65fac41caa	fixed	Now covers an Academy or nation returning its Logismoi Oplo and a nation with none.
+b013	04AV	3b2a22f40c	fixed	The conditional proposal and request for agreement now preserve Horizon's intended politeness.
+b013	04C3	9b275e0cf2	fixed	Round 6 wording without "Academy", which does not fit three lines.
+b013	04DG	820179197e	fixed	Now addresses the Vice President of Musashi and says the Apocalypse was built at Avalon's heart.
+b014	04JV	f5e440ec61	fixed	Now names conquering the world and leads into the next line.
+b014	04JX	afeafa39ce	fixed	Opens with the refrain, and is now Horizon's own resolve; codex passed the chapter with it.
+b014	04N3	65159a2aa6	fixed	"I'll see my fleet destroyed" keeps the deliberate sacrifice; only the outer quotes changed.
+b015	056O	922ca1a744	fixed	"Entrusted by the spirits" correctly preserves the distinction between custody and ownership.
+b016	05G8	010ff30a6a	fixed	The ballgame wording now conveys the baseball game's conclusion naturally.
+b016	05HZ	3765db12b6	fixed	Winning his name back clearly expresses the reversal of Muneshige's lost status.
+b016	05W9	3e61cf8da9	fixed	The actual cry and its five repetitions are now explicit.
+b017	0HT8	9fe4ba77c8	fixed	Says the progress is toward Top international standing; the story reviewers passed the line.
+b017	0HXE	e3ee70fa1d	fixed	Getting out and breathing free air again conveys the prison-release joke.
+b017	0HXQ	6036424077	fixed	The contrasting addresses, forceful opening and separate informal thanks are restored.
+b018	064A	25ff65eedd	fixed	Roman capitals explicitly preserves the joke about MURI's unusual lettering.
+b019	06J7	d5f7a99b3d	fixed	"Small price to pay" is there, and the grounding stones are named.
+b020	06N9	eff659fd81	fixed	Phantoms, the troubled locals and the order to exorcise are there; no invented request.
+b020	06PK	efc365bb49	fixed	Futayo now explicitly leaves herself out when speaking of Mikawa's people.
+b020	06Q8	7ab9dedf3c	fixed	The wording clearly distinguishes fighting Tadakatsu himself from encountering his imprint.
+b020	06QE	2b6c528d8b	fixed	Names the ley lines and both steps, drawing out and attuning.
+b022	07DW	4bc814dd3c	fixed	The neighborhood work is now presented as part of their club activities.
+b022	07FE	cb16dbe4c2	fixed	The full glossary name Harmonic Unification War is restored.
+b022	07LB	7a327f7de4	fixed	"A pain, but do your best!" restores the closing encouragement.
+b023	07O2	39cfea912f	fixed	Hashiba now clearly cooperates with M.H.R.R. and bears the obligation to act for Europe.
+b023	07OQ	ff281d76d7	fixed	Names the training ground and only compares it to a theme park.
+b023	07VI	0a430ecd34	fixed	The shrine purifies the ether channels and clears the stagnant ether.
+b024	07ZB	c70ac789e0	fixed	NOW explicitly gives Mitotsudaira's Extra Special Duty Officer title.
+b026	08OM	d8c79712fd	fixed	The line now conveys his enjoyment and retains the closing hey.
+b026	08Z1	96475f1270	fixed	The emphatic repetition and verbal tic are restored without inventing a plea.
+b027	0963	08535e0771	fixed	The fixed I judge construction now explicitly requests their best effort.
+b027	0981	d67a8d2e55	fixed	Names the Virgin Mary and ends on the energetic invitation.
+b027	098W	0fe8263249	fixed	Names the Virgin Mary and ends on the same invitation as 0981.
+b027	0999	c704ed639c	fixed	"I go straight ahead" keeps both meanings for Kimi to pounce on.
+b027	09JT	ce63c887f4	fixed	"get it outta my system" says why he wants the rematch.
+b028	09NK	80e78dd368	fixed	The request for their best effort and Musashino's distinctive "I judge that" construction are restored.
+b029	09XE	bcc3e7674f	fixed	The stutter now contains four sounds, including the completed word.
+b031	0AR0	6f6a7beae2	fixed	"Old form. Already off." says the outdated version has drifted.
+b031	0AR1	50ff4fc7af	fixed	The concise wording preserves the copy's potential improvement and Noriki's interest in rematches.
+b032	0AVC	5fb5c012ed	fixed	Tells the real people from her own impressions and feelings, which are to have souls.
+b033	0B7Y	c626b36dba	fixed	Both the trial battle and the doubled rare drop rate are explicit.
+b034	0BBX	3f923e366b	fixed	The joint mission count now explicitly includes all three friends.
+b034	0BFH	c61df357e6	fixed	"Kill the momentum again" captures Tori's indignation and the interrupted costume event.
+b035	0BL6	f59ac64bad	fixed	The joke now concerns habitual archaic speech patterns rather than isolated exclamations.
+b035	0BLN	07fb2fa03b	fixed	The shared mission count passes a multiple of 100 without added third-person self-reference.
+b036	0BPA	e2edcce38a	fixed	Filling in the gaps conveys recovering missing knowledge, and Asama-sama is explicitly named.
+b036	0BPD	4a98c5625c	fixed	Horizon explicitly addresses Asama-sama and acknowledges her reliance on her.
+b036	0BPL	96837e6c5c	fixed	The first-person wording preserves the belated viewing and the Mikawa record check.
+b036	0BQF	89c371031d	fixed	The first-person comeback cue restores the comedy routine without added self-reference.
+b036	0BQL	e3039cd308	fixed	NOW distinguishes the principal cooks from the ingredient supplier.
+b037	0BYH	e64f31d5f0	fixed	The active opening and passive ending restore the reversal, and Body Pillow remains recognizable.
+b038	0CBV	f1dbdf5936	fixed	The question explicitly covers both commercial interests and the wider economy after Musashi goes fully commercial.
+b041	0CXU	88dd052eed	fixed	The uneaten tarts and the invitation to celebrate it all at home are there.
+b042	0D7D	221365ce3c	fixed	Both occurrences of "my king" are present.
+b043	0DE0	802ebca03e	fixed	Silver Chains has its glossary capitalization, and taking the field conveys renewed deployment.
+b045	0DX4	7224b98e6d	fixed	NOW expresses willingness to endure jokes without actively inviting them.
+b045	0DZW	64ca86cefa	fixed	The explicit tour and familiarity with the ship remove the unintended innuendo.
+b046	0E41	afb6b2a75f	fixed	The prescribed "I can judge that" construction and the students' ability to use the weapons are present.
+b046	0E5U	63ca7da9b0	fixed	"Ley line stagnation" identifies where the stagnation occurs and retains the causal link to Mikawa's reactors.
+b046	0E61	ba7d9b4d7b	fixed	The Ungodly Blade is singular, and being dragged on a date conveys Asama's exasperation.
+b046	0E8O	ad4ac4aed3	fixed	"See you in it" makes the romantic implication clear.
+b047	0E9Y	512a22f492	fixed	Both nicknames are present, and the brother himself is the proposed Japanese-style meal.
+b047	0ECM	878e69d8ab	fixed	The translation now specifies last year and a single dragon.
+b047	0EE0	4c4f738295	fixed	The advice now covers both strengths and weaknesses without singling out Futayo.
+b048	0EQM	faa8ec142d	fixed	Bell-san is restored, and Tori appreciatively credits her perception for their confidence.
+b049	0ET4	89e6fa91dc	fixed	NOW explicitly instructs them to collect instruments at Asama Shrine on the way.
+b049	0ETP	0ec7cac8bf	fixed	Kimi's recurring "foolish brother" nickname is present.
+b049	0EUZ	9bfdeec8c7	fixed	The distinction between the rushed instruments and those originally intended is explicit.
+b049	0EXU	89a77b478a	fixed	The mandatory "foolish brother" nickname is restored.
+b051	0FBS	f156e069db	fixed	Tender, no longer threatening; "take" is the photograph.
+b052	0FEJ	8bb2365317	fixed	"this chopstick of a thing" is something like a chopstick, not a chopstick.
+b052	0FI6	eca203eaea	rejected	Gin's bloodthirst is the running joke of this event chapter, so the subject is Gin.
+b057	0ZS8	5f78fa44d1	fixed	Shopkeeper-sama is restored, and Masazumi is clearly receiving tomorrow's breakfast in advance.
+b057	0ZSJ	b53937f723	fixed	The honorific, prospective supplier and tasting invitation are all clear.
+b067	10TZ	84f6e802e0	fixed	"Manage deliveries" explicitly identifies the rotating supervisory duty.
+b071	119D	90b9ded547	fixed	NOW identifies both recipients and frames the correction as an observation rather than an imperative.
+b079	124O	0a0d027a8e	fixed	The charm's temperature-regulating function is clear.
+b084	12OT	3dc48488e9	fixed	Suzu explicitly identifies the happiness as her own while asking her companion to hold her hand.
+b086	12WM	36d66878da	fixed	The trio number and its performance at the next show are explicit.
+b086	12WW	c3d638a7a0	fixed	The phrasing is natural and matches 12WM exactly.
+b088	132Q	c64e143830	fixed	"Routine for our trio number" accurately identifies the choreography.
+b088	134G	515a393d56	fixed	The contrast between personal gain and ease is restored, including Kimi's syllabic emphasis.
+b098	0I4G	1417fcdf01	fixed	NOW explicitly identifies weapon versus armor as the relevant matchup.
+b101	0JZA	2ba61b6923	fixed	"Oni Woman's Undies" preserves the full glossary name and female designation.
+b102	0W6F	d68c5011ac	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 3 lines of 2. Once per combat, double power, the miss and the Spell Defense bonus are all stated.
+b102	0WQW	88cba11909	fixed	The Simultaneous-Type classification is restored, along with both stat increases and the party-wide effect.
+b102	0WRQ	d22752f12c	fixed	NOW specifies the foe, both maximum values and Weakness bypassing resistance during negotiation.
+b102	0XZH	7c761b2313	fixed	"With your level" conveys scaling without promising an exact numerical increase.
+b102	0Y0B	eae0fb88fc	fixed	"With your level" conveys scaling without promising an exact numerical increase.
+b103	0YTJ	aed7a51794	fixed	"Glued down" correctly conveys immobilizing the enemies' feet.
+b103	0YXO	abaaf04d2f	fixed	The detail correctly lowers maximum HP under 'Musashi Rules', matching its Japanese despite the conflicting footer.
+b105	148P	7973e31293	fixed	"Fewer minimum hits" explicitly limits the reduction to the minimum attack count.
+b105	14BO	977b852904	fixed	"Lower ... ailment infliction" describes reduced effectiveness at inflicting ailments rather than reduced severity.
+b105	14FC	a993d695d2	fixed	Exclusive use by Mitotsudaira and the prohibition on selling are separately explicit.
+b105	14FM	da47d7ba6f	fixed	"Owning it" makes possession sufficient for the Defense bonus.
+b106	14JQ	3341ca57e2	fixed	NOW explicitly identifies the paired spears and their exclusive user.
+b106	14K2	88a51e4787	fixed	NOW describes resemblance to axes and swords and connects shaft width to Thrust damage.
+b106	14KK	d27e9c4d16	fixed	The quoted inventory name now includes the parenthesized model number (2).
+b106	14KM	342170ba13	fixed	The quoted inventory name now includes the parenthesized model number (3).
+b106	14KQ	65b1024f9d	fixed	The quoted item name now includes (2).
+b106	14KS	52e3fc7ae2	fixed	The quoted item name now includes (3).
+b106	14RQ	1668811053	fixed	"Footing anywhere to dodge" restores the distinctive ability while retaining both named techniques.
+b106	14S1	f1f014716b	fixed	The domestic violence joke is now explicit.
+b107	16HA	fc6c8880d7	fixed	"After each combat turn" specifies the recovery timing and preserves the 5% PHP effect.
+b107	16HB	ad003b3b66	fixed	"After each combat turn" specifies the recovery timing and preserves the 3% PMP effect.
+b107	183M	b686e5c688	fixed	"After each combat turn" specifies the recovery timing and preserves the 5% HP effect.
+b107	183N	c8f151b62c	fixed	"After each combat turn" specifies the recovery timing and preserves the 3% MP effect.
+b107	186V	7982dce772	fixed	The unsupported superlative is gone, and the repeated battles precede the Kazuno and Tadakatsu pairing.
+b107	187T	b21a7cc9fa	fixed	"Before they head for" restores the correct interception deadline.
+b107	188U	de99207a01	fixed	The Shimonoseki Boss label and both enemy names are present.
+b107	1892	952c1bb161	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 559 px of 505. Shimonoseki, Ultimate Boss, both enemies and the question mark are there.
+b107	189Z	5aecaad843	fixed	Reviewing the battle conveys reflection without implying remorse.
+b107	18AB	1ea19ad567	fixed	"Faculty representatives" accurately identifies the teachers without inventing a ranking.
+b108	18AL	0eac9fb7ad	rejected	"Your teacher" accurately conveys the teacher's playful self-reference, and the invitation retains its drawn-out delivery.
+b108	18EM	0b27f68a04	fixed	"Shots and Guard" now identifies both combat specialties without suggesting distance.
+b108	18ES	6e15042c2b	fixed	"Shots and Spells" restores the noun and parallels the preceding mission.
+b108	18EY	5d2b69a569	fixed	"Forest Folk Talks" now identifies the people involved.
+b109	18HI	5f496a69b7	fixed	The title explicitly identifies a spring break part-time job managing the water supply.
+b109	18HP	2168ba7bce	fixed	Team Busty makes the intended distinction clear and preserves the negotiation objective.
+b109	18HR	b1ca1c84d4	fixed	Team Flat restores the joke and matches the opposing mission's wording.
+b109	18IT	4e43e49a72	fixed	The warning explicitly describes the samurai's right to cut someone down with impunity.
+b109	18OM	d49bd6786b	fixed	Ether Fuel now matches the glossary capitalization.
+b109	18P4	c6f8a6b723	fixed	Ranked couriers and their subjective doubts are both clear, with the dawn combat training preserved.
+b110	18SW	29cada3576	fixed	The historical ban on Christianity is explicit, and the Shinto setting and Tsirhc creed are preserved.
+b110	18VH	da64300cde	fixed	The instruction now connects participation in the research with applying it to Musashi's tactics.
+b110	18VT	6929527e68	fixed	"Eating contest" correctly identifies competitive eating.
+b110	196G	766cb8c5a0	fixed	"A little roasting" preserves both the chastisement and the fire joke.
+b110	1974	c208970a35	fixed	"Belongings of the deceased" explicitly identifies the task.
+b111	19D4	1e3f73ff4e	fixed	"A man's dream" captures the grandiose masculine aspiration.
+b111	19IS	897b864149	fixed	The female biker gang and its glossary name are both explicit.
+b111	19KS	9419028d36	fixed	The required trash quantity is explicitly tied to mission completion.
+b111	19KY	b63b60795a	fixed	The required trash quantity is explicitly tied to mission completion.
+b111	19L4	9ecac3089a	fixed	The required trash quantity is explicitly tied to mission completion.
+b111	19LA	242b5190c5	fixed	The required trash quantity is explicitly tied to mission completion.
+b111	19LG	0b9ef20d73	fixed	The required trash quantity is explicitly tied to mission completion.
+b111	19LM	412f00be84	fixed	The required trash quantity is explicitly tied to mission completion.
+b112	19LS	ce1d83d5ec	fixed	The completion requirement and the joke about gifts from God are clear.
+b112	19LY	4df1e3d976	fixed	The required trash quantity is explicitly tied to mission completion.
+b112	19M4	ee63845c5b	fixed	The required trash quantity is explicitly tied to mission completion.
+b112	19MA	346ba7dd0f	fixed	"Conference hall" and the trash collection requirement are both correct.
+b112	19NQ	5ff4d71b73	fixed	The ride both ways and the shuttle route are explicit.
+b113	19NZ	93d745832a	fixed	The briefing names the Pope-Chancellor and specifies defending for ten turns in negotiation.
+b113	19OV	ff62078de4	fixed	The clear condition now explicitly requires winning the final negotiation.
+b113	19P7	de99207a01	fixed	The title now explicitly includes "Boss".
+b113	19QE	68fd76b378	fixed	The rescuers' destination and the fleet's departure for battle convey both deployments.
+b113	19QG	e4d96adf05	fixed	Both trade and an alliance with England are explicit negotiated outcomes.
+b113	19QM	5db0fe5039	fixed	The client label identifies the bereaved eldest son and his wife.
+b113	19QR	1a1084d923	fixed	The correct item name and cumulative thirty-turn limit are present.
+b113	19RB	0284a77cb8	fixed	Both drop names now include Ice Stalagmite.
+b113	19RG	d98ca8ac38	fixed	Trade Association now identifies the organization, and no glossary ruling requires Chamber of Commerce.
+b113	19RH	e91e69a111	fixed	Now names the Chamber of Commerce and the trade rights.
+b113	19SY	bba4d89419	fixed	The drop requirement uses the exact glossary name and correct quantity.
+b113	19T6	04a6d146a2	fixed	The briefing explicitly requires survival using Evasion alone.
+b114	19U1	59cea25af0	fixed	"Win the courier turf dispute" and "Out-negotiate" establish the competitive objective.
+b114	19UG	9eed00ce09	fixed	The full festival name and shared ownership identify the joint event.
+b114	19V0	a174985b08	fixed	The invented objection is gone, and the clear condition explicitly identifies the negotiation opponent.
+b114	19WS	7bb41faca8	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 283 px of 240 (client name shares a line with the reward).
+b114	19WY	7fba8ac9be	fixed	The instruction explicitly requires winning a duel against the named Guard Unit.
+b114	19X4	035d8fd7e3	fixed	The drop requirement uses the exact glossary item name.
+b114	19YK	16ee3eef9a	fixed	The client is now explicitly the girlfriend of an Oni Woman fan.
+b114	19YL	852a44df89	fixed	"Misplaced" correctly conveys the client's misdirected resentment.
+b114	19YR	8e559c91f2	fixed	Physical-type includes ranged physical attacks and removes the misleading melee restriction.
+b114	19YW	c22238fd71	fixed	The persuasion objective preserves Naruze's resistance without trivializing her motives.
+b114	19ZA	22b483e5ed	fixed	Both mechanics are named correctly, and the unsupported sinking is gone.
+b115	1A0E	ba8f01b674	fixed	Tori's group and the anomaly in Mikawa are both explicit.
+b115	1A0H	c54c9e63c4	fixed	The named Guard Unit, its allegiance and the negotiation objective are clear.
+b115	1A0P	c96613fbf5	fixed	The instruction specifies negotiation for information about the recipient generally.
+b115	1A0X	32b44527f2	fixed	Plural negotiations followed by clearing the final room convey the required sequence.
+b115	1A1U	22af8d7204	fixed	The last room is now explicit, and the preceding line identifies the Goblin Knight.
+b115	1A1Z	b4e3d941bf	fixed	Gin identifies England's contradictions and enters combat without an invented weapon.
+b115	1A27	8317d45d7d	fixed	The Far East students and their Shinto spell expertise are explicit.
+b115	1A29	ae6f3ff943	fixed	"Solo run" makes Tenzo's solitary approach explicit.
+b115	1A2P	bff5741aec	fixed	"Oxford Academy Swim Club" correctly identifies the organization.
+b115	1A3X	fdca37a21b	fixed	NOW includes both the final room and K.P.A. Italia's warrior corps.
+b115	1A46	1a16a7876b	fixed	Weapon work now identifies the purpose of the defensive tests.
+b115	1A5K	fad651be83	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 268 px of 240 (client name shares a line with the reward).
+b116	1A6A	26a2d1ddf7	fixed	The possessive now correctly identifies the curse affecting the parcels.
+b116	1A6K	d16e441468	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 284 px of 240 (client name shares a line with the reward).
+b116	1A6Q	e74f8436af	fixed	The clear condition explicitly identifies the final room's negotiation.
+b116	1A6U	c0af524288	fixed	Negotiation is explicitly required to win over the clients' wives.
+b116	1A6Z	87bcb7c5b4	fixed	"Martial Arts Championship" conveys the tournament to determine Musashi's best.
+b116	1A79	be2c639b46	fixed	"Suicide ordered" establishes both the ruling and the required manner of death.
+b116	1A8L	841a5c0649	fixed	The full Pope-Chancellor title is restored, and the briefing identifies the virtual opponent.
+b116	1AAT	22efbf58a1	fixed	"Shinto support" identifies what is promoted without implying religious conversion.
+b116	1AB4	504b7080db	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 458 px of 410.
+b116	1ABN	25d775320a	fixed	The full Fairy Queen title is restored, and the briefing identifies the virtual opponent.
+b117	1ACW	45c24bb65e	fixed	"League" correctly identifies the organization representing the stall village.
+b117	1AD4	abe6bbf19e	fixed	"Repeat latecomers" and "can't do mornings" preserve both habitual lateness and the excuse.
+b117	1AD7	0400ea1b79	fixed	The combat victory objective and the Month of the Gods aftermath are present.
+b117	1ADA	94535ac581	fixed	The exact item name, quantity and possession requirement are clear.
+b117	1AE4	d8c8bf4726	fixed	Negotiate explicitly identifies the required gameplay mode.
+b117	1AEG	2c9c4b41e3	fixed	The transport's crash offshore and everyone's presence aboard are both explicit.
+b117	1AEJ	456c59daf4	fixed	The wording now indicates traveling to the graveyard with Scarred without implying ownership.
+b117	1AEM	60cc6145a0	fixed	Both sentences now retain Michiyuki Byakko's full name and the glossary term virtual entity.
+b117	1AET	4e8af45315	fixed	The briefing identifies the delinquents and specifies their group in the final room.
+b117	1AF3	88eaf2a2c2	fixed	The objective explicitly requires four Elemental types and specifies the capture HP range.
+b117	1AFB	bf85d6f5ec	fixed	The new Zwei Fraulein, Musashi destination and fixed clear condition are present.
+b117	1AFO	615d40ba56	fixed	The briefing explicitly requires beating a God of War in a mock battle.
+b117	1AFV	43bdb339a7	fixed	The clear condition identifies the flood's source in the final room.
+b117	1AGO	81072c75a6	fixed	The full Musashi Bon Dance event name is restored.
+b117	1AHD	8d46257c2e	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 290 px of 240 (client name shares a line with the reward).
+b117	1AHU	301c0b29b5	fixed	The objective identifies the final room's Green Snake and requires capturing it alive.
+b117	1AI7	30884da532	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 297 px of 240 (client name shares a line with the reward).
+b117	1AI8	018fb6a93b	fixed	Eating contest now conveys competitive eating unambiguously.
+b118	1AIF	364f0a9ac4	fixed	Win explicitly conveys the duel's victory requirement.
+b118	1AIN	93e27509f3	fixed	Resident avoids assuming tenancy, and facing eviction conveys the pressure to vacate.
+b118	1AJ0	5f7655d0c4	fixed	The clear condition explicitly locates the flood's source in the final room.
+b118	1AJO	c2eb430099	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 272 px of 240 (client name shares a line with the reward).
+b118	1AKS	a470422d75	fixed	Water Carriers now identifies what the opponents carry.
+b118	1AL5	d94c844ecd	fixed	Stop the culprit removes the invented lethal requirement.
+b118	1ALF	d41ca5b7b5	fixed	The capture requirement explicitly identifies the final room's Black Mage.
+b118	1AM4	04a9c456b1	fixed	The clear condition explicitly identifies the final room as the target's location.
+b118	1AMC	8f18319513	fixed	Firms and groups now covers both companies and organizations.
+b118	1ANC	05fba392ce	fixed	The item name now matches Phantom Mushroom exactly.
+b118	1ANQ	ae19075dea	fixed	The item name now matches Legendary Bracken exactly.
+b119	1AQO	3c9e2452d9	fixed	Ultimate Dungeon and Phantom Gathering are both restored, with the glossary name Far East.
+b119	1AQQ	c6215afd2f	fixed	The objective correctly names Phantom Mushroom and requires ten drops.
+b119	1AQR	2b43ae73cb	fixed	Ultimate Dungeon and the unfinished conjunction are both restored.
+b119	1ARF	c1ca9ed097	fixed	The objective correctly names Legendary Bracken and requires ten drops.
+b119	1ARS	d094636469	fixed	Ultimate Boss is restored, and the title identifies individual provisional council members.
+b119	1ASH	8971d5bef9	fixed	The title restores Ultimate Boss and correctly describes people sharing beneath the moon.
+b119	1ASS	952c1bb161	fixed	The title explicitly includes Shimonoseki and Ultimate Boss.
+b120	1AWE	66c5b7c9e2	fixed	The essay prompt now matches the suggested mission title wording.
+b120	1AX8	485692cce5	fixed	Tori explicitly asks Asama to cast his spell.
+b120	1B42	36655146fe	fixed	Futayo explicitly takes back her father's divine weapon, restoring the correct handover direction.
+b121	1B72	d7712031a1	fixed	"Took it upon herself" explicitly restores Naomasa's initiative.
+b121	1BAE	7b8a722ce7	fixed	The scene explicitly describes an eating contest with Cecil.
+b121	1BAW	29efa7d688	fixed	The roster explicitly concerns participation in the Battle of the Armada.
+b121	1BGH	2b43ae73cb	fixed	The title restores Ultimate Dungeon and the deliberately unfinished list.
+b121	1BGJ	ca271d3a5f	fixed	The title explicitly includes Ultimate Dungeon.
+b122	1BGO	a06fb09668	rejected	The current four lines fit the five-line budget and preserve the virtual participants.
+b123	1BLB	6dec35d22e	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 188 px of 174.
+b123	1BMP	2d6cffc7e5	fixed	None/Fist now includes both weapon categories.
+b123	1BMU	9d86c480a1	fixed	Chain/Whip preserves both categories within the twelve-character limit.
+b123	1BP2	c24ac466ab	fixed	Council Vice President restores the correct office.
+b123	1BP4	fb0427dd75	fixed	The council designation is restored, and the treasurer's aide role is clear.
+b123	1BP5	8dbce798a3	fixed	Council Secretary restores the established office.
+b123	1BRP	103810cfea	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 185 px of 149, a hub menu cell.
+b123	1BTK	90d67497a5	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 234 px of 218.
+b124	1BWU	cef728498f	fixed	"Slowly" clearly describes Strength-based stat growth.
+b124	1BWV	cdb5dd0a8f	fixed	The current wording explicitly contrasts fast INT growth with slow STR growth.
+b124	1BWY	11862b262f	fixed	The prerequisite explicitly limits which Styles can change into this one.
+b124	1BYK	8b92dc7bd7	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 4 lines of 2. The mission named in the same sentence is Mikawa, so there is unambiguous.
+b124	1BYN	e2b2e05427	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 4 lines of 2. Mission, rank, port, ship and seven days are stated.
+b124	1BZC	3095b0726e	fixed	The numbered visits and examples now identify the required milestones.
+b124	1BZM	72f99d59c4	fixed	"Their own swimsuits" conveys the character-specific equipment requirement.
+b124	1BZR	b6688169fb	fixed	The instructions explicitly require clearing the mission before seven days pass.
+b124	1BZY	f412cd0ee0	fixed	NOW names all three required missions, the Top rank and the exclusive character pairing.
+b125	1C0K	aed6f07589	fixed	Musashi is now inside the quoted mission title, and the solo requirement is clear.
+b125	1C2E	135fdc6414	fixed	"Own swimsuits" restores the character-specific equipment requirement for all three characters.
+b125	1C2L	d4ce968129	fixed	The instructions specify unworn Ninja Garb and High+ equipment for both characters.
+b125	1C2Y	9df245847a	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 4 lines of 2. Event, mission, place, months and ten days are stated in order.
+b125	1C34	705277a759	fixed	"There" refers back to Mikawa and identifies the required port.
+b125	1C37	264a5d839d	fixed	The initial food threshold explicitly precedes Muneshige's assignment.
+b125	1C38	927b2feebb	fixed	Docking is an explicit action followed by seven elapsed days, without requiring a continuous stay.
+b125	1C39	81ac42ec80	fixed	Docking in Shimonoseki explicitly precedes the seven-day wait.
+b125	1C4F	9f4f20cee7	fixed	"Less than" correctly excludes skills costing exactly the available Style Points.
+b126	1C5D	1ff2f05545	fixed	The central rear ship designation and both slot appointment rules are explicit.
+b126	1C71	ee1be479e2	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 3 lines of 2. Ruled as provisional land carries the arrangement.
+b126	1C72	b798266a09	fixed	The relative clause identifies K.P.A. Italia as the leader of both groups.
+b126	1CA6	aacb1daef5	fixed	School Festival restores the school connection underlying the formation joke.
+b126	1CAM	aff3d91ee0	fixed	Shrine Maiden now identifies the specific Style and preserves the joke.
+b126	1CBC	36fd8ec76b	fixed	Far East First conveys the ideological preference.
+b128	1CNN	b29632de56	fixed	Cured ailments clearly communicates their removal.
+b128	1CQX	e1a50a8e7e	fixed	The basics and advanced course contrast restores the joke.
+b128	1CQY	3a1c65d63f	fixed	The emotions are explicitly taken as components of the Logismoi Oplo.
+b128	1CR6	723de68164	fixed	The profile now explicitly states that he lives on Musashi.
+b128	1CR8	24f1760356	fixed	Yogurt drink logo restores the identifying visual clue.
+b128	1CWE	21a2e119a5	fixed	School Fest and City Ship now preserve both previously missing components.
+b129	1CX0	707868928f	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 289 px of 261. The full name with city is in the ship descriptions.
+b129	1CX9	fbec974ea7	fixed	Musashi repairs now matches the glossary exactly.
+b129	1CXB	35f9f605af	fixed	Reward correctly identifies the label and preserves both placeholders.
+b130	1D4Z	44dbf89bd9	fixed	None/Fist now includes both weapon categories.
+b130	1D5G	7ee058abb6	fixed	None/Fist now includes both weapon categories.
+b130	1D5X	d29b3944f4	fixed	None/Fist now includes both weapon categories.
+b130	1D6E	ce34c3bf19	fixed	None/Fist now includes both weapon categories.
+b130	1D6V	c5bec3b994	fixed	None/Fist now includes both weapon categories.
+b130	1D7C	9b6af1d3d9	fixed	None/Fist now includes both weapon categories.
+b130	1D9B	40976f8cd6	fixed	Setting skills is now independent of equipping gear.
+b130	1D9D	7accc2ad72	fixed	Equipping gear and setting skills are now independent actions.
+b130	1D9F	db27155511	fixed	Equipping gear and setting skills are now independent actions.
+p001	P0R6	a059ad61e0	rejected	The part explicitly identifies defensive stance resistance. Target and value belong to the composition.
+p001	P0S9	c449e12e44	rejected	The part correctly names Weakness resistance. The missing modifier belongs to the composition.
+p005	P0L2	78744a4443	rejected	Letter limit superseded: names are now checked by pixel width with the squeeze patch, and this one fits.
+p006	P0OR	f31baf0ba6	fixed	The male Bandit Black Mage designation is restored within 30 characters.
+p006	P0OS	6064188238	rejected	Letter limit superseded: names are now checked by pixel width with the squeeze patch, and this one fits.
+p006	P0OX	b2f906da9e	rejected	Letter limit superseded: names are now checked by pixel width with the squeeze patch, and this one fits.
+p006	P0OY	f322f009d0	fixed	The current part correctly preserves Hiro's ownership and the giant wrench.
+p007	P0WU	6915137df0	rejected	Letter limit superseded: names are now checked by pixel width with the squeeze patch, and this one fits.
+p007	P0X1	25354038a7	rejected	Letter limit superseded: names are now checked by pixel width with the squeeze patch, and this one fits.
+p007	P0X2	161db995f4	rejected	Letter limit superseded: names are now checked by pixel width with the squeeze patch, and this one fits.
+p007	P0XN	1d80f7380a	fixed	The correct category is restored, and unqualified immunity covers the entire category.
+p007	P0ZE	3030c2f82b	rejected	Letter limit superseded: names are now checked by pixel width with the squeeze patch, and this one fits.
+p007	P0ZP	e6d8ee2f8d	rejected	Letter limit superseded: names are now checked by pixel width with the squeeze patch, and this one fits.
+p008	P13V	496e7db62d	rejected	The game spells the stat out as イニシアチブ (script/parts.tsv), so ITV is Initiative.

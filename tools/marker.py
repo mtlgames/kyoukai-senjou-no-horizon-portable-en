@@ -148,6 +148,8 @@ def layouts(row, boxes):
         return ['command']
     if 0x312260 <= pos <= 0x312448:
         return ['footer']
+    if 0x312470 <= pos < 0x313684:
+        return ['slot-help']
     if pos == 0x313f74:
         return ['notice']
     if 0x352734 <= pos <= 0x3527b8 or 0x343e5c <= pos <= 0x343f78:

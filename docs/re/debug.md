@@ -39,5 +39,6 @@ u32 at 0x58 and 0x70 (PARAM.SFO's detail text repeats it). `tools/debug/save.py`
   battle. Calling it from elsewhere crashes. Graphic only. Lead for phase 8: mission state machine 0x4ab98 (jump
   table 0x308440, state from 0x127fc8; state 0 = mission end), game over when 0x12841c and 0x128364 both return 0.
   Not tried to completion: the battle must end first (card selection does not advance on circle alone).
-- Staff credits / ending movie: not located (likely the `DATA10.DAT` PMF or the last `A110` scripts).
+- Staff credits: the ending movie `DATA10.DAT` (`docs/re/graphics.md`, Credits). No route reaches it in
+  the game; to watch it, put it in the opening's slot (same section).
 - Menus that need progress (alchemy without an alchemist only shows its message; classroom is evening only).

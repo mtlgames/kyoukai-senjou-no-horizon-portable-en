@@ -49,3 +49,4 @@ save	px	276	work/qa/marker/reload/load.png	RDS and assembled status lines RD4..R
 save-place	px	64	work/qa/marker/reload/load.png	RD7 between mooring and date fields on save line 2. Limit the word within the line.	1	0
 location	px	108	work/qa/marker/port/port.png	QG8 x339 in destination selector x330..456. The map tags themselves are graphics.	1	0
 detail	px	408	work/qa/marker/detail/skilldetail.png	E65 panel x25..455. Two-line information panel, use stored breaks.	2	0
+slot-help	px	456	work/qa/marker/crew/crew.png	Crew assignment footer, x12 to x468, lines at y228/242/256. Stored breaks.	3	0

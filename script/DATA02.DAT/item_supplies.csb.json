@@ -153,7 +153,7 @@
     496
    ],
    "jp": "体力回復薬DX",
-   "en": "Potion Deluxe",
+   "en": "HP Potion Deluxe",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -213,7 +213,7 @@
     532
    ],
    "jp": "体力回復薬スーパー",
-   "en": "Potion Super",
+   "en": "HP Potion Super",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -273,7 +273,7 @@
     568
    ],
    "jp": "体力回復薬グレート",
-   "en": "Potion Great",
+   "en": "HP Potion Great",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -573,7 +573,7 @@
     748
    ],
    "jp": "恐れ祓いの符",
-   "en": "Fearless Charm",
+   "en": "Fear Cure Charm",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -1425,7 +1425,7 @@
     1288
    ],
    "jp": "狼の食べ残しDX",
-   "en": "Scraps Deluxe",
+   "en": "Wolf Scraps Deluxe",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -1485,7 +1485,7 @@
     1324
    ],
    "jp": "狼の食べ残しSP",
-   "en": "Scraps Super",
+   "en": "Wolf Scraps Super",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -1545,7 +1545,7 @@
     1360
    ],
    "jp": "狼の食べ残しＧ",
-   "en": "Scraps Great",
+   "en": "Wolf Scraps Great",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -1653,7 +1653,7 @@
     1432
    ],
    "jp": "馬のスタミナ源ＤＸ",
-   "en": "Feed Deluxe",
+   "en": "Horse Feed Deluxe",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -1701,7 +1701,7 @@
     1468
    ],
    "jp": "馬のスタミナ源スーパー",
-   "en": "Feed Super",
+   "en": "Horse Feed Super",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -1749,7 +1749,7 @@
     1504
    ],
    "jp": "馬のスタミナ源グレート",
-   "en": "Feed Great",
+   "en": "Horse Feed Great",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -2217,7 +2217,7 @@
     1792
    ],
    "jp": "カレー入り魔法瓶DX",
-   "en": "Curry Deluxe",
+   "en": "Curry Thermos Deluxe",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -2277,7 +2277,7 @@
     1828
    ],
    "jp": "カレー入り魔法瓶SP",
-   "en": "Curry Super",
+   "en": "Curry Thermos Super",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -2337,7 +2337,7 @@
     1864
    ],
    "jp": "カレー入り魔法瓶Ｇ",
-   "en": "Curry Great",
+   "en": "Curry Thermos Great",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -2457,7 +2457,7 @@
     1936
    ],
    "jp": "干物DX",
-   "en": "Fish Deluxe",
+   "en": "Dried Fish Deluxe",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -2517,7 +2517,7 @@
     1972
    ],
    "jp": "干物SP",
-   "en": "Fish Super",
+   "en": "Dried Fish Super",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -2577,7 +2577,7 @@
     2008
    ],
    "jp": "干物Ｇ",
-   "en": "Fish Great",
+   "en": "Dried Fish Great",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -2685,7 +2685,7 @@
     2080
    ],
    "jp": "流体ドリンク(三等級)",
-   "en": "Grade 3 Drink",
+   "en": "Grade 3 Ether Drink",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -2745,7 +2745,7 @@
     2116
    ],
    "jp": "流体ドリンク(二等級)",
-   "en": "Grade 2 Drink",
+   "en": "Grade 2 Ether Drink",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -2805,7 +2805,7 @@
     2152
    ],
    "jp": "流体ドリンク(一等級)",
-   "en": "Grade 1 Drink",
+   "en": "Grade 1 Ether Drink",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",
@@ -2865,7 +2865,7 @@
     2188
    ],
    "jp": "流体ドリンク(特等級)",
-   "en": "Prime Drink",
+   "en": "Prime Ether Drink",
    "max": null,
    "box": "item_supplies.2",
    "status": "todo",

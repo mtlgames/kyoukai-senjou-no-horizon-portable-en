@@ -120,7 +120,7 @@ def image(edits, target, members=None, patch=None):
                 continue
             f.seek(lba * 2048)
             b = f.read(size)
-            if name == 'PARAM.SFO':
+            if name == 'PARAM.SFO' or name in members:  # a movie is a whole file, not an archive
                 changes[path] = edit((name,), b)
             else:
                 changes[path] = pack.rebuild(b, edit, (name,), select=branches.__contains__)

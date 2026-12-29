@@ -12,9 +12,11 @@ BASE = 0xC0
 DRAW = 0x18ec68          # draw(obj, str, float pos[2], colour, float spacing[2], float size[2])
 COUNT = 0x1a6ddc         # int count(str): characters, used only as `left = centre - count * size / 2`
 CAVE = (0x1894f4, 0x189ad0)     # unreferenced functions without a relocation inside
-MIN_SCALE = 0.5          # translators are held to about 0.55; this only stops overflow in the worst cells
+MIN_SCALE = 0.42       # translators are held to about 0.55; this only stops overflow in the worst cells
 MIN_SCALE_BITS = struct.unpack('<I', struct.pack('<f', MIN_SCALE))[0]
 WIDGET = 0x17934         # DRAW call of the shared list widget: keyed by the widget's caller instead
+ITEMS = 0x079dd8         # widget call of the character screens' list: items on tab 1, skills on tab 2
+CARD = 88                # skill names there end at the turn column
 
 # (call site of DRAW, x of the string or None for any) -> (cell width in px, alignment '', 'c' or 'r')
 SITES = {
@@ -23,8 +25,8 @@ SITES = {
     (0x0edeec, 84): (134, ''),        # inventory: shop weapon list
     (0x0b0aac, 30): (112, ''),        # command: student council
     (0x01d09c, 48): (104, ''),        # name: shop crew tab
-    # items and the profile skill list share this key; 'card' (80) would halve item names
-    (0x079dd8, 45): (176, ''),
+    (0x0b0aac, 374): (72, ''),        # label: crew assignment bonus
+    (0x079dd8, 45): (176, ''),        # item list; the skill tab gets CARD
     (0x079dd8, 244): (80, ''),        # item-action
     (0x02a678, 189): (228, ''),       # equipment-heading
     (0x02a678, 155): (40, ''),        # weapon-type
@@ -33,6 +35,8 @@ SITES = {
     (0x020dfc, 290): (58, ''),        # skill-value
     (0x020dfc, 406): (58, ''),
     (0x017ad0, 4): (170, ''),         # prompt
+    (0x017ad0, 12): (456, ''),        # slot-help: council footer
+    (0x017ad0, 10): (150, ''),        # frame name over the crew assignment
     (0x017ad0, 304): (144, ''),       # ship-type
     (0x017ad0, 314): (140, ''),       # frame, and the name above it
     # direct calls
@@ -44,8 +48,8 @@ SITES = {
     (0x081384, None): (216, ''),      # skill detail heading
     (0x081834, None): (112, ''),      # personal
     (0x0841e8, None): (140, ''),      # profile name plate
-    (0x084434, None): (50, ''),       # style
-    (0x084684, None): (50, ''),
+    (0x084434, None): (54, ''),       # style
+    (0x084684, None): (54, ''),
     (0x0e5ee0, None): (72, 'c'),      # option
     (0x0e5fd4, None): (72, 'c'),
     (0x0e60c8, None): (72, 'c'),
@@ -53,8 +57,8 @@ SITES = {
     (0x13e568, None): (150, ''),      # party
     (0x13e688, None): (440, ''),      # party-line, position included
     (0x1421c8, None): (112, 'c'),     # outside
-    (0x1645a0, None): (202, ''),      # mission: title bar
-    (0x165120, None): (202, ''),      # mission: list
+    (0x1645a0, None): (212, ''),      # mission: title bar
+    (0x165120, None): (212, ''),      # mission: list
     (0x164be8, None): (390, ''),      # mission-summary
     (0x1649d8, None): (40, ''),       # mission-label
     (0x164e1c, None): (132, ''),      # mission-status
@@ -149,6 +153,17 @@ find:
     nop
 match:
     lhu $s1, -2($t7)
+    lui $t6, {items_hi}
+    ori $t6, $t6, {items_lo}
+    bne $t8, $t6, limit     # items and skills share a list: its object holds the open tab
+    nop
+    lw $t6, 0xdd4($sp)      # the list's caller keeps the object at 0xd14 of its frame
+    lw $t6, 0xd8($t6)
+    ori $t5, $zero, 2
+    bne $t6, $t5, limit
+    nop
+    ori $s1, $zero, {card}
+limit:
     beqz $a1, out
     nop
     beqz $t1, out
@@ -375,6 +390,7 @@ def patches():
     def build(hook_at, counter_at, table, wid):
         fill = {'{table_hi}': str(table >> 16), '{table_lo}': str(table & 0xffff),
                 '{widget_hi}': str(WIDGET >> 16), '{widget_lo}': str(WIDGET & 0xffff),
+                '{items_hi}': str(ITEMS >> 16), '{items_lo}': str(ITEMS & 0xffff), '{card}': str(CARD),
                 '{min_hi}': str(MIN_SCALE_BITS >> 16), '{min_lo}': str(MIN_SCALE_BITS & 0xffff),
                 '{widths_hi}': str(wid >> 16), '{widths_lo}': str(wid & 0xffff)}
         texts = []

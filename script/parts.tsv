@@ -1,7 +1,7 @@
-強化玉･戦型	name	1	29	Battle Orb
-強化玉･交型	name	1	29	Negotiator Orb
-強化玉･全型	name	1	29	All-Round Orb
-強化玉･異型	name	1	29	Variant Orb
+強化玉･戦型	name	1	29	Combat Enhancement Orb
+強化玉･交型	name	1	29	Negotiation Enhancement Orb
+強化玉･全型	name	1	29	All-Round Enhancement Orb
+強化玉･異型	name	1	29	Variant Enhancement Orb
 術式型フレーム	name	1	29	Spell Frame
 戦闘型フレーム	name	1	29	Combat Frame
 経済型フレーム	name	1	29	Economy Frame
@@ -43,46 +43,46 @@
 ユニコーンの宝	name	1	29	Unicorn Prize
 ペガサスのやる気	name	1	29	Pegasus Drive
 ペガサスの宝	name	1	29	Pegasus Prize
-ケルピーの闘魂	name	1	29	Kelpie Soul
+ケルピーの闘魂	name	1	29	Kelpie Fighting Spirit
 ケルピーの宝	name	1	29	Kelpie Prize
 鬼の闘争心	name	1	29	Oni Aggression
 鬼の涙	name	1	29	Oni Tears
 鬼の怪力	name	1	29	Oni Strength
 鬼の褌	name	1	29	Oni Loincloth
-鬼女の下着	name	1	29	Oni Undies
+鬼女の下着	name	1	29	Oni Woman's Undies
 大胆な下着	name	1	29	Bold Undies
 鬼の宝	name	1	29	Oni Prize
 竜の鱗	name	1	29	Dragon Scale
 竜の角	name	1	29	Dragon Horn
 竜の骨	name	1	29	Dragon Bone
 竜の火炎袋	name	1	29	Dragon Firesac
-竜の毒袋	name	1	29	Dragon Venom
+竜の毒袋	name	1	29	Dragon Venom Sac
 竜の卵	name	1	29	Dragon Egg
 竜の玉	name	1	29	Dragon Orb
 竜の宝	name	1	29	Dragon Prize
-装甲素材(三等級)	name	1	29	Grade 3 Armor
-装甲素材(二等級)	name	1	29	Grade 2 Armor
-装甲素材(一等級)	name	1	29	Grade 1 Armor
-装甲素材(特等級)	name	1	29	Prime Armor
-流体燃料(三等級)	name	1	29	Grade 3 Ether
-流体燃料(二等級)	name	1	29	Grade 2 Ether
-流体燃料(一等級)	name	1	29	Grade 1 Ether
-流体燃料(特等級)	name	1	29	Prime Ether
+装甲素材(三等級)	name	1	29	Grade 3 Armor Stock
+装甲素材(二等級)	name	1	29	Grade 2 Armor Stock
+装甲素材(一等級)	name	1	29	Grade 1 Armor Stock
+装甲素材(特等級)	name	1	29	Prime Armor Stock
+流体燃料(三等級)	name	1	29	Grade 3 Ether Fuel
+流体燃料(二等級)	name	1	29	Grade 2 Ether Fuel
+流体燃料(一等級)	name	1	29	Grade 1 Ether Fuel
+流体燃料(特等級)	name	1	29	Prime Ether Fuel
 薪	name	1	29	Firewood
 木材	name	1	29	Lumber
 高級木材	name	1	29	Fine Lumber
-幻のキノコ	name	1	29	Rare Mushroom
+幻のキノコ	name	1	29	Phantom Mushroom
 土器の欠片	name	1	29	Pottery Shard
 古のコイン	name	1	29	Ancient Coin
 水晶ドクロ	name	1	29	Crystal Skull
-オーパーツ	name	1	29	OOPArt
-厳島の牡蠣	name	1	29	Aki Oyster
+オーパーツ	name	1	29	Out-of-Place Artifact
+厳島の牡蠣	name	1	29	Itsukushima Oyster
 硬い木の実	name	1	29	Hard Nut
 火薬	name	1	29	Gunpowder
 黄金	name	1	29	Gold
 賢銅	name	1	29	Sage Copper
 球根	name	1	29	Flower Bulb
-伝説のワラビ	name	1	29	Fabled Bracken
+伝説のワラビ	name	1	29	Legendary Bracken
 ダイエットに効く草	name	1	29	Diet Herb
 ジャガイモ	name	1	29	Potato
 鉱石	name	1	29	Ore
@@ -90,11 +90,11 @@
 高級石材	name	1	29	Fine Stone
 高純度鉱石	name	1	29	High-Purity Ore
 氷筍	name	1	29	Ice Stalagmite
-立派な氷筍	name	1	29	Fine Stalagmite
+立派な氷筍	name	1	29	Fine Ice Stalagmite
 賢白鉱	name	1	29	Sage White Ore
-賢黒石	name	1	29	Sage Obsidian
+賢黒石	name	1	29	Sage Black Stone
 よくある元素	name	1	29	Usual Element
-たまにある元素	name	1	29	Odd Element
+たまにある元素	name	1	29	Uncommon Element
 ごく希にある元素	name	1	29	Rare Element
 めったにない元素	name	1	29	Rarest Element
 ペン先	name	1	29	Pen Nib
@@ -103,7 +103,7 @@
 チョーク	name	5	29	Chalk
 誰かの笛	name	1	29	Whose Flute?
 藁半紙	name	1	29	Straw Paper
-午後の授業	name	1	29	Midday Class
+午後の授業	name	1	29	Afternoon Class
 廃材	name	1	29	Scrap Material
 石ころ	name	1	29	Pebble
 エロゲ	name	2	25	Eroge
@@ -111,7 +111,7 @@
 失敗作のパン	name	2	29	Failed Bread
 ハードポイント	name	1	29	Hardpoint
 煙管	name	1	29	Kiseru Pipe
-金髪巨乳もの	name	1		Blondes
+金髪巨乳もの	name	1		Busty Blondes
 ネジ	name	1	29	Screw
 スパナ	name	1	29	Wrench
 鉄板	name	1	29	Iron Plate
@@ -119,7 +119,7 @@
 配達伝票	name	1	29	Delivery Slip
 空の木箱	name	1	29	Empty Crate
 檜の板	name	1	29	Cypress Board
-幻の調味料	name	1	29	Rare Seasoning
+幻の調味料	name	1	29	Phantom Seasoning
 聖典	name	1	29	Scripture
 乙女の祈り	name	1	29	Maiden Prayer
 神聖なる誓い	name	1	29	Sacred Vow
@@ -134,57 +134,57 @@
 保温瓶	name	1	29	Vacuum Flask
 巻き毛のウィッグ	name	1	29	Curly Wig
 花火	name	1	29	Fireworks
-米券(３日分)	name	1	29	3-Day Rice
-米券(10日分)	name	1	29	10-Day Rice
-米券(30日分)	name	1	29	30-Day Rice
-米券(100日分)	name	1	29	100-Day Rice
-玉･限定解除-Style	name	1	29	Style Unlocker
+米券(３日分)	name	1	29	Rice Voucher (3 Days)
+米券(10日分)	name	1	29	Rice Voucher (10 Days)
+米券(30日分)	name	1	29	Rice Voucher (30 Days)
+米券(100日分)	name	1	29	Rice Voucher (100 Days)
+玉･限定解除-Style	name	1	29	Style Unlock Orb
 服地	name	1	29	Dress Cloth
-十里眼	name	1	29	10-Ri Eye
-百里眼	name	1	29	100-Ri Eye
-千里眼	name	1	29	1000-Ri Eye
-万里眼	name	1	29	10000-Ri Eye
+十里眼	name	1	29	Ten-League Eye
+百里眼	name	1	29	Hundred-League Eye
+千里眼	name	1	29	Thousand-League Eye
+万里眼	name	1	29	Ten-Thousand-League Eye
 幸福の鉢巻き	name	1	29	Bliss Headband
 感応の石	name	1	29	Empathy Stone
 超合金	name	7	18	Super Alloy
 備蓄米	name	1	29	Stored Rice
-備蓄米ＤＸ	name	1	29	Rice Deluxe
-備蓄米SP	name	1	29	Rice Super
-備蓄米Ｇ	name	1	29	Rice Great
+備蓄米ＤＸ	name	1	29	Stored Rice Deluxe
+備蓄米SP	name	1	29	Stored Rice SP
+備蓄米Ｇ	name	1	29	Stored Rice G
 ごみ	name	1	29	Trash
-非神槌の剛力	name	1	29	Hammer Might
-非神槌の硬度	name	1	29	Hammer Steel
-非神槌の精力	name	1	29	Hammer Vigor
-非神槌の耐久性	name	1	29	Hammer Life
-非神槌のタフネス	name	1	29	Hammer Guts
-非神槌の宝	name	1	29	Hammer Prize
-森の巨人の力	name	1	29	Giant Power
-森の巨人の信念	name	1	29	Giant Belief
-森の巨人の安らぎ	name	1	29	Giant Peace
-森の巨人の宝	name	1	29	Giant Prize
+非神槌の剛力	name	1	29	Ungodly Hammer Might
+非神槌の硬度	name	1	29	Ungodly Hammer Hardness
+非神槌の精力	name	1	29	Ungodly Hammer Vigor
+非神槌の耐久性	name	1	29	Ungodly Hammer Durability
+非神槌のタフネス	name	1	29	Ungodly Hammer Toughness
+非神槌の宝	name	1	29	Ungodly Hammer Prize
+森の巨人の力	name	1	29	Forest Giant Power
+森の巨人の信念	name	1	29	Forest Giant Conviction
+森の巨人の安らぎ	name	1	29	Forest Giant Peace
+森の巨人の宝	name	1	29	Forest Giant Prize
 伏竜の闘志	name	1	29	Wyrm Zeal
 伏竜の圧力	name	1	29	Wyrm Pressure
 牙守の根性	name	1	29	Fangward Grit
 牙守の眠り	name	1	29	Fangward Sleep
 牙守の精力	name	1	29	Fangward Vigor
-牙守の持久力	name	1	29	Fang Stamina
+牙守の持久力	name	1	29	Fangward Stamina
 牙守の宝	name	1	29	Fangward Prize
 非神の切れ味	name	1	29	Ungodly Edge
 非神の気迫	name	1	29	Ungodly Mettle
-非神の神聖さ	name	1	29	Ungodly Purity
+非神の神聖さ	name	1	29	Ungodly Holiness
 非神の直感	name	1	29	Ungodly Hunch
 非神の宝	name	1	29	Ungodly Prize
-エレメントの力	name	1	29	Element Power
-エレメントの宝	name	1	29	Element Prize
+エレメントの力	name	1	29	Elemental Power
+エレメントの宝	name	1	29	Elemental Prize
 火災の力	name	1	29	Blaze Power
 火災の恐ろしさ	name	1	29	Blaze Terror
-火中の栗	name	1	29	Fire Chestnut
+火中の栗	name	1	29	Chestnut from the Fire
 水害の力	name	1	29	Flood Power
 水害の怖さ	name	1	29	Flood Dread
 流木	name	1	29	Driftwood
 瓦礫	name	1	29	Rubble
-水汲みの根気	name	1	29	Hauler Patience
-水汲みの情熱	name	1	29	Hauler Passion
+水汲みの根気	name	1	29	Water Carrier's Patience
+水汲みの情熱	name	1	29	Water Carrier's Passion
 工事の力	name	1	29	Builder Power
 工事のスタミナ	name	1	29	Builder Stamina
 工事の意地	name	1	29	Builder Pride
@@ -207,7 +207,7 @@
 エロの魂	name	1	29	Erotic Soul
 口八丁	name	1	29	Smooth Talk
 機鳳の機動性	name	1	29	Phoenix Agility
-機鳳の硬さ	name	1	29	Phoenix Steel
+機鳳の硬さ	name	1	29	Phoenix Hardness
 戦艦の統制	name	1	29	Warship Order
 戦艦の様式美	name	1	29	Warship Style
 戦艦の破壊力	name	1	29	Warship Impact
@@ -218,10 +218,10 @@
 スライムの面目	name	1	29	Slime Dignity
 スライムの自意識	name	1	29	Slime Ego
 スライムのド根性	name	1	29	Slime True Grit
-鳥の自由	name	1	29	Free Bird
+鳥の自由	name	1	29	Bird Freedom
 鳥の華麗さ	name	1	29	Bird Splendor
 鳥の本能	name	1	29	Bird Instinct
-鳥の縄張り意識	name	1	29	Bird Territory
+鳥の縄張り意識	name	1	29	Bird Territorial Instinct
 鳥の愛	name	1	29	Bird Love
 鳥の宝	name	1	29	Bird Prize
 木箱の忍耐	name	1	29	Crate Patience
@@ -239,10 +239,10 @@
 リザードのツメ	name	1	29	Lizard Claw
 リザードの牙	name	1	29	Lizard Fang
 リザードの宝	name	1	29	Lizard Prize
-学生の自由	name	1	29	Free Student
+学生の自由	name	1	29	Student Freedom
 学生の気ままさ	name	1	29	Student Whim
 学生の甘さ	name	1	29	Student Laxity
-学生の無鉄砲さ	name	1	29	Student Daring
+学生の無鉄砲さ	name	1	29	Student Recklessness
 学生魂	name	1	29	Student Soul
 学生の宝	name	1	29	Student Prize
 遊び人の享楽	name	1	29	Entertainer Delight
@@ -257,16 +257,16 @@
 魔術師の了見	name	1	29	Mage Notion
 魔術師の英知	name	1	29	Mage Intellect
 魔術師の宝	name	1	29	Mage Prize
-巫女の神聖さ	name	1	29	Maiden Purity
-巫女の神髄	name	1	29	Maiden Truth
-巫女の物腰	name	1	29	Maiden Grace
-巫女のご奉仕	name	1	29	Maiden Service
-巫女の献身	name	1	29	Maiden Care
-巫女の宝	name	1	29	Maiden Prize
-錬金術士の好奇心	name	1	29	Alchemist Itch
+巫女の神聖さ	name	1	29	Shrine Maiden Holiness
+巫女の神髄	name	1	29	Shrine Maiden Essence
+巫女の物腰	name	1	29	Shrine Maiden Grace
+巫女のご奉仕	name	1	29	Shrine Maiden Service
+巫女の献身	name	1	29	Shrine Maiden Devotion
+巫女の宝	name	1	29	Shrine Maiden Prize
+錬金術士の好奇心	name	1	29	Alchemist Curiosity
 錬金術士の原理	name	1	29	Alchemist Law
 錬金術士の理念	name	1	29	Alchemist Ideal
-錬金術士の計算式	name	1	29	Alchemist Math
+錬金術士の計算式	name	1	29	Alchemist Formula
 錬金術士の博識さ	name	1	29	Alchemist Lore
 錬金術士の宝	name	1	29	Alchemist Prize
 騎士の道徳	name	1	29	Knight Morals
@@ -282,8 +282,8 @@
 格闘士魂	name	1	29	Brawler Soul
 格闘士の宝	name	1	29	Brawler Prize
 侍の忠義	name	1	29	Samurai Fealty
-侍の高楊枝	name	1	29	Samurai Poise
-侍の頑なさ	name	1	29	Samurai Rigor
+侍の高楊枝	name	1	29	Hungry Samurai's Toothpick
+侍の頑なさ	name	1	29	Samurai Stubbornness
 侍の修羅場数	name	1	29	Samurai Scars
 侍魂	name	1	29	Samurai Soul
 侍の宝	name	1	29	Samurai Prize
@@ -293,9 +293,9 @@
 忍者の不屈	name	1	29	Ninja Fortitude
 忍者魂	name	1	29	Ninja Soul
 忍者の宝	name	1	29	Ninja Prize
-工士のキャリア	name	1	29	Engineer Years
+工士のキャリア	name	1	29	Engineer Experience
 工士の技術	name	1	29	Engineer Craft
-工士の器用さ	name	1	29	Engineer Knack
+工士の器用さ	name	1	29	Engineer Dexterity
 工士の口伝	name	1	29	Engineer Lore
 工士魂	name	1	29	Engineer Soul
 工士の宝	name	1	29	Engineer Prize
@@ -303,9 +303,9 @@
 ホラ貝	name	1	29	Conch Shell
 鼈甲	name	1	29	Tortoiseshell
 最高級の蟹	name	1	29	Finest Crab
-天然水(二等級)	name	1	29	Grade 2 Water
-天然水(一等級)	name	1	29	Grade 1 Water
-天然水(特等級)	name	1	29	Prime Water
+天然水(二等級)	name	1	29	Grade 2 Natural Water
+天然水(一等級)	name	1	29	Grade 1 Natural Water
+天然水(特等級)	name	1	29	Prime Natural Water
 釣り針	name	1	29	Fish Hook
 水苔	name	1	29	Water Moss
 賢水	name	1	29	Sage Water
@@ -319,22 +319,22 @@
 チェス盤	name	1	29	Chessboard
 歪みの力	name	1	29	Warp Power
 捻れの力	name	1	29	Twist Power
-圧縮の力	name	1	29	Press Power
+圧縮の力	name	1	29	Compression Power
 消滅の力	name	1	29	Erasure Power
 ターメリック	name	1	29	Turmeric
 クミンシード	name	1	29	Cumin Seed
 カルダモン	name	1	29	Cardamom
 ナツメグ	name	1	29	Nutmeg
-備蓄燃料(三等級)	name	1	29	Grade 3 Fuel
-備蓄燃料(二等級)	name	1	29	Grade 2 Fuel
-備蓄燃料(一等級)	name	1	29	Grade 1 Fuel
-備蓄燃料(特等級)	name	1	29	Prime Fuel
+備蓄燃料(三等級)	name	1	29	Grade 3 Reserve Fuel
+備蓄燃料(二等級)	name	1	29	Grade 2 Reserve Fuel
+備蓄燃料(一等級)	name	1	29	Grade 1 Reserve Fuel
+備蓄燃料(特等級)	name	1	29	Prime Reserve Fuel
 賢金剛	name	1	29	Sage Diamond
-睡蓮の花	name	2	25	Lily
+睡蓮の花	name	2	25	Lotus
 白	name	6		White
 赤	name	1		Red
-地底湖の花	name	1	29	Cave Flower
-長寿の秘薬の素	name	1	29	Life Elixir Base
+地底湖の花	name	1	29	Underground Lake Flower
+長寿の秘薬の素	name	1	29	Longevity Elixir Base
 義足のパーツ	name	1	29	False Leg Part
 青い鳥	name	1	29	Bluebird
 スイカ	name	1	29	Watermelon
@@ -342,17 +342,17 @@
 あん肝	name	1	29	Monkfish Liver
 財布	name	1	29	Wallet
 お宝	name	1	29	Treasure
-音痴を治す木の実	name	1	29	Pitch Cure Nut
+音痴を治す木の実	name	1	29	Sing-in-Tune Nut
 極上の蜂蜜	name	1	29	Superb Honey
 ランクアッパー 上位	name	1	29	Rank Booster II
 ランクアッパー 最上位	name	1	29	Rank Booster III
-嫌われ薬	name	1	29	Hate Potion
+嫌われ薬	name	1	29	Hate-Me Potion
 男の魂	name	1	29	Man's Soul
 女の魂	name	1	29	Woman's Soul
 遊び人の身だしなみ	name	1	29	Entertainer Wear
 白魔術師の身だしなみ	name	1	29	White Mage Wear
 黒魔術師の身だしなみ	name	1	29	Black Mage Wear
-巫女の身だしなみ	name	1	29	Maiden Wear
+巫女の身だしなみ	name	1	29	Shrine Maiden Wear
 錬金術士の身だしなみ	name	1	29	Alchemist Wear
 騎士の身だしなみ	name	1	29	Knight Wear
 格闘士の身だしなみ	name	1	29	Brawler Wear
@@ -364,18 +364,18 @@
 究極のスパイス	name	1	29	Ultimate Spice
 最高の土	name	1	29	Finest Soil
 家出中の父親	name	1	29	Runaway Father
-家出中の忍犬	name	1	29	Runaway Dog
-麻酔草	name	1	29	Numbing Herb
+家出中の忍犬	name	1	29	Runaway Ninja Dog
+麻酔草	name	1	29	Anesthetic Herb
 馬の薬	name	1	29	Horse Medicine
 体力回復薬	name	1	30	HP Potion
-体力回復薬DX	name	1	30	Potion Deluxe
-体力回復薬スーパー	name	1	30	Potion Super
-体力回復薬グレート	name	1	30	Potion Great
+体力回復薬DX	name	1	30	HP Potion Deluxe
+体力回復薬スーパー	name	1	30	HP Potion Super
+体力回復薬グレート	name	1	30	HP Potion Great
 解毒の薬	name	1	30	Antidote
 抗マヒ薬	name	1	30	Paralysis Cure
 目覚めの薬	name	1	30	Waking Potion
 解石の符	name	1	30	Unstone Charm
-恐れ祓いの符	name	1	30	Fearless Charm
+恐れ祓いの符	name	1	30	Fear Cure Charm
 精神安定薬	name	1	30	Tranquilizer
 リラックス飴	name	1	30	Relaxing Candy
 カンフル剤	name	1	30	Stimulant
@@ -390,40 +390,40 @@
 トレントの実SP	name	1	30	Treant Nut Super
 トレントの実Ｇ	name	1	30	Treant Nut Great
 狼の食べ残し	name	1	30	Wolf Scraps
-狼の食べ残しDX	name	1	30	Scraps Deluxe
-狼の食べ残しSP	name	1	30	Scraps Super
-狼の食べ残しＧ	name	1	30	Scraps Great
+狼の食べ残しDX	name	1	30	Wolf Scraps Deluxe
+狼の食べ残しSP	name	1	30	Wolf Scraps Super
+狼の食べ残しＧ	name	1	30	Wolf Scraps Great
 馬のスタミナ源	name	1	30	Horse Feed
-馬のスタミナ源ＤＸ	name	1	30	Feed Deluxe
-馬のスタミナ源スーパー	name	1	30	Feed Super
-馬のスタミナ源グレート	name	1	30	Feed Great
+馬のスタミナ源ＤＸ	name	1	30	Horse Feed Deluxe
+馬のスタミナ源スーパー	name	1	30	Horse Feed Super
+馬のスタミナ源グレート	name	1	30	Horse Feed Great
 海苔巻き煎餅	name	1	30	Nori Cracker
 お供物	name	1	30	Offering
 お供物DX	name	1	30	Offering Deluxe
 お供物SP	name	1	30	Offering Super
 お供物Ｇ	name	1	30	Offering Great
 カレー入り魔法瓶	name	1	30	Curry Thermos
-カレー入り魔法瓶DX	name	1	30	Curry Deluxe
-カレー入り魔法瓶SP	name	1	30	Curry Super
-カレー入り魔法瓶Ｇ	name	1	30	Curry Great
+カレー入り魔法瓶DX	name	1	30	Curry Thermos Deluxe
+カレー入り魔法瓶SP	name	1	30	Curry Thermos Super
+カレー入り魔法瓶Ｇ	name	1	30	Curry Thermos Great
 干物	name	1	30	Dried Fish
-干物DX	name	1	30	Fish Deluxe
-干物SP	name	1	30	Fish Super
-干物Ｇ	name	1	30	Fish Great
+干物DX	name	1	30	Dried Fish Deluxe
+干物SP	name	1	30	Dried Fish Super
+干物Ｇ	name	1	30	Dried Fish Great
 ＭＰ回復薬	name	1	30	MP Potion
-流体ドリンク(三等級)	name	1	30	Grade 3 Drink
-流体ドリンク(二等級)	name	1	30	Grade 2 Drink
-流体ドリンク(一等級)	name	1	30	Grade 1 Drink
-流体ドリンク(特等級)	name	1	30	Prime Drink
+流体ドリンク(三等級)	name	1	30	Grade 3 Ether Drink
+流体ドリンク(二等級)	name	1	30	Grade 2 Ether Drink
+流体ドリンク(一等級)	name	1	30	Grade 1 Ether Drink
+流体ドリンク(特等級)	name	1	30	Prime Ether Drink
 学生服(男子)	name	4	30	Boys' Uniform
 学生服(女子)	name	4	30	Girls' Uniform
 コボルドの毛皮	name	4	26	Kobold Fur
 二代専用甲冑	name	4	26	Futayo's Mail
 素体	name	13	26	Body
 モンスター	name	8		Monster
-人	name	8		Man
+人	name	8		Human
 専用服	name	135	26	Garb
-侍(男性)	name	7		Samurai M
+侍(男性)	name	7		Male Samurai
 三征西班牙	name	10	26	Tres Espana
 学生服	name	16		Uniform
 ゴブリンの皮	name	4	26	Goblin Hide
@@ -436,19 +436,19 @@
 鳥用	name	4	26	Bird
 材木	name	4	26	Lumber
 ランダム用キャラ	name	6	27	Random
-侍(女性)	name	8		Samurai F
+侍(女性)	name	8		Female Samurai
 最上位　※炎	name	1		III, Flame
-極東学生服(女子)	name	8	26	Far East Uniform F
+極東学生服(女子)	name	8	26	Girls' Far Eastern Uniform
 英国	name	6	26	England
 ※霊	name	64		Ghost
-精霊護符	name	16	26	Charm
+精霊護符	name	16	26	Spirit Charm
 火	name	9		Fire
 水	name	13	26	Water
 土	name	4		Earth
 風	name	9		Wind
 聖術符(カトリック)	name	4	26	Catholic Charm
 聖術符(プロテスタント)	name	4	26	Protestant Charm
-機動殻"奔獣"	name	4	26	Rushing Beast
+機動殻"奔獣"	name	4	26	Rushing Beast Mobile Shell
 極東盾	name	4	26	Far Eastern Shield
 スモールシールド	name	4	26	Small Shield
 ラージシールド	name	4	26	Large Shield
@@ -456,34 +456,34 @@ K.P.A.Italia盾	name	4	26	K.P.A. Italia Shield
 木の盾	name	4	26	Wood Shield
 バケツヘル	name	5	26	Pail Helm
 三角巾	name	4	26	Kerchief
-“見下し魔山”の符	name	4	26	Edel Brocken Tag
+“見下し魔山”の符	name	4	26	Edel Brocken Charm
 その他	name	6		Other
 動かないもの	name	5		Immobile
-何もしないのみ	name	5		Idle
-極東学生服(男子)	name	8	26	Far East Uniform M
+何もしないのみ	name	5		Idle Only
+極東学生服(男子)	name	8	26	Boys' Far Eastern Uniform
 宗茂用	name	1		Muneshige
 誾用	name	1		Gin
 遊び人	name	7		Entertainer
 遊び人（喜美用)	name	4		Entertainer, Kimi
-白魔術師(男性)	name	7		White Mage M
-白魔術師(女性)	name	7		White Mage F
+白魔術師(男性)	name	7		Male White Mage
+白魔術師(女性)	name	7		Female White Mage
 白嬢第一段階装備	name	4	26	Weiss Fraulein Stage 1
-黒魔術師(男性)	name	7		Black Mage M
-黒魔術師(女性)	name	7		Black Mage F
+黒魔術師(男性)	name	7		Male Black Mage
+黒魔術師(女性)	name	7		Female Black Mage
 黒嬢第一段階装備	name	4	26	Schwarz Fraulein Stage 1
 巫女	name	7		Shrine Maiden
-巫女(浅間用)	name	4		Asama's Shrine Maiden
-錬金術士(男性)	name	7		Alchemist M
-錬金術士(女性)	name	7		Alchemist F
-騎士(男性)	name	7		Knight M
-騎士(女性)	name	7		Knight F
-格闘士(男性)	name	7		Brawler M
-格闘士(女性)	name	7		Brawler F
-忍者(男性)	name	7		Ninja M
-忍者(女性)	name	7		Ninja F
-工士(男性)	name	7		Engineer M
-工士(女性)	name	7		Engineer F
-水着(男性用)	name	4	26	Swimsuit M
+巫女(浅間用)	name	4		Shrine Maiden, Asama
+錬金術士(男性)	name	7		Male Alchemist
+錬金術士(女性)	name	7		Female Alchemist
+騎士(男性)	name	7		Male Knight
+騎士(女性)	name	7		Female Knight
+格闘士(男性)	name	7		Male Brawler
+格闘士(女性)	name	7		Female Brawler
+忍者(男性)	name	7		Male Ninja
+忍者(女性)	name	7		Female Ninja
+工士(男性)	name	7		Male Engineer
+工士(女性)	name	7		Female Engineer
+水着(男性用)	name	4	26	Men's Swimsuit
 水着(ホライゾン用)	name	4	26	Horizon's Swimsuit
 水着(正純用)	name	4	26	Masazumi's Swimsuit
 水着(ナイト用)	name	4	26	Naito's Swimsuit
@@ -505,7 +505,7 @@ K.P.A.Italia盾	name	4	26	K.P.A. Italia Shield
 K.P.A.Italia	name	12	26	K.P.A.Italia
 装甲板	name	8	26	Armor Plate
 トレントの皮	name	4	26	Treant Bark
-ジョンソンの錬金ベルト	name	4	26	Jonson's Belt
+ジョンソンの錬金ベルト	name	4	26	Jonson's Alchemy Belt
 火のエレメント用	name	4	26	Fire Elemental Gear
 風のエレメント用	name	4	26	Wind Elemental Gear
 土のエレメント用	name	4	26	Earth Elemental Gear
@@ -520,7 +520,7 @@ K.P.A.Italia	name	12	26	K.P.A.Italia
 空用	name	4		Sky
 非神槌用	name	4	26	Ungodly Hammer Gear
 森の巨人用	name	4	26	Forest Giant Gear
-伏竜用	name	4	26	Wyrm Gear
+伏竜用	name	4	26	Crouching Dragon Gear
 牙守用	name	4	26	Fangward Gear
 非神刀用	name	4	26	Ungodly Blade Gear
 空竜用	name	4	26	Sky Dragon Gear
@@ -532,7 +532,7 @@ K.P.A.Italia	name	12	26	K.P.A.Italia
 忠勝の鎧	name	4	26	Tadakatsu's Armor
 魔術帽子	name	4	26	Magic Hat
 炎	name	4	26	Flame
-土砂	name	4	26	Landslide
+土砂	name	4	26	Dirt and Sand
 密林	name	4	26	Jungle
 ？マーク	name	4	26	Question Mark
 焼肉	name	4	26	Yakiniku
@@ -540,18 +540,18 @@ K.P.A.Italia	name	12	26	K.P.A.Italia
 木箱	name	4	26	Wooden Box
 瓦	name	4	26	Roof Tile
 私服(ネシンバラ専用)	name	4	26	Neshinbara's Casuals
-商人服(シロジロ専用)	name	4	26	Shirojiro's Garb
+商人服(シロジロ専用)	name	4	26	Shirojiro's Merchant Garb
 私服(点蔵専用)	name	4	26	Tenzo's Casuals
-騎士服(ミトツダイラ専用)	name	4	26	Mitotsudaira's Garb
+騎士服(ミトツダイラ専用)	name	4	26	Mitotsudaira's Knight Garb
 私服(直政専用)	name	4	26	Naomasa's Casuals
 私服(ノリキ専用)	name	4	26	Noriki's Casuals
 ドレス(鈴専用)	name	4	26	Suzu's Dress
 私服(メアリ専用)	name	4	26	Mary's Casuals
-フード付き(メアリ専用)	name	4	26	Mary's Hood
+フード付き(メアリ専用)	name	4	26	Mary's Hooded Outfit
 左利き用グラブ	name	4	26	Lefty Glove
 右利き用グラブ	name	4	26	Righty Glove
-汎用私服(男性)	name	4	26	Plain Casuals M
-汎用私服(女性)	name	4	26	Plain Casuals F
+汎用私服(男性)	name	4	26	Standard Men's Casuals
+汎用私服(女性)	name	4	26	Standard Women's Casuals
 かんざし	name	5	26	Kanzashi
 櫛	name	4	26	Comb
 黒帯	name	4	26	Black Belt
@@ -576,13 +576,13 @@ SP	name	1		SP
 突撃型モンスター防具	name	3	27	Charging Monster Armor
 重厚型モンスター防具	name	3	27	Heavy Monster Armor
 気楽型モンスター防具	name	3	27	Carefree Monster Armor
-超汎用モンスター防具	name	3	27	Super All-Purpose Monster Armor
+超汎用モンスター防具	name	3	27	Universal Monster Armor
 霊型モンスター防具	name	3	26	Ghost Monster Armor
 交渉戦用モンスター防具	name	12	29	Negotiation Monster Armor
-学生服※きみとあさまで、喜美用	name	1		Kimi's Kimi-Asa Uniform
+学生服※きみとあさまで、喜美用	name	1		Kimi's Kimi to Asama de Uniform
 三角巾※2回目　喜美	name	1	30	Kerchief (Kimi 2)
 三角巾※3回目　喜美	name	1	30	Kerchief (Kimi 3)
-学生服※交渉	name	1		Uniform, Talks
+学生服※交渉	name	1		Uniform, Negotiation
 学生服※2回目	name	1		Uniform, 2nd
 学生服※3回目	name	1		Uniform, 3rd
 極東剣	name	11	26	Far Eastern Sword
@@ -607,7 +607,7 @@ Obstacle符フォルダ	name	9	26	Obstacle Charm Folder
 直政	name	2		Naomasa
 アデーレ専用槍	name	5	26	Adele's Spear
 アデーレ	name	1		Adele
-バンテージ	name	5	26	Bandage
+バンテージ	name	5	26	Hand Wraps
 ノリキ	name	2		Noriki
 極東弓	name	11	26	Far Eastern Bow
 浅間	name	2		Asama
@@ -615,23 +615,23 @@ Obstacle符フォルダ	name	9	26	Obstacle Charm Folder
 二代	name	2		Futayo
 鈴	name	2		Suzu
 喜美	name	2		Kimi
-英国長剣	name	5	26	English Sword
+英国長剣	name	5	26	English Longsword
 メアリ	name	1		Mary
-マイキャラクター男	name	1		My Character M
-マイキャラクター女	name	1		My Character F
+マイキャラクター男	name	1		My Character, Male
+マイキャラクター女	name	1		My Character, Female
 蹄	name	4	26	Hooves
 三征西班牙剣	name	16	26	Tres Espana Sword
-オリオトライ専用長剣	name	4	26	Oriotorai's Sword
+オリオトライ専用長剣	name	4	26	Oriotorai's Longsword
 極東太刀	name	7	26	Far Eastern Tachi
 ワイルドボゥ	name	4	26	Wild Bow
 ワイルドスピア	name	4	26	Wild Spear
 黒嬢２型	name	3	26	Schwarz Fraulein 2
 白嬢２型	name	3	26	Weiss Fraulein 2
 地摺朱雀	name	10	26	Jizuri Suzaku
-広報ジョンソン用武器	name	1		PR Jonson
+広報ジョンソン用武器	name	1		Jonson, Publicity
 重力刀	name	5	26	Gravity Blade
-広報用ウオルター用武器	name	1		PR Walter
-広報シェイクスピア用武器	name	1		PR Shakespeare
+広報用ウオルター用武器	name	1		Walter, Publicity
+広報シェイクスピア用武器	name	1		Shakespeare, Publicity
 モンスター・ベース　火	name	1		Monster I, Fire
 モンスター・ベース　水	name	1		Monster I, Water
 モンスター・ベース　風	name	1		Monster I, Wind
@@ -642,15 +642,15 @@ Obstacle符フォルダ・ベース　霊	name	1	26	Obstacle Charm Folder I (Gho
 本『懐柔術』	name	4	26	Book: Conciliation
 本『説得術』	name	4	26	Book: Persuasion
 ランダム用	name	9	26	Random
-抱き枕(正信)	name	3		Masanobu Pillow
-抱き枕(小西)	name	3		Konishi Pillow
+抱き枕(正信)	name	3		Masanobu Body Pillow
+抱き枕(小西)	name	3		Konishi Body Pillow
 ツノ付きナックル	name	4	26	Horn Knuckles
 空手ナックル	name	4	26	Karate Knuckles
 符術ナックル	name	4	26	Charm Knuckles
 トンファー	name	4	26	Tonfa
 ダブルトンファー	name	4	26	Double Tonfa
 気弾	name	4	26	Ki Blast
-MHRRパワーナックル	name	4	26	M.H.R.R. Knuckles
+MHRRパワーナックル	name	4	26	M.H.R.R. Power Knuckles
 ハンマーナックル	name	4	26	Hammer Knuckles
 トリプルハンマー	name	4	26	Triple Hammer
 ライトナックル	name	4	26	Light Knuckles
@@ -688,7 +688,7 @@ Obstacleロングソード	name	4	26	Obstacle Longsword
 二代の刀	name	4	26	Futayo's Blade
 忍者短刀	name	4	26	Ninja Dagger
 Obstacle大刀	name	4	26	Obstacle Tachi
-子烏丸大刀	name	4	26	Kogarasumaru
+子烏丸大刀	name	4	26	Kogarasumaru Tachi
 日本刀	name	4	26	Katana
 羽刀	name	16	26	Feather Blade
 戦鎌	name	4	26	War Sickles
@@ -711,7 +711,7 @@ Obstacle大刀	name	4	26	Obstacle Tachi
 Obstacleショートボウ	name	4	26	Obstacle Shortbow
 Obstacleロングボウ	name	4	26	Obstacle Longbow
 スタティックボウ	name	4	26	Static Bow
-アサシンクロスボウ	name	4	26	Assassin Bow
+アサシンクロスボウ	name	4	26	Assassin Crossbow
 コンポジットボウ	name	4	26	Composite Bow
 ヘキサポーダ	name	4	26	Hexapoda
 片梅	name	4	26	Kataume
@@ -730,16 +730,16 @@ K.P.A.Italia銃	name	8	26	K.P.A. Italia Gun
 三征西班牙重マスケット	name	4	26	Tres Espana Heavy Musket
 K.P.A.Italia重マスケット	name	4	26	K.P.A. Italia Heavy Musket
 ショットガン	name	4	26	Shotgun
-ヘビーマシンガン	name	4	26	Machine Gun
+ヘビーマシンガン	name	4	26	Heavy Machine Gun
 火縄大砲	name	4	26	Fuse Cannon
-二丁火縄大砲	name	4	26	Twin Cannons
+二丁火縄大砲	name	4	26	Twin Fuse Cannons
 抱え大筒	name	4	26	Hand Cannon
 狙撃銃	name	4	26	Sniper Rifle
 十字砲火(ヘビー)(Rep)	name	4	26	Replica Arcabuz Cruz (Heavy)
 十字砲火(ライト)(Rep)	name	4	26	Replica Arcabuz Cruz (Light)
 三征西班牙戦艦の砲(単)	name	4	26	Tres Espana Naval Gun
 三征西班牙戦艦の砲(複)	name	4	26	Tres Espana Naval Guns
-機鳳用武器	name	4	26	Phoenix Arms
+機鳳用武器	name	4	26	Mechanical Phoenix Arms
 栄光丸の砲	name	4	26	Regno Unito Gun
 三征西班牙銃改	name	4	26	Tres Espana Gun Revised
 K.P.A.Italia銃改	name	4	26	K.P.A. Italia Gun Revised
@@ -747,22 +747,22 @@ K.P.A.Italia銃改	name	4	26	K.P.A. Italia Gun Revised
 Obstacleウィップ	name	4	26	Obstacle Whip
 鉄鞭	name	4	26	Iron Whip
 汎用フレイル	name	4	26	All-Purpose Flail
-獣使いの鞭(革)	name	4	26	Leather Whip
-獣使いの鞭(メタル)	name	4	26	Metal Whip
+獣使いの鞭(革)	name	4	26	Beast Tamer's Leather Whip
+獣使いの鞭(メタル)	name	4	26	Beast Tamer's Metal Whip
 触手君02号	name	4	26	Tentacle-kun 2
 三つ編み鞭	name	4	26	Braided Whip
 モーニングマリア	name	4	26	Morning Maria
-モーニングスター砲	name	4	26	Star Cannon
+モーニングスター砲	name	4	26	Morningstar Cannon
 シールドパイカー	name	4	26	Shield Piker
 チェーンハンマー	name	5	26	Chain Hammer
 銀鎖(rep)	name	4	26	Replica Silver Chains
-モーニングスター長距離砲	name	4	26	Long Star Cannon
+モーニングスター長距離砲	name	4	26	Long-Range Morningstar Cannon
 ハンマー	name	4	26	Hammer
 警棒	name	4	26	Truncheon
 メイス	name	4	26	Mace
 ウォーハンマー	name	4	26	War Hammer
 金庫ハンマー	name	4	26	Safe Hammer
-金庫ハンマー紅白	name	4	26	Festive Hammer
+金庫ハンマー紅白	name	4	26	Red & White Safe Hammer
 隆包のバット	name	4	26	Takakane's Bat
 プリーストメイス	name	4	26	Priest Mace
 パニッシャー	name	4	26	Punisher
@@ -771,7 +771,7 @@ Obstacleウィップ	name	4	26	Obstacle Whip
 審問官のペンチ	name	4	26	Inquisitor's Pliers
 審問官のペンチ(Rep)	name	4	26	Replica Inquisitor's Pliers
 英国認印(Rep)	name	4	26	Replica English Seal
-串カツハンマー	name	4	26	Katsu Hammer
+串カツハンマー	name	4	26	Katsu Skewer Hammer
 淫蕩の御身	name	4	26	Stithos Porneia
 ワイズマンロッド	name	4	26	Wiseman Rod
 隆包のバット(Rep)	name	4	26	Replica Takakane's Bat
@@ -779,16 +779,16 @@ Obstacleウィップ	name	4	26	Obstacle Whip
 非神槌のハンマー	name	4	26	Ungodly Hammer
 金棒	name	4	26	Iron Club
 カレー	name	6	18	Curry
-極東配送業者箒	name	4	26	Courier Broom
-符フォルダーシラサゴ	name	4	26	Shirasago Folder
-極東魔女隊制式箒	name	4	26	Witch Broom
-防災用符フォルダー	name	4	26	Disaster Folder
+極東配送業者箒	name	4	26	Far Eastern Courier Broom
+符フォルダーシラサゴ	name	4	26	Shirasago Charm Folder
+極東魔女隊制式箒	name	4	26	Far East Witch Corps Broom
+防災用符フォルダー	name	4	26	Emergency Charm Folder
 黒嬢(生身)	name	4	26	Schwarz Fraulein (Flesh)
 羽箒	name	4	26	Feather Broom
 黒嬢	name	4	26	Schwarz Fraulein
-魔女箒キャノン	name	4	26	Broom Cannon
+魔女箒キャノン	name	4	26	Witch Broom Cannon
 白嬢	name	4	26	Weiss Fraulein
-ネメシス盾箒	name	4	26	Nemesis Broom
+ネメシス盾箒	name	4	26	Nemesis Shield Broom
 筆	name	4	26	Brush
 羽ペン	name	4	26	Quill
 黒嬢(Rep)	name	4	26	Replica Schwarz Fraulein
@@ -838,14 +838,14 @@ Obstacleスピア	name	4	26	Obstacle Spear
 鎌斧	name	4	26	Sickle Axe
 山斧	name	4	26	Mountain Axe
 電動斧	name	4	26	Electric Axe
-半月斧(スポーク型)	name	4	26	Spoke Moon Axe
-半月斧（円盤ホイール型）	name	4	26	Disc Wheel Moon Axe
+半月斧(スポーク型)	name	4	26	Half-Moon Axe (Spoked)
+半月斧（円盤ホイール型）	name	4	26	Half-Moon Axe (Disc Wheel)
 鉞	name	4	26	Broadaxe
 ツルハシ	name	8	26	Pickaxe
-真	name	4	26	True
+真ツルハシ	name	4	26	True Pickaxe
 道征き白虎	name	4	26	Michiyuki Byakko
 サン・マルティン	name	4	26	San Martin
-作業用重武神	name	4	26	Work God of War
+作業用重武神	name	4	26	Heavy God of War (Work)
 自動人形	name	4	26	Automaton
 武蔵警護艦	name	4	26	Musashi Escort
 エル・アゾｩル	name	4	26	El Azor
@@ -853,16 +853,16 @@ Obstacleスピア	name	4	26	Obstacle Spear
 野球ボール	name	4	26	Baseball
 特大砲丸	name	4	26	Giant Shot Put
 善鬼SP	name	1		Zenki Special
-ペルソナ君SP	name	1		Persona-kun SP
+ペルソナ君SP	name	1		Persona-kun Special
 御広敷SP	name	1		Ohiroshiki Special
 ハッサンSP	name	1		Hassan Special
 最上位※交渉用	name	1		III, Talks
 A00学生用戦闘武器	name	3	30	A00 Student Combat Weapon
-B01遊び用戦闘武器	name	3	29	B01 Entertainer Combat Weapon
-C03白魔用戦闘武器	name	3	28	C03 White Mage Combat Weapon
-D04黒魔用戦闘武器	name	3	28	D04 Black Mage Combat Weapon
-E07巫女用戦闘武器	name	3	29	E07 Shrine Maiden Combat Weapon
-F08錬金用戦闘武器	name	3	29	F08 Alchemist Combat Weapon
+B01遊び用戦闘武器	name	3	29	B01 Entertainer Weapon
+C03白魔用戦闘武器	name	3	28	C03 White Mage Weapon
+D04黒魔用戦闘武器	name	3	28	D04 Black Mage Weapon
+E07巫女用戦闘武器	name	3	29	E07 Shrine Maiden Weapon
+F08錬金用戦闘武器	name	3	29	F08 Alchemist Weapon
 G09騎士用戦闘武器	name	3	30	G09 Knight Combat Weapon
 H11格闘用戦闘武器	name	3	38	H11 Brawler Combat Weapon
 I12侍用戦闘武器	name	3	27	I12 Samurai Combat Weapon
@@ -885,19 +885,19 @@ K14工士用戦闘武器	name	3	29	K14 Engineer Combat Weapon
 最上位　※侍用	name	1		III, Samurai
 上位　※侍用	name	1		II, Samurai
 ベース　※侍用	name	1		I, Samurai
-ゴースト巫女専用弓	name	1	30	Ghost's Bow
+ゴースト巫女専用弓	name	1	30	Ghost Shrine Maiden's Bow
 侍マスター専用刀	name	1	26	Samurai Master's Blade
 漢道	name	1		Manly Way
-山賊遊び人専用鞭	name	1	30	Bandit's Whip
-山賊黒魔術師(男)専用箒	name	1	30	Male Bandit's Broom
-山賊黒魔術師(女)専用箒	name	1	30	Female Bandit's Broom
-山賊巫女専用弓	name	1	30	Bandit's Bow
-鹿角専用重力砲	name	1	30	Kazuno's Cannon
+山賊遊び人専用鞭	name	1	30	Bandit Entertainer's Whip
+山賊黒魔術師(男)専用箒	name	1	30	Male Bandit Black Mage's Broom
+山賊黒魔術師(女)専用箒	name	1	30	Female Bandit Black Mage's Broom
+山賊巫女専用弓	name	1	30	Bandit Shrine Maiden's Bow
+鹿角専用重力砲	name	1	30	Kazuno's Gravity Cannon
 忠勝専用蜻蛉切	name	1	30	Tadakatsu's Tonbokiri
 ワイルドボウ	name	1	30	Wild Bow
-三科	name	1	26	Mishina
+三科大専用巨大レンチ	name	1	26	Hiro Mishina's Giant Wrench
 大専用巨大レンチ	name	1		Hiro's Giant Wrench
-コボルドのツメ※きみとあさまで、喜美用	name	1	33	Kobold Claws (Kimi's)
+コボルドのツメ※きみとあさまで、喜美用	name	1	33	Kobold Claws (Kimi to Asama de)
 コボルドのツメ※喜美2回目戦闘	name	1	30	Kobold Claws (Kimi 2)
 巨きなる正義(旧代)※喜美3回目	name	1	30	Great Justice (Old, Kimi 3)
 何もしない	name	1	49	Do Nothing
@@ -908,14 +908,14 @@ K14工士用戦闘武器	name	3	29	K14 Engineer Combat Weapon
 武器距離	effect	8		Weapon Range
 無制限	value	8		Unlimited
 攻撃力最大値	effect	84		Max Attack
-石つぶて	name	8	18	Pelting
+石つぶて	name	8	18	Stone Volley
 大岩投げ	name	8	18	Boulder
 巫女乱れ撃ち	name	7	45	Shrine Maiden Barrage
 乱れ撃ち	name	1	18	Barrage
 属性付与	effect	46		Add Attribute
 霊	value	8		Ghost
 チャージ	name	8	18	Charge
-回避時失敗	effect	3		Evadable
+回避時失敗	effect	3		Fails if evaded
 攻撃力	effect	7		Attack
 術式防御	value	3		Spell Defense
 霞斬り	name	8	18	Mist Cut
@@ -946,7 +946,7 @@ K14工士用戦闘武器	name	3	29	K14 Engineer Combat Weapon
 必殺	name	7	18	Sure Kill
 状態異常付与デス	effect	5		Inflict Death
 抵抗値デス	effect	6		Death Resist
-必殺	value	2		Certain Kill
+必殺	value	2		Cannot Resist
 引っ掻き	name	7	45	Scratch
 引掻	name	1	18	Scratch
 状態異常付与毒	effect	5		Inflict Poison
@@ -961,23 +961,23 @@ K14工士用戦闘武器	name	3	29	K14 Engineer Combat Weapon
 かみ砕き	name	7	45	Crushing Bite
 噛砕	name	1	18	Crush
 超かみ砕き	name	7	45	Super Crushing Bite
-超噛砕	name	1	18	Big Crush
+超噛砕	name	1	18	Super Crush
 烈火突き	name	7	45	Blazing Thrust
-烈火突	name	1	18	Fire Stab
+烈火突	name	1	18	Blazing Thrust
 火	value	7		Fire
-銀鎖攻撃	name	8	18	Chain Hit
+銀鎖攻撃	name	8	18	Silver Chains Hit
 銀鎖スペシャル	name	7	45	Silver Chains Special
-銀鎖ＳＰ	name	1	18	Chain SP
+銀鎖ＳＰ	name	1	18	Silver Chains SP
 攻撃回数最大値	effect	12		Max Attack Count
-銀鎖ロイヤルスペシャル	name	7	45	Silver Royal Special
-銀鎖ＲＳＰ	name	1	18	Royal SP
+銀鎖ロイヤルスペシャル	name	7	45	Silver Chains Royal Special
+銀鎖ＲＳＰ	name	1	18	Silver Chains RSP
 睦月	name	8	18	Mutsuki
 体当たり	name	8	18	Tackle
 割断	name	8	18	Sever
 HP	effect	8		HP
 状態異常付与姿勢制御・防御	effect	4		Inflict Stance (Defense)
 抵抗値姿勢制御・防御	effect	4		Stance (Defense) Resist
-水平打撃	name	8	18	Flat Blow
+水平打撃	name	8	18	Horizontal Strike
 舞う	name	8	18	Dance
 説伏	name	8	18	Win Over
 説得	value	6		Persuasion
@@ -989,16 +989,16 @@ HP	effect	8		HP
 異議あり	name	2	18	I Object
 相槌	name	8	18	Nodding
 懐柔	value	6		Conciliation
-押しの一手	name	7	45	All Push
-押し一手	name	1	18	All Push
+押しの一手	name	7	45	Keep Pressing
+押し一手	name	1	18	Keep Pressing
 恫喝	value	6		Intimidation
 熱意	name	8	18	Passion
 射撃(弓)	name	7	45	Shoot (Bow)
 射撃	name	2	14	Shoot
 弓	name	1		Bow
 射撃攻撃	effect	6		Ranged Attack
-射撃(銃)	name	7	45	Shoot (Gun)
-銃	name	1		Gun
+射撃(銃)	name	7	45	Shoot (Firearm)
+銃	name	1		Firearm
 杭打ち	name	8	18	Pile Shot
 隊列変更	effect	7		Formation Change
 ランダム	value	3		Random
@@ -1007,8 +1007,8 @@ HP	effect	8		HP
 眠	name	1		Sleep
 術式攻撃	effect	39		Spell Attack
 状態異常付与睡魔	effect	3		Inflict Sleep
-神奏術「幾重言葉」	name	5	49	Invocation: Many Words
-幾重言葉	name	1	18	Words
+神奏術「幾重言葉」	name	5	49	Invocation: Layered Words
+幾重言葉	name	1	18	Layered Words
 一斉系	effect	1		Simultaneous-Type
 INT	effect	18		INT
 WIS	effect	12		WIS
@@ -1036,8 +1036,8 @@ WIS	effect	12		WIS
 使った	name	1	18	Used It
 本気で使ってみた	name	2	49	Tried Using It for Real
 本気使用	name	1	18	Real Use
-聖術「炎の消える魔球」	name	7	45	Holy Spell: Vanishing Fireball
-魔球	name	1	18	Fireball
+聖術「炎の消える魔球」	name	7	45	Holy Spell: Flaming Vanishing Pitch
+魔球	name	1	18	Magic Pitch
 AC	effect	12		AC
 HC	effect	3		HC
 術式「天動説」	name	7	45	Spell: Geocentrism
@@ -1086,8 +1086,8 @@ HC	effect	3		HC
 見切り	name	7	45	Foresight
 見切	name	1	18	Foresight
 精霊術"風の声"	name	3	45	Spirit Spell: Wind Voice
-精霊術	name	1	18	Spirit
-貧乳回避	name	2	18	Too Flat
+精霊術	name	1	18	Spirit Spell
+貧乳回避	name	2	18	Too Flat to Hit
 スルー	name	7	18	Let Slide
 釈明	name	8	18	Explain
 強壮	name	8	18	Vigor
@@ -1120,28 +1120,28 @@ CHR	effect	10		CHR
 抵抗値全	effect	8		All Resistances
 退散	name	8	18	Retreat
 離脱	effect	3		Withdrawal
-レンジ戻し	name	2	18	Re-Range
+レンジ戻し	name	2	18	Reset Range
 デフォルト	value	1		Default
-黒い祝福	name	8	18	Dark Rite
+黒い祝福	name	8	18	Dark Blessing
 黒き恵み	name	8	18	Dark Gift
 攻撃種類変更術式	effect	2		Change Attack Type to Spell
 防御変更	name	7	45	Defense Change
-防変更	name	1	14	Defense
+防変更	name	1	14	Defense Change
 術	name	1		Spell
 防御種類変更術式	effect	2		Change Defense Type to Spell
-抵抗値上昇	name	8	18	Resist Up
+抵抗値上昇	name	8	18	Resistance Up
 イニシアチブ	effect	3		Initiative
 結界	name	5	18	Ward
-反射結界	name	5	18	Reflect
+反射結界	name	5	18	Reflective Ward
 術式カウンター攻撃力	effect	2		Spell Counter Attack
-怒濤陣	name	2	18	Torrent
+怒濤陣	name	2	18	Torrent Formation
 ローテーション	name	4	45	Rotation
 前進	name	3		Forward
-ローテ前進	name	1	18	Roll On
+ローテ前進	name	1	18	Rotate Forward
 ローテーション変更	effect	2		Rotation Change
 Ｓ→Ｌ→Ｍ	value	1		S-L-M
 後退	name	2		Back
-ローテ後退	name	1	18	Roll Back
+ローテ後退	name	1	18	Rotate Back
 Ｓ→Ｍ→Ｌ	value	1		S-M-L
 恨み節	name	2	18	Grudge
 術式封印	name	2	18	Spell Ban
@@ -1162,9 +1162,9 @@ CHR	effect	10		CHR
 創作術式「駆爪」	name	7	45	Original Spell: Claw Run
 駆爪	name	1	18	Claw Run
 術式「踊り成仏」	name	7	45	Spell: Nirvana Dance
-踊り成仏	name	1	18	Nirvana
+踊り成仏	name	1	18	Nirvana Dance
 発動ターン	effect	3		Activation Turn
-物理変換	name	8	18	Physical
+物理変換	name	8	18	Physical Shift
 ダメージ種類変更物理	effect	2		Change Damage Type to Physical
 入れ知恵	name	8	18	Coaching
 秘密情報	name	8	18	Inside Tip
@@ -1176,21 +1176,21 @@ CHR	effect	10		CHR
 早駆	name	1	18	Gallop
 速攻必殺	name	2	49	Blitz Kill
 速必殺	name	1	18	Blitz Kill
-物攻精進	name	7	18	Physical ATK Training
-物攻精進	value	2		Physical ATK Training
-術攻精進	name	7	18	Spell ATK Training
-術攻精進	value	2		Spell ATK Training
-交攻精進	name	7	18	Talk ATK Training
+物攻精進	name	7	18	Physical Attack+
+物攻精進	value	2		Physical Attack Training
+術攻精進	name	7	18	Spell Attack+
+術攻精進	value	2		Spell Attack Training
+交攻精進	name	7	18	Negotiation Attack+
 交渉攻撃力	effect	2		Negotiation Attack
-交攻精進	value	2		Talk ATK Training
-物防精進	name	7	18	Physical DEF Training
-物防精進	value	2		Physical DEF Training
-術防精進	name	7	18	Spell DEF Training
-術防精進	value	2		Spell DEF Training
-石化不可	name	2	18	Petrify Immunity
-交防精進	name	7	18	Talk DEF Training
+交攻精進	value	2		Negotiation Attack Training
+物防精進	name	7	18	Physical Defense+
+物防精進	value	2		Physical Defense Training
+術防精進	name	7	18	Spell Defense+
+術防精進	value	2		Spell Defense Training
+石化不可	name	2	18	Petrification Immunity
+交防精進	name	7	18	Negotiation Defense+
 交渉防御力	effect	2		Negotiation Defense
-交防精進	value	2		Talk DEF Training
+交防精進	value	2		Negotiation Defense Training
 お祓い	name	5	49	Exorcism
 祓	name	1	18	Exorcism
 精霊の舞	name	8	18	Spirit Jig
@@ -1205,20 +1205,20 @@ CHR	effect	10		CHR
 +屈強上位	value	2		+Sturdy III
 +屈強最上位	value	2		+Sturdy IV
 戦闘不能不可	name	2	49	Knockout Immunity
-戦不不可	name	1	18	KO Proof
+戦不不可	name	1	18	Knockout Immunity
 マヒ不可	name	2	18	Paralysis Immunity
 睡魔不可	name	2	18	Sleep Immunity
 抵抗値睡魔	effect	2		Sleep Resist
-全二次属性不可	name	2	49	Status Ailment Immunity
-全属不可	name	1	18	Immunity
+全二次属性不可	name	2	49	Secondary Attribute Immunity
+全属不可	name	1	18	Secondary Immunity
 全抵抗値	effect	2		All Resistances
 距離無視	name	2	18	All Range
 広範囲認識	name	7	45	Wide-Area Vigilance
 広認識	name	1	18	Vigilance
 罠解除＋	name	3	45	Disarm Trap+
-罠解＋	name	1	18	Disarm+
+罠解＋	name	1	18	Disarm Trap+
 罠解除	name	3	45	Disarm Trap
-罠解	name	1	18	Disarm
+罠解	name	1	18	Disarm Trap
 利子	name	2	18	Interest
 天の恩恵	name	2	18	Godsend
 鍵術	name	2	18	Key Art
@@ -1264,14 +1264,14 @@ CHR	effect	10		CHR
 書記	name	5	18	Secretary
 会計	name	6	18	Treasurer
 後押し	name	2	18	Backing
-鋼の壁	name	2	18	Iron Wall
+鋼の壁	name	2	18	Steel Wall
 粘着	name	2	18	Sticky
 礼賛	name	2	18	Praise
 淫靡	name	2	18	Lechery
 弁護	name	2	18	Counsel
 分解	name	4	18	Disassemble
 物理索敵	name	5	18	Physical Scouting
-倉庫管理	name	5	18	Warehousing
+倉庫管理	name	5	18	Warehouse Management
 外交索敵	name	5	18	Diplomatic Scouting
 物理防衛	name	5	18	Physical Protection
 貿易手段	name	5	18	Trade Methods
@@ -1283,7 +1283,7 @@ CHR	effect	10		CHR
 術式索敵	name	5	18	Spell Scouting
 術式防衛	name	5	18	Spell Protection
 中庭休憩	name	5	18	Yard Nap
-学食主導	name	5	18	Meal Plan
+学食主導	name	5	18	Cafeteria Management
 融通	name	8	18	Leeway
 復旧	name	8	18	Repairs
 銀行管理	name	5	18	Bank Management
@@ -1299,7 +1299,7 @@ CHR	effect	10		CHR
 白嬢二型(Rep)	name	1	30	Replica Weiss Fraulein 2
 喜美の鞭	name	1	30	Kimi's Whip
 極東巫女専用服	name	1	30	Far East Shrine Maiden Garb
-極東侍(男)専用甲冑	name	1	30	Far East Samurai Armor M
+極東侍(男)専用甲冑	name	1	30	Men's Far East Samurai Armor
 フランシス・ドレイクの毛皮	name	1	26	Francis Drake's Fur
 シェイクスピア専用服	name	1	30	Shakespeare Garb
 ウオルター専用服	name	1	30	Walter Garb
@@ -1322,7 +1322,7 @@ CHR	effect	10		CHR
 居合い斬り	name	4		Quick-Draw Slash
 ラリアート	name	4		Lariat
 自爆	name	4		Self-Destruct
-四聖「道往き白虎」	name	4		Four Holy Beasts: Michiyuki Byakko
+四聖「道往き白虎」	name	4		Four Sacred Beasts: Michiyuki Byakko
 猛毒ブレス	name	4		Venom Breath
 蹄蹴り	name	4		Hoof Kick
 満腹感	name	4		Full Stomach
@@ -1371,7 +1371,7 @@ CHR	effect	10		CHR
 雷撃系の術式	name	4		Lightning Spell
 爆発系の術式	name	4		Explosion Spell
 咆吼系の術式	name	4		Roar Spell
-勝手に任命	name	1		Surprise Appointment
+勝手に任命	name	1		Appointed, Like It or Not
 水系の術式	name	4		Water Spell
 居眠り	name	4		Dozing Off
 懐柔の術式	name	4		Conciliation Spell
@@ -1422,7 +1422,7 @@ HP回復	name	4		HP Recovery
 道具を使う	name	1		Use Item
 疾風術	name	1		Gale Art
 疾風陣	name	1		Gale Formation
-抗属術	name	1		Resistance Art
+抗属術	name	1		Attribute Resistance Art
 舞空術	name	1		Sky Dance Art
 電光石火	name	1		Lightning Speed
 愚鈍	name	1		Dull Wits
@@ -1447,7 +1447,7 @@ HP回復	name	4		HP Recovery
 物理抵抗無効	name	4		Nullify Physical Resistance
 術式抵抗無効	name	4		Nullify Spell Resistance
 属性抵抗無効	name	4		Nullify Attribute Resistance
-怒濤術	name	1		Torrent Art
+怒濤術	name	1		Raging Torrent Art
 困憊	name	1		Exhaustion
 集団困憊	name	1		Group Exhaustion
 鈍重	name	1		Sluggishness
@@ -1461,7 +1461,7 @@ HP回復	name	4		HP Recovery
 ボケの先	name	4		Funny Man First
 ボケの後	name	4		Funny Man Last
 微塵隠れ	name	4		Vanish Without a Trace
-精霊の加護	name	4		Protection of the Spirits
+精霊の加護	name	4		Spirits' Divine Protection
 隠れ身の術	name	4		Art of Hiding
 若さでアタック	name	4		Attack With Youth
 毒性強化	name	4		Poison Boost
@@ -1514,10 +1514,10 @@ INVの権利が取得！	tail	4		Gains the right to INV!
 術式税	name	4		Spell Tax
 勤労	name	4		Hard Work
 霊属性の武器でなくても、霊属性の敵にダメージを与えられる	tail	4		Can damage Ghost foes without a Ghost weapon
-パーティー全員、全ての２次属性の抵抗値が+10％上昇	tail	1		Raises all party secondary resistances by 10%
-パーティー全員、全ての２次属性の抵抗値が+20％上昇	tail	1		Raises all party secondary resistances by 20%
-パーティー全員、全ての２次属性の抵抗値が+30％上昇	tail	1		Raises all party secondary resistances by 30%
-パーティー全員、全ての２次属性の抵抗値が+50％上昇	tail	1		Raises all party secondary resistances by 50%
+パーティー全員、全ての２次属性の抵抗値が+10％上昇	tail	1		All allies resist all secondary attributes 10% more
+パーティー全員、全ての２次属性の抵抗値が+20％上昇	tail	1		All allies resist all secondary attributes 20% more
+パーティー全員、全ての２次属性の抵抗値が+30％上昇	tail	1		All allies resist all secondary attributes 30% more
+パーティー全員、全ての２次属性の抵抗値が+50％上昇	tail	1		All allies resist all secondary attributes 50% more
 聖術「宮内大臣一座」	name	4		Holy Spell: Lord Chamberlain's Men
 再生	name	4		Renewal
 黒魔術の才能	name	4		Black Magic Talent
@@ -1584,15 +1584,15 @@ Pリーダー変更	name	1		Change Party Leader
 脱出	name	1		Escape
 功徳	name	1		Good Karma
 戦闘回避	name	4		Avoid Combat
-見破術	name	1		Trap Insight Art
+見破術	name	1		Art of Discernment
 解罠術	name	1		Trap Removal Art
-持続性抗属術	name	1		Lasting Resistance Art
+持続性抗属術	name	1		Lasting Attribute Resistance Art
 探知	name	4		Sensing
 ダウジング	name	4		Dowsing
 発掘	name	4		Excavation
 金運	name	4		Money Luck
 生保	name	8		Life Insurance
-特約MAX	name	4		Full Coverage
+特約MAX	name	4		Extra Coverage MAX
 福引き	name	4		Lottery
 伸びしろ	name	2		Room to Grow
 攻撃の戦術	name	4		Attack Tactics

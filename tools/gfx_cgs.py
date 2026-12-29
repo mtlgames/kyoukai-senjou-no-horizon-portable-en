@@ -370,6 +370,83 @@ def BG03_221():
     ]
 
 
+def BG19_154_BG1():
+    white = lambda r, g, b: r > 90
+    return [
+        erase(box(183, 68, 286, 76), white),
+        erase([(4, 24), (52, 47), (52, 56), (4, 33)], white),
+        erase([(419, 47), (471, 23), (471, 33), (419, 57)], white),
+        text('Asama Shrine', (190, 71, 280, 71), 7),
+        text('Asama Shrine', (6, 29, 50, 51), 7),
+        text('Asama Shrine', (420, 53, 470, 28), 7),
+    ]
+
+
+def GGU_154_a():
+    return [
+        erase([(322, 0), (414, 0), (414, 19), (326, 38), (318, 38)], 'all'),
+        text('Asama Shrine', (324, 21, 411, 6), 19, (255, 250, 252), glow=((250, 170, 190), 1.4, 0.6)),
+        erase([(405, 165), (480, 148), (480, 186), (405, 200)], lambda r, g, b: (r > 80) & (b > 90), grow=2),
+        text('YES', [(476, 158), (411, 172), (414, 194), (479, 180)], 21, (250, 250, 250), 'serif',  # seen from behind
+             glow=((200, 210, 240), 2, 0.6)),
+    ]
+
+
+def GGU_176_a():  # the big signs are seen from behind: right to left
+    pale = lambda r, g, b: r > 60
+    glow = ((180, 120, 130), 1.6, 0.6)
+    return [
+        erase([(300, 9), (388, 5), (388, 43), (345, 46), (300, 45)], pale, grow=2),
+        text('Asama Shrine', [(384, 14), (304, 20), (304, 41), (384, 36)], 20, glow=glow),
+        erase([(174, 20), (262, 14), (262, 34), (174, 39)], pale, grow=2),
+        text('White Sand Pedestal', [(257, 20), (178, 24), (178, 36), (257, 32)], 11, edge=(150, 50, 80)),
+        erase([(88, 0), (134, 0), (134, 41), (122, 34), (106, 22)], lambda r, g, b: r > 75, grow=1),
+        text('Asama', [(132, 10), (94, -14), (94, 6), (132, 32)], 17, glow=glow),
+        erase([(35, 28), (97, 66), (97, 75), (35, 38)], lambda r, g, b: r > 100),
+        text('Asama Shrine', (38, 35, 95, 69), 7),
+        erase(box(244, 95, 289, 101), lambda r, g, b: r > 125),
+        text('Asama Sh', (247, 99, 288, 98), 6),  # the rest is behind her hand
+    ]
+
+
+def ev12_166():
+    yellow = (255, 255, 0)
+    return [
+        erase(box(82, 74, 148, 90), 'all', fill=yellow),
+        text('Metabo Rip-Off', (83, 82, 147, 82), 11, BLACK, 'heavy'),
+        erase(box(102, 97, 127, 104), 'all', fill=yellow),
+        text('Ohiroshiki', (102, 101, 127, 101), 6, (70, 70, 0), 'narrow'),
+    ]
+
+
+def ev18_116_02():
+    face = [(222, 0), (360, 0), (364, 72), (338, 172), (208, 152), (214, 60)]
+    at = (207, 77, 361, 97)
+    return [
+        erase(face, 'dark', 5, 4, 21),
+        erase(face, 'light', 5, 4, 21),
+        text('ENGLAND', tuple(v + 1.5 for v in at), 36, (255, 212, 196), 'serif'),
+        text('ENGLAND', at, 36, (186, 74, 62), 'serif'),
+    ]
+
+
+def ev03_bg():
+    ink = dict(color=(50, 50, 56), edge=(245, 248, 255))
+    rows = [(77, 'Release Date:', 'February 28, 2013'), (93, 'Price:', 'First-Run Limited Edition  10,479 yen (tax incl.)'),
+            (109, '', 'Standard Edition  6,279 yen (tax incl.)'), (133, 'Publisher:', 'Kadokawa Games'),
+            (149, 'Planning/Production:', 'ASCII Media Works'), (165, 'Developer:', 'Tenky'),
+            (181, 'Genre:', 'Academy Sengoku RPG')]
+    letters = lambda r, g, b: b < 150  # and their white rims, by grow; the sky's blue is brighter
+    out = [erase(box(13, 38, 212, 59), letters, grow=3),
+           text('Horizon in the Middle of Nowhere', (17, 50, 211, 50), 15, font='serif', **ink),
+           erase(box(28, 66, 294, 192), letters, grow=3)]
+    for y, label, value in rows:
+        for s, x0, x1, align in ((label, 24, 105, 1), (value, 110, 294, 0)):
+            tail = 2 * bool(set(s) & set('gjpqy,'))  # text() fits letters and descenders into h
+            out.append(text(s, (x0, y + tail / 2, x1, y + tail / 2), 8 + tail, align=align, **ink))
+    return out
+
+
 def thumbnail_GGU_999_a(img):
     """Card: replace the upright Japanese on the black half; the upside-down EVENT CG is the original design."""
     big = Image.new('L', (96 * S, 54 * S))
@@ -403,6 +480,13 @@ NOTES = {
     'thumbnail.GGU_999_a': ('MEMORIES', '回想画像'),
     'BG03_221': ('1638 For the repose of the girl Horizon A. All the people of Musashi',
                  '一六三八年 少女ホライゾン・Aの冥福を祈って 武蔵住人一同'),
+    'BG19_154_BG1': ('Asama Shrine', '浅間神社'),
+    'GGU_154_a': ('Asama Shrine / YES', '浅間神社 有り'),
+    'GGU_176_a': ('Asama Shrine / White Sand Pedestal', '浅間神社 白砂代座'),
+    'ev12_166': ('Metabo Rip-Off / Ohiroshiki', '滅多ボリ屋 御広敷家'),
+    'ev18_116_02': ('ENGLAND', '英国'),
+    'ev03.bg': ('Horizon in the Middle of Nowhere PORTABLE: release date, prices, publisher, developer, genre',
+                '境界線上のホライゾン PORTABLE 発売予定日 価格 発売 企画・製作 開発 ジャンル'),
 }
 
 

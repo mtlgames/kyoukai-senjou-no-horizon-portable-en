@@ -25,6 +25,7 @@ NAMES = {'inventory', 'inventory+material', 'skill', 'card', 'card+skill'}
 SKILL = {'下位': 'I', '中位': 'II', '上位': 'III', '最上位': 'IV'}
 GEAR = {'ベース': 'I', '並': 'I', '下位': 'I', '上位': 'II', '最上位': 'III'}
 SILENT = {'デフォルト'}  # a "default gear" remark
+WHOLE = ('真・ツルハシ', '三科・大専用巨大レンチ')  # one name in spite of its dot
 ENEMY = re.compile('モンスター(武器|防具|$)|^[A-Z][01][0-9].+戦闘武器')
 TARGET = {'自': 'Self', '相': 'Foe', '自全': 'All Allies', '相全': 'All Foes'}
 LOG = re.compile(r'("?)%sの「(.+?)」！("?)(?:\\n(.+))?')
@@ -37,6 +38,8 @@ def name(jp, ranks):
     """(base, numeral, other parts). A dot between two katakana words belongs to the word unless a rank follows."""
     ghost = '※霊' in jp
     jp = jp.replace('※デフォルト所持用', '')
+    for whole in WHOLE:
+        jp = jp.replace(whole, whole.replace('・', ''))
     pieces = [p.strip('\u3000 ') for p in KATAKANA.sub('\0', jp.replace('※霊', '')).split('・')]
     flat = []
     for p in pieces:
@@ -192,7 +195,13 @@ def main(argv):
         return 1 if check(names) else 0
     elif mode == 'build':
         t = {(r[1], r[0]): r[4] for r in table() if r[4]}
-        new = {e['id']: make(t) for e, need, make in recipes() if all(p in t for p in need)}
+        new, terms = {}, batches.glossary()
+        for e, need, make in recipes():
+            if all(p in t for p in need) and make(t) != e['en']:
+                if batches.problems(e, make(t), terms):  # these were shortened by hand: `batches.py fix` changes them
+                    print('by hand:', e['id'], e['box'], '|', e['jp'], '|', e['en'], '|', make(t))
+                else:
+                    new[e['id']] = make(t)
         print(len(new), 'lines,', tltext.write(new), 'rows changed')
     return 0
 

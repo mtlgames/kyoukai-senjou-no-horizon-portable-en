@@ -31,14 +31,14 @@ real hardware.
 ## Patch (tools/enginepatch.py, applied by tools/build.py)
 
 - Hook on `0x18ec68`: for a site in `SITES` and an all-ASCII string wider than its cell,
-  `size.x *= max(0.5, cell / width)` (widest line). Centred sites also move right by half of what was saved.
+  `size.x *= max(0.42, cell / width)` (widest line). Centred sites also move right by half of what was saved.
 - `0x1a6ddc` returns `round(width / full cell)`, so centred lists use the real width (at most size / 4 off).
 - Code in `0x1894f4..0x189ad0` (unreferenced functions, no relocation inside). Position independent.
 
 ## Boxes
 
 Longest natural width (size 14, space 7) that the patch fits: `box * 14 / size / scale`. Translators: use
-scale 0.55. 0.5 is the floor; beyond it text overflows.
+scale 0.55; mission titles, item and skill names and styles may go to the floor, 0.42, beyond which text overflows.
 
 "English" = squeezed on the signed English build. "marker" = squeezed or checked with the patch poked into
 the marker image. "site" = draw call identified, squeeze not seen there. "guess" = limit or alignment assumed.
@@ -61,8 +61,8 @@ the marker image. "site" = draw call identified, squeeze not seen there. "guess"
 | name (shop crew tab) | 104 | 10 | `0x1d09c`, x 48 | site |
 | name plate on profile screens | 140 | 14 | `0x841e8` | guess |
 | command | 112 | 14 | `0xedeec` x 30, `0xb0aac` x 30 | site |
-| item list on character screens | 176 | 14 | `0x79dd8`, x 45 | site |
-| card (skill list) | **not covered**: shares the item list's key, so 176 | 14 | `0x79dd8`, x 45 | - |
+| item list on character screens | 176 | 14 | `0x79dd8`, x 45 | SITE_ITEMS |
+| card (skill list, the same call) | 88: the patch reads the open tab from the list object (`0xd14` of the caller's frame, tab at +0xd8, 2 = skills) | 14 | `0x79dd8`, x 45 | SITE_ITEMS |
 | item-action | 80 | 14 | `0x79dd8`, x 244 | English |
 | equipment-heading | 228 | 14 | `0x2a678`, x 189 | site |
 | weapon-type (treated as left aligned) | 40 | 12 | `0x2a678`, x 155 | guess |
@@ -71,8 +71,11 @@ the marker image. "site" = draw call identified, squeeze not seen there. "guess"
 | skill-use (treated as left aligned) | 96 | 12 | `0x20dfc`, x 154 | guess |
 | skill-value (treated as left aligned) | 58 | 12 | `0x20dfc`, x 290 / 406 | guess |
 | prompt | 170 | 14 | `0x5e4e8`, `0x16dfe8`, `0x1422bc`, `0x17ad0` x 4 | site |
-| style | 50 | 14 | `0x84434`, `0x84684` | English |
+| style | 54 | 14 | `0x84434`, `0x84684` | English |
 | personal | 112 | 14 | `0x81834` | English |
+| slot-help (council footer, 3 lines) | 456 | 14 | `0x17ad0`, x 12 | SITE_CREW |
+| crew assignment bonus label | 72 | 14 | `0xb0aac`, x 374 | SITE_CREW |
+| frame name over the crew assignment | 150 | 14 | `0x17ad0`, x 10 | SITE_CREW |
 | ship-type | 144 | 10 | `0x17ad0`, x 304 | site |
 | frame (and the name above it) | 140 | 12 | `0x17ad0`, x 314 | site |
 | label, material, quantity | 170 | 14 | `0xeb91c` | guess (limit) |

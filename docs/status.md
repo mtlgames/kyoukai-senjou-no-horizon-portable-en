@@ -2,20 +2,26 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: nearly done. Run its check in `docs/status.json` and flip `passes` if it exits 0. Its
-  parts each passed on 2026-12-29, but the whole command has not been run in one go: `tools/check.py` got its lint step
-  after its last full run.
-- **Phase 6 passed 2026-12-29:** `python -X utf8 tools/batches.py check` exited 0 (26,233 entries, 0 problems, 62 story
-  chapters, graphics rows). Story chapters went through five codex rounds. 19 chapters carry a `fixed` verdict: the last
-  round's fixes and minor lines were merged and compared old against new in English, not reviewed again.
+- **Phase:** 7. Insert, fit, check: not taken up again after the phase 6 rework of 2026-12-29. Fix the open bug below, then
+  run the check in `docs/status.json`.
+- **Phase 6 passed again 2026-12-29** after the harness review failed it. `tools/batches.py check` now also fails on a
+  batch without a report, on an unruled Critical or Important finding (`tools/review.py gate`; rulings in
+  `docs/review-rulings.tsv`) and on the parts batches. Every story chapter has a codex `ok` on its current text; the last
+  read of the changed chapters used `review.py story --final` (Critical and Important only). `docs/polish.md` is fully
+  ticked; a note kept as it was says why.
+- **Credits:** the ending movie is redrawn in English (`gfx/credits.tsv`, `tools/gfx_credits.py`, `docs/re/graphics.md`) and
+  plays to the end in PPSSPP. Names marked `?` were read from the kanji alone (D15).
 - **Text how-to:** `tools/batches.py` (check, fix, lint, pairs, chapters; text format in `tools/tltext.py`: 4-letter keys,
   identical strings share one entry, the tool wraps by pixel width). A fix is a `key<TAB>English` file for
   `batches.py fix FILE --since none`. Afterwards run `batches.py chapters` and `qa_gate.py init` on the story manifest,
   because a changed chapter loses its verdict. A review note about a *speaker label* must go to the label's own key, never
   to the line's (02MF was overwritten that way once). Briefs in `docs/*-brief.md`, voices in `docs/style-reference.md`.
 - **English build:** `tools/build.py` makes `build/horizon-portable_en.iso` with text, graphics, moved EBOOT strings and the
-  squeeze patch. `tools/disccheck.py`: 3,714 members changed, 0 problems, on the final text. The last smoke run was on an
-  earlier English build; run it again on this one.
+  squeeze patch. The ISO in `build/` has the final text: disc check 0 problems, smoke run passed (2026-12-29). Hub,
+  system, council, shop and inventory screens looked right on the build before the last text changes, except that
+  "Commander" sits tight against its frame on the character screen.
+- **Open bug (phase 7):** in Party Formation > the party's menu, "Change Members" and "Change Turn Order" run past their
+  buttons: the squeeze patch does not cover that menu's draw call.
 - **Squeeze patch** (`tools/enginepatch.py`, `docs/re/textdraw.md`): seen working in PPSSPP on the English build in the hub,
   system, outside, party name, mission label, style, personal and item-action lists. Not seen yet: mission titles, options,
   slot, crew name tab, command, ship-type, frame and skill headings. Not covered: `card`; save screens are drawn by the PSP
@@ -26,8 +32,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   title: use `tools/debug/marker_tour.py tutorial`. The GPU renderer (`--graphics=directx11`) draws nothing; keep the
   default. `docs/visual-qa-brief.md` and `docs/playtester-brief.md` are the skill's templates, copied but not filled in yet.
   Menu shots in `work/qa/menus/` are from an older build and nobody has reviewed them.
-- **Ship slot help** (1C56-1C5S) and about 40 item, skill and unlock descriptions were shortened to fit 2 or 3 lines. Ship
-  skills there use short names (Bank, Trade, Food). Check in phase 8 that players can match them to the full skill names.
+- **Ship slot help** (1C56-1C5S) states the commander-skill rule and lists full skill names, squeezed to 0.55 by the engine
+  patch. Check in phase 8 that it is readable. About 40 item, skill and unlock descriptions are shortened to fit.
 - **Debug tool:** `tools/debug/warp.py` (187/187, notes `docs/re/debug.md`). Gaps for phase 8: game over and credits not
   reached.
 - **Earlier phases:** marker build, extraction and identity build passed (`docs/re/markers.md`, `docs/re/text.md`,

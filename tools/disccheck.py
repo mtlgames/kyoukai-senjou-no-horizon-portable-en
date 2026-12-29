@@ -48,7 +48,7 @@ def main(target):
             changed = {}
             if name.endswith('.DAT') and a.startswith(b'PACK'):
                 leaves(a, b, (name,), changed)
-            elif path == '/PSP_GAME/PARAM.SFO':
+            elif path == '/PSP_GAME/PARAM.SFO' or name in members:
                 changed[name] = a, b
             elif path == '/PSP_GAME/SYSDIR/EBOOT.BIN':
                 import pyeboot

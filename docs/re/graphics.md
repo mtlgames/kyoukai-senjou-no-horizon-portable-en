@@ -12,7 +12,8 @@
   and `DATA04/ssn_01.bco`, `spn_01.bco` (`BCO `, u32 width, height, 16-byte header, 16 RGBA entries, then linear 4bpp,
   low nibble first; matches the GIM mask to 4/255 on average). Which the game loads is unverified: redraw both.
 - **TEM** (DATA06, dialogue portraits, holds TIM2): character art, no text seen (not decoded; phase-8 tour confirms).
-- **PMF** movies (DATA09/10): not surveyed for burned-in text yet; check the opening in phase 8.
+- **PMF** movies: DATA09 is the opening (89.7 s). A look at one frame a second shows only the game logo, which already has
+  its English line. DATA10 is the ending (6,730 frames at 29.97 fps) with the credits, see Credits below.
 
 ## Pipeline
 
@@ -77,7 +78,7 @@ or archives are found and written by `members` (one row per distinct texture).
 | `DATA05/ev04.psb:bg` | battle screen: 物理防御, 射撃・弓 | tutorial |
 | `DATA05/ev05.psb:bg` | ここが０になったらミッション失敗！ (and battle plates) | tutorial |
 | `DATA05/ev06.psb:bg` | ここが１０になる前にカタをつけよう！ (and battle plates) | tutorial |
-| `DATA05/ev03.psb:bg` | release advert: date, price, publisher | keep (trial-version advert; unused in retail is unverified) |
+| `DATA05/ev03.psb:bg` | release advert: title, date, prices, publisher, developer, genre | redraw (whether the retail game shows it is unknown) |
 
 ### Event-card text
 
@@ -119,12 +120,27 @@ illegible and stay.
 | `DATA05/ev10_356.gim` | none readable (video frames) | keep (no text) |
 | `DATA05/GGU_185_a.gim` | tilted, blurred panel | keep (illegible) |
 | `DATA05/BG22_098.gim` | pencil map notes | keep (illegible) |
-| `DATA05/BG19_154_BG1.gim` `DATA05/GGU_154_a.gim` `DATA05/GGU_176_a.gim` `DATA05/ev12_166.gim` | 浅間神社, 多摩, shop and street signs | keep (scenery) |
+| `DATA05/BG19_154_BG1.gim` `DATA05/GGU_154_a.gim` `DATA05/GGU_176_a.gim` `DATA05/ev12_166.gim` | 浅間神社, 有り, 白砂代座, 滅多ボリ屋 on signs; those seen from behind stay mirrored | redraw |
 | `DATA05/GGU_208_a.gim` `DATA05/GGU_210_a.gim` | title logo | keep (D9) |
-| `DATA05/ev18_116_02.gim` | 英国 on a seal | keep (scenery, D10) |
+| `DATA05/ev18_116_02.gim` | 英国 on a seal | redraw |
 
 Already English, not rows: `side_bn.psb` (place, time and name banners; DATA04 and DATA05), `mission_eff_*`
 (COMPLETE/FAILED/RESULT), `damage.gim`, `maincmd.psb` UI_main and ship, `skill_plt.gim`, `logo2`-`logo5`,
 `DATA01/savedata_*.png` (title logo, SAVE DATA / SYSTEM DATA).
 Checked and textless: DATA03 effect PSBs and `TURN.psb`, weapon PSBs and icons, `emblem.gim`, `missionBG_*`,
 `gin.gim` aside `external.pak`.
+
+## Credits (DATA10.DAT)
+
+`gfx/credits.tsv` holds all 253 roll lines and the 4 lines of the closing card; `tools/gfx_credits.py` draws them and
+`tools/pmf.py` (from the magna-carta project) swaps the video stream inside the untouched container: same frames, keyframes
+and frame sizes. `tools/build.py` encodes the movie itself when it is missing or stale (a few minutes, needs ffmpeg).
+
+- Three scrolls on black: cast (right half, frames 225-2165), staff (left half, to 4290), sound to publisher (right half, to
+  6195). A line at strip row y shows in frame i at `y - speed * (i - first)`; speeds 1.518125, 1.430625 and 1.84375 px a
+  frame, measured by matching frames 100 apart. The card fades in and out over frames 6549-6700.
+- Names: cast by their usual published names, characters by `glossary.md`. A `?` in the last column marks a staff or company
+  name read from the kanji alone, because no published romanization turned up. Correct them there and rebuild. Codex
+  checked the whole table against published credits and company sites on 2026-12-29 (23 corrections).
+- Plays to the end in PPSSPP and returns to the title (2026-12-29): a throwaway ISO with the ending in the slot of the
+  opening, `iso9660.patch(ISO, out, {'/PSP_GAME/USRDIR/DATA09.DAT': <the movie>})`, shows it from a cold boot.

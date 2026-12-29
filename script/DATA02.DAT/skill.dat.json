@@ -327,7 +327,7 @@
     1080
    ],
    "jp": "石つぶて・下位",
-   "en": "Pelting I",
+   "en": "Stone Volley I",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -341,7 +341,7 @@
     1452
    ],
    "jp": "石つぶて",
-   "en": "Pelting",
+   "en": "Stone Volley",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -387,7 +387,7 @@
     1264
    ],
    "jp": "石つぶて・上位",
-   "en": "Pelting III",
+   "en": "Stone Volley III",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -399,7 +399,7 @@
     1448
    ],
    "jp": "石つぶて・最上位",
-   "en": "Pelting IV",
+   "en": "Stone Volley IV",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -689,7 +689,7 @@
     3112
    ],
    "jp": "物理ATKスキル。1戦闘中1回限定。倍効果の\\n重撃と威力は超でかいが、回避の場合外れる。術式防御時、効果増大",
-   "en": "Physical ATK, once per battle. Twice Hard Hit.\\nMisses if evaded. Strong on Spell Defense.",
+   "en": "Physical ATK, once per combat. 2x Hard Hit.\\nMisses if evaded. Stronger vs. Spell Defense.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -701,7 +701,7 @@
     2756
    ],
    "jp": "物理攻撃。攻撃力最大値[自]「+80」。回避時失敗。攻撃力[自]「+80」(術式防御)。",
-   "en": "Physical Attack. Max Attack (Self): +80.\\nEvadable. Attack (Self): +80 (Spell Defense).",
+   "en": "Physical Attack. Max Attack (Self): +80. Fails if\\nevaded. Attack (Self): +80 (Spell Defense).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -755,7 +755,7 @@
     2940
    ],
    "jp": "物理攻撃。攻撃力最大値[自]「+160」。回避時失敗。攻撃力[自]「+80」(術式防御)。",
-   "en": "Physical Attack. Max Attack (Self): +160.\\nEvadable. Attack (Self): +80 (Spell Defense).",
+   "en": "Physical Attack. Max Attack (Self): +160. Fails\\nif evaded. Attack (Self): +80 (Spell Defense).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -779,7 +779,7 @@
     3124
    ],
    "jp": "物理攻撃。攻撃力最大値[自]「+240」。回避時失敗。攻撃力[自]「+80」(術式防御)。",
-   "en": "Physical Attack. Max Attack (Self): +240.\\nEvadable. Attack (Self): +80 (Spell Defense).",
+   "en": "Physical Attack. Max Attack (Self): +240. Fails\\nif evaded. Attack (Self): +80 (Spell Defense).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -3219,7 +3219,7 @@
     13796
    ],
    "jp": "物理攻撃。状態異常付与デス[相]。抵抗値デス[相]「必殺」。",
-   "en": "Physical Attack. Inflict Death (Foe). Death\\nResist (Foe): Certain Kill.",
+   "en": "Physical Attack. Inflict Death (Foe). Death\\nResist (Foe): Cannot Resist.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4138,7 +4138,7 @@
     17092
    ],
    "jp": "超噛砕",
-   "en": "Big Crush",
+   "en": "Super Crush",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4222,7 +4222,7 @@
     17644
    ],
    "jp": "烈火突",
-   "en": "Fire Stab",
+   "en": "Blazing Thrust",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4508,7 +4508,7 @@
     17824
    ],
    "jp": "銀鎖攻撃・下位",
-   "en": "Chain Hit I",
+   "en": "Silver Chains Hit I",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4522,7 +4522,7 @@
     18196
    ],
    "jp": "銀鎖攻撃",
-   "en": "Chain Hit",
+   "en": "Silver Chains Hit",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4558,7 +4558,7 @@
     18008
    ],
    "jp": "銀鎖攻撃・上位",
-   "en": "Chain Hit III",
+   "en": "Silver Chains Hit III",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4570,7 +4570,7 @@
     18192
    ],
    "jp": "銀鎖攻撃・最上位",
-   "en": "Chain Hit IV",
+   "en": "Silver Chains Hit IV",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4596,7 +4596,7 @@
     18748
    ],
    "jp": "銀鎖ＳＰ",
-   "en": "Chain SP",
+   "en": "Silver Chains SP",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4702,7 +4702,7 @@
     18928
    ],
    "jp": "銀鎖ロイヤルスペシャル・下位",
-   "en": "Silver Royal Special I",
+   "en": "Silver Chains Royal Special I",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4716,7 +4716,7 @@
     19300
    ],
    "jp": "銀鎖ＲＳＰ",
-   "en": "Royal SP",
+   "en": "Silver Chains RSP",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4774,7 +4774,7 @@
     19112
    ],
    "jp": "銀鎖ロイヤルスペシャル・上位",
-   "en": "Silver Royal Special III",
+   "en": "Silver Chains Royal Special III",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4798,7 +4798,7 @@
     19296
    ],
    "jp": "銀鎖ロイヤルスペシャル・最上位",
-   "en": "Silver Royal Special IV",
+   "en": "Silver Chains Royal Special IV",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -5276,7 +5276,7 @@
     20604
    ],
    "jp": "物理攻撃。HP[相]「=90%」。状態異常付与姿勢制御・防御[自]。抵抗値姿勢制御・防御[自]「=0」。",
-   "en": "Physical Attack. HP (Foe): =90%. Inflict Stance\\n(Defense) (Self), Resist: =0.",
+   "en": "Physical Attack. HP (Foe): =90%. Self: Stance\\n(Defense), Stance (Defense) Resist =0.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -5330,7 +5330,7 @@
     20788
    ],
    "jp": "物理攻撃。HP[相]「=80%」。状態異常付与姿勢制御・防御[自]。抵抗値姿勢制御・防御[自]「=0」。",
-   "en": "Physical Attack. HP (Foe): =80%. Inflict Stance\\n(Defense) (Self), Resist: =0.",
+   "en": "Physical Attack. HP (Foe): =80%. Self: Stance\\n(Defense), Stance (Defense) Resist =0.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -5354,7 +5354,7 @@
     20972
    ],
    "jp": "物理攻撃。HP[相]「=70%」。状態異常付与姿勢制御・防御[自]。抵抗値姿勢制御・防御[自]「=0」。",
-   "en": "Physical Attack. HP (Foe): =70%. Inflict Stance\\n(Defense) (Self), Resist: =0.",
+   "en": "Physical Attack. HP (Foe): =70%. Self: Stance\\n(Defense), Stance (Defense) Resist =0.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6306,7 +6306,7 @@
     21136
    ],
    "jp": "水平打撃・下位",
-   "en": "Flat Blow I",
+   "en": "Horizontal Strike I",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6320,7 +6320,7 @@
     21508
    ],
    "jp": "水平打撃",
-   "en": "Flat Blow",
+   "en": "Horizontal Strike",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6388,7 +6388,7 @@
     21320
    ],
    "jp": "水平打撃・上位",
-   "en": "Flat Blow III",
+   "en": "Horizontal Strike III",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6412,7 +6412,7 @@
     21504
    ],
    "jp": "水平打撃・最上位",
-   "en": "Flat Blow IV",
+   "en": "Horizontal Strike IV",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7378,7 +7378,7 @@
     25368
    ],
    "jp": "押しの一手・下位",
-   "en": "All Push I",
+   "en": "Keep Pressing I",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7392,7 +7392,7 @@
     25740
    ],
    "jp": "押し一手",
-   "en": "All Push",
+   "en": "Keep Pressing",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7460,7 +7460,7 @@
     25552
    ],
    "jp": "押しの一手・上位",
-   "en": "All Push III",
+   "en": "Keep Pressing III",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7484,7 +7484,7 @@
     25736
    ],
    "jp": "押しの一手・最上位",
-   "en": "All Push IV",
+   "en": "Keep Pressing IV",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7835,7 +7835,7 @@
     27024
    ],
    "jp": "射撃(銃)・下位",
-   "en": "Shoot (Gun) I",
+   "en": "Shoot (Firearm) I",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7849,7 +7849,7 @@
     27396
    ],
    "jp": "射撃・銃",
-   "en": "Shoot (Gun)",
+   "en": "Shoot (Firearm)",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7895,7 +7895,7 @@
     27208
    ],
    "jp": "射撃(銃)・上位",
-   "en": "Shoot (Gun) III",
+   "en": "Shoot (Firearm) III",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7907,7 +7907,7 @@
     27392
    ],
    "jp": "射撃(銃)・最上位",
-   "en": "Shoot (Gun) IV",
+   "en": "Shoot (Firearm) IV",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -8879,7 +8879,7 @@
     28680
    ],
    "jp": "神奏術「幾重言葉」",
-   "en": "Invocation: Many Words",
+   "en": "Invocation: Layered Words",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -8891,7 +8891,7 @@
     28684
    ],
    "jp": "幾重言葉",
-   "en": "Words",
+   "en": "Layered Words",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -8915,7 +8915,7 @@
     28700
    ],
    "jp": "術式攻撃。一斉系。INT[自]「+3」。WIS[自]「+3」。状態異常付与姿勢制御・防御[自全]。抵抗値姿勢制御・防御[自全]「=0」。",
-   "en": "Spell Attack. Simultaneous-Type. INT/WIS\\n(Self): +3. Stance (Defense) and Resist =0 (All).",
+   "en": "Simultaneous Spell Attack. INT, WIS (Self): +3.\\nAllies: Stance (Defense) and its Resist =0.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -9221,7 +9221,7 @@
     29240
    ],
    "jp": "術式ATKスキル。相手の攻撃回数、攻撃力\\nの最大値を50％にする。交渉時「脱力」が抵抗値無視で掛かる",
-   "en": "Spell ATK skill. Halves the foe's Attack and\\nattack counts. 'Weakness' always lands in talks.",
+   "en": "Spell ATK. Halves foe's max Attack, max hits.\\nNegotiation: inflicts Weakness past resistance.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -9235,7 +9235,7 @@
     29252
    ],
    "jp": "術式攻撃。攻撃力最大値[相]「=50%」。攻撃回数最大値[相]「=50%」。状態異常付与脱力[相](交渉)。抵抗値脱力[相]「-100%」(交渉)。",
-   "en": "Spell Attack. Max Attack, Max Attack Count\\n(Foe): =50%. Weakness (Foe) (Negotiation).",
+   "en": "Spell Attack. Max Attack/Count (Foe): =50%.\\nNegotiation: Weakness, resist -100% (Foe).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -9343,7 +9343,7 @@
     30356
    ],
    "jp": "術式攻撃。状態異常付与石化[相]。抵抗値石化[相]「必殺」。",
-   "en": "Spell Attack. Inflict Petrification (Foe).\\nPetrification Resist (Foe): Certain Kill.",
+   "en": "Spell Attack. Inflict Petrification (Foe).\\nPetrification Resist (Foe): Cannot Resist.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10553,7 +10553,7 @@
     34200
    ],
    "jp": "聖術「炎の消える魔球」・下位",
-   "en": "Holy Spell: Vanishing Fireball I",
+   "en": "Holy Spell: Flaming Vanishing Pitch I",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10567,7 +10567,7 @@
     34572
    ],
    "jp": "魔球",
-   "en": "Fireball",
+   "en": "Magic Pitch",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10617,7 +10617,7 @@
     34384
    ],
    "jp": "聖術「炎の消える魔球」・上位",
-   "en": "Holy Spell: Vanishing Fireball III",
+   "en": "Holy Spell: Flaming Vanishing Pitch III",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10629,7 +10629,7 @@
     34568
    ],
    "jp": "聖術「炎の消える魔球」・最上位",
-   "en": "Holy Spell: Vanishing Fireball IV",
+   "en": "Holy Spell: Flaming Vanishing Pitch IV",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -15479,7 +15479,7 @@
     45244
    ],
    "jp": "精霊術",
-   "en": "Spirit",
+   "en": "Spirit Spell",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -15526,7 +15526,7 @@
     45428
    ],
    "jp": "貧乳回避",
-   "en": "Too Flat",
+   "en": "Too Flat to Hit",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -17621,7 +17621,7 @@
     49476
    ],
    "jp": "レンジ戻し",
-   "en": "Re-Range",
+   "en": "Reset Range",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -17877,7 +17877,7 @@
     49656
    ],
    "jp": "黒い祝福・下位",
-   "en": "Dark Rite I",
+   "en": "Dark Blessing I",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -17891,7 +17891,7 @@
     50028
    ],
    "jp": "黒い祝福",
-   "en": "Dark Rite",
+   "en": "Dark Blessing",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -17985,7 +17985,7 @@
     49840
    ],
    "jp": "黒い祝福・上位",
-   "en": "Dark Rite III",
+   "en": "Dark Blessing III",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -17997,7 +17997,7 @@
     50024
    ],
    "jp": "黒い祝福・最上位",
-   "en": "Dark Rite IV",
+   "en": "Dark Blessing IV",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -18155,7 +18155,7 @@
     51132
    ],
    "jp": "防変更・術",
-   "en": "Defense (Spell)",
+   "en": "Defense Change (Spell)",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -18243,7 +18243,7 @@
     51312
    ],
    "jp": "抵抗値上昇・下位",
-   "en": "Resist Up I",
+   "en": "Resistance Up I",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -18257,7 +18257,7 @@
     51684
    ],
    "jp": "抵抗値上昇",
-   "en": "Resist Up",
+   "en": "Resistance Up",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -18353,7 +18353,7 @@
     51496
    ],
    "jp": "抵抗値上昇・上位",
-   "en": "Resist Up III",
+   "en": "Resistance Up III",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -18365,7 +18365,7 @@
     51680
    ],
    "jp": "抵抗値上昇・最上位",
-   "en": "Resist Up IV",
+   "en": "Resistance Up IV",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -18947,7 +18947,7 @@
     52052
    ],
    "jp": "反射結界",
-   "en": "Reflect",
+   "en": "Reflective Ward",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -20116,7 +20116,7 @@
     52236
    ],
    "jp": "怒濤陣",
-   "en": "Torrent",
+   "en": "Torrent Formation",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -20256,7 +20256,7 @@
     52420
    ],
    "jp": "ローテ前進",
-   "en": "Roll On",
+   "en": "Rotate Forward",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -20304,7 +20304,7 @@
     52604
    ],
    "jp": "ローテ後退",
-   "en": "Roll Back",
+   "en": "Rotate Back",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -23203,7 +23203,7 @@
     57020
    ],
    "jp": "踊り成仏",
-   "en": "Nirvana",
+   "en": "Nirvana Dance",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -23871,7 +23871,7 @@
     57200
    ],
    "jp": "物理変換・下位",
-   "en": "Physical I",
+   "en": "Physical Shift I",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -23885,7 +23885,7 @@
     57572
    ],
    "jp": "物理変換",
-   "en": "Physical",
+   "en": "Physical Shift",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -23959,7 +23959,7 @@
     57384
    ],
    "jp": "物理変換・上位",
-   "en": "Physical III",
+   "en": "Physical Shift III",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -23971,7 +23971,7 @@
     57568
    ],
    "jp": "物理変換・最上位",
-   "en": "Physical IV",
+   "en": "Physical Shift IV",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26005,7 +26005,7 @@
     61432
    ],
    "jp": "物攻精進・下位",
-   "en": "Physical ATK Training I",
+   "en": "Physical Attack+ I",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26025,7 +26025,7 @@
     62540
    ],
    "jp": "物攻精進",
-   "en": "Physical ATK Training",
+   "en": "Physical Attack+",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26065,7 +26065,7 @@
     62556
    ],
    "jp": "特殊技能。物理攻撃力[自]「物攻精進」。",
-   "en": "Special Skill. Physical Attack (Self):\\nPhysical ATK Training.",
+   "en": "Special Skill. Physical Attack (Self):\\nPhysical Attack Training.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26085,7 +26085,7 @@
     62560
    ],
    "jp": "物理攻撃力[自]「物攻精進」。",
-   "en": "Physical Attack (Self): Physical ATK Training.",
+   "en": "Physical Attack (Self): Physical Attack Training.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26099,7 +26099,7 @@
     61984
    ],
    "jp": "物攻精進・上位",
-   "en": "Physical ATK Training III",
+   "en": "Physical Attack+ III",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26113,7 +26113,7 @@
     62536
    ],
    "jp": "物攻精進・最上位",
-   "en": "Physical ATK Training IV",
+   "en": "Physical Attack+ IV",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26127,7 +26127,7 @@
     63088
    ],
    "jp": "術攻精進・下位",
-   "en": "Spell ATK Training I",
+   "en": "Spell Attack+ I",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26147,7 +26147,7 @@
     64196
    ],
    "jp": "術攻精進",
-   "en": "Spell ATK Training",
+   "en": "Spell Attack+",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26187,7 +26187,7 @@
     64212
    ],
    "jp": "特殊技能。術式攻撃力[自]「術攻精進」。",
-   "en": "Special Skill. Spell Attack (Self):\\nSpell ATK Training.",
+   "en": "Special Skill. Spell Attack (Self):\\nSpell Attack Training.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26207,7 +26207,7 @@
     64216
    ],
    "jp": "術式攻撃力[自]「術攻精進」。",
-   "en": "Spell Attack (Self): Spell ATK Training.",
+   "en": "Spell Attack (Self): Spell Attack Training.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26221,7 +26221,7 @@
     63640
    ],
    "jp": "術攻精進・上位",
-   "en": "Spell ATK Training III",
+   "en": "Spell Attack+ III",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26235,7 +26235,7 @@
     64192
    ],
    "jp": "術攻精進・最上位",
-   "en": "Spell ATK Training IV",
+   "en": "Spell Attack+ IV",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26248,7 +26248,7 @@
     64560
    ],
    "jp": "交攻精進・下位",
-   "en": "Talk ATK Training I",
+   "en": "Negotiation Attack+ I",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26265,7 +26265,7 @@
     65300
    ],
    "jp": "交攻精進",
-   "en": "Talk ATK Training",
+   "en": "Negotiation Attack+",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26299,7 +26299,7 @@
     65316
    ],
    "jp": "特殊技能。交渉攻撃力[自]「交攻精進」。",
-   "en": "Special Skill. Negotiation Attack (Self):\\nTalk ATK Training.",
+   "en": "Special Skill. Negotiation Attack (Self):\\nNegotiation Attack Training.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26316,7 +26316,7 @@
     65320
    ],
    "jp": "交渉攻撃力[自]「交攻精進」。",
-   "en": "Negotiation Attack (Self): Talk ATK Training.",
+   "en": "Negotiation Attack (Self):\\nNegotiation Attack Training.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26329,7 +26329,7 @@
     64928
    ],
    "jp": "交攻精進・上位",
-   "en": "Talk ATK Training III",
+   "en": "Negotiation Attack+ III",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26342,7 +26342,7 @@
     65296
    ],
    "jp": "交攻精進・最上位",
-   "en": "Talk ATK Training IV",
+   "en": "Negotiation Attack+ IV",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26355,7 +26355,7 @@
     65664
    ],
    "jp": "物防精進・下位",
-   "en": "Physical DEF Training I",
+   "en": "Physical Defense+ I",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26372,7 +26372,7 @@
     66404
    ],
    "jp": "物防精進",
-   "en": "Physical DEF Training",
+   "en": "Physical Defense+",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26406,7 +26406,7 @@
     66420
    ],
    "jp": "特殊技能。物理防御力[自]「物防精進」。",
-   "en": "Special Skill. Physical Defense (Self):\\nPhysical DEF Training.",
+   "en": "Special Skill. Physical Defense (Self): Physical\\nDefense Training.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26423,7 +26423,7 @@
     66424
    ],
    "jp": "物理防御力[自]「物防精進」。",
-   "en": "Physical Defense (Self): Physical DEF Training.",
+   "en": "Physical Defense (Self): Physical\\nDefense Training.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26436,7 +26436,7 @@
     66032
    ],
    "jp": "物防精進・上位",
-   "en": "Physical DEF Training III",
+   "en": "Physical Defense+ III",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26449,7 +26449,7 @@
     66400
    ],
    "jp": "物防精進・最上位",
-   "en": "Physical DEF Training IV",
+   "en": "Physical Defense+ IV",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26462,7 +26462,7 @@
     66768
    ],
    "jp": "術防精進・下位",
-   "en": "Spell DEF Training I",
+   "en": "Spell Defense+ I",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26479,7 +26479,7 @@
     67508
    ],
    "jp": "術防精進",
-   "en": "Spell DEF Training",
+   "en": "Spell Defense+",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26513,7 +26513,7 @@
     67524
    ],
    "jp": "特殊技能。術式防御力[自]「術防精進」。",
-   "en": "Special Skill. Spell Defense (Self):\\nSpell DEF Training.",
+   "en": "Special Skill. Spell Defense (Self): Spell\\nDefense Training.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26530,7 +26530,7 @@
     67528
    ],
    "jp": "術式防御力[自]「術防精進」。",
-   "en": "Spell Defense (Self): Spell DEF Training.",
+   "en": "Spell Defense (Self): Spell Defense Training.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26543,7 +26543,7 @@
     67136
    ],
    "jp": "術防精進・上位",
-   "en": "Spell DEF Training III",
+   "en": "Spell Defense+ III",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26556,7 +26556,7 @@
     67504
    ],
    "jp": "術防精進・最上位",
-   "en": "Spell DEF Training IV",
+   "en": "Spell Defense+ IV",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26619,7 +26619,7 @@
     67692
    ],
    "jp": "石化不可",
-   "en": "Petrify Immunity",
+   "en": "Petrification Immunity",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26667,7 +26667,7 @@
     67872
    ],
    "jp": "交防精進・下位",
-   "en": "Talk DEF Training I",
+   "en": "Negotiation Defense+ I",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26681,7 +26681,7 @@
     68244
    ],
    "jp": "交防精進",
-   "en": "Talk DEF Training",
+   "en": "Negotiation Defense+",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26709,7 +26709,7 @@
     68260
    ],
    "jp": "特殊技能。交渉防御力[自]「交防精進」。",
-   "en": "Special Skill. Negotiation Defense (Self):\\nTalk DEF Training.",
+   "en": "Special Skill. Negotiation Defense (Self):\\nNegotiation Defense Training.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26723,7 +26723,7 @@
     68264
    ],
    "jp": "交渉防御力[自]「交防精進」。",
-   "en": "Negotiation Defense (Self): Talk DEF Training.",
+   "en": "Negotiation Defense (Self): Negotiation\\nDefense Training.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26765,7 +26765,7 @@
     68056
    ],
    "jp": "交防精進・上位",
-   "en": "Talk DEF Training III",
+   "en": "Negotiation Defense+ III",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -26777,7 +26777,7 @@
     68240
    ],
    "jp": "交防精進・最上位",
-   "en": "Talk DEF Training IV",
+   "en": "Negotiation Defense+ IV",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27873,7 +27873,7 @@
     71188
    ],
    "jp": "戦不不可",
-   "en": "KO Proof",
+   "en": "Knockout Immunity",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -28349,7 +28349,7 @@
     71736
    ],
    "jp": "全二次属性不可",
-   "en": "Status Ailment Immunity",
+   "en": "Secondary Attribute Immunity",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -28361,7 +28361,7 @@
     71740
    ],
    "jp": "全属不可",
-   "en": "Immunity",
+   "en": "Secondary Immunity",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33072,7 +33072,7 @@
     72660
    ],
    "jp": "罠解＋",
-   "en": "Disarm+",
+   "en": "Disarm Trap+",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -33150,7 +33150,7 @@
     72844
    ],
    "jp": "罠解",
-   "en": "Disarm",
+   "en": "Disarm Trap",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37719,7 +37719,7 @@
     82596
    ],
    "jp": "鋼の壁",
-   "en": "Iron Wall",
+   "en": "Steel Wall",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39162,7 +39162,7 @@
     84252
    ],
    "jp": "倉庫管理",
-   "en": "Warehousing",
+   "en": "Warehouse Management",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -39340,7 +39340,7 @@
     84636
    ],
    "jp": "戦闘フレーム時の左右二番艦に配置する事により、戦闘ミッション時の最大HPを、『武蔵ルール』に則り下げられる。",
-   "en": "Combat Frame, 2nd side ship: raises maximum HP\\non combat missions by the 'Musashi Rules'.",
+   "en": "Combat Frame, 2nd side ship: lowers maximum\\nHP in combat missions per 'Musashi Rules'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -40087,7 +40087,7 @@
     86460
    ],
    "jp": "学食主導",
-   "en": "Meal Plan",
+   "en": "Cafeteria Management",
    "max": null,
    "box": "skill",
    "status": "todo",

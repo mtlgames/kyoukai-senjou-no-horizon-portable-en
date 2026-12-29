@@ -12,12 +12,14 @@ NAME is a row name, a texture id or a group of gfx/rows.tsv. Texture ids, relati
   DATA04/ssn_01.bco           4-bit plate copy, palette alpha as grey
 """
 import csv
+import os
 import re
 import struct
 import sys
 from functools import lru_cache
 from pathlib import Path
 
+import numpy as np
 from PIL import Image
 
 from skill import SCRIPTS
@@ -36,6 +38,18 @@ ROWS = ROOT / 'gfx/rows.tsv'
 @lru_cache(maxsize=64)
 def read(rel):
     return (UNPACKED / rel).read_bytes()
+
+
+def nearest(pal, old, new):
+    """{changed colour: palette index}: the skill's gim._nearest, all colours of a picture at once."""
+    a, b = (np.frombuffer(x, np.uint8).reshape(-1, 4) for x in (old, new))
+    colours, p, out = np.unique(b[(a != b).any(1)], axis=0), np.array(pal, float), {}
+    for n in range(0, len(colours), 4096):
+        part = colours[n:n + 4096]
+        c = part.astype(float)[:, None]
+        far = (c[..., 3] + p[:, 3]) / 510 * ((c[..., :3] - p[:, :3]) ** 2).sum(2) + 3 * (c[..., 3] - p[:, 3]) ** 2
+        out.update(zip(map(tuple, part.tolist()), far.argmin(1).tolist()))
+    return out
 
 
 class Tex:
@@ -66,8 +80,9 @@ class Tex:
 
     def encode(self, new, into=None):
         """-> file bytes showing `new` (w*h RGBA). Only pixels that differ from the original get a new index."""
-        old, lin, cache = self.rgba(), self.linear(), {}
+        old, lin = self.rgba(), self.linear()
         assert len(new) == len(old), 'size differs from the original'
+        cache = nearest(self.pal, old, new) if self.bits != 32 else {}
         for i in range(self.w * self.h):
             px = new[4 * i:4 * i + 4]
             if px == old[4 * i:4 * i + 4]:
@@ -76,7 +91,7 @@ class Tex:
             if self.bits == 32:
                 lin[y * self.pitch + 4 * x:y * self.pitch + 4 * x + 4] = px
                 continue
-            v = gim._nearest(self.pal, tuple(px), cache)
+            v = cache[tuple(px)]
             if self.bits == 8:
                 at = y * self.pitch + x
                 lin[at] = lin[at] & ~self.mask & 255 | v
@@ -165,8 +180,18 @@ def rects(row):
     return out
 
 
-def files(suffix):
-    return [p for p in UNPACKED.rglob('*' + suffix) if p.is_file()]
+@lru_cache(maxsize=1)
+def files():
+    """[(path, size)] of every unpacked file. A directory listing holds the sizes; 60,000 stat calls take 12 s."""
+    out, todo = [], [UNPACKED]
+    while todo:
+        with os.scandir(todo.pop()) as found:
+            for e in found:
+                if e.is_dir():
+                    todo.append(e.path)
+                else:
+                    out.append((Path(e.path), e.stat().st_size))
+    return out
 
 
 def copies(tids):
@@ -175,21 +200,22 @@ def copies(tids):
     out = {tid: [] for tid in tids}
     for suffix in sorted({Path(t.partition(':')[0]).suffix for t in tids}):
         mine = [t for t in tids if t.partition(':')[0].endswith(suffix)]
-        sizes = {len(load(t).data) for t in mine}
-        for p in files(suffix):
-            rel = p.relative_to(UNPACKED).as_posix()
+        stored = {t: load(t).data for t in mine}
+        sizes = {len(data) for data in stored.values()}
+        for p, size in files():
+            if p.suffix != suffix or suffix != '.psb' and size not in sizes:
+                continue
+            rel, data = p.relative_to(UNPACKED).as_posix(), p.read_bytes()
             if suffix == '.psb':
-                data = p.read_bytes()
                 near = [t for t in mine if want[t][3] in data]
                 if near:
                     for name, tex in psb_textures(data).items():
                         for t in near:
                             if tex.key() == want[t]:
                                 out[t].append(rel + ':' + name)
-            elif p.stat().st_size in sizes:  # GIM/BCO copies are identical files
-                data = p.read_bytes()
+            else:  # GIM/BCO copies are identical files
                 for t in mine:
-                    if data == load(t).data:
+                    if data == stored[t]:
                         out[t].append(rel + t[len(t.partition(':')[0]):])
     return out
 
@@ -211,7 +237,8 @@ def members():
             assert written.setdefault(other, new) == new, 'two different PNGs for one texture: ' + other
             # offsets are those of the untouched file; pixels are written into the accumulated one
             out[rel] = load(other).encode(new, into=out.get(rel))
-    return {member_path(rel): data for rel, data in out.items()}
+    import gfx_credits  # it reads the disc through build.py, which imports this module
+    return {**{member_path(rel): data for rel, data in out.items()}, 'DATA10.DAT': gfx_credits.movie()}
 
 
 def survey():

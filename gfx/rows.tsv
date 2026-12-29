@@ -80,7 +80,7 @@ ev02.bg	tutorial	done	DATA05/ev02.psb:bg	gfx/out/tutorial/ev02.bg.png
 ev04.bg	tutorial	done	DATA05/ev04.psb:bg	gfx/out/tutorial/ev04.bg.png
 ev05.bg	tutorial	done	DATA05/ev05.psb:bg	gfx/out/tutorial/ev05.bg.png
 ev06.bg	tutorial	done	DATA05/ev06.psb:bg	gfx/out/tutorial/ev06.bg.png
-ev03.bg	tutorial	kept: trial-version advert; unused in retail is unverified	DATA05/ev03.psb:bg	gfx/out/tutorial/ev03.bg.png
+ev03.bg	cgs	done	DATA05/ev03.psb:bg	gfx/out/cgs/ev03.bg.png
 eventcard.eventcard_door.event_font	events	done	DATA04/eventcard.pak.d/eventcard_door.psb:event_font	gfx/out/events/eventcard.eventcard_door.event_font.png
 eventcard.eventcard_drop.event_font_01	events	done	DATA04/eventcard.pak.d/eventcard_drop.psb:event_font_01	gfx/out/events/eventcard.eventcard_drop.event_font_01.png
 eventcard.eventcard_force.event_font	events	done	DATA04/eventcard.pak.d/eventcard_force.psb:event_font	gfx/out/events/eventcard.eventcard_force.event_font.png
@@ -109,10 +109,10 @@ BG09_108	cgs	kept: decorative	DATA05/BG09_108.gim	gfx/out/cgs/BG09_108.png
 ev10_356	cgs	kept: no text	DATA05/ev10_356.gim	gfx/out/cgs/ev10_356.png
 GGU_185_a	cgs	kept: illegible	DATA05/GGU_185_a.gim	gfx/out/cgs/GGU_185_a.png
 BG22_098	cgs	kept: illegible	DATA05/BG22_098.gim	gfx/out/cgs/BG22_098.png
-BG19_154_BG1	cgs	kept: scenery	DATA05/BG19_154_BG1.gim	gfx/out/cgs/BG19_154_BG1.png
-GGU_154_a	cgs	kept: scenery	DATA05/GGU_154_a.gim	gfx/out/cgs/GGU_154_a.png
-GGU_176_a	cgs	kept: scenery	DATA05/GGU_176_a.gim	gfx/out/cgs/GGU_176_a.png
-ev12_166	cgs	kept: scenery	DATA05/ev12_166.gim	gfx/out/cgs/ev12_166.png
+BG19_154_BG1	cgs	done	DATA05/BG19_154_BG1.gim	gfx/out/cgs/BG19_154_BG1.png
+GGU_154_a	cgs	done	DATA05/GGU_154_a.gim	gfx/out/cgs/GGU_154_a.png
+GGU_176_a	cgs	done	DATA05/GGU_176_a.gim	gfx/out/cgs/GGU_176_a.png
+ev12_166	cgs	done	DATA05/ev12_166.gim	gfx/out/cgs/ev12_166.png
 GGU_208_a	cgs	kept: D9	DATA05/GGU_208_a.gim	gfx/out/cgs/GGU_208_a.png
 GGU_210_a	cgs	kept: D9	DATA05/GGU_210_a.gim	gfx/out/cgs/GGU_210_a.png
-ev18_116_02	cgs	kept: scenery, D10	DATA05/ev18_116_02.gim	gfx/out/cgs/ev18_116_02.png
+ev18_116_02	cgs	done	DATA05/ev18_116_02.gim	gfx/out/cgs/ev18_116_02.png
