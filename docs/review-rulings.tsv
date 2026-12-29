@@ -58,7 +58,7 @@ b012	03NB	3d7d465377	fixed	Now a boost of dozens of times over, as the finding a
 b013	045T	a69d727f1e	fixed	Reads "Retake the Divine States from Testament Union provisional rule": both the territorial claim and "provisional" are in.
 b013	046E	65fac41caa	fixed	Now covers an Academy or nation returning its Logismoi Oplo and a nation with none.
 b013	04AV	3b2a22f40c	fixed	The conditional proposal and request for agreement now preserve Horizon's intended politeness.
-b013	04C3	9b275e0cf2	fixed	Round 6 wording without "Academy", which does not fit three lines.
+b013	04C3	917697ceb9	fixed	The offer now names the fleet of England and the Armada; the full "Battle of the Armada" does not fit the three rows.
 b013	04DG	820179197e	fixed	Now addresses the Vice President of Musashi and says the Apocalypse was built at Avalon's heart.
 b014	04JV	f5e440ec61	fixed	Now names conquering the world and leads into the next line.
 b014	04JX	afeafa39ce	fixed	Opens with the refrain, and is now Horizon's own resolve; codex passed the chapter with it.
@@ -253,6 +253,7 @@ b116	1A6U	c0af524288	fixed	Negotiation is explicitly required to win over the cl
 b116	1A6Z	87bcb7c5b4	fixed	"Martial Arts Championship" conveys the tournament to determine Musashi's best.
 b116	1A79	be2c639b46	fixed	"Suicide ordered" establishes both the ruling and the required manner of death.
 b116	1A8L	841a5c0649	fixed	The full Pope-Chancellor title is restored, and the briefing identifies the virtual opponent.
+b116	1A96	e7380dc9fd	fixed	"Lotus (White)" preserves the glossary term and color.
 b116	1AAT	22efbf58a1	fixed	"Shinto support" identifies what is promoted without implying religious conversion.
 b116	1AB4	504b7080db	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 458 px of 410.
 b116	1ABN	25d775320a	fixed	The full Fairy Queen title is restored, and the briefing identifies the virtual opponent.
@@ -286,6 +287,9 @@ b118	1AM4	04a9c456b1	fixed	The clear condition explicitly identifies the final r
 b118	1AMC	8f18319513	fixed	Firms and groups now covers both companies and organizations.
 b118	1ANC	05fba392ce	fixed	The item name now matches Phantom Mushroom exactly.
 b118	1ANQ	ae19075dea	fixed	The item name now matches Legendary Bracken exactly.
+b118	1ANU	35b048759f	fixed	"Oni Woman's Undies" restores the full glossary name and conveys underwear.
+b119	1AOR	9097313398	fixed	"Lotus (White)" restores the glossary term and correct color.
+b119	1APD	d38c885fce	fixed	"Water Carrier" explicitly identifies the occupation, and "Patience" conveys 根気.
 b119	1AQO	3c9e2452d9	fixed	Ultimate Dungeon and Phantom Gathering are both restored, with the glossary name Far East.
 b119	1AQQ	c6215afd2f	fixed	The objective correctly names Phantom Mushroom and requires ten drops.
 b119	1AQR	2b43ae73cb	fixed	Ultimate Dungeon and the unfinished conjunction are both restored.
@@ -294,6 +298,7 @@ b119	1ARS	d094636469	fixed	Ultimate Boss is restored, and the title identifies i
 b119	1ASH	8971d5bef9	fixed	The title restores Ultimate Boss and correctly describes people sharing beneath the moon.
 b119	1ASS	952c1bb161	fixed	The title explicitly includes Shimonoseki and Ultimate Boss.
 b119	1ASZ	999cdee728	fixed	Ultimate Boss is restored, and Threegedy preserves the counting pun.
+b119	1ATE	81cc86b08e	fixed	"Lotus (White)" consistently preserves the glossary term and color.
 b119	1ATG	e63845f7b2	fixed	The title explicitly identifies the mission as an Ultimate Boss encounter.
 b119	1AUH	e783941d5b	fixed	The title explicitly identifies the mission as an Ultimate Boss encounter.
 b120	1AWE	66c5b7c9e2	fixed	The essay prompt now matches the suggested mission title wording.

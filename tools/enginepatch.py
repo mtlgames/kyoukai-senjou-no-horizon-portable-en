@@ -121,6 +121,8 @@ SITES = {
     (0x11add0, None): (448, ''),      # log: one row per entry
     (0x11e7ac, None): (70, ''),       # label: Current Floor, up to the number
     (0x11e810, None): (156, ''),      # party: mission panel
+    (0x1d788c, None): (132, 'b'),     # name on the battle plates, up to the ATK badge: centred on x 69 and 411
+    (0x1d2d9c, None): (122, ''),      # name on the battle's status panel
     (0x1db484, None): (48, 'b'),     # style beside the portrait in battle, centred on x 452 (names: inlinetext.STYLES)
     (0x1d2924, None): (36, 'b'),      # style on the battle's status panel
     (0x1d588c, None): (70, ''),       # card: effects listed there, up to the rank star at x 100

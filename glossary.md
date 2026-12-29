@@ -82,7 +82,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ホーキンス | Hawkins | | John Hawkins | |
 | キャベンディッシュ | Cavendish | | Thomas Cavendish | |
 | ハワード | Howard | | Charles Howard | |
-| ベーコン | Bacon | | Nicholas Bacon | |
+| ベーコン | Bacon | | Nicholas Bacon; フランシス・ベーコン (Ulquiaga, twice) = Francis Bacon, as the game has it | |
 | セシル | Cecil | | William Cecil | |
 | ダッドリー | Dudley | | Robert Dudley | |
 | ミルトン | Milton | | | |
@@ -174,7 +174,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 白嬢 | Weiss Fraulein | | ruby ヴァイスフローレン; no accents | |
 | 黒嬢 | Schwarz Fraulein | | ruby シュヴァルツフローレン; no accents | |
 | 地摺朱雀 | Jizuri Suzaku | | fixed | |
-| 王賜剣 | Ex. Caliburn | | the script's own reading: EXカリバー・カリバーン | Collbrande |
+| 王賜剣 | Ex. Caliburn | | the script's own reading: EXカリバー・カリバーン; its twin EXカリバー・コールブランド = Ex. Collbrande | Collbrande |
 | 道征き白虎 | Michiyuki Byakko | | fixed | |
 | 十字砲火 | Arcabuz Cruz | | Gin's cannons; no ruby in this script; (ヘビー) = (Heavy), 20 letters, one over | |
 | 悲嘆の怠惰 | Lype Katathlipse | | fixed; 16 letters | |
@@ -321,7 +321,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 |---|---|---|---|---|
 | 符 | charm | | 護符 = amulet; weapon class 符 = Charms | |
 | シデ木刀 | Shide Bokuto | |  | |
-| 銀鎖 | Silver Chains | | fixed; lower case in dialogue | |
+| 銀鎖 | Silver Chains | | fixed; capitalised as the weapon's name everywhere | |
 | 極東学生服 | Far Eastern Uniform | | 19 letters; (男子) / (女子) cannot fit in one line | |
 | 海賊銃 | Pirate Gun | |  | |
 | 巨きなる正義 | Great Justice | | Testamenta Arma of K.P.A. Italia; the Latin name is unverified | |

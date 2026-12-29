@@ -72,6 +72,16 @@ def do_erase(img, orig, op):
         img[area > 0] = op['fill']
         return
     mode = op['mode']
+    if mode == 'flat':  # a cloth banner: each stretch along it gets the darker colour across it, the cloth
+        a, b, c, d = np.array(op['poly'], float)
+        start, axis = (a + d) / 2, (b + c) / 2 - (a + d) / 2
+        ys, xs = np.nonzero(area)
+        u = np.round((np.stack([xs, ys], 1) - start) @ (axis / np.hypot(*axis))).astype(int)
+        px = orig[ys, xs].astype(float)
+        for k in np.unique(u):
+            near = px[np.abs(u - k) <= 6]
+            img[ys[u == k], xs[u == k]] = near[np.argsort(near.sum(1))[:max(1, len(near) * 2 // 5)]].mean(0)
+        return
     if mode == 'all':
         mask = area
     else:
@@ -155,9 +165,9 @@ def do_ribbon(img, op):
     strip = (np.abs(v) <= half - 1).reshape(bh * 4, bw * 4)[2::4, 2::4] & inside.reshape(bh * 4, bw * 4)[2::4, 2::4]
     crop = img[y0:y0 + bh, x0:x0 + bw].astype(float)
     places = np.arange(0, line.shape[0] / 4 + 6, 6)
-    tones = []
-    for p in places:
-        c = crop[strip & (np.abs(at - p) <= 12)]
+    stretches = [(p, crop[strip & (np.abs(at - p) <= 12)]) for p in places]
+    places, tones = [p for p, c in stretches if len(c)], []  # a stretch off the picture has no tone
+    for c in (c for _, c in stretches if len(c)):
         tones.append(c[np.argsort(c.sum(1))[:max(1, len(c) // 5)]].mean(0))
     tone = np.stack([np.interp(at, places, [c[i] for c in tones]) for i in range(3)], 2)
     full = np.zeros((h, w, 3))
@@ -564,8 +574,554 @@ def thumbnail_GGU_999_a(img):
     return [(12, 5, 72, 21)]
 
 
+# ---- scenery signs (D10) ----
+
+WOOD, PALE = (45, 26, 12), (236, 234, 244)
+
+
+def keep(poly, where=None):
+    """Put the original pixels back inside poly (where=f(r, g, b): only those): things in front of a sign."""
+    return 'keep', dict(poly=poly, where=where)
+
+
+def sign(x0, y0, x1, y1, words, color=WOOD, thr=10, font='sans'):
+    """A name board: erase the dark kanji in the box and stack the words of 'A|B' in it."""
+    words = words.split('|')
+    step = (y1 - y0) / len(words)
+    return [erase(box(x0, y0, x1, y1), 'dark', thr, 1, 21),
+            *[text(w, (x0 + 0.5, y0 + step * (i + 0.5), x1 - 0.5, y0 + step * (i + 0.5)), min(step * 0.86, 16),
+                   color, font) for i, w in enumerate(words)]]
+
+
+def strip(x0, y0, x1, y1, w):
+    """band() for a steep line: w across the line, not up and down."""
+    n = np.array([y1 - y0, x0 - x1], float) * w / 2 / np.hypot(x1 - x0, y1 - y0)
+    a, b = np.array([x0, y0], float), np.array([x1, y1], float)
+    return [tuple(p) for p in (a - n, b - n, b + n, a + n)]
+
+
+def banner(s, x0, y0, x1, y1, h, color=PALE, wide=None, spread=0.04):
+    """Lettering running down a hanging banner from (x0, y0) to (x1, y1), letter tops facing right."""
+    return [erase(strip(x0, y0, x1, y1, wide or h * 1.35), 'flat'),
+            text(s, (x0, y0, x1, y1), h, color, 'sans', spread=spread)]
+
+
+def ring(points, h, color=(255, 255, 255), glow=((150, 250, 250), 0.8, 0.5), fill=None):
+    """The purification prayer repeated along one arc of a magic circle, clockwise."""
+    length = sum(np.hypot(*np.subtract(b, a)) for a, b in zip(points, points[1:]))
+    words, s = 'CLEANSE US, PURIFY US,'.split(), []
+    while len(' '.join(s)) * h * 0.55 < length * 0.92:
+        s.append(words[len(s) % len(words)])
+    return ribbon(' '.join(s).rstrip(','), points, h, fill or h + 1, color, glow)
+
+
+def BG00_002_1():
+    pink, ink = (165, 35, 60), (28, 24, 26)
+    return [
+        erase(box(283, 43, 301, 58), 'dark', 18, 1, 15),
+        text('FEST.', (283.5, 51, 300.5, 52), 9, pink, 'heavy'),
+        erase([(193, 189), (213, 196), (213, 228), (193, 220)], 'dark', 14, 1, 13),
+        text('STUDENT', (193.5, 197, 212.5, 203), 9, ink, upright=True),
+        text('ASSEMBLY', (193.5, 209, 212.5, 215), 9, ink, upright=True),
+        erase(box(414, 182, 429, 197), 'dark', 14, 1, 17),
+        text('TEA', (414, 191, 429, 188.5), 10, ink, 'serif', upright=True),
+        erase(box(452, 169, 467, 178), 'dark', 14, 1, 9),
+        text('ARCHERY', (453, 175, 466.5, 172), 6, ink, upright=True),
+    ]
+
+
+BG00_102_1 = BG00_002_1
+
+
+def BG06_229_239():
+    ink = (30, 26, 28)
+    return [
+        erase(box(160, 131, 171, 152), 'dark', 8, 1, 13),
+        text('STUDENT', (168.5, 131, 168.5, 152), 5.5, ink),
+        text('ASSEMBLY', (162.5, 131, 162.5, 152), 5.5, ink),
+        erase(box(178, 135, 187, 144), 'dark', 10, 1, 11),
+        text('TEA', (178, 140, 187, 140), 6.5, ink, 'serif'),
+    ]
+
+
+def BG01_091_351():
+    white = (172, 184, 204)
+    return [
+        *sign(438.5, 82, 450, 104, 'TA|MA'),
+        erase([(0, 190), (16, 190), (21, 241), (0, 242)], 'light', 10, 1, 25),
+        erase([(12, 188), (26, 188), (48, 241), (28, 242)], 'light', 10, 1, 21),
+        text('BIZENDO', (4, 182, 12, 239), 12, white, 'sans'),
+        text('DRY GOODS WHOLESALER', (20, 192, 37, 242), 9, white),
+        erase([(185, 186), (193, 185), (203, 221), (193, 221)], 'light', 10, 1, 9),
+        text('DRY GOODS WHOLESALER', (188, 187, 199, 220), 6, white),
+        *[x for s, a, b in (('BI', (141, 182), (143, 192)), ('ZEN', (143, 196), (147, 208)),
+                            ('DO', (146, 213), (152, 224)))
+          for x in (erase(strip(*a, *b, 8), 'light', 10, 1, 11), text(s, (*a, *b), 6.5, white, 'sans'))],
+    ]
+
+
+def BG01_113():
+    return sign(309, 142, 327, 172, 'TA|MA')
+
+
+def BG03_052_r():
+    return [
+        *sign(294, 13, 310, 45, 'TA|MA'), *sign(398, 65, 410, 88, 'TA|MA'), *sign(356.5, 101, 366, 116, 'TA|MA'),
+        *sign(379, 134, 386, 147, 'TA|MA'),
+        erase([(451, 52), (467, 56), (466, 106), (450, 104)], 'dark', 14, 1, 25),
+        text('SAKE', (459, 57, 457, 102), 14, (34, 30, 30), 'serif'),
+    ]
+
+
+def BG03_054r():
+    return [
+        *sign(271.5, 68, 288.5, 95, 'TA|MA'), *sign(199.5, 122, 212, 142, 'TA|MA'), *sign(262, 143, 271, 161, 'TA|MA'),
+        *sign(220.5, 162, 227.5, 177, 'TA|MA', font='narrow'),
+        *banner('WELCOME', 185.5, 123, 168.5, 196, 12, (250, 255, 248), 15),
+        *banner('WELCOME', 231, 191, 222, 224, 7, (250, 250, 255), 9),
+    ]
+
+
+def BG03_099_r():
+    return [
+        *sign(285, 1, 306, 28, 'MURA|YAMA'), *sign(201.5, 112, 212, 126, 'MURA|YAMA', font='narrow'),
+        *sign(260, 101, 270.5, 115, 'MURA|YAMA', font='narrow'),
+    ]
+
+
+def BG03_129():
+    navy, shade = (32, 40, 78), (15, 20, 45)
+
+    def tea(x):
+        return [
+            erase(box(x + 1, 220, x + 18, 234), lambda r, g, b: (b < 75) & (r < 45), grow=1),
+            erase(box(x + 1, 233, x + 18, 241), lambda r, g, b: r < 140, grow=1),
+            text('TEA', (x + 1, 232, x + 18, 232), 10, shade, 'serif', edge=(105, 112, 125)),
+        ]
+
+    return [
+        erase(box(192.5, 153, 200.5, 179), 'dark', 14, 1, 15),
+        *[text(s, (192.5, y, 200.5, y), 6.5, WOOD) for s, y in (('MU', 156), ('RA', 163), ('YA', 170), ('MA', 177))],
+        *tea(51), *tea(87),
+        erase(box(120, 200, 128, 208), 'light', 25, 1, 9),
+        text('TEA', (119.5, 204, 128.5, 204), 5.5, (230, 232, 245), 'sans'),
+    ]
+
+
+def BG05_120_132r():
+    ink = (110, 30, 10)
+    return [
+        erase([(261, 83), (275, 90), (269, 108), (256, 101)], 'dark', 25, 1, 13),
+        text('TEN', (260, 91, 273, 97.5), 9, ink, 'sans'),
+        text('KA', (257.5, 99.5, 269.5, 105.5), 9, ink, 'sans'),
+    ]
+
+
+def BG05_309():
+    moon = (122, 134, 160)
+    return [
+        *banner('WELCOME', 151, 0, 133, 109, 16, moon, 20),
+        *banner('WELCOME', 312, 0, 330, 110, 16, moon, 21),
+    ]
+
+
+def BG05_323():
+    moon, curtain = (135, 155, 185), (105, 125, 152)
+    return [
+        *sign(100, 24, 112, 50, 'TA|MA', (16, 14, 14), 5), *sign(154, 60, 162, 77, 'TA|MA', (16, 14, 14), 5),
+        *banner('WELCOME', 190, 49, 196, 111, 12, (140, 170, 215), 16),  # the lamp hides the banner above y 46
+        *banner('WELCOME', 169, 75, 178, 122, 7, (140, 170, 215), 9),
+        erase([(463, 103), (480, 103), (480, 165), (470, 215), (458, 272), (396, 272), (410, 250), (428, 215),
+               (437, 160), (445, 125)], 'light', 10, 2, 41),
+        text('BIZENDO', (466, 108, 427, 268), 34, curtain, 'serif'),
+    ]
+
+
+def BG05_325():
+    white = (125, 152, 180)
+    return [
+        *sign(408, 1, 421.5, 35, 'TA|MA', (16, 14, 14), 5),
+        *banner('WELCOME', 446, 113, 436, 150, 6.5, (112, 122, 135), 9),
+        erase([(178, 123), (187, 121), (222, 213), (211, 219)], 'light', 8, 1, 13),
+        ribbon('DRY GOODS WHOLESALER', [(182.5, 125), (187, 146), (195, 171), (204, 193), (215, 214)], 7.5, 5,
+               white, ((0, 0, 0), 1, 0)),
+        *[x for s, a, b in (('BI', (123, 114), (129, 130)), ('ZEN', (136, 149), (146, 172)),
+                            ('DO', (156, 199), (167, 217)))
+          for x in (erase(strip(*a, *b, 11), 'light', 8, 1, 13), text(s, (*a, *b), 8, white, 'sans'))],
+    ]
+
+
+def BG07_106_r():
+    brown = (48, 24, 10)
+    return [
+        *sign(322.5, 36, 338.5, 68, 'OKU|TAMA', brown), *sign(287, 139, 295, 159, 'OKU|TAMA', brown, font='narrow'),
+        *banner('WELCOME', 241, 21, 209, 160, 17, wide=25),
+        *banner('WELCOME', 277, 137, 260, 205, 10, wide=14),
+        *banner('WELCOME', 332.5, 150, 346, 204, 8, wide=11),
+    ]
+
+
+def BG07_107():
+    return [
+        *sign(244, 62, 261, 101, 'OKU|TAMA', (40, 20, 8)),
+        *banner('WELCOME', 93, 145, 69, 252, 17, wide=24),
+        *banner('WELCOME', 236.5, 104, 227, 150, 8.5, wide=12),
+    ]
+
+
+def BG07_169_174():
+    ink = (78, 76, 78)
+    return [
+        erase(box(305, 127, 325, 147), 'dark', 8, 2, 21),
+        text('TEN', (305, 137, 325, 137), 11, ink, 'sans'),
+        erase(box(259, 128, 269, 147), 'dark', 6, 2, 21),
+        text('EN', (259, 137, 268, 137), 9, (110, 108, 110), 'sans'),
+    ]
+
+
+def BG09_309():
+    brown = (60, 36, 14)
+    return [*sign(83, 49, 95, 71, 'OKU|TAMA', brown), *sign(426.5, 49, 439, 71, 'OKU|TAMA', brown)]
+
+
+def BG09_353():
+    return [
+        erase([(424.5, 110), (431, 109.5), (437, 170), (430.5, 171)], 'dark', 20, 1, 11),
+        text('MUSASHI ARIADUST ACADEMY', (427.5, 111, 433.7, 170), 6, (24, 20, 18)),
+    ]
+
+
+def BG13_231():
+    far = (118, 166, 200)
+    return [
+        *sign(264, 48, 278, 74, 'TA|MA', (14, 12, 14), 5),
+        erase([(0, 15), (52, 25), (40, 85), (0, 80)], 'light', 6, 2, 41),
+        text('ME', (31, 18, 15, 84), 34, (52, 70, 98), 'sans'),
+        *banner('WELCOME', 190.5, 66, 169, 157, 13, far, 16),
+    ]
+
+
+def BG13_246():
+    return [
+        *sign(347, 67, 369, 101, 'TA|MA', (12, 16, 18), 5),
+        *banner('WELCOME', 231, 64, 201, 208, 18, (66, 96, 135), 24),
+        *banner('WELCOME', 362, 190, 370, 232, 7.5, (80, 112, 148), 10),
+    ]
+
+
+def BG17_256():
+    return [
+        erase(box(417, 84, 477, 102), lambda r, g, b: r < 185, grow=1),
+        text('YAKITORI', (416, 93, 477, 93), 14, (45, 24, 30), 'heavy'),
+    ]
+
+
+def barashiya(night):
+    ink, rim, strip = (((28, 14, 16), (150, 112, 100), (132, 100, 90)) if night else
+                       ((24, 20, 24), (245, 242, 232), (244, 243, 236)))
+    black = ((lambda r, g, b: (r < 60) & (g < 45) & (b < 50)) if night else
+             (lambda r, g, b: (r < 95) & (g < 95) & (b < 105)))
+    return [
+        erase(box(151, 69, 186, 98), black, grow=3),
+        erase(box(151, 98, 243, 123), black, grow=3),
+        text('BARA', (154, 86, 204, 86), 25, ink, 'heavy', edge=rim, spread=0.08),
+        text('SHIYA', (155, 111, 243, 111), 24, ink, 'heavy', edge=rim, spread=0.16),
+        erase(box(182, 167, 190, 236), 'all', fill=strip),
+        text('BARASHIYA SHORT STORY REVIEWS', (186, 168, 186, 235), 7, ink),
+    ]
+
+
+def BG17_290_317_BG0():
+    return barashiya(False)
+
+
+def BG17_290_317_BG1():
+    return barashiya(True)
+
+
+def BG19_050():
+    return [
+        erase(box(45, 89, 89, 101), lambda r, g, b: (g > 135) & (r > 180), grow=1),
+        text('YAKITORI', (45, 95, 89, 95), 9, (255, 242, 90), 'sans'),
+    ]
+
+
+def BG26_360():
+    cream, ink, gold = (236, 226, 212), (36, 30, 30), (255, 232, 40)
+    return [
+        erase([(4, 0), (124, 0), (122, 66), (8, 74)], lambda r, g, b: (r < 90) | (g > 95), grow=2),
+        text('TORI', [(16, 14), (116, 4), (116, 58), (16, 70)], 0, ink, 'heavy', edge=cream),
+        erase([(154, 8), (159, 7), (183, 35), (183, 81), (155, 66)], 'all', fill=(253, 143, 121)),
+        text('YAKITORI', (161.5, 12, 179.5, 75), 13, ink, 'sans', edge=cream),
+        erase([(221, 91), (229, 91), (233, 95), (233, 103), (229, 107), (221, 107), (217, 103), (217, 95)], 'all',
+              fill=(44, 34, 34)),
+        text('BE', (217.5, 99.5, 232.5, 99.5), 10, (255, 250, 245), 'sans'),
+        erase(box(366, 95, 396, 105), lambda r, g, b: (r > 135) & (g > 115) & (b < 130), grow=2),
+        erase(box(404, 95, 432, 105), lambda r, g, b: (r > 135) & (g > 115) & (b < 130), grow=2),
+        text("HASSAN'S", (367, 100, 395, 100), 8, gold, 'sans'),
+        text('CURRY', (405, 100, 431, 100), 8, gold, 'sans'),
+    ]
+
+
+def GGU_008_a():  # the frame is seen from behind: mirrored
+    return [
+        erase(box(236, 230, 302, 240), lambda r, g, b: (g > 110) & (b > 100), grow=1),
+        text('Inari SANCT', [(299, 231), (239, 231), (239, 239), (299, 239)], 0, (255, 240, 240), 'sans'),
+        erase([(270, 193), (279, 193), (283, 197), (283, 205), (279, 209), (270, 209), (265, 205), (265, 197)],
+              'all', fill=(30, 26, 30)),
+        text('BE', [(281, 196), (267, 196), (267, 206), (281, 206)], 0, (240, 240, 240), 'sans'),
+    ]
+
+
+def GGU_020_a():
+    return [
+        ring([(3, 71), (14, 55), (27, 46), (45, 35), (72, 23), (104, 13), (135, 6), (175, 0)], 12, fill=20),
+        ring([(174, -1), (208, -2), (250, -1), (294, 7)], 9, fill=12),
+        ring([(294, 7), (322, 24), (350, 44), (380, 63), (402, 79)], 12, fill=19),
+        ring([(402, 79), (420, 97), (434, 117), (446, 142), (455, 168), (461, 192), (466, 222), (468, 250), (468, 272)],
+             12, fill=19),
+        ring([(93, 268), (83, 255), (73, 228), (69, 200), (72, 173), (87, 148), (105, 137)], 6.5),
+    ]
+
+
+def GGU_034_a():
+    pink = dict(color=(255, 252, 255), glow=((255, 170, 245), 0.8, 0.5))
+    return [
+        ring([(2, 172), (15, 149), (38, 124), (68, 99), (105, 76)], 8, **pink),
+        ring([(105, 76), (143, 57), (180, 44), (218, 34), (255, 27), (288, 24)], 7, **pink),
+        ring([(288, 25), (320, 27), (360, 33), (400, 45), (430, 62), (448, 83), (457, 99)], 9, fill=15, **pink),
+        ring([(457, 99), (465, 122), (467, 145), (461, 167), (449, 188), (425, 208), (399, 228), (372, 245),
+              (342, 261), (316, 272)], 12, fill=18, **pink),
+        ring([(34, 274), (13, 254), (1, 232), (-4, 208), (-4, 190), (3, 170)], 11, fill=17, **pink),
+        ring([(118, 160), (125, 136), (142, 116), (167, 99), (197, 87), (217, 82)], 5, **pink),
+        ring([(217, 82), (243, 77), (280, 80), (305, 87), (322, 104)], 5, **pink),
+        ring([(322, 104), (327, 119), (320, 139), (302, 159), (275, 179)], 5.5, **pink),
+        ring([(275, 179), (238, 194), (205, 200), (172, 201), (147, 196)], 5.5, **pink),
+        keep([(292, 30), (307, 30), (316, 70), (288, 70)], lambda r, g, b: (r < 225) & (g > 110)),
+    ]
+
+
+def GGU_035_a():
+    ink = (105, 28, 14)
+    dark = lambda r, g, b: (r < 190) & (g < 100)
+    pale = lambda r, g, b: (r < 235) & (g < 150) & (b < 90)
+    return [
+        erase(box(58, 10, 77, 98), dark, grow=2),
+        erase(box(108, 20, 125, 103), dark, grow=2),
+        erase(box(131, 20, 142, 103), dark, grow=2),
+        erase(box(157, 40, 172, 108), pale, grow=2),
+        erase(box(225, 18, 260, 102), dark, grow=2),
+        erase(box(190, 60, 204, 135), pale, grow=1),
+        text('MOTONOBU', (68, 12, 68, 98), 17, ink, 'serif'),
+        text('MOTONOBU', (116, 21, 116, 107), 16, ink, 'serif'),
+        text('MOTONOBU', (165, 43, 164, 108), 13, ink, 'serif'),
+        text('MOTONOBU', (243, 18, 241, 104), 26, ink, 'serif'),
+        text('MOTONOBU', (197, 62, 196, 133), 10, (170, 60, 20), 'serif'),
+        keep(box(52, 10, 57, 75)),
+    ]
+
+
+def GGU_036_a():
+    return [erase([(435, 0), (456, 0), (453, 17), (431, 17)], 'all'),
+            text('TAMA', (432, 9, 454, 9), 11, (16, 44, 48), 'sans')]
+
+
+def GGU_049_a():
+    return [
+        erase([(447, 71), (463, 66), (463, 97), (447, 97)], 'dark', 12, 1, 13),
+        text('STUDENT', (458.5, 68, 458.5, 96), 6, (60, 52, 50)),
+        text('ASSEMBLY', (451, 68, 451, 96), 6.5, (60, 52, 50)),
+    ]
+
+
+def GGU_107_a():
+    return [
+        erase(box(167, 178, 193, 196), lambda r, g, b: (r > 90) & (g < 165) & (b < 165), grow=1),
+        text('FESTIVAL', (167.5, 188, 193, 187), 11, (170, 35, 40), 'heavy'),
+    ]
+
+
+def GGU_123_a():
+    return sign(319.5, 181, 335, 209, 'OKU|TAMA', (100, 66, 44), 12)
+
+
+def GGU_145_a():
+    ink = (42, 40, 46)
+    return [
+        erase(box(219.5, 19, 227, 27), 'dark', 15, 1, 9),
+        text('M', (220, 23.5, 227, 23), 7, ink, 'sans'),
+        erase(box(69.5, 73, 76.5, 79), 'dark', 15, 1, 9),
+        text('M', (70, 76.5, 77, 76), 6, ink, 'sans'),
+    ]
+
+
+def ev03_204():
+    ink, red = (52, 50, 66), (40, 34, 36)
+
+    def column(s, x0, y0, x1, y1, h=7):  # the form lies on its side: read from the bottom up
+        return text(s, (x0, y0, x1, y1), h, ink)
+
+    return [
+        erase([(164, 62), (189, 58), (194, 134), (170, 138)], 'dark', 10, 1, 9),
+        column("Item: 'Pure Love Virgin Queen'", 175, 136, 170, 64),
+        column('Elizabeth First Press', 185, 128, 181, 64),
+        erase([(150, 146), (212, 140), (219, 197), (158, 204)], 'dark', 10, 1, 9),
+        column('310-07 002', 169, 199, 162, 146),
+        column('Far East, Musashi', 179, 198, 172, 145),
+        column('Okutama, Musashi', 188, 197, 181, 144),
+        column('Ariadust Academy', 197, 196, 190, 143),
+        column('Student Council Room', 207, 195, 200, 142),
+        erase([(231, 140), (240, 138), (248, 196), (238, 198)], 'dark', 10, 1, 9),
+        column('Lightning Shop', 243, 194, 235.5, 142),
+        erase([(96, 58), (122, 77), (110, 96), (95, 84)], 'all', fill=(152, 150, 146)),
+        text('FRAGILE', (99, 63, 112, 93), 11, (150, 40, 32), 'heavy'),
+        erase([(282, 4), (288, 3), (294, 26), (288, 27)], 'dark', 12, 1, 9),
+        text('FRAGILE', (284, 2, 291, 28), 6, red),
+        erase([(297, 3), (305, 2), (314, 46), (307, 47)], 'dark', 12, 1, 11),
+        text('FRAGILE', (299, 3, 311, 49), 8.5, red, 'sans'),
+    ]
+
+
+def ev06_248_02():
+    ink = (80, 46, 56)
+    return [
+        erase(box(374, 114, 405, 127), 'dark', 12, 1, 11),
+        text('CLEANING', (374, 117.5, 404, 118), 6, ink),
+        text('ROSTER', (376, 123.5, 402, 124), 6, ink),
+    ]
+
+
+def ev09_344_01_3():
+    return [
+        erase(box(36, 0, 63, 32), 'dark', 20, 1, 31),
+        text('OKU', (37, 5, 62, 5), 13, (55, 34, 40), 'sans'),
+        text('TAMA', (36, 21, 63, 21), 15, (55, 34, 40), 'sans'),
+    ]
+
+
+def ev09_353():
+    return [
+        erase([(422.5, 100), (432, 99), (436, 128), (426, 129)], 'dark', 14, 1, 11),
+        text('MUSASHI ARIADUST', (426.5, 100, 431, 129), 7, (40, 30, 24)),
+    ]
+
+
+def ev09_354_1():
+    return [
+        erase(box(393, 211, 406, 224), lambda r, g, b: (r > 115) & (g > 185), grow=1),
+        text('TREASURER', (393.5, 217, 418, 220.5), 7, (232, 250, 244)),
+    ]
+
+
+def ev09_354_2():
+    return [
+        erase(box(4, 178, 20, 192), lambda r, g, b: (r > 115) & (g > 185), grow=1),
+        text('TREASURER', (0.5, 187, 24, 182.5), 7, (232, 250, 244)),
+    ]
+
+
+def ev10_055():  # the Latin SIRASAGO under the pedestal's kanji stays
+    magenta = (160, 60, 72)
+    return [
+        erase([(58, 72), (81, 66), (82, 85), (59, 93)], lambda r, g, b: (r > 205) & (g > 195), grow=1),
+        text('ASAMA', [(60, 73), (81, 68), (81, 76), (60, 81)], 0, magenta, 'sans'),
+        text('SHRINE', [(60, 83), (81, 78), (81, 86), (60, 91)], 0, magenta, 'sans'),
+        erase([(91, 63), (114, 56), (116, 68), (92, 74)], 'all', fill=(167, 187, 164)),
+    ]
+
+
+def ev12_032():
+    white = (240, 232, 220)
+    return [
+        erase([(298, 142), (326, 151), (325, 167), (298, 158)], 'light', 18, 1, 9),
+        text('ASAMA', [(299, 144), (325, 152), (325, 159), (299, 151)], 0, white, 'sans'),
+        text('SHRINE', [(299, 151.5), (325, 159.5), (325, 166.5), (299, 158.5)], 0, white, 'sans'),
+        erase([(342, 156), (368, 163), (368, 173), (342, 167)], 'light', 14, 1, 9),
+        text('SIRASAGO', (343, 162, 367, 169), 8, white),
+    ]
+
+
+def ev13_246():
+    return [
+        *sign(327, 56, 349, 90, 'TA|MA', (105, 130, 140), 5),
+        *banner('WELCOME', 214, 22, 181, 146, 17, (84, 108, 158), 26),
+    ]
+
+
+def ev19_182():
+    green = lambda r, g, b: (g > 165) & (r < 190) & (b < 190)
+    white = lambda r, g, b: (r > 145) & (g > 105) & (b > 115) & ~green(r, g, b)
+    pink = dict(color=(250, 228, 232), font='sans', glow=((120, 20, 50), 1.2, 0.5))
+    signs = [([(54, 17), (131, 1), (132, 30), (55, 52)], 'ASAMA SHRINE'),
+             ([(345, 1), (394, 9), (393, 40), (345, 30)], 'ASAMA SHRINE'),
+             ([(212, 57), (298, 68), (298, 83), (212, 72)], 'ASAMA SHRINE'),
+             ([(232, -4), (319, 1), (319, 12), (232, 7)], 'ASAMA SHRINE')]
+    signs[1] = ([(337, 20), (394, 23), (393, 42), (337, 34)], 'ASAMA SHRINE')  # below the Latin SIRASAGO
+    # the kanji reach past the English quads
+    out = [erase(q, white, grow=2) for q in([(50, 0), (97, 0), (132, 1), (132, 30), (53, 55), (50, 55)],
+                                             [(316, 0), (397, 0), (395, 44), (316, 32)])]
+    for quad, s in signs:
+        out += [erase(quad, white, grow=1), text(s, quad, 0, **pink)]
+    return out + [keep(box(0, 0, 440, 110), green)]
+
+
+def ev21_092():
+    pink = dict(color=(245, 215, 225), font='sans')
+    return [
+        erase(box(190, 180, 222, 190), lambda r, g, b: (r > 180) & (g > 130) & (b > 140), grow=1),
+        text('ASAMA SHRINE', (190.5, 185.5, 222, 185), 7, edge=(110, 30, 70), **pink),
+        erase(box(230, 181, 272, 189), lambda r, g, b: (r > 165) & (g > 100) & (b > 120), grow=1),
+        text('SIRASAGO', (232, 185, 272, 185), 6.5, **pink),
+    ]
+
+
 # row -> (English, Japanese) for the tsv
 NOTES = {
+    'BG00_002_1': ('FEST. / STUDENT ASSEMBLY / TEA / ARCHERY', '祭り 生徒総会 茶 弓道'),
+    'BG00_102_1': ('FEST. / STUDENT ASSEMBLY / TEA / ARCHERY', '祭り 生徒総会 茶 弓道'),
+    'BG06_229_239': ('STUDENT ASSEMBLY / TEA', '生徒総会 茶'),
+    'BG01_091_351': ('TAMA / BIZENDO / DRY GOODS WHOLESALER', '多摩 備前堂 呉服太物問屋'),
+    'BG01_113': ('TAMA', '多摩'),
+    'BG03_052_r': ('TAMA / SAKE', '多摩 酒処'),
+    'BG03_054r': ('TAMA / WELCOME', '多摩 千客萬来'),
+    'BG03_099_r': ('MURAYAMA', '村山'),
+    'BG03_129': ('MURAYAMA / TEA', '村山 茶'),
+    'BG05_120_132r': ('TENKA', '天下'),
+    'BG05_309': ('WELCOME', '千客萬来'),
+    'BG05_323': ('TAMA / WELCOME / BIZENDO', '多摩 千客萬来 備前堂'),
+    'BG05_325': ('TAMA / WELCOME / BIZENDO / DRY GOODS WHOLESALER', '多摩 萬来 備前堂 呉服太物問屋'),
+    'BG07_106_r': ('OKUTAMA / WELCOME', '奥多摩 千客萬来'),
+    'BG07_107': ('OKUTAMA / WELCOME', '奥多摩 千客萬来'),
+    'BG07_169_174': ('TEN', '天'),
+    'BG09_309': ('OKUTAMA', '奥多摩'),
+    'BG09_353': ('MUSASHI ARIADUST ACADEMY', '武蔵アリアダスト教導院'),
+    'BG13_231': ('TAMA / WELCOME', '多摩 千客萬来'),
+    'BG13_246': ('TAMA / WELCOME', '多摩 千客萬来'),
+    'BG17_256': ('YAKITORI', '焼き鳥'),
+    'BG17_290_317_BG0': ('BARASHIYA / BARASHIYA SHORT STORY REVIEWS', 'バラシ屋 バラシ屋短編小説批評'),
+    'BG17_290_317_BG1': ('BARASHIYA / BARASHIYA SHORT STORY REVIEWS', 'バラシ屋 バラシ屋短編小説批評'),
+    'BG19_050': ('YAKITORI', 'やきとり'),
+    'BG26_360': ("TORI / YAKITORI / BE / HASSAN'S CURRY", 'とり やきとり べ ハッサンのカレー'),
+    'GGU_008_a': ('Inari SANCT / BE (mirrored)', '稲荷SANCT べ'),
+    'GGU_020_a': ('CLEANSE US, PURIFY US', '祓詞'),
+    'GGU_034_a': ('CLEANSE US, PURIFY US', '祓詞'),
+    'GGU_035_a': ('MOTONOBU', '元信'),
+    'GGU_036_a': ('TAMA', '多摩'),
+    'GGU_049_a': ('STUDENT ASSEMBLY', '生徒総会'),
+    'GGU_107_a': ('FESTIVAL', '祭り'),
+    'GGU_123_a': ('OKUTAMA', '奥多摩'),
+    'GGU_145_a': ('M (Musashi)', '武'),
+    'ev03_204': ('Shipping form and FRAGILE stickers', '送り状 純愛ヴァージンクイーン エリザベス初回盤 生徒会室'),
+    'ev06_248_02': ('CLEANING ROSTER', '清掃当番表'),
+    'ev09_344-01_3': ('OKUTAMA', '奥多摩'),
+    'ev09_353': ('MUSASHI ARIADUST (ACADEMY)', '武蔵アリアダスト教導院'),
+    'ev09_354_1': ('TREASURER', '会計'),
+    'ev09_354_2': ('TREASURER', '会計'),
+    'ev10_055': ('ASAMA SHRINE', '浅間神社 白砂代座'),
+    'ev12_032': ('ASAMA SHRINE / SIRASAGO', '浅間神社 白砂代座'),
+    'ev13_246': ('TAMA / WELCOME', '多摩 千客萬来'),
+    'ev19_182': ('ASAMA SHRINE', '浅間神社'),
+    'ev21_092': ('ASAMA SHRINE / SIRASAGO', '浅間神社 白砂代座'),
     'ev13_121': ("Horizon-sama / 3rd Safety Release / 'Soul Activation' / Please proceed",
                  'ホライゾン様 第3セイフティ解除 "魂の起動" お願い致します'),
     'ev13_142-03': ('0 sec / Gear Equip / Link: Normal / Verified / Emotion Input / Accepted / Safety / Soul / '
@@ -611,6 +1167,12 @@ def build(row):
             if kind == 'erase':
                 do_erase(work, rgb if op['fill'] is None else work, op)
                 rects.append(bbox(op['poly'], 0, w, h))
+            elif kind == 'keep':
+                area = np.zeros((h, w), np.uint8)
+                cv2.fillPoly(area, [np.array(op['poly'], np.int32)], 255)
+                if op['where']:
+                    area[~op['where'](*(rgb[:, :, i].astype(int) for i in range(3)))] = 0
+                work[area > 0] = rgb[area > 0]
             elif kind == 'ribbon':
                 do_ribbon(work, op)
                 rects.append(bbox(op['quad'], op['fill'], w, h))

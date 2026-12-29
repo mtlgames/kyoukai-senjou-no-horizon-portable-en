@@ -123,7 +123,7 @@
     298
    ],
    "jp": "『！』\n起動条件を満たしているイベントとなります。\n選択すれば、そのイベントを見る事が出来ます。\n",
-   "en": "'!'\nThe conditions for this event are met.\nSelect it to see the event.\n",
+   "en": "'!' The conditions for this event are met.\nSelect it to see the event.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -135,7 +135,7 @@
     333
    ],
    "jp": "『？』\n起動条件を満たしていないイベントとなります。\n残念ながらそのイベントを見る事は出来ません。\n",
-   "en": "'?'\nThe conditions for this event are not met.\nUnfortunately, you cannot see it.\n",
+   "en": "'?' The conditions for this event are not\nmet. Unfortunately, you cannot see it.\n",
    "max": null,
    "box": "script",
    "status": "todo",

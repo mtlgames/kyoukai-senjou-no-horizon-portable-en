@@ -1,4 +1,4 @@
-# Visual-QA reviewer brief - <Game title>
+# Visual-QA reviewer brief - Horizon in the Middle of Nowhere Portable (PSP)
 
 You review contact sheets from a translated build's QA tour and give each one a verdict. Read-only on everything
 except your one verdict file: no edits to the repo, no git, no subagents.
@@ -41,7 +41,18 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - text still typing out, a box mid-fade or mid-scroll, a cursor caught mid-blink;
 - a map or scene still loading after a warp;
 - anything identical in the original's sheet.
-- <game-specific: e.g. "the double cursor in the shop is the original's">
+- the game's own logo and the kept pictures of `docs/decisions.md` D5, D9;
+- text drawn narrower than the rest: the engine patch squeezes long text to fit. It is an `issue` only when you cannot read
+  it, when it touches a frame or when two strings overlap;
+- tiles named EV_*/pNNN are crops of the message window. A small tile showing the whole frame is a page without new text:
+  judge it only for Japanese and garbage. The last line may still be typing;
+- menu sheets hold 3 frames of one route from top to bottom; a frame that repeats the one above is a press that did nothing;
+- quotation marks that open on one page and close on a later one;
+- a sentence carried over to the next page with a dash, dots or a comma at the break: the Japanese is paged and voiced there;
+- letters that jump up and down in a shout ("G-HOOOST!"): the game shakes shouted text in Japanese too;
+- a speaker "asama" in lower case (her chat handle, あさま in kana), the blank name plate of `EV_A048` p045 (blank in
+  Japanese), a name drawn out in a shout ("Ceciiil!"), "Felipe II" and "Temperance (New)" where the speaker shortens it;
+- the test state: hundreds of every item, high levels, many identical rows, crew members with an odd class.
 
 ## Verdicts
 Write your verdict file once you have read every sheet, one line per id in the chunk:

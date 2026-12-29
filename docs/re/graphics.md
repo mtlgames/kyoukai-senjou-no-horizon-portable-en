@@ -95,8 +95,8 @@ or archives are found and written by `members` (one row per distinct texture).
 ## Pictures with text (DATA05 CGs and backgrounds; D10)
 
 Found by OCR plus a contact-sheet sweep of 976 textures; the listed ones were then viewed and zoomed. Titles and
-messages are redrawn; scenery lettering stays. Gallery thumbnails of these CGs (`DATA04/thumbnail.pak.d`, 96x54) are
-illegible and stay.
+messages are redrawn, and so is every sign in scenery whose characters can be made out (a second sweep); scribble that
+cannot be read stays. Gallery thumbnails of these CGs (`DATA04/thumbnail.pak.d`, 96x54) are illegible and stay.
 
 | Texture | Text | Verdict |
 |---|---|---|
@@ -123,6 +123,19 @@ illegible and stay.
 | `DATA05/BG19_154_BG1.gim` `DATA05/GGU_154_a.gim` `DATA05/GGU_176_a.gim` `DATA05/ev12_166.gim` | 浅間神社, 有り, 白砂代座, 滅多ボリ屋 on signs; those seen from behind stay mirrored | redraw |
 | `DATA05/GGU_208_a.gim` `DATA05/GGU_210_a.gim` | title logo | keep (D9) |
 | `DATA05/ev18_116_02.gim` | 英国 on a seal | redraw |
+| `DATA05/BG01_113.gim` `DATA05/BG03_052_r.gim` `DATA05/BG03_054r.gim` `DATA05/BG03_099_r.gim` `DATA05/BG09_309.gim` `DATA05/GGU_036_a.gim` `DATA05/GGU_123_a.gim` `DATA05/ev09_344-01_3.gim` | street boards 多摩 / 奥多摩 / 村山, 千客萬来 banners, 酒処 lantern | redraw |
+| `DATA05/BG05_309.gim` `DATA05/BG05_323.gim` `DATA05/BG05_325.gim` `DATA05/BG07_106_r.gim` `DATA05/BG07_107.gim` `DATA05/BG13_231.gim` `DATA05/BG13_246.gim` `DATA05/ev13_246.gim` `DATA05/BG01_091_351.gim` `DATA05/BG03_129.gim` | banners and shop curtains: 千客萬来, 備前堂, 呉服太物問屋, 茶 | redraw |
+| `DATA05/BG00_002_1.gim` `DATA05/BG00_102_1.gim` `DATA05/BG06_229_239.gim` `DATA05/GGU_049_a.gim` `DATA05/GGU_107_a.gim` `DATA05/ev06_248_02.gim` | wall posters: 祭り, 生徒総会, 茶, 弓道, 清掃当番表 (the roster wheel's names are unreadable and stay) | redraw |
+| `DATA05/BG05_120_132r.gim` `DATA05/BG07_169_174.gim` `DATA05/BG09_353.gim` `DATA05/ev09_353.gim` `DATA05/ev09_354_1.gim` `DATA05/ev09_354_2.gim` `DATA05/GGU_035_a.gim` `DATA05/GGU_145_a.gim` | 天下, 天 crest, school gate plaque, 会計 armband, 元信 banners, 武 on headbands | redraw |
+| `DATA05/BG17_256.gim` `DATA05/BG17_290_317_BG0.gim` `DATA05/BG17_290_317_BG1.gim` `DATA05/BG19_050.gim` `DATA05/BG26_360.gim` `DATA05/ev03_204.gim` | stalls (焼き鳥, べ, ハッサンのカレー), バラシ屋 posters, parcel form and stickers | redraw |
+| `DATA05/ev10_055.gim` `DATA05/ev12_032.gim` `DATA05/ev19_182.gim` `DATA05/ev21_092.gim` `DATA05/GGU_008_a.gim` | 浅間神社 / 稲荷SANCT on floating frames | redraw |
+| `DATA05/GGU_020_a.gim` `DATA05/GGU_034_a.gim` | purification prayer round magic circles | redraw (`ring()`) |
+| `DATA05/BG00_005_1.gim` `DATA05/BG00_005_2.gim` `DATA05/BG00_105_1.gim` `DATA05/BG00_105_2.gim` `DATA05/BG06_111.gim` | tiny timetable grid | keep (illegible) |
+| `DATA05/ev00_003_00a_0.gim` `DATA05/ev00_003_00a_1.gim` `DATA05/ev00_003_00b_0.gim` `DATA05/ev00_003_00b_1.gim` `DATA05/ev00_003_00c_0.gim` `DATA05/ev00_003_00c_1.gim` `DATA05/ev00_003_00d_0.gim` `DATA05/ev00_003_00d_1.gim` `DATA05/ev00_003_00e_0.gim` `DATA05/ev00_003_00e_1.gim` `DATA05/ev00_003_00f_0.gim` `DATA05/ev00_003_00f_1.gim` `DATA05/ev00_003_00j_0.gim` `DATA05/ev00_003_00j_1.gim` | 3-6 px title strip on a book | keep (illegible) |
+| `DATA05/BG01_275.gim` `DATA05/BG03_019_138.gim` `DATA05/BG18_315.gim` `DATA05/GGU_056_a.gim` | tiny door plaques and a far stall | keep (illegible) |
+| `DATA05/ev12_149.gim` `DATA05/ev17_204.gim` `DATA05/ev24_049_02_1.gim` `DATA05/ev24_077.gim` `DATA05/ev24_187.gim` `DATA05/ev26_259_01.gim` `DATA05/ev26_426.gim` `DATA05/GGU_143_a.gim` `DATA05/GGU_161_a.gim` | blurred specks, calligraphy and screen text | keep (illegible) |
+| `DATA05/GGU_131_a.gim` | huge cropped glowing glyph; no character can be identified | keep (illegible) |
+| `DATA05/GGU_012_a.gim` | the ring text is already Latin; the panel is blank specks | keep (no Japanese) |
 
 Already English, not rows: `side_bn.psb` (place, time and name banners; DATA04 and DATA05), `mission_eff_*`
 (COMPLETE/FAILED/RESULT), `damage.gim`, `maincmd.psb` UI_main and ship, `skill_plt.gim`, `logo2`-`logo5`,

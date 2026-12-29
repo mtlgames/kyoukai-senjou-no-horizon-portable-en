@@ -30,12 +30,12 @@ def test_literal_breaks_and_leading_blanks():
     e = entry('一行目\\n二行目', ('briefing',), True)
     assert tltext.store(e, 'Line one\\nLine two') == 'Line one\\nLine two'
     e = entry('\u3000\n\u3000\u3000午前８時\n', ('narration',))
-    assert tltext.store(e, '8:00 AM') == '\u3000\n\u3000\u30008:00 AM\n'
+    assert tltext.store(e, '8:00 AM') == '\u3000\n' + '\u3000' * 11 + '8:00 AM\n'     # a caption is centred again
 
 
 def test_arguments_are_measured_from_their_own_values():
     e = entry('武蔵（倉庫）の%sを強化しますか？', ('notice',), True)
-    assert any('lines' in p for p in tltext.width_problems(e, 'Enhance the %s in Musashi (Warehouse)?'))
+    assert any('lines' in p for p in tltext.width_problems(e, 'Do you want to enhance the %s in Musashi (Warehouse)?'))
     assert tltext.width_problems(e, 'Upgrade %s\\nin Musashi (Warehouse)?') == []
     assert tltext.pixels(tltext.widest('gear')) >= tltext.pixels('Long-Range Morningstar Cannon')
 

@@ -127,7 +127,18 @@ def crew(g, level=99, jobs=None):
     return s
 
 
-def fill(g, money=99999999, amount=99, idents=None):
+def strong(g):
+    """A crew that wins: HP, MP and the seven stats, both the base values (+0x48) and the current ones (+0xa8)."""
+    s = state(g)
+    for n in range(CREW[1]):
+        at = s + CREW[0] + n * CREW[2]
+        g.write(at + 0x48, struct.pack('<2I', 9999, 999))
+        g.write(at + 0xa8, struct.pack('<4I', 9999, 9999, 999, 999))
+        for stats in 0x58, 0xb8:
+            g.write(at + stats, struct.pack('<7I', *[250] * 7))
+
+
+def fill(g,money=99999999, amount=99, idents=None):
     """Every shop open, every material and one of every piece of equipment, AMOUNT each, and MONEY."""
     s = state(g)
     records = in_game(g, lambda: [record(g, i) for i in idents or equipment() + items()])

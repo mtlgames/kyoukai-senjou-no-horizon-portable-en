@@ -2,7 +2,7 @@
 
   python -X utf8 tools/debug/tour.py [NAME..] [--rom ISO] [--out DIR] [--jobs 4]
   python -X utf8 tools/debug/tour.py --missing [--out DIR]      English script lines no scene showed (id, text)
-  python -X utf8 tools/debug/tour.py --sheets [--out DIR]       text-box sheets, 16 pages each: DIR/sheets/<first page>.png
+  python -X utf8 tools/debug/tour.py --sheets [--out DIR]       text-box sheets for the QA gate: DIR/<name>/sheet_<n>.png
 
 NAME is a script (EV_A050_00_0_00); without one, every event script with English text. DIR/<name>/pNNN.png are the frames
 and DIR/<name>/shown.txt has `page<TAB>id` for every English string on them (written last: a scene with one newer than the
@@ -29,7 +29,8 @@ from psp_game import BASE, SPRINTF, psp
 
 BOX = (30, 180, 450, 272)   # the message window with its speaker plate
 TEXT = (40, 196, 410, 266)  # its text; the blinking cursor lies outside
-CHAR = 2                    # frames per typed character (measured)
+ROWS = (40, 220, 410, 262)  # its rows: only text is white there, the window dims what is behind it
+CHAR = 2                 # frames per typed character (measured)
 IDLE = 6                    # presses without a new string before a scene counts as over
 FETCH = 0x1c1ba4            # script interpreter, opcode fetch: a0 = its object, a2 = the script in RAM
 START = {'': 'circle w900 circle w600', 'EV_G': 'circle w90 up w30 circle w300 w600 circle w300 w900'}
@@ -127,7 +128,9 @@ class Scene:
 
     def look(self):
         with Image.open(self.g.shot('_probe.png')) as im:
-            return im.convert('RGB').crop(TEXT).tobytes()
+            im = im.convert('RGB')
+        self.ink = any(min(p) >= 248 for p in im.crop(ROWS).getdata())
+        return im.crop(TEXT).tobytes()
 
     def settle(self):
         """Let the new string type out. A press completes a long one, so press only while much of it is left."""
@@ -137,7 +140,7 @@ class Scene:
             self.g.run(12)
             now, spent = self.look(), self.g.f - self.since
             still = still + 1 if now == last else 0
-            if still >= 2 and spent > 30:
+            if still >= 2 and spent > 30 and self.ink:            # the box can stand empty while a character moves in
                 return
             if last and not still and not pressed and spent < size - 40:
                 self.g.run(4, ['circle'])
@@ -194,29 +197,44 @@ def missing(out):
 
 
 def sheets(out, per=16):
-    """Text boxes at double size, 2 x 8 to a sheet, labelled script/page. A page without new text shows the whole frame."""
-    folder = out / 'sheets'
-    folder.mkdir(exist_ok=True)
-    for old in folder.glob('*.png'):
-        old.unlink()
-    pages = []
+    """DIR/<name>/sheet_<n>.png: text boxes at double size, 2 x 8 to a sheet; a page without new text is a whole frame.
+    Also what qa_gate.py scopes a re-tour by: build/strings.tsv (every string's number), build/text.tsv (its English)
+    and DIR/../cover/<name>/log.txt (the numbers a scene showed)."""
+    number, text = {}, ['id\ten']
+    for path in sorted((ROOT / 'script').rglob('*.json')):
+        for r in json.loads(path.read_text(encoding='utf8'))['strings']:
+            number[r['id']] = len(number)
+            text.append(f"{r['id']}\t{json.dumps(r['en'], ensure_ascii=False)}")
+    (ROOT / 'build/strings.tsv').write_text(''.join(f'{i}\t{n:x}\n' for i, n in number.items()), encoding='utf8')
+    (ROOT / 'build/text.tsv').write_text('\n'.join(text) + '\n', encoding='utf8')
+    w, h = (BOX[2] - BOX[0]) * 2, (BOX[3] - BOX[1]) * 2
+    count = 0
     for name in scripts():
         log = out / name / 'shown.txt'
-        if log.exists():
-            text = {l.split('\t')[0] for l in log.read_text(encoding='utf8').splitlines()}
-            pages += [(p, p.stem in text) for p in sorted((out / name).glob('p*.png'))]
-    w, h = (BOX[2] - BOX[0]) * 2, (BOX[3] - BOX[1]) * 2
-    for i in range(0, len(pages), per):
-        sheet = Image.new('RGB', (2 * w + 6, per // 2 * (h + 14)), (0, 0, 60))
-        for k, (p, boxed) in enumerate(pages[i:i + per]):
-            x, y = k % 2 * (w + 6), k // 2 * (h + 14)
-            with Image.open(p) as im:
-                im = im.convert('RGB')
-                tile = im.crop(BOX).resize((w, h), Image.NEAREST) if boxed else im.resize((h * 480 // 272, h))
-            sheet.paste(tile, (x, y + 14))
-            ImageDraw.Draw(sheet).text((x + 2, y + 1), f'{p.parent.name}/{p.stem}', fill=(255, 255, 0))
-        sheet.save(folder / f'{pages[i][0].parent.name}_{pages[i][0].stem}.png')
-    print(len(pages), 'pages')
+        if not log.exists():
+            continue
+        shown = [l.split('\t') for l in log.read_text(encoding='utf8').splitlines()]
+        cover = out.parent / 'cover' / name
+        cover.mkdir(parents=True, exist_ok=True)
+        (cover / 'log.txt').write_text(''.join(f'TEXT {number[i]:x}\n' for _, i in shown), encoding='utf8')
+        pages, boxed = sorted((out / name).glob('p*.png')), {p for p, _ in shown}
+        for old in (out / name).glob('sheet_*.png'):
+            old.unlink()
+        for i in range(0, len(pages), per):
+            part = pages[i:i + per]
+            pairs = [part[k:k + 2] for k in range(0, len(part), 2)]
+            heights = [14 + (h if all(p.stem in boxed for p in pair) else 272) for pair in pairs]
+            sheet, y = Image.new('RGB', (2 * w + 6, sum(heights)), (0, 0, 60)), 0
+            for pair, height in zip(pairs, heights):
+                for x, p in zip((0, w + 6), pair):
+                    with Image.open(p) as im:
+                        im = im.convert('RGB')
+                        sheet.paste(im.crop(BOX).resize((w, h), Image.NEAREST) if p.stem in boxed else im, (x, y + 14))
+                    ImageDraw.Draw(sheet).text((x + 2, y + 1), f'{name}/{p.stem}', fill=(255, 255, 0))
+                y += height
+            sheet.save(out / name / f'sheet_{i // per:02}.png')
+            count += 1
+    print(count, 'sheets')
     return 0
 
 

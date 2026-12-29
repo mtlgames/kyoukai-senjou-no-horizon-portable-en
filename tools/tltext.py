@@ -232,7 +232,7 @@ def limits(e):
 
 
 def wrap(text, px, script=False, values=None):
-    """Fewest lines, then the most even ones. A word wider than the box stays on its own line for check to report."""
+    """Fewest lines, then no word alone on the last one, then the most even ones. A word wider than the box stays on its own line for check to report."""
     words = text.split(' ')
     width = [pixels(w, script, values) for w in words]
     space = tables()[1][' ']
@@ -245,7 +245,7 @@ def wrap(text, px, script=False, values=None):
                 break
             slack = max(px - total, 0)
             last = end == len(words)
-            cost = 0 if last and total * 3 > px else slack * slack
+            cost = px * px if last and 0 < start == end - 1 else 0 if last and total * 3 > px else slack * slack
             option = (best[start][0] + 1, best[start][1] + cost, start)
             if best[end] is None or option < best[end]:
                 best[end] = option
@@ -271,7 +271,9 @@ def store(e, en):
     raw = e['raw'].replace(BR, '\n') if e['literal'] else e['raw']
     head = re.match('[\u3000\n]*', raw)[0]
     tail = re.search('[\u3000\n]*$', raw)[0] if len(head) < len(raw) else ''
-    if 'narration' not in e['boxes'] and '\n' not in head:
+    if 'narration' in e['boxes'] and head.endswith('\u3000' * 2):   # a caption: centred on x 240, text starts at x 50
+        head = head.rstrip('\u3000') + '\u3000' * round((190 - pixels(en) / 2) / 14)
+    elif 'narration' not in e['boxes'] and '\n' not in head:
         head = re.sub('\u3000', '  ', head) if e['box'] != 'quantity' else head
     if squeezable(e):  # one full-width byte, blank included, and the engine draws the string unscaled
         head, tail = head.replace('\u3000', ''), tail.replace('\u3000', '')

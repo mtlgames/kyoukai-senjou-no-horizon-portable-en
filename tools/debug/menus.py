@@ -1,14 +1,16 @@
 """Menu tour of a build: walk every menu with full lists (stress.py), shoot it, log every string it draws.
 
-    python -X utf8 tools/debug/menus.py [NAME..] [--rom ISO] [--out DIR]
+    python -X utf8 tools/debug/menus.py [NAME..] [--rom ISO] [--out DIR] [--sheets SHEETS]
 
 ROUTES: name -> 'START steps'. START is an earlier route's =state, `title` (title menu), `hub` (new game) or `full` (hub
 after stress.fill). Steps: key; wN wait; aN N times circle, right (plays a battle), a shot whenever the text is new; t close
-a first-visit tutorial; +NAME shot; =NAME savestate; !FUNCTION a change from CHANGES.
-DIR/<name>_<shot>.png and DIR/sheets/<name>_<n>.png; DIR/draws/<name>.tsv: shot, call site, x, y, size, squeezed (0 = the
-patch does not know the call), string.
+a first-visit tutorial; +NAME shot; =NAME savestate; !NAME[:ARGUMENT] a change from CHANGES.
+DIR/<name>_<shot>.png; DIR/draws/<name>.tsv: shot, call site, x, y, size, squeezed (0 = the patch does not know the call),
+string; SHEETS/menu_<name>/sheet_<n>.png for the QA gate. The original for comparison:
+    menus.py --rom "rom/Kyoukai Senjou no Horizon Portable.iso" --out work/qa/menus_jp --sheets work/qa/tour_jp
 """
 import argparse
+import re
 import struct
 import sys
 import time
@@ -94,14 +96,26 @@ ROUTES = {
     'fight': 'title down w20 down w20 ' + 'circle w200 ' * 8 + '=bat +a circle w120 +b square w60 +c square w60 triangle w60 '
              '+d cross w60 circle w200 +e',
     'fight2': 'bat right w20 right w20 +a circle w90 +b w90 +c w90 +d w120 +e a40',
-    'mission': 'off down circle w200 t w60 circle w150 circle w120 circle w150 +a circle w150 +b circle w150 +c '
+    'mission': 'off !strong down circle w200 t w60 circle w150 circle w120 circle w150 +a circle w150 +b circle w150 +c '
                'circle w150 +d a120',
 }
+def offer(g, ident):
+    """Mission IDENT takes the place of a new game's only one, After School. Before Mission Select is entered."""
+    ram = g.mem(0x08800000, 0x1800000)
+    for m in re.finditer(b'MM0002A\0', ram):
+        g.write(0x08800000 + m.start(), ident.encode())
+
+
 CHANGES = {
+    'offer': offer,
+    'strong': stress.strong,
     'alchemists': lambda g: stress.crew(g, jobs=[8]),
     'jobs': lambda g: stress.crew(g, jobs=list(range(20))),
     'rank': lambda g: g.write(stress.state(g) + 0x10, b'\3\0\0\0'),    # Musashi Rank Top
 }
+
+
+BATTLE = 0x1db8b0           # draws the message under a battle
 
 
 def known(site, x, cell):
@@ -140,13 +154,16 @@ def play(g, name, steps, out, states):
             states[step[1:]] = out / 'states' / f'{step[1:]}.ppst'
             g.save_state(str(states[step[1:]]))
         elif step[0] == '!':
-            CHANGES[step[1:]](g)
-        elif step[0] == 'a' and step[1:].isdigit():
+            change, *of = step[1:].split(':')
+            CHANGES[change](g, *of)
+        elif step[0] in 'am' and step[1:].isdigit():
             seen = set()
             for _ in range(int(step[1:])):
                 g.tap('circle', 50)
                 new = draws(g)
                 text = tuple(sorted((d[0], d[5]) for d in new if d[5].strip()))
+                if step[0] == 'm' and any(d[0] == BATTLE for d in new):
+                    continue
                 if text and text not in seen:
                     seen.add(text)
                     g.shot(f'{name}_a{len(seen):03}.png')
@@ -161,9 +178,10 @@ def play(g, name, steps, out, states):
     return found
 
 
-def sheets(out, name, per=3):
-    """A route's shots at double size, PER to a sheet: DIR/sheets/<route>_<n>.png."""
-    for old in (out / 'sheets').glob(f'{name}_*.png'):
+def sheets(out, name, folder, per=3):
+    """A route's shots at double size, PER to a sheet: FOLDER/sheet_<n>.png."""
+    folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.glob('*.png'):
         old.unlink()
     shots = sorted(out.glob(f'{name}_*.png'))
     for i in range(0, len(shots), per):
@@ -173,7 +191,7 @@ def sheets(out, name, per=3):
             with Image.open(shot) as im:
                 sheet.paste(im.convert('RGB').resize((960, 544), Image.NEAREST), (0, k * 560 + 16))
             ImageDraw.Draw(sheet).text((2, k * 560 + 2), shot.stem, fill=(255, 255, 0))
-        sheet.save(out / f'sheets/{name}_{i // per:02}.png')
+        sheet.save(folder / f'sheet_{i // per:02}.png')
 
 
 def main():
@@ -181,8 +199,9 @@ def main():
     ap.add_argument('names', nargs='*')
     ap.add_argument('--rom', type=Path, default=OUTPUT)
     ap.add_argument('--out', type=Path, default=ROOT / 'work/qa/menus')
+    ap.add_argument('--sheets', type=Path, default=ROOT / 'work/qa/tour')
     args = ap.parse_args()
-    for folder in 'states', 'draws', 'sheets':
+    for folder in 'states', 'draws':
         (args.out / folder).mkdir(parents=True, exist_ok=True)
     g, states, bad, t = tour.Worker(args.rom, args.out / 'states'), {}, [], time.time()
     states['title'] = g.states[None]
@@ -208,7 +227,7 @@ def main():
             continue
         (args.out / f'draws/{name}.tsv').write_text(''.join(
             '\t'.join((shot, f'{d[0]:x}', *map(str, d[1:5]), repr(d[5]))) + '\n' for shot, d in rows), encoding='utf8')
-        sheets(args.out, name)
+        sheets(args.out, name, args.sheets / f'menu_{name}')
         print(name, round(time.time() - t), 's', flush=True)
     g.close()
     print(len(bad), 'failed', *bad)

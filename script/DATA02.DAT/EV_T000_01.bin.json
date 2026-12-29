@@ -122,7 +122,7 @@
     298
    ],
    "jp": "『ＨＳＰスロット』\nＨＳＰターンでのみ使用可能なスロットです。\nパッシブ系以外のスキルが入れられます。\n",
-   "en": "'HSP Slots'\nThese can be used only on an HSP turn.\nThey take any skill except passive ones.\n",
+   "en": "'HSP Slots' These can be used only\non an HSP turn. They take any skill\nexcept passive ones.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -134,7 +134,7 @@
     333
    ],
    "jp": "『ＳＰスロット』\nＳＰ、ＨＳＰターンでのみ使用可能なスロットです。\nＨＳＰスキルとパッシブ系のスキルは入れられません。\n",
-   "en": "'SP Slots'\nUsable only on SP and HSP turns. They do\nnot take HSP skills or passive skills.\n",
+   "en": "'SP Slots' Usable only on SP and HSP\nturns. They do not take HSP skills\nor passive skills.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -146,7 +146,7 @@
     368
    ],
    "jp": "『Ｃｏスロット』\nあらゆるターンで使用可能なスロットですが、ＨＳＰ、\nＳＰスキル、パッシブ系のスキルは入れられません。\n",
-   "en": "'Co Slots'\nThese can be used on any turn, but they\ndo not take HSP, SP or passive skills.\n",
+   "en": "'Co Slots' These can be used on any\nturn, but they do not take HSP, SP\nor passive skills.\n",
    "max": null,
    "box": "script",
    "status": "todo",
@@ -158,7 +158,7 @@
     403
    ],
    "jp": "『Ｆｒｅｅスロット』\n一部のＦｒｅｅ対応スキルのみが入れられます。\n",
-   "en": "'Free Slots'\nThese take only certain\nFree-compatible skills.\n",
+   "en": "'Free Slots' These take only certain\nFree-compatible skills.\n",
    "max": null,
    "box": "script",
    "status": "todo",
