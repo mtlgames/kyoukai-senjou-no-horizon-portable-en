@@ -67,7 +67,7 @@ def test_popup_in_the_gate_frame_is_narrower():
 
 def test_player_names_count_at_their_longest():
     for name in ('[モブ夫]', '[モブ子]'):
-        assert tltext.pixels(name, True) == 6 * 14
+        assert tltext.pixels(name, True) == tltext.pixels('M' * 8, True)
     e = entry('「[モブ夫]様」')
     assert tltext.width_problems(e, '"[モブ夫]-sama' + 'a' * 300 + '"')
 

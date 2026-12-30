@@ -83,6 +83,9 @@ ROUTES = {
     'carry': 'carry down circle w90 +a circle w90 +b down w20 circle w60 +c cross w90 +d circle w90 +e circle w90 +f '
              'circle w120 +g circle w120 +h',
     'cls2': 'cls down circle w120 +a circle w120 +b circle w120 +c',
+    'mob': 'eve !mob:0 right down down circle w200 t w60 circle w200 cross w150 cross w200 circle w150 +a circle w150 +b '
+           'circle w150 +c right w20 circle w20 circle w60 +d start w200 +e circle w200 +f',
+    'mob2': 'eve !mob:1 right down down circle w200 t w60 circle w200 cross w150 cross w200 circle w150 +a',
     # title menu: options, gallery
     'title': 'title +a down w20 +b down w20 +c down w20 +d down w20 +e',
     'options': 'title down w20 down w20 down w20 circle w200 +a down w20 +b down w20 +c down w20 +d',
@@ -126,8 +129,16 @@ def offer(g, ident):
         g.write(0x08800000 + m.start(), ident.encode())
 
 
+def mob(g, girl):
+    """The classroom entered next leads to the naming of a mob character, as it does when the story gets that far."""
+    g.hook(0x4c57c, lambda g: g.set_reg('v0', 2))       # how far the story was on the way in
+    g.hook(0x4c690, lambda g: g.set_reg('v0', 3))       # and is on the way out
+    g.hook(0xe08a0, lambda g: g.set_reg('a1', int(girl)))
+
+
 CHANGES = {
     'offer': offer,
+    'mob': mob,
     'strong': stress.strong,
     'alchemists': lambda g: stress.crew(g, jobs=[8]),
     'jobs': lambda g: stress.crew(g, jobs=list(range(20))),

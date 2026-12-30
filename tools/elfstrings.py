@@ -14,6 +14,14 @@ from textformats import require
 BASE = 0xc0                  # file offset - module address
 LOAD = 0x08804000
 FRAMES = 0x35ff30            # fixed 120-byte fields from here on
+# Strings the code compares with data that stays Japanese: [name] tags, officer posts, styles, ranks of drops, a layout
+# element. The code keeps the Japanese; a table that shows the same string gets the English.
+KEYS = {
+    0x30520c, 0x30521c, 0x305238, 0x305240, 0x305250, 0x30526c,
+    0x306b34, 0x306b3c, 0x306b44, 0x306b50, 0x306b60, 0x306b6c, 0x306b7c, 0x306b88, 0x306b98, 0x306bac, 0x306bc0,
+    0x306bd4, 0x306be8, 0x306bfc, 0x306c10, 0x306c18, 0x306c24,
+    0x306c30, 0x306c38, 0x306c40, 0x306c4c, 0x306c58, 0x306c60, 0x306c6c, 0x306c74, 0x306c7c, 0x306c80, 0x306c88,
+    0x3093c8, 0x3093d0, 0x3093d8, 0x353ea8}
 
 
 def pairs(b):
@@ -64,6 +72,10 @@ def place(b, edits):
         words = [r for r in refs[off] if isinstance(r, int)]
         code = lows.get(off, [])
         require(words or code, f'no reference to {off:#x}')
+        if off in KEYS:
+            if words:
+                moving.append((True, -len(raw), off, raw, words, []))
+            continue
         moving.append((all(lui for _, lui in code), -len(raw), off, raw, words, code))
         if free and free[-1][1] == off:
             free[-1][1] = stop

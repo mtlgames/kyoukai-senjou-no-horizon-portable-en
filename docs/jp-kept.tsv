@@ -14,22 +14,6 @@
 =orphan	orphan strings in skill.dat: no pointer reaches them
 =record-value	record value the executable compares table cells against (style, rank, faction, slot); not in marker.catalogue, not confirmed in game
 *	-	animation-comment	71511 strings, sha1 e6e1db99323f8a87	animation
-DATA02.DAT/EV_P.pak/EV_P008_154_00.bin	p152	script	"[モブ夫]-sama has now deployed\non 30 missions."\n	name-code
-DATA02.DAT/EV_P.pak/EV_P008_154_01.bin	p152	script	"[モブ夫]-sama has now deployed on\nanother 30 missions."\n	name-code
-DATA02.DAT/EV_P.pak/EV_P008_154_02.bin	p152	script	"[モブ夫]-sama has now deployed on\nanother 30 missions."\n	name-code
-DATA02.DAT/EV_P.pak/EV_P008_154_02.bin	p198	script	"[モブ夫]-sama has earned the maximum\nEXP for mission deployment milestones."\n	name-code
-DATA02.DAT/EV_P.pak/EV_P008_155_00.bin	p152	script	"[モブ子]-sama has now deployed\non 30 missions."\n	name-code
-DATA02.DAT/EV_P.pak/EV_P008_155_01.bin	p152	script	"[モブ子]-sama has now deployed on\nanother 30 missions."\n	name-code
-DATA02.DAT/EV_P.pak/EV_P008_155_02.bin	p152	script	"[モブ子]-sama has now deployed on\nanother 30 missions."\n	name-code
-DATA02.DAT/EV_P.pak/EV_P008_155_02.bin	p198	script	"[モブ子]-sama has earned the maximum\nEXP for mission deployment milestones."\n	name-code
-DATA02.DAT/EV_P008_154_00.bin	p152	script	"[モブ夫]-sama has now deployed\non 30 missions."\n	name-code
-DATA02.DAT/EV_P008_154_01.bin	p152	script	"[モブ夫]-sama has now deployed on\nanother 30 missions."\n	name-code
-DATA02.DAT/EV_P008_154_02.bin	p152	script	"[モブ夫]-sama has now deployed on\nanother 30 missions."\n	name-code
-DATA02.DAT/EV_P008_154_02.bin	p198	script	"[モブ夫]-sama has earned the maximum\nEXP for mission deployment milestones."\n	name-code
-DATA02.DAT/EV_P008_155_00.bin	p152	script	"[モブ子]-sama has now deployed\non 30 missions."\n	name-code
-DATA02.DAT/EV_P008_155_01.bin	p152	script	"[モブ子]-sama has now deployed on\nanother 30 missions."\n	name-code
-DATA02.DAT/EV_P008_155_02.bin	p152	script	"[モブ子]-sama has now deployed on\nanother 30 missions."\n	name-code
-DATA02.DAT/EV_P008_155_02.bin	p198	script	"[モブ子]-sama has earned the maximum\nEXP for mission deployment milestones."\n	name-code
 DATA02.DAT/debug_effect.lst	f0	comment	 打撃	comment
 DATA02.DAT/debug_effect.lst	f1	comment	 斬撃	comment
 DATA02.DAT/debug_effect.lst	f10	comment	 弓・銃	comment
@@ -26475,6 +26459,7 @@ EBOOT.ELF	p1d1054,p1d21ec	executable	SKILL用	csvb-name
 EBOOT.ELF	p1d1068	executable	ITEM用	csvb-name
 EBOOT.ELF	p1d20e4	executable	顔アイコン	layout
 EBOOT.ELF	p1d20fc	executable	スタイル	record-value
+EBOOT.ELF	p1d2108	executable	オリオトライ	record-value
 EBOOT.ELF	p1d212c	executable	状態異常表示	layout
 EBOOT.ELF	p1d2138	executable	リーダーアイコン	layout
 EBOOT.ELF	p1d2140	executable	名前	record-value
@@ -26564,6 +26549,34 @@ EBOOT.ELF	p205bcc	executable	ランク	record-value
 EBOOT.ELF	p205be4	executable	文字	record-value
 EBOOT.ELF	p205c08	executable	プレート下地	layout
 EBOOT.ELF	p205c28	executable	枠	record-value
+EBOOT.ELF	p3352c,p33718	executable	無し	record-value
+EBOOT.ELF	p33564	executable	総長	record-value
+EBOOT.ELF	p3357c	executable	生徒会長	record-value
+EBOOT.ELF	p33594	executable	生徒会副会長	record-value
+EBOOT.ELF	p335ac	executable	生徒会会計	record-value
+EBOOT.ELF	p335c4	executable	生徒会会計補佐	record-value
+EBOOT.ELF	p335dc	executable	生徒会書記	record-value
+EBOOT.ELF	p335f4	executable	総長連合副長,	record-value
+EBOOT.ELF	p3360c	executable	総長連合第一特務	record-value
+EBOOT.ELF	p33624	executable	総長連合第二特務	record-value
+EBOOT.ELF	p3363c	executable	総長連合第三特務	record-value
+EBOOT.ELF	p33654	executable	総長連合第四特務	record-value
+EBOOT.ELF	p3366c	executable	総長連合第五特務	record-value
+EBOOT.ELF	p33684	executable	総長連合第六特務	record-value
+EBOOT.ELF	p3369c	executable	武蔵王	record-value
+EBOOT.ELF	p336b4	executable	武蔵副王	record-value
+EBOOT.ELF	p336c4	executable	極東当主	record-value
+EBOOT.ELF	p3372c	executable	学生	record-value
+EBOOT.ELF	p33740	executable	遊び人	record-value
+EBOOT.ELF	p33754	executable	白魔術師	record-value
+EBOOT.ELF	p33768	executable	黒魔術師	record-value
+EBOOT.ELF	p3377c	executable	巫女	record-value
+EBOOT.ELF	p33790	executable	錬金術士	record-value
+EBOOT.ELF	p337a4	executable	騎士	record-value
+EBOOT.ELF	p337b8	executable	格闘士	record-value
+EBOOT.ELF	p337cc	executable	侍	record-value
+EBOOT.ELF	p337e0	executable	忍者	record-value
+EBOOT.ELF	p337f4	executable	工士	record-value
 EBOOT.ELF	p358964,p358ab8,p358bb4	executable	識別名（半角15文字まで）	csvb-name
 EBOOT.ELF	p358968	executable	ベースとなる武器防具ID	record-value
 EBOOT.ELF	p35896c	executable	スキルセット0	csvb-name
@@ -26861,6 +26874,15 @@ EBOOT.ELF	p57498	executable	中位	record-value
 EBOOT.ELF	p574c0	executable	上位	record-value
 EBOOT.ELF	p574e8	executable	最上位	record-value
 EBOOT.ELF	p5764c	executable	売却不可	record-value
+EBOOT.ELF	p59294	executable	下位	record-value
+EBOOT.ELF	p592c0	executable	上位	record-value
+EBOOT.ELF	p592e0	executable	最上位	record-value
+EBOOT.ELF	p60dc	executable	マイキャラ男	record-value
+EBOOT.ELF	p6164	executable	マイ・キャラクター・男子	record-value
+EBOOT.ELF	p61cc	executable	モブ夫	record-value
+EBOOT.ELF	p6234	executable	マイキャラ女	record-value
+EBOOT.ELF	p629c	executable	マイ・キャラクター・女子	record-value
+EBOOT.ELF	p6304	executable	モブ子	record-value
 EBOOT.ELF	p8f888	executable	劔ﾙ?	binary
 EBOOT.ELF	pc135c	executable	劔ﾉ?	binary
 EBOOT.ELF	pd851c	executable	劔ﾉ?	binary

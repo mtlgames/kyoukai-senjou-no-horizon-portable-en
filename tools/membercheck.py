@@ -144,6 +144,8 @@ MODULE = 0xc0                       # file offset - module address
 DATA_SEGMENT = 0x390680             # file offset of the second segment, whose relocations have 1 in the second byte
 RELOCATIONS = 0x392c20, 0xd4498     # offset, size
 FRAMES = {0x35ff30 + 168 * i: 120 for i in range(16)}
+# (first, last) of the strings that code compares with Japanese data: name tags, posts and styles, drop ranks, a layout name.
+COMPARED = (0x30520c, 0x30526c), (0x306b34, 0x306c88), (0x3093c8, 0x3093d8), (0x353ea8, 0x353ea8)
 
 
 def targets(b):
@@ -183,9 +185,13 @@ def executable(old, new, edits, code):
 
     pool = bytearray(len(old))      # where moved strings may land: the slots of the strings being replaced
     used = bytearray(len(old))
+    keys = {at for at in edits if any(a <= at <= z for a, z in COMPARED)}
     for at in edits:
         end = old.index(0, at)
-        if at in FRAMES:
+        if at in keys:
+            if new[at:end + 1] != old[at:end + 1]:
+                bad.append(f'{at:#x}: a compared string changed')
+        elif at in FRAMES:
             writable(at, at + FRAMES[at])
             if new[at:at + FRAMES[at]] != edits[at].ljust(FRAMES[at], b'\0'):
                 bad.append(f'{at:#x}: not the expected frame name')
@@ -197,7 +203,7 @@ def executable(old, new, edits, code):
     after, _ = targets(new)
     for at, was in before.items():
         now = after[at]
-        if was not in edits or was in FRAMES:
+        if was not in edits or was in FRAMES or was in keys and at in uppers:
             if now != was:
                 bad.append(f'{at:#x}: pointer {was:#x} -> {now:#x} is not a translated string')
             elif was < len(pool) and pool[was]:

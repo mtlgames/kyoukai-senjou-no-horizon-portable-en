@@ -25,6 +25,12 @@ against a fresh extraction. It allows translations, notes and box measurements t
   designer comments). `data` marks identifiers, headers, layout labels and comments. `unreferenced` is
   reserved for skill pool entries without a matching record field. Test these roles during the marker pass.
   Some EBOOT strings match CSVB lookup keys. Don't blindly translate or mark every EBOOT candidate.
+  The code compares 38 of them (strcmp is 0x20BF30) with text that stays Japanese: the names a `[..]` tag may ask for
+  (0x5F78), officer posts (0x3343C), styles (0x33630), the rank of a drop (0x591AC, for enemy, land and place drops) and a
+  battle layout element (0x1D1FB8). `elfstrings.KEYS` keeps the Japanese at those references while tables that show the same
+  string get the English.
+- `[モブ夫]` and `[モブ子]` show nothing in the original either: 0x5F78 gets only the first letter (seen in PPSSPP,
+  EV_P008_154_00). The English of those lines does without the name.
 - The table codec in `tools/tbl.py` uses CP932 with FB A7 for 誾 and FA 52 for Ⅸ. Python's default encoder
   normalizes these to EE 8B and 87 5C. UTF-8 has a separate table. Whitespace and control tags are preserved.
   All 152,988 parsed fields roundtrip (2,546,971 payload bytes, zero hex escapes). This includes empty slots

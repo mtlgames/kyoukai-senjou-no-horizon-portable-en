@@ -125,7 +125,8 @@ def problems(e, en, terms):
         out.append("blank at an end or double space (the tool restores the layout's blanks)")
     if "\\" in plain or "\t" in en:
         out.append("backslash or tab in the English")
-    want, have = (Counter(x for x in CODE.findall(t) if x[0] == "[") for t in (jp, en))
+    # The game shows nothing for a mob's name tag, in Japanese either, so English may leave it out.
+    want, have = (Counter(x for x in CODE.findall(t) if x[0] == "[" and "モブ" not in x) for t in (jp, en))
     if want != have:
         out.append(f"control codes differ: JP {dict(want)} EN {dict(have)}")
     if "dialogue" in e["boxes"] and re.search(r"[\[\]]", plain):

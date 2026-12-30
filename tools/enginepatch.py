@@ -90,7 +90,7 @@ SITES = {
     (0x0ce110, None): (164, ''),      # inventory: gallery
     (0x0d3568, None): (140, ''),      # name: outfits there
     (0x0d3904, None): (50, 'b'),      # style
-    (0x0d3e5c, None): (26, ''),       # element
+    (0x0d3e5c, None): (24, ''),       # element
     (0x0cf8a8, None): (124, ''),      # card: skills there
     (0x0cfe14, None): (182, ''),      # ship nicknames there
     (0x0d0574, None): (178, ''),      # titles there
@@ -143,6 +143,16 @@ LEFT = {
     0xa08e0: (0x26840089, 0x26840080),
     0xa0c20: (0x268400c4, 0x268400bd),      # Male, Female: x - 7
     0xa0e44: (0x268400c4, 0x268400bd),
+}
+
+# The keyboard for the two mob characters' names and for party names took only kana, kanji and full-width letters.
+# Now plain letters and digits, and more of them: they stay within the bytes of the 6 and 11 full-width ones.
+KEYBOARD = {
+    0x50dfc: (0x34050001, 0x34050002),      # language: Japanese -> English
+    0xe1658: (0x3411fd00, 0x3411000d),      # input types, mob name
+    0xe1690: (0x34080006, 0x34080008),      # its longest name
+    0x14ef28: (0x3409fd00, 0x3409000d),     # input types, party name
+    0x14ef20: (0x3408000b, 0x34080010),
 }
 
 # The skill panel cuts its own font size by the byte count (12 px down to 3 for 19 letters) before it draws.
@@ -546,7 +556,8 @@ def patches():
             (WIDTHS_AT, None, widths() + b'\0'),
             *((at, struct.pack('<I', w), struct.pack('<I', 0x34000001 | w & 0x1f0000))
               for at, w in SHRINK.items()),
-            *((at, struct.pack('<I', old), struct.pack('<I', new)) for at, (old, new) in LEFT.items())] + inlinetext.patches()
+            *((at, struct.pack('<I', old), struct.pack('<I', new))
+              for at, (old, new) in (LEFT | KEYBOARD).items())] + inlinetext.patches()
 
 
 # SHA-256 of both areas as dumped: proves we overwrite the functions that were analysed.
