@@ -67,7 +67,7 @@ the marker image. "site" = draw call identified, squeeze not seen there. "guess"
 | name (shop crew tab) | 104 | 10 | `0x1d09c`, x 48 | site |
 | name plate on profile screens | 140 | 14 | `0x841e8` | guess |
 | command | 112 | 14 | `0xedeec` x 30, `0xb0aac` x 30 | site |
-| item list on character screens | 176 | 14 | `0x79dd8`, x 45 | SITE_ITEMS |
+| item list on character screens | 176 | 14 | `0x79dd8`, any other x (45 at rest, less while it slides in) | SITE_ITEMS |
 | card (skill list, the same call) | 88: the patch reads the open tab from the list object (`0xd14` of the caller's frame, tab at +0xd8, 2 = skills) | 14 | `0x79dd8`, x 45 | SITE_ITEMS |
 | item-action | 80 | 14 | `0x79dd8`, x 244 | English |
 | equipment-heading | 228 | 14 | `0x2a678`, x 189 | site |

@@ -35,9 +35,9 @@ SITES = {
     (0x0b0aac, 30): (112, ''),        # command: student council
     (0x01d09c, 48): (104, ''),        # name: shop crew tab
     (0x0b0aac, 374): (62, ''),       # label: crew assignment bonus
-    (0x079dd8, 45): (176, ''),        # item list; the skill tab gets CARD
     (0x079dd8, 46): (90, ''),         # skills to set on a weapon, up to the turn column
     (0x079dd8, 244): (80, ''),        # item-action
+    (0x079dd8, None): (176, ''),      # item list, also while it slides in; the skill tab gets CARD
     (0x02a678, 189): (228, ''),       # equipment-heading
     (0x02a678, CELL + 1): (40, 'b'),  # weapon-type
     (0x020dfc, 24): (408, ''),        # detail: skill description, two rows, no wrap (tltext.boxes_of)
@@ -90,7 +90,7 @@ SITES = {
     (0x0d3e5c, None): (30, ''),       # element
     (0x0cf8a8, None): (124, ''),      # card: skills there
     (0x0cfe14, None): (182, ''),      # ship nicknames there
-    (0x0d0574, None): (182, ''),      # titles there
+    (0x0d0574, None): (178, ''),      # titles there
     (0x05e3f8, None): (82, 'c'),      # hub
     (0x07e9e0, None): (216, ''),      # item detail heading
     (0x081384, None): (216, ''),      # skill detail heading

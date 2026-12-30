@@ -13,7 +13,7 @@ def draw(sheet, rect, text, style):
     sheet.erase(rect)
     # the status sheet's own English is heavy: thicken Liberation a little to match
     font, size, stroke = (SANS, 12, 0.3) if style == 'status' else (NARROWR, 13, 0)
-    limit = w - 8 if style == 'status' else w             # the grey cell is narrower than the picture
+    limit = w - 8             # the grey status cell is narrower than the picture; the option labels start at the screen's edge
     mask, scale = text_mask(text, font, size, w, h, min(box[3] - 1, h - 3), limit, cx=w / 2, stroke=stroke)
     sheet.put((x, y), mask, GREY)
     return scale

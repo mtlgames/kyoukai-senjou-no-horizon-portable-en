@@ -32,8 +32,10 @@ BOX = (30, 180, 450, 272)   # the message window with its speaker plate
 TEXT = (40, 196, 410, 266)  # its text; the blinking cursor lies outside
 ROWS = (40, 220, 410, 262)  # its rows: only text is white there, the window dims what is behind it
 CHAR = 2                 # frames per typed character (measured)
-IDLE = 6                    # presses without a new string before a scene counts as over
+IDLE = 20                   # presses without a new string before a scene counts as over (EV_A008 pans for 8)
 FETCH = 0x1c1ba4            # script interpreter, opcode fetch: a0 = its object, a2 = the script in RAM
+# title menu: Options, Message Speed: Instant (less than half the frames, the same boxes), back to New Game
+INSTANT = 'down w20 down w20 down w20 circle w200 down w20 down w20 down w20 down w20 left w20 left w20 cross w200 up up up'
 START = {'': 'circle w900 circle w600', 'EV_G': 'circle w90 up w30 circle w300 w600 circle w300 w900'}
 
 
@@ -46,6 +48,8 @@ class Worker(warp.Game):
     def __init__(self, rom, out):
         super().__init__(str(rom), str(out))
         self.boot_to_menu()
+        for step in INSTANT.split():
+            self.run(int(step[1:])) if step[0] == 'w' else self.tap(step)
         self.states = {None: out / 'title.ppst'}
         self.save_state(str(self.states[None]))
 
@@ -152,23 +156,23 @@ class Scene:
     def look(self):
         with Image.open(self.g.shot('_probe.png')) as im:
             im = im.convert('RGB')
-        self.ink = any(min(p) >= 248 for p in im.crop(ROWS).getdata())
+        grey = im.convert('L')                                 # the open window's top border: one dark row, one white
+        self.boxed = [grey.crop((240, y, 430, y + 1)).getextrema() for y in (216, 217)] == [(64, 64), (255, 255)]
+        dark, light = grey.crop(ROWS).getextrema()
+        self.ink = light >= 240 and dark < 200                 # a white fade is not text
         return im.crop(TEXT).tobytes()
 
     def settle(self):
-        """Let the new string type out. A press completes a long one, so press only while much of it is left."""
-        size, count = max(len(r['en']) for r in self.new) * CHAR, len(self.new)
-        last, still, pressed = None, 0, False
-        while self.g.f - self.since < size + 150:
+        """Let the new string type out. No press to complete it: one that comes late skips the page."""
+        size = max(len(r['en']) for r in self.new) * CHAR
+        last, still = None, 0
+        while self.g.f - self.since < size + 900:                 # a scene can fade in for 400 frames first
             self.g.run(12)
             now, spent = self.look(), self.g.f - self.since
             still = still + 1 if now == last else 0
-            if still >= 2 and spent > 30 and self.ink:            # the box can stand empty while a character moves in
+            # the box can stand empty while a character moves in; narration has no box, but neither has a scene fading in
+            if still >= 2 and self.ink and (self.boxed or spent > 400):
                 return
-            if self.press and last and not still and not pressed and spent < size - 40:
-                self.g.run(4, ['circle'])
-                pressed = True
-                assert len(self.new) == count, 'a press meant to complete a line skipped it'
             last = now
 
     def play(self, folder):
@@ -312,14 +316,13 @@ def main():
                 g = g or Worker(args.rom, args.out / f'_worker{n}')
                 g.out = str(folder)
                 played = Scene(g, name, args.branches)
-                played.press = bool(tries)                # some scenes go on by themselves: the second try only waits
                 shown = played.play(folder)
                 (folder / '_probe.png').unlink(missing_ok=True)
                 (folder / 'shown.txt').write_text(''.join(f'{p}\t{i}\n' for p, i in shown), encoding='utf8')
                 print(name, len(list(folder.glob('p*.png'))), 'pages', len({i for _, i in shown}), 'of',
                       len(played.rows), 'strings', flush=True)
             except Exception as e:                        # a dead or confused emulator: replace it, retry once
-                if g and not isinstance(e, AssertionError):
+                if g:
                     g.close()
                     g = None
                 if tries:

@@ -1,0 +1,420 @@
+"""String sweep of a build: every English string outside the event scripts goes through the game's own drawing code.
+
+  python -X utf8 tools/debug/sweep.py [NAME..] [--limit N]    play sweeps: shots, sheets, shown.txt
+  python -X utf8 tools/debug/sweep.py --cover                  coverage logs of all sweeps and of the menu tour (menus.py)
+
+A list sweep opens its screen once (a menus.py route), then stops at the menu draw call (enginepatch.DRAW) and hands it the
+next strings instead of the row's own: position, squeeze, wrap and font are the game's. `talk` feeds the message box of an
+event, `popup` the shared popup, `intro` loads every map file. %s and %d get the widest value tltext.args knows.
+OUT/<name>/pNNNN.png are the crops, OUT/<name>/shown.txt has `shot<TAB>entry` for every string, sheets for the QA gate go to
+work/qa/tour/sweep_<name>, logs for textcover.py to work/qa/cover/.
+"""
+import argparse
+import ast
+import functools
+import itertools
+import json
+import re
+import struct
+import sys
+import time
+from pathlib import Path
+
+from PIL import Image, ImageDraw
+
+import menus
+import tour
+import warp
+import enginepatch
+import tltext
+from build import OUTPUT, ROOT
+from psp_game import BASE, SPRINTF
+
+PRELOAD = 0x19ec28          # (loader, string): the glyphs a screen will draw
+POPUP, BUTTONS = 0x1586c, 0x159a8
+TALKS = 4                   # the message box sweep is long: one part per process
+FOOTER = (0x17ad0, 12)
+# name -> route to the screen (menus.ROUTES syntax), crop of a shot, {kind: call sites (site, x or None)}
+LISTS = {
+    'mission': ('off circle w150 down circle w200 t w60', (0, 40, 480, 272),
+                {'title': [(0x1645a0, None), (0x165120, None)], 'summary': [(0x164be8, None)]}),
+    'battle': ('bat right w20 right w20 circle w90', (0, 205, 480, 272),
+               {'line': [(menus.BATTLE, None)], 'second': [(0x1dbb18, None)]}),
+    'unit': ('bat right w20 right w20 circle w90', (240, 130, 480, 235), {'name': [(0x1d788c, None)]}),
+    'gear': ('shop circle w120 down circle w120', (0, 70, 300, 200), {'name': [(0xedeec, 84)]}),
+    'item': ('inv', (0, 40, 480, 272),
+             {'name': [(0x841e8, None)], 'style': [(0x84434, None)], 'item': [(0x79dd8, None)], 'text': [FOOTER],
+              'heading': [(0x7e9e0, None)]}),
+    'skill': ('inv triangle w60', (0, 40, 480, 272),
+              {'card': [(0x79dd8, 45)], 'heading': [(0x81384, None)], 'text': [FOOTER]}),
+    'detail': ('inv triangle w60 square w60', (0, 40, 480, 240), {'heading': [(0x20dfc, 113)], 'text': [(0x20dfc, 24)]}),
+    'swap': ('inv circle w150 circle w150 circle w150 circle w150 right w30 right w30 right w60', (0, 140, 480, 272),
+             {'heading': [(0x90cc0, None)], 'text': [(0x9145c, None)]}),
+    'title': ('coll down w20 down w20 down w20 down w20 down w20 circle w120 circle w90', (0, 20, 480, 272),
+              {'left': [(0xd0574, 45)], 'right': [(0xd0574, 257)], 'how': [(0xd09a4, None)]}),
+    'crew': ('cou down down circle w120', (0, 20, 480, 272),
+             {'bonus': [(0xb0aac, 374)], 'text': [FOOTER], 'frame': [(0x17ad0, 10)]}),
+    'council': ('cou', (0, 20, 480, 272), {'ship': [(0x17ad0, 304)], 'frame': [(0x17ad0, 314)], 'text': [FOOTER]}),
+    'hub': ('full down circle w200 t w60 cross w200',(0, 200, 480, 272), {'text': [(0x5e574, 12)]}),
+    'orb': ('alc circle w200 circle w120', (240, 20, 480, 200), {'ability': [(0x65ba8, None)]}),
+    'log': ('bat u11add0', (0, 180, 480, 272), {'line': [(0x11add0, None)]}),
+    'style': ('cls circle w150 circle w120', (0, 180, 480, 272), {'text': [FOOTER], 'cost': [(0xa2674, 64)]}),
+    'event': ('cls down circle w120', (0, 230, 480, 272), {'text': [FOOTER]}),
+    'meal': ('caf', (0, 230, 480, 272), {'text': [FOOTER]}),
+    'album': ('coll', (0, 230, 480, 272), {'text': [FOOTER]}),
+}
+
+
+@functools.cache
+def entries():
+    """Every translated entry outside the event scripts, which tour.py plays: key -> entry."""
+    return {k: e for k, e in tltext.load()[0].items()
+            if e['en'] and not e['file'].rsplit('/', 1)[-1].startswith('EV_')}
+
+
+def filled(e):
+    """The text the game would draw: as the build stores it, with the widest arguments."""
+    text = sorted(e['stored'], key=len)[-1]
+    values = iter(tltext.args(e))
+    text = re.sub('%s', lambda m: next(values), text)
+    return re.sub(r'%[-+0-9l]*[dui]', '999', text).replace('%%', '%')
+
+
+def some(*boxes, keys=None, but=()):
+    """(key, text) of the entries drawn in one of BOXES (docs/boxes.tsv), or numbered from KEYS[0] to KEYS[1]."""
+    return [(k, filled(e)) for k, e in sorted(entries().items())
+            if (keys[0] <= k <= keys[1] if keys else set(boxes) & set(tltext.boxes_of(e))) and k not in but]
+
+
+def screens(**kinds):
+    """Frames that show every kind at once: KIND=(strings, how many a screen holds)."""
+    cut = [[(kind, rows[i:i + per]) for i in range(0, len(rows), per)] for kind, (rows, per) in kinds.items()]
+    return [dict(x for x in frame if x) for frame in itertools.zip_longest(*cut)]
+
+
+def missions():
+    """One frame per mission record: title, client, reward, condition and briefing as mission.dat combines them; then the
+    conditions the executable adds."""
+    path = ROOT / 'script/DATA07.DAT/mission.dat.json'
+    at = {p: i for i, r in enumerate(json.loads(path.read_text(encoding='utf8'))['strings']) for p in r['ptr']}
+    key = {i: (k, filled(e)) for k, e in entries().items() for f, i in e['refs'] if f == 'DATA07.DAT/mission.dat.json'}
+    out, seen = [], set()
+    for record in range(64, max(at) + 1, 136):
+        parts = title, client, info, reward, terms = [key.get(at.get(record + o), ('', '')) for o in (0, 4, 8, 12, 64)]
+        if (parts := tuple(parts)) in seen:
+            continue
+        seen.add(parts)
+        summary = f'{client[1]} / Reward: {reward[1]}\n{terms[1]}\n{info[1]}'
+        out.append({'title': [title], 'summary': [('+'.join(x[0] for x in (client, reward, terms, info) if x[0]), summary)]})
+    for k, e in entries().items():
+        if 'condition' in e['boxes'] and k not in {i for i, _ in key.values()}:
+            out.append({'title': [('', 'Terms')], 'summary': [(k, f'Client / Reward: None\n{filled(e)}\nInfo')]})
+    return out
+
+
+def battle():
+    """The box holds two lines, drawn one by one."""
+    out = []
+    for k, text in some('battle'):
+        lines = text.replace('\\n', '\n').strip('\n').split('\n')
+        for i in range(0, len(lines), 2):
+            out.append({'line': [(k, lines[i])], 'second': [('', lines[i + 1] if i + 1 < len(lines) else ' ')]})
+    return out
+
+
+FRAMES = {
+    'mission': missions,
+    'battle': battle,
+    'unit': lambda: screens(name=(some('name'), 2)),
+    'gear': lambda: screens(name=(some('inventory', 'material'), 6)),
+    'item': lambda: screens(text=(some('description'), 1), name=(some('name', 'label-name'), 1), style=(some('style'), 1),
+                            item=(some('inventory', 'material'), 2), heading=(some('inventory', 'material'), 1)),
+    'skill': lambda: screens(text=(some('skill-info'), 1), heading=(some('skill'), 1), card=(some('card'), 8)),
+    **{n: lambda: screens(text=(some('skill-info'), 1), heading=(some('skill'), 1)) for n in ('detail', 'swap')},
+    'title': lambda: screens(left=(some(keys=('1CA4', '1CG8'))[::2], 9), right=(some(keys=('1CA4', '1CG8'))[1::2], 9),
+                             how=(some(keys=('1CA4', '1CG8')), 1)),
+    'crew': lambda: screens(text=(some('slot-help'), 1), bonus=(some(keys=('1C5T', '1C66')), 1), frame=(some('frame'), 1)),
+    'council': lambda: screens(text=(some('council-help') + some(keys=('1C67', '1C6X')), 1), ship=(some('ship-type'), 1),
+                               frame=(some('frame'), 2)),
+    'hub': lambda: screens(text=(some('footer', but=dict(some('description', 'battle'))), 1)),
+    'orb': lambda: screens(ability=(some(keys=('1BND', '1BOL')) + some(keys=('1BSZ', '1BTJ')), 1)),
+    'log': lambda: screens(line=(some('log'), 1)),
+    'style': lambda: screens(text=(some(keys=('1BWR', '1BX9')), 1), cost=(some(keys=('1C3S', '1C40')), 1)),
+    'event': lambda: screens(text=(some(keys=('1BXA', '1C3R')), 1)),
+    'meal': lambda: screens(text=(some(keys=('1C7U', '1C7X')) + some(keys=('1C86', '1C86')), 1)),
+    'album': lambda: screens(text=(some(keys=('1CGE', '1CGJ')) + some(keys=('1CG9', '1CG9')), 1)),
+}
+
+
+class Feed:
+    """Hands the strings of a frame to the draw calls of SITES; rows of one kind take them from top to bottom."""
+    def __init__(self, g, sites):
+        self.g, self.sites, self.rows, self.frame, self.drawn = g, sites, {}, {}, set()
+
+    def put(self, frame):
+        at, self.frame, self.drawn, self.kinds = warp.SCRATCH + 4, {}, set(), set(frame)
+        self.g.write(warp.SCRATCH, b'\0' * 4)             # an empty string for the rows left over
+        for kind, texts in frame.items():
+            for row, (_, text) in enumerate(texts):
+                data = text.encode('cp932') + b'\0'
+                self.g.write(at, data)
+                self.frame[kind, row] = at
+                at += len(data) + 3 & ~3
+        assert at < warp.SCRATCH + 0x3800, 'strings exceed the scratch area'
+
+    def draw(self, g):
+        site = g.reg('ra') - BASE - 8
+        if site == enginepatch.WIDGET:
+            site = struct.unpack('<I', g.mem(g.reg('sp') + 0x68, 4))[0] - BASE - 8
+        x, y = (int(v) for v in struct.unpack('<2f', g.mem(g.reg('a2'), 8)))
+        for kind, calls in self.sites.items():
+            for call in calls:
+                if call in ((site, None), (site, x)):
+                    rows = self.rows.setdefault(call, [])
+                    if y not in rows:
+                        rows.append(y)
+                        rows.sort()
+                    if kind in self.kinds:
+                        g.set_reg('a1', self.frame.get((kind, rows.index(y)), warp.SCRATCH))
+                        self.drawn.add((kind, rows.index(y)))
+                    return
+
+
+def every_letter(g):
+    """A screen loads the letters of its own strings as it opens and skips any other when it draws. Patch the loader in RAM
+    to load the whole alphabet with each string: a screen makes 16,000 such calls, too many for a breakpoint."""
+    entry, stub, text = BASE + PRELOAD, warp.SCRATCH + 0x3800, warp.SCRATCH + 0x3900
+    jump = lambda op, to: op << 26 | to >> 2 & 0x3ffffff
+    first = struct.unpack('<2I', g.mem(entry, 8))
+    if first[0] == jump(2, stub):
+        return
+    assert all(i >> 26 not in range(1, 8) for i in first), 'a branch at the loader cannot move'
+    g.write(text, bytes(range(0x21, 0x7f)) + b'\0')
+    code = [0x27bdfff0, 0xafbf0000, 0xafa40004, 0xafa50008,             # save ra, a0, a1
+            0x3c050000 | text >> 16, 0x34a50000 | text & 0xffff, jump(3, stub + 48), 0,
+            0x8fa40004, 0x8fa50008, 0x8fbf0000, 0x27bd0010,             # restore, then the game's own string
+            *first, jump(2, entry + 8), 0]
+    g.write(stub, struct.pack('<16I', *code))
+    g.write(entry, struct.pack('<2I', jump(2, stub), 0))
+
+
+def go(g, states, route, out, name='way'):
+    start, _, steps = route.partition(' ')
+    g.load(states[start])
+    every_letter(g)
+    g.run(10)
+    menus.play(g, name, steps, out, states)
+
+
+def cut(g, crop, path):
+    with Image.open(g.shot('_probe.png')) as im:
+        im.convert('RGB').crop(crop).save(path)
+
+
+def play_list(g, name, out, states, limit):
+    route, crop, sites = LISTS[name]
+    go(g, states, route, out)
+    shown, s = [], Feed(g, sites)
+    s.put({})
+    g.hook(enginepatch.DRAW, s.draw)
+    g.run(3)                                              # learn the rows before the first string
+    frames = list(itertools.islice(FRAMES[name](), limit))
+    for n, frame in enumerate(frames):
+        s.put(frame)
+        for _ in range(10):                               # a busy screen can skip a frame
+            g.run(3)
+            missing = {(k, r) for k, t in frame.items() for r in range(len(t))} - s.drawn
+            if not missing:
+                break
+        assert not missing, f'{name} {n}: {missing} never drawn'
+        cut(g, crop, out / f'p{n:04}.png')
+        shown += [(f'p{n:04}', k) for t in frame.values() for keys, _ in t for k in keys.split('+') if k]
+    return shown
+
+
+class Talk(tour.Scene):
+    """An event whose spoken lines are replaced by TEXT; `mine` tells that one was."""
+    text, mine = None, False
+
+    def push(self, g):
+        row = self.of.get(g.reg('a1'))
+        super().push(g)
+        if row and row['en'].startswith('"') and not self.mine:
+            self.mine = True
+            g.write(warp.SCRATCH, self.text.encode('cp932') + b'\0')
+            g.set_reg('a1', warp.SCRATCH - self.at & 0xffffffff)
+
+
+def play_talk(g, name, out, states, limit, base='EV_R017_00'):
+    """One spoken line of BASE, played again and again from the press before it: the speaker stays the same."""
+    todo = some('dialogue', 'narration')[int(name[4:])::TALKS][:limit]
+    s, before = Talk(g, base), out / 'before.ppst'
+    s.text = todo[0][1]
+
+    def page():
+        g.run(6, ['circle'])
+        for _ in range(60):
+            if s.new:
+                return s.settle()
+            g.run(4)
+    for _ in range(40):
+        s.new = []
+        g.save_state(str(before))
+        page()
+        if s.mine:
+            break
+    shown = []
+    for n, (key, s.text) in enumerate(todo):
+        g.load(before)
+        s.new, s.mine = [], False
+        page()
+        assert s.mine, f'{key}: no line came'
+        cut(g, tour.BOX, out / f'p{n:04}.png')
+        shown.append((f'p{n:04}', key))
+    return shown
+
+
+def play_popup(g, name, out, states, limit):
+    """NEW GAME asks whether to skip the tutorial: the same popup with other words. Mode and height as the callers pass them."""
+    items = [(k, t, 0) for k, t in some('gate')] + [(k, t, 2) for k, t in some('gate-ask')]
+    items += [(k, t, 1) for k, t in some('notice') + some(keys=('1D46', '1D7Z')) + some(keys=('1CQH', '1CQI'))
+              + some(keys=('1CXA', '1CXD')) + some(keys=('1CND', '1CND')) + some(keys=('1CNI', '1CNN'))]
+    items += [(k, t, 2 if t.endswith('?') else 1) for k in ('1C41', '1C4E', '1C4F', '1C7M', '1C7O', '1C82', '1C87', '1CHI', '1CHJ')
+              for k, t in some(keys=(k, k))]
+    shown = []
+    for n, (key, text, mode) in enumerate(items[:limit]):
+        text = text.replace('\\n', '\n')
+
+        def swap(g):
+            g.write(warp.SCRATCH, text.encode('cp932') + b'\0')
+            for r, v in ('a2', warp.SCRATCH), ('a1', int(mode == 1)), ('a3', int(mode == 1 and text.count('\n') > 2)):
+                g.set_reg(r, v)
+        g.load(states['title'])
+        g.hook(POPUP, swap)
+        if mode < 2:
+            g.hook(BUTTONS, lambda g: g.set_reg('a2', 0))
+        g.tap('circle', 150)
+        cut(g, (60, 0, 420, 272), out / f'p{n:04}.png')
+        shown.append((f'p{n:04}', key))
+    return shown
+
+
+def play_intro(g, name, out, states, limit):
+    """The words before a mission: every map file, loaded in place of the first mission's."""
+    go(g, states, 'off circle w150 down circle w200 t w60 circle w150 circle w120 =intro', out)
+    maps = {}
+    for k, e in sorted(entries().items()):
+        if 'map-intro' in e['boxes']:
+            maps[next(f for f, _ in e['refs'] if f.endswith('.map.json'))[-13:].split('/')[-1][:-9]] = k
+    shown = []
+    for n, (file, key) in enumerate(itertools.islice(maps.items(), limit)):
+        g.load(states['intro'])
+
+        def swap(g):
+            if g.cstr(g.reg('a2')) == 'MM0002A':
+                g.write(warp.SCRATCH, file.encode() + b'\0')
+                g.set_reg('a2', warp.SCRATCH)
+        g.hook(SPRINTF, swap)
+        g.tap('circle', 150)
+        cut(g, (0, 0, 480, 272), out / f'p{n:04}.png')
+        shown.append((f'p{n:04}', key))
+    return shown
+
+
+PLAY = {**{n: play_list for n in LISTS}, 'popup': play_popup, 'intro': play_intro,
+        **{f'talk{i}': play_talk for i in range(TALKS)}}
+
+
+def sheets(name, out):
+    """Three or more columns of crops, about 1450 x 1000 px."""
+    shots = sorted(out.glob('p*.png'))
+    folder = ROOT / f'work/qa/tour/sweep_{name}'
+    folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.glob('sheet_*.png'):
+        old.unlink()
+    with Image.open(shots[0]) as im:
+        w, h = im.width, im.height + 14
+    across = 1460 // w
+    per = across * (1000 // h)
+    for i in range(0, len(shots), per):
+        part = shots[i:i + per]
+        sheet = Image.new('RGB', (across * (w + 6), (len(part) + across - 1) // across * h), (0, 0, 60))
+        for k, shot in enumerate(part):
+            x, y = k % across * (w + 6), k // across * h
+            with Image.open(shot) as im:
+                sheet.paste(im, (x, y + 14))
+            ImageDraw.Draw(sheet).text((x + 2, y + 1), f'{name}/{shot.stem}', fill=(255, 255, 0))
+        sheet.save(folder / f'sheet_{i // per:03}.png')
+    return (len(shots) + per - 1) // per
+
+
+def cover(out):
+    """work/qa/cover/<scene>/log.txt: the numbers (build/strings.tsv) of the strings a sweep or a menu route drew."""
+    number = dict(l.split('\t') for l in (ROOT / 'build/strings.tsv').read_text(encoding='utf8').splitlines())
+    files, ids, drawn = {}, {}, {}
+    for k, e in entries().items():
+        for f, i in e['refs']:
+            if f not in files:
+                files[f] = json.loads((ROOT / 'script' / f).read_text(encoding='utf8'))['strings']
+            ids.setdefault(k, []).append(number[files[f][i]['id']])
+        drawn.setdefault(filled(e).replace('\\n', '\n').strip(), []).append(k)
+    seen = {f'sweep_{p.parent.name}': {l.split('\t')[1] for l in p.read_text(encoding='utf8').splitlines()}
+            for p in out.glob('*/shown.txt')}
+    for p in (ROOT / 'work/qa/menus/draws').glob('*.tsv'):
+        texts = {ast.literal_eval(l.split('\t')[6]) for l in p.read_text(encoding='utf8').splitlines()}
+        seen[f'menu_{p.stem}'] = {k for t in texts for k in drawn.get(t.replace('\\n', '\n').strip(), ())}
+    for scene, keys in seen.items():
+        folder = ROOT / 'work/qa/cover' / scene
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / 'log.txt').write_text(''.join(f'TEXT {n}\n' for k in sorted(keys) for n in ids.get(k, ())), encoding='utf8')
+    missing = [k for k in entries() if k not in set().union(*seen.values())]
+    print(len(entries()) - len(missing), 'of', len(entries()), 'entries drawn')
+    return 0
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('names', nargs='*')
+    ap.add_argument('--rom', type=Path, default=OUTPUT)
+    ap.add_argument('--out', type=Path, default=ROOT / 'work/qa/sweeps')
+    ap.add_argument('--limit', type=int)
+    ap.add_argument('--cover', action='store_true')
+    ap.add_argument('--sheets', action='store_true', help='only make the sheets of finished sweeps again')
+    args = ap.parse_args()
+    if args.sheets:
+        for name in args.names or [p.parent.name for p in args.out.glob('*/shown.txt')]:
+            print(name, sheets(name, args.out / name), 'sheets')
+        return 0
+    if args.cover:
+        return cover(args.out)
+    names, t = args.names or list(PLAY), time.time()
+    base = args.out / f'_{names[0]}'                      # processes run side by side: a boot folder for each
+    g, states = menus.boot(args.rom, base)
+    needed = menus.providers([LISTS[n][0] for n in names if n in LISTS] + ['off'] * ('intro' in names))
+    for name, route in menus.ROUTES.items():
+        if name in needed:
+            go(g, states, route, base, name)
+    bad = []
+    for name in names:
+        out = args.out / name
+        out.mkdir(parents=True, exist_ok=True)
+        for old in out.glob('*.*'):
+            old.unlink()
+        g.out = str(out)
+        for address in list(g.hooks):
+            g.unhook(address - BASE)
+        try:
+            shown = PLAY[name](g, name, out, states, args.limit)
+        except AssertionError as e:
+            bad.append(name)
+            print(name, 'FAILED', e, flush=True)
+            continue
+        (out / 'shown.txt').write_text(''.join(f'{p}\t{k}\n' for p, k in shown), encoding='utf8')
+        print(name, len({k for _, k in shown}), 'strings', sheets(name, out), 'sheets', round(time.time() - t), 's', flush=True)
+    g.close()
+    return bool(bad)
+
+
+if __name__ == '__main__':
+    sys.stdout.reconfigure(encoding='utf-8')
+    sys.exit(main())

@@ -47,6 +47,10 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - tiles named EV_*/pNNN are crops of the message window. A small tile showing the whole frame is a page without new text:
   judge it only for Japanese and garbage. The last line may still be typing;
 - menu sheets hold 3 frames of one route from top to bottom; a frame that repeats the one above is a press that did nothing;
+- sheets `sweep_*` are a string viewer: every tile feeds other strings into one real screen, at 1:1. The parts of a tile
+  do not belong together (a skill name over another skill's text, a goblin as a crew member, any line under "Tori", "999"
+  for a number, the longest name for a name). Judge only how each string sits in its place: cut, over a frame, over another
+  string, missing letters, a broken line, Japanese;
 - quotation marks that open on one page and close on a later one;
 - a sentence carried over to the next page with a dash, dots or a comma at the break: the Japanese is paged and voiced there;
 - letters that jump up and down in a shout ("G-HOOOST!"): the game shakes shouted text in Japanese too;
@@ -54,9 +58,14 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
   Japanese), a name drawn out in a shout ("Ceciiil!"), "Felipe II" and "Temperance (New)" where the speaker shortens it,
   "Bell-san" (Tori's name for Suzu), "Heaven Area Vouivre" (a pun in Japanese), "Collbrande" and "Caliburn" without "Ex.",
   and the short forms the Japanese uses too: "Kimi-Asa", "Norio" (Noriki), "Muneo" (Muneshige), "the Lorenzo", "Byakko",
-  "Suzu's bathhouse";
+  "Suzaku", "Suzu's bathhouse"; "Old Treefolk" is its own character, not the "Elder Treant";
 - "Council Room" in menus and tutorials: the glossary's short form. The hub's date reads "4 mo." (month only, as in Japanese);
 - a list that offers Details: the detail views are toured on other sheets, so never report one as "not toured";
+- "-sama has now deployed ..." in `EV_P008_154` and `EV_P008_155`: the game puts a crew member's name there in play;
+- "Just Kimi, Mito and Asama" as a party's name: the Japanese plays on the band's name;
+- an empty dialogue box when the next tile shows the line: shot before it was typed;
+- option labels that start left of the panel's border: the Japanese ones do too;
+- the battle info box, empty between two messages; rank stars over a name's first letter (in Japanese too);
 - the empty line beside the weapon's picture on the skill swap screen (kind, attack, HC): empty in Japanese too;
 - the empty bright card slot under the cursor: it pulses;
 - a tab, card or panel still sliding in, cut at the screen's edge;

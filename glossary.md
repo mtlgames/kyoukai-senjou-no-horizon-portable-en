@@ -354,7 +354,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 |---|---|---|---|---|
 | 抱き枕 | Body Pillow | | also an enemy type | |
 | 流体燃料 | Ether Fuel | |  | |
-| 強化玉 | Enhancement Orb | | 戦型 Battle Orb, 交型 Negotiation Orb, 全型 All-Round Orb, 異型 Variant Orb | |
+| 強化玉 | Enhancement Orb | | 強化玉・戦型 Combat Enhancement Orb, 交型 Negotiation ..., 全型 All-Round ..., 異型 Variant ...; the alchemy room's list shows the first word only | |
 | 術式型フレーム | Spell Frame | |  | |
 | 戦闘型フレーム | Combat Frame | |  | |
 | 経済型フレーム | Economy Frame | |  | |
@@ -577,7 +577,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | …魂 | ... Soul | | class drop: Samurai Soul | |
 | …Ｇ / …グレート | ... Great | | consumable tier 4; one word for both spellings | |
 | …の宝 | ... Prize | | top drop of each monster or class; Shrine Maiden Treasure would not fit | Treasure |
-| …攻精進 / …防精進 | ... Attack Training / ... Defense Training | | 物 Physical, 術 Spell, 交 Negotiation; Negotiation Defense Training (High) is 35 letters, over 216 px | |
+| …攻精進 / …防精進 | ... Attack+ / ... Defense+ | | 物 Physical, 術 Spell, 交 Negotiation; "Training" does not fit the skill lists | |
 | 私服・… / 私服(…専用) | ...'s Casuals | | both spellings; 汎用私服 = Plain Casuals | |
 | (旧代) / (新代) | (Old) / (New) | | Testamenta Arma of the Old and New Testament | |
 | …到着～補給 | ... Arrival and Resupply | | …・補給 = ...: Resupply | |
