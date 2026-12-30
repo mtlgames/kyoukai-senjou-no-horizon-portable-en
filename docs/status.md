@@ -2,7 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started. Phase 7 passed again 2026-12-30 (its whole check exits 0).
+- **Phase:** 8. QA in the emulator: in progress. Phase 7 passed again 2026-12-30 (its whole check exits 0).
+  - All 1,680 event scenes are toured and reviewed. A rebuild needs only the scenes whose text changed: run
+    `tour.py --sheets` first (it renews `build/text.tsv`), then `qa_gate.py scope`. Two runs of one build differ in pixels
+    (the backgrounds move), so a changed sheet hash alone means nothing.
+  - `tools/debug/menus.py` plays the menus, now also a mission's System menu, its results, the next morning and the end of a
+    skill carry-over. `tools/debug/sweep.py` feeds every other string to the screen that draws it; `talk0..3` are the 5,600
+    greetings and `intro` the 502 mission briefings (both take `--resume`).
+  - Left: finish the sweeps, `docs/text_unshown.tsv` (a reason per string no screen shows, for `textcover.py`), then the gate.
+  - The infirmary was cut from the original (its hub description is empty), so its words never show. The game takes a
+    mission's title from `mission.dat`; the copies in the `.map` files are never drawn, their briefings are.
+  - Emulators crawl when other projects compile: check the load before calling a job hung.
 - **Phase 7 rework 2 (2026-12-30)** after harness review 3 (5 Important), each settled:
   - Skill panel cells are known by the list widget's cell number and centred by real width; the game's own font shrinking
     there is switched off (`enginepatch.SHRINK`). "Combat, Gathering" and "Enemy Party" fit in PPSSPP.

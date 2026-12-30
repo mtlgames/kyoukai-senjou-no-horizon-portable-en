@@ -90,6 +90,7 @@ ROUTES = {
            'circle w200 =gal +e circle w120 +f down w20 +g',
     'gal2': 'gal cross w90 down w20 circle w150 +a down w20 +b circle w90 +c cross w90 cross w90 down w20 circle w150 =coll '
             '+d circle w120 +e circle w90 +f',
+    'gal3': 'gal cross w90 down w20 circle w150 rtrigger w60 +a rtrigger w60 +b',
     'coll': 'coll down w20 circle w120 +a circle w90 +b',
     'coll1': 'coll down w20 down w20 circle w120 +a circle w90 +b cross w90 down w20 +c rtrigger w60 +d',
     'coll2': 'coll down w20 down w20 down w20 circle w120 +a circle w90 +b v345',

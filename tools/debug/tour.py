@@ -236,12 +236,14 @@ def sheets(out, rom, per=16):
     """DIR/<name>/sheet_<n>.png: text boxes at double size, 2 x 8 to a sheet; a page without new text is a whole frame.
     Also what qa_gate.py scopes a re-tour by: build/strings.tsv (every string's number), build/text.tsv (its English)
     and DIR/../cover/<name>/log.txt (the numbers a scene showed)."""
-    number, text = {}, ['id\ten']
+    number, text, english = {}, ['id\ten'], set()           # tools/jpcheck.py answers for the strings without English
     for path in sorted((ROOT / 'script').rglob('*.json')):
         for r in json.loads(path.read_text(encoding='utf8'))['strings']:
             number[r['id']] = len(number)
             text.append(f"{r['id']}\t{json.dumps(r['en'], ensure_ascii=False)}")
-    (ROOT / 'build/strings.tsv').write_text(''.join(f'{i}\t{n:x}\n' for i, n in number.items()), encoding='utf8')
+            if r['en']:
+                english.add(r['id'])
+    (ROOT / 'build/strings.tsv').write_text(''.join(f'{i}\t{n:x}\n' for i, n in number.items() if i in english), encoding='utf8')
     (ROOT / 'build/text.tsv').write_text('\n'.join(text) + '\n', encoding='utf8')
     w, h = (BOX[2] - BOX[0]) * 2, (BOX[3] - BOX[1]) * 2
     count = 0
