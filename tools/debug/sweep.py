@@ -26,6 +26,7 @@ from PIL import Image, ImageDraw
 import menus
 import tour
 import warp
+import elfstrings
 import enginepatch
 import tltext
 from build import OUTPUT, ROOT
@@ -46,7 +47,7 @@ LISTS = {
     'gear': ('shop circle w120 down circle w120', (0, 70, 300, 200), {'name': [(0xedeec, 84)]}),
     'item': ('inv', (0, 40, 480, 272),
              {'name': [(0x841e8, None)], 'style': [(0x84434, None)], 'item': [(0x79dd8, None)], 'text': [FOOTER],
-              'heading': [(0x7e9e0, None)]}),
+              'heading': [(0x7e9e0, None)], 'post': [(0x84684, None)]}),
     'skill': ('inv triangle w60', (0, 40, 480, 272),
               {'card': [(0x79dd8, 45)], 'heading': [(0x81384, None)], 'text': [FOOTER]}),
     'detail': ('inv triangle w60 square w60', (0, 40, 480, 240), {'heading': [(0x20dfc, 113)], 'text': [(0x20dfc, 24)]}),
@@ -63,8 +64,26 @@ LISTS = {
     'style': ('cls circle w150 circle w120', (0, 180, 480, 272), {'text': [FOOTER], 'cost': [(0xa2674, 64)]}),
     'event': ('cls down circle w120', (0, 230, 480, 272), {'text': [FOOTER]}),
     'meal': ('caf', (0, 230, 480, 272), {'text': [FOOTER]}),
-    'status': ('off circle w150 down circle w200 t w60 circle w150', (0, 180, 480, 272), {'text': [(0x164e1c, None)]}),
+    'status': ('off circle w150 down circle w200 t w60', (0, 20, 480, 272), {'text': [(0x164e1c, None)], 'heading': [(0x165208, None)]}),
     'album': ('coll',(0, 230, 480, 272), {'text': [FOOTER]}),
+    'port': ('cou !sail down down down circle w150', (240, 20, 480, 272), {'place': [(0xb0aac, 338)]}),
+    'carry': ('cls circle w150', (0, 20, 240, 272), {'mode': [(0x9a6c8, 25)]}),
+    'spell': ('fld down circle w90 circle w60', (0, 20, 480, 272), {'text': [(0x1219d0, 12)]}),
+    'party': ('off circle w150 down circle w200 t w60 circle w150 circle w120 circle w150', (0, 20, 480, 272),
+              {'line': [(0x13e688, 12)]}),
+}
+# name -> route that draws the words, crop, tables of the executable (first and last pointer): every pointer of a table is
+# set to its first string, then its second, ... before the route is played, so the game places each as it does its own.
+TABLES = {
+    'cells': ('inv triangle w60 square w60 +a', (0, 40, 480, 240),
+              [(0x359094, 0x3590ac), (0x3590b4, 0x3590b8), (0x3590c0, 0x3590dc), (0x3590e0, 0x3590f8),
+               (0x3590fc, 0x359108), (0x359110, 0x359138), (0x359140, 0x359154), (0x359160, 0x359178)]),
+    'page': ('coll circle w120 circle w90 +a', (0, 20, 480, 272), [(0x3593e8, 0x359424), (0x359428, 0x359434), (0x359438, 0x359444)]),
+    'kind': ('inv circle w150 circle w150 circle w150 circle w150 +a', (0, 20, 480, 272), [(0x35d584, 0x35d5c0), (0x35d5c4, 0x35d5d0)]),
+    'system': ('fld w1 +a', (0, 20, 480, 272), [(0x3747c8, 0x3747fc)]),
+    'range': ('off circle w150 down circle w200 t w60 circle w150 +a', (0, 20, 480, 272), [(0x373b70, 0x373b7c)]),
+    'leader': ('full square w90 down circle w200 rtrigger w60 rtrigger w60 ltrigger w30 ltrigger w60 down down down circle w60 +a',
+               (0, 20, 480, 272), [(0x36e720, 0x36e724)]),
 }
 
 
@@ -130,22 +149,27 @@ FRAMES = {
     'battle': battle,
     'unit': lambda: screens(name=(some('name'), 2)),
     'gear': lambda: screens(name=(some('inventory', 'material'), 6)),
-    'item': lambda: screens(text=(some('description'), 1), name=(some('name', 'label-name'), 1), style=(some('style'), 1),
-                            item=(some('inventory', 'material'), 2), heading=(some('inventory', 'material'), 1)),
+    'item': lambda: screens(text=(some('description'), 1), name=(some('name', 'label-name') + some(keys=('1BMO', '1BMO')), 1),
+                            style=(some('style'), 1), post=(some(keys=('1BVZ', '1BW9')), 1), item=(some('inventory', 'material'), 2), heading=(some('inventory', 'material'), 1)),
     'skill': lambda: screens(text=(some('skill-info'), 1), heading=(some('skill'), 1), card=(some('card'), 8)),
     **{n: lambda: screens(text=(some('skill-info'), 1), heading=(some('skill'), 1)) for n in ('detail', 'swap')},
-    'title': lambda: screens(left=(some(keys=('1CA4', '1CG8'))[::2], 9), right=(some(keys=('1CA4', '1CG8'))[1::2], 9),
+    'title': lambda: screens(left=(some(keys=('1C4N', '1C4Q')) + some(keys=('1CA4', '1CG8'))[::2], 9), right=(some(keys=('1CA4', '1CG8'))[1::2], 9),
                              how=(some(keys=('1CA4', '1CG8')), 1)),
     'crew': lambda: screens(text=(some('slot-help'), 1), bonus=(some(keys=('1C5T', '1C66')), 1), frame=(some('frame'), 1)),
-    'council': lambda: screens(text=(some('council-help') + some(keys=('1C67', '1C6X')), 1), ship=(some('ship-type'), 1),
+    'council': lambda: screens(text=(some('council-help') + some(keys=('1C67', '1C6Y')), 1), ship=(some('ship-type'), 1),
                                frame=(some('frame'), 2)),
     'hub': lambda: screens(text=(some('footer', but=dict(some('description', 'battle'))), 1)),
-    'orb': lambda: screens(ability=(some(keys=('1BND', '1BOL')) + some(keys=('1BSZ', '1BTJ')), 1)),
+    'orb': lambda: screens(ability=(some(keys=('1BND', '1BOL')) + some(keys=('1BSZ', '1BTJ'))
+                                     + some(keys=('1BTN', '1BTW')), 1)),
     'log': lambda: screens(line=(some('log'), 1)),
     'style': lambda: screens(text=(some(keys=('1BWR', '1BX9')), 1), cost=(some(keys=('1C3S', '1C40')), 1)),
     'event': lambda: screens(text=(some(keys=('1BXA', '1C3R')), 1)),
     'meal': lambda: screens(text=(some(keys=('1C7U', '1C7X')) + some(keys=('1C86', '1C86')), 1)),
-    'status': lambda: screens(text=(some('mission-status'), 1)),
+    'status': lambda: screens(text=(some('mission-status'), 1), heading=(some(keys=('1D8P', '1D8Q')), 1)),
+    'port': lambda: screens(place=(some(keys=('1BOP', '1BOY')) + some(keys=('1C79', '1C79')) + some(keys=('1C7Q', '1C7Q')), 2)),
+    'carry': lambda: screens(mode=(some(keys=('1C49', '1C4C')), 2)),
+    'spell': lambda: screens(text=(some(keys=('1CNC', '1CNG')), 1)),
+    'party': lambda: screens(line=(some(keys=('1CXV', '1CXW')), 1)),
     'album': lambda: screens(text=(some(keys=('1CGE', '1CGJ')) + some(keys=('1CG9', '1CG9')), 1)),
 }
 
@@ -273,10 +297,10 @@ def play_talk(g, name, out, states, limit, base='EV_R017_00'):
             if s.mine:
                 now = s.look()
                 if now == last != old and s.ink and s.boxed:
-                    break
+                    old = now
+                    return True
                 last = now
-        old = last
-        return s.mine
+        return False                                      # the event is over, or the line never came
     for _ in range(40):
         g.save_state(str(before))
         if page():
@@ -301,7 +325,8 @@ def play_popup(g, name, out, states, limit):
     items = [(k, t, 0) for k, t in some('gate')] + [(k, t, 2) for k, t in some('gate-ask')]
     items += [(k, t, 1) for k, t in some('notice') + some(keys=('1D46', '1D7Z')) + some(keys=('1CQH', '1CQI'))
               + some(keys=('1CXA', '1CXD')) + some(keys=('1CND', '1CND')) + some(keys=('1CNI', '1CNN'))]
-    items += [(k, t, 3 if t.endswith('?') else 1) for k in ('1C41', '1C4E', '1C4F', '1C7M', '1C7O', '1C82', '1C87', '1CHI', '1CHJ')
+    items += [(k, t, 3 if t.endswith('?') else 1) for k in ('1C41', '1C4E', '1C4F', '1C7M', '1C7N', '1C7O', '1C82', '1C87', '1CHI', '1CHJ',
+                                                         '1CX6', '1CX7', '1CX8', '1CX9', '1CXE')
               for k, t in some(keys=(k, k))]
     shown = []
     for n, (key, text, mode) in enumerate(items[:limit]):
@@ -347,7 +372,36 @@ def play_intro(g, name, out, states, limit):
     return shown
 
 
-PLAY = {**{n: play_list for n in LISTS}, 'popup': play_popup, 'intro': play_intro,
+def play_table(g, name, out, states, limit):
+    route, crop, tables = TABLES[name]
+    rows = json.loads((ROOT / 'script/EBOOT.ELF.json').read_text(encoding='utf8'))['strings']
+    row = {p - elfstrings.BASE: i for i, r in enumerate(rows) for p in r['ptr'] if isinstance(p, int)}
+    key = {i: k for k, e in entries().items() for f, i in e['refs'] if f == 'EBOOT.ELF.json'}
+    start, _, steps = route.partition(' ')
+    g.load(states[start])
+    slots = [[(a, *struct.unpack('<I', g.mem(BASE + a, 4))) for a in range(lo, hi + 1, 4)] for lo, hi in tables]
+    words = [[(key[row[a]], at) for a, at in t if row.get(a) in key] for t in slots]
+    shown = []
+    for n in range(min(max(map(len, words)), limit or 999)):
+        g.load(states[start])
+        g.run(10)
+        page = {}
+        for t, w in zip(slots, words):
+            k, at = w[n % len(w)]
+            page[k] = g.cstr(at)
+            for a, old in t:
+                if old:
+                    g.write(BASE + a, struct.pack('<I', at))
+        drawn = [d[5] for _, d in menus.play(g, name, steps, out, states)]
+        missing = [t for t in page.values() if not any(t in d for d in drawn)]
+        assert not missing, f'{name} {n}: {missing} never drawn'
+        with Image.open(out / f'{name}_a.png') as im:
+            im.convert('RGB').crop(crop).save(out / f'p{n:04}.png')
+        shown += [(f'p{n:04}', k) for k in page]
+    return shown
+
+
+PLAY = {**{n: play_list for n in LISTS}, **{n: play_table for n in TABLES}, 'popup': play_popup, 'intro': play_intro,
         **{f'talk{i}': play_talk for i in range(TALKS)}}
 
 
@@ -416,9 +470,12 @@ def main():
         return cover(args.out)
     names, t = args.names or list(PLAY), time.time()
     base = args.out / f'_{names[0]}'                      # processes run side by side: a boot folder for each
-    needed = menus.providers([LISTS[n][0] for n in names if n in LISTS] + ['off'] * ('intro' in names))
+    needed = menus.providers([(LISTS | TABLES)[n][0] for n in names if n in LISTS | TABLES] +['off'] * ('intro' in names))
 
     def boot():
+        if all(n.startswith('talk') for n in names):      # events only: no filled hub
+            (base / 'states').mkdir(parents=True, exist_ok=True)
+            return tour.Worker(args.rom, base / 'states'), {}
         g, states = menus.boot(args.rom, base)
         for name, route in menus.ROUTES.items():
             if name in needed:

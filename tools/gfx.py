@@ -10,6 +10,7 @@ NAME is a row name, a texture id or a group of gfx/rows.tsv. Texture ids, relati
   DATA04/logo1.gim            GIM (":N" picks image N)
   DATA03/ssn_01.gim:lo        GIM, low-nibble coverage mask as grey (battle plates)
   DATA04/ssn_01.bco           4-bit plate copy, palette alpha as grey
+  DATA06/Tn001_20a.tem        body picture of a dialogue portrait (alpha up to 128)
 """
 import csv
 import os
@@ -139,6 +140,13 @@ def load(tid, data=None):
         w, h = struct.unpack_from('<2I', data, 4)
         pal = [(data[19 + 4 * i],) * 3 + (255,) for i in range(16)]
         return Tex(data, w, h, 4, 80, w * h // 2, w // 2, h, False, pal)
+    if rel.endswith('.tem'):  # the body is a TIM2 picture: 8-bit pixels, then 256 RGBA colours (rows 1 and 2 of 4 swapped)
+        at = data.index(b'TIM2\x04\0\x01\0') + 16         # inside a wrapper that starts with TIM2 and a length
+        _, clut, size, head, n, _, _, kind, bpp, w, h = struct.unpack_from('<3I2H4B2H', data, at)
+        assert (clut, n, kind, bpp, size) == (1024, 256, 3, 5, w * h), 'unsupported TIM2'
+        o = at + head + size
+        pal = [tuple(data[o + 4 * i:o + 4 * i + 4]) for i in (i & ~24 | (i & 8) << 1 | (i & 16) >> 1 for i in range(256))]
+        return Tex(data, w, h, 8, at + head, size, w, h, False, pal)
     im = gim.parse(data)[0 if key in ('', 'lo') else int(key)]
     assert im.fmt in (3, 4, 5), 'unsupported GIM format %s' % gim.FMT.get(im.fmt, im.fmt)
     pitch = (im.w * im.bpp // 8 + 15) // 16 * 16

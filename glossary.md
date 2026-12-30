@@ -547,7 +547,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Terms: family (advisory)
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 剣 / 刀 / 弓 / 銃火器 / 鎖・鞭 / 槌 / 符 / 楽器 / 槍 / 盾 / 斧 / 投擲 | Sword / Blade / Bow / Firearm / Chain and Whip / Hammer / Charm / Instrument / Spear / Shield / Axe / Throwing | | weapon classes in menus; 無・拳 = Bare Hands and Fists, 装飾品 = Accessory | |
+| 剣 / 刀 / 弓 / 銃火器 / 鎖・鞭 / 槌 / 符 / 楽器 / 槍 / 盾 / 斧 / 投擲 | Sword / Blade / Bow / Firearm / Chain/Whip / Hammer / Charm / Instrument / Spear / Shield / Axe / Throwing | | weapon classes in menus (the item card's cell is 40 px wide); 無・拳 = None/Fist, 装飾品 = Trinket | |
 | …相 / …型 | aspect or type word before the name | | 炎 Flame, 氷 Ice, 水 Water, 岩 Rock, 砂 Sand, 雲 Cloud, 槌 Hammer, 牙 Fang, 空 Sky, 山 Mountain, 丘 Hill, 翼 Wing, 笛 Flute, 角 Horn, 洞 Cave | |
 | …系 | ...-type | | weapon and enemy classes: sword-type; in conditions: sword-type weapons only | |
 | …対… | ... Versus ... | | 対 alone = Versus ...; 再戦！ = Rematch! | |

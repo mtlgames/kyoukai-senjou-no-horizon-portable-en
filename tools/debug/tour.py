@@ -30,7 +30,7 @@ from psp_game import BASE, SPRINTF, psp
 
 BOX = (30, 180, 450, 272)   # the message window with its speaker plate
 TEXT = (40, 196, 410, 266)  # its text; the blinking cursor lies outside
-ROWS = (40, 220, 410, 262)  # its rows: only text is white there, the window dims what is behind it
+ROWS = (46, 220, 410, 262)  # its rows: only text is white there, the window dims what is behind it (x 40 is a frame corner)
 CHAR = 2                 # frames per typed character (measured)
 IDLE = 20                   # presses without a new string before a scene counts as over (EV_A008 pans for 8)
 FETCH = 0x1c1ba4            # script interpreter, opcode fetch: a0 = its object, a2 = the script in RAM

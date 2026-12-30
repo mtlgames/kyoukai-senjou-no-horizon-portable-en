@@ -121,7 +121,13 @@ ROUTES = {
     'again': 'late right down down down ' + 'circle w150 ' * 9 + '+a down w20 circle w200 +b',
     # a story mission played to its end
     'result': 'off circle w150 down circle w200 t w60 circle w150 circle w120 ' + 'circle w60 ' * 66 + 'a36',
+    # what a new game cannot do yet: leave port, eat to level up; the skill slots' own menu
+    'port': 'cou !sail down down down circle w150 +a down w20 +b',
+    'meal': 'caf !hungry circle w150 +a down w20 +b up w20 circle w120 +c down w20 +d circle w120 +e',
+    'slots': 'inv circle w150 circle w150 circle w150 circle w150 triangle w60 +a down w20 +b',
 }
+
+
 def offer(g, ident):
     """Mission IDENT takes the place of a new game's only one, After School. Before Mission Select is entered."""
     ram = g.mem(0x08800000, 0x1800000)
@@ -136,9 +142,17 @@ def mob(g, girl):
     g.hook(0xe08a0, lambda g: g.set_reg('a1', int(girl)))
 
 
+def sail(g):
+    """The council room lets the Musashi leave port."""
+    g.hook(0xb4f38, lambda g: g.set_reg('v0', 2))
+    g.hook(0xb4f48, lambda g: g.set_reg('v0', 1))
+
+
 CHANGES = {
     'offer': offer,
     'mob': mob,
+    'sail': sail,
+    'hungry': lambda g: g.hook(0xc2e04, lambda g: g.set_reg('s6', 1)),    # everyone has the EXP for the next level
     'strong': stress.strong,
     'alchemists': lambda g: stress.crew(g, jobs=[8]),
     'jobs': lambda g: stress.crew(g, jobs=list(range(20))),

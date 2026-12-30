@@ -42,9 +42,11 @@ def call(g, function, *args):
         if now['pc'] == back and g.reg('sp') == sp:
             break
         assert now['us'] < limit - 100, f'{function:#x} did not return'
-    result = g.reg('v0')
+    regs = g.ws.call('cpu.getAllRegs')['categories'][0]
+    now = dict(zip(regs['registerNames'], regs['uintValues']))
+    result = now['v0']
     for name, value in saved.items():
-        if name not in ('zero', 'hi', 'lo'):
+        if name not in ('zero', 'hi', 'lo') and now[name] != value:   # each one is a round trip: `fill` makes 700 calls
             g.set_reg(name, value)
     return result
 

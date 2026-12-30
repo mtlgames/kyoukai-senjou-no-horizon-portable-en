@@ -11,7 +11,9 @@
   linear; high nibble is 15 everywhere, the low nibble is the glyph coverage, the embedded palette renders solid white)
   and `DATA04/ssn_01.bco`, `spn_01.bco` (`BCO `, u32 width, height, 16-byte header, 16 RGBA entries, then linear 4bpp,
   low nibble first; matches the GIM mask to 4/255 on average). Which the game loads is unverified: redraw both.
-- **TEM** (DATA06, dialogue portraits, holds TIM2): character art, no text seen (not decoded; phase-8 tour confirms).
+- **TEM** (DATA06, dialogue portraits: `Tb` small, `Tn` middle, `Tu` large, `Tf` face; character, costume, attribute letter):
+  tables of face parts, then a TIM2 picture of the body (8-bit pixels, 256 RGBA colours with rows 1 and 2 of 4 swapped,
+  alpha 0-128). `tools/gfx.py` reads and writes the body; the face parts are not decoded.
 - **PMF** movies: DATA09 is the opening (89.7 s). A look at one frame a second shows only the game logo, which already has
   its English line. DATA10 is the ending (6,730 frames at 29.97 fps) with the credits, see Credits below.
 
@@ -142,6 +144,19 @@ Already English, not rows: `side_bn.psb` (place, time and name banners; DATA04 a
 `DATA01/savedata_*.png` (title logo, SAVE DATA / SYSTEM DATA).
 Checked and textless: DATA03 effect PSBs and `TURN.psb`, weapon PSBs and icons, `emblem.gim`, `missionBG_*`,
 `gin.gim` aside `external.pak`.
+
+## Dialogue portraits (DATA06)
+
+Found in phase 8: the scene tour showed the seal on Tori's sign. All 1,965 middle-size bodies (`Tn`) were then rendered,
+reduced to 428 different shapes and read on contact sheets, like the 851 shapes of the battle sprites (no text there).
+
+| Texture | Text | Verdict |
+|---|---|---|
+| `DATA06/Tn001_20a.tem`, `DATA06/Tn001_20b.tem`, `DATA06/Tb001_20a.tem`, `DATA06/Tu001_20a.tem` | 禁 in a ring, on Tori's sign | redraw: NO |
+| `DATA06/Tn037_17a.tem` | 大福帳, the merchant's account book | redraw: LEDGER |
+| `DATA06/Tn005_17a.tem` | top half of a circled べ on an apron | keep (cut off by the edge of the picture) |
+| `DATA06/Tn024_17a.tem` | gold scribble on a purple armband, 5 px high | keep (illegible) |
+| `DATA06/Tn071_17a.tem` | ornamental lettering on a sleeve | keep (illegible) |
 
 ## Credits (DATA10.DAT)
 

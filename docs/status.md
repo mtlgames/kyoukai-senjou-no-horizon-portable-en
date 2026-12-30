@@ -9,7 +9,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - `tools/debug/menus.py` plays the menus, now also a mission's System menu, its results, the next morning and the end of a
     skill carry-over. `tools/debug/sweep.py` feeds every other string to the screen that draws it; `talk0..3` are the 5,600
     greetings and `intro` the 502 mission briefings (both take `--resume`).
-  - Left: finish the sweeps, `docs/text_unshown.tsv` (a reason per string no screen shows, for `textcover.py`), then the gate.
+  - **Left, in this order** (2026-12-31):
+    1. `sweep.py cells page kind system` and `sweep.py range leader status port carry spell party`: new routes for the last
+       69 strings of the executable, not yet seen to run through. Fix what they show first: any code, font or graphics
+       change makes every sheet stale.
+    2. Build, then on that one build `tour.py`, `menus.py`, every `sweep.py` name (`talk0..3` in four processes), then
+       `sweep.py --cover`, `textcover.py work/qa/cover build/strings.tsv --waive docs/text_unshown.tsv`, `qa_gate.py init`
+       with `--build`, codex verdicts (`vqa.py`), and the gate.
+    3. The old open issues in `work/qa/verdicts` about names (K.P.A.Italia, Lord Wadatsumi, Stored Rice, Spell Array) are
+       from sweeps older than the fix or than the glossary row. The game's own look, same in Japanese: portraits over the
+       ship names of the council room, the highlight over "SOUND-VOICE", letters that touch the row frames of the gallery.
+  - Sheets made before 2026-12-31 09:00 can hold empty message boxes (17 scene pages, every fifth greeting): the test for
+    text on the page took a corner of the frame for a letter. Fixed in `tour.py` (`ROWS`) and `sweep.py` (`play_talk`).
+  - Portraits (DATA06) were never surveyed: two signs in Japanese, redrawn (`tools/gfx_portraits.py`), not yet seen in the
+    game: `tour.py EV_A004_00_3_00` shows the seal on Tori's sign.
   - The infirmary was cut from the original (its hub description is empty), so its words never show. The game takes a
     mission's title from `mission.dat`; the copies in the `.map` files are never drawn, their briefings are.
   - Emulators crawl when other projects compile: check the load before calling a job hung.
