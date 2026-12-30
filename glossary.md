@@ -334,7 +334,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 審問官のペンチ | Inquisitor's Pliers | | 19 letters | |
 | 片梅 | Kataume | | Asama's bow | |
 | 片椿 | Katatsubaki | | Asama's bow | |
-| ＥＢ術式陣・白 | EB White Spell Array | | 20 letters, one over; EB is not explained in the script | |
+| ＥＢ術式陣・白 | EB Spell Array (White) | | with a rank: EB Spell Array I (White); EB is not explained in the script | |
 
 ## Terms: spell (advisory)
 | JP | EN | max | notes | Avoid |
@@ -342,7 +342,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 聖術 | holy spell | | Tsirhc side; 聖術符 = holy charm | |
 | 割断 | Sever | | Tonbokiri's ability; verb: sever | |
 | 睦月 | Mutsuki | | Noriki's skill, first of the month names | |
-| 精霊術 | spirit spell | | "風の声" = "Voice of the Wind" | |
+| 精霊術 | spirit spell | | 精霊術"風の声" = Spirit Spell: Wind Voice | |
 | 天動説 | Geocentrism | | Galileo | |
 | 神奏術 | Invocation | | quoted name follows: Invocation "Tall Peak Dance" | |
 | 地動説 | Heliocentrism | | Galileo | |
@@ -369,12 +369,12 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 最高の土 | Finest Soil | |  | |
 | 極上のスパイス | Superb Spice | | 究極のスパイス = Ultimate Spice | |
 | 装甲素材 | Armor Stock | | dialogue 装甲資材 = armor materials | |
-| 賢銅 | Sage Copper | | 賢- metals: Sage White Ore, Sage Obsidian, Sage Water, Sage Diamond | |
+| 賢銅 | Sage Copper | | 賢- metals: Sage White Ore, Sage Black Stone (賢黒石), Sage Water, Sage Diamond | |
 | ダイエットに効く草 | Diet Herb | | ダイエット薬 = diet medicine | |
 | 檜の板 | Cypress Board | |  | |
 | 長寿の秘薬の素 | Longevity Elixir Base | | 21 letters, two over | |
 | 青い鳥 | Bluebird | |  | |
-| 十里眼 | Ten-League Eye | | 百 Hundred-, 千 Thousand-, 万 Ten Thousand-League Eye; the last is 23 letters | |
+| 十里眼 | Ten-League Eye | | 百 Hundred-, 千 Thousand-, 万 Ten-Thousand-League Eye | |
 | 家出中の忍犬 | Runaway Ninja Dog | | 家出中の父親 = Runaway Father | |
 
 ## Terms: skill (advisory)
@@ -417,7 +417,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ゴースト | Ghost | |  | |
 | 伏竜 | Wyrm | | Flame / Water / Sand / Ice Wyrm all fit; the earthbound dragon, so not "dragon" | |
 | グリーンスネーク | Green Snake | | 蛇 = Snake | |
-| わだつみさま | Lord Wadatsumi | | aspects drop "Lord": Cloud Wadatsumi 15, Mountain Wadatsumi 18, over | |
+| わだつみさま | Lord Wadatsumi | | with its aspect after the name: Lord Wadatsumi (Mountain), (Cloud), (Sky), (Hill), (Hammer), (Fang) | |
 | 非神槍 | Ungodly Spear | |  | |
 | ムスタング | Mustang | |  | |
 | 非神剣 | Ungodly Sword | | 非神斧 = Ungodly Axe | |
@@ -586,9 +586,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | …捜索 | Search for ... | |  | |
 | 精霊護符・… | Spirit Charm (...) | | Fire, Water, Earth, Wind; rank before the bracket: Spirit Charm II (Fire) | Spirit Amulet |
 | に頼みたい仕事 | A Job for ... | | ３人の = Three: A Job for Three Samurai | |
-| …の身だしなみ | ... Attire | | Style Change item; Shrine Maiden Attire is 20 letters, one over | |
+| …の身だしなみ | ... Wear | | Style Change item: Knight Wear, Shrine Maiden Wear | |
 | …DX / …ＤＸ | ... Deluxe | | consumable tier 2 | |
-| 聖術符(…) | ... Holy Charm | | Catholic Holy Charm 19; Protestant Holy Charm 21, two over | |
+| 聖術符(…) | ... Charm | | item names: Catholic Charm, Protestant Charm (rank after: Catholic Charm I) | |
 
 ## Terms: from the script batches (advisory)
 | JP | EN | max | notes | Avoid |

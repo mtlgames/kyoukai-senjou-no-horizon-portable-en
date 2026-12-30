@@ -34,6 +34,7 @@ PRELOAD = 0x19ec28          # (loader, string): the glyphs a screen will draw
 POPUP, BUTTONS = 0x1586c, 0x159a8
 TALKS = 4                   # the message box sweep is long: one part per process
 FOOTER = (0x17ad0, 12)
+PLATE = 0x1d788c            # name plates in battle
 # name -> route to the screen (menus.ROUTES syntax), crop of a shot, {kind: call sites (site, x or None)}
 LISTS = {
     'mission': ('off circle w150 down circle w200 t w60', (0, 40, 480, 272),
@@ -57,7 +58,7 @@ LISTS = {
     'council': ('cou', (0, 20, 480, 272), {'ship': [(0x17ad0, 304)], 'frame': [(0x17ad0, 314)], 'text': [FOOTER]}),
     'hub': ('full down circle w200 t w60 cross w200',(0, 200, 480, 272), {'text': [(0x5e574, 12)]}),
     'orb': ('alc circle w200 circle w120', (240, 20, 480, 200), {'ability': [(0x65ba8, None)]}),
-    'log': ('bat u11add0', (0, 180, 480, 272), {'line': [(0x11add0, None)]}),
+    'log': ('bat u11add0 w120',(0, 180, 480, 272), {'line': [(0x11add0, None)]}),
     'style': ('cls circle w150 circle w120', (0, 180, 480, 272), {'text': [FOOTER], 'cost': [(0xa2674, 64)]}),
     'event': ('cls down circle w120', (0, 230, 480, 272), {'text': [FOOTER]}),
     'meal': ('caf', (0, 230, 480, 272), {'text': [FOOTER]}),
@@ -175,7 +176,13 @@ class Feed:
                         rows.append(y)
                         rows.sort()
                     if kind in self.kinds:
-                        g.set_reg('a1', self.frame.get((kind, rows.index(y)), warp.SCRATCH))
+                        new = self.frame.get((kind, rows.index(y)), warp.SCRATCH)
+                        if site == PLATE:                 # the caller centred its own name at half a cell per byte
+                            (px, py), (size,) = struct.unpack('<2f', g.mem(g.reg('a2'), 8)), struct.unpack('<f', g.mem(g.reg('t1'), 4))
+                            px += (len(g.cstr(g.reg('a1'))) - len(g.cstr(new))) * size / 2
+                            g.write(warp.SCRATCH + 0x3f00, struct.pack('<2f', px, py))
+                            g.set_reg('a2', warp.SCRATCH + 0x3f00)
+                        g.set_reg('a1', new)
                         self.drawn.add((kind, rows.index(y)))
                     return
 
@@ -220,15 +227,16 @@ def play_list(g, name, out, states, limit):
     g.run(3)                                              # learn the rows before the first string
     frames = list(itertools.islice(FRAMES[name](), limit))
     for n, frame in enumerate(frames):
-        s.put(frame)
-        for _ in range(10):                               # a busy screen can skip a frame
-            g.run(3)
-            missing = {(k, r) for k, t in frame.items() for r in range(len(t))} - s.drawn
-            if not missing:
-                break
-        assert not missing, f'{name} {n}: {missing} never drawn'
-        cut(g, crop, out / f'p{n:04}.png')
-        shown += [(f'p{n:04}', k) for t in frame.values() for keys, _ in t for k in keys.split('+') if k]
+        if not (out / f'p{n:04}.png').exists():           # a restarted sweep goes on where it died
+            s.put(frame)
+            for _ in range(10):                           # a busy screen can skip a frame
+                g.run(3)
+                missing = {(k, r) for k, t in frame.items() for r in range(len(t))} - s.drawn
+                if not missing:
+                    break
+            assert not missing, f'{name} {n}: {missing} never drawn'
+            cut(g, crop, out / f'p{n:04}.png')
+        shown +=[(f'p{n:04}', k) for t in frame.values() for keys, _ in t for k in keys.split('+') if k]
     return shown
 
 
@@ -253,24 +261,32 @@ def play_talk(g, name, out, states, limit, base='EV_R017_00'):
 
     def page():
         g.run(6, ['circle'])
-        for _ in range(60):
-            if s.new:
-                return s.settle()
+        last = None
+        for _ in range(150):                              # instant text: done when two looks at the inked box agree
             g.run(4)
+            if s.new:
+                now = s.look()
+                if now == last and s.ink and s.boxed:
+                    return
+                last = now
     for _ in range(40):
         s.new = []
         g.save_state(str(before))
         page()
         if s.mine:
             break
-    shown = []
+    shown, hooks = [], dict(g.hooks)
     for n, (key, s.text) in enumerate(todo):
-        g.load(before)
+        shown.append((f'p{n:04}', key))
+        if (out / f'p{n:04}.png').exists():
+            continue
+        g.load(before)                                    # drops the hooks
+        for address, act in hooks.items():
+            g.hook(address - BASE, act)
         s.new, s.mine = [], False
         page()
         assert s.mine, f'{key}: no line came'
         cut(g, tour.BOX, out / f'p{n:04}.png')
-        shown.append((f'p{n:04}', key))
     return shown
 
 
@@ -379,6 +395,7 @@ def main():
     ap.add_argument('--out', type=Path, default=ROOT / 'work/qa/sweeps')
     ap.add_argument('--limit', type=int)
     ap.add_argument('--cover', action='store_true')
+    ap.add_argument('--resume', action='store_true', help='keep the shots already there and make the rest')
     ap.add_argument('--sheets', action='store_true', help='only make the sheets of finished sweeps again')
     args = ap.parse_args()
     if args.sheets:
@@ -389,25 +406,38 @@ def main():
         return cover(args.out)
     names, t = args.names or list(PLAY), time.time()
     base = args.out / f'_{names[0]}'                      # processes run side by side: a boot folder for each
-    g, states = menus.boot(args.rom, base)
     needed = menus.providers([LISTS[n][0] for n in names if n in LISTS] + ['off'] * ('intro' in names))
-    for name, route in menus.ROUTES.items():
-        if name in needed:
-            go(g, states, route, base, name)
-    bad = []
+
+    def boot():
+        g, states = menus.boot(args.rom, base)
+        for name, route in menus.ROUTES.items():
+            if name in needed:
+                go(g, states, route, base, name)
+        return g, states
+    (g, states), bad = boot(), []
     for name in names:
         out = args.out / name
         out.mkdir(parents=True, exist_ok=True)
         for old in out.glob('*.*'):
-            old.unlink()
-        g.out = str(out)
-        for address in list(g.hooks):
-            g.unhook(address - BASE)
-        try:
-            shown = PLAY[name](g, name, out, states, args.limit)
-        except AssertionError as e:
+            if not args.resume:
+                old.unlink()
+        shown = None
+        for _ in range(4):
+            g.out = str(out)
+            for address in list(g.hooks):
+                g.unhook(address - BASE)
+            try:
+                shown = PLAY[name](g, name, out, states, args.limit)
+                break
+            except OSError as e:                          # the emulator died: a new one goes on after the last shot
+                print(name, repr(e), 'after', len(list(out.glob('p*.png'))), 'shots', flush=True)
+                g.close()
+                g, states = boot()
+            except AssertionError as e:
+                print(name, 'FAILED', e, flush=True)
+                break
+        if shown is None:
             bad.append(name)
-            print(name, 'FAILED', e, flush=True)
             continue
         (out / 'shown.txt').write_text(''.join(f'{p}\t{k}\n' for p, k in shown), encoding='utf8')
         print(name, len({k for _, k in shown}), 'strings', sheets(name, out), 'sheets', round(time.time() - t), 's', flush=True)

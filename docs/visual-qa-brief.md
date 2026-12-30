@@ -56,10 +56,13 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - letters that jump up and down in a shout ("G-HOOOST!"): the game shakes shouted text in Japanese too;
 - a speaker "asama" in lower case (her chat handle, あさま in kana), the blank name plate of `EV_A048` p045 (blank in
   Japanese), a name drawn out in a shout ("Ceciiil!"), "Felipe II" and "Temperance (New)" where the speaker shortens it,
-  "Bell-san" (Tori's name for Suzu), "Heaven Area Vouivre" (a pun in Japanese), "Collbrande" and "Caliburn" without "Ex.",
+  "Bell-san" (Tori's name for Suzu), "Seijun" (Tori's and Naito's name for Masazumi), "Swimming Team" (a squad, not the club), "Heaven Area Vouivre" (a pun in Japanese), "Collbrande" and "Caliburn" without "Ex.",
   and the short forms the Japanese uses too: "Kimi-Asa", "Norio" (Noriki), "Muneo" (Muneshige), "the Lorenzo", "Byakko",
   "Suzaku", "Suzu's bathhouse"; "Old Treefolk" is its own character, not the "Elder Treant";
 - "Council Room" in menus and tutorials: the glossary's short form. The hub's date reads "4 mo." (month only, as in Japanese);
+- mission panel: the thin rule behind the third text row is the panel's own art and crosses the letters' tails in Japanese too;
+  Client, Terms or Info left empty are empty in Japanese; "FIGHTER" and "STRIDER" are in Latin capitals in Japanese (style
+  types, not the class Brawler); the client "Tadakatsu Sakai" is what the Japanese has (酒井・忠勝, not Tadatsugu);
 - a list that offers Details: the detail views are toured on other sheets, so never report one as "not toured";
 - "-sama has now deployed ..." in `EV_P008_154` and `EV_P008_155`: the game puts a crew member's name there in play;
 - "Just Kimi, Mito and Asama" as a party's name: the Japanese plays on the band's name;
