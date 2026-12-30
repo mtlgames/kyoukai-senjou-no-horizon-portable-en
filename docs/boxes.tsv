@@ -20,7 +20,7 @@ notice	px	430	work/qa/marker/tutorial/skip.png	PZV centered at x240, y153..180 b
 narration	px	356	work/qa/marker/fight/intro.png	004 no speaker. Same origin and wait triangle as dialogue.	3	0
 weapon-type	px	40	work/qa/marker/items/itemdetail.png	PWN and PX2 right aligned in x144..183 beside type and range icons.	1	0
 rank	px	58	work/qa/marker/items/itemdetail.png	PX6 x362..419 shares the right of the title with the equipment name.	1	0
-equipment-heading	px	228	work/qa/marker/items/itemdetail.png	PYJ starts x190, end x419. Includes both item and rank with punctuation.	1	0
+equipment-heading	px	222	work/qa/marker/items/itemdetail.png	PYJ starts x190, end x419, the frame's corner from x414. Includes both item and rank with punctuation.	1	0
 description	px	420	work/qa/marker/items/itemdetail.png	J7K text starts x28 in white panel to x462. Two lines above y262.	2	0
 label	px	118	work/qa/marker/shop/purchase.png	QSC and QSD x300, reserve rightmost 56 pixels for numbers.	1	0
 material	px	130	work/qa/marker/shop/purchase.png	B70 and B72 after QSE at x339 to x475.	1	0

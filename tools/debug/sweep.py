@@ -11,6 +11,7 @@ work/qa/tour/sweep_<name>, logs for textcover.py to work/qa/cover/.
 """
 import argparse
 import ast
+import collections
 import functools
 import itertools
 import json
@@ -179,7 +180,7 @@ class Feed:
                         new = self.frame.get((kind, rows.index(y)), warp.SCRATCH)
                         if site == PLATE:                 # the caller centred its own name at half a cell per byte
                             (px, py), (size,) = struct.unpack('<2f', g.mem(g.reg('a2'), 8)), struct.unpack('<f', g.mem(g.reg('t1'), 4))
-                            px += (len(g.cstr(g.reg('a1'))) - len(g.cstr(new))) * size / 2
+                            px += (len(g.cstr(g.reg('a1'))) - len(g.cstr(new))) * size / 4
                             g.write(warp.SCRATCH + 0x3f00, struct.pack('<2f', px, py))
                             g.set_reg('a2', warp.SCRATCH + 0x3f00)
                         g.set_reg('a1', new)
@@ -189,14 +190,16 @@ class Feed:
 
 def every_letter(g):
     """A screen loads the letters of its own strings as it opens and skips any other when it draws. Patch the loader in RAM
-    to load the whole alphabet with each string: a screen makes 16,000 such calls, too many for a breakpoint."""
+    to load the whole alphabet with each string: a screen makes 16,000 such calls, too many for a breakpoint. The swap screen
+    has room for 72 letters: the ones the script uses most go first."""
     entry, stub, text = BASE + PRELOAD, warp.SCRATCH + 0x3800, warp.SCRATCH + 0x3900
     jump = lambda op, to: op << 26 | to >> 2 & 0x3ffffff
     first = struct.unpack('<2I', g.mem(entry, 8))
     if first[0] == jump(2, stub):
         return
     assert all(i >> 26 not in range(1, 8) for i in first), 'a branch at the loader cannot move'
-    g.write(text, bytes(range(0x21, 0x7f)) + b'\0')
+    used = collections.Counter(''.join(e['en'] for e in entries().values()))
+    g.write(text, bytes(sorted(range(0x21, 0x7f), key=lambda c: -used[chr(c)])) + b'\0')
     code = [0x27bdfff0, 0xafbf0000, 0xafa40004, 0xafa50008,             # save ra, a0, a1
             0x3c050000 | text >> 16, 0x34a50000 | text & 0xffff, jump(3, stub + 48), 0,
             0x8fa40004, 0x8fa50008, 0x8fbf0000, 0x27bd0010,             # restore, then the game's own string
@@ -310,7 +313,7 @@ def play_popup(g, name, out, states, limit):
         if mode < 2:
             g.hook(BUTTONS, lambda g: g.set_reg('a2', 0))
         g.tap('circle', 150)
-        cut(g, (60, 0, 420, 272), out / f'p{n:04}.png')
+        cut(g, (0, 0, 480, 272), out / f'p{n:04}.png')
         shown.append((f'p{n:04}', key))
     return shown
 

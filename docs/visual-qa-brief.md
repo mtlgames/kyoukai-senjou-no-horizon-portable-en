@@ -63,6 +63,11 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - mission panel: the thin rule behind the third text row is the panel's own art and crosses the letters' tails in Japanese too;
   Client, Terms or Info left empty are empty in Japanese; "FIGHTER" and "STRIDER" are in Latin capitals in Japanese (style
   types, not the class Brawler); the client "Tadakatsu Sakai" is what the Japanese has (酒井・忠勝, not Tadatsugu);
+- short forms where the cell is small: weapon kinds "None/Fist", "Chain/Whip", "Trinket", and skill cards such as "Swing" for
+  Tried Swinging It or "Spell (Fire)"; item names "Far East Witch Corps Broom", "Multi Ungodly Hammer", "Garb (...)";
+- the empty info box over the Style Change screen: the game draws no text there; the empty line under the date on the first days;
+- achievement popups "Musashi-san :  : ...": the game fills the gap or leaves it, as in Japanese;
+- the bright bar over the option under the cursor; the copyright line on the title screen (kept, `docs/re/graphics.md`);
 - a list that offers Details: the detail views are toured on other sheets, so never report one as "not toured";
 - "-sama has now deployed ..." in `EV_P008_154` and `EV_P008_155`: the game puts a crew member's name there in play;
 - "Just Kimi, Mito and Asama" as a party's name: the Japanese plays on the band's name;

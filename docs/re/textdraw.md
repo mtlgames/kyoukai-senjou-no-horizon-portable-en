@@ -70,7 +70,9 @@ the marker image. "site" = draw call identified, squeeze not seen there. "guess"
 | item list on character screens | 176 | 14 | `0x79dd8`, any other x (45 at rest, less while it slides in) | SITE_ITEMS |
 | card (skill list, the same call) | 88: the patch reads the open tab from the list object (`0xd14` of the caller's frame, tab at +0xd8, 2 = skills) | 14 | `0x79dd8`, x 45 | SITE_ITEMS |
 | item-action | 80 | 14 | `0x79dd8`, x 244 | English |
-| equipment-heading | 228 | 14 | `0x2a678`, x 189 | site |
+| equipment-heading (228 to the frame's corner, 222 clears it) | 222 | 14 | `0x2a678`, x 189 | seen |
+| gallery outfits: style (centred by the caller), element | 50, 26 | 12 | `0xd3904`, `0xd3e5c` | seen |
+| Style Change: cost line | 298 | 14 | `0xa2674`, x 64 | seen |
 | weapon-type (centred by the caller) | 40 | 12 | `0x2a678`, cell 1 | seen |
 | skill (detail heading) | 216 | 14 | `0x20dfc` x 113, `0x81384` | site |
 | item detail heading | 216 | 14 | `0x7e9e0` | guess (limit) |

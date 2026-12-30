@@ -410,7 +410,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 牙守 | Fangward | | Flame Fangward 14, Ice Fangward, Rock Fangward | |
 | 非神刀 | Ungodly Blade | | weapon spirit that failed to become a god; canon name unverified | |
 | 隠竜 / 陰竜 | Shadow Dragon | | text writes 隠竜, the EBOOT name list 陰竜; aspect names run 18 letters and cannot fit | |
-| 非神槌 | Ungodly Hammer | | 14 letters; aspects (多相 Many-Faced, 馬相 Horse, 騎相 Rider) cannot fit | |
+| 非神槌 | Ungodly Hammer | | aspects first: 多相 Multi Ungodly Hammer, 馬相 Horse ..., 騎相 Rider ... | |
 | 鬼女 | Oni Woman | |  | |
 | 森の巨人 | Forest Giant | |  | |
 | トレントオールド | Elder Treant | | トレントキング = Treant King | |
@@ -556,7 +556,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 極東… | Far Eastern ... | | gear series: 剣 Sword, 太刀 Tachi, 短刀 Dagger, 弓 Bow, 銃 Gun, 槍 Spear, 盾 Shield | |
 | …ダンジョン / …究極ダンジョン | ... Dungeon / ... Ultimate Dungeon | | the D, B and half-width spellings are space savers: write the full word; 修行 = Training | |
 | …キング / …ナイト / …アーチャー | ... King / ... Knight / ... Archer | | enemy ranks; also メイジ Mage, プリースト Priest, シャーマン Shaman | |
-| 専用服・… | ... Garb | | (男性) Men's, (女性) Women's as a prefix; Men's White Mage Garb is 21 letters, over | |
+| 専用服・… | Garb (...) | | Garb (Male White Mage), with a rank Garb III (Shrine Maiden); in sentences: Shrine Maiden Garb | |
 | …限定 | ... only | | sentence case; 男子限定 = Boys only, １人限定 = One person only | |
 | お金+ / 食料+ / 燃料+ / 全員に経験値+ | Money + / Food + / Fuel + / EXP for all + | | reward lines; keep number and Yen as written | |
 | …・採掘交渉 / …・採掘 | ...: Mining Talks 1 / ...: Mining 1 | | then the resource: Sakai: Mining Talks 1 (Precious Metals) | |
@@ -623,7 +623,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 武蔵ルール | 'Musashi Rules' | | |  |
 | 強化機殻 | enhanced shell | | |  |
 | 二律空間 | binary space | | |  |
-| 極東魔女隊 | Far Eastern Witch Corps | | |  |
+| 極東魔女隊 | Far Eastern Witch Corps | | item name: Far East Witch Corps Broom |  |
 | 超祝福艦隊 | Supremely Blessed Fleet | | |  |
 | カガ・ミリオネンガイスト | Kaga Millionen Geist | | |  |
 | 神州 | Divine States | | |  |
