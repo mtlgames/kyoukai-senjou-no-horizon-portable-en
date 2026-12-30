@@ -75,6 +75,10 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - option labels that start left of the panel's border: the Japanese ones do too;
 - the battle info box, empty between two messages; rank stars over a name's first letter (in Japanese too);
 - the empty line beside the weapon's picture on the skill swap screen (kind, attack, HC): empty in Japanese too;
+- `sweep_swap` only: a gap where a digit or a rare letter belongs ("+ 0", "SP Turn (Leader):  ."). The test tool can load 72
+  letters on that screen; the game loads those of its own strings;
+- a popup's text up to 6 px off the centre; the popup and the recipe that read only "????????????" (an unknown item);
+- the character on the cloth Tori wears at the hips (part of the costume art, a "forbidden" mark);
 - the empty bright card slot under the cursor: it pulses;
 - a tab, card or panel still sliding in, cut at the screen's edge;
 - Suzu's halting speech, which breaks words with commas ("adjust, ments");

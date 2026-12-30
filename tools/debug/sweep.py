@@ -63,7 +63,8 @@ LISTS = {
     'style': ('cls circle w150 circle w120', (0, 180, 480, 272), {'text': [FOOTER], 'cost': [(0xa2674, 64)]}),
     'event': ('cls down circle w120', (0, 230, 480, 272), {'text': [FOOTER]}),
     'meal': ('caf', (0, 230, 480, 272), {'text': [FOOTER]}),
-    'album': ('coll', (0, 230, 480, 272), {'text': [FOOTER]}),
+    'status': ('off circle w150 down circle w200 t w60 circle w150', (0, 180, 480, 272), {'text': [(0x164e1c, None)]}),
+    'album': ('coll',(0, 230, 480, 272), {'text': [FOOTER]}),
 }
 
 
@@ -144,6 +145,7 @@ FRAMES = {
     'style': lambda: screens(text=(some(keys=('1BWR', '1BX9')), 1), cost=(some(keys=('1C3S', '1C40')), 1)),
     'event': lambda: screens(text=(some(keys=('1BXA', '1C3R')), 1)),
     'meal': lambda: screens(text=(some(keys=('1C7U', '1C7X')) + some(keys=('1C86', '1C86')), 1)),
+    'status': lambda: screens(text=(some('mission-status'), 1)),
     'album': lambda: screens(text=(some(keys=('1CGE', '1CGJ')) + some(keys=('1CG9', '1CG9')), 1)),
 }
 
@@ -257,40 +259,41 @@ class Talk(tour.Scene):
 
 
 def play_talk(g, name, out, states, limit, base='EV_R017_00'):
-    """One spoken line of BASE, played again and again from the press before it: the speaker stays the same."""
+    """The spoken lines of BASE, one after the other, with other words; from its first line again when it is over."""
     todo = some('dialogue', 'narration')[int(name[4:])::TALKS][:limit]
-    s, before = Talk(g, base), out / 'before.ppst'
+    s, before, old = Talk(g, base), out / 'before.ppst', None
     s.text = todo[0][1]
 
     def page():
+        nonlocal old
+        s.new, s.mine, last = [], False, None
         g.run(6, ['circle'])
-        last = None
         for _ in range(150):                              # instant text: done when two looks at the inked box agree
             g.run(4)
-            if s.new:
+            if s.mine:
                 now = s.look()
-                if now == last and s.ink and s.boxed:
-                    return
+                if now == last != old and s.ink and s.boxed:
+                    break
                 last = now
+        old = last
+        return s.mine
     for _ in range(40):
-        s.new = []
         g.save_state(str(before))
-        page()
-        if s.mine:
+        if page():
             break
-    shown, hooks = [], dict(g.hooks)
+    hooks, fresh = dict(g.hooks), False
     for n, (key, s.text) in enumerate(todo):
-        shown.append((f'p{n:04}', key))
         if (out / f'p{n:04}.png').exists():
             continue
-        g.load(before)                                    # drops the hooks
-        for address, act in hooks.items():
-            g.hook(address - BASE, act)
-        s.new, s.mine = [], False
-        page()
-        assert s.mine, f'{key}: no line came'
+        while not page():
+            assert not fresh, f'{key}: no line came'
+            g.load(before)                                # drops the hooks
+            for address, act in hooks.items():
+                g.hook(address - BASE, act)
+            fresh = True
+        fresh = False
         cut(g, tour.BOX, out / f'p{n:04}.png')
-    return shown
+    return [(f'p{n:04}', key) for n, (key, _) in enumerate(todo)]
 
 
 def play_popup(g, name, out, states, limit):
@@ -298,7 +301,7 @@ def play_popup(g, name, out, states, limit):
     items = [(k, t, 0) for k, t in some('gate')] + [(k, t, 2) for k, t in some('gate-ask')]
     items += [(k, t, 1) for k, t in some('notice') + some(keys=('1D46', '1D7Z')) + some(keys=('1CQH', '1CQI'))
               + some(keys=('1CXA', '1CXD')) + some(keys=('1CND', '1CND')) + some(keys=('1CNI', '1CNN'))]
-    items += [(k, t, 2 if t.endswith('?') else 1) for k in ('1C41', '1C4E', '1C4F', '1C7M', '1C7O', '1C82', '1C87', '1CHI', '1CHJ')
+    items += [(k, t, 3 if t.endswith('?') else 1) for k in ('1C41', '1C4E', '1C4F', '1C7M', '1C7O', '1C82', '1C87', '1CHI', '1CHJ')
               for k, t in some(keys=(k, k))]
     shown = []
     for n, (key, text, mode) in enumerate(items[:limit]):
@@ -306,7 +309,8 @@ def play_popup(g, name, out, states, limit):
 
         def swap(g):
             g.write(warp.SCRATCH, text.encode('cp932') + b'\0')
-            for r, v in ('a2', warp.SCRATCH), ('a1', int(mode == 1)), ('a3', int(mode == 1 and text.count('\n') > 2)):
+            tall = mode == 3 or mode == 1 and text.count('\n') > 2                # 3: the band with Yes and No
+            for r, v in ('a2', warp.SCRATCH), ('a1', mode & 1), ('a3', int(tall)):
                 g.set_reg(r, v)
         g.load(states['title'])
         g.hook(POPUP, swap)
@@ -320,20 +324,23 @@ def play_popup(g, name, out, states, limit):
 
 def play_intro(g, name, out, states, limit):
     """The words before a mission: every map file, loaded in place of the first mission's."""
-    go(g, states, 'off circle w150 down circle w200 t w60 circle w150 circle w120 =intro', out)
+    go(g, states, 'off circle w150 down circle w200 t w60 circle w150 =intro', out)
     maps = {}
     for k, e in sorted(entries().items()):
         if 'map-intro' in e['boxes']:
-            maps[next(f for f, _ in e['refs'] if f.endswith('.map.json'))[-13:].split('/')[-1][:-9]] = k
+            maps[Path(next(f for f, _ in e['refs'] if f.endswith('.map.json'))).name.split('.')[0]] = k
     shown = []
     for n, (file, key) in enumerate(itertools.islice(maps.items(), limit)):
         g.load(states['intro'])
+        swapped = []
 
         def swap(g):
-            if g.cstr(g.reg('a2')) == 'MM0002A':
-                g.write(warp.SCRATCH, file.encode() + b'\0')
-                g.set_reg('a2', warp.SCRATCH)
+            if g.cstr(g.reg('a1')) == 'MISSION>%s.map':
+                g.write(g.reg('a2'), file.encode().ljust(8, b'\0'))   # in place: the file's own id is checked against it
+                swapped.append(file)
         g.hook(SPRINTF, swap)
+        g.tap('circle', 120)
+        assert swapped, f'{file} was not loaded'
         g.tap('circle', 150)
         cut(g, (0, 0, 480, 272), out / f'p{n:04}.png')
         shown.append((f'p{n:04}', key))

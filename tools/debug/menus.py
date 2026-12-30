@@ -79,6 +79,7 @@ ROUTES = {
     'night': 'full !rank !jobs right down down down w30 circle w200 t w60 +a circle w200 +b circle w300 =eve +c down down +d',
     'cls': 'eve right down down circle w200 t w60 circle w200 =cls +a circle w150 +b circle w120 +c square w60 +d cross w60 '
            'right w30 down w30 right w30 +e circle w90 +f circle w90 +g circle w90 +h circle w90 +i circle w90 +j =carry',
+    'finish': 'carry up w30 +a circle w90 +b up w20 circle w150 +c circle w150 +d circle w150 +e',
     'carry': 'carry down circle w90 +a circle w90 +b down w20 circle w60 +c cross w90 +d circle w90 +e circle w90 +f '
              'circle w120 +g circle w120 +h',
     'cls2': 'cls down circle w120 +a circle w120 +b circle w120 +c',
@@ -104,6 +105,18 @@ ROUTES = {
     'fight2': 'bat right w20 right w20 +a circle w90 +b w90 +c w90 +d w120 +e a40',
     'mission': 'off !strong circle w150 down circle w200 t w60 circle w150 circle w120 circle w150 +a circle w150 +b circle w150 +c '
                'circle w150 +d a120',
+    # its System menu, on a mission with rooms; retiring, then the evening and the next morning's list
+    'field': 'off !offer:MH0001A circle w150 down circle w200 t w60 circle w150 circle w120 circle w150 +a circle w90 circle w90 '
+             'circle w210 +b square w120 +c =fld down w20 +d down w20 +e down w20 +f down w20 +g',
+    'field2': 'fld down circle w90 +a circle w60 +b circle w60 +c',
+    'field3': 'fld down down down circle w90 +a',
+    'field4': 'fld right down w20 +a down w20 +b down w20 +c circle w90 +d',
+    'field5': 'fld right down down down down w20 +a circle w90 +b',
+    'retire': 'fld right down down down circle w90 up w20 +a circle w200 circle w120 +b circle w120 +c circle w120 +d circle w120 '
+              '+e circle w120 +f =late',
+    'again': 'late right down down down ' + 'circle w150 ' * 9 + '+a down w20 circle w200 +b',
+    # a story mission played to its end
+    'result': 'off circle w150 down circle w200 t w60 circle w150 circle w120 ' + 'circle w60 ' * 66 + 'a36',
 }
 def offer(g, ident):
     """Mission IDENT takes the place of a new game's only one, After School. Before Mission Select is entered."""
