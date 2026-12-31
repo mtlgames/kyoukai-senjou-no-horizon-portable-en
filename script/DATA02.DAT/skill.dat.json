@@ -5276,7 +5276,7 @@
     20604
    ],
    "jp": "物理攻撃。HP[相]「=90%」。状態異常付与姿勢制御・防御[自]。抵抗値姿勢制御・防御[自]「=0」。",
-   "en": "Physical Attack. HP (Foe): =90%. Self: Stance\\n(Defense), Stance (Defense) Resist =0.",
+   "en": "Physical Attack. HP (Foe): =90%. Self: Stance Control (Defense), Resist =0.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -5330,7 +5330,7 @@
     20788
    ],
    "jp": "物理攻撃。HP[相]「=80%」。状態異常付与姿勢制御・防御[自]。抵抗値姿勢制御・防御[自]「=0」。",
-   "en": "Physical Attack. HP (Foe): =80%. Self: Stance\\n(Defense), Stance (Defense) Resist =0.",
+   "en": "Physical Attack. HP (Foe): =80%. Self: Stance Control (Defense), Resist =0.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -5354,7 +5354,7 @@
     20972
    ],
    "jp": "物理攻撃。HP[相]「=70%」。状態異常付与姿勢制御・防御[自]。抵抗値姿勢制御・防御[自]「=0」。",
-   "en": "Physical Attack. HP (Foe): =70%. Self: Stance\\n(Defense), Stance (Defense) Resist =0.",
+   "en": "Physical Attack. HP (Foe): =70%. Self: Stance Control (Defense), Resist =0.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -8915,7 +8915,7 @@
     28700
    ],
    "jp": "術式攻撃。一斉系。INT[自]「+3」。WIS[自]「+3」。状態異常付与姿勢制御・防御[自全]。抵抗値姿勢制御・防御[自全]「=0」。",
-   "en": "Simultaneous Spell Attack. INT, WIS (Self): +3.\\nAllies: Stance (Defense) and its Resist =0.",
+   "en": "Simultaneous Spell Attack. INT, WIS (Self): +3. Allies: Stance\\nControl (Defense), Resist =0.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -16785,7 +16785,7 @@
     48388
    ],
    "jp": "特殊技能。状態異常回復毒[自]「100%」。状態異常回復恐怖[自]「100%」。状態異常回復マヒ[自]「100%」。状態異常回復石化[自]「100%」。状態異常回復姿勢制御・攻撃[自]「100%」。状態異常回復姿勢制御・防御[自]「100%」。状態異常回復混乱[自]「100%」。状態異常回復睡魔[自]「100%」。状態異常回復威圧[自]「100%」。状態異常回復脱力[自]「100%」。状態異常回復挑発[自]「100%」。",
-   "en": "Special Skill. Cure (Self): 100% each for Poison, Fear, Paralysis, Petrification, Stance\\n(Attack), Stance (Defense), Confusion, Sleep, Pressure, Weakness, Provocation.",
+   "en": "Special Skill. Cure (Self): 100% each for Poison, Fear, Paralysis, Petrification, Stance\\nControl (Attack/Defense), Confusion, Sleep, Pressure, Weakness, Provocation.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27735,7 +27735,7 @@
     70652
    ],
    "jp": "特殊技能。STR[自]「+屈強下位」(パーティーHP=25％未満)。DEX[自]「+屈強下位」(パーティーHP=25％未満)。INT[自]「+屈強下位」(パーティーHP=25％未満)。",
-   "en": "Special Skill. STR (Self): +Sturdy I (Party HP <25%). DEX (Self): +Sturdy I (Party HP\\n<25%). INT (Self): +Sturdy I (Party HP <25%).",
+   "en": "Special Skill. STR, DEX, INT (Self): +Sturdy I\\nwhen Party HP <25%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27747,7 +27747,7 @@
     70656
    ],
    "jp": "STR[自]「+屈強下位」(パーティーHP=25％未満)。DEX[自]「+屈強下位」(パーティーHP=25％未満)。INT[自]「+屈強下位」(パーティーHP=25％未満)。",
-   "en": "STR (Self): +Sturdy I (Party HP <25%). DEX (Self): +Sturdy I (Party HP <25%). INT\\n(Self): +Sturdy I (Party HP <25%).",
+   "en": "STR, DEX, INT (Self): +Sturdy I\\nwhen Party HP <25%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27801,7 +27801,7 @@
     70836
    ],
    "jp": "特殊技能。STR[自]「+屈強上位」(パーティーHP=25％未満)。DEX[自]「+屈強上位」(パーティーHP=25％未満)。INT[自]「+屈強上位」(パーティーHP=25％未満)。",
-   "en": "Special Skill. STR (Self): +Sturdy III (Party HP <25%). DEX (Self): +Sturdy III (Party HP\\n<25%). INT (Self): +Sturdy III (Party HP <25%).",
+   "en": "Special Skill. STR, DEX, INT (Self): +Sturdy III\\nwhen Party HP <25%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27813,7 +27813,7 @@
     70840
    ],
    "jp": "STR[自]「+屈強上位」(パーティーHP=25％未満)。DEX[自]「+屈強上位」(パーティーHP=25％未満)。INT[自]「+屈強上位」(パーティーHP=25％未満)。",
-   "en": "STR (Self): +Sturdy III (Party HP <25%). DEX (Self): +Sturdy III (Party HP <25%). INT\\n(Self): +Sturdy III (Party HP <25%).",
+   "en": "STR, DEX, INT (Self): +Sturdy III\\nwhen Party HP <25%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27837,7 +27837,7 @@
     71020
    ],
    "jp": "特殊技能。STR[自]「+屈強最上位」(パーティーHP=25％未満)。DEX[自]「+屈強最上位」(パーティーHP=25％未満)。INT[自]「+屈強最上位」(パーティーHP=25％未満)。",
-   "en": "Special Skill. STR (Self): +Sturdy IV (Party HP <25%). DEX (Self): +Sturdy IV (Party HP\\n<25%). INT (Self): +Sturdy IV (Party HP <25%).",
+   "en": "Special Skill. STR, DEX, INT (Self): +Sturdy IV\\nwhen Party HP <25%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -27849,7 +27849,7 @@
     71024
    ],
    "jp": "STR[自]「+屈強最上位」(パーティーHP=25％未満)。DEX[自]「+屈強最上位」(パーティーHP=25％未満)。INT[自]「+屈強最上位」(パーティーHP=25％未満)。",
-   "en": "STR (Self): +Sturdy IV (Party HP <25%). DEX (Self): +Sturdy IV (Party HP <25%). INT\\n(Self): +Sturdy IV (Party HP <25%).",
+   "en": "STR, DEX, INT (Self): +Sturdy IV\\nwhen Party HP <25%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -37768,7 +37768,7 @@
     82784
    ],
    "jp": "戦闘時、味方側パーティーのIVが+10%される\\nきっと、彼が敵パーティーの足を粘着したに違いない",
-   "en": "In combat, raises party IV by 10%. No doubt he\\nglued the enemies' feet to the ground.",
+   "en": "In combat, raises party INV by 10%. No doubt he\\nglued the enemies' feet to the ground.",
    "max": null,
    "box": "skill",
    "status": "todo",

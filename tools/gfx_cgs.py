@@ -287,7 +287,7 @@ def ev16_203_02():
     def row(x0, y0, x1, y1, pad=4.5):
         return [(x0, y0 - pad), (x1, y1 - pad), (x1, y1 + pad), (x0, y0 + pad)]
 
-    return [
+    ops = [
         erase([(221, 74), (389, 108), (386, 119), (219, 87)], 'light', 8, 2, 17),
         erase(row(182, 92, 238, 103, 4), 'light', 18),
         erase(row(207, 108.5, 355, 141), 'dark', 14),
@@ -307,6 +307,28 @@ def ev16_203_02():
         text("'D-Damn, no mercy, as usual!'", (227, 192, 343, 222), 6.5, grey, align=0),
         text('Me has reconnected.', (217, 213, 295, 235), 5.5, (150, 145, 140), align=0),
     ]
+    # On-screen JIS kana keyboard at the bottom of the terminal -> English QWERTY
+    ox, oy = 185.0, 219.5
+    ux, uy = 16.31, 4.44
+    vx, vy = -1.5, 13.5
+    rows = ['1234567890-= ', 'QWERTYUIOP[] ', "ASDFGHJKL;'  ", 'ZXCVBNM,./   ', '             ']
+    for r_i, keys in enumerate(rows):
+        for c_i, ch in enumerate(keys):
+            cx = ox + c_i * ux + r_i * vx
+            cy = oy + c_i * uy + r_i * vy
+            if cy - 7 >= 272 or cx - 6 >= 415:
+                continue
+            # Erase inside the keycap border while keeping the grey key outlines
+            p = 0.42 if r_i == 4 else 0.35
+            kx0, ky0 = cx - 0.35 * ux - p * vx, cy - 0.35 * uy - p * vy
+            kx1, ky1 = cx + 0.35 * ux - p * vx, cy + 0.35 * uy - p * vy
+            kx2, ky2 = cx + 0.35 * ux + p * vx, cy + 0.35 * uy + p * vy
+            kx3, ky3 = cx - 0.35 * ux + p * vx, cy - 0.35 * uy + p * vy
+            ops.append(erase([(kx0, ky0), (kx1, ky1), (kx2, ky2), (kx3, ky3)], 'all', fill=(28, 26, 26)))
+            if ch != ' ' and cy < 270:
+                ops.append(text(ch, (cx - 0.30 * ux, cy - 0.30 * uy, cx + 0.30 * ux, cy + 0.30 * uy),
+                                7.2, (155, 152, 150), 'sans', glow=g))
+    return ops
 
 
 def ev16_322():

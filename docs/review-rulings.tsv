@@ -134,6 +134,7 @@ b057	0ZS8	5f78fa44d1	fixed	Shopkeeper-sama is restored, and Masazumi is clearly 
 b057	0ZSJ	b53937f723	fixed	The honorific, prospective supplier and tasting invitation are all clear.
 b067	10TZ	84f6e802e0	fixed	"Manage deliveries" explicitly identifies the rotating supervisory duty.
 b071	119D	90b9ded547	fixed	NOW identifies both recipients and frames the correction as an observation rather than an imperative.
+b073	11E0	b161403a7d	rejected	Capitalised "Jud." per glossary style rule and sentence start after "?".
 b079	124O	0a0d027a8e	fixed	The charm's temperature-regulating function is clear.
 b084	12OT	3dc48488e9	fixed	Suzu explicitly identifies the happiness as her own while asking her companion to hold her hand.
 b086	12WM	36d66878da	fixed	The trio number and its performance at the next show are explicit.
@@ -153,6 +154,7 @@ b102	0WQW	cf501c2d75	fixed	The Simultaneous-Type classification is restored, alo
 b102	0WRQ	010211bb3f	fixed	Specifies the foe, both maximum values and Weakness bypassing resistance during negotiation; ATK expanded to Attack.
 b102	0XZH	7c761b2313	fixed	"With your level" conveys scaling without promising an exact numerical increase.
 b102	0Y0B	eae0fb88fc	fixed	"With your level" conveys scaling without promising an exact numerical increase.
+b103	0YTI	7c979b8f65	fixed	Preserves the fixed sticky-feet initiative joke and corrects "IV" to "INV".
 b103	0YTJ	aed7a51794	fixed	"Glued down" correctly conveys immobilizing the enemies' feet.
 b103	0YXO	abaaf04d2f	fixed	The detail correctly lowers maximum HP under 'Musashi Rules', matching its Japanese despite the conflicting footer.
 b105	148P	7973e31293	fixed	"Fewer minimum hits" explicitly limits the reduction to the minimum attack count.
@@ -161,10 +163,10 @@ b105	14FC	a993d695d2	fixed	Exclusive use by Mitotsudaira and the prohibition on 
 b105	14FM	da47d7ba6f	fixed	"Owning it" makes possession sufficient for the Defense bonus.
 b106	14JQ	3341ca57e2	fixed	NOW explicitly identifies the paired spears and their exclusive user.
 b106	14K2	88a51e4787	fixed	NOW describes resemblance to axes and swords and connects shaft width to Thrust damage.
-b106	14KK	d27e9c4d16	fixed	The quoted inventory name now includes the parenthesized model number (2).
-b106	14KM	342170ba13	fixed	The quoted inventory name now includes the parenthesized model number (3).
-b106	14KQ	65b1024f9d	fixed	The quoted item name now includes (2).
-b106	14KS	52e3fc7ae2	fixed	The quoted item name now includes (3).
+b106	14KK	1719a06a94	fixed	Quoted inventory name uses glossary weapon upgrade form "2" without brackets.
+b106	14KM	387c439783	fixed	Quoted inventory name uses glossary weapon upgrade form "3" without brackets.
+b106	14KQ	9fa8c19de3	fixed	Quoted inventory name uses glossary weapon upgrade form "2" without brackets.
+b106	14KS	08e425d170	fixed	Quoted inventory name uses glossary weapon upgrade form "3" without brackets.
 b106	14RQ	1668811053	fixed	"Footing anywhere to dodge" restores the distinctive ability while retaining both named techniques.
 b106	14S1	f1f014716b	fixed	The domestic violence joke is now explicit.
 b107	16HA	fc6c8880d7	fixed	"After each combat turn" specifies the recovery timing and preserves the 5% PHP effect.
@@ -174,7 +176,7 @@ b107	183N	c8f151b62c	fixed	"After each combat turn" specifies the recovery timin
 b107	186V	7982dce772	fixed	The unsupported superlative is gone, and the repeated battles precede the Kazuno and Tadakatsu pairing.
 b107	187T	b21a7cc9fa	fixed	"Before they head for" restores the correct interception deadline.
 b107	188U	de99207a01	fixed	The Shimonoseki Boss label and both enemy names are present.
-b107	1892	952c1bb161	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 559 px of 505. Shimonoseki, Ultimate Boss, both enemies and the question mark are there.
+b107	1892	099746cd66	fixed	Synced with 1ASS: includes Shimonoseki and Ultimate Boss with proper spacing after the colon.
 b107	189Z	5aecaad843	fixed	Reviewing the battle conveys reflection without implying remorse.
 b107	18AB	1ea19ad567	fixed	"Faculty representatives" accurately identifies the teachers without inventing a ranking.
 b108	18AI	8971d5bef9	fixed	The title restores Ultimate Boss and makes the participants active agents of sharing.
@@ -190,13 +192,13 @@ b109	18HO	3d2f01f2f2	fixed	Uses glossary Big Group consistently across mission t
 b109	18HP	5c80c71980	fixed	Uses glossary Big Group and keeps the negotiation objective.
 b109	18HQ	788deaaa4d	fixed	Uses glossary Small Group consistently across mission titles and briefings.
 b109	18HR	ce9b6cdde8	fixed	Uses glossary Small Group and matches the opposing mission wording.
-b109	18IT	4e43e49a72	fixed	The warning explicitly describes the samurai's right to cut someone down with impunity.
+b109	18IT	fa05408ab8	fixed	Preserves the warning on a samurai's right to cut someone down with clean balanced wrapping.
 b109	18M1	5a954c656a	fixed	The title explicitly identifies Sakai's Chamber of Commerce as granting the rights.
 b109	18OM	d49bd6786b	fixed	Ether Fuel now matches the glossary capitalization.
 b109	18P4	c6f8a6b723	fixed	Ranked couriers and their subjective doubts are both clear, with the dawn combat training preserved.
 b110	18SW	29cada3576	fixed	The historical ban on Christianity is explicit, and the Shinto setting and Tsirhc creed are preserved.
 b110	18VH	da64300cde	fixed	The instruction now connects participation in the research with applying it to Musashi's tactics.
-b110	18VT	6929527e68	fixed	"Eating contest" correctly identifies competitive eating.
+b110	18VT	1c8095cf24	fixed	Preserves "eating contest" with clean balanced wrapping and no one-word final line.
 b110	18W4	ef30e5baf6	fixed	The title restores the God of War Corps designation.
 b110	18WA	a6c8af31ae	fixed	The title restores the God of War Corps designation.
 b110	196G	766cb8c5a0	fixed	"A little roasting" preserves both the chastisement and the fire joke.
@@ -229,7 +231,7 @@ b113	19QM	5db0fe5039	fixed	The client label identifies the bereaved eldest son a
 b113	19QR	1a1084d923	fixed	The correct item name and cumulative thirty-turn limit are present.
 b113	19RB	0284a77cb8	fixed	Both drop names now include Ice Stalagmite.
 b113	19RG	d98ca8ac38	fixed	Trade Association now identifies the organization, and no glossary ruling requires Chamber of Commerce.
-b113	19RH	e91e69a111	fixed	Now names the Chamber of Commerce and the trade rights.
+b113	19RH	7fd6927e3f	fixed	Names Sakai's Chamber and trade rights while restoring full "Clear condition:" on line 2.
 b113	19SY	bba4d89419	fixed	The drop requirement uses the exact glossary name and correct quantity.
 b113	19T6	04a6d146a2	fixed	The briefing explicitly requires survival using Evasion alone.
 b114	19U1	59cea25af0	fixed	"Win the courier turf dispute" and "Out-negotiate" establish the competitive objective.
@@ -280,8 +282,8 @@ b117	1AEJ	456c59daf4	fixed	The wording now indicates traveling to the graveyard 
 b117	1AEM	60cc6145a0	fixed	Both sentences now retain Michiyuki Byakko's full name and the glossary term virtual entity.
 b117	1AET	4e8af45315	fixed	The briefing identifies the delinquents and specifies their group in the final room.
 b117	1AF3	88eaf2a2c2	fixed	The objective explicitly requires four Elemental types and specifies the capture HP range.
-b117	1AFB	bf85d6f5ec	fixed	The new Zwei Fraulein, Musashi destination and fixed clear condition are present.
-b117	1AFO	615d40ba56	fixed	The briefing explicitly requires beating a God of War in a mock battle.
+b117	1AFB	31167ac6a6	fixed	Preserves Zwei Fraulein and mechanical phoenix while putting "Clear condition:" on its own row.
+b117	1AFO	d1d6412b10	fixed	Preserves cargo fight and mock God of War combat while putting "Clear condition:" on its own row.
 b117	1AFV	43bdb339a7	fixed	The clear condition identifies the flood's source in the final room.
 b117	1AGO	81072c75a6	fixed	The full Musashi Bon Dance event name is restored.
 b117	1AHD	8adbc0cd86	fixed	Names the association (Guild) and the deputy rank in full words; 240 of 240 px. "Association Deputy" is 293 px.
@@ -308,7 +310,7 @@ b119	1AQR	2b43ae73cb	fixed	Ultimate Dungeon and the unfinished conjunction are b
 b119	1ARF	c1ca9ed097	fixed	The objective correctly names Legendary Bracken and requires ten drops.
 b119	1ARS	d094636469	fixed	Ultimate Boss is restored, and the title identifies individual provisional council members.
 b119	1ASH	8971d5bef9	fixed	The title restores Ultimate Boss and correctly describes people sharing beneath the moon.
-b119	1ASS	952c1bb161	fixed	The title explicitly includes Shimonoseki and Ultimate Boss.
+b119	1ASS	099746cd66	fixed	Includes Shimonoseki and Ultimate Boss with proper spacing after the colon.
 b119	1ASZ	999cdee728	fixed	Ultimate Boss is restored, and Threegedy preserves the counting pun.
 b119	1ATE	81cc86b08e	fixed	"Lotus (White)" consistently preserves the glossary term and color.
 b119	1ATG	e63845f7b2	fixed	The title explicitly identifies the mission as an Ultimate Boss encounter.
@@ -319,7 +321,7 @@ b120	1AX8	485692cce5	fixed	Tori explicitly asks Asama to cast his spell.
 b120	1B42	36655146fe	fixed	Futayo explicitly takes back her father's divine weapon, restoring the correct handover direction.
 b121	1B72	d7712031a1	fixed	"Took it upon herself" explicitly restores Naomasa's initiative.
 b121	1BAE	7b8a722ce7	fixed	The scene explicitly describes an eating contest with Cecil.
-b121	1BAW	29efa7d688	fixed	The roster explicitly concerns participation in the Battle of the Armada.
+b121	1BAW	32ba468ecc	fixed	Preserves Battle of the Armada roster wording with clean balanced wrapping.
 b121	1BE3	e23205de4c	fixed	Hot Wind explicitly restores the wind component.
 b121	1BGB	fe48b0c221	fixed	Includes Ultimate Dungeon and glossary Swimming Club.
 b121	1BGF	a0017fe90e	fixed	The title explicitly includes Ultimate Dungeon.

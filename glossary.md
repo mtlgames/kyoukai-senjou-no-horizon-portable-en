@@ -114,7 +114,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 極東 | Far East | | fixed; attributive 極東の = Far Eastern | |
 | 大罪武装 | Logismoi Oplo | | fixed; singular and plural alike | |
 | 教皇総長 | Pope-Chancellor | |  | |
-| 自動人形 | automaton | | fixed; plural automata; as an armor row: Automaton | |
+| 自動人形 | automaton / automata | | fixed; plural automata; as an armor row: Automaton | |
 | 妖精女王 | Fairy Queen | |  | |
 | 聖譜 | Testament | | fixed | |
 | 機鳳 | mechanical phoenix | | fixed; plural mechanical phoenixes | |
