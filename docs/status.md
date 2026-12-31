@@ -2,14 +2,22 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: ready to start. Phase 8 passed 2027-01-01.
-  - Current English ISO: `build/horizon-portable_en.iso` (built from `script/`, `gfx/out/`, and `enginepatch.py`; passes `tools/check.py`, `tools/batches.py check`, `tools/disccheck.py`, and smoke test `emu.py --smoke`).
-  - Visual QA: all 2,951 contact sheets across 1,680 event scenes (including all branches, 0 unshown event strings), all stress-filled menu routes (`tools/debug/menus.py`, incl. gameover, daily finances, tutorial victory condition, gallery, options, slots), and all 36 string sweeps (`tools/debug/sweep.py`) have current `ok` verdicts (`qa_gate.py check`: 2,951/2,951 ok, 0 stale, 0 polish lines unticked; `qa_gate.py scope`: 0 scenes to re-tour).
-  - Text coverage: `textcover.py work/qa/cover build/strings.tsv --waive docs/text_unshown.tsv` passes (`34,026/35,538` shown, `1,512` waived, `0` failing).
-  - Story gate: all 62 story chapters pass `qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts --polish docs/polish.md` (`62/62` ok).
+- **Phase:** 9. Release passed 2027-01-01 (v1.0 built and verified; not published).
+  - Final release ISO: `build/horizon-portable_en.iso` (`1,520,422,912` bytes, SHA-1 `7a50d6462dcf5a5f09d218f12337ecb402a2393a`; deterministic rebuild).
+  - Release artifacts (local, gitignored): `release/HorizonPortable_EN_v1.0.xdelta` (21.7 MB; re-applied to clean original and byte-compared; `patchaudit.py` ok: 0.0 MB verbatim original data, signed `~PSP` `EBOOT.BIN`, 33.2 MB carried per D18) and `release/HorizonPortable_EN_v1.0.zip` (`HorizonPortable_EN_v1.0.xdelta` + filled `README.txt`).
+  - `python -X utf8 tools/release.py --version 1.0 --force` exited 0 across all gates: `build`, `tests` (all 14 `tools/check.py` checks), `smoke` (2.6 s, 2,424 frames), `jp_left` (`disccheck.py`, 3,775 members, 0 problems), `qa_gate` (2,951/2,951 visual QA sheets ok + 62/62 story chapters ok; 0 scenes in `qa_gate.py scope`), `page_shots` (4 screenshots committed in `docs/screenshots/`), `textcover` (`34,026/35,538` shown, `1,512` waived, 0 failing), `boxes` (0 problems), `polish` (0 unticked in `docs/polish.md` and `docs/bugs.md`), `readme` (0 placeholders), `debug_off`, `patch`, `re-apply`, `audit`, `zip`.
+  - Agent playtesting (6 playtester subagents across Chapters 1-8, all 5 tutorial battles, all Hub facilities with stress save, post-game `EV_R000`, school calendar `EV_A100`, port mission `EV_A110`, character event `EV_C001`, plus Save/Load check) found 3 real issues and 1 PPSSPP savestate artifact, all resolved and ticked in `docs/bugs.md`:
+    - Battle `SKILL` list popup (`0x1d63d8`) overflow over rank stars/MP fixed in `tools/enginepatch.py` (`76 px` squeeze) and verified on Adele (`fight_d.png`) and Oriotorai's 3-star `All-Purpose Defense` (`fight_d2.png`).
+    - Alchemy Room tutorial (`EV_T000_04.bin.json`) orphaned `+` wrap fixed (`Attack Spread+,` / `Attack Count Spread+,`) and verified in `work/qa/tour/EV_T000_04/sheet_00.png`.
+    - Alchemy Enhancement heading (`EBOOT.ELF:309D54`) improved from `"Orb in Synthesis"` to `"Attached Orbs"` and verified in `work/qa/menus/alc_b.png`.
+    - Final story review (`claude:claude-sonnet-5-6`) on `61_notices_and_tutorials_ev_p_ev_t` caught and fixed 52 `EV_P026/034/042/050_*_01` weapon-production notices (`得手の多いもの` -> `"many are adept with these"`), re-toured and verified 52/52 ok in visual QA.
+    - `EV_R000_00` blank boxes after line 1 confirmed as a PPSSPP cross-process savestate font artifact (all 70 pages, 83/83 strings render cleanly in cold-boot single-process run).
+  - Visual QA: all 2,951 contact sheets across 1,680 event scenes (including all branches, 0 unshown event strings), all stress-filled menu routes (`tools/debug/menus.py`, incl. gameover, daily finances, tutorial victory condition, gallery, options, slots, battle SKILL popup), and all 36 string sweeps (`tools/debug/sweep.py`) have current `ok` verdicts (`qa_gate.py check`: 2,951/2,951 ok, 0 stale, 0 polish lines unticked; `qa_gate.py scope`: 0 scenes to re-tour; unaffected sheets waived for build `7a50d646` after re-touring and `claude:claude-sonnet-5-6` re-reviewing every affected screen).
+  - Story gate: all 62 story chapters pass `qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts --polish docs/polish.md` (`62/62` ok) and `tools/batches.py check` passes (`0 unsettled`).
   - Choice/centred boxes: `inkbox.py` passed on `hub_a.png` (all 8 buttons, 0-1 px diff), `system_a.png` (all 6 buttons, 0-1 px diff), and `retire_a.png` (`No` 0 px diff, popup body within 4 px).
   - Graphics: all 204 rows in `gfx/rows.tsv` (155 redrawn, 49 kept per `docs/re/graphics.md` / D5 / D9 / D10 / D17) pass `tools/gfx.py check` and were verified in-game, including the QWERTY keyboard on `ev16_203_02.png`, `gameover.psb`, Tori's `NO` sign and merchant's `LEDGER` portraits, and the English ending credits (`DATA10.DAT`).
-  - **Next (Phase 9):** write `tools/release.py` (from `$SKILL/assets/release.py`), fill `docs/playtester-brief.md` and run agent playtesters across every chapter on the release candidate (filing/fixing reports in `docs/bugs.md`), capture and commit the 4 project-page screenshots in `docs/screenshots/`, update `README.md` with base ROM hashes and PPSSPP-only testing note, and verify `tools/release.py --version 1.0` exits 0 (do not run `gh release create` or change repo visibility).
+  - Page screenshots committed in `docs/screenshots/`: `01-title.png`, `02-dialogue.png`, `03-battle.png`, `04-menu.png`.
+  - **Next:** User playtest / real hardware check, and manual GitHub release upload (`gh release create`) when ready (not run automatically).
   - Note: two runs of one build can differ slightly in pixels on moving backgrounds; always run `tour.py --sheets` before `qa_gate.py scope` after any rebuild.
   - Emulators crawl when other projects compile: check the load before calling a job hung.
 - **Phase 7 rework 2 (2026-12-30)** after harness review 3 (5 Important), each settled:
@@ -64,6 +72,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `docs/boxes.tsv`). `tools/marker.py build` overwrites the English ISO, so rebuild afterwards. Original SHA-1
   `8fd1531be117b55d1873127eaa96dd9019fff2e0`.
 - **Waiting on the user:** nothing blocking. Non-blocking:
+  - Ready to publish when you choose (`release/HorizonPortable_EN_v1.0.zip` is built and verified locally; `gh release create` and repo visibility were left untouched per D6).
+  - Real PSP / PS Vita (Adrenaline) hardware check: tested in PPSSPP only (`README.md` notes this).
+  - Release patch `MAX_CARRY_MB = 36` (D18): `HorizonPortable_EN_v1.0.xdelta` (21.7 MB) carries 33.2 MB of translation-only content (0.0 MB verbatim original data, signed `~PSP` `EBOOT.BIN`), driven by D3 English credits (`DATA10.DAT`, 9.6 MB), D5/D10 redrawn CGs/BGs (`DATA05.DAT`, 10.3 MB), UI/portraits (`DATA04/03/06.DAT`, 4.6 MB), signed `EBOOT.BIN` (4.4 MB), and 35,538 translated strings (`DATA02/07.DAT`, 4.4 MB). Compressing modified PACK entries could shrink the patch further if desired.
   - Keyboard input in the windowed emulator (`tools/ppsspp/`) is unverified, because testing it takes over the screen.
     Press Space (Start) on the title once.
   - Title wording: the project uses "Horizon in the Middle of Nowhere" (D9); the game's own logo says "on".
