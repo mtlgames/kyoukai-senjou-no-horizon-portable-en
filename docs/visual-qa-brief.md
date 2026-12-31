@@ -64,7 +64,7 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
   Client, Terms or Info left empty are empty in Japanese; "FIGHTER" and "STRIDER" are in Latin capitals in Japanese (style
   types, not the class Brawler); the client "Tadakatsu Sakai" is what the Japanese has (酒井・忠勝, not Tadatsugu);
 - short forms where the cell is small: weapon kinds "None/Fist", "Chain/Whip", "Trinket", and skill cards such as "Swing" for
-  Tried Swinging It or "Spell (Fire)"; item names "Far East Witch Corps Broom", "Multi Ungodly Hammer", "Garb (...)";
+  Tried Swinging It, "Spell (Fire)", or "Heart (Tori)" / "Heart (Horizon)" / "Heart (Mitotsudaira)" (short card form of `Heart of ...`); item names "Far East Witch Corps Broom", "Multi Ungodly Hammer", "Garb (...)";
 - the empty info box over the Style Change screen: the game draws no text there; the empty line under the date on the first days;
 - achievement popups "Musashi-san :  : ...": the game fills the gap or leaves it, as in Japanese;
 - the bright bar over the option under the cursor; the copyright line on the title screen (kept, `docs/re/graphics.md`);
@@ -84,7 +84,9 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - Suzu's halting speech, which breaks words with commas ("adjust, ments");
 - a caption such as "Mikawa" or "8:40 AM" on the second row of its window, centred: the original leaves the first row blank;
 - the game's own layout, identical in Japanese: crew portraits sitting over ship names in the council room, the selection highlight covering the first letters of "SOUND-VOICE", descenders touching the lower row borders in the gallery and on the bottom name plate, and an empty item list on a shop category tab with nothing in stock;
-- verified at 1:1 on this build (looks tight/faint only at sheet scale): squeezed weapon kinds ("None/Fist", "Chain/Whip", "Instrument") in `menu_kinds`/`sweep_kind`, "Boys'" apostrophes in `sweep_gear`, "Negotiation Attack+" in `menu_fight`, "Student Council" in `sweep_skill`, `"--"` hyphens in `EV_A042_00_0_00/p018`, `EV_C017_02/p018` and `EV_C017_04/p018` alignment, and closing `"` or `!` on squeezed mission titles in the lower Bridge bar of `sweep_mission`;
+- verified at 1:1 on this build (looks tight/faint only at sheet scale): squeezed weapon kinds ("None/Fist", "Chain/Whip", "Instrument") in `menu_kinds`/`sweep_kind`, "Boys'" apostrophes in `sweep_gear`, "Negotiation Attack+" in `menu_fight`, "Student Council" in `sweep_skill`, greyed/unselectable `"All-Purpose Defense"` and `"Passion"` battle cards in `menu_tutorial` (the `Passion` plate has no extra stroke after `n`; the line below `n` is the card frame border), `"--"` hyphens in `EV_A042_00_0_00/p018`, `EV_C017_02/p018` and `EV_C017_04/p018` alignment, and closing `"` or `!` on squeezed mission titles in the lower Bridge bar of `sweep_mission`;
+- `"battle stimulator"` in `EV_A102_06_3_00` is the Admiral's deliberate malapropism (`シュミレータ`) set up for the joke in the following lines;
+- `sweep_popup` `"New Style Skill:"` is the level-up label fragment (`スタイルスキル\n`) concatenated with the learned skill name (`%s\n`) at runtime, shown alone in the string viewer;
 - `DEX` is a game stat (on the Status panel beside STR, AGL, PIT, INT, WIS, CHR), and `+Sturdy I/III/IV` is the Japanese stat-buff notation (`+屈強下位/上位/最上位`);
 - `"HELP ME~~~"` in `EV_A043_00_2_01/p002` uses the `[q:1]` shout-shake tag, shifting the tildes vertically as in Japanese;
 - `"Gallery Mode CG-03/07/11"` in `sweep_talk3/p0000-p0002` is from an unreached dev sample script whose Japanese padding used full-width spaces;

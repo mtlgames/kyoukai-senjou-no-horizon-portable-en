@@ -1,3 +1,11 @@
 # scene	key	note for story reviewers, printed under the line by tools/batches.py chapters
 EV_A104_02_3_01	07J2	The Japanese game repeats this line here from EV_A104_01_3_01 and does play it (the scene's code has no branch). Kept as in the original: docs/decisions.md D14.
 EV_A104_02_3_01	07J3	As 07J2: repeated in the Japanese game too, kept.
+EV_P008_154_00	0GBJ	The game does not expand [モブ夫] in EV_P008 (shows blank); intentionally rephrased with "You" (commit ad8c040).
+EV_P008_154_01	0GBP	As 0GBJ: [モブ夫] is not expanded in EV_P008, kept without the tag.
+EV_P008_154_02	0GBX	As 0GBJ: [モブ夫] is not expanded in EV_P008, kept without the tag.
+EV_P008_155_00	0GC3	As 0GBJ: [モブ子] is not expanded in EV_P008, kept without the tag.
+EV_P008_155_01	0GC9	As 0GBJ: [モブ子] is not expanded in EV_P008, kept without the tag.
+EV_P008_155_02	0GCH	As 0GBJ: [モブ子] is not expanded in EV_P008, kept without the tag.
+EV_T000_05	0I4W	The hub menu button really reads "Council Room" (short form in glossary.md); keep to match the UI.
+EV_T000_05	0I54	As 0I4W: matches the hub button "Council Room".

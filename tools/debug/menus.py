@@ -103,7 +103,7 @@ ROUTES = {
     'coll3':'coll down w20 down w20 down w20 down w20 down w20 circle w120 +a circle w60 +b cross w60 rtrigger w60 +c '
              'rtrigger w60 +d',
     # fights
-    'tutorial': 'title down w20 down w20 circle w200 a260',
+    'tutorial': 'title down w20 down w20 circle w200 circle w60 circle w60 circle w140 +a000a circle w60 +a000b circle w180 +a000c a260',
     'fight': 'title down w20 down w20 ' + 'circle w200 ' * 8 + '=bat +a circle w120 +b square w60 +c square w60 triangle w60 '
              '+d cross w60 circle w200 +e',
     'fight2': 'bat right w20 right w20 +a circle w90 +b w90 +c w90 +d w120 +e a40',

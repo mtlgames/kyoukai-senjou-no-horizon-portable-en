@@ -2,30 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: in progress. Phase 7 passed again 2026-12-30 (its whole check exits 0).
-  - All 1,680 event scenes are toured and reviewed. A rebuild needs only the scenes whose text changed: run
-    `tour.py --sheets` first (it renews `build/text.tsv`), then `qa_gate.py scope`. Two runs of one build differ in pixels
-    (the backgrounds move), so a changed sheet hash alone means nothing.
-  - `tools/debug/menus.py` plays the menus, now also a mission's System menu, its results, the next morning and the end of a
-    skill carry-over. `tools/debug/sweep.py` feeds every other string to the screen that draws it; `talk0..3` are the 5,600
-    greetings and `intro` the 502 mission briefings (both take `--resume`).
-  - **Left, in this order** (2026-12-31):
-    1. New sweep routes for the last 69 strings of the executable: `page range leader status port spell` ran through and
-       their text fits. `cells party carry` had wrong routes, corrected; run them again if `work/qa/sweeps/<name>/shown.txt`
-       is missing (same for `kind system`). Fix what they show first: any code, font or graphics change makes every sheet
-       stale.
-    2. Build (the ISO in `build/` is older than the portraits), then on that one build `tour.py`, `menus.py`, every `sweep.py` name (`talk0..3` in four processes), then
-       `sweep.py --cover`, `textcover.py work/qa/cover build/strings.tsv --waive docs/text_unshown.tsv`, `qa_gate.py init`
-       with `--build`, codex verdicts (`vqa.py`), and the gate.
-    3. The old open issues in `work/qa/verdicts` about names (K.P.A.Italia, Lord Wadatsumi, Stored Rice, Spell Array) are
-       from sweeps older than the fix or than the glossary row. The game's own look, same in Japanese: portraits over the
-       ship names of the council room, the highlight over "SOUND-VOICE", letters that touch the row frames of the gallery.
-  - Sheets made before 2026-12-31 09:00 can hold empty message boxes (17 scene pages, every fifth greeting): the test for
-    text on the page took a corner of the frame for a letter. Fixed in `tour.py` (`ROWS`) and `sweep.py` (`play_talk`).
-  - Portraits (DATA06) were never surveyed: two signs in Japanese, redrawn (`tools/gfx_portraits.py`), not yet seen in the
-    game: `tour.py EV_A004_00_3_00` shows the seal on Tori's sign.
-  - The infirmary was cut from the original (its hub description is empty), so its words never show. The game takes a
-    mission's title from `mission.dat`; the copies in the `.map` files are never drawn, their briefings are.
+- **Phase:** 9. Release: ready to start. Phase 8 passed 2027-01-01.
+  - Current English ISO: `build/horizon-portable_en.iso` (built from `script/`, `gfx/out/`, and `enginepatch.py`; passes `tools/check.py`, `tools/batches.py check`, `tools/disccheck.py`, and smoke test `emu.py --smoke`).
+  - Visual QA: all 2,951 contact sheets across 1,680 event scenes (including all branches, 0 unshown event strings), all stress-filled menu routes (`tools/debug/menus.py`, incl. gameover, daily finances, tutorial victory condition, gallery, options, slots), and all 36 string sweeps (`tools/debug/sweep.py`) have current `ok` verdicts (`qa_gate.py check`: 2,951/2,951 ok, 0 stale, 0 polish lines unticked; `qa_gate.py scope`: 0 scenes to re-tour).
+  - Text coverage: `textcover.py work/qa/cover build/strings.tsv --waive docs/text_unshown.tsv` passes (`34,026/35,538` shown, `1,512` waived, `0` failing).
+  - Story gate: all 62 story chapters pass `qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts --polish docs/polish.md` (`62/62` ok).
+  - Choice/centred boxes: `inkbox.py` passed on `hub_a.png` (all 8 buttons, 0-1 px diff), `system_a.png` (all 6 buttons, 0-1 px diff), and `retire_a.png` (`No` 0 px diff, popup body within 4 px).
+  - Graphics: all 204 rows in `gfx/rows.tsv` (155 redrawn, 49 kept per `docs/re/graphics.md` / D5 / D9 / D10 / D17) pass `tools/gfx.py check` and were verified in-game, including the QWERTY keyboard on `ev16_203_02.png`, `gameover.psb`, Tori's `NO` sign and merchant's `LEDGER` portraits, and the English ending credits (`DATA10.DAT`).
+  - **Next (Phase 9):** write `tools/release.py` (from `$SKILL/assets/release.py`), fill `docs/playtester-brief.md` and run agent playtesters across every chapter on the release candidate (filing/fixing reports in `docs/bugs.md`), capture and commit the 4 project-page screenshots in `docs/screenshots/`, update `README.md` with base ROM hashes and PPSSPP-only testing note, and verify `tools/release.py --version 1.0` exits 0 (do not run `gh release create` or change repo visibility).
+  - Note: two runs of one build can differ slightly in pixels on moving backgrounds; always run `tour.py --sheets` before `qa_gate.py scope` after any rebuild.
   - Emulators crawl when other projects compile: check the load before calling a job hung.
 - **Phase 7 rework 2 (2026-12-30)** after harness review 3 (5 Important), each settled:
   - Skill panel cells are known by the list widget's cell number and centred by real width; the game's own font shrinking
