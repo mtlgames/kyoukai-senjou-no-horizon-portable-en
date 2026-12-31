@@ -131,6 +131,7 @@ SITES = {
     (0x1db484, None): (48, 'b'),     # style beside the portrait in battle, centred on x 452 (names: inlinetext.STYLES)
     (0x1d2924, None): (36, 'b'),      # style on the battle's status panel
     (0x1d588c, None): (70, ''),       # card: effects listed there, up to the rank star at x 100
+    (0x1d63d8, None): (76, ''),       # card: skills listed on battle's SKILL popup, up to rank stars at x 96
 }
 ALIGN = {'': 0, 'c': 0x8000, 'b': 0x4000, 'm': 0xc000}
 

@@ -62,7 +62,7 @@ class Worker(warp.Game):
     def swap(self, name):
         """Stop where the game formats the path of its first script, or of its greeting for a greeting NAME, and make
         it load NAME instead."""
-        of = 'EV_G' if name.startswith('EV_G') else ''
+        of = 'EV_G' if name.startswith(('EV_G', 'EV_T000')) else ''
         if of not in self.states:
             self.load(self.states[None])
             self.hook(SPRINTF, lambda g: g.reached(of))

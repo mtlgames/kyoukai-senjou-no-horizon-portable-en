@@ -1,4 +1,4 @@
-# Playtester brief - <Game title>
+# Playtester brief - Horizon in the Middle of Nowhere Portable (PSP)
 
 You play a translated build turn by turn and report what a player would trip over. Play only: no edits to the
 repo, no git, no subagents. The moment you find an issue, append its checklist line (format under Report) to
@@ -61,7 +61,24 @@ calls as the command that makes it. Buttons per system: `play.py --help`.
   after the last page is a walk or a menu tap, so batch exactly as many taps as there are pages, or tap the hero.
   Tap-to-walk: short legs (a far tap past an obstacle does nothing), tap an NPC twice (walk there, then talk),
   rooms can scroll past the screen edge, and exits are often marked with arrows.
-- <game-specific: controls, menus, where text hides>
+- **Controls (PSP, Japanese layout):**
+  - Confirm / advance dialogue: `circle`. Cancel / back: `cross`.
+  - System menu (from Hub / field): `square` (Character Info, Save, Options, Load; also switches panels/tabs on several screens).
+  - Switch tabs / details / skill info: `triangle`, `ltrigger`, `rtrigger`, `square` (check the button guide at the top/bottom right of each screen).
+  - Skip opening logos / movie at boot: `start` (at boot, wait ~900 frames, `start`, wait ~300, `start`, wait ~300, `start`, wait ~600, `cross` on "Press Any Button", wait ~300 to reach the Title Menu: New Game / Load / Tutorial / Options / Gallery).
+  - Dialogue advances on `circle`; pages type out over ~30-90 frames, so use `--gap 90` to `--gap 150` and `--every 45` when batching dialogue presses, or press once and check.
+- **Game structure & menus:**
+  - Title menu: `NEW GAME` (asks whether to skip the tutorial: `up` + `circle` = Yes/skip, `circle` = No/play tutorial), `LOAD`, `TUTORIAL`, `OPTIONS`, `GALLERY`.
+  - Daily Hub (`Today's Activities`): left column (`Off Campus`, `Inventory`, `School Store`, `Alchemy Room`), right column (`Cafeteria`, `Council Room`, `Classroom`, `Do Nothing`). `square` opens `System` (`Character Info`, `Options`, `Save`, `Load`).
+  - First visit to each hub facility plays a short tutorial box from `System` (dimmed background; tap `circle` to advance/dismiss).
+  - Battle: card-based command selection (`left`/`right` to pick a card, `circle` to select/confirm, `square` for Effect list, `triangle` for Skill details, `ltrigger`/`rtrigger` to switch Enemy/Player).
+  - Save/Load dialogs use the PSP firmware's own UI (in English).
+- **Standing non-bugs (do not file):**
+  - The game's own title logo keeps its original Japanese + "Horizon on the Middle of Nowhere" art and copyright line (D5/D9).
+  - Squeezed (horizontally condensed) text in tight menu cells is intentional from the engine patch; report it only if unreadable, clipped by a frame, or overlapping another string.
+  - "4 mo." on the hub calendar (month only) and empty lines under the date on early days match the original Japanese.
+  - Character names and terms follow `glossary.md` (e.g., Tori, Horizon, Masazumi, Asama, Tenzo, Ulquiaga, Naito, Naruze, Mitotsudaira, Neshinbara, Shirojiro, Heidi, Naomasa, Noriki, Adele, Suzu, Futayo, Gin, Muneshige; honorifics kept).
+  - On the stress-filled start state (`full.ppst`), having 99 of every item, max money, and all shop unlocks is the test fixture, not a bug.
 
 ## Report
 ### Route

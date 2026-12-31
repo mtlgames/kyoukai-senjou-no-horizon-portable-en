@@ -104,8 +104,8 @@ ROUTES = {
              'rtrigger w60 +d',
     # fights
     'tutorial': 'title down w20 down w20 circle w200 circle w60 circle w60 circle w140 +a000a circle w60 +a000b circle w180 +a000c a260',
-    'fight': 'title down w20 down w20 ' + 'circle w200 ' * 8 + '=bat +a circle w120 +b square w60 +c square w60 triangle w60 '
-             '+d cross w60 circle w200 +e',
+    'fight': 'title down w20 down w20 ' + 'circle w200 ' * 8 + '=bat +a circle w120 +b square w60 +c cross w60 triangle w60 '
+             '+d ltrigger w60 +d2 cross w60 circle w200 +e',
     'fight2': 'bat right w20 right w20 +a circle w90 +b w90 +c w90 +d w120 +e a40',
     'mission': 'off !strong circle w150 down circle w200 t w60 circle w150 circle w120 circle w150 +a circle w150 +b circle w150 +c '
                'circle w150 +d a120',
