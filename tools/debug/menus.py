@@ -118,6 +118,8 @@ ROUTES = {
     'field5': 'fld right down down down down w20 +a circle w90 +b',
     'retire': 'fld right down down down circle w90 up w20 +a circle w200 circle w120 +b circle w120 +c circle w120 +d circle w120 '
               '+e circle w120 +f =late',
+    'gameover': 'fld !gameover right down down down circle w90 up w20 circle w200 circle w120 circle w120 circle w120 circle w120 '
+                'circle w180 +a w180 +b',
     'again': 'late right down down down ' + 'circle w150 ' * 9 + '+a down w20 circle w200 +b',
     # a story mission played to its end
     'result': 'off circle w150 down circle w200 t w60 circle w150 circle w120 ' + 'circle w60 ' * 66 + 'a36',
@@ -148,10 +150,23 @@ def sail(g):
     g.hook(0xb4f48, lambda g: g.set_reg('v0', 1))
 
 
+def gameover(g):
+    """Force the main state switch (0x4ad30) into state 0 (0x4c9b4) and both survival checks to 0 -> MENU>gameover.psb."""
+    done = []
+    def enter(g):
+        if not done:
+            done.append(1)
+            g.set_reg('a2', 0)
+    g.hook(0x4ad30, enter)
+    g.hook(0x4cad4, lambda g: g.set_reg('v0', 0))
+    g.hook(0x4cbc4, lambda g: g.set_reg('v0', 0))
+
+
 CHANGES = {
     'offer': offer,
     'mob': mob,
     'sail': sail,
+    'gameover': gameover,
     'hungry': lambda g: g.hook(0xc2e04, lambda g: g.set_reg('s6', 1)),    # everyone has the EXP for the next level
     'strong': stress.strong,
     'alchemists': lambda g: stress.crew(g, jobs=[8]),

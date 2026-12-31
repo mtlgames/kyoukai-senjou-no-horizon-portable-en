@@ -16,6 +16,8 @@ FORMATS = {
     'GIM idx8': 'DATA05/ev14_311.gim',
     'GIM low-nibble mask': 'DATA03/ssn_01.gim:lo',
     'BCO 4-bit': 'DATA04/ssn_01.bco',
+    'TEM body': 'DATA06/Tn001_20a.tem',
+    'TEM body behind a wrapper of 4 mod 256 bytes': 'DATA06/Tn009_00b.tem',
 }
 
 
@@ -25,7 +27,7 @@ def test_roundtrip(tid):
     rgba = t.rgba()
     assert t.encode(rgba) == t.data
     # an edit changes that pixel and no other, and writing it back restores the file
-    colour = bytes(next(c for c in (t.pal or [(5, 6, 7, 255)]) if c[3] > 128 and bytes(c) != rgba[:4]))
+    colour = bytes(next(c for c in (t.pal or [(5, 6, 7, 255)]) if c[3] >= 128 and bytes(c) != rgba[:4]))
     out = t.encode(colour + rgba[4:])
     shown = gfx.load(tid, out).rgba()
     assert len(out) == len(t.data) and shown[4:] == rgba[4:] and shown[:4] == colour

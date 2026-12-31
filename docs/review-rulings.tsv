@@ -140,8 +140,12 @@ b086	12WM	36d66878da	fixed	The trio number and its performance at the next show 
 b086	12WW	c3d638a7a0	fixed	The phrasing is natural and matches 12WM exactly.
 b088	132Q	c64e143830	fixed	"Routine for our trio number" accurately identifies the choreography.
 b088	134G	515a393d56	fixed	The contrast between personal gain and ease is restored, including Kimi's syllabic emphasis.
+b094	0GBX	4902dfa17f	fixed	Milestone line drops the character name that the game never supplies; EXP category matches the finding.
 b098	0I4G	1417fcdf01	fixed	NOW explicitly identifies weapon versus armor as the relevant matchup.
 b101	0JWH	7e3d12e652	fixed	Enhancement Orb is named in full; Combat is the word in the item names themselves.
+b101	0JX8	d5a5b4ed75	fixed	Uses glossary Hundred-League Eye.
+b101	0JXH	a03cd42cc2	fixed	Uses glossary Thousand-League Eye.
+b101	0JXQ	565a967d1b	fixed	Uses glossary Ten-Thousand-League Eye.
 b101	0JZA	2ba61b6923	fixed	"Oni Woman's Undies" preserves the full glossary name and female designation.
 b102	0W6F	d68c5011ac	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 3 lines of 2. Once per combat, double power, the miss and the Spell Defense bonus are all stated.
 b102	0WQW	88cba11909	fixed	The Simultaneous-Type classification is restored, along with both stat increases and the party-wide effect.
@@ -181,8 +185,10 @@ b108	18EY	6e8f60f4d9	fixed	The title explicitly identifies the Forest Folk as ne
 b109	18GU	431639d694	fixed	The title restores both Winter Break and Part-Time Job.
 b109	18H0	4a1a499ea6	fixed	The title restores Part-Time Job and naturally renders the firewood assignment.
 b109	18HI	edc76ef82d	fixed	The title restores Part-Time Job and identifies water management.
-b109	18HP	2168ba7bce	fixed	Team Busty makes the intended distinction clear and preserves the negotiation objective.
-b109	18HR	b1ca1c84d4	fixed	Team Flat restores the joke and matches the opposing mission's wording.
+b109	18HO	3d2f01f2f2	fixed	Uses glossary Big Group consistently across mission titles and briefings.
+b109	18HP	5c80c71980	fixed	Uses glossary Big Group and keeps the negotiation objective.
+b109	18HQ	788deaaa4d	fixed	Uses glossary Small Group consistently across mission titles and briefings.
+b109	18HR	ce9b6cdde8	fixed	Uses glossary Small Group and matches the opposing mission wording.
 b109	18IT	4e43e49a72	fixed	The warning explicitly describes the samurai's right to cut someone down with impunity.
 b109	18M1	5a954c656a	fixed	The title explicitly identifies Sakai's Chamber of Commerce as granting the rights.
 b109	18OM	d49bd6786b	fixed	Ether Fuel now matches the glossary capitalization.
@@ -226,7 +232,8 @@ b113	19RH	e91e69a111	fixed	Now names the Chamber of Commerce and the trade right
 b113	19SY	bba4d89419	fixed	The drop requirement uses the exact glossary name and correct quantity.
 b113	19T6	04a6d146a2	fixed	The briefing explicitly requires survival using Evasion alone.
 b114	19U1	59cea25af0	fixed	"Win the courier turf dispute" and "Out-negotiate" establish the competitive objective.
-b114	19UC	91afcacd63	fixed	Team Flat conveys the small-bust joke without suggesting a small team.
+b114	19UC	788deaaa4d	fixed	Uses glossary Small Group.
+b114	19UD	1d3fc8fc93	fixed	Uses glossary Small Group and keeps the negotiation clear condition.
 b114	19UG	9eed00ce09	fixed	The full festival name and shared ownership identify the joint event.
 b114	19V0	a174985b08	fixed	The invented objection is gone, and the clear condition explicitly identifies the negotiation opponent.
 b114	19WS	7bb41faca8	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 283 px of 240 (client name shares a line with the reward).
@@ -245,7 +252,7 @@ b115	1A1U	22af8d7204	fixed	The last room is now explicit, and the preceding line
 b115	1A1Z	b4e3d941bf	fixed	Gin identifies England's contradictions and enters combat without an invented weapon.
 b115	1A27	8317d45d7d	fixed	The Far East students and their Shinto spell expertise are explicit.
 b115	1A29	ae6f3ff943	fixed	"Solo run" makes Tenzo's solitary approach explicit.
-b115	1A2P	bff5741aec	fixed	"Oxford Academy Swim Club" correctly identifies the organization.
+b115	1A2P	2eefef7b9f	fixed	Uses glossary Swimming Club (Oxford Swimming Club) to fit the mission title.
 b115	1A3X	fdca37a21b	fixed	NOW includes both the final room and K.P.A. Italia's warrior corps.
 b115	1A46	1a16a7876b	fixed	Weapon work now identifies the purpose of the defensive tests.
 b115	1A5J	5e97a4b2cd	fixed	The title clearly recruits parties for an eating contest.
@@ -305,6 +312,7 @@ b119	1ASZ	999cdee728	fixed	Ultimate Boss is restored, and Threegedy preserves th
 b119	1ATE	81cc86b08e	fixed	"Lotus (White)" consistently preserves the glossary term and color.
 b119	1ATG	e63845f7b2	fixed	The title explicitly identifies the mission as an Ultimate Boss encounter.
 b119	1AUH	e783941d5b	fixed	The title explicitly identifies the mission as an Ultimate Boss encounter.
+b119	1AUM	fe48b0c221	fixed	Includes Ultimate Dungeon and glossary Swimming Club.
 b120	1AWE	66c5b7c9e2	fixed	The essay prompt now matches the suggested mission title wording.
 b120	1AX8	485692cce5	fixed	Tori explicitly asks Asama to cast his spell.
 b120	1B42	36655146fe	fixed	Futayo explicitly takes back her father's divine weapon, restoring the correct handover direction.
@@ -312,7 +320,7 @@ b121	1B72	d7712031a1	fixed	"Took it upon herself" explicitly restores Naomasa's 
 b121	1BAE	7b8a722ce7	fixed	The scene explicitly describes an eating contest with Cecil.
 b121	1BAW	29efa7d688	fixed	The roster explicitly concerns participation in the Battle of the Armada.
 b121	1BE3	e23205de4c	fixed	Hot Wind explicitly restores the wind component.
-b121	1BGB	fbbe4dff0c	fixed	The title restores both Ultimate Dungeon and the swimming club joke.
+b121	1BGB	fe48b0c221	fixed	Includes Ultimate Dungeon and glossary Swimming Club.
 b121	1BGF	a0017fe90e	fixed	The title explicitly includes Ultimate Dungeon.
 b121	1BGH	2b43ae73cb	fixed	The title restores Ultimate Dungeon and the deliberately unfinished list.
 b121	1BGJ	ca271d3a5f	fixed	The title explicitly includes Ultimate Dungeon.
@@ -325,6 +333,8 @@ b123	1BP4	fb0427dd75	fixed	The council designation is restored, and the treasure
 b123	1BP5	8dbce798a3	fixed	Council Secretary restores the established office.
 b123	1BRP	103810cfea	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 185 px of 149, a hub menu cell.
 b123	1BTK	4ba0ed6aa3	fixed	Now the full "Enhancement Orb Attribute:"; the engine patch squeezes this heading at its own call site (docs/squeeze.tsv, 0x65734).
+b124	1BV1	2d6cffc7e5	fixed	Shortened to None/Fist to fit the 38 px weapon-kind cell.
+b124	1BV6	9d86c480a1	fixed	Shortened to Chain/Whip to fit the 38 px weapon-kind cell.
 b124	1BWU	cef728498f	fixed	"Slowly" clearly describes Strength-based stat growth.
 b124	1BWV	cdb5dd0a8f	fixed	The current wording explicitly contrasts fast INT growth with slow STR growth.
 b124	1BWY	11862b262f	fixed	The prerequisite explicitly limits which Styles can change into this one.
@@ -364,13 +374,16 @@ b130	1D5X	d29b3944f4	fixed	None/Fist now includes both weapon categories.
 b130	1D6E	ce34c3bf19	fixed	None/Fist now includes both weapon categories.
 b130	1D6V	c5bec3b994	fixed	None/Fist now includes both weapon categories.
 b130	1D7C	9b6af1d3d9	fixed	None/Fist now includes both weapon categories.
-b130	1D9B	40976f8cd6	fixed	Setting skills is now independent of equipping gear.
-b130	1D9D	7accc2ad72	fixed	Equipping gear and setting skills are now independent actions.
+b130	1D9B	258842f23b	fixed	Setting skills is independent of equipping gear; inventory lowercased in prose.
+b130	1D9D	6cfcb35f3c	fixed	Equipping gear and setting skills are independent; inventory lowercased in prose.
 b130	1D9F	db27155511	fixed	Equipping gear and setting skills are now independent actions.
 b130	1DCR	70b96978e8	fixed	Standard Frame and High both match the glossary.
 b130	1DCS	e01f482e2a	fixed	Standard Frame and Top both match the glossary.
 p001	P0R6	a059ad61e0	rejected	The part explicitly identifies defensive stance resistance. Target and value belong to the composition.
 p001	P0S9	c449e12e44	rejected	The part correctly names Weakness resistance. The missing modifier belongs to the composition.
+p002	P047	457c8a368b	fixed	Uses glossary Stored Rice Super.
+p002	P048	1d5e302704	fixed	Uses glossary Stored Rice Great.
+p004	P0EI	976c9d512c	fixed	Uses glossary Wyrm Gear.
 p005	P0L2	78744a4443	rejected	Letter limit superseded: names are now checked by pixel width with the squeeze patch, and this one fits.
 p006	P0OR	f31baf0ba6	fixed	The male Bandit Black Mage designation is restored within 30 characters.
 p006	P0OS	6064188238	rejected	Letter limit superseded: names are now checked by pixel width with the squeeze patch, and this one fits.

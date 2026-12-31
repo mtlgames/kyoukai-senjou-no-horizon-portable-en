@@ -12,3 +12,6 @@
 - `scripts/romdiff.py` — Walks every differing byte in Python: 313 MB of rebuilt archives take many minutes; count a block wholly inside an allowed range at once.
 - `references/pipeline.md` §Leftover-Japanese scan — Compilers build short strings from immediates (`lui`/`addiu`/`sw`): no dump, pointer scan or `jp_left.py` sees them. Simulate constant stores per base register over the code and list what decodes.
 - `references/pipeline.md` §Width gate — One popup routine can have several layouts picked by an argument; measure it with each caller's own arguments, not with the first caller you can reach.
+- `references/emulator-qa.md` §Visual QA — A "text is on the page" test on pixels needs a check on an empty box: one white corner pixel of the frame inside the tested area let every fifth sweep shot through with no text, and reviewers never see a sheet that is not there.
+- `references/graphics.md` §Survey — "Character art, no text seen (not decoded)" is a missed survey row: decode the portraits too (PSP TEM = tables + TIM2) and read every distinct shape on contact sheets; signs and books held by characters carry text.
+- `scripts/emu.py` — Emulators run at idle priority: on a machine at 100% they get about a quarter of a core and a 10 s boot takes 4-8 minutes. Measure the load before calling a run hung or setting a short timeout.

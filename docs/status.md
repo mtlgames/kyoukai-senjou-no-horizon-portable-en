@@ -10,10 +10,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     skill carry-over. `tools/debug/sweep.py` feeds every other string to the screen that draws it; `talk0..3` are the 5,600
     greetings and `intro` the 502 mission briefings (both take `--resume`).
   - **Left, in this order** (2026-12-31):
-    1. `sweep.py cells page kind system` and `sweep.py range leader status port carry spell party`: new routes for the last
-       69 strings of the executable, not yet seen to run through. Fix what they show first: any code, font or graphics
-       change makes every sheet stale.
-    2. Build, then on that one build `tour.py`, `menus.py`, every `sweep.py` name (`talk0..3` in four processes), then
+    1. New sweep routes for the last 69 strings of the executable: `page range leader status port spell` ran through and
+       their text fits. `cells party carry` had wrong routes, corrected; run them again if `work/qa/sweeps/<name>/shown.txt`
+       is missing (same for `kind system`). Fix what they show first: any code, font or graphics change makes every sheet
+       stale.
+    2. Build (the ISO in `build/` is older than the portraits), then on that one build `tour.py`, `menus.py`, every `sweep.py` name (`talk0..3` in four processes), then
        `sweep.py --cover`, `textcover.py work/qa/cover build/strings.tsv --waive docs/text_unshown.tsv`, `qa_gate.py init`
        with `--build`, codex verdicts (`vqa.py`), and the gate.
     3. The old open issues in `work/qa/verdicts` about names (K.P.A.Italia, Lord Wadatsumi, Stored Rice, Spell Array) are

@@ -42,7 +42,7 @@ SITES = {
     (0x02a678, CELL + 1): (40, 'b'),  # weapon-type
     (0x020dfc, 24): (408, ''),        # detail: skill description, two rows, no wrap (tltext.boxes_of)
     (0x020dfc, 113): (216, ''),       # skill: detail heading
-    (0x090cc0, None): (226, ''),      # skill: heading on the skill swap screen
+    (0x090cc0, None): (220, ''),      # skill: heading on the skill swap screen
     (0x09145c, None): (456, ''),      # skill description there
     (0x020dfc, CELL + 1): (96, 'b'),  # skill-use: use, duration, kind
     (0x020dfc, CELL + 3): (96, 'b'),

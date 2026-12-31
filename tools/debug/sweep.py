@@ -67,9 +67,9 @@ LISTS = {
     'status': ('off circle w150 down circle w200 t w60', (0, 20, 480, 272), {'text': [(0x164e1c, None)], 'heading': [(0x165208, None)]}),
     'album': ('coll',(0, 230, 480, 272), {'text': [FOOTER]}),
     'port': ('cou !sail down down down circle w150', (240, 20, 480, 272), {'place': [(0xb0aac, 338)]}),
-    'carry': ('cls circle w150', (0, 20, 240, 272), {'mode': [(0x9a6c8, 25)]}),
+    'carry': ('carry',(0, 20, 240, 272), {'mode': [(0x9a6c8, 25)]}),
     'spell': ('fld down circle w90 circle w60', (0, 20, 480, 272), {'text': [(0x1219d0, 12)]}),
-    'party': ('off circle w150 down circle w200 t w60 circle w150 circle w120 circle w150', (0, 20, 480, 272),
+    'party': ('off circle w150 down circle w200 t w60 circle w150',(0, 20, 480, 272),
               {'line': [(0x13e688, 12)]}),
 }
 # name -> route that draws the words, crop, tables of the executable (first and last pointer): every pointer of a table is
@@ -80,7 +80,7 @@ TABLES = {
                (0x3590fc, 0x359108), (0x359110, 0x359138), (0x359140, 0x359154), (0x359160, 0x359178)]),
     'page': ('coll circle w120 circle w90 +a', (0, 20, 480, 272), [(0x3593e8, 0x359424), (0x359428, 0x359434), (0x359438, 0x359444)]),
     'kind': ('inv circle w150 circle w150 circle w150 circle w150 +a', (0, 20, 480, 272), [(0x35d584, 0x35d5c0), (0x35d5c4, 0x35d5d0)]),
-    'system': ('fld w1 +a', (0, 20, 480, 272), [(0x3747c8, 0x3747fc)]),
+    'system': ('full square w90 +a', (0, 20, 480, 272), [(0x3747c8, 0x3747fc)]),
     'range': ('off circle w150 down circle w200 t w60 circle w150 +a', (0, 20, 480, 272), [(0x373b70, 0x373b7c)]),
     'leader': ('full square w90 down circle w200 rtrigger w60 rtrigger w60 ltrigger w30 ltrigger w60 down down down circle w60 +a',
                (0, 20, 480, 272), [(0x36e720, 0x36e724)]),
@@ -149,8 +149,8 @@ FRAMES = {
     'battle': battle,
     'unit': lambda: screens(name=(some('name'), 2)),
     'gear': lambda: screens(name=(some('inventory', 'material'), 6)),
-    'item': lambda: screens(text=(some('description'), 1), name=(some('name', 'label-name') + some(keys=('1BMO', '1BMO')), 1),
-                            style=(some('style'), 1), post=(some(keys=('1BVZ', '1BW9')), 1), item=(some('inventory', 'material'), 2), heading=(some('inventory', 'material'), 1)),
+    'item': lambda: screens(text=(some('description'), 1), name=(some('name') + some(keys=('1BMO', '1BMO')), 1),
+                            style=(some('style'), 1), post=(some(keys=('1BVZ', '1BW9')), 1), item=(some('inventory', 'material'), 2), heading=(some('inventory', 'material', 'label-name'), 1)),
     'skill': lambda: screens(text=(some('skill-info'), 1), heading=(some('skill'), 1), card=(some('card'), 8)),
     **{n: lambda: screens(text=(some('skill-info'), 1), heading=(some('skill'), 1)) for n in ('detail', 'swap')},
     'title': lambda: screens(left=(some(keys=('1C4N', '1C4Q')) + some(keys=('1CA4', '1CG8'))[::2], 9), right=(some(keys=('1CA4', '1CG8'))[1::2], 9),
@@ -168,7 +168,7 @@ FRAMES = {
     'status': lambda: screens(text=(some('mission-status'), 1), heading=(some(keys=('1D8P', '1D8Q')), 1)),
     'port': lambda: screens(place=(some(keys=('1BOP', '1BOY')) + some(keys=('1C79', '1C79')) + some(keys=('1C7Q', '1C7Q')), 2)),
     'carry': lambda: screens(mode=(some(keys=('1C49', '1C4C')), 2)),
-    'spell': lambda: screens(text=(some(keys=('1CNC', '1CNG')), 1)),
+    'spell': lambda: screens(text=(some(keys=('1CNC', '1CNG')) + some(keys=('1CN8', '1CN8')), 1)),
     'party': lambda: screens(line=(some(keys=('1CXV', '1CXW')), 1)),
     'album': lambda: screens(text=(some(keys=('1CGE', '1CGJ')) + some(keys=('1CG9', '1CG9')), 1)),
 }
@@ -224,7 +224,9 @@ def every_letter(g):
     if first[0] == jump(2, stub):
         return
     assert all(i >> 26 not in range(1, 8) for i in first), 'a branch at the loader cannot move'
-    used = collections.Counter(''.join(e['en'] for e in entries().values()))
+    used = collections.Counter(''.join(e['en'].replace('\\n', '') for e in entries().values()))
+    for ch in '0123456789/':
+        used[ch] += 50000
     g.write(text, bytes(sorted(range(0x21, 0x7f), key=lambda c: -used[chr(c)])) + b'\0')
     code = [0x27bdfff0, 0xafbf0000, 0xafa40004, 0xafa50008,             # save ra, a0, a1
             0x3c050000 | text >> 16, 0x34a50000 | text & 0xffff, jump(3, stub + 48), 0,
@@ -384,6 +386,7 @@ def play_table(g, name, out, states, limit):
     shown = []
     for n in range(min(max(map(len, words)), limit or 999)):
         g.load(states[start])
+        every_letter(g)
         g.run(10)
         page = {}
         for t, w in zip(slots, words):
@@ -431,18 +434,26 @@ def sheets(name, out):
 def cover(out):
     """work/qa/cover/<scene>/log.txt: the numbers (build/strings.tsv) of the strings a sweep or a menu route drew."""
     number = dict(l.split('\t') for l in (ROOT / 'build/strings.tsv').read_text(encoding='utf8').splitlines())
-    files, ids, drawn = {}, {}, {}
+    files, ids, drawn, patterns = {}, {}, {}, []
     for k, e in entries().items():
         for f, i in e['refs']:
             if f not in files:
                 files[f] = json.loads((ROOT / 'script' / f).read_text(encoding='utf8'))['strings']
             ids.setdefault(k, []).append(number[files[f][i]['id']])
         drawn.setdefault(filled(e).replace('\\n', '\n').strip(), []).append(k)
+        raw = sorted(e['stored'], key=len)[-1].replace('\\n', '\n').strip()
+        if '%' in raw:
+            pat = re.escape(raw).replace('%%', '%')
+            pat = re.sub(r'%(?:\\[-+0-9l]*)?[dui]', r'\\d+', pat)
+            pat = re.sub(r'%s', r'.+', pat)
+            patterns.append((re.compile('^' + pat + '$', re.S), k))
     seen = {f'sweep_{p.parent.name}': {l.split('\t')[1] for l in p.read_text(encoding='utf8').splitlines()}
             for p in out.glob('*/shown.txt')}
     for p in (ROOT / 'work/qa/menus/draws').glob('*.tsv'):
-        texts = {ast.literal_eval(l.split('\t')[6]) for l in p.read_text(encoding='utf8').splitlines()}
-        seen[f'menu_{p.stem}'] = {k for t in texts for k in drawn.get(t.replace('\\n', '\n').strip(), ())}
+        texts = {ast.literal_eval(l.split('\t')[6]).replace('\\n', '\n').strip() for l in p.read_text(encoding='utf8').splitlines()}
+        hit = {k for t in texts for k in drawn.get(t, ())}
+        hit |= {k for pat, k in patterns if any(pat.match(t) for t in texts)}
+        seen[f'menu_{p.stem}'] = hit
     for scene, keys in seen.items():
         folder = ROOT / 'work/qa/cover' / scene
         folder.mkdir(parents=True, exist_ok=True)

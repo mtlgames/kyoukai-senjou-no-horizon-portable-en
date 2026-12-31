@@ -75,14 +75,14 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - option labels that start left of the panel's border: the Japanese ones do too;
 - the battle info box, empty between two messages; rank stars over a name's first letter (in Japanese too);
 - the empty line beside the weapon's picture on the skill swap screen (kind, attack, HC): empty in Japanese too;
-- `sweep_swap` only: a gap where a digit or a rare letter belongs ("+ 0", "SP Turn (Leader):  ."). The test tool can load 72
-  letters on that screen; the game loads those of its own strings;
+- `sweep_swap` and `sweep_carry` only: a gap where a rare letter belongs ("+ 0", "SP Turn (Leader):  .", or the background character name on `sweep_carry`). The test tool can load 72 letters on those screens; the game loads those of its own strings;
 - a popup's text up to 6 px off the centre; the popup and the recipe that read only "????????????" (an unknown item);
-- the character on the cloth Tori wears at the hips (part of the costume art, a "forbidden" mark);
+- the character on the cloth Tori wears at the hips (part of the costume art, redrawn as "NO"; when the game mirrors Tori's portrait horizontally to face right, "NO" reads mirrored too);
 - the empty bright card slot under the cursor: it pulses;
 - a tab, card or panel still sliding in, cut at the screen's edge;
 - Suzu's halting speech, which breaks words with commas ("adjust, ments");
 - a caption such as "Mikawa" or "8:40 AM" on the second row of its window, centred: the original leaves the first row blank;
+- the game's own layout, identical in Japanese: crew portraits sitting over ship names in the council room, the selection highlight covering the first letters of "SOUND-VOICE", descenders touching the lower row borders in the gallery and on the bottom name plate, and an empty item list on a shop category tab with nothing in stock;
 - the test state: hundreds of every item, high levels, many identical rows, crew members with an odd class.
 
 ## Verdicts
