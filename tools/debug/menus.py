@@ -120,6 +120,7 @@ ROUTES = {
               '+e circle w120 +f =late',
     'gameover': 'fld !gameover right down down down circle w90 up w20 circle w200 circle w120 circle w120 circle w120 circle w120 '
                 'circle w180 +a w180 +b',
+    'daily': 'fld !daily right down down down circle w90 up w20 circle w200 circle w120 circle w120 circle w180 +a w90 +b',
     'again': 'late right down down down ' + 'circle w150 ' * 9 + '+a down w20 circle w200 +b',
     # a story mission played to its end
     'result': 'off circle w150 down circle w200 t w60 circle w150 circle w120 ' + 'circle w60 ' * 66 + 'a36',
@@ -162,11 +163,22 @@ def gameover(g):
     g.hook(0x4cbc4, lambda g: g.set_reg('v0', 0))
 
 
+def daily(g):
+    """Force state 5 (0x4dee0 -> 0x46594) to show the daily income / Musashi status summary (frame_income_01)."""
+    done = []
+    def enter(g):
+        if not done:
+            done.append(1)
+            g.set_reg('a2', 5)
+    g.hook(0x4ad30, enter)
+
+
 CHANGES = {
     'offer': offer,
     'mob': mob,
     'sail': sail,
     'gameover': gameover,
+    'daily': daily,
     'hungry': lambda g: g.hook(0xc2e04, lambda g: g.set_reg('s6', 1)),    # everyone has the EXP for the next level
     'strong': stress.strong,
     'alchemists': lambda g: stress.crew(g, jobs=[8]),

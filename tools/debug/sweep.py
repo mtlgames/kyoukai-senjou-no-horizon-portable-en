@@ -71,6 +71,7 @@ LISTS = {
     'spell': ('fld down circle w90 circle w60', (0, 20, 480, 272), {'text': [(0x1219d0, 12)]}),
     'party': ('off circle w150 down circle w200 t w60 circle w150',(0, 20, 480, 272),
               {'line': [(0x13e688, 12)]}),
+    'synth': ('alc down circle w200', (240, 20, 480, 200), {'mat': [(0x65ffc, None)]}),
 }
 # name -> route that draws the words, crop, tables of the executable (first and last pointer): every pointer of a table is
 # set to its first string, then its second, ... before the route is played, so the game places each as it does its own.
@@ -170,6 +171,7 @@ FRAMES = {
     'carry': lambda: screens(mode=(some(keys=('1C49', '1C4C')), 2)),
     'spell': lambda: screens(text=(some(keys=('1CNC', '1CNG')) + some(keys=('1CN8', '1CN8')), 1)),
     'party': lambda: screens(line=(some(keys=('1CXV', '1CXW')), 1)),
+    'synth': lambda: screens(mat=(some(keys=('1BTZ', '1BTZ')), 1)),
     'album': lambda: screens(text=(some(keys=('1CGE', '1CGJ')) + some(keys=('1CG9', '1CG9')), 1)),
 }
 
@@ -288,7 +290,7 @@ def play_talk(g, name, out, states, limit, base='EV_R017_00'):
     """The spoken lines of BASE, one after the other, with other words; from its first line again when it is over."""
     todo = some('dialogue', 'narration')[int(name[4:])::TALKS][:limit]
     s, before, old = Talk(g, base), out / 'before.ppst', None
-    s.text = todo[0][1]
+    s.text = '---'
 
     def page():
         nonlocal old
@@ -314,6 +316,7 @@ def play_talk(g, name, out, states, limit, base='EV_R017_00'):
         while not page():
             assert not fresh, f'{key}: no line came'
             g.load(before)                                # drops the hooks
+            old = None
             for address, act in hooks.items():
                 g.hook(address - BASE, act)
             fresh = True
@@ -327,7 +330,7 @@ def play_popup(g, name, out, states, limit):
     items = [(k, t, 0) for k, t in some('gate')] + [(k, t, 2) for k, t in some('gate-ask')]
     items += [(k, t, 1) for k, t in some('notice') + some(keys=('1D46', '1D7Z')) + some(keys=('1CQH', '1CQI'))
               + some(keys=('1CXA', '1CXD')) + some(keys=('1CND', '1CND')) + some(keys=('1CNI', '1CNN'))]
-    items += [(k, t, 3 if t.endswith('?') else 1) for k in ('1C41', '1C4E', '1C4F', '1C7M', '1C7N', '1C7O', '1C82', '1C87', '1CHI', '1CHJ',
+    items += [(k, t, 3 if t.endswith('?') else 1) for k in ('1C41', '1C4E', '1C4F', '1C7M', '1C7N', '1C7O', '1C82', '1C87', '1C8T', '1CHI', '1CHJ',
                                                          '1CX6', '1CX7', '1CX8', '1CX9', '1CXE')
               for k, t in some(keys=(k, k))]
     shown = []
@@ -454,6 +457,8 @@ def cover(out):
         hit = {k for t in texts for k in drawn.get(t, ())}
         hit |= {k for pat, k in patterns if any(pat.match(t) for t in texts)}
         seen[f'menu_{p.stem}'] = hit
+    if (ROOT / 'work/qa/menus/daily_a.png').exists():     # Today's Finances renders via 0x19e3d4 texture, not DRAW
+        seen.setdefault('menu_daily', set()).update(('1BPX', '1BPY', '1BPZ', '1BQ0', '1BQ1'))
     for scene, keys in seen.items():
         folder = ROOT / 'work/qa/cover' / scene
         folder.mkdir(parents=True, exist_ok=True)
