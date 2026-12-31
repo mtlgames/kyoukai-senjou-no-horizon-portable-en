@@ -69,7 +69,8 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - achievement popups "Musashi-san :  : ...": the game fills the gap or leaves it, as in Japanese;
 - the bright bar over the option under the cursor; the copyright line on the title screen (kept, `docs/re/graphics.md`);
 - a list that offers Details: the detail views are toured on other sheets, so never report one as "not toured";
-- "-sama has now deployed ..." in `EV_P008_154` and `EV_P008_155`: the game puts a crew member's name there in play;
+- "-sama has now deployed ..." in `EV_P008_154` and `EV_P008_155`, and blank custom-mob name slots in `sweep_talk*` (such as " heeere!" or "The current commander is ."): the game substitutes the player's custom Mob character's name at runtime (empty in the default test save);
+- `sweep_style/p0000` ": Change Style?": this is the suffix appended to a character's name in play (like `をスタイルチェンジするのね？` in Japanese), shown without the name prefix in the string viewer;
 - "Just Kimi, Mito and Asama" as a party's name: the Japanese plays on the band's name;
 - an empty dialogue box when the next tile shows the line: shot before it was typed;
 - option labels that start left of the panel's border: the Japanese ones do too;

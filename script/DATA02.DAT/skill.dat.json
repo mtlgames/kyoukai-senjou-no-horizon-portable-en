@@ -211,7 +211,7 @@
     904
    ],
    "jp": "物理ATKスキル。足元の石を投げつける\\n距離は無制限判定",
-   "en": "Physical ATK skill. Throws a stone lying at your\\nfeet. Unlimited range.",
+   "en": "Physical Attack skill. Throws a stone\\nlying at your feet. Unlimited range.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -355,7 +355,7 @@
     1456
    ],
    "jp": "物理ATKスキル。足元の石を力いっぱい投げつける\\n距離は、無制限判定",
-   "en": "Physical ATK skill. Throws a stone lying at your\\nfeet with all your might. Unlimited range.",
+   "en": "Physical Attack skill. Throws a stone lying at\\nyour feet with all your might. Unlimited range.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -439,7 +439,7 @@
     2008
    ],
    "jp": "物理ATKスキル。足元の大岩を投げつける\\n距離は、無制限判定",
-   "en": "Physical ATK skill. Throws a boulder lying at your\\nfeet. Unlimited range.",
+   "en": "Physical Attack skill. Throws a boulder\\nlying at your feet. Unlimited range.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -559,7 +559,7 @@
     2560
    ],
    "jp": "物理ATKスキル。1戦闘中1回限定\\n霊系に対し、大ダメージ",
-   "en": "Physical ATK skill. Once per battle. Deals heavy\\ndamage to ghost-type enemies.",
+   "en": "Physical Attack skill. Once per battle.\\nDeals heavy damage to ghost-type enemies.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -689,7 +689,7 @@
     3112
    ],
    "jp": "物理ATKスキル。1戦闘中1回限定。倍効果の\\n重撃と威力は超でかいが、回避の場合外れる。術式防御時、効果増大",
-   "en": "Physical ATK, once per combat. 2x Hard Hit.\\nMisses if evaded. Stronger vs. Spell Defense.",
+   "en": "Physical Attack, once per combat. 2x Hard Hit.\\nMisses if evaded. Stronger vs. Spell Defense.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -1052,7 +1052,7 @@
     4216
    ],
    "jp": "物理ATKスキル。1戦闘中1回限定\\n戦闘用のでかいダメージを敵に与える",
-   "en": "Physical ATK skill. Once per battle. For combat.\\nDeals big damage to the enemy.",
+   "en": "Physical Attack skill. Once per battle.\\nFor combat. Deals big damage to the enemy.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -1274,7 +1274,7 @@
     4768
    ],
    "jp": "物理ATKスキル。1戦闘中1回限定\\n戦闘用の大きなダメージを敵に与える",
-   "en": "Physical ATK skill. Once per battle. For combat.\\nDeals great damage to the enemy.",
+   "en": "Physical Attack skill. Once per battle. For\\ncombat. Deals great damage to the enemy.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -1658,7 +1658,7 @@
     5320
    ],
    "jp": "物理ATKスキル。1戦闘中1回限定。重い攻撃を放つ為の補正を行う\\n攻撃力が増える補正が掛かる",
-   "en": "Physical ATK skill. Once per battle. Raises\\nAttack to deliver a heavy blow.",
+   "en": "Physical Attack skill. Once per battle. Raises\\nAttack to deliver a heavy blow.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -1790,7 +1790,7 @@
     5872
    ],
    "jp": "物理ATKスキル。武器を利用し、振って斬る",
-   "en": "Physical ATK skill. Swings the weapon to slash.",
+   "en": "Physical Attack skill. Swings the\\nweapon to slash.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -1966,7 +1966,7 @@
     6976
    ],
    "jp": "物理ATKスキル。武器を利用し、直線的に刺す",
-   "en": "Physical ATK skill. Thrusts the\\nweapon straight ahead.",
+   "en": "Physical Attack skill. Thrusts the\\nweapon straight ahead.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -2069,7 +2069,7 @@
     8080
    ],
    "jp": "物理ATKスキル。武器を利用し、横に一線払う",
-   "en": "Physical ATK skill. Sweeps the weapon sideways\\nin a single stroke.",
+   "en": "Physical Attack skill. Sweeps the\\nweapon sideways in a single stroke.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -2155,7 +2155,7 @@
     8632
    ],
    "jp": "物理ATKスキル。重い武器を利用し、斬る",
-   "en": "Physical ATK skill. Cuts with a heavy weapon.",
+   "en": "Physical Attack skill. Cuts with a heavy weapon.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -2239,7 +2239,7 @@
     9184
    ],
    "jp": "物理ATKスキル。殴る。素手にも装着可能である",
-   "en": "Physical ATK skill. Punches. Can be set even\\nwhen bare-handed.",
+   "en": "Physical Attack skill. Punches. Can be set even\\nwhen bare-handed.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -2323,7 +2323,7 @@
     9736
    ],
    "jp": "物理ATKスキル。蹴る",
-   "en": "Physical ATK skill. Kicks.",
+   "en": "Physical Attack skill. Kicks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -2407,7 +2407,7 @@
     10288
    ],
    "jp": "物理ATKスキル。投げ技を繰り出す",
-   "en": "Physical ATK skill. Performs a throw.",
+   "en": "Physical Attack skill. Performs a throw.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -2491,7 +2491,7 @@
     10840
    ],
    "jp": "物理ATKスキル。極め技でしめる",
-   "en": "Physical ATK skill. Applies a joint lock.",
+   "en": "Physical Attack skill. Applies a joint lock.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -2575,7 +2575,7 @@
     11392
    ],
    "jp": "物理ATKスキル。受け流して攻撃",
-   "en": "Physical ATK skill. Parries and attacks.",
+   "en": "Physical Attack skill. Parries and attacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -2659,7 +2659,7 @@
     11944
    ],
    "jp": "物理ATKスキル。払うことによる攻撃",
-   "en": "Physical ATK skill. Attacks with a swipe.",
+   "en": "Physical Attack skill. Attacks with a swipe.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -3070,7 +3070,7 @@
     12496
    ],
    "jp": "物理ATKスキル。お試しスターターセット\\n攻撃力最大値+40して物理攻撃",
-   "en": "Physical ATK skill. Trial starter set. Physical\\nAttack with maximum Attack +40.",
+   "en": "Physical Attack skill. Trial starter set. Physical\\nAttack with maximum Attack +40.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -3107,7 +3107,7 @@
     12680
    ],
    "jp": "物理ATKスキル。お試しスターターセット\\n攻撃力最大値+80して物理攻撃",
-   "en": "Physical ATK skill. Trial starter set. Physical\\nAttack with maximum Attack +80.",
+   "en": "Physical Attack skill. Trial starter set. Physical\\nAttack with maximum Attack +80.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -3202,7 +3202,7 @@
     13784
    ],
    "jp": "物理ATKスキル。相手が戦闘不能になることがある",
-   "en": "Physical ATK skill. May leave the\\ntarget Knocked Out.",
+   "en": "Physical Attack skill. May leave the\\ntarget Knocked Out.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -3645,7 +3645,7 @@
     14336
    ],
    "jp": "物理ATKスキル。ツメを使った\\nダメージをくらった相手は確率によって、毒が発症する",
-   "en": "Physical ATK skill. Uses claws. A damaged\\ntarget may be afflicted with Poison.",
+   "en": "Physical Attack skill. Uses claws. A damaged\\ntarget may be afflicted with Poison.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -3766,7 +3766,7 @@
     14888
    ],
    "jp": "物理ATKスキル。ツメで引き裂く\\nダメージをくらった相手は確率によって、毒が発症する",
-   "en": "Physical ATK skill. Rends with claws. A damaged\\ntarget may be afflicted with Poison.",
+   "en": "Physical Attack skill. Rends with claws. A\\ndamaged target may be afflicted with Poison.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -3864,7 +3864,7 @@
     15440
    ],
    "jp": "物理ATKスキル。ツメでの数多い\\nダメージをくらった相手は確率によって、マヒが発症する",
-   "en": "Physical ATK skill. A flurry of claws. A damaged\\ntarget may be afflicted with Paralysis.",
+   "en": "Physical Attack skill. A flurry of claws. A\\ndamaged target may be afflicted with Paralysis.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -3984,7 +3984,7 @@
     15992
    ],
    "jp": "物理ATKスキル。牙を使ったかみつき攻撃",
-   "en": "Physical ATK skill. A biting attack with fangs.",
+   "en": "Physical Attack skill. A biting attack with fangs.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4068,7 +4068,7 @@
     16544
    ],
    "jp": "物理ATKスキル。牙でかみ砕くかみつき大攻撃",
-   "en": "Physical ATK skill. A big biting attack that\\ncrushes with fangs.",
+   "en": "Physical Attack skill. A big biting attack that\\ncrushes with fangs.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4152,7 +4152,7 @@
     17096
    ],
    "jp": "物理ATKスキル。牙ですごくかみ砕くすごい攻撃",
-   "en": "Physical ATK skill. A terrific attack that crushes\\nterrifically with fangs.",
+   "en": "Physical Attack skill. A terrific attack\\nthat crushes terrifically with fangs.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4236,7 +4236,7 @@
     17648
    ],
    "jp": "物理ATKスキル。槍を利用した火属性の連続突き",
-   "en": "Physical ATK skill. A rapid series of\\nfire-attribute thrusts with a spear.",
+   "en": "Physical Attack skill. A rapid series of\\nfire-attribute thrusts with a spear.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4536,7 +4536,7 @@
     18200
    ],
    "jp": "ミトツダイラ専用・物理ATKスキル\\n特殊な軌道を描く銀鎖での攻撃",
-   "en": "Mitotsudaira's Physical ATK skill. A Silver Chains\\nattack that follows an odd path.",
+   "en": "Mitotsudaira's Physical Attack skill. A\\nSilver Chains attack that follows an odd path.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4610,7 +4610,7 @@
     18752
    ],
    "jp": "ミトツダイラ専用・物理ATKスキル\\n特殊な軌道を描くスペシャル技。攻撃回数の幅が大きい",
-   "en": "Mitotsudaira's Physical ATK skill. Special move,\\nodd path. Attack count varies widely.",
+   "en": "Mitotsudaira's Physical Attack skill. Special\\nmove, odd path. Attack count varies widely.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4730,7 +4730,7 @@
     19304
    ],
    "jp": "ミトツダイラ専用・物理ATKスキル。特殊な軌道を描く\\n超スペシャル技。攻撃回数の幅が大きく、威力の幅も大きい",
-   "en": "Mitotsudaira's Physical ATK skill. Super special,\\nodd path. Attack count and power vary widely.",
+   "en": "Mitotsudaira's Physical Attack. Super special,\\nodd path. Hit count and power vary widely.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -4850,7 +4850,7 @@
     19856
    ],
    "jp": "ノリキ専用・物理ATKスキル。1戦闘中1回限定\\n超スペシャル技。相手をマヒ状態とする",
-   "en": "Noriki's Physical ATK skill. Once per battle.\\nSuper special move that inflicts Paralysis.",
+   "en": "Noriki's Physical Attack skill. Once per battle.\\nSuper special move that inflicts Paralysis.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -5190,7 +5190,7 @@
     20408
    ],
    "jp": "物理ATKスキル。文字通りの体当たり攻撃",
-   "en": "Physical ATK skill. A tackle, just\\nas the name says.",
+   "en": "Physical Attack skill. A tackle, just\\nas the name says.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -5264,7 +5264,7 @@
     20960
    ],
    "jp": "蜻蛉切り専用物理ATKスキル。1戦闘中1回限定\\n大ダメージを与えるが、自身が姿勢制御・防御が発症する",
-   "en": "Physical ATK skill for Tonbokiri. Once per battle.\\nBig damage; user gets Stance Control (Defense).",
+   "en": "Tonbokiri Physical Attack. Once per battle. Big\\ndamage; user gets Stance Control (Defense).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6334,7 +6334,7 @@
     21512
    ],
    "jp": "物理ATKスキル\\n威力高めの攻撃だが、攻撃回数幅の最大値が－１される",
-   "en": "Physical ATK skill. A fairly powerful attack, but\\nthe maximum attack count drops by 1.",
+   "en": "Physical Attack skill. A fairly powerful attack,\\nbut the maximum attack count drops by 1.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6464,7 +6464,7 @@
     22064
    ],
    "jp": "物理ATKスキル。楽器を使った攻撃",
-   "en": "Physical ATK skill. An attack\\nusing an instrument.",
+   "en": "Physical Attack skill. An attack\\nusing an instrument.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6628,7 +6628,7 @@
     22616
    ],
    "jp": "物理ATKスキル。1戦闘中1回限定\\n交渉用スキルで、『説得』属性の強烈な一撃で、相手の胸を打つ",
-   "en": "Physical ATK skill. Once per battle. A fierce\\n'Persuasion' blow to the heart for negotiation.",
+   "en": "Physical Attack skill. Once per battle. A fierce\\n'Persuasion' blow to the heart for negotiation.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6759,7 +6759,7 @@
     22800
    ],
    "jp": "物理ATKスキル。交渉用。ダメージが大きめ",
-   "en": "Physical ATK skill. For negotiation.\\nFairly large damage.",
+   "en": "Physical Attack skill. For negotiation.\\nFairly large damage.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6813,7 +6813,7 @@
     22984
    ],
    "jp": "物理ATKスキル。交渉用。ダメージがでかい",
-   "en": "Physical ATK skill. For negotiation. Big damage.",
+   "en": "Physical Attack skill. For\\nnegotiation. Big damage.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6837,7 +6837,7 @@
     23168
    ],
    "jp": "物理ATKスキル。交渉用。ダメージがすごい",
-   "en": "Physical ATK skill. For\\nnegotiation. Terrific damage.",
+   "en": "Physical Attack skill. For\\nnegotiation. Terrific damage.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -6937,7 +6937,7 @@
     23720
    ],
    "jp": "物理ATKスキル。1戦闘中1回限定\\n交渉用の重い攻撃を放つ",
-   "en": "Physical ATK skill. Once per battle. For\\nnegotiation. Delivers a heavy attack.",
+   "en": "Physical Attack skill. Once per battle. For\\nnegotiation. Delivers a heavy attack.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7011,7 +7011,7 @@
     24272
    ],
    "jp": "物理ATKスキル\\n素手でも可能な交渉用。戦闘スキル『殴る』に相当する",
-   "en": "Physical ATK skill. For negotiation, even\\nbare-handed. Equal to the combat skill 'Punch'.",
+   "en": "Physical Attack skill. For negotiation, even\\nbare-handed. Equal to the combat skill 'Punch'.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7081,7 +7081,7 @@
     24456
    ],
    "jp": "物理ATKスキル。交渉用お試しスターターセット\\n攻撃力最大値+40して物理攻撃",
-   "en": "Physical ATK skill. Negotiation trial starter set.\\nPhysical Attack with maximum Attack +40.",
+   "en": "Physical Attack skill. Negotiation trial starter\\nset. Physical Attack with maximum Attack +40.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7106,7 +7106,7 @@
     24640
    ],
    "jp": "物理ATKスキル。交渉用お試しスターターセット\\n攻撃力最大値+80して物理攻撃",
-   "en": "Physical ATK skill. Negotiation trial starter set.\\nPhysical Attack with maximum Attack +80.",
+   "en": "Physical Attack skill. Negotiation trial starter\\nset. Physical Attack with maximum Attack +80.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7276,7 +7276,7 @@
     25192
    ],
    "jp": "物理ATKスキル。交渉用、懐柔系の口撃",
-   "en": "Physical ATK skill. For negotiation. A\\nConciliation-type verbal attack.",
+   "en": "Physical Attack skill. For negotiation. A\\nConciliation-type verbal attack.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7406,7 +7406,7 @@
     25744
    ],
    "jp": "物理ATKスキル。交渉用、恫喝系の口撃",
-   "en": "Physical ATK skill. For negotiation. An\\nIntimidation-type verbal attack.",
+   "en": "Physical Attack skill. For negotiation. An\\nIntimidation-type verbal attack.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7536,7 +7536,7 @@
     26296
    ],
    "jp": "物理ATKスキル。交渉用、説得系の口撃",
-   "en": "Physical ATK skill. For negotiation. A\\nPersuasion-type verbal attack.",
+   "en": "Physical Attack skill. For negotiation. A\\nPersuasion-type verbal attack.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7730,7 +7730,7 @@
     26848
    ],
    "jp": "弓専用・射撃ATKスキル。矢を放つ",
-   "en": "Bow-only Ranged ATK skill. Shoots an arrow.",
+   "en": "Bow-only Ranged Attack skill. Shoots an arrow.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -7863,7 +7863,7 @@
     27400
    ],
    "jp": "銃火器専用・射撃ATKスキル。弾を放つ",
-   "en": "Firearm-only Ranged ATK skill. Fires a bullet.",
+   "en": "Firearm-only Ranged Attack skill. Fires a bullet.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -8157,7 +8157,7 @@
     27952
    ],
    "jp": "射撃物理ATKスキル。命中するとダメージを食らう以外に、\\n隊列をランダムで入れ替えられる効果がある",
-   "en": "Ranged Physical ATK skill. A hit deals damage\\nand randomly shuffles the enemy formation.",
+   "en": "Ranged Physical Attack skill. A hit deals damage\\nand randomly shuffles the enemy formation.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -8657,7 +8657,7 @@
     28504
    ],
    "jp": "術式ATKスキル。睡眠を促す効果がある",
-   "en": "Spell ATK skill. Has the effect of inducing sleep.",
+   "en": "Spell Attack skill. Has the effect\\nof inducing sleep.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -8903,7 +8903,7 @@
     28688
    ],
    "jp": "一斉系・術式ATKスキル。1戦闘中1回限定。INT、WISを上げ\\n攻撃が発動されるが、味方全員が姿勢制御・防御が発症する",
-   "en": "Simultaneous-Type Spell ATK, once a battle.\\nINT, WIS up. All allies: Stance Control (Defense).",
+   "en": "Simultaneous-Type Spell Attack, once a battle.\\nINT, WIS up. All allies: Stance Control (Defense).",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -9221,7 +9221,7 @@
     29240
    ],
    "jp": "術式ATKスキル。相手の攻撃回数、攻撃力\\nの最大値を50％にする。交渉時「脱力」が抵抗値無視で掛かる",
-   "en": "Spell ATK. Halves foe's max Attack, max hits.\\nNegotiation: inflicts Weakness past resistance.",
+   "en": "Spell Attack. Halves foe's max Attack, max hits.\\nNegotiation: inflicts Weakness past resistance.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -9326,7 +9326,7 @@
     30344
    ],
    "jp": "術式ATKスキル。石化の効果を与えることがある",
-   "en": "Spell ATK skill. May inflict Petrification.",
+   "en": "Spell Attack skill. May inflict Petrification.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -9659,7 +9659,7 @@
     30896
    ],
    "jp": "術式ATKスキル。火の属性の武器で使用可能\\n火系術式で攻撃",
-   "en": "Spell ATK skill. Usable with Fire-attribute\\nweapons. Attacks with a Fire spell.",
+   "en": "Spell Attack skill. Usable with Fire-attribute\\nweapons. Attacks with a Fire spell.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -9789,7 +9789,7 @@
     31448
    ],
    "jp": "術式ATKスキル。水の属性の武器で使用可能\\n水系術式で攻撃",
-   "en": "Spell ATK skill. Usable with Water-attribute\\nweapons. Attacks with a Water spell.",
+   "en": "Spell Attack skill. Usable with Water-attribute\\nweapons. Attacks with a Water spell.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -9919,7 +9919,7 @@
     32000
    ],
    "jp": "術式ATKスキル。風の属性の武器で使用可能\\n風系術式で攻撃",
-   "en": "Spell ATK skill. Usable with Wind-attribute\\nweapons. Attacks with a Wind spell.",
+   "en": "Spell Attack skill. Usable with Wind-attribute\\nweapons. Attacks with a Wind spell.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10049,7 +10049,7 @@
     32552
    ],
    "jp": "術式ATKスキル。地の属性の武器で使用可能\\n地系術式で攻撃",
-   "en": "Spell ATK skill. Usable with Earth-attribute\\nweapons. Attacks with an Earth spell.",
+   "en": "Spell Attack skill. Usable with Earth-attribute\\nweapons. Attacks with an Earth spell.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10179,7 +10179,7 @@
     33104
    ],
    "jp": "術式ATKスキル。重力の属性の武器で使用可能\\n重力系術式で攻撃",
-   "en": "Spell ATK skill. Usable with Gravity-attribute\\nweapons. Attacks with a Gravity spell.",
+   "en": "Spell Attack skill. Usable with Gravity-attribute\\nweapons. Attacks with a Gravity spell.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10309,7 +10309,7 @@
     33656
    ],
    "jp": "術式ATKスキル。霊の属性の武器で使用可能\\n霊系術式で攻撃",
-   "en": "Spell ATK skill. Usable with Ghost-attribute\\nweapons. Attacks with a Ghost spell.",
+   "en": "Spell Attack skill. Usable with Ghost-attribute\\nweapons. Attacks with a Ghost spell.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10435,7 +10435,7 @@
     33840
    ],
    "jp": "術式ATKスキル。交渉用お試しスターターセット\\n攻撃力最大値+40して術式攻撃",
-   "en": "Spell ATK skill. Negotiation trial starter set.\\nSpell Attack with maximum Attack +40.",
+   "en": "Spell Attack skill. Negotiation trial starter set.\\nSpell Attack with maximum Attack +40.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10471,7 +10471,7 @@
     34024
    ],
    "jp": "術式ATKスキル。交渉用お試しスターターセット\\n攻撃力最大値+80して術式攻撃",
-   "en": "Spell ATK skill. Negotiation trial starter set.\\nSpell Attack with maximum Attack +80.",
+   "en": "Spell Attack skill. Negotiation trial starter set.\\nSpell Attack with maximum Attack +80.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10581,7 +10581,7 @@
     34576
    ],
    "jp": "術式ATKスキル。対戦相手(=打者)のACを強制的に下げて\\n火属性の攻撃を命中させる",
-   "en": "Spell ATK skill. Forces the batter's AC down\\nto land a Fire-attribute attack.",
+   "en": "Spell Attack skill. Forces the batter's AC down\\nto land a Fire-attribute attack.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10669,7 +10669,7 @@
     35128
    ],
    "jp": "ガリレオ専用術式ATKスキル。1戦闘1回限定。重力を付与し\\n相手パーティー全員のACを強制的に無効化する術式",
-   "en": "Galileo's Spell ATK skill. Once per battle. Adds\\ngravity and forcibly nullifies all foes' AC.",
+   "en": "Galileo's Spell Attack skill. Once per battle.\\nAdds gravity and forcibly nullifies all foes' AC.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10787,7 +10787,7 @@
     35680
    ],
    "jp": "術式ATKスキル。雷撃系・既存の相性値を無視した攻撃となる",
-   "en": "Spell ATK skill. Lightning type. The attack\\nignores existing affinity values.",
+   "en": "Spell Attack skill. Lightning type. The attack\\nignores existing affinity values.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10913,7 +10913,7 @@
     36232
    ],
    "jp": "術式ATKスキル。爆発系・既存の相性値を無視した攻撃となる",
-   "en": "Spell ATK skill. Explosion type. The attack\\nignores existing affinity values.",
+   "en": "Spell Attack skill. Explosion type. The attack\\nignores existing affinity values.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -10987,7 +10987,7 @@
     36784
    ],
    "jp": "術式ATKスキル。咆吼系・既存の相性値を無視した攻撃となる",
-   "en": "Spell ATK skill. Roar type. The attack ignores\\nexisting affinity values.",
+   "en": "Spell Attack skill. Roar type. The attack ignores\\nexisting affinity values.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -11271,7 +11271,7 @@
     37336
    ],
    "jp": "術式ATKスキル。交渉用。懐柔系属性の武器で使用可能\\n懐柔系術式で攻撃",
-   "en": "Spell ATK skill. For negotiation. Attacks with a\\nConciliation spell. Needs a Conciliation weapon.",
+   "en": "Spell Attack. Negotiation. Casts a Conciliation\\nspell. Needs a Conciliation weapon.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -11401,7 +11401,7 @@
     37888
    ],
    "jp": "術式ATKスキル。交渉用。恫喝系属性の武器で使用可能\\n恫喝系術式で攻撃",
-   "en": "Spell ATK skill. For negotiation. Attacks with an\\nIntimidation spell. Needs an Intimidation weapon.",
+   "en": "Spell Attack. Negotiation. Casts an Intimidation\\nspell. Needs an Intimidation weapon.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -11531,7 +11531,7 @@
     38440
    ],
    "jp": "術式ATKスキル。交渉用。説得系属性の武器で使用可能\\n説得系術式で攻撃",
-   "en": "Spell ATK skill. For negotiation. Attacks with a\\nPersuasion spell. Needs a Persuasion weapon.",
+   "en": "Spell Attack skill. For negotiation. Attacks with\\na Persuasion spell. Needs a Persuasion weapon.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -11751,7 +11751,7 @@
     38992
    ],
    "jp": "術式ATKスキル。1戦闘1回限定\\n相手を混乱させる効果がある",
-   "en": "Spell ATK skill. Once per battle. Has the effect\\nof confusing the target.",
+   "en": "Spell Attack skill. Once per battle.\\nHas the effect of confusing the target.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -12549,7 +12549,7 @@
     39544
    ],
    "jp": "物理DEFスキル。物理攻撃による被ダメージ量をかなり軽減するが\\n術式攻撃は、それに比べて多めの被ダメージ量となる",
-   "en": "Physical DEF skill. Greatly cuts Physical Attack\\ndamage, but takes more from Spell Attacks.",
+   "en": "Physical Defense skill. Greatly cuts Physical\\ndamage, but takes more from Spell Attacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -12669,7 +12669,7 @@
     40096
    ],
    "jp": "術式DEFスキル。術式攻撃による被ダメージ量をかなり軽減するが\\n物理攻撃は、それに比べて多めの被ダメージ量となる",
-   "en": "Spell DEF skill. Greatly cuts Spell Attack\\ndamage, but takes more from Physical Attacks.",
+   "en": "Spell Defense skill. Greatly cuts Spell Attack\\ndamage, but takes more from Physical Attacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -12789,7 +12789,7 @@
     40648
    ],
    "jp": "汎用DEFスキル。物理、術式攻撃による被ダメージ量を軽減するが\\nどちらも、中間分の被ダメージ量となる",
-   "en": "All-Purpose DEF skill. Cuts Physical and Spell\\nAttack damage by a middling amount.",
+   "en": "All-Purpose Defense skill. Cuts Physical and\\nSpell Attack damage by a middling amount.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -13429,7 +13429,7 @@
     41200
    ],
    "jp": "術式DEFスキル。1戦闘1回限定\\n自身のACをMAXまで引き上げる",
-   "en": "Spell DEF skill. Once per battle. Raises\\nyour own AC to MAX.",
+   "en": "Spell Defense skill. Once per battle. Raises\\nyour own AC to MAX.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -13541,7 +13541,7 @@
     41752
    ],
    "jp": "術式DEFスキル\\n相手の物理攻撃が無効化され、術式が50％の威力となる",
-   "en": "Spell DEF skill. Nullifies the foe's Physical\\nAttacks and cuts the power of spells to 50%.",
+   "en": "Spell Defense skill. Nullifies the foe's Physical\\nAttacks and cuts the power of spells to 50%.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -13729,7 +13729,7 @@
     42304
    ],
    "jp": "術式DEFスキル。物理／術式を本来受けるべき\\nダメージ量の25％を攻撃者へ的確に返す",
-   "en": "Spell DEF skill. The attacker takes 25% of the\\nphysical or spell damage you would have taken.",
+   "en": "Spell Defense skill. Attacker takes 25% of the\\nphysical or spell damage you would take.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -14033,7 +14033,7 @@
     53528
    ],
    "jp": "汎用DEFスキル。1戦闘1回限定\\n自身へのあらゆるダメージを、1発分無効化する",
-   "en": "All-Purpose DEF skill. Once per battle. Nullifies\\na single hit of any kind of damage to you.",
+   "en": "All-Purpose Defense skill. Once per battle.\\nNullifies one hit of any damage to you.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -14242,7 +14242,7 @@
     42672
    ],
    "jp": "喜美専用・汎用DEFスキル。1戦闘1回限定\\n受けたダメージを0にする",
-   "en": "Kimi's All-Purpose DEF skill. Once per battle.\\nReduces the damage taken to 0.",
+   "en": "Kimi's All-Purpose Defense skill. Once\\nper battle. Reduces the damage taken to 0.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -14854,7 +14854,7 @@
     45248
    ],
    "jp": "回避系DEFスキル。回避率を上げる技能",
-   "en": "Evasion DEF skill. A technique that\\nraises evasion rate.",
+   "en": "Evasion Defense skill. A technique that\\nraises evasion rate.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -14919,7 +14919,7 @@
     43224
    ],
    "jp": "回避系DEFスキル。回避。",
-   "en": "Evasion DEF skill. Evasion.",
+   "en": "Evasion Defense skill. Evasion.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -14971,7 +14971,7 @@
     43776
    ],
    "jp": "回避系DEFスキル。1戦闘1回限定\\n回避率を上げる技能",
-   "en": "Evasion DEF skill. Once per battle. A technique\\nthat raises evasion rate.",
+   "en": "Evasion Defense skill. Once per battle.\\nA technique that raises evasion rate.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -15091,7 +15091,7 @@
     44144
    ],
    "jp": "回避系DEFスキル。1戦闘1回限定\\n物理攻撃を100％避ける",
-   "en": "Evasion DEF skill. Once per battle. Evades 100%\\nof Physical Attacks.",
+   "en": "Evasion Defense skill. Once per battle.\\nEvades 100% of Physical Attacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -15318,7 +15318,7 @@
     44696
    ],
    "jp": "回避系DEFスキル。攻撃を回避する",
-   "en": "Evasion DEF skill. Evades attacks.",
+   "en": "Evasion Defense skill. Evades attacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -15538,7 +15538,7 @@
     45432
    ],
    "jp": "ミトツダイラ専用。回避系DEFスキル。1戦闘1回限定\\n物理攻撃を100％避ける",
-   "en": "Mitotsudaira's Evasion DEF skill. Once per\\nbattle. Evades 100% of Physical Attacks.",
+   "en": "Mitotsudaira's Evasion Defense skill. Once per\\nbattle. Evades 100% of Physical Attacks.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -15627,7 +15627,7 @@
     45984
    ],
    "jp": "回避系DEFスキル。交渉用。スルーで受け流す",
-   "en": "Evasion DEF skill. For negotiation. Lets the\\nremark slide right by.",
+   "en": "Evasion Defense skill. For negotiation. Lets the\\nremark slide right by.",
    "max": null,
    "box": "skill",
    "status": "todo",
@@ -15651,7 +15651,7 @@
     46536
    ],
    "jp": "回避系DEFスキル。交渉用。回避率を上げる技能",
-   "en": "Evasion DEF skill. For negotiation. A technique\\nthat raises evasion rate.",
+   "en": "Evasion Defense skill. For negotiation.\\nA technique that raises evasion rate.",
    "max": null,
    "box": "skill",
    "status": "todo",

@@ -147,9 +147,10 @@ b101	0JX8	d5a5b4ed75	fixed	Uses glossary Hundred-League Eye.
 b101	0JXH	a03cd42cc2	fixed	Uses glossary Thousand-League Eye.
 b101	0JXQ	565a967d1b	fixed	Uses glossary Ten-Thousand-League Eye.
 b101	0JZA	2ba61b6923	fixed	"Oni Woman's Undies" preserves the full glossary name and female designation.
-b102	0W6F	d68c5011ac	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 3 lines of 2. Once per combat, double power, the miss and the Spell Defense bonus are all stated.
-b102	0WQW	88cba11909	fixed	The Simultaneous-Type classification is restored, along with both stat increases and the party-wide effect.
-b102	0WRQ	d22752f12c	fixed	NOW specifies the foe, both maximum values and Weakness bypassing resistance during negotiation.
+b102	0W6F	e1144ebce6	rejected	The suggested wording was measured with batches.py fit and is wider than the box; 3 lines of 2. Once per combat, double power, the miss and the Spell Defense bonus are all stated; ATK expanded to Attack.
+b102	0WOX	04c0018a0c	fixed	Removes unsupported "may" so a hit reliably shuffles the enemy formation; ATK expanded to Attack.
+b102	0WQW	cf501c2d75	fixed	The Simultaneous-Type classification is restored, along with both stat increases and the party-wide effect; ATK expanded to Attack.
+b102	0WRQ	010211bb3f	fixed	Specifies the foe, both maximum values and Weakness bypassing resistance during negotiation; ATK expanded to Attack.
 b102	0XZH	7c761b2313	fixed	"With your level" conveys scaling without promising an exact numerical increase.
 b102	0Y0B	eae0fb88fc	fixed	"With your level" conveys scaling without promising an exact numerical increase.
 b103	0YTJ	aed7a51794	fixed	"Glued down" correctly conveys immobilizing the enemies' feet.
