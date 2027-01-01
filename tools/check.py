@@ -27,6 +27,8 @@ def run(step):
 
 
 if __name__ == "__main__":
+    import build
+    build.prepare()  # without work/EBOOT.ELF and work/unpacked, tests would be skipped
     bad = 0
     with ThreadPoolExecutor(4) as pool:
         for name, code, out in pool.map(run, steps()):

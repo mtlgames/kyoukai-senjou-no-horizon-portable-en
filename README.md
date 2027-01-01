@@ -67,8 +67,9 @@ older patch build (normal in-game saves work across builds).
 
 ## Build from source
 
-You need Python 3.12+ (with `Pillow`, `numpy`, `pyeboot`, `keystone-engine`, `pytest`) and your own dump of the
-Japanese game.
+You need Python 3.12+ (with `Pillow`, `numpy`, `pyeboot`, `keystone-engine`, `pytest`), `ffmpeg` with libx264 on the
+PATH, about 5 GB of free disk space and your own dump of the Japanese game. The first build takes several minutes longer:
+it unpacks the game's archives and encodes the English credits movie.
 
 ```sh
 git clone https://github.com/mtlgames/kyoukai-senjou-no-horizon-portable-en

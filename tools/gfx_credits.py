@@ -147,6 +147,7 @@ def movie():
 
 
 def encode():
+    WORK.mkdir(parents=True, exist_ok=True)
     data = original()
     frames = decode(data)
     count = len(pmf.access_units(pmf.es(data)))

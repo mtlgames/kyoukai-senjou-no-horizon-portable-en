@@ -2,7 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release passed 2027-01-01 (v1.0 built and verified; not published).
+- **Published 2027-01-01:** v1.0 on GitHub (repo now public, D19):
+  <https://github.com/mtlgames/kyoukai-senjou-no-horizon-portable-en/releases/tag/v1.0>. Uploaded zip SHA-1
+  `875a8dbf2e03d65396ba0d43c95f9c2b2f0bf1ac`, downloaded again and compared.
+  - Disk cleaned afterwards with the skill's `clean.py`: `build/`, the emulator and xdelta3 in `tools/`, and most of
+    `work/` are gone. Kept: `rom/`, `release/`, `work/states`, `work/tl`, `work/review` and the QA records. Before the next
+    release, fetch the tools again (`fetch_emu.py`, versions in `AGENTS.md`).
+  - After v1.0: `build.prepare()` makes `work/EBOOT.ELF` and `work/unpacked` from the dump when missing (a clean clone
+    could not build before). A clean clone gives the v1.0 ISO byte for byte in 7 minutes and passes `tools/check.py`.
+- **Phase:** 9. Release passed 2027-01-01 (v1.0 built and verified).
   - Final release ISO: `build/horizon-portable_en.iso` (`1,520,422,912` bytes, SHA-1 `7a50d6462dcf5a5f09d218f12337ecb402a2393a`; deterministic rebuild).
   - Release artifacts (local, gitignored): `release/HorizonPortable_EN_v1.0.xdelta` (21.7 MB; re-applied to clean original and byte-compared; `patchaudit.py` ok: 0.0 MB verbatim original data, signed `~PSP` `EBOOT.BIN`, 33.2 MB carried per D18) and `release/HorizonPortable_EN_v1.0.zip` (`HorizonPortable_EN_v1.0.xdelta` + filled `README.txt`).
   - `python -X utf8 tools/release.py --version 1.0 --force` exited 0 across all gates: `build`, `tests` (all 14 `tools/check.py` checks), `smoke` (2.6 s, 2,424 frames), `jp_left` (`disccheck.py`, 3,775 members, 0 problems), `qa_gate` (2,951/2,951 visual QA sheets ok + 62/62 story chapters ok; 0 scenes in `qa_gate.py scope`), `page_shots` (4 screenshots committed in `docs/screenshots/`), `textcover` (`34,026/35,538` shown, `1,512` waived, 0 failing), `boxes` (0 problems), `polish` (0 unticked in `docs/polish.md` and `docs/bugs.md`), `readme` (0 placeholders), `debug_off`, `patch`, `re-apply`, `audit`, `zip`.
@@ -17,7 +25,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Choice/centred boxes: `inkbox.py` passed on `hub_a.png` (all 8 buttons, 0-1 px diff), `system_a.png` (all 6 buttons, 0-1 px diff), and `retire_a.png` (`No` 0 px diff, popup body within 4 px).
   - Graphics: all 204 rows in `gfx/rows.tsv` (155 redrawn, 49 kept per `docs/re/graphics.md` / D5 / D9 / D10 / D17) pass `tools/gfx.py check` and were verified in-game, including the QWERTY keyboard on `ev16_203_02.png`, `gameover.psb`, Tori's `NO` sign and merchant's `LEDGER` portraits, and the English ending credits (`DATA10.DAT`).
   - Page screenshots committed in `docs/screenshots/`: `01-title.png`, `02-dialogue.png`, `03-battle.png`, `04-menu.png`.
-  - **Next:** User playtest / real hardware check, and manual GitHub release upload (`gh release create`) when ready (not run automatically).
+  - **Next:** User playtest / real hardware check; bug reports from GitHub issues.
   - Note: two runs of one build can differ slightly in pixels on moving backgrounds; always run `tour.py --sheets` before `qa_gate.py scope` after any rebuild.
   - Emulators crawl when other projects compile: check the load before calling a job hung.
 - **Phase 7 rework 2 (2026-12-30)** after harness review 3 (5 Important), each settled:
@@ -72,7 +80,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `docs/boxes.tsv`). `tools/marker.py build` overwrites the English ISO, so rebuild afterwards. Original SHA-1
   `8fd1531be117b55d1873127eaa96dd9019fff2e0`.
 - **Waiting on the user:** nothing blocking. Non-blocking:
-  - Ready to publish when you choose (`release/HorizonPortable_EN_v1.0.zip` is built and verified locally; `gh release create` and repo visibility were left untouched per D6).
   - Real PSP / PS Vita (Adrenaline) hardware check: tested in PPSSPP only (`README.md` notes this).
   - Release patch `MAX_CARRY_MB = 36` (D18): `HorizonPortable_EN_v1.0.xdelta` (21.7 MB) carries 33.2 MB of translation-only content (0.0 MB verbatim original data, signed `~PSP` `EBOOT.BIN`), driven by D3 English credits (`DATA10.DAT`, 9.6 MB), D5/D10 redrawn CGs/BGs (`DATA05.DAT`, 10.3 MB), UI/portraits (`DATA04/03/06.DAT`, 4.6 MB), signed `EBOOT.BIN` (4.4 MB), and 35,538 translated strings (`DATA02/07.DAT`, 4.4 MB). Compressing modified PACK entries could shrink the patch further if desired.
   - Keyboard input in the windowed emulator (`tools/ppsspp/`) is unverified, because testing it takes over the screen.
